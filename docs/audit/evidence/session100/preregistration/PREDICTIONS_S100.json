@@ -1,0 +1,88 @@
+{
+ "task": "T8074",
+ "predictions": [
+  {
+   "id": "P1",
+   "claim": "tr_g U = S_total for every positive-extent piecewise content model (OT1); kernel-independent given tr Mhat = 1"
+  },
+  {
+   "id": "P2",
+   "claim": "Rayleigh: min over all unit directions = lambda_min(g^-1 U); a non-eigenframe's minimal diagonal value exceeds it on U = R diag(1,3) R^T, R = [[3/5,-4/5],[4/5,3/5]]"
+  },
+  {
+   "id": "P3",
+   "claim": "codim of {mult lambda_min >= q} in Sym(n) is q(q+1)/2 - 1 (exact tangent rank, n = 2..6); q - 1 in the diagonal sector"
+  },
+  {
+   "id": "P4",
+   "claim": "uniform box: Mhat = diag(L^2)/sum L^2 and argmin U = argmin L; an even isotropic kernel gives Mhat = I/n (OT4 fails, C56)"
+  },
+  {
+   "id": "P5",
+   "claim": "SF1: (1,1,1,3) SELECTION_RULES_DISTINCT under both exponent readings (frozen witness)"
+  },
+  {
+   "id": "P6",
+   "claim": "CD1: C_post/C_pre = 1 - phi on product boxes; (1,2,3,5), f = 0: chi+ = 61/31; non-product step region rejected"
+  },
+  {
+   "id": "P7",
+   "claim": "CD2: immediate iff f < phi; f = phi UNDERDETERMINED (event-queue convention absent); f > phi delayed"
+  },
+  {
+   "id": "P8",
+   "claim": "CD3 burst CONDITIONAL (f_i < phi_i hypotheses, event-queue semantics, KK SOURCE_CONDITIONAL); CD4 BURST_ENDPOINT_TENSION[stop requires f_{5->4} >= phi_{5->4}]"
+  },
+  {
+   "id": "P9",
+   "claim": "direct vs burst: equal field content (q vectors, q(q+1)/2 scalars) -> HARD_CORE_INDISTINGUISHABLE[burst] at carrier level"
+  },
+  {
+   "id": "P10",
+   "claim": "NR1: SINGLE q_metric = 1, PROJECTOR q_metric = q_sel; full reset NOT_COMPUTABLE[AD-214]"
+  },
+  {
+   "id": "P11",
+   "claim": "first hit on I1 with content 61 (chi0 = 1/2): backward root of 60u^3 + 62u - 61 = 0 (u = tau^(1/2)); forward TRIGGER_NOT_REACHED; I3 VECTOR_FIELD_ABSENT"
+  },
+  {
+   "id": "P12",
+   "claim": "P7: 2 components with unique invariant plane, 1 (CX86-PENCIL) with empty Inv_2, 14 with positive-dimensional Inv_2 (10 x dim 6, 4 x dim 2); global descent Q_DESCENT_OBSTRUCTED at the fibre shared by all 16 complexes"
+  },
+  {
+   "id": "P13",
+   "claim": "A3: every candidate selector A3_TARGET_SHAPED[...]; overall A3_NOT_SELECTED"
+  },
+  {
+   "id": "P14",
+   "claim": "E8 Kac m = 2..16: 3285 raw gradings (3080 primitive), every grading sum dim = 248; no NATIVE-INDUCED grading"
+  },
+  {
+   "id": "P15",
+   "claim": "KA1 CRITERION_PARTIAL; fermionic five-way: no component certified natively"
+  },
+  {
+   "id": "P16",
+   "claim": "SST-100 STRICT 0/10 unchanged"
+  }
+ ],
+ "hypotheses": [
+  "product region + KK relation G_{k-1} = G_k / l (stated premises, AD-221)",
+  "f_i symbolic",
+  "event-queue convention absent unless declared"
+ ],
+ "source_frame_readings": [
+  "FIXED_SOURCE_FRAME (q_frame)",
+  "ALL_UNIT_DIRECTIONS (q_sel)",
+  "EIGENFRAME (frame diagonalises U#)"
+ ],
+ "stopping_rules": {
+  "P7": "exhaustive over 16 complexes, 17 components, 28 fibres; no sampling",
+  "E8": "m <= 16 and cap 4000 gradings; cap hit = SEARCH_INCOMPLETE"
+ },
+ "limits": [
+  "no premise adoption (AD-97 NOT YET)",
+  "q_source = 1 HARD_CORE, never derived",
+  "CI_NOT_RUN"
+ ]
+}

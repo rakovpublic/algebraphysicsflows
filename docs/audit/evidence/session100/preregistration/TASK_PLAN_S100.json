@@ -1,0 +1,1087 @@
+{
+ "task": "T8074",
+ "count": 170,
+ "first": "T8061",
+ "last": "T8230",
+ "contiguous": true,
+ "blocks": {
+  "A": {
+   "title": "Preflight, S99 reproduction, hygiene merge, errata and preregistration",
+   "range": [
+    "T8061",
+    "T8075"
+   ]
+  },
+  "B": {
+   "title": "Occupancy, selection, multiplicity, SF1 and CEEA groups",
+   "range": [
+    "T8076",
+    "T8105"
+   ]
+  },
+  "C": {
+   "title": "Capacity drop, timing, burst and `CompactificationCascadeAlgebra`",
+   "range": [
+    "T8106",
+    "T8130"
+   ]
+  },
+  "D": {
+   "title": "Reset, first-hit, source search and variational algebra decision",
+   "range": [
+    "T8131",
+    "T8142"
+   ]
+  },
+  "E": {
+   "title": "P7 local-carrier descent, Q gluing, A3 selector",
+   "range": [
+    "T8143",
+    "T8167"
+   ]
+  },
+  "F": {
+   "title": "E8 Kac-grading scan and anomaly/chirality audit",
+   "range": [
+    "T8168",
+    "T8185"
+   ]
+  },
+  "G": {
+   "title": "KK criterion, fermionic/Lorentz, E33 extensions",
+   "range": [
+    "T8186",
+    "T8205"
+   ]
+  },
+  "H": {
+   "title": "Integration, gates, verification and release",
+   "range": [
+    "T8206",
+    "T8230"
+   ]
+  }
+ },
+ "tasks": [
+  {
+   "id": "T8061",
+   "block": "A",
+   "title": "Live repository preflight",
+   "spec_sha256": "27fd0735ce3d4ab3ad09d41d58e70fc4594cb69ea2c1573922a3397f43743619"
+  },
+  {
+   "id": "T8062",
+   "block": "A",
+   "title": "S99 bundle and release verification",
+   "spec_sha256": "8c8b17d90b155d2f3f0cf4069d93e9e76f4635b86bd1ffc0ff49dd335a612fac"
+  },
+  {
+   "id": "T8063",
+   "block": "A",
+   "title": "Audit-input recovery",
+   "spec_sha256": "d99c65bc96db06313fac25dd26d0c1a5393852ccaba1d834ba300abe8395be1d"
+  },
+  {
+   "id": "T8064",
+   "block": "A",
+   "title": "S100-MERGE public reconciliation",
+   "spec_sha256": "0343792887cab955c81fd2876e7a200d9f5af96d5f8ed3794fb199eaa53b9c31"
+  },
+  {
+   "id": "T8065",
+   "block": "A",
+   "title": "S99 reproduction",
+   "spec_sha256": "f22f65279eae398f5aff141d385a33d6d582e9a34aedab9fe8f1a55d936dc1cb"
+  },
+  {
+   "id": "T8066",
+   "block": "A",
+   "title": "Correction register E29–E36 and SF1",
+   "spec_sha256": "b641bcdf30950cc9158d2acd4dceb16425fec9e38aa805bf115900b26f8f542f"
+  },
+  {
+   "id": "T8067",
+   "block": "A",
+   "title": "AD ledger",
+   "spec_sha256": "58851a9621419e9ef78984f5ea2d131927fae16b6d8b30b10463368163137bb4"
+  },
+  {
+   "id": "T8068",
+   "block": "A",
+   "title": "Rules and correction locks",
+   "spec_sha256": "c0c4ecd62a711c4a91bff216e87c24aa7e6c227e994b8688c1173a8381041731"
+  },
+  {
+   "id": "T8069",
+   "block": "A",
+   "title": "Architecture inventory",
+   "spec_sha256": "fc234de7e950623899537a13b129e0abe8eade3bc2d5d23abd22a36ff1400950"
+  },
+  {
+   "id": "T8070",
+   "block": "A",
+   "title": "S100 quote pack",
+   "spec_sha256": "9f81341909a1c54469d58ec6ce831ce93b30e52b7ba2c7adcf9b5d74578f45b9"
+  },
+  {
+   "id": "T8071",
+   "block": "A",
+   "title": "Typed schema plan",
+   "spec_sha256": "333a6e6cf6df5d7f8b0270a34c8986c9133a6bbd03848ae6d7c96f37ae515301"
+  },
+  {
+   "id": "T8072",
+   "block": "A",
+   "title": "SF1 / CD1 preregistration witnesses",
+   "spec_sha256": "2ddc69d526c962a53a0190d24bd695b885b557a407dc73dfee3b52aa25e94a1e"
+  },
+  {
+   "id": "T8073",
+   "block": "A",
+   "title": "Capacity plan",
+   "spec_sha256": "1bdc1fcb209c696f9053284eee0f70e46f5814a0f359ee22d206b3b1cc23c9e7"
+  },
+  {
+   "id": "T8074",
+   "block": "A",
+   "title": "Preregistration",
+   "spec_sha256": "487fc2410db593c62a3090906e27c0fb1fdee15ab540efa6ebac27006048b69a"
+  },
+  {
+   "id": "T8075",
+   "block": "A",
+   "title": "S100-PREREG commit",
+   "spec_sha256": "fe4c96bfd36d27074fdba43f4601c469194a6628b405328580712d5431430ab7"
+  },
+  {
+   "id": "T8076",
+   "block": "B",
+   "title": "`SymmetricTensorSelection` theory",
+   "spec_sha256": "ebb89a55ab5c303eed5496e73110cefb210050dee53082552ed9e5ed1f2cf497"
+  },
+  {
+   "id": "T8077",
+   "block": "B",
+   "title": "`occupancy-tensor` operation",
+   "spec_sha256": "05ee455822bbf1aca350b76f4ba76e12325fa56e6998dfc8c565d6374a0bcbf6"
+  },
+  {
+   "id": "T8078",
+   "block": "B",
+   "title": "OT1 frame identity",
+   "spec_sha256": "ca414e4bc4e664ec4744abe499e9faace3f6b784e93be5ebcfccd69630cf20a5"
+  },
+  {
+   "id": "T8079",
+   "block": "B",
+   "title": "OT1 trace identity",
+   "spec_sha256": "a04ecb790e8049479c328d0416316525c5aa563c0d663f60951fcacd2413e81e"
+  },
+  {
+   "id": "T8080",
+   "block": "B",
+   "title": "OT1 sign structure",
+   "spec_sha256": "8d01747f597e8f55949c7b34dc3cd5596bc17d1f01c736649d9e3c887a707ca8"
+  },
+  {
+   "id": "T8081",
+   "block": "B",
+   "title": "Kernel-independence certificate",
+   "spec_sha256": "6753cd7ae3fd8dc99f1e084fd2a067c3e6bc4594117d6f69c207ddbc69caa463"
+  },
+  {
+   "id": "T8082",
+   "block": "B",
+   "title": "Spectral selection subspace",
+   "spec_sha256": "c6b68b44b365677b420bdb02bdae068733606183596677304f0497c0a0773b34"
+  },
+  {
+   "id": "T8083",
+   "block": "B",
+   "title": "OT2 Rayleigh theorem",
+   "spec_sha256": "ab0f095b9a1e78a1b6110656335d80295fef2542c117593e036cb4b8e8dc7b27"
+  },
+  {
+   "id": "T8084",
+   "block": "B",
+   "title": "Adapted-frame readings",
+   "spec_sha256": "ca9d1921ac12bdbd35f8fcc5f92b60391af8dbcfb301267b0da9cfe1f5bd51a7"
+  },
+  {
+   "id": "T8085",
+   "block": "B",
+   "title": "OT3 codimension",
+   "spec_sha256": "36600bc71b848f279b6c0d44fd70e7287da7d6b3a3be0dc8cf0dabe998217165"
+  },
+  {
+   "id": "T8086",
+   "block": "B",
+   "title": "OT3 trigger genericity",
+   "spec_sha256": "8ad382defcd43e510c3dd9545e5c2f2b24d29d477ada8d645c4ac62e39e78b61"
+  },
+  {
+   "id": "T8087",
+   "block": "B",
+   "title": "I1 invariant isotropy strata",
+   "spec_sha256": "18f14af77b216e288617792b25494a230d4a75575f8017d7e551b3a9eb78af80"
+  },
+  {
+   "id": "T8088",
+   "block": "B",
+   "title": "I3 isotropy",
+   "spec_sha256": "fd39b49a0c83e20ea2e3346fb09c57098ea88b1250d0bd3854e17c34b2c0117e"
+  },
+  {
+   "id": "T8089",
+   "block": "B",
+   "title": "OT4 uniform box",
+   "spec_sha256": "1f415688d8836a0d06c79e6829c7b4381d9d082e76627891624aae4ea3cf0ab0"
+  },
+  {
+   "id": "T8090",
+   "block": "B",
+   "title": "Non-uniform content witnesses",
+   "spec_sha256": "01ec96d258664887e0f2ca3ec75fbeda77ea7461749c8a54589349f4cc48b4c5"
+  },
+  {
+   "id": "T8091",
+   "block": "B",
+   "title": "Selection-rule comparison",
+   "spec_sha256": "810db510b27b1885dd5c5cd3ccbb55674915c51b8359b8e3d3014af48736a572"
+  },
+  {
+   "id": "T8092",
+   "block": "B",
+   "title": "SF1 exact counterexample",
+   "spec_sha256": "c51ba76ee37e355b3461c51a5aa9871290278081829893f53e5c21dc3d558b59"
+  },
+  {
+   "id": "T8093",
+   "block": "B",
+   "title": "Capacity and occupancy on uniform boxes",
+   "spec_sha256": "afac368d98236d8dc32d369913a7d54f5392fa18a57ed02df25b97e59cb0bb87"
+  },
+  {
+   "id": "T8094",
+   "block": "B",
+   "title": "Selection/reset interface",
+   "spec_sha256": "b4c8834ae7782ce2d80ef2373a3f7c007951d2f4db67efac972f5d3fdbee2cbe"
+  },
+  {
+   "id": "T8095",
+   "block": "B",
+   "title": "Hard-core test",
+   "spec_sha256": "8cbd69576126a9b9480a12d48519245f8f48e0c47e89595c1471db88578686bd"
+  },
+  {
+   "id": "T8096",
+   "block": "B",
+   "title": "I1 vertical slice",
+   "spec_sha256": "eff35d153826560ce4f16f948cc7d181f51a17f1c51261c3107ca9069e784935"
+  },
+  {
+   "id": "T8097",
+   "block": "B",
+   "title": "I3 vertical slice",
+   "spec_sha256": "944c41c0285791b884c6e30864829b2b12bf541d0b86e112ba9dd5d6a2af9402"
+  },
+  {
+   "id": "T8098",
+   "block": "B",
+   "title": "E3 reclassification",
+   "spec_sha256": "3d0077f12384b6e1b8a476786a2464bccf189840747ca793d2cccb1e4eb660de"
+  },
+  {
+   "id": "T8099",
+   "block": "B",
+   "title": "SpatialFibration operation group",
+   "spec_sha256": "0122d5707647a27839a50e99202537a5e45793b524a85479a09126a6e7a9a490"
+  },
+  {
+   "id": "T8100",
+   "block": "B",
+   "title": "Compactification amount table v2",
+   "spec_sha256": "d5e30254d27b443e20c264b6fe79e19c01af2751c4aa60c3b021bc36fd055484"
+  },
+  {
+   "id": "T8101",
+   "block": "B",
+   "title": "Register selection family",
+   "spec_sha256": "d760375bb5fcab0f272db1eb9d38b47d8a8be9f583c26411b2d509cdbd3a0691"
+  },
+  {
+   "id": "T8102",
+   "block": "B",
+   "title": "Typed graph rejections (selection)",
+   "spec_sha256": "02ac20f72f1eaacb35b98999a2c43e7108c19ef9c1e99ca593d12ec66604fb5e"
+  },
+  {
+   "id": "T8103",
+   "block": "B",
+   "title": "Independent checker Block B",
+   "spec_sha256": "539dbaf398534449646fb736dab1c7865297f89cf464ace81383ab38f888800e"
+  },
+  {
+   "id": "T8104",
+   "block": "B",
+   "title": "Mutants Block B",
+   "spec_sha256": "41ba198db52904ecebd73b94fecd63398dab9a775145be1c7565f89da9123a98"
+  },
+  {
+   "id": "T8105",
+   "block": "B",
+   "title": "Block B regressions and ledger",
+   "spec_sha256": "e6f512994af862dc84f5eee1ef8b2158980ab7767d22e0e94942e7ed2f7d6caf"
+  },
+  {
+   "id": "T8106",
+   "block": "C",
+   "title": "`CompactificationCascadeAlgebra`",
+   "spec_sha256": "a82b79427746e9814de53098ed1b9958a7de3574709a410e09cdc927f2570119"
+  },
+  {
+   "id": "T8107",
+   "block": "C",
+   "title": "Capacity-ratio operation",
+   "spec_sha256": "2d1b4da04207a22925f1e0df412b88603545a7a05b4b3e019eb8d6d5309a1577"
+  },
+  {
+   "id": "T8108",
+   "block": "C",
+   "title": "Product-boundary identity",
+   "spec_sha256": "e4af34526d55d154924fb731a2ff3562019a2b477fd1b963e39c48036fd9d061"
+  },
+  {
+   "id": "T8109",
+   "block": "C",
+   "title": "S99 61/31 reproduction",
+   "spec_sha256": "5419c4d0fa876cbba7f36c151334a95929e72fb3763951522ae959e8842adbf3"
+  },
+  {
+   "id": "T8110",
+   "block": "C",
+   "title": "Content transport",
+   "spec_sha256": "616a6bed9a8386ef86fb53c1db393a26430226bc289b6fd05543d46c3811e41b"
+  },
+  {
+   "id": "T8111",
+   "block": "C",
+   "title": "Timing trichotomy",
+   "spec_sha256": "547d882c0e6fc1766f4958e7aca291de1bd95ee8e1bb3d89d2393ccac0effad5"
+  },
+  {
+   "id": "T8112",
+   "block": "C",
+   "title": "Shortest axis / capacity",
+   "spec_sha256": "14374f1ae45b37ea4ac23713d72a73d259a44bdd6e4797513c15c0496be0155f"
+  },
+  {
+   "id": "T8113",
+   "block": "C",
+   "title": "Compression-order lemma",
+   "spec_sha256": "0f5347778b9ff86440bd74b23b633be1774a9760e035d12551d9ee730ad0f469"
+  },
+  {
+   "id": "T8114",
+   "block": "C",
+   "title": "Conditional burst theorem",
+   "spec_sha256": "66de2447886814fb4793a29057f2b7a4cd10904487366e918c2f00d3acb4cf1e"
+  },
+  {
+   "id": "T8115",
+   "block": "C",
+   "title": "Burst versus direct T^q",
+   "spec_sha256": "dcfc243a89e30fcd9a2c1f0236105ceb8651118833183ba038cfa81396c1da38"
+  },
+  {
+   "id": "T8116",
+   "block": "C",
+   "title": "Retained-space ties",
+   "spec_sha256": "1cedd5bc750cbea9147f4bf25efed0ec8ccae7a2b7e65814fe6b6e04d05b7f53"
+  },
+  {
+   "id": "T8117",
+   "block": "C",
+   "title": "Burst decomposition / q_eff",
+   "spec_sha256": "b53cf6c09dba9129ed928070534c52ffd755a66534ddf41c422428577f7c3941"
+  },
+  {
+   "id": "T8118",
+   "block": "C",
+   "title": "Endpoint check CD4",
+   "spec_sha256": "c0d7e977bc53fa77808d9427dbc88b90b821bbf0747ade1c06c845542a6b5e30"
+  },
+  {
+   "id": "T8119",
+   "block": "C",
+   "title": "Delayed branch",
+   "spec_sha256": "323cb4e2c633f7909cf8bd96dc611626fc166368bc31b216904c11f7efc1876e"
+  },
+  {
+   "id": "T8120",
+   "block": "C",
+   "title": "Direct-vs-burst operation",
+   "spec_sha256": "95b3f8c0e67c92c229c08796145c91c2e9c4370b13852246f7927084c2d97e9a"
+  },
+  {
+   "id": "T8121",
+   "block": "C",
+   "title": "I1 cascade",
+   "spec_sha256": "fef2b3b99f2485757e50f7af96182e035c18a6faa1e3de5aa0714fea7363cf7b"
+  },
+  {
+   "id": "T8122",
+   "block": "C",
+   "title": "I3 cascade",
+   "spec_sha256": "c87279d49ef388f07d74dd606297d35ceee3fd1cad7ad41ed4e4d18d6dcfa726"
+  },
+  {
+   "id": "T8123",
+   "block": "C",
+   "title": "Hard-core from cascade",
+   "spec_sha256": "58fc1aab903324b167b9dd447d5e6673ff59cd52173994594203ef53eb83016d"
+  },
+  {
+   "id": "T8124",
+   "block": "C",
+   "title": "Register cascade family",
+   "spec_sha256": "237b3aaa74c51567a10725cbd775e15d5840dc0f3b342e39bb54f58189f3d1fb"
+  },
+  {
+   "id": "T8125",
+   "block": "C",
+   "title": "Typed graph rejections cascade",
+   "spec_sha256": "835aac02bdc83930aff36064d4c1090d4abe0d884e47c7a125840a8d36e2f6dc"
+  },
+  {
+   "id": "T8126",
+   "block": "C",
+   "title": "AD-205 and S99 cascade regression",
+   "spec_sha256": "8eb78ec6a190033adc4439914bbb1c2cc7dd0269b0f97b9d0281ba83e714245c"
+  },
+  {
+   "id": "T8127",
+   "block": "C",
+   "title": "Independent checker Block C",
+   "spec_sha256": "92e0643c16412079c12a9cf0ecb9219a0c8eeb0ebe7784268c667dbb8a3b05ea"
+  },
+  {
+   "id": "T8128",
+   "block": "C",
+   "title": "Mutants Block C",
+   "spec_sha256": "ecd1ff7b5deef5f73c7df0077e60566728337dee653eb1a98ddd4051b48e5b5a"
+  },
+  {
+   "id": "T8129",
+   "block": "C",
+   "title": "Vertical slice cascade",
+   "spec_sha256": "613c489c2d3511622e718f5b29b20b2d055fcb0fe4ae04be5676821548179879"
+  },
+  {
+   "id": "T8130",
+   "block": "C",
+   "title": "Block C ledger",
+   "spec_sha256": "d6765b1b7484c362d9d6702edad8279759a832d5cce4e8721fe737746aab6f6c"
+  },
+  {
+   "id": "T8131",
+   "block": "D",
+   "title": "Native action / kinetic search",
+   "spec_sha256": "70ef4ceda23e115898f2398e37e4a461784724b2b515bc9cdd21b204b94c7483"
+  },
+  {
+   "id": "T8132",
+   "block": "D",
+   "title": "Conditional variational algebra or written non-creation proof",
+   "spec_sha256": "b01b52a3dcf86b6b2f29d88acc4227aec6e0501dbdd3712fa003d834bd73ffa8"
+  },
+  {
+   "id": "T8133",
+   "block": "D",
+   "title": "Metric-projection-reset",
+   "spec_sha256": "b6443ff2914bee6b63de9ecbef9caa9740d679db842f751606fd3124f2cfacd6"
+  },
+  {
+   "id": "T8134",
+   "block": "D",
+   "title": "Metric rank and q_event status",
+   "spec_sha256": "edb74045ceadc085392bd43138faebda9274ff28abb408eeb32366b530ba5aba"
+  },
+  {
+   "id": "T8135",
+   "block": "D",
+   "title": "Constraint transport",
+   "spec_sha256": "83675ceac49683893bcf9ee8b94586f8dd3a2c31da6f6bbdb743e80c1993b1cf"
+  },
+  {
+   "id": "T8136",
+   "block": "D",
+   "title": "SINGLE completion moduli",
+   "spec_sha256": "330037d91f556e75948ab6ee8c20988475e4317474cae7c12904d5d727112da5"
+  },
+  {
+   "id": "T8137",
+   "block": "D",
+   "title": "First-hit operation",
+   "spec_sha256": "9c029ff74b4a2baf2d561cd64820f167ca2c02515d160352e24b06a61aab7a4f"
+  },
+  {
+   "id": "T8138",
+   "block": "D",
+   "title": "E29 repair and E1/E2 reissue",
+   "spec_sha256": "ca9ec882ec732d2115e354341eec210f20940b341412a44550137c0cfcdbe70d"
+  },
+  {
+   "id": "T8139",
+   "block": "D",
+   "title": "RVM conditional flow search",
+   "spec_sha256": "c5a3781d214c1e2bd7126aac041847debe85f608d28f4f80cd481e560e884bf7"
+  },
+  {
+   "id": "T8140",
+   "block": "D",
+   "title": "No-map theorem update",
+   "spec_sha256": "527e4ff15f45043cb4636efd8c9ae58c9c8353bdbc39dc7b82a0cabf35ec3cb0"
+  },
+  {
+   "id": "T8141",
+   "block": "D",
+   "title": "Independent checker/mutants Block D",
+   "spec_sha256": "330b6b010a4ddceb877c963e137efba3cb9bd89db00fb837c74a090d625a0d5b"
+  },
+  {
+   "id": "T8142",
+   "block": "D",
+   "title": "Registration and Block D ledger",
+   "spec_sha256": "7ed04afc923accf7598f76e67d239c391c05c90ac74d7c58d0cceaf220c32d21"
+  },
+  {
+   "id": "T8143",
+   "block": "E",
+   "title": "FiniteCategoryAlgebra initialization fix",
+   "spec_sha256": "3e2cc42f7018422bbd13461e05db20dcc2d1647a160e6923f1b4a0883ca642ea"
+  },
+  {
+   "id": "T8144",
+   "block": "E",
+   "title": "LocalCarrierAtlas",
+   "spec_sha256": "e60ebb6a1a6a68c50870aaec59467a163b2a8fadafdac3b97b9c702c28894214"
+  },
+  {
+   "id": "T8145",
+   "block": "E",
+   "title": "EquivariantLocalCarrierDescentAlgebra",
+   "spec_sha256": "4f999d1c1711396362f835ee47c38fd9da3c5fffac137976f4688e81011f7309"
+  },
+  {
+   "id": "T8146",
+   "block": "E",
+   "title": "Invariant-plane variety operation",
+   "spec_sha256": "d9e54cc25d62069d97eddcd361510231255cb12bb31bb453f1cd50ea2b73545e"
+  },
+  {
+   "id": "T8147",
+   "block": "E",
+   "title": "Fifteen component varieties",
+   "spec_sha256": "51b09a12213b196c9a8501fb780e8eed8b033662d6b609ced5cfd38dedcebde1"
+  },
+  {
+   "id": "T8148",
+   "block": "E",
+   "title": "Q non-root extension uniqueness",
+   "spec_sha256": "56e0e0c92535b4e9cb6650f0df7a96bfdf3f3b19de650fd9e6b2d99dbddc17d4"
+  },
+  {
+   "id": "T8149",
+   "block": "E",
+   "title": "Full path-groupoid independence",
+   "spec_sha256": "f0e8349a02cf16180d08d0811d77edaaae8d82b0611802c43f73ef4e7744f7bd"
+  },
+  {
+   "id": "T8150",
+   "block": "E",
+   "title": "Q fibre-product operation",
+   "spec_sha256": "845c6e044c6607b721ea24763e84d2494fadc2d377ed5f9a6bf6079a04e834ea"
+  },
+  {
+   "id": "T8151",
+   "block": "E",
+   "title": "QD1",
+   "spec_sha256": "f61851a08bc23e24c6ad3fefe364b96225fa02ebcf2d2c7a690cd47907f8c0e7"
+  },
+  {
+   "id": "T8152",
+   "block": "E",
+   "title": "Overlap recount",
+   "spec_sha256": "2cd9efee3cf9689132c5314b5487839de93d454c62bc459362694ff0c152a164"
+  },
+  {
+   "id": "T8153",
+   "block": "E",
+   "title": "Cocycle / obstruction",
+   "spec_sha256": "75bfe253cda36fc33a1b119730e55352df0b48f7ae80a3e242c1e1c9586003e2"
+  },
+  {
+   "id": "T8154",
+   "block": "E",
+   "title": "Global descent existence and uniqueness",
+   "spec_sha256": "baea7acc965c9adb2dff425517a11dde9d0b78e7c25dbc4b8eff53b545a4ea9e"
+  },
+  {
+   "id": "T8155",
+   "block": "E",
+   "title": "Edge-selector compatibility",
+   "spec_sha256": "1c0bf9727b0df8f2aee9689643d61c1534da1255453fa3e88f8c47dacbbd3ec1"
+  },
+  {
+   "id": "T8156",
+   "block": "E",
+   "title": "No-assignment scan",
+   "spec_sha256": "a623b5aff066dc3dbd9604d0c9a683e17e7c2ec72ff7cac7d125ba0f4427e3f2"
+  },
+  {
+   "id": "T8157",
+   "block": "E",
+   "title": "A3 selector theorem specification",
+   "spec_sha256": "b20deea54af0ba8aef3d7b1a974e666181bed0542ddecc20283843d3053e7952"
+  },
+  {
+   "id": "T8158",
+   "block": "E",
+   "title": "A3 candidates",
+   "spec_sha256": "a9793b3f3496359d016ad4f75421195609c38d4eff69f681b0436acbef967f45"
+  },
+  {
+   "id": "T8159",
+   "block": "E",
+   "title": "A3 equivariance",
+   "spec_sha256": "6a5023ef52c914d3312c7c112160ef7774345e0aa4dd488e8784e3be7d04ec81"
+  },
+  {
+   "id": "T8160",
+   "block": "E",
+   "title": "A3 existence / uniqueness",
+   "spec_sha256": "c6246cb8b20b18ac5c9aa127dbeb81ffca5129aaf516b9dc4cd361a3c445778f"
+  },
+  {
+   "id": "T8161",
+   "block": "E",
+   "title": "A3 compatibility / verdict",
+   "spec_sha256": "04779fe3e07c37947ab8f94db939289bf8e33213ce7e0d09392c7e766dd6688a"
+  },
+  {
+   "id": "T8162",
+   "block": "E",
+   "title": "Spectral constructor rerun",
+   "spec_sha256": "0483aa1771c588d9164e73871f26f822c2e0f1fb40b0803e8aa598a511aebda7"
+  },
+  {
+   "id": "T8163",
+   "block": "E",
+   "title": "Register descent/Q/A3 family",
+   "spec_sha256": "0a9bc4d0bc9ca6bba2ba38901f55c99583f73c6c11ae87db9fe620f054f74c14"
+  },
+  {
+   "id": "T8164",
+   "block": "E",
+   "title": "Graph rejections descent/A3",
+   "spec_sha256": "54114819a50f4f243141332a6b0b878859180fd26836bdfcaaa30a01ed81caf9"
+  },
+  {
+   "id": "T8165",
+   "block": "E",
+   "title": "Independent checker Block E",
+   "spec_sha256": "77be02deaf4f5359b8f34ca2a4b7e0bae3e74a6a7bbae38f0669b664a840631e"
+  },
+  {
+   "id": "T8166",
+   "block": "E",
+   "title": "Mutants Block E",
+   "spec_sha256": "095989715f3dcd097c4547c66142234116bf3da895c9022dad5083126f316c55"
+  },
+  {
+   "id": "T8167",
+   "block": "E",
+   "title": "Block E ledger",
+   "spec_sha256": "f2f7f27881f18fbc853669a0a52ba8e6038fb518393f20b88a2a9a4f05ce5420"
+  },
+  {
+   "id": "T8168",
+   "block": "F",
+   "title": "RootSystemAlgebra Kac extension",
+   "spec_sha256": "e7281fb057df05c6b998970a48dc70097a694738b752844fa2b0a0a53e2245ae"
+  },
+  {
+   "id": "T8169",
+   "block": "F",
+   "title": "Grade-zero subalgebra",
+   "spec_sha256": "88597ff70d3418f4d378238d31e4dc06e1dc45eadbaae24418967f72c57c1be1"
+  },
+  {
+   "id": "T8170",
+   "block": "F",
+   "title": "Graded root pieces",
+   "spec_sha256": "bc65eadf387c23e49961e98d549c373834aeadc0a1f37abc177211e7b3e13467"
+  },
+  {
+   "id": "T8171",
+   "block": "F",
+   "title": "MatrixLieRepresentationAlgebra constituents",
+   "spec_sha256": "747455293f657ae0548f4aa7fa11f8003e8ec321eceb916c82e2a5d98c24727e"
+  },
+  {
+   "id": "T8172",
+   "block": "F",
+   "title": "Graded self-conjugacy",
+   "spec_sha256": "56e0a309ac60e7c46a68766242b7f5c54363ea98e66b544e21241dcfc215e3af"
+  },
+  {
+   "id": "T8173",
+   "block": "F",
+   "title": "Full applicable anomaly tests",
+   "spec_sha256": "67aed919f2465c208c272c68d884ba9cbb89de5f0ce92b9e0f95c3c9aa563160"
+  },
+  {
+   "id": "T8174",
+   "block": "F",
+   "title": "Scan orders 2–10",
+   "spec_sha256": "8134f21f11f394ba806740599675affe3af054d0f399dbfa37bc049d86b6e4ab"
+  },
+  {
+   "id": "T8175",
+   "block": "F",
+   "title": "Scan orders 11–16",
+   "spec_sha256": "c78ede0c71bdcf2d05540c7128389492bfcc735b6abaec5ce5f038f851533d0f"
+  },
+  {
+   "id": "T8176",
+   "block": "F",
+   "title": "Native-induced classification",
+   "spec_sha256": "e070aa4d0330cac21828f17b3b3f4f774be4004472d7e5f88547a2ff5d3d520d"
+  },
+  {
+   "id": "T8177",
+   "block": "F",
+   "title": "Multiplicity report",
+   "spec_sha256": "0353c41d50bdd200e445bc66a8c15d10e7204939a1f38f58df1bc6b095e8d58d"
+  },
+  {
+   "id": "T8178",
+   "block": "F",
+   "title": "Anomaly-qualified chiral candidates",
+   "spec_sha256": "d2eff15a11a7358d756a6121dc21414fb3bc62332f237579fddd1f9133f926af"
+  },
+  {
+   "id": "T8179",
+   "block": "F",
+   "title": "E8→SM chain recompute",
+   "spec_sha256": "611ffa03fd01755643922f0aaa28b1137696b3e515fcf94b374b0c96f4d6dab7"
+  },
+  {
+   "id": "T8180",
+   "block": "F",
+   "title": "Non-insertion scan",
+   "spec_sha256": "1dad72a4bd99ea60158803830e7e93c1bb3630656b4c1a8a1bce2ea1bdc35ff8"
+  },
+  {
+   "id": "T8181",
+   "block": "F",
+   "title": "LocalBRSTCohomologyAlgebra extension",
+   "spec_sha256": "3404a6ba95dccc054c73f12dfeb137d6148991758ccd2d3ed8ebaffb9aeb5ee8"
+  },
+  {
+   "id": "T8182",
+   "block": "F",
+   "title": "KacGradingResult",
+   "spec_sha256": "292271ab219e3d028541d55a24aa3b94c1117578da2eedcfedcf9af83bbd5ae4"
+  },
+  {
+   "id": "T8183",
+   "block": "F",
+   "title": "Register E8 family",
+   "spec_sha256": "22318dba2ab1f8ccc20cbb2ed9184e16a82a9446a7ded0ec1fa3243982730b5e"
+  },
+  {
+   "id": "T8184",
+   "block": "F",
+   "title": "Independent E8 checker",
+   "spec_sha256": "f370d89f1fb5ba3768f3f14f9b36e5053c3daba735255f5fca4e16eb96429dd2"
+  },
+  {
+   "id": "T8185",
+   "block": "F",
+   "title": "E8 budget and ledger",
+   "spec_sha256": "f267eb690e08dde3d614e846097961b4c9af5adadfc92590e0b5f1fe74aece69"
+  },
+  {
+   "id": "T8186",
+   "block": "G",
+   "title": "KA1 quote decomposition",
+   "spec_sha256": "0cc1874173e1bf44c179c07a2eceb887cf10e3698eb2112b654235b82e20e8de"
+  },
+  {
+   "id": "T8187",
+   "block": "G",
+   "title": "KA1 criterion",
+   "spec_sha256": "97ef31462df3955d15fadc7f93cfec6f4ae6ae9553564343ab9dcd770761a06b"
+  },
+  {
+   "id": "T8188",
+   "block": "G",
+   "title": "Fermionic five-way record",
+   "spec_sha256": "acc5fe7762de84a7fd7294c36defd8d2a14c858565df4816726aec4e9095fcfd"
+  },
+  {
+   "id": "T8189",
+   "block": "G",
+   "title": "Gauge representation provenance",
+   "spec_sha256": "2e21869509e71f289680bdbe4b8d5c060d347cd1f840e92f62a732d47744b6f5"
+  },
+  {
+   "id": "T8190",
+   "block": "G",
+   "title": "Fermionic state carrier",
+   "spec_sha256": "aaf88bc491560d89a6c03fb934fe00ae302e4359ed7133ec9f468aabdf9c0df3"
+  },
+  {
+   "id": "T8191",
+   "block": "G",
+   "title": "Lorentz compatibility",
+   "spec_sha256": "bc0cd25bea46dfbfa25d2fb69f3026fb97acba5e391bbb8caf78e455e22b1f2a"
+  },
+  {
+   "id": "T8192",
+   "block": "G",
+   "title": "Chirality of actual representation",
+   "spec_sha256": "a75ba2c3e3abfba8cdf0de61a319c1f2f1c6464c40a72452332c355906d9a924"
+  },
+  {
+   "id": "T8193",
+   "block": "G",
+   "title": "Dirac / real structure",
+   "spec_sha256": "cf913a44e6095b6a7c6b6d86324f8830af63c98b16f4857ae222e7d2ecb64a1a"
+  },
+  {
+   "id": "T8194",
+   "block": "G",
+   "title": "Fermionic carrier descent",
+   "spec_sha256": "5a5176d87edb4a6225591c8f1db53188d5001d4115f9b666bc84a5b86b408f8f"
+  },
+  {
+   "id": "T8195",
+   "block": "G",
+   "title": "SpinGeometryAlgebra extension",
+   "spec_sha256": "30c2f8822285b3160318948fcd43d9ea35299c9921acc6968f1a514604337eaf"
+  },
+  {
+   "id": "T8196",
+   "block": "G",
+   "title": "Equivariant Dirac on candidate action",
+   "spec_sha256": "0de51cf69cb58adf0ff9aee437798f2bd32ca36699e2bf55264c102da8a1cc03"
+  },
+  {
+   "id": "T8197",
+   "block": "G",
+   "title": "Index transport along burst",
+   "spec_sha256": "a776e1acad6601a723564218f499629fb15e6efbb71a6b044e017a65c03c73e0"
+  },
+  {
+   "id": "T8198",
+   "block": "G",
+   "title": "Anomalies on derived pieces",
+   "spec_sha256": "0d50594f5b2100d5538a4c1b51f2e2e9c1641da34725fafde14d7eaea5dc13e6"
+  },
+  {
+   "id": "T8199",
+   "block": "G",
+   "title": "E33 completion audit",
+   "spec_sha256": "dfb979e4400d9038a2f3bdf4154fb91e2d75987bdeade5c58464f3987f8b5c9d"
+  },
+  {
+   "id": "T8200",
+   "block": "G",
+   "title": "ExceptionalLie / EquivariantIndex consolidation",
+   "spec_sha256": "346bcb9e33ec6f2413b5ef429df5f1bdaf563b3e82c3a9d0c20ee65d469a8058"
+  },
+  {
+   "id": "T8201",
+   "block": "G",
+   "title": "Typed result v2",
+   "spec_sha256": "2e5abb1695cd502ab23791fe8a1713e69a8f95e7ab1b394d5b2840851d25bd73"
+  },
+  {
+   "id": "T8202",
+   "block": "G",
+   "title": "Registration / graph rejections chiral and fermion",
+   "spec_sha256": "b646620c9dcef19e84102cf6f849e26ba734e618555e4bf1d6bfce8f300ecc29"
+  },
+  {
+   "id": "T8203",
+   "block": "G",
+   "title": "Independent checker Block G",
+   "spec_sha256": "f06bad3070a28a0e09ca9c3cc8e185d0059b3c16da0a93c0999eb6e68a781477"
+  },
+  {
+   "id": "T8204",
+   "block": "G",
+   "title": "Mutants Block G",
+   "spec_sha256": "54ba6245c529df93a352683966e251f101c8280b9bcddd318c221d80d6748db4"
+  },
+  {
+   "id": "T8205",
+   "block": "G",
+   "title": "Block G regression / ledger",
+   "spec_sha256": "615c66a67379dd9279fbede16f0e25b690a9681a64bb2960054fd366cb50555c"
+  },
+  {
+   "id": "T8206",
+   "block": "H",
+   "title": "SST100Inputs",
+   "spec_sha256": "4ba2d142eb7aa6efe14e4e8913a42330cf7ff028cae996e573c1da32487a48c7"
+  },
+  {
+   "id": "T8207",
+   "block": "H",
+   "title": "Arrow certificates",
+   "spec_sha256": "40232bbb89e51ba408092ca10551be392b59d600e0990f5f1597c360c54e1d1a"
+  },
+  {
+   "id": "T8208",
+   "block": "H",
+   "title": "STRICT gate",
+   "spec_sha256": "a1c058d42697c54a1f3139cc9ea7eb672f0d4654d2531ff9dfdba66c65fdeb75"
+  },
+  {
+   "id": "T8209",
+   "block": "H",
+   "title": "SPLIT_ALL gate",
+   "spec_sha256": "4d9315b53f9549e245470acbe09551ef313b7fd5d2aea9e765baf8b44abb1222"
+  },
+  {
+   "id": "T8210",
+   "block": "H",
+   "title": "FIXTURE gate",
+   "spec_sha256": "7ea6c0b474a60ddbce764837437fbbae48f70f86b0ae70b468c865f5300636ba"
+  },
+  {
+   "id": "T8211",
+   "block": "H",
+   "title": "Common origin",
+   "spec_sha256": "a37aab240184a0b28dc292f2312c24300d6bb465862d862b0d62eb389a265057"
+  },
+  {
+   "id": "T8212",
+   "block": "H",
+   "title": "Evidence granularity",
+   "spec_sha256": "f4d19a12998282dc39d750e0e073feb50b78c1739bd42aa2a5091d46abeede27"
+  },
+  {
+   "id": "T8213",
+   "block": "H",
+   "title": "Regressions S93–S99",
+   "spec_sha256": "592c55d01ffd0832d7515150950d9cd65bdcf819a35fff473316266b578db092"
+  },
+  {
+   "id": "T8214",
+   "block": "H",
+   "title": "Architecture acceptance",
+   "spec_sha256": "1982d9dd919b54c72cbee9d0d5d56b2af30e4da94a46b9dcc1e4e3a5414386aa"
+  },
+  {
+   "id": "T8215",
+   "block": "H",
+   "title": "Maven focused",
+   "spec_sha256": "d7e6f752f654b76b9ac3f6cb74a3e4e6920a6a2626772b025b7489143c6b294a"
+  },
+  {
+   "id": "T8216",
+   "block": "H",
+   "title": "Maven regression chunks",
+   "spec_sha256": "32a55a6780f5a61f3fe8121e6721b748c2cbd4eb0b64db256785a2f983e03fb8"
+  },
+  {
+   "id": "T8217",
+   "block": "H",
+   "title": "Independent checker",
+   "spec_sha256": "51c0f3725307c0781dbe7c21f8bad0879eb57bed71422208c83bde6337c43c7c"
+  },
+  {
+   "id": "T8218",
+   "block": "H",
+   "title": "Verifier",
+   "spec_sha256": "7811a93fc56849b274c3f6556f311b121777c6bf56cbf4742042ac18aaa8d4ee"
+  },
+  {
+   "id": "T8219",
+   "block": "H",
+   "title": "Mutation suite",
+   "spec_sha256": "aab12164af347250efc61b1ea899ef198dd2e5bf5039a35e98379e458af85a9f"
+  },
+  {
+   "id": "T8220",
+   "block": "H",
+   "title": "Coverage",
+   "spec_sha256": "d5e7c323a0933c4a294a8f8e91deb2bd2c6d03fbebc36c7995c8ae2a4b71e03c"
+  },
+  {
+   "id": "T8221",
+   "block": "H",
+   "title": "Public-tree profile",
+   "spec_sha256": "b0154dd05cf20f3cd3bc9e68d0003495be4fbd792e38d06416313ee6039094ec"
+  },
+  {
+   "id": "T8222",
+   "block": "H",
+   "title": "Public delta and WEB_UPLOAD_FIXUP",
+   "spec_sha256": "aac18891cb8712ed44e13c048f7f47eaf3d07e46107f43684906f1610bc33676"
+  },
+  {
+   "id": "T8223",
+   "block": "H",
+   "title": "Bundle",
+   "spec_sha256": "d806ad6ab83a4a3867cf9ac0e8457945a86520d2e2a09ed9d80cf5c81c4b6cd1"
+  },
+  {
+   "id": "T8224",
+   "block": "H",
+   "title": "Release fixpoint",
+   "spec_sha256": "8937c14a07e46908f8d0bae1cfe593eda7d0ddd35c8bc862fb0e4f9089004430"
+  },
+  {
+   "id": "T8225",
+   "block": "H",
+   "title": "Fold-event theorem document",
+   "spec_sha256": "8664339930ef7f91050d9373c52591abaeb7ef2d04c1b5f4154b1549ed086c94"
+  },
+  {
+   "id": "T8226",
+   "block": "H",
+   "title": "Cascade and P7 documents",
+   "spec_sha256": "d04a8b889f01f45e774929fc9b6ca68421cd199f90f8ead4230d3c02abaa2738"
+  },
+  {
+   "id": "T8227",
+   "block": "H",
+   "title": "Report / handoff / manifest",
+   "spec_sha256": "4e41229290fe2a473359ad16de906aebf0e8e040d26927162020c947524a23b5"
+  },
+  {
+   "id": "T8228",
+   "block": "H",
+   "title": "Hash consistency",
+   "spec_sha256": "887e40113e2c90dbc216dda27523d20bda7aa1cd2e30617ab4cd764d233ab696"
+  },
+  {
+   "id": "T8229",
+   "block": "H",
+   "title": "Author questions",
+   "spec_sha256": "f10899f3d6bc347eed95e4bfab243d7bb15efe2aefb25f7d2003c77e016c65ca"
+  },
+  {
+   "id": "T8230",
+   "block": "H",
+   "title": "Terminal ledger",
+   "spec_sha256": "61608a187edfd78238584d0266def5bf5a298d2a3239c56c245e9e21721c8cf8"
+  }
+ ]
+}

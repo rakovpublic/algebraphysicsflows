@@ -1,0 +1,107 @@
+{
+ "task": "T8062",
+ "file": "session99.bundle",
+ "sha256": "119da6fbd278cc3572ba8ff0e256c8b8a9e693aa50a38e32d8da0a4d52255121",
+ "expected_sha256_prefix_suffix": "119da6fb...5255121",
+ "prompt_prefix_matches": true,
+ "prompt_suffix_as_written_matches": false,
+ "prompt_abbreviation_note": "the prompt abbreviates the hash as 119da6fb...5255121; the actual full hash ends ...52255121 (prefix matches; the abbreviated suffix drops a digit). The full hash is authenticated against the S99 release manifest below.",
+ "release_manifest_file": "workspace delivery co-scientist-outputs/Session 99 Maven and Java toolchain check/RELEASE_S99.json",
+ "release_manifest_sha256": "f443d61d72b364f69e35b951c2ff474be0ed273c8bca02678ed311e7fd4a2d6c",
+ "release_manifest_bundle_sha256": "119da6fbd278cc3572ba8ff0e256c8b8a9e693aa50a38e32d8da0a4d52255121",
+ "git_bundle_verify": "OK",
+ "complete_history": true,
+ "refs": 107,
+ "branches": 20,
+ "tags": 87,
+ "required_branches_present": {
+  "refs/heads/session80": true,
+  "refs/heads/session81": true,
+  "refs/heads/session82": true,
+  "refs/heads/session83": true,
+  "refs/heads/session84": true,
+  "refs/heads/session85": true,
+  "refs/heads/session86": true,
+  "refs/heads/session88": true,
+  "refs/heads/session89": true,
+  "refs/heads/session90": true,
+  "refs/heads/session91": true,
+  "refs/heads/session92": true,
+  "refs/heads/session93": true,
+  "refs/heads/session94": true,
+  "refs/heads/session95": true,
+  "refs/heads/session96": true,
+  "refs/heads/session97": true,
+  "refs/heads/session98": true,
+  "refs/heads/session99": true,
+  "refs/heads/session97-wip": true
+ },
+ "chain": {
+  "S99-MERGE": {
+   "commit": "fde22ca4a1bc3a226d5ae73460178a85513a7cdb",
+   "tree": "6d9c97f7e8f3323a2d26af4afb916b7b31fcef2a",
+   "parents": [
+    "f06095c07cc1db13bf6ca99c9a263d531f3fe60f",
+    "bc3a78ded10a834bfa192e0b0dd038c289ed01b1"
+   ],
+   "ancestor_of_FINAL": true
+  },
+  "S99-PREREG": {
+   "commit": "ac472477c3b3c3094f9a30ffb233139c5e95ed0e",
+   "tree": "2ed0124768426a67ef91b3e430dbd42884c76dc7",
+   "parents": [
+    "fde22ca4a1bc3a226d5ae73460178a85513a7cdb"
+   ],
+   "ancestor_of_FINAL": true
+  },
+  "S99-FLOW": {
+   "commit": "80e597d8884801e85dde18c743fa72bbbe9d8101",
+   "tree": "9ed3b54dda2aa23538656c660826459b9d1a3400",
+   "parents": [
+    "ac472477c3b3c3094f9a30ffb233139c5e95ed0e"
+   ],
+   "ancestor_of_FINAL": true
+  },
+  "S99-FLOW-FIX": {
+   "commit": "63e3d4a368c5ee35d8f037d04d4f493a0505d3b0",
+   "tree": "1840244f3ff73696852894f96d26bb87969ee83e",
+   "parents": [
+    "80e597d8884801e85dde18c743fa72bbbe9d8101"
+   ],
+   "ancestor_of_FINAL": true
+  },
+  "S99-RESULTS": {
+   "commit": "224260f98ce4fc8bb55906a82d164635851d1774",
+   "tree": "58e0f4db21fc2b4cac86861bddcfb1f8197c0cd1",
+   "parents": [
+    "63e3d4a368c5ee35d8f037d04d4f493a0505d3b0"
+   ],
+   "ancestor_of_FINAL": true
+  },
+  "S99-VERIFY": {
+   "commit": "8f7dbe662ad627748a6161d4102c78aa538f0fb1",
+   "tree": "81cb939632c085dcbfb315246711d44debf6590e",
+   "parents": [
+    "224260f98ce4fc8bb55906a82d164635851d1774"
+   ],
+   "ancestor_of_FINAL": true
+  },
+  "S99-FINAL": {
+   "commit": "e588deb57e276cfe850f1639a9f737fb593bb84d",
+   "tree": "974124fa6858beb1700fd33369887be55b4a9ef1",
+   "parents": [
+    "8f7dbe662ad627748a6161d4102c78aa538f0fb1"
+   ],
+   "ancestor_of_FINAL": true
+  }
+ },
+ "S99_FINAL_tree": "974124fa6858beb1700fd33369887be55b4a9ef1",
+ "S99_FINAL_groupimp_tree": "0ac95497f8a148b792dddc74ab5848aa7a227d9a",
+ "release_manifest": {
+  "paths_in_S99_FINAL": [
+   "docs/audit/evidence/session99/RELEASE_PLAN_S99.json"
+  ],
+  "note": "RELEASE_S99.json is not tracked; the release manifest is the workspace delivery RELEASE_S99.json next to the bundle; the tracked plan is docs/audit/evidence/session99/RELEASE_PLAN_S99.json"
+ },
+ "sha256_matches_release_manifest": true
+}

@@ -1,0 +1,23 @@
+{
+ "task": "T8073",
+ "priority": [
+  "Block B/C core (OT1-OT4, SF1, CD1-CD4, CascadeHistory)",
+  "P7 descent core + A3 theorem",
+  "fermionic five-way record",
+  "NR1 / first hit",
+  "E8 Kac scan (cap 4000)",
+  "E33 extensions",
+  "integration/gates/verification/release"
+ ],
+ "may_terminate_NOT_IMPLEMENTED_RESOURCE_LIMIT": [
+  "Plücker ideal generators of Inv_2 (dimension and points only)",
+  "E8 Kac scan beyond m = 16"
+ ],
+ "never_resource_limited": [
+  "descent core",
+  "A3 selector theorem",
+  "fermionic five-way record",
+  "Block B/C core"
+ ],
+ "maven": "one JVM at a time, -Xmx5g, offline; chunks focused, s99, s98, s97, s96, s95, s94, s88_93, s80_86, s70_79, all1880"
+}

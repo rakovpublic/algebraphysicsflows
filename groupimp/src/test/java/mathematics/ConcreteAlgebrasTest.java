@@ -69,6 +69,9 @@ import java.util.*;
 import static org.junit.Assert.*;
 
 public class ConcreteAlgebrasTest {
+    /** Operations added to legacy algebras by the Session 100 extension hooks (CCDRFinitePathSession100Operations.extend*); excluded from the legacy expected-value table. */
+    private static final java.util.Set<String> SESSION100_EXTENSION_OPS=java.util.Set.of("invariant-plane-variety","q-fibre-product","kac-coordinates","grading-by-labels",
+            "graded-constituents","fold-fibre-spin-lift","anomaly-descent","jgammad-constructor-input");
     @Test public void all1880RegisteredOperationsReturnIndependentExpectedValues() {
         ConcreteMathematics math=new ConcreteMathematics();
         Map<String,String> expected=new HashMap<>();
@@ -521,10 +524,15 @@ public class ConcreteAlgebrasTest {
                 count+=algebra.operations().size();
                 continue; // These newer derivation, lattice and cyclotomic operations have focused tests.
             }
+            Map<String,OperationRegistration> legacy=new java.util.LinkedHashMap<>();
+            for(Map.Entry<String,OperationRegistration> entry : algebra.operations().entrySet()) {
+                if(SESSION100_EXTENSION_OPS.contains(entry.getKey())) { count++; continue; } // Session 100 extension hook: dispatched through AlgebraFlow in Session100CriticalDerivationTest.
+                legacy.put(entry.getKey(),entry.getValue());
+            }
             String[] values=expected.get(algebra.getClass().getSimpleName()).split("\\|",-1);
-            assertEquals(algebra.operations().size(),values.length);
+            assertEquals(legacy.size(),values.length);
             int i=0;
-            for(Map.Entry<String,OperationRegistration> entry : algebra.operations().entrySet())
+            for(Map.Entry<String,OperationRegistration> entry : legacy.entrySet())
                 assertEquals(entry.getValue().id,values[i++],invokeRegistered(math,algebra,entry.getKey(),entry.getValue()));
             count+=i;
         }

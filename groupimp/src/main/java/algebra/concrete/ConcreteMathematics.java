@@ -164,6 +164,8 @@ public final class ConcreteMathematics implements IMathToolInitializer {
     public final EquivariantIndexAlgebra equivariantIndex;
     public final ConstrainedEvolutionEventAlgebra constrainedEvolutionEvents;
     public final TannakianReconstructionAlgebra tannakianReconstruction;
+    public final EquivariantLocalCarrierDescentAlgebra localCarrierDescent;
+    public final CompactificationCascadeAlgebra compactificationCascades;
     public final MathTool mathTool=new MathTool("concrete-mathematics");
     private final List<ConcreteAlgebra<?>> algebras;
     private final Map<String,OperationRegistration> operations=new LinkedHashMap<>();
@@ -242,6 +244,7 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         daoModules=new DAOModuleDecompositionAlgebra(this);
         twoTierOperators=new TwoTierAssociatorRegistration(this);
         ccdrFinitePaths=new CCDRFinitePathAlgebra(this);
+        CCDRFinitePathSession100Operations.extendCategory(categories,this);
         values.add(daoModules); values.add(twoTierOperators); values.add(ccdrFinitePaths);
         values.add(cyclotomics); values.add(twistedLattice);
         values.add(multivariatePolynomials); values.add(polynomialMaps);
@@ -317,9 +320,9 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         jordanAlgebras=new JordanAlgebra(this); values.add(jordanAlgebras);
         exceptionalJordanPairs=new ExceptionalJordanPairAlgebra(this); values.add(exceptionalJordanPairs);
         quadraticSpaces=new QuadraticSpaceAlgebra(this); values.add(quadraticSpaces);
-        rootSystems=new RootSystemAlgebra(this,lieSuperalgebras.algebra(),ncAlgebras.algebra()); values.add(rootSystems);
+        rootSystems=new RootSystemAlgebra(this,lieSuperalgebras.algebra(),ncAlgebras.algebra()); values.add(rootSystems); CCDRFinitePathSession100Operations.extendRootSystem(rootSystems,this);
         matrixAlgebras=new MatrixAlgebraAlgebra(this); values.add(matrixAlgebras);
-        spinAtlases=new SpinGeometryAlgebra(this); values.add(spinAtlases);
+        spinAtlases=new SpinGeometryAlgebra(this); values.add(spinAtlases); CCDRFinitePathSession100Operations.extendSpin(spinAtlases,this);
         superAtlases=new SuperAtlasAlgebra(this); values.add(superAtlases);
         jetBicomplexes=new JetBicomplexAlgebra(this,lieSuperalgebras.algebra()); values.add(jetBicomplexes);
         analyticSpectra=new AnalyticOperatorAlgebra(this,spinAtlases.algebra()); values.add(analyticSpectra);
@@ -332,21 +335,21 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         quinticGalois=new GaloisResolventAlgebra(this); values.add(quinticGalois);
         naAlgebras=new NonAssociativeStructureAlgebra(this); values.add(naAlgebras);
         naBimodules=new NonAssociativeBimoduleAlgebra(this,naAlgebras); values.add(naBimodules);
-        matrixLie=new MatrixLieRepresentationAlgebra(this,naAlgebras,naBimodules); values.add(matrixLie);
+        matrixLie=new MatrixLieRepresentationAlgebra(this,naAlgebras,naBimodules); values.add(matrixLie); CCDRFinitePathSession100Operations.extendMatrixLie(matrixLie,this);
         cliffordIdeals=new CliffordSpinorModuleAlgebra(this,naAlgebras,naBimodules); values.add(cliffordIdeals);
-        diracModuli=new FiniteDiracModuliAlgebra(this); values.add(diracModuli);
-        localBRST=new LocalBRSTCohomologyAlgebra(this,matrixLie); values.add(localBRST);
+        diracModuli=new FiniteDiracModuliAlgebra(this); values.add(diracModuli); CCDRFinitePathSession100Operations.extendDirac(diracModuli,this);
+        localBRST=new LocalBRSTCohomologyAlgebra(this,matrixLie); values.add(localBRST); CCDRFinitePathSession100Operations.extendBRST(localBRST,this);
         kahlerDirac=new TwistedKahlerDiracAlgebra(this); values.add(kahlerDirac);
         tensorInvariants=new FiniteTensorInvariantAlgebra(this); values.add(tensorInvariants);
         graphHolonomyStars=new GraphHolonomyStarAlgebra(this); values.add(graphHolonomyStars);
         incidenceInvariants=new ReductiveIncidenceInvariantAlgebra(this); values.add(incidenceInvariants);
-        tannakianReconstruction=new TannakianReconstructionAlgebra(this); values.add(tannakianReconstruction);
+        tannakianReconstruction=new TannakianReconstructionAlgebra(this); values.add(tannakianReconstruction); localCarrierDescent=new EquivariantLocalCarrierDescentAlgebra(this); values.add(localCarrierDescent);
         // Session 98 (AD-194 order): EquivariantBifurcation -> SpectralTripleDeformation -> ExceptionalLieRepresentation -> EquivariantIndex
         equivariantBifurcation=new EquivariantBifurcationAlgebra(this); values.add(equivariantBifurcation);
         spectralTripleDeformation=new SpectralTripleDeformationAlgebra(this); values.add(spectralTripleDeformation);
         exceptionalLieRepresentation=new ExceptionalLieRepresentationAlgebra(this); values.add(exceptionalLieRepresentation);
         equivariantIndex=new EquivariantIndexAlgebra(this,equivariantBifurcation); values.add(equivariantIndex);
-        constrainedEvolutionEvents=new ConstrainedEvolutionEventAlgebra(this); values.add(constrainedEvolutionEvents);
+        constrainedEvolutionEvents=new ConstrainedEvolutionEventAlgebra(this); values.add(constrainedEvolutionEvents); compactificationCascades=new CompactificationCascadeAlgebra(this); values.add(compactificationCascades);
         values.addAll(fields); algebras=Collections.unmodifiableList(values);
         for(ConcreteAlgebra<?> algebra : algebras) {
             algebra.register(mathTool);

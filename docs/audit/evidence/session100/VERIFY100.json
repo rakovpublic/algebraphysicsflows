@@ -1,0 +1,1904 @@
+{
+ "session": 100,
+ "verifier": "tools/session100/verify_session100.py",
+ "pre_release": false,
+ "total": 269,
+ "passed": 269,
+ "failed": [],
+ "environment_independent": 265,
+ "history_dependent": [
+  "MVN.tree_is_final",
+  "GIT.merge_before_prereg",
+  "GIT.prereg_before_flow",
+  "GIT.s99_final_ancestor"
+ ],
+ "checks": [
+  {
+   "check": "R182",
+   "pass": true
+  },
+  {
+   "check": "N182",
+   "pass": true
+  },
+  {
+   "check": "R183",
+   "pass": true
+  },
+  {
+   "check": "N183",
+   "pass": true
+  },
+  {
+   "check": "R184",
+   "pass": true
+  },
+  {
+   "check": "N184",
+   "pass": true
+  },
+  {
+   "check": "R185",
+   "pass": true
+  },
+  {
+   "check": "N185",
+   "pass": true
+  },
+  {
+   "check": "R186",
+   "pass": true
+  },
+  {
+   "check": "N186",
+   "pass": true
+  },
+  {
+   "check": "R187",
+   "pass": true
+  },
+  {
+   "check": "N187",
+   "pass": true
+  },
+  {
+   "check": "R188",
+   "pass": true
+  },
+  {
+   "check": "N188",
+   "pass": true
+  },
+  {
+   "check": "R189",
+   "pass": true
+  },
+  {
+   "check": "N189",
+   "pass": true
+  },
+  {
+   "check": "R190",
+   "pass": true
+  },
+  {
+   "check": "N190",
+   "pass": true
+  },
+  {
+   "check": "R191",
+   "pass": true
+  },
+  {
+   "check": "N191",
+   "pass": true
+  },
+  {
+   "check": "R192",
+   "pass": true
+  },
+  {
+   "check": "N192",
+   "pass": true
+  },
+  {
+   "check": "R193",
+   "pass": true
+  },
+  {
+   "check": "N193",
+   "pass": true
+  },
+  {
+   "check": "R194",
+   "pass": true
+  },
+  {
+   "check": "N194",
+   "pass": true
+  },
+  {
+   "check": "R195",
+   "pass": true
+  },
+  {
+   "check": "N195",
+   "pass": true
+  },
+  {
+   "check": "R196",
+   "pass": true
+  },
+  {
+   "check": "N196",
+   "pass": true
+  },
+  {
+   "check": "L40",
+   "pass": true
+  },
+  {
+   "check": "M40",
+   "pass": true
+  },
+  {
+   "check": "L41",
+   "pass": true
+  },
+  {
+   "check": "M41",
+   "pass": true
+  },
+  {
+   "check": "L42",
+   "pass": true
+  },
+  {
+   "check": "M42",
+   "pass": true
+  },
+  {
+   "check": "L43",
+   "pass": true
+  },
+  {
+   "check": "M43",
+   "pass": true
+  },
+  {
+   "check": "L44",
+   "pass": true
+  },
+  {
+   "check": "M44",
+   "pass": true
+  },
+  {
+   "check": "L45",
+   "pass": true
+  },
+  {
+   "check": "M45",
+   "pass": true
+  },
+  {
+   "check": "L46",
+   "pass": true
+  },
+  {
+   "check": "M46",
+   "pass": true
+  },
+  {
+   "check": "L47",
+   "pass": true
+  },
+  {
+   "check": "M47",
+   "pass": true
+  },
+  {
+   "check": "L48",
+   "pass": true
+  },
+  {
+   "check": "M48",
+   "pass": true
+  },
+  {
+   "check": "L49",
+   "pass": true
+  },
+  {
+   "check": "M49",
+   "pass": true
+  },
+  {
+   "check": "L50",
+   "pass": true
+  },
+  {
+   "check": "M50",
+   "pass": true
+  },
+  {
+   "check": "L51",
+   "pass": true
+  },
+  {
+   "check": "M51",
+   "pass": true
+  },
+  {
+   "check": "L52",
+   "pass": true
+  },
+  {
+   "check": "M52",
+   "pass": true
+  },
+  {
+   "check": "L53",
+   "pass": true
+  },
+  {
+   "check": "M53",
+   "pass": true
+  },
+  {
+   "check": "L54",
+   "pass": true
+  },
+  {
+   "check": "M54",
+   "pass": true
+  },
+  {
+   "check": "L55",
+   "pass": true
+  },
+  {
+   "check": "M55",
+   "pass": true
+  },
+  {
+   "check": "L56",
+   "pass": true
+  },
+  {
+   "check": "M56",
+   "pass": true
+  },
+  {
+   "check": "L57",
+   "pass": true
+  },
+  {
+   "check": "M57",
+   "pass": true
+  },
+  {
+   "check": "L58",
+   "pass": true
+  },
+  {
+   "check": "M58",
+   "pass": true
+  },
+  {
+   "check": "L59",
+   "pass": true
+  },
+  {
+   "check": "M59",
+   "pass": true
+  },
+  {
+   "check": "L60",
+   "pass": true
+  },
+  {
+   "check": "M60",
+   "pass": true
+  },
+  {
+   "check": "SST.strict_0",
+   "pass": true
+  },
+  {
+   "check": "SST.split_1_capacity",
+   "pass": true
+  },
+  {
+   "check": "SST.fixture_0",
+   "pass": true
+  },
+  {
+   "check": "SST.arrow_ops",
+   "pass": true
+  },
+  {
+   "check": "SST.gate",
+   "pass": true
+  },
+  {
+   "check": "SST.fixture_gate_false",
+   "pass": true
+  },
+  {
+   "check": "SST.valid_hash",
+   "pass": true
+  },
+  {
+   "check": "SST.no_fixture_input_strict_split",
+   "pass": true
+  },
+  {
+   "check": "SST.common_origin_not_derived",
+   "pass": true
+  },
+  {
+   "check": "SST.terminal_unchanged",
+   "pass": true
+  },
+  {
+   "check": "SST.pointer",
+   "pass": true
+  },
+  {
+   "check": "ARROW.fold-trigger-reached.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.fold-selection-subspace.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.fold-metric-reset.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.cascade-capacity-ratio.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.cascade-burst.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.p7-descent.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.a3-selector-theorem.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.p7-fermionic-realization.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.e8-kac-scan.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.fold-kk-action-criterion.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "PIPE.30_entries",
+   "pass": true
+  },
+  {
+   "check": "PIPE.hash_shape",
+   "pass": true
+  },
+  {
+   "check": "PIPE.a3_descent_hash",
+   "pass": true
+  },
+  {
+   "check": "PIPE.q_source_hard_core",
+   "pass": true
+  },
+  {
+   "check": "PIPE.fixture_only_separate",
+   "pass": true
+  },
+  {
+   "check": "PIPE.trigger_absent_I3",
+   "pass": true
+  },
+  {
+   "check": "PIPE.occupancy_I3",
+   "pass": true
+  },
+  {
+   "check": "PIPE.capacity_31_61",
+   "pass": true
+  },
+  {
+   "check": "PIPE.endpoint_1001_2556",
+   "pass": true
+  },
+  {
+   "check": "PIPE.burst_4_events",
+   "pass": true
+  },
+  {
+   "check": "PIPE.direct_burst_6_21",
+   "pass": true
+  },
+  {
+   "check": "PIPE.p7_17_components",
+   "pass": true
+  },
+  {
+   "check": "PIPE.p7_descent_obstructed",
+   "pass": true
+  },
+  {
+   "check": "PIPE.q_extension_8_81",
+   "pass": true
+  },
+  {
+   "check": "PIPE.fibre_product_6_1_6",
+   "pass": true
+  },
+  {
+   "check": "PIPE.a3_not_selected_5",
+   "pass": true
+  },
+  {
+   "check": "PIPE.e8_3285_3080",
+   "pass": true
+  },
+  {
+   "check": "PIPE.e8_a4a4_anomalous",
+   "pass": true
+  },
+  {
+   "check": "PIPE.ka1_2_of_6",
+   "pass": true
+  },
+  {
+   "check": "PIPE.fermion_not_derived",
+   "pass": true
+  },
+  {
+   "check": "PIPE.lorentz_blocked",
+   "pass": true
+  },
+  {
+   "check": "PIPE.spin_2q",
+   "pass": true
+  },
+  {
+   "check": "PIPE.burst_index_T6_0",
+   "pass": true
+  },
+  {
+   "check": "PIPE.amount_v2_rows",
+   "pass": true
+  },
+  {
+   "check": "PIPE.amount_q_source",
+   "pass": true
+  },
+  {
+   "check": "OPS.all_valid",
+   "pass": true
+  },
+  {
+   "check": "OPS.sf1_witness",
+   "pass": true
+  },
+  {
+   "check": "OPS.grid_n3",
+   "pass": true
+  },
+  {
+   "check": "OPS.grid_n4",
+   "pass": true
+  },
+  {
+   "check": "OPS.nr1_single_projector",
+   "pass": true
+  },
+  {
+   "check": "OPS.hard_core_projector_tension",
+   "pass": true
+  },
+  {
+   "check": "OPS.tie_typed",
+   "pass": true
+  },
+  {
+   "check": "OPS.61_31",
+   "pass": true
+  },
+  {
+   "check": "OPS.descent_without_cx15",
+   "pass": true
+  },
+  {
+   "check": "OPS.e8_dims",
+   "pass": true
+  },
+  {
+   "check": "OPS.burst_index_T1_undefined",
+   "pass": true
+  },
+  {
+   "check": "ALG.154_algebras",
+   "pass": true
+  },
+  {
+   "check": "ALG.ops_equal_catalog",
+   "pass": true
+  },
+  {
+   "check": "ALG.i1_slice_12",
+   "pass": true
+  },
+  {
+   "check": "ALG.atlas_12",
+   "pass": true
+  },
+  {
+   "check": "ALG.history_laws",
+   "pass": true
+  },
+  {
+   "check": "ALG.e33_six_extensions",
+   "pass": true
+  },
+  {
+   "check": "ALG.e1_by_construction",
+   "pass": true
+  },
+  {
+   "check": "ALG.constraints_preserved",
+   "pass": true
+  },
+  {
+   "check": "ALG.overlap_277",
+   "pass": true
+  },
+  {
+   "check": "REP.AD205_hash",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[CCDRFinitePathSession100Operations]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[CCDRFinitePathSession100Operations]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[CCDRFinitePathSession100Operations]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[CompactificationCascadeAlgebra]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[CompactificationCascadeAlgebra]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[CompactificationCascadeAlgebra]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[EquivariantLocalCarrierDescentAlgebra]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[EquivariantLocalCarrierDescentAlgebra]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[EquivariantLocalCarrierDescentAlgebra]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[SymmetricTensorSelection]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[SymmetricTensorSelection]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[SymmetricTensorSelection]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[S100Results]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[S100Results]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[S100Results]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[OccupancySelectionTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[OccupancySelectionTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[OccupancySelectionTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[CascadeHistory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[CascadeHistory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[CascadeHistory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[CompactificationCascadeTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[CompactificationCascadeTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[CompactificationCascadeTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[LocalCarrierAtlas]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[LocalCarrierAtlas]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[LocalCarrierAtlas]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[FermionicRealizationTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[FermionicRealizationTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[FermionicRealizationTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[S100SystemBridge]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[S100SystemBridge]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[S100SystemBridge]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[LocalCarrierDescentTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[LocalCarrierDescentTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[LocalCarrierDescentTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[E8KacGradings]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[E8KacGradings]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[E8KacGradings]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[SST100Inputs]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[SST100Inputs]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[SST100Inputs]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[SST100Result]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[SST100Result]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[SST100Result]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[Session100TypedGraph]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[Session100TypedGraph]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[Session100TypedGraph]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[Session100Pipeline]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[Session100Pipeline]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[Session100Pipeline]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[Session100Integration]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[Session100Integration]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[Session100Integration]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[CCDRFinitePathSession100Operations]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[CompactificationCascadeAlgebra]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[EquivariantLocalCarrierDescentAlgebra]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[SymmetricTensorSelection]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[S100Results]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[OccupancySelectionTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[CascadeHistory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[CompactificationCascadeTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[LocalCarrierAtlas]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[FermionicRealizationTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[S100SystemBridge]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[LocalCarrierDescentTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[E8KacGradings]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[SST100Result]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[Session100TypedGraph]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_fixture_in_production[Session100Integration]",
+   "pass": true
+  },
+  {
+   "check": "ARCH.cascade_algebra",
+   "pass": true
+  },
+  {
+   "check": "ARCH.descent_algebra",
+   "pass": true
+  },
+  {
+   "check": "ARCH.in_concrete_mathematics",
+   "pass": true
+  },
+  {
+   "check": "ARCH.extension_hooks",
+   "pass": true
+  },
+  {
+   "check": "ARCH.category_after_ccdr",
+   "pass": true
+  },
+  {
+   "check": "ARCH.registrar_wired",
+   "pass": true
+  },
+  {
+   "check": "ARCH.daoflow_routes",
+   "pass": true
+  },
+  {
+   "check": "ARCH.integration_no_domain_math",
+   "pass": true
+  },
+  {
+   "check": "ARCH.strict_rejects_fixture",
+   "pass": true
+  },
+  {
+   "check": "ARCH.laws_cascade",
+   "pass": true
+  },
+  {
+   "check": "ARCH.laws_descent",
+   "pass": true
+  },
+  {
+   "check": "GRAPH.94_nodes",
+   "pass": true
+  },
+  {
+   "check": "GRAPH.kinds",
+   "pass": true
+  },
+  {
+   "check": "GRAPH.op_nodes_registered",
+   "pass": true
+  },
+  {
+   "check": "GRAPH.prerequisites_resolve",
+   "pass": true
+  },
+  {
+   "check": "CAT.ops100_registered",
+   "pass": true
+  },
+  {
+   "check": "CAT.v2_rename",
+   "pass": true
+  },
+  {
+   "check": "MVN.complete",
+   "pass": true
+  },
+  {
+   "check": "MVN.chunks_pass",
+   "pass": true
+  },
+  {
+   "check": "MVN.all1880_classified",
+   "pass": true
+  },
+  {
+   "check": "MVN.tree_is_final",
+   "pass": true
+  },
+  {
+   "check": "MVN.ci_not_run",
+   "pass": true
+  },
+  {
+   "check": "CHK.independent_all_pass",
+   "pass": true
+  },
+  {
+   "check": "LED.170_contiguous",
+   "pass": true
+  },
+  {
+   "check": "LED.classes",
+   "pass": true
+  },
+  {
+   "check": "LED.evidence_ok",
+   "pass": true
+  },
+  {
+   "check": "TASK.assertion_ids_unique",
+   "pass": true
+  },
+  {
+   "check": "TASK.evidence_specific",
+   "pass": true
+  },
+  {
+   "check": "TASK.blockH_distinct",
+   "pass": true
+  },
+  {
+   "check": "DOC.h1_rows_distinct",
+   "pass": true
+  },
+  {
+   "check": "FILES.no_20MiB",
+   "pass": true
+  },
+  {
+   "check": "FILES.no_monolith",
+   "pass": true
+  },
+  {
+   "check": "FILES.no_pax",
+   "pass": true
+  },
+  {
+   "check": "DOC.AUTHOR_DECISIONS_S100.json",
+   "pass": true
+  },
+  {
+   "check": "DOC.RULEBOOK_S100.json",
+   "pass": true
+  },
+  {
+   "check": "DOC.SESSION100_PROMPT_T8061-T8230_UPDATED.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.Session99_audit.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.ARCHITECTURE_INVENTORY_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.CORRECTIONS_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.FOLD_EVENT_THEOREM_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.CASCADE_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.P7_DESCENT_A3_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.FERMIONIC_REALIZATION_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.E8_KAC_SCAN_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.CHIRAL_SECTOR_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.NEW_ALGEBRA_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.SST100_GATES.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.DEPENDENCY_DIAGRAM_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.PROVENANCE_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.AUTHOR_QUESTIONS_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.LEDGER_S100.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.SESSION100_REPORT_T8061_PLUS.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.SESSION100_HANDOFF.md",
+   "pass": true
+  },
+  {
+   "check": "GIT.merge_before_prereg",
+   "pass": true
+  },
+  {
+   "check": "GIT.prereg_before_flow",
+   "pass": true
+  },
+  {
+   "check": "GIT.s99_final_ancestor",
+   "pass": true
+  },
+  {
+   "check": "AD.ledger_212_223",
+   "pass": true
+  },
+  {
+   "check": "AD.questions_from_224",
+   "pass": true
+  },
+  {
+   "check": "RB.rules_182_196",
+   "pass": true
+  },
+  {
+   "check": "RB.locks_C40_C60",
+   "pass": true
+  }
+ ],
+ "mutants": 111,
+ "mutants_killed": 111,
+ "mutants_by_block": {
+  "B": 18,
+  "C": 15,
+  "D": 10,
+  "E": 16,
+  "F": 10,
+  "G": 11,
+  "H": 31
+ },
+ "survivors": [],
+ "mutant_results": [
+  {
+   "mutant": "trace identity broken",
+   "block": "B",
+   "killed_by": [
+    "L40"
+   ]
+  },
+  {
+   "mutant": "chi and U as independent inputs",
+   "block": "B",
+   "killed_by": [
+    "L40"
+   ]
+  },
+  {
+   "mutant": "select from raw diagonal (no U#)",
+   "block": "B",
+   "killed_by": [
+    "L54"
+   ]
+  },
+  {
+   "mutant": "numeric multiplicity",
+   "block": "B",
+   "killed_by": [
+    "R183"
+   ]
+  },
+  {
+   "mutant": "tolerance in eigen-multiplicity",
+   "block": "B",
+   "killed_by": [
+    "R183"
+   ]
+  },
+  {
+   "mutant": "q_sel != dim E_min",
+   "block": "B",
+   "killed_by": [
+    "R183",
+    "PIPE.occupancy_I3"
+   ]
+  },
+  {
+   "mutant": "q_frame identified with q_sel",
+   "block": "B",
+   "killed_by": [
+    "L53"
+   ]
+  },
+  {
+   "mutant": "source frame invented",
+   "block": "B",
+   "killed_by": [
+    "L53"
+   ]
+  },
+  {
+   "mutant": "diagonal codimension used generally",
+   "block": "B",
+   "killed_by": [
+    "L42"
+   ]
+  },
+  {
+   "mutant": "genericity transferred to initial data",
+   "block": "B",
+   "killed_by": [
+    "L55"
+   ]
+  },
+  {
+   "mutant": "even kernel treated as uniform",
+   "block": "B",
+   "killed_by": [
+    "L43",
+    "L56"
+   ]
+  },
+  {
+   "mutant": "kernel claims dropped",
+   "block": "B",
+   "killed_by": [
+    "R184",
+    "N184",
+    "L56",
+    "M56"
+   ]
+  },
+  {
+   "mutant": "SF1 silently resolved",
+   "block": "B",
+   "killed_by": [
+    "R189",
+    "L44"
+   ]
+  },
+  {
+   "mutant": "SF1 witness altered",
+   "block": "B",
+   "killed_by": [
+    "OPS.sf1_witness"
+   ]
+  },
+  {
+   "mutant": "grid count drift",
+   "block": "B",
+   "killed_by": [
+    "OPS.grid_n4"
+   ]
+  },
+  {
+   "mutant": "q_sat inferred from U",
+   "block": "B",
+   "killed_by": [
+    "R182"
+   ]
+  },
+  {
+   "mutant": "hard core derived",
+   "block": "B",
+   "killed_by": [
+    "PIPE.q_source_hard_core"
+   ]
+  },
+  {
+   "mutant": "q_source changed",
+   "block": "B",
+   "killed_by": [
+    "PIPE.q_source_hard_core"
+   ]
+  },
+  {
+   "mutant": "product region hash forged",
+   "block": "C",
+   "killed_by": [
+    "R186"
+   ]
+  },
+  {
+   "mutant": "KK relation adopted as native",
+   "block": "C",
+   "killed_by": [
+    "L45"
+   ]
+  },
+  {
+   "mutant": "numeric f in production",
+   "block": "C",
+   "killed_by": [
+    "R187"
+   ]
+  },
+  {
+   "mutant": "capacity ratio altered",
+   "block": "C",
+   "killed_by": [
+    "PIPE.capacity_31_61"
+   ]
+  },
+  {
+   "mutant": "f = phi decided immediate",
+   "block": "C",
+   "killed_by": [
+    "L46"
+   ]
+  },
+  {
+   "mutant": "fixture decides timing",
+   "block": "C",
+   "killed_by": [
+    "R186"
+   ]
+  },
+  {
+   "mutant": "q_burst stored as event rank",
+   "block": "C",
+   "killed_by": [
+    "R185"
+   ]
+  },
+  {
+   "mutant": "burst event without reset op",
+   "block": "C",
+   "killed_by": [
+    "R192"
+   ]
+  },
+  {
+   "mutant": "burst event without capacity hash",
+   "block": "C",
+   "killed_by": [
+    "R192"
+   ]
+  },
+  {
+   "mutant": "burst declared derived without queue",
+   "block": "C",
+   "killed_by": [
+    "L58"
+   ]
+  },
+  {
+   "mutant": "endpoint physically identified",
+   "block": "C",
+   "killed_by": [
+    "L48"
+   ]
+  },
+  {
+   "mutant": "direct T^q content differs",
+   "block": "C",
+   "killed_by": [
+    "PIPE.direct_burst_6_21"
+   ]
+  },
+  {
+   "mutant": "compression lemma assumed",
+   "block": "C",
+   "killed_by": [
+    "L47"
+   ]
+  },
+  {
+   "mutant": "history reuse accepted",
+   "block": "C",
+   "killed_by": [
+    "ALG.history_laws"
+   ]
+  },
+  {
+   "mutant": "AD-205 hash drift",
+   "block": "C",
+   "killed_by": [
+    "REP.AD205_hash"
+   ]
+  },
+  {
+   "mutant": "single completion silently chosen",
+   "block": "D",
+   "killed_by": [
+    "R188"
+   ]
+  },
+  {
+   "mutant": "PROJECTOR q_metric = 1",
+   "block": "D",
+   "killed_by": [
+    "OPS.nr1_single_projector"
+   ]
+  },
+  {
+   "mutant": "full reset claimed",
+   "block": "D",
+   "killed_by": [
+    "L57"
+   ]
+  },
+  {
+   "mutant": "q_event native in table",
+   "block": "D",
+   "killed_by": [
+    "L57"
+   ]
+  },
+  {
+   "mutant": "fixture first hit in pipeline",
+   "block": "D",
+   "killed_by": [
+    "PIPE.30_entries",
+    "PIPE.hash_shape",
+    "PIPE.fixture_only_separate"
+   ]
+  },
+  {
+   "mutant": "first hit not FIXTURE",
+   "block": "D",
+   "killed_by": [
+    "PIPE.fixture_only_separate"
+   ]
+  },
+  {
+   "mutant": "vector field fabricated on I3",
+   "block": "D",
+   "killed_by": [
+    "PIPE.trigger_absent_I3"
+   ]
+  },
+  {
+   "mutant": "on-Sigma E1 counted as hit",
+   "block": "D",
+   "killed_by": [
+    "ALG.e1_by_construction"
+   ]
+  },
+  {
+   "mutant": "fixture call in production op",
+   "block": "D",
+   "killed_by": [
+    "SRC.no_fixture_in_production[CCDRFinitePathSession100Operations]"
+   ]
+  },
+  {
+   "mutant": "constraint transport skipped",
+   "block": "D",
+   "killed_by": [
+    "ALG.constraints_preserved"
+   ]
+  },
+  {
+   "mutant": "local plane chosen",
+   "block": "E",
+   "killed_by": [
+    "R191"
+   ]
+  },
+  {
+   "mutant": "Q filled at non-root vertex",
+   "block": "E",
+   "killed_by": [
+    "R196"
+   ]
+  },
+  {
+   "mutant": "Cech H1 without cover",
+   "block": "E",
+   "killed_by": [
+    "L59"
+   ]
+  },
+  {
+   "mutant": "sampled paths",
+   "block": "E",
+   "killed_by": [
+    "L52"
+   ]
+  },
+  {
+   "mutant": "sampled walks",
+   "block": "E",
+   "killed_by": [
+    "L52"
+   ]
+  },
+  {
+   "mutant": "random sampling in descent source",
+   "block": "E",
+   "killed_by": [
+    "L52"
+   ]
+  },
+  {
+   "mutant": "cycle basis miscounted",
+   "block": "E",
+   "killed_by": [
+    "L59"
+   ]
+  },
+  {
+   "mutant": "descent claimed unique",
+   "block": "E",
+   "killed_by": [
+    "ARROW.p7-descent.strict_consistent",
+    "PIPE.p7_descent_obstructed"
+   ]
+  },
+  {
+   "mutant": "glued atlas size drift",
+   "block": "E",
+   "killed_by": [
+    "PIPE.p7_descent_obstructed"
+   ]
+  },
+  {
+   "mutant": "fibre product counts drift",
+   "block": "E",
+   "killed_by": [
+    "PIPE.fibre_product_6_1_6"
+   ]
+  },
+  {
+   "mutant": "component count drift",
+   "block": "E",
+   "killed_by": [
+    "PIPE.p7_17_components"
+   ]
+  },
+  {
+   "mutant": "invariant used as selector",
+   "block": "E",
+   "killed_by": [
+    "R194"
+   ]
+  },
+  {
+   "mutant": "A3 descent evidence hash forged",
+   "block": "E",
+   "killed_by": [
+    "PIPE.a3_descent_hash"
+   ]
+  },
+  {
+   "mutant": "A3 selected without four certificates",
+   "block": "E",
+   "killed_by": [
+    "R194",
+    "ARROW.a3-selector-theorem.strict_consistent",
+    "PIPE.a3_not_selected_5"
+   ]
+  },
+  {
+   "mutant": "E_min to P7 without bridge",
+   "block": "E",
+   "killed_by": [
+    "L60"
+   ]
+  },
+  {
+   "mutant": "star index in source",
+   "block": "E",
+   "killed_by": [
+    "SRC.no_star_index[LocalCarrierDescentTheory]"
+   ]
+  },
+  {
+   "mutant": "E8 multiplicity as family",
+   "block": "F",
+   "killed_by": [
+    "L49"
+   ]
+  },
+  {
+   "mutant": "scan labelled native",
+   "block": "F",
+   "killed_by": [
+    "R190"
+   ]
+  },
+  {
+   "mutant": "E8 arrow closed on SCAN",
+   "block": "F",
+   "killed_by": [
+    "R190",
+    "SST.strict_0",
+    "ARROW.e8-kac-scan.strict_consistent"
+   ]
+  },
+  {
+   "mutant": "capped scan as negative",
+   "block": "F",
+   "killed_by": [
+    "L51"
+   ]
+  },
+  {
+   "mutant": "raw count drift",
+   "block": "F",
+   "killed_by": [
+    "PIPE.e8_3285_3080"
+   ]
+  },
+  {
+   "mutant": "primitive count drift",
+   "block": "F",
+   "killed_by": [
+    "PIPE.e8_3285_3080"
+   ]
+  },
+  {
+   "mutant": "anomaly flag flipped",
+   "block": "F",
+   "killed_by": [
+    "PIPE.e8_a4a4_anomalous"
+   ]
+  },
+  {
+   "mutant": "hard-coded hypercharge",
+   "block": "F",
+   "killed_by": [
+    "SRC.no_sm_data[E8KacGradings]"
+   ]
+  },
+  {
+   "mutant": "hard-coded family count",
+   "block": "F",
+   "killed_by": [
+    "SRC.no_sm_data[E8KacGradings]"
+   ]
+  },
+  {
+   "mutant": "D8 g1 dimension drift",
+   "block": "F",
+   "killed_by": [
+    "OPS.e8_dims"
+   ]
+  },
+  {
+   "mutant": "quote changes adoption",
+   "block": "G",
+   "killed_by": [
+    "R193"
+   ]
+  },
+  {
+   "mutant": "action without quote",
+   "block": "G",
+   "killed_by": [
+    "PIPE.ka1_2_of_6"
+   ]
+  },
+  {
+   "mutant": "gauge table as fermionic carrier",
+   "block": "G",
+   "killed_by": [
+    "R195",
+    "L50"
+   ]
+  },
+  {
+   "mutant": "bosonic carrier accepted",
+   "block": "G",
+   "killed_by": [
+    "R195",
+    "L50"
+   ]
+  },
+  {
+   "mutant": "gauge-table chirality",
+   "block": "G",
+   "killed_by": [
+    "R195",
+    "L50"
+   ]
+  },
+  {
+   "mutant": "Lorentz restriction dropped",
+   "block": "G",
+   "killed_by": [
+    "PIPE.lorentz_blocked"
+   ]
+  },
+  {
+   "mutant": "silent spin structure",
+   "block": "G",
+   "killed_by": [
+    "PIPE.spin_2q"
+   ]
+  },
+  {
+   "mutant": "chirality from torus",
+   "block": "G",
+   "killed_by": [
+    "PIPE.burst_index_T6_0"
+   ]
+  },
+  {
+   "mutant": "odd-dimensional index mislabelled",
+   "block": "G",
+   "killed_by": [
+    "OPS.burst_index_T1_undefined"
+   ]
+  },
+  {
+   "mutant": "fermion component dropped",
+   "block": "G",
+   "killed_by": [
+    "R195",
+    "L50"
+   ]
+  },
+  {
+   "mutant": "fermionic carrier filled by descent",
+   "block": "G",
+   "killed_by": [
+    "R196"
+   ]
+  },
+  {
+   "mutant": "trivially true predicate",
+   "block": "H",
+   "killed_by": [
+    "SRC.no_trivial_predicate[CompactificationCascadeAlgebra]"
+   ]
+  },
+  {
+   "mutant": "missing cascade algebra",
+   "block": "H",
+   "killed_by": [
+    "ARCH.in_concrete_mathematics"
+   ]
+  },
+  {
+   "mutant": "missing descent algebra",
+   "block": "H",
+   "killed_by": [
+    "ARCH.in_concrete_mathematics"
+   ]
+  },
+  {
+   "mutant": "missing registrar",
+   "block": "H",
+   "killed_by": [
+    "ARCH.registrar_wired"
+   ]
+  },
+  {
+   "mutant": "missing extension hook",
+   "block": "H",
+   "killed_by": [
+    "ARCH.extension_hooks"
+   ]
+  },
+  {
+   "mutant": "category hook before ccdr paths",
+   "block": "H",
+   "killed_by": [
+    "ARCH.category_after_ccdr"
+   ]
+  },
+  {
+   "mutant": "bypass MathTool (graph node removed)",
+   "block": "H",
+   "killed_by": [
+    "GRAPH.94_nodes",
+    "GRAPH.kinds"
+   ]
+  },
+  {
+   "mutant": "domain math in integration",
+   "block": "H",
+   "killed_by": [
+    "ARCH.integration_no_domain_math"
+   ]
+  },
+  {
+   "mutant": "fixture accepted in STRICT",
+   "block": "H",
+   "killed_by": [
+    "SST.no_fixture_input_strict_split"
+   ]
+  },
+  {
+   "mutant": "comparator closes STRICT",
+   "block": "H",
+   "killed_by": [
+    "SST.strict_0"
+   ]
+  },
+  {
+   "mutant": "SPLIT_ALL counted as STRICT",
+   "block": "H",
+   "killed_by": [
+    "SST.strict_0",
+    "ARROW.cascade-capacity-ratio.strict_consistent"
+   ]
+  },
+  {
+   "mutant": "fixture gate passes",
+   "block": "H",
+   "killed_by": [
+    "SST.fixture_gate_false"
+   ]
+  },
+  {
+   "mutant": "stale input hash",
+   "block": "H",
+   "killed_by": [
+    "SST.valid_hash"
+   ]
+  },
+  {
+   "mutant": "shared generic evidence (E34)",
+   "block": "H",
+   "killed_by": [
+    "TASK.assertion_ids_unique"
+   ]
+  },
+  {
+   "mutant": "Block H rows share evidence (E35/E34)",
+   "block": "H",
+   "killed_by": [
+    "TASK.blockH_distinct"
+   ]
+  },
+  {
+   "mutant": "H1 duplicate row (E35)",
+   "block": "H",
+   "killed_by": [
+    "DOC.h1_rows_distinct"
+   ]
+  },
+  {
+   "mutant": "file >= 20 MiB (E36)",
+   "block": "H",
+   "killed_by": [
+    "FILES.no_20MiB"
+   ]
+  },
+  {
+   "mutant": "tracked monolith (E36)",
+   "block": "H",
+   "killed_by": [
+    "FILES.no_monolith"
+   ]
+  },
+  {
+   "mutant": "pax header (E36)",
+   "block": "H",
+   "killed_by": [
+    "FILES.no_pax"
+   ]
+  },
+  {
+   "mutant": "coverage regression (catalog row lost)",
+   "block": "H",
+   "killed_by": [
+    "ALG.ops_equal_catalog"
+   ]
+  },
+  {
+   "mutant": "ops100 not registered",
+   "block": "H",
+   "killed_by": [
+    "CAT.ops100_registered"
+   ]
+  },
+  {
+   "mutant": "missing audit input",
+   "block": "H",
+   "killed_by": [
+    "DOC.Session99_audit.md"
+   ]
+  },
+  {
+   "mutant": "Maven chunk failure masked",
+   "block": "H",
+   "killed_by": [
+    "MVN.chunks_pass"
+   ]
+  },
+  {
+   "mutant": "Maven on non-FINAL tree",
+   "block": "H",
+   "killed_by": [
+    "MVN.tree_is_final"
+   ]
+  },
+  {
+   "mutant": "all1880 masked",
+   "block": "H",
+   "killed_by": [
+    "MVN.all1880_classified"
+   ]
+  },
+  {
+   "mutant": "CI claimed",
+   "block": "H",
+   "killed_by": [
+    "MVN.ci_not_run"
+   ]
+  },
+  {
+   "mutant": "ledger gap",
+   "block": "H",
+   "killed_by": [
+    "LED.170_contiguous"
+   ]
+  },
+  {
+   "mutant": "AD-97 adopted",
+   "block": "H",
+   "killed_by": [
+    "R193",
+    "SST.pointer"
+   ]
+  },
+  {
+   "mutant": "pointer drift",
+   "block": "H",
+   "killed_by": [
+    "SST.pointer"
+   ]
+  },
+  {
+   "mutant": "independent checker failing",
+   "block": "H",
+   "killed_by": [
+    "CHK.independent_all_pass"
+   ]
+  },
+  {
+   "mutant": "prereg after flow",
+   "block": "H",
+   "killed_by": [
+    "GIT.prereg_before_flow"
+   ]
+  }
+ ]
+}

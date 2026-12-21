@@ -1,0 +1,28 @@
+{
+ "task": "T8065",
+ "expected": {
+  "STRICT": "0/10",
+  "SPLIT_ALL": "1/10",
+  "FIXTURE": "0/10",
+  "ledger": {
+   "PROVEN": 105,
+   "CONDITIONAL": 30,
+   "NOT_DERIVED": 30,
+   "PATH_DEPENDENT_OR_NO_GO": 3,
+   "UNDERDETERMINED": 2
+  },
+  "check_independent99": "117/117",
+  "verify_session99_bundle": "218/218",
+  "verify_session99_public": "214/218",
+  "mutants": "76/76"
+ },
+ "procedure": [
+  "git clone session99.bundle; git checkout S99-FINAL",
+  "python3 tools/session99/check_independent99.py",
+  "python3 tools/session99/verify_session99.py",
+  "bash tools/session99/reproduce99.sh",
+  "public tree: same scripts on a fresh clone of live",
+  "Maven chunks of tools/session99/regression99.sh on the S99-FINAL tree"
+ ],
+ "recorded_in": "docs/audit/evidence/session100/REPRO_S99.json"
+}

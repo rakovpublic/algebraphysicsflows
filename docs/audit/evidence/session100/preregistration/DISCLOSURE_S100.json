@@ -1,0 +1,12 @@
+{
+ "task": "T8075",
+ "probes_before_prereg": [
+  "toolchain: JDK Temurin 17.0.21.1, Maven 3.9.11; mvn -o -q compile -DskipTests on S100-MERGE (exit 0)",
+  "S99 reproduction on a fresh bundle clone (check_independent99 117/117, verify_session99 218/218, mutants 76/76, reproduce99 exit 0) and public-tree profile (214/218)",
+  "Maven focused S99 chunk on S99-FINAL (25 tests, 0 failures); further S99 chunks running in the background",
+  "scratch P7 probe (javac against target/classes, not committed): invariant 2-plane classes of the 17 S99 components, cycle counts, shared fibres",
+  "CCDR source extraction with pandoc and quote line hashing"
+ ],
+ "probe_code_committed": false,
+ "rule": "probes informed the predictions; all predictions above are frozen before the S100-FLOW commit"
+}

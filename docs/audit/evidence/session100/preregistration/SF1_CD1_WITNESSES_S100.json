@@ -1,0 +1,168 @@
+{
+ "task": "T8072",
+ "SF1": {
+  "box": [
+   1,
+   1,
+   1,
+   3
+  ],
+  "k_spacetime": 5,
+  "n_spatial": 4,
+  "uniform_content_U_diag": [
+   "1/4",
+   "1/4",
+   "1/4",
+   "9/4"
+  ],
+  "argmin_U": [
+   0,
+   1,
+   2
+  ],
+  "argmax_capacity_phi": [
+   0,
+   1,
+   2
+  ],
+  "phi": [
+   "3/10",
+   "3/10",
+   "3/10",
+   "1/10"
+  ],
+  "isoperimetric": {
+   "SCALE_INVARIANT": {
+    "exponent": "2/3",
+    "rows": [
+     {
+      "fold_axis": 0,
+      "fold_length": 1,
+      "residual": [
+       1,
+       1,
+       3
+      ],
+      "A_residual_boundary": 14,
+      "V_residual": 3
+     },
+     {
+      "fold_axis": 1,
+      "fold_length": 1,
+      "residual": [
+       1,
+       1,
+       3
+      ],
+      "A_residual_boundary": 14,
+      "V_residual": 3
+     },
+     {
+      "fold_axis": 2,
+      "fold_length": 1,
+      "residual": [
+       1,
+       1,
+       3
+      ],
+      "A_residual_boundary": 14,
+      "V_residual": 3
+     },
+     {
+      "fold_axis": 3,
+      "fold_length": 3,
+      "residual": [
+       1,
+       1,
+       1
+      ],
+      "A_residual_boundary": 6,
+      "V_residual": 1
+     }
+    ],
+    "I_fold_short_expr": "14/3^(2/3)",
+    "I_fold_long_expr": "6/1^(2/3)",
+    "I_short_gt_I_long": true,
+    "certificate": "14^3 * 1 vs 6^3 * 3^2: 2744 > 1944"
+   },
+   "LITERAL": {
+    "exponent": "3/4",
+    "rows": [
+     {
+      "fold_axis": 0,
+      "fold_length": 1,
+      "residual": [
+       1,
+       1,
+       3
+      ],
+      "A_residual_boundary": 14,
+      "V_residual": 3
+     },
+     {
+      "fold_axis": 1,
+      "fold_length": 1,
+      "residual": [
+       1,
+       1,
+       3
+      ],
+      "A_residual_boundary": 14,
+      "V_residual": 3
+     },
+     {
+      "fold_axis": 2,
+      "fold_length": 1,
+      "residual": [
+       1,
+       1,
+       3
+      ],
+      "A_residual_boundary": 14,
+      "V_residual": 3
+     },
+     {
+      "fold_axis": 3,
+      "fold_length": 3,
+      "residual": [
+       1,
+       1,
+       1
+      ],
+      "A_residual_boundary": 6,
+      "V_residual": 1
+     }
+    ],
+    "I_fold_short_expr": "14/3^(3/4)",
+    "I_fold_long_expr": "6/1^(3/4)",
+    "I_short_gt_I_long": true,
+    "certificate": "14^4 * 1 vs 6^4 * 3^3: 38416 > 34992"
+   }
+  },
+  "argmin_I_both_readings": [
+   3
+  ],
+  "verdict": "SELECTION_RULES_DISTINCT[least occupancy folds a short axis; least residual isoperimetric ratio folds the long axis under both exponent readings]",
+  "disagreement_set_note": "for uniform content argmin U = argmin L; the bridge equality of Q100-3.7.2b-8 fails on this box"
+ },
+ "CD1": {
+  "box": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "fold_axis": 0,
+  "fold_length": 1,
+  "A_pre": 122,
+  "V_residual": 30,
+  "phi": "30/61",
+  "one_minus_phi": "31/61",
+  "f": "0 (NO_TRANSFER hypothesis, S99 case)",
+  "chi_plus": "61/31",
+  "chi_plus_expected": "61/31",
+  "matches": true,
+  "origin": "E31: RETRIGGER_IMMEDIATE[61/31] is the capacity-drop ratio with f = 0, not the fixture content law"
+ },
+ "frozen_before_production_code": true
+}

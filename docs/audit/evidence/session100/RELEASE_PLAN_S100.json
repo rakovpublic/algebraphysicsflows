@@ -1,0 +1,59 @@
+{
+ "session": 100,
+ "public_head": "fa02f96dbed8b8ba5b47cec48f028b3b77ca87b8",
+ "bundle_refs": "session80..86, session88..100, session97-wip",
+ "bundle_ref_list": [
+  "session80",
+  "session81",
+  "session82",
+  "session83",
+  "session84",
+  "session85",
+  "session86",
+  "session88",
+  "session89",
+  "session90",
+  "session91",
+  "session92",
+  "session93",
+  "session94",
+  "session95",
+  "session96",
+  "session97",
+  "session98",
+  "session99",
+  "session100",
+  "session97-wip"
+ ],
+ "refs_missing": [],
+ "paths": 253,
+ "added": 121,
+ "modified": 132,
+ "deletions": 2,
+ "deleted_paths": [
+  "mathematics-coverage.json",
+  "pax_global_header"
+ ],
+ "new_directories": 6,
+ "new_directory_list": [
+  "docs/audit/evidence/session100",
+  "docs/audit/evidence/session100/preregistration",
+  "docs/audit/evidence/session97",
+  "docs/audit/evidence/session97/preregistration",
+  "tools/session100",
+  "tools/session100/java"
+ ],
+ "new_directory_roots": [
+  "docs/audit/evidence/session100",
+  "docs/audit/evidence/session97",
+  "tools/session100"
+ ],
+ "chain": {
+  "MERGE": "681c6644a6bbe833482cd5b4f157df688070c05e",
+  "PREREG": "17860a6a6246cf63ebd86d943a25a167af23f594",
+  "FLOW": "0488e1e3a0ef11f0f40bb7303bf54d78c7f01e40",
+  "RESULTS": "42957f123229921aacf11b85a3424729b7b239bb",
+  "VERIFY": "d35a6a0f37032f02d608e15c1e4fbfe3903ca35e"
+ },
+ "handoff_first_line": "Session 100 release state (in-tree copy, written before bundling): FINAL = the commit tagged S100-FINAL that contains this file (its SHA cannot appear inside it; see RELEASE_S100.json); chain MERGE 681c6644 -> PREREG 17860a6a -> FLOW 0488e1e3 -> RESULTS 42957f12 -> VERIFY d35a6a0f -> FINAL; actual public head fa02f96dbed8b8ba5b47cec48f028b3b77ca87b8; NOT pushed, NOT uploaded; upload fix-up: 253 paths, 2 deletions (mathematics-coverage.json, pax_global_header), 6 new directories (WEB_UPLOAD_FIXUP_S100.md); session100.bundle verification is recorded only in RELEASE_S100.json and the delivered handoff; CI_NOT_RUN."
+}

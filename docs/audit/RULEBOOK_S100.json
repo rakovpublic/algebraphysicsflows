@@ -1,0 +1,340 @@
+{
+ "session": 100,
+ "carried": "Rules 1-181 (RULEBOOK_S99.json and earlier) and correction locks C1-C39, unchanged",
+ "carried_from": "docs/audit/RULEBOOK_S99.json",
+ "carried_S99_new_rules": [
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  181
+ ],
+ "new": [
+  {
+   "rule": 182,
+   "text": "Selection data (`U_ab`, §3.7.2) and saturation data (`χ_a`) are distinct types; neither is coerced to the other."
+  },
+  {
+   "rule": 183,
+   "text": "`q_sel` is certified by exact eigen-multiplicity, never numerically."
+  },
+  {
+   "rule": 184,
+   "text": "Every SOURCE_DERIVED result carries a kernel-independence or content-independence certificate, or names the extra input."
+  },
+  {
+   "rule": 185,
+   "text": "A burst is a word of events; `q_burst` is never stored as an event rank."
+  },
+  {
+   "rule": 186,
+   "text": "`χ⁺` after a fold is computed from the capacity ratio of the actual post-fold region; the content-law fixture never decides timing."
+  },
+  {
+   "rule": 187,
+   "text": "`f_i` and `φ_i` are typed, stage-indexed quantities; `f_i` is never numeric in production."
+  },
+  {
+   "rule": 188,
+   "text": "The reset completion (SINGLE / PROJECTOR) is explicit on every event; the default is \"both reported\"."
+  },
+  {
+   "rule": 189,
+   "text": "Source-internal contradictions (SF*) are recorded with exact witnesses and an AD question; never silently resolved."
+  },
+  {
+   "rule": 190,
+   "text": "Kac-scan gradings are labelled NATIVE-INDUCED or SCAN; only NATIVE-INDUCED may feed the SST arrow."
+  },
+  {
+   "rule": 191,
+   "text": "Q determined by descent requires a fibre-product certificate; no local choice."
+  },
+  {
+   "rule": 192,
+   "text": "`CompactificationCascadeAlgebra` events must reference a producing reset op ID and a capacity-ratio op ID."
+  },
+  {
+   "rule": 193,
+   "text": "A quote-criterion evaluation (KA1) never changes an adoption status."
+  },
+  {
+   "rule": 194,
+   "text": "An invariant that distinguishes a candidate is never a selector; A3 selection needs equivariance, existence, uniqueness and compatibility certificates."
+  },
+  {
+   "rule": 195,
+   "text": "Fermionic realisation is five separately certified components; a gauge representation or matching dimensions never certify a fermionic carrier, Lorentz compatibility or chirality."
+  },
+  {
+   "rule": 196,
+   "text": "Every local datum and transport map in the P7 atlas carries provenance; the descent algebra never fills an absent datum."
+  }
+ ],
+ "correction_locks": [
+  {
+   "lock": "C40",
+   "text": "`tr U = S_total`; the scalar trigger is the trace of the occupancy tensor. Do not present `χ` and `U` as independent inputs.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C41",
+   "text": "`min_a U_a` depends on the frame; the frame-covariant selection object is `E_min`. Never select from the diagonal of an arbitrary frame.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C42",
+   "text": "Codimension of eigenvalue multiplicity: `q(q+1)/2 − 1` in general, `q − 1` in the diagonal sector. Do not use the diagonal value for general content.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C43",
+   "text": "`argmin U_a = argmin L_a` only for uniform content (or kernel-even homogeneous content).",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C44",
+   "text": "Least occupancy ≠ lowest residual isoperimetric ratio (SF1).",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C45",
+   "text": "The capacity ratio needs a product region and the KK relation; both are stated premises.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C46",
+   "text": "Immediate retrigger is `f < φ`, not \"χ⁺ > 1 under the fixture\".",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C47",
+   "text": "The compression lemma needs H-hom; otherwise report the deviation.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C48",
+   "text": "`BURST_ENDPOINT_TENSION` is a structural statement; no physical identification of 4 → 3.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C49",
+   "text": "An E8 multiplicity is not a family number; a Kac grading is not native unless induced by native carrier data.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C50",
+   "text": "A gauge algebra plus a table of 16 Weyl charges is not a fermionic Standard Model.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C51",
+   "text": "A capped search that hits its cap is `SEARCH_INCOMPLETE`, never a negative result.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C52",
+   "text": "Path independence is checked over all P7 graph paths, never a sample.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230.md"
+  },
+  {
+   "lock": "C53",
+   "text": "`q_sel=dim E_min` is a spectral multiplicity; `q_frame` is the count of tied source-adapted axes. Do not identify them without the admissible-frame certificate.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230_UPDATED.md"
+  },
+  {
+   "lock": "C54",
+   "text": "Eigenanalysis uses the spatial metric endomorphism `U^sharp=g^{-1}U`; no raw-coordinate diagonalization.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230_UPDATED.md"
+  },
+  {
+   "lock": "C55",
+   "text": "OT3 initial-data genericity requires transversality of the first-hit occupancy map, not only trigger-surface transversality.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230_UPDATED.md"
+  },
+  {
+   "lock": "C56",
+   "text": "Kernel evenness alone does not imply `Mhat=diag(L²)/ΣL²`; use only the plain uniform moment or a proved scale-covariant kernel.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230_UPDATED.md"
+  },
+  {
+   "lock": "C57",
+   "text": "`q_metric` is metric-component kernel rank; full `q_event^native` remains absent under AD-214.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230_UPDATED.md"
+  },
+  {
+   "lock": "C58",
+   "text": "Zero-duration bursts are local same-region words of elementary events with explicit event-queue semantics.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230_UPDATED.md"
+  },
+  {
+   "lock": "C59",
+   "text": "Q path independence is certified on the complete path groupoid using a cycle basis / all defining relations, not sampled walks.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230_UPDATED.md"
+  },
+  {
+   "lock": "C60",
+   "text": "A3 may consume `E_min` only through an explicitly certified native geometric-to-P7-carrier map.",
+   "source": "docs/prompts/SESSION100_PROMPT_T8061-T8230_UPDATED.md"
+  }
+ ],
+ "tests": {
+  "rules": {
+   "182": {
+    "positive": "RULE182.pos",
+    "negative": "RULE182.neg"
+   },
+   "183": {
+    "positive": "RULE183.pos",
+    "negative": "RULE183.neg"
+   },
+   "184": {
+    "positive": "RULE184.pos",
+    "negative": "RULE184.neg"
+   },
+   "185": {
+    "positive": "RULE185.pos",
+    "negative": "RULE185.neg"
+   },
+   "186": {
+    "positive": "RULE186.pos",
+    "negative": "RULE186.neg"
+   },
+   "187": {
+    "positive": "RULE187.pos",
+    "negative": "RULE187.neg"
+   },
+   "188": {
+    "positive": "RULE188.pos",
+    "negative": "RULE188.neg"
+   },
+   "189": {
+    "positive": "RULE189.pos",
+    "negative": "RULE189.neg"
+   },
+   "190": {
+    "positive": "RULE190.pos",
+    "negative": "RULE190.neg"
+   },
+   "191": {
+    "positive": "RULE191.pos",
+    "negative": "RULE191.neg"
+   },
+   "192": {
+    "positive": "RULE192.pos",
+    "negative": "RULE192.neg"
+   },
+   "193": {
+    "positive": "RULE193.pos",
+    "negative": "RULE193.neg"
+   },
+   "194": {
+    "positive": "RULE194.pos",
+    "negative": "RULE194.neg"
+   },
+   "195": {
+    "positive": "RULE195.pos",
+    "negative": "RULE195.neg"
+   },
+   "196": {
+    "positive": "RULE196.pos",
+    "negative": "RULE196.neg"
+   }
+  },
+  "locks": {
+   "C40": {
+    "positive": "C40.pos",
+    "negative": "C40.neg"
+   },
+   "C41": {
+    "positive": "C41.pos",
+    "negative": "C41.neg"
+   },
+   "C42": {
+    "positive": "C42.pos",
+    "negative": "C42.neg"
+   },
+   "C43": {
+    "positive": "C43.pos",
+    "negative": "C43.neg"
+   },
+   "C44": {
+    "positive": "C44.pos",
+    "negative": "C44.neg"
+   },
+   "C45": {
+    "positive": "C45.pos",
+    "negative": "C45.neg"
+   },
+   "C46": {
+    "positive": "C46.pos",
+    "negative": "C46.neg"
+   },
+   "C47": {
+    "positive": "C47.pos",
+    "negative": "C47.neg"
+   },
+   "C48": {
+    "positive": "C48.pos",
+    "negative": "C48.neg"
+   },
+   "C49": {
+    "positive": "C49.pos",
+    "negative": "C49.neg"
+   },
+   "C50": {
+    "positive": "C50.pos",
+    "negative": "C50.neg"
+   },
+   "C51": {
+    "positive": "C51.pos",
+    "negative": "C51.neg"
+   },
+   "C52": {
+    "positive": "C52.pos",
+    "negative": "C52.neg"
+   },
+   "C53": {
+    "positive": "C53.pos",
+    "negative": "C53.neg"
+   },
+   "C54": {
+    "positive": "C54.pos",
+    "negative": "C54.neg"
+   },
+   "C55": {
+    "positive": "C55.pos",
+    "negative": "C55.neg"
+   },
+   "C56": {
+    "positive": "C56.pos",
+    "negative": "C56.neg"
+   },
+   "C57": {
+    "positive": "C57.pos",
+    "negative": "C57.neg"
+   },
+   "C58": {
+    "positive": "C58.pos",
+    "negative": "C58.neg"
+   },
+   "C59": {
+    "positive": "C59.pos",
+    "negative": "C59.neg"
+   },
+   "C60": {
+    "positive": "C60.pos",
+    "negative": "C60.neg"
+   }
+  },
+  "executed_by": "tools/session100/verify_session100.py"
+ },
+ "numbering_ok": true
+}

@@ -38,6 +38,22 @@ public final class ConstrainedEvolutionEventAlgebra extends ConcreteAlgebra<Cons
         unary("retrigger", algebra(), c.retrigger, true, s -> ConstrainedEvolutionTheory.retrigger("retrigger", s));
         unary("event-sequence", algebra(), c.sequence, true, s -> ConstrainedEvolutionTheory.eventSequence("event-sequence", s));
         unary("simultaneous-rank", algebra(), c.simultaneous, true, s -> ConstrainedEvolutionTheory.simultaneousRank("simultaneous-rank", s));
+        // Session 100 groups (T8076-T8105): SpatialFibration, OccupancySelection, FirstHit, ResetMap, ConstraintPreservation (S99 operations unchanged)
+        CCDRFinitePathSession100Operations.Carriers c100 = m.ccdrFinitePaths.session100;
+        unary("product-region-decomposition", algebra(), c100.product, true, s -> mathematics.topology.S100SystemBridge.productRegion("product-region-decomposition", s));
+        unary("fibre-volume-area", algebra(), c100.capacity, true, s -> mathematics.topology.S100SystemBridge.fibreVolumeArea("fibre-volume-area", s));
+        unary("occupancy-tensor", algebra(), c100.occupancy, true, s -> mathematics.topology.S100SystemBridge.occupancy("occupancy-tensor", s));
+        unary("selection-subspace", algebra(), c100.selection, true, s -> mathematics.topology.S100SystemBridge.selection("selection-subspace", s));
+        unary("selection-codimension", algebra(), c100.codim, true, s -> mathematics.topology.S100SystemBridge.codimension("selection-codimension", s));
+        unary("selection-rule-compare", algebra(), c100.rules, true, s -> mathematics.topology.S100SystemBridge.compare("selection-rule-compare", s));
+        unary("event-transversality", algebra(), c100.firstHit, true, s -> mathematics.topology.OccupancySelectionTheory.firstHit("event-transversality", s));
+        unary("first-hit", algebra(), c100.firstHit, true, s -> mathematics.topology.OccupancySelectionTheory.firstHit("first-hit", s));
+        unary("trigger-reached", algebra(), c100.firstHit, true, s -> mathematics.topology.OccupancySelectionTheory.firstHit("trigger-reached", s));
+        unary("fold-reset-map", algebra(), c.reset, true, s -> ConstrainedEvolutionTheory.resetMap("fold-reset-map", s));
+        unary("metric-projection-reset", algebra(), c100.reset, true, s -> mathematics.topology.S100SystemBridge.metricReset("metric-projection-reset", s));
+        unary("reset-constraint-transport", algebra(), c.preservation, true, s -> mathematics.topology.S100SystemBridge.resetConstraintTransport("reset-constraint-transport", s));
+        law("Session 100: occupancy-tensor / selection-* read the extents L_a = basePoint[extents[a]] under the declared uniform-content hypothesis (content distribution SOURCE_INPUT_MISSING): CONDITIONAL; directional saturation data stay ABSENT.");
+        law("Session 100: metric-projection-reset uses the SINGLE completion (q_metric = 1); the PROJECTOR completion is reported by fold-metric-reset; neither is adopted (AD-220).");
         law("Constraint preservation is certified only by exact ideal-membership certificates L_F h_j = sum c_jk h_k over Q; a failed certificate reports CONSTRAINT_NOT_PRESERVED.");
         law("Trigger crossings are isolated exactly (Sturm sequences on the orbit polynomial, rational bisection); no tolerance or floating-point root is used.");
         law("A reset map is NATIVE only when the system supplies one with native provenance; a comparator reset (e.g. KK circle) is EXTERNAL_COMPARATOR and never native.");

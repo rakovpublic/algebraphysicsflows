@@ -1,0 +1,45 @@
+{
+ "task": "T8063",
+ "inputs": {
+  "docs/audit/inputs/Session99_audit.md": {
+   "sha256": "51226284fa99854d15eddf00fe63b205fa2789974e25f2421c475e502b47c0c8",
+   "lines": 132,
+   "origin": "workspace delivery co-scientist-outputs/CCDR Standard Model derivation audit/Session99_audit.md (the S99 audit as written; not in the bundle or the public tree)",
+   "in_bundle": false,
+   "reconstructed": false
+  },
+  "docs/prompts/SESSION100_PROMPT_T8061-T8230_UPDATED.md": {
+   "sha256": "9921d1ecce93c463dd8653ad56744747bb4bca7c308c98ceccadc26ce3c7e8b0",
+   "origin": "uploads/SESSION100_PROMPT_T8061-T8230_UPDATED(1).md (the governing prompt)"
+  },
+  "docs/prompts/SESSION100_PROMPT_T8061-T8230.md": {
+   "sha256": "7bf0b3278f797bba295aa19d0289727448f4a5f25d551e0a4d19dfb29e969ca2",
+   "origin": "workspace audit output (carries the Rule 182-196 and C40-C52 texts referenced by the updated prompt)"
+  }
+ },
+ "prompts_S90_S99_in_tree": [
+  "SESSION90_PROMPT_T6361-T6530.md",
+  "SESSION91_PROMPT_T6531-T6700.md",
+  "SESSION92_PROMPT_T6701-T6870.md",
+  "SESSION93_PROMPT_T6871-T7040.md",
+  "SESSION94_PROMPT_T7041-T7210.md",
+  "SESSION95_PROMPT_T7211-T7380.md",
+  "SESSION96_PROMPT_T7381-T7550.md",
+  "SESSION97_PROMPT_T7551-T7720.md",
+  "SESSION98_PROMPT_T7721-T7890.md",
+  "SESSION99_PROMPT_T7891-T8060.md"
+ ],
+ "prompt_sha256": {
+  "SESSION90_PROMPT_T6361-T6530.md": "f30af47f385cedd00db88b462e83573393e124c4accc4c8536a864e3a07fc1be",
+  "SESSION91_PROMPT_T6531-T6700.md": "0b9f3082845c95a8e30806e01d1ca84a18b5e139cfe759d0e98f13225a9a1e2d",
+  "SESSION92_PROMPT_T6701-T6870.md": "07cdecb0f505db0bda07e0586d2667ca1924a419370d1433950c4a5e48b6ca9a",
+  "SESSION93_PROMPT_T6871-T7040.md": "567f879734577e4f6cd7e562f8dbf074db7d958f9c930c2ad7a543676df4b531",
+  "SESSION94_PROMPT_T7041-T7210.md": "3c76ad730449f30cb349ff2cb96cbcff3f0d3bc839dfe91ec7ebdea41a983d82",
+  "SESSION95_PROMPT_T7211-T7380.md": "880e62678af547b2c6c494430c4061e90bcd0c0c2002578749a68eb7beb2f606",
+  "SESSION96_PROMPT_T7381-T7550.md": "10285b69ca351ce85e5b081fd1bf617b5eba5ce3e9fd98cf62a22899f47c2271",
+  "SESSION97_PROMPT_T7551-T7720.md": "2a52bb1903eb2952d7b6f2a01df75762d515fd9313130bfbaaf197f403b36dd0",
+  "SESSION98_PROMPT_T7721-T7890.md": "85966a092beb671aaf9b525e7dbc849fc8ab7c3361cff3270f77cc79668f469f",
+  "SESSION99_PROMPT_T7891-T8060.md": "b8fb2b92003b5db01337ed22b5f179bf0e146b8fb4fb5cae3cec244e6b1893fd"
+ },
+ "missing": []
+}

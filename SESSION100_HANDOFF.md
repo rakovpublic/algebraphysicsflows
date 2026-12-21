@@ -1,0 +1,8 @@
+Session 100 release state (in-tree copy, written before bundling): FINAL = the commit tagged S100-FINAL that contains this file (its SHA cannot appear inside it; see RELEASE_S100.json); chain MERGE 681c6644 -> PREREG 17860a6a -> FLOW 0488e1e3 -> RESULTS 42957f12 -> VERIFY d35a6a0f -> FINAL; actual public head fa02f96dbed8b8ba5b47cec48f028b3b77ca87b8; NOT pushed, NOT uploaded; upload fix-up: 253 paths, 2 deletions (mathematics-coverage.json, pax_global_header), 6 new directories (WEB_UPLOAD_FIXUP_S100.md); session100.bundle verification is recorded only in RELEASE_S100.json and the delivered handoff; CI_NOT_RUN.
+
+- next task T8231, next AD AD-224; STRICT 0/10, SPLIT_ALL 1/10, FIXTURE 0/10; gate true, fixture gate false; AD-97 NOT YET; AD-85 pending.
+- chain: MERGE `681c6644` -> PREREG `17860a6a` -> FLOW `0488e1e3` -> RESULTS `42957f12` -> VERIFY `d35a6a0f`.
+- live head at start: fa02f96dbed8b8ba5b47cec48f028b3b77ca87b8 (refresh before S101; do not assume).
+- verification: Maven focused 19 tests / 0 failing; s99 23 tests / 0 failing; s98 10 tests / 0 failing; s97 10 tests / 0 failing; s96 9 tests / 0 failing; s95 9 tests / 0 failing; s94 9 tests / 0 failing; s88_93 42 tests / 0 failing; s80_86 57 tests / 0 failing; s70_79 69 tests / 0 failing; all1880 1 tests / 1 failing; checker 219/219; verifier 269/269 checks, mutants 111/111 killed.
+- open: native action / vector field (AD-212), source frame data, event-queue convention, KK relation premise, P7 cover, E8 carrier induction, fermionic carrier (AD-224..AD-229 with defaults).
+- reproduce: `bash tools/session100/reproduce100.sh` (add `--export` to regenerate evidence100.json through DAOModuleFlow).

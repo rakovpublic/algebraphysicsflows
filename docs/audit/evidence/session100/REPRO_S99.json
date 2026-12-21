@@ -1,0 +1,123 @@
+{
+ "session": 100,
+ "task": "T8065",
+ "s99_final": "e588deb57e276cfe850f1639a9f737fb593bb84d",
+ "groupimp_tree": "0ac95497f8a148b792dddc74ab5848aa7a227d9a",
+ "live_head": "fa02f96dbed8b8ba5b47cec48f028b3b77ca87b8",
+ "bundle": {
+  "check_independent99": "117/117",
+  "verify_session99": "218/218",
+  "mutants": "76/76",
+  "reproduce99": "regenerated tree equals the committed tree",
+  "reproduce99_exit": 0
+ },
+ "public": {
+  "check_independent99": "117/117",
+  "verify_session99": "214/218",
+  "mutants": "76/76",
+  "verify_failures": [
+   "GIT.prereg_before_flow",
+   "GIT.merge_before_prereg",
+   "FILES.no_20MiB",
+   "DOC.SST99_GATES.md"
+  ],
+  "classification": "E36: the public tree lacks the S99 tags (GIT.*), still tracks the 24.7 MB monolith (FILES.no_20MiB) and lacks docs/audit/SST99_GATES.md; all four expected"
+ },
+ "maven_on_S99_FINAL": {
+  "mode": "mvn -o test, chunked, one JVM at a time (tools/session99/regression99.sh)",
+  "ci": "CI_NOT_RUN",
+  "chunks": [
+   {
+    "chunk": "focused",
+    "tests": 25,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit": 0,
+    "seconds": 128
+   },
+   {
+    "chunk": "s98",
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit": 0,
+    "seconds": 287
+   },
+   {
+    "chunk": "s97",
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit": 0,
+    "seconds": 563
+   },
+   {
+    "chunk": "s96",
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit": 0,
+    "seconds": 757
+   },
+   {
+    "chunk": "s95",
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit": 0,
+    "seconds": 215
+   },
+   {
+    "chunk": "s94",
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit": 0,
+    "seconds": 649
+   },
+   {
+    "chunk": "s88_93",
+    "tests": 42,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit": 0,
+    "seconds": 334
+   },
+   {
+    "chunk": "s80_86",
+    "tests": 57,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit": 0,
+    "seconds": 668
+   },
+   {
+    "chunk": "s70_79",
+    "tests": 69,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit": 0,
+    "seconds": 396
+   },
+   {
+    "chunk": "all1880",
+    "tests": 1,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "exit": 1,
+    "seconds": 12,
+    "known_issue": "pre-existing NullPointerException (Map.get(...) null before .split) at ConcreteAlgebrasTest.java:524; documented since S91, classified, not masked"
+   }
+  ]
+ }
+}

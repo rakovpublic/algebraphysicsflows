@@ -1,0 +1,52 @@
+{
+ "task": "T8071",
+ "common": [
+  "op",
+  "provenance",
+  "status",
+  "assumptions",
+  "quotes",
+  "certificate",
+  "hypotheses",
+  "result_hash"
+ ],
+ "rank_fields_separate": [
+  "q_source",
+  "q_sel",
+  "q_frame",
+  "q_sat",
+  "q_metric",
+  "q_event_native",
+  "q_event_cmp",
+  "q_burst",
+  "N_events",
+  "q_eff"
+ ],
+ "records": [
+  "OccupancyTensorResult",
+  "SelectionSubspaceResult",
+  "SourceFrameSelectionResult",
+  "SelectionCodimensionResult",
+  "SelectionRuleComparison",
+  "ProductRegionResult",
+  "CapacityRatioResult",
+  "TimingBranchResult",
+  "BurstResult",
+  "CascadeHistory",
+  "MetricResetResult",
+  "FirstHitResult",
+  "HardCoreTestResult",
+  "LocalCarrierAtlas",
+  "InvariantPlaneVariety",
+  "QExtensionResult",
+  "PathIndependenceResult",
+  "DescentResult",
+  "A3SelectorTheoremResult",
+  "FermionicRealizationResult",
+  "KacGradingResult",
+  "QuoteCriterionResult",
+  "SST100Inputs",
+  "SST100Result"
+ ],
+ "implementation": "mathematics.topology.S100Results (typed CertifiedResult subclasses), CascadeHistory and LocalCarrierAtlas carriers in mathematics.topology"
+}

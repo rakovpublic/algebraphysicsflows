@@ -1,0 +1,48 @@
+{
+ "task": "T8069/T8071",
+ "pipeline": "Algebra -> builder / registered op -> MathTool -> typed flow",
+ "CEEA_groups": {
+  "SpatialFibration": [
+   "spatial-fibration",
+   "product-region-decomposition",
+   "fibre-volume-area"
+  ],
+  "OccupancySelection": [
+   "occupancy-tensor",
+   "selection-subspace",
+   "selection-codimension",
+   "selection-rule-compare",
+   "directional-saturation-data (ABSENT)"
+  ],
+  "FirstHit": [
+   "event-transversality",
+   "first-hit",
+   "trigger-reached"
+  ],
+  "ResetMap": [
+   "fold-reset-map",
+   "metric-projection-reset",
+   "post-fold-carrier"
+  ],
+  "ConstraintPreservation": [
+   "constraint-preservation",
+   "reset-constraint-transport"
+  ]
+ },
+ "new_algebras": {
+  "CompactificationCascadeAlgebra": "ConcreteAlgebra<CascadeHistory>",
+  "EquivariantLocalCarrierDescentAlgebra": "ConcreteAlgebra<LocalCarrierAtlas>",
+  "ConstrainedVariationalStabilityAlgebra": "NOT_CREATED[no native action / kinetic structure quoted]"
+ },
+ "E33": [
+  "FiniteCategory",
+  "RootSystem",
+  "MatrixLie",
+  "SpinGeometry",
+  "LocalBRST",
+  "FiniteDiracModuli"
+ ],
+ "registrar": "CCDRFinitePathSession100Operations after Session 99 in CCDRFinitePathAlgebra",
+ "typed_graph": "groupimp/src/main/resources/mathematics/session100-typed-graph.tsv",
+ "no_parallel_engine": "legacy fold-avalanche delegates unchanged (AD-205 hash regression)"
+}

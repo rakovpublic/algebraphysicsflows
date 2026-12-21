@@ -1,0 +1,275 @@
+{
+ "task": "T8066",
+ "errata": [
+  {
+   "id": "E29",
+   "where": "groupimp/src/main/java/mathematics/topology/ConstrainedEvolutionTheory.java (trigger: base point with chi(base) = 1 on I1)",
+   "issue": "S99 I1 E1 first hit was vacuous: the base point lies on Sigma",
+   "repair": "relabel BY_CONSTRUCTION[initial datum on Sigma]; new off-surface instance (content 61, chi0 = 1/2) through fold-first-hit",
+   "tasks": [
+    "T8131",
+    "T8132",
+    "T8133"
+   ],
+   "regression": "Session100CriticalDerivationTest.firstHitOffSurface"
+  },
+  {
+   "id": "E30",
+   "where": "CCDRFinitePathSession99Operations fold-directional-saturation",
+   "issue": "the §3.7.2 occupancy tensor was folded into the ABSENT directional-saturation status",
+   "repair": "separate OccupancySelection op group (occupancy tensor, E_min, q_sel, q_frame); chi_a stays ABSENT (AD-213)",
+   "tasks": [
+    "T8076",
+    "T8077",
+    "T8078"
+   ],
+   "regression": "occupancyTensorTrace / saturationStaysAbsent"
+  },
+  {
+   "id": "E31",
+   "where": "fold-retrigger RETRIGGER_IMMEDIATE[61/31]",
+   "issue": "the 61/31 value is CD1 with f = 0 on box (1,2,3,5), L_1 = 1, not the fixture content law",
+   "repair": "cascade-capacity-ratio reproduces 61/31 with f typed NO_TRANSFER; timing typed by sign(phi - f)",
+   "tasks": [
+    "T8106",
+    "T8107",
+    "T8108"
+   ],
+   "regression": "capacityRatioReproduces6131",
+   "witness": {
+    "box": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "fold_axis": 0,
+    "fold_length": 1,
+    "A_pre": 122,
+    "V_residual": 30,
+    "phi": "30/61",
+    "one_minus_phi": "31/61",
+    "f": "0 (NO_TRANSFER hypothesis, S99 case)",
+    "chi_plus": "61/31",
+    "chi_plus_expected": "61/31",
+    "matches": true,
+    "origin": "E31: RETRIGGER_IMMEDIATE[61/31] is the capacity-drop ratio with f = 0, not the fixture content law"
+   }
+  },
+  {
+   "id": "E32",
+   "where": "fold-kk-action NATIVE_ACTION_ABSENT",
+   "issue": "KK action criterion not evaluated against Q99-3.7.1c",
+   "repair": "fold-kk-action-criterion QuoteCriterionResult (AD-222 not adopted)",
+   "tasks": [
+    "T8186",
+    "T8187"
+   ],
+   "regression": "kkActionCriterion"
+  },
+  {
+   "id": "E33",
+   "where": "S99 section 6.5 extensions",
+   "issue": "extension scope incomplete",
+   "repair": "six E33 targets: FiniteCategory, RootSystem, MatrixLie, SpinGeometry, LocalBRST, FiniteDiracModuli (extend or written negative proof)",
+   "tasks": [
+    "T8196",
+    "T8197",
+    "T8198",
+    "T8199",
+    "T8200",
+    "T8201"
+   ],
+   "regression": "e33Extensions"
+  },
+  {
+   "id": "E34",
+   "where": "tools/session99/verdicts99.py",
+   "issue": "task evidence collapsed into shared status strings",
+   "repair": "verdicts100 assigns task-specific assertion ids; verifier checks uniqueness",
+   "tasks": [
+    "T8222"
+   ],
+   "regression": "verify_session100 TASK.assertion_ids_unique"
+  },
+  {
+   "id": "E35",
+   "where": "S99 H1 table",
+   "issue": "duplicated n = 3 row",
+   "repair": "regenerate the table from code; verifier checks distinct n",
+   "tasks": [
+    "T8105"
+   ],
+   "regression": "verify_session100 DOC.h1_rows_distinct"
+  },
+  {
+   "id": "E36",
+   "where": "live public head fa02f96d",
+   "issue": "missing paths, coverage regressions, tracked 24.7 MB monolith, pax header, modes, flattened history",
+   "repair": "S100-MERGE -s ours restores the S99-FINAL tree; public delta and fix-up note",
+   "tasks": [
+    "T8064",
+    "T8226"
+   ],
+   "regression": "check_public_tree100"
+  },
+  {
+   "id": "SF1",
+   "where": "CCDR_v7_10_EN.docx §3.7.2 bridging proposition (line 257)",
+   "issue": "argmin U_a = argmin I_{k-1}(fold a) fails for uniform box (1,1,1,3) under both exponent readings",
+   "repair": "SelectionRuleComparison records both rules and the disagreement set; AD-219 default (least occupancy primary)",
+   "tasks": [
+    "T8086",
+    "T8087",
+    "T8088"
+   ],
+   "regression": "sf1Witness",
+   "witness": {
+    "box": [
+     1,
+     1,
+     1,
+     3
+    ],
+    "k_spacetime": 5,
+    "n_spatial": 4,
+    "uniform_content_U_diag": [
+     "1/4",
+     "1/4",
+     "1/4",
+     "9/4"
+    ],
+    "argmin_U": [
+     0,
+     1,
+     2
+    ],
+    "argmax_capacity_phi": [
+     0,
+     1,
+     2
+    ],
+    "phi": [
+     "3/10",
+     "3/10",
+     "3/10",
+     "1/10"
+    ],
+    "isoperimetric": {
+     "SCALE_INVARIANT": {
+      "exponent": "2/3",
+      "rows": [
+       {
+        "fold_axis": 0,
+        "fold_length": 1,
+        "residual": [
+         1,
+         1,
+         3
+        ],
+        "A_residual_boundary": 14,
+        "V_residual": 3
+       },
+       {
+        "fold_axis": 1,
+        "fold_length": 1,
+        "residual": [
+         1,
+         1,
+         3
+        ],
+        "A_residual_boundary": 14,
+        "V_residual": 3
+       },
+       {
+        "fold_axis": 2,
+        "fold_length": 1,
+        "residual": [
+         1,
+         1,
+         3
+        ],
+        "A_residual_boundary": 14,
+        "V_residual": 3
+       },
+       {
+        "fold_axis": 3,
+        "fold_length": 3,
+        "residual": [
+         1,
+         1,
+         1
+        ],
+        "A_residual_boundary": 6,
+        "V_residual": 1
+       }
+      ],
+      "I_fold_short_expr": "14/3^(2/3)",
+      "I_fold_long_expr": "6/1^(2/3)",
+      "I_short_gt_I_long": true,
+      "certificate": "14^3 * 1 vs 6^3 * 3^2: 2744 > 1944"
+     },
+     "LITERAL": {
+      "exponent": "3/4",
+      "rows": [
+       {
+        "fold_axis": 0,
+        "fold_length": 1,
+        "residual": [
+         1,
+         1,
+         3
+        ],
+        "A_residual_boundary": 14,
+        "V_residual": 3
+       },
+       {
+        "fold_axis": 1,
+        "fold_length": 1,
+        "residual": [
+         1,
+         1,
+         3
+        ],
+        "A_residual_boundary": 14,
+        "V_residual": 3
+       },
+       {
+        "fold_axis": 2,
+        "fold_length": 1,
+        "residual": [
+         1,
+         1,
+         3
+        ],
+        "A_residual_boundary": 14,
+        "V_residual": 3
+       },
+       {
+        "fold_axis": 3,
+        "fold_length": 3,
+        "residual": [
+         1,
+         1,
+         1
+        ],
+        "A_residual_boundary": 6,
+        "V_residual": 1
+       }
+      ],
+      "I_fold_short_expr": "14/3^(3/4)",
+      "I_fold_long_expr": "6/1^(3/4)",
+      "I_short_gt_I_long": true,
+      "certificate": "14^4 * 1 vs 6^4 * 3^3: 38416 > 34992"
+     }
+    },
+    "argmin_I_both_readings": [
+     3
+    ],
+    "verdict": "SELECTION_RULES_DISTINCT[least occupancy folds a short axis; least residual isoperimetric ratio folds the long axis under both exponent readings]",
+    "disagreement_set_note": "for uniform content argmin U = argmin L; the bridge equality of Q100-3.7.2b-8 fails on this box"
+   }
+  }
+ ],
+ "new_locks": "C40-C60"
+}

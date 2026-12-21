@@ -1,0 +1,30 @@
+{
+ "task": "T8061",
+ "remote": "https://github.com/rakovpublic/algebraphysicsflows",
+ "branch": "ccdr-derivation-audit",
+ "ref": "live/ccdr-derivation-audit",
+ "live_head": "fa02f96dbed8b8ba5b47cec48f028b3b77ca87b8",
+ "live_tree": "0e70227809d62c525a5992431c31af1da66a864d",
+ "live_parents": [
+  "bc3a78ded10a834bfa192e0b0dd038c289ed01b1"
+ ],
+ "live_commit_time": "2026-12-21T14:16:17+02:00",
+ "live_author_time": "2026-12-21T14:16:17+02:00",
+ "live_subject": "upd",
+ "groupimp_tree_live": "0ac95497f8a148b792dddc74ab5848aa7a227d9a",
+ "groupimp_tree_S99_FINAL": "0ac95497f8a148b792dddc74ab5848aa7a227d9a",
+ "expected": {
+  "head": "fa02f96d",
+  "parent": "bc3a78d",
+  "root_tree": "0e702278",
+  "groupimp_tree": "0ac95497"
+ },
+ "expected_matches": {
+  "head": true,
+  "parent": true,
+  "root_tree": true,
+  "groupimp_tree": true
+ },
+ "default_branch_relation": "live/HEAD -> live/ccdr-derivation-audit (the inspected branch is the remote default)",
+ "dirty_state": "a fresh clone has no working-tree changes; the live tree itself differs from S99-FINAL (see MERGE_S100.json)"
+}

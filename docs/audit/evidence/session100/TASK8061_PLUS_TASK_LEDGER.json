@@ -1,0 +1,1713 @@
+{
+ "session": 100,
+ "tasks": 170,
+ "classes": {
+  "CONDITIONAL": 24,
+  "NOT_DERIVED": 23,
+  "PATH_DEPENDENT_OR_NO_GO": 7,
+  "PROVEN": 113,
+  "UNDERDETERMINED": 3
+ },
+ "rows": [
+  {
+   "task": "T8061",
+   "kind": "FILE",
+   "ref": "docs/audit/evidence/session100/preregistration/SNAPSHOT_S100.json",
+   "status": "docs/audit/evidence/session100/preregistration/SNAPSHOT_S100.json",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "live head recorded with tree / parent / groupimp-tree identity",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8062",
+   "kind": "FILE",
+   "ref": "docs/audit/evidence/session100/preregistration/BUNDLE_S99.json",
+   "status": "docs/audit/evidence/session100/preregistration/BUNDLE_S99.json",
+   "class": "PROVEN",
+   "dependency": "T8061",
+   "note": "session99.bundle verified; S99 chain MERGE..FINAL checked against RELEASE_S99.json",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8063",
+   "kind": "FILE",
+   "ref": "docs/audit/evidence/session100/preregistration/AUDIT_INPUTS_S100.json",
+   "status": "docs/audit/evidence/session100/preregistration/AUDIT_INPUTS_S100.json",
+   "class": "PROVEN",
+   "dependency": "T8061",
+   "note": "audit inputs and prompts hashed; missing inputs recorded, not fabricated",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8064",
+   "kind": "FILE",
+   "ref": "docs/audit/evidence/session100/preregistration/MERGE_S100.json",
+   "status": "docs/audit/evidence/session100/preregistration/MERGE_S100.json",
+   "class": "PROVEN",
+   "dependency": "T8061-T8063",
+   "note": "S100-MERGE public reconciliation",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8065",
+   "kind": "FILE",
+   "ref": "docs/audit/evidence/session100/preregistration/BASELINE_S100.json",
+   "status": "docs/audit/evidence/session100/preregistration/BASELINE_S100.json",
+   "class": "PROVEN",
+   "dependency": "T8064",
+   "note": "S99 reproduction at S100-MERGE (fresh clone; Maven chunk record in REPRO_S99.json)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8066",
+   "kind": "FILE",
+   "ref": "docs/audit/CORRECTIONS_S100.md",
+   "status": "docs/audit/CORRECTIONS_S100.md",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "E29-E36 and SF1 corrections register",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8067",
+   "kind": "FILE",
+   "ref": "docs/audit/AUTHOR_DECISIONS_S100.json",
+   "status": "docs/audit/AUTHOR_DECISIONS_S100.json",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "AD-212..218 answered, AD-219..223 DEFAULT_PENDING_AUTHOR",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8068",
+   "kind": "FILE",
+   "ref": "docs/audit/RULEBOOK_S100.json",
+   "status": "docs/audit/RULEBOOK_S100.json",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "rules 182-196, locks C40-C60",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8069",
+   "kind": "FILE",
+   "ref": "docs/audit/ARCHITECTURE_INVENTORY_S100.md",
+   "status": "docs/audit/ARCHITECTURE_INVENTORY_S100.md",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "regenerated inventory (S97 OccupancyTensorResult precursor; fold-occupancy-tensor-v2 rename)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8070",
+   "kind": "FILE",
+   "ref": "docs/audit/evidence/session100/preregistration/SOURCE_QUOTES_S100.json",
+   "status": "docs/audit/evidence/session100/preregistration/SOURCE_QUOTES_S100.json",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "Q100-* quotes with line hashes",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8071",
+   "kind": "FILE",
+   "ref": "docs/audit/evidence/session100/preregistration/SCHEMA_S100.json",
+   "status": "docs/audit/evidence/session100/preregistration/SCHEMA_S100.json",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "typed result schema",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8072",
+   "kind": "FILE",
+   "ref": "docs/audit/evidence/session100/preregistration/SF1_CD1_WITNESSES_S100.json",
+   "status": "docs/audit/evidence/session100/preregistration/SF1_CD1_WITNESSES_S100.json",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "SF1 (1,1,1,3) and CD1 (1,2,3,5) witnesses frozen before FLOW",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8073",
+   "kind": "FILE",
+   "ref": "docs/audit/evidence/session100/preregistration/CAPACITY_PLAN_S100.json",
+   "status": "docs/audit/evidence/session100/preregistration/CAPACITY_PLAN_S100.json",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "capacity plan (E8 cap 4000, P7 exhaustive)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8074",
+   "kind": "FILE",
+   "ref": "docs/audit/evidence/session100/preregistration/PREDICTIONS_S100.json",
+   "status": "docs/audit/evidence/session100/preregistration/PREDICTIONS_S100.json",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "16 preregistered predictions P1-P16",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8075",
+   "kind": "FILE",
+   "ref": "docs/audit/evidence/session100/preregistration/TASK_PLAN_S100.json",
+   "status": "docs/audit/evidence/session100/preregistration/TASK_PLAN_S100.json",
+   "class": "PROVEN",
+   "dependency": "T8061-T8074",
+   "note": "S100-PREREG precedes S100-FLOW",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8076",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#occupancyTensorAndSelection",
+   "status": "Session100CriticalDerivationTest#occupancyTensorAndSelection",
+   "class": "PROVEN",
+   "dependency": "T8071",
+   "note": "SymmetricTensorSelection theory (exact rational spectra)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8077",
+   "kind": "OP",
+   "ref": "fold-occupancy-tensor-v2",
+   "status": "OCCUPANCY_TENSOR[UNIFORM_PIECE_MOMENT, POSITIVE_MEASURE, tr U = S_total = 30]",
+   "class": "PROVEN",
+   "dependency": "T8076",
+   "note": "occupancy tensor on I3 box (1,2,3,5)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8078",
+   "kind": "CHECK",
+   "ref": "OT1.U_offdiag_zero,OT1.symmetric",
+   "status": "checker OT1.U_offdiag_zero,OT1.symmetric*: 4/4",
+   "class": "PROVEN",
+   "dependency": "T8077",
+   "note": "OT1 frame identity U_aa (box frame)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8079",
+   "kind": "CHECK",
+   "ref": "OT1.trace",
+   "status": "checker OT1.trace*: 2/2",
+   "class": "PROVEN",
+   "dependency": "T8077",
+   "note": "OT1 trace identity tr U = S_total",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8080",
+   "kind": "CHECK",
+   "ref": "OT1.U_diag",
+   "status": "checker OT1.U_diag*: 2/2",
+   "class": "PROVEN",
+   "dependency": "T8077",
+   "note": "OT1 sign structure: U positive semidefinite diagonal on positive-measure pieces",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8081",
+   "kind": "CHAIN",
+   "ref": "ConstrainedEvolutionSystem.kasner-scalar-system(I1) > occupancy-tensor",
+   "status": "OCCUPANCY_TENSOR[UNIFORM_PIECE_MOMENT, POSITIVE_MEASURE, tr U = S_total = 30]",
+   "class": "PROVEN",
+   "dependency": "T8077",
+   "note": "kernel-independence certificate (kernel_claims) carried on the I1 slice",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8082",
+   "kind": "OP",
+   "ref": "fold-selection-subspace",
+   "status": "E_MIN[q_sel = 1, lambda_min = 10/13, U# = g^-1 U; LEAST_OCCUPANCY_READING]",
+   "class": "CONDITIONAL",
+   "dependency": "T8077",
+   "note": "E_min spectral selection subspace (least-occupancy reading)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8083",
+   "kind": "CHECK",
+   "ref": "OT2.rayleigh",
+   "status": "checker OT2.rayleigh*: 1/1",
+   "class": "PROVEN",
+   "dependency": "T8082",
+   "note": "OT2 Rayleigh: frame-axis minimum exceeds lambda_min off the eigenframe",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8084",
+   "kind": "OP",
+   "ref": "fold-source-frame-selection",
+   "status": "SOURCE_FRAME_DATA_ABSENT[the Q99-3.7.1a adapted frame is not supplied as data; q_frame NOT_COMPUTABLE]",
+   "class": "NOT_DERIVED",
+   "dependency": "T8082",
+   "note": "adapted source frame not supplied: q_frame NOT_COMPUTABLE",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8085",
+   "kind": "OP",
+   "ref": "fold-selection-codimension",
+   "status": "SELECTION_CODIMENSION[codim = q(q+1)/2 - 1 general, q - 1 diagonal; n = 2..6; genericity not transferred]",
+   "class": "PROVEN",
+   "dependency": "T8082",
+   "note": "OT3 codim q(q+1)/2 - 1 (general), q - 1 (diagonal), n = 2..6",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8086",
+   "kind": "CHECK",
+   "ref": "OT3.genericity",
+   "status": "checker OT3.genericity*: 1/1",
+   "class": "CONDITIONAL",
+   "dependency": "T8085",
+   "note": "matrix-space genericity not transferred to initial data",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8087",
+   "kind": "XOP",
+   "ref": "fold-selection-subspace|[4, 0, 1, 1, 1, 3, 0]",
+   "status": "E_MIN[q_sel = 3, lambda_min = 1/4, U# = g^-1 U; LEAST_OCCUPANCY_READING]",
+   "class": "CONDITIONAL",
+   "dependency": "T8082",
+   "note": "I1-type isotropy stratum: (1,1,1,3) q_sel = 3",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8088",
+   "kind": "XOP",
+   "ref": "fold-selection-subspace|[3, 0, 1, 1, 2, 0]",
+   "status": "E_MIN[q_sel = 2, lambda_min = 1/3, U# = g^-1 U; LEAST_OCCUPANCY_READING]",
+   "class": "CONDITIONAL",
+   "dependency": "T8082",
+   "note": "I3-type isotropy: (1,1,2) q_sel = 2",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8089",
+   "kind": "CHECK",
+   "ref": "OT4.",
+   "status": "checker OT4.*: 2/2",
+   "class": "PROVEN",
+   "dependency": "T8077",
+   "note": "OT4 uniform box: argmin U = argmin L",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8090",
+   "kind": "XOP",
+   "ref": "fold-selection-subspace|[5, 0, 2, 2, 3, 3, 7, 0]",
+   "status": "E_MIN[q_sel = 2, lambda_min = 336/25, U# = g^-1 U; LEAST_OCCUPANCY_READING]",
+   "class": "CONDITIONAL",
+   "dependency": "T8082",
+   "note": "non-uniform content witness (2,2,3,3,7)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8091",
+   "kind": "OP",
+   "ref": "fold-selection-rules",
+   "status": "SELECTION_RULES_AGREE[on this instance]",
+   "class": "CONDITIONAL",
+   "dependency": "T8082",
+   "note": "selection-rule comparison on the I3 box (agree on this instance only)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8092",
+   "kind": "XOP",
+   "ref": "fold-selection-rules|[0, 4, 0, 1, 1, 1, 3, 0]",
+   "status": "SELECTION_RULES_DISTINCT[least occupancy [0, 1, 2], capacity [0, 1, 2], isoperimetric scale-invariant [3], literal [3] (SF1, Q100-3.7.2b-8)]",
+   "class": "PROVEN",
+   "dependency": "T8072",
+   "note": "SF1 exact counterexample (1,1,1,3): occupancy [0,1,2] vs isoperimetric [3]",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8093",
+   "kind": "XOP",
+   "ref": "fold-selection-rules|[1, 4, 4]",
+   "status": "SELECTION_RULES_DISTINCT[grid n = 4, L <= 4: 35 boxes; isoperimetric disagreements 16 / 2; capacity 0]",
+   "class": "PROVEN",
+   "dependency": "T8092",
+   "note": "capacity = occupancy on uniform boxes; grid n = 4, L <= 4: 16/2/0",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8094",
+   "kind": "XOP",
+   "ref": "fold-metric-reset|[4, 0, 1, 1, 1, 3, 0, 1]",
+   "status": "SOURCE_QUOTED_PARTIAL[metric component only: h = g - ...; q_metric = 3; full reset NOT_COMPUTABLE (AD-214)]",
+   "class": "CONDITIONAL",
+   "dependency": "T8082",
+   "note": "selection/reset interface: PROJECTOR on E_min gives q_metric = q_sel",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8095",
+   "kind": "OP",
+   "ref": "fold-hard-core-test",
+   "status": "HARD_CORE_TEST[q_source = 1 (HARD_CORE, Q99-3.7.1a); q_sel = 1: consistent]",
+   "class": "PROVEN",
+   "dependency": "T8082",
+   "note": "hard-core test q_source = 1 vs q_sel",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8096",
+   "kind": "CHAIN",
+   "ref": "ConstrainedEvolutionSystem.kasner-scalar-system(I1) > selection-subspace",
+   "status": "E_MIN[q_sel = 1, lambda_min = 10/13, U# = g^-1 U; LEAST_OCCUPANCY_READING]",
+   "class": "CONDITIONAL",
+   "dependency": "T8082",
+   "note": "I1 vertical slice",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8097",
+   "kind": "OP",
+   "ref": "fold-trigger-reached",
+   "status": "VECTOR_FIELD_ABSENT[ABSENT[SOURCE_INPUT_MISSING: nonlinear local update law for V_k between events] (AD-212)]",
+   "class": "NOT_DERIVED",
+   "dependency": "T8082",
+   "note": "I3 vertical slice: vector field ABSENT (AD-212)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8098",
+   "kind": "CHAIN",
+   "ref": "ConstrainedEvolutionSystem.kasner-scalar-system(I1) > event-transversality",
+   "status": "BY_CONSTRUCTION[initial datum on Sigma: chi(initial) = 1; E1 vacuous on this instance (E29)]",
+   "class": "CONDITIONAL",
+   "dependency": "T8082",
+   "note": "E3 reclassified: on-Sigma datum BY_CONSTRUCTION (E29)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8099",
+   "kind": "CHAIN",
+   "ref": "ConstrainedEvolutionSystem.kasner-scalar-system(I1) > selection-codimension",
+   "status": "SELECTION_CODIMENSION[codim = q(q+1)/2 - 1 general, q - 1 diagonal; n = 2..4; genericity not transferred]",
+   "class": "PROVEN",
+   "dependency": "T8085",
+   "note": "SpatialFibration operation group on ConstrainedEvolutionSystem",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8100",
+   "kind": "OP",
+   "ref": "fold-compactification-amount-v2",
+   "status": "COMPACTIFICATION_AMOUNT_V2[D = 5..11, endpoint 4; rank quantities separate; native q_eff NOT_COMPUTABLE]",
+   "class": "CONDITIONAL",
+   "dependency": "T8095",
+   "note": "compactification amount table v2: rank quantities kept separate",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8101",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#typedGraph",
+   "status": "Session100CriticalDerivationTest#typedGraph",
+   "class": "PROVEN",
+   "dependency": "T8077-T8100",
+   "note": "selection family registered (typed graph rows OP / ALGEBRA_OP)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8102",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#requiredGraphRejections",
+   "status": "Session100CriticalDerivationTest#requiredGraphRejections",
+   "class": "PROVEN",
+   "dependency": "T8101",
+   "note": "selection graph rejections",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8103",
+   "kind": "CHECK",
+   "ref": "OT1,OT2,OT3,OT4,SF1",
+   "status": "checker OT1,OT2,OT3,OT4,SF1*: 44/44",
+   "class": "PROVEN",
+   "dependency": "T8077-T8093",
+   "note": "independent checker Block B",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8104",
+   "kind": "VERIFY",
+   "ref": "mutants:B",
+   "status": "verifier mutants:B",
+   "class": "PROVEN",
+   "dependency": "T8103",
+   "note": "Block B mutants killed",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8105",
+   "kind": "MAVEN",
+   "ref": "s99",
+   "status": "Maven chunk s99: 23 tests, 0 failing",
+   "class": "PROVEN",
+   "dependency": "T8076-T8104",
+   "note": "Block B regression: S99 chunk",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8106",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#capacityTimingBurst",
+   "status": "Session100CriticalDerivationTest#capacityTimingBurst",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "CompactificationCascadeAlgebra",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8107",
+   "kind": "OP",
+   "ref": "cascade-capacity-ratio",
+   "status": "CAPACITY_RATIO[C_post / C_pre = 1 - phi = 31/61; chi+ = (1 - f) * 61/31]",
+   "class": "CONDITIONAL",
+   "dependency": "T8106",
+   "note": "capacity ratio 1 - phi = 31/61 (KK relation SOURCE_CONDITIONAL, AD-221)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8108",
+   "kind": "OP",
+   "ref": "fold-product-region",
+   "status": "PRODUCT_REGION[A_pre = 122 = 1 * 62 + 2 * 30; phi = 30/61]",
+   "class": "PROVEN",
+   "dependency": "T8107",
+   "note": "product-boundary identity A_pre = l A(dV') + 2 Vol(V')",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8109",
+   "kind": "XOP",
+   "ref": "cascade-capacity-ratio|[4, 1, 2, 3, 5, 0, 1]",
+   "status": "CAPACITY_RATIO[C_post / C_pre = 1 - phi = 31/61; chi+ = 61/31 (f = 0 NO_TRANSFER)]",
+   "class": "CONDITIONAL",
+   "dependency": "T8107",
+   "note": "S99 61/31 reproduction at f = 0",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8110",
+   "kind": "CHAIN",
+   "ref": "ConstrainedEvolutionSystem.kasner-scalar-system(I1) > fibre-volume-area",
+   "status": "CAPACITY_RATIO[C_post / C_pre = 1 - phi = 31/61; chi+ = (1 - f) * 61/31]",
+   "class": "CONDITIONAL",
+   "dependency": "T8107",
+   "note": "content transport on the I1 slice",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8111",
+   "kind": "OP",
+   "ref": "cascade-timing-branch",
+   "status": "TIMING_TRICHOTOMY[phi = 30/61: immediate iff f < phi; f = phi UNDERDETERMINED; f > phi delayed]",
+   "class": "CONDITIONAL",
+   "dependency": "T8107",
+   "note": "timing trichotomy: f = phi UNDERDETERMINED",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8112",
+   "kind": "XOP",
+   "ref": "cascade-capacity-ratio|[4, 1, 2, 3, 5, 3, 0]",
+   "status": "CAPACITY_RATIO[C_post / C_pre = 1 - phi = 55/61; chi+ = (1 - f) * 61/55]",
+   "class": "CONDITIONAL",
+   "dependency": "T8107",
+   "note": "shortest axis maximises capacity loss; axis 3 phi = 6/61",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8113",
+   "kind": "CHAIN",
+   "ref": "CascadeHistory.compression-order",
+   "status": "COMPRESSION_EXACT[post-fold occupancy = 39/38 * restriction; ordering of the remaining axes preserved]",
+   "class": "PROVEN",
+   "dependency": "T8107",
+   "note": "compression-order lemma 39/38",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8114",
+   "kind": "OP",
+   "ref": "cascade-burst",
+   "status": "BURST_NOT_ESTABLISHED[event-queue semantics absent; conditional word of 4 rank-one events]",
+   "class": "NOT_DERIVED",
+   "dependency": "T8111",
+   "note": "conditional burst: event-queue semantics absent",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8115",
+   "kind": "OP",
+   "ref": "cascade-direct-vs-burst",
+   "status": "HARD_CORE_INDISTINGUISHABLE[burst: q = 6 sequential circles and one T^6 give the same carrier field content (6 vectors, 21 scalars); carrier level only]",
+   "class": "PROVEN",
+   "dependency": "T8114",
+   "note": "burst vs direct T^q: equal carrier field content",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8116",
+   "kind": "XOP",
+   "ref": "cascade-burst|[4, 1, 1, 2, 3, 3, 1]",
+   "status": "BURST_CONDITIONAL_TIE[TIE at D = 5: 2 equal shortest axes (q_sel = 2); SINGLE choice in S^1 not unique]",
+   "class": "UNDERDETERMINED",
+   "dependency": "T8114",
+   "note": "retained-space tie at D = 5",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8117",
+   "kind": "CHAIN",
+   "ref": "CascadeHistory.burst-history > q-eff",
+   "status": "CascadeHistory.burst-history > q-eff = \"[4, 0]\"",
+   "class": "PROVEN",
+   "dependency": "T8114",
+   "note": "burst decomposition / q_eff additive",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8118",
+   "kind": "OP",
+   "ref": "cascade-endpoint",
+   "status": "BURST_ENDPOINT_TENSION[stop requires f_5->4 >= phi_5->4 = 1001/2556; a burst through every stage contradicts the endpoint 4]",
+   "class": "PATH_DEPENDENT_OR_NO_GO",
+   "dependency": "T8114",
+   "note": "endpoint CD4 tension phi_5->4 = 1001/2556",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8119",
+   "kind": "CHECK",
+   "ref": "CD2.",
+   "status": "checker CD2.*: 1/1",
+   "class": "CONDITIONAL",
+   "dependency": "T8111",
+   "note": "delayed branch f > phi: native timing UNDERDETERMINED",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8120",
+   "kind": "XOP",
+   "ref": "cascade-direct-vs-burst|[11, 7]",
+   "status": "HARD_CORE_INDISTINGUISHABLE[burst: q = 7 sequential circles and one T^7 give the same carrier field content (7 vectors, 28 scalars); carrier level only]",
+   "class": "PROVEN",
+   "dependency": "T8115",
+   "note": "direct-vs-burst operation q = 7",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8121",
+   "kind": "XOP",
+   "ref": "cascade-endpoint|[4, 1, 2, 3, 5, 4]",
+   "status": "BURST_ENDPOINT_TENSION[stop requires f_5->4 >= phi_5->4 = 30/61; a burst through every stage contradicts the endpoint 4]",
+   "class": "PATH_DEPENDENT_OR_NO_GO",
+   "dependency": "T8118",
+   "note": "I1 cascade (1,2,3,5) to endpoint 4",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8122",
+   "kind": "CHECK",
+   "ref": "CD3.burst_phis",
+   "status": "checker CD3.burst_phis*: 1/1",
+   "class": "CONDITIONAL",
+   "dependency": "T8114",
+   "note": "I3 cascade (1,2,3,5,7,11,13): 4 events, phis recomputed",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8123",
+   "kind": "CHAIN",
+   "ref": "CascadeHistory.direct-vs-burst",
+   "status": "HARD_CORE_INDISTINGUISHABLE[burst: q = 6 sequential circles and one T^6 give the same carrier field content (6 vectors, 21 scalars); carrier level only]",
+   "class": "PROVEN",
+   "dependency": "T8115",
+   "note": "hard core from cascade: carrier-level indistinguishable",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8124",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#cascadeHistoryLaws",
+   "status": "Session100CriticalDerivationTest#cascadeHistoryLaws",
+   "class": "PROVEN",
+   "dependency": "T8106-T8123",
+   "note": "cascade family registered; history laws",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8125",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#sst100Rejections",
+   "status": "Session100CriticalDerivationTest#sst100Rejections",
+   "class": "PROVEN",
+   "dependency": "T8124",
+   "note": "cascade graph rejections (numeric f, fixture into STRICT)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8126",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#ad205HashPreserved",
+   "status": "Session100CriticalDerivationTest#ad205HashPreserved",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "AD-205 avalanche hash and S99 cascade regression",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8127",
+   "kind": "CHECK",
+   "ref": "CD1,CD3,CD4",
+   "status": "checker CD1,CD3,CD4*: 28/28",
+   "class": "PROVEN",
+   "dependency": "T8107-T8123",
+   "note": "independent checker Block C",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8128",
+   "kind": "VERIFY",
+   "ref": "mutants:C",
+   "status": "verifier mutants:C",
+   "class": "PROVEN",
+   "dependency": "T8127",
+   "note": "Block C mutants killed",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8129",
+   "kind": "CHAIN",
+   "ref": "ConstrainedEvolutionSystem.kasner-scalar-system(I1) > product-region-decomposition",
+   "status": "PRODUCT_REGION[A_pre = 122 = 1 * 62 + 2 * 30; phi = 30/61]",
+   "class": "PROVEN",
+   "dependency": "T8108",
+   "note": "vertical slice cascade",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8130",
+   "kind": "FILE",
+   "ref": "docs/audit/CASCADE_S100.md",
+   "status": "docs/audit/CASCADE_S100.md",
+   "class": "PROVEN",
+   "dependency": "T8106-T8129",
+   "note": "Block C ledger (CD1-CD4 verdicts, hypotheses)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8131",
+   "kind": "OP",
+   "ref": "fold-trigger-reached",
+   "status": "VECTOR_FIELD_ABSENT[ABSENT[SOURCE_INPUT_MISSING: nonlinear local update law for V_k between events] (AD-212)]",
+   "class": "NOT_DERIVED",
+   "dependency": "-",
+   "note": "native action / kinetic search: SOURCE_INPUT_MISSING (no quoted action, AD-212)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8132",
+   "kind": "FILE",
+   "ref": "docs/audit/NEW_ALGEBRA_S100.md",
+   "status": "docs/audit/NEW_ALGEBRA_S100.md",
+   "class": "NOT_DERIVED",
+   "dependency": "T8131",
+   "note": "NOT_CREATED[no native action]: written non-creation proof; GR_BULK Hessians comparator only",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8133",
+   "kind": "OP",
+   "ref": "fold-metric-reset",
+   "status": "SOURCE_QUOTED_PARTIAL[metric component only: h = g - ...; q_metric = 1; full reset NOT_COMPUTABLE (AD-214)]",
+   "class": "CONDITIONAL",
+   "dependency": "-",
+   "note": "metric-projection-reset SINGLE (h = g - n n^T)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8134",
+   "kind": "XOP",
+   "ref": "fold-metric-reset|[4, 0, 1, 1, 1, 3, 0, 0]",
+   "status": "SOURCE_QUOTED_PARTIAL[metric component only: h = g - ...; q_metric = 1; full reset NOT_COMPUTABLE (AD-214)]",
+   "class": "CONDITIONAL",
+   "dependency": "T8133",
+   "note": "kernel dim = rank Pi; full q_event NOT_COMPUTABLE",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8135",
+   "kind": "CHAIN",
+   "ref": "ConstrainedEvolutionSystem.kasner-scalar-system(I1) > reset-constraint-transport",
+   "status": "CONSTRAINTS_PRESERVED[L_F h_j in (h_1..h_k) over Q, 2 certificates]",
+   "class": "PROVEN",
+   "dependency": "T8133",
+   "note": "projected-metric constraint transport (projection is not KK reduction)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8136",
+   "kind": "XOP",
+   "ref": "fold-hard-core-test|[4, 0, 1, 1, 1, 3, 0]",
+   "status": "HARD_CORE_TEST[q_source = 1 (HARD_CORE, Q99-3.7.1a); q_sel = 3: SINGLE non-unique, PROJECTOR tension]",
+   "class": "PROVEN",
+   "dependency": "T8133",
+   "note": "SINGLE completion moduli S^2 / RP^2 on q_sel = 3; PROJECTOR tension",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8137",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#firstHitAndTrigger",
+   "status": "Session100CriticalDerivationTest#firstHitAndTrigger",
+   "class": "CONDITIONAL",
+   "dependency": "-",
+   "note": "first-hit operation (FIXTURE I1 content 61; not used in STRICT)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8138",
+   "kind": "CHAIN",
+   "ref": "ConstrainedEvolutionSystem.kasner-scalar-system(I1) > first-hit",
+   "status": "BY_CONSTRUCTION[initial datum on Sigma: chi(initial) = 1; E1 vacuous on this instance (E29)]",
+   "class": "CONDITIONAL",
+   "dependency": "T8137",
+   "note": "E29 repair: S99 on-Sigma E1 relabelled BY_CONSTRUCTION",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8139",
+   "kind": "CHAIN",
+   "ref": "ConstrainedEvolutionSystem.kasner-scalar-system(I1) > fold-reset-map",
+   "status": "NATIVE_RESET_ABSENT[q_event^native NOT_COMPUTABLE]; comparators 4 (q_event^cmp = spatial fibre dimension n - rank, coordinate-free)",
+   "class": "NOT_DERIVED",
+   "dependency": "-",
+   "note": "RVM: energy exchange not equated with entropy transfer (EoS, T, Weyl entropy absent)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8140",
+   "kind": "XOP",
+   "ref": "fold-selection-subspace|[4, 0, 1, 1, 1, 3, 0]",
+   "status": "E_MIN[q_sel = 3, lambda_min = 1/4, U# = g^-1 U; LEAST_OCCUPANCY_READING]",
+   "class": "UNDERDETERMINED",
+   "dependency": "T8082",
+   "note": "no-map update: selection resolves the S99 axis only where q_sel = 1; (1,1,1,3) leaves S^2 moduli",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8141",
+   "kind": "CHECK",
+   "ref": "NR1,FH",
+   "status": "checker NR1,FH*: 7/7",
+   "class": "PROVEN",
+   "dependency": "T8133-T8140",
+   "note": "independent checker / mutants Block D",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8142",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#metricResetBothCompletions",
+   "status": "Session100CriticalDerivationTest#metricResetBothCompletions",
+   "class": "PROVEN",
+   "dependency": "T8133-T8141",
+   "note": "registration and Block D ledger",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8143",
+   "kind": "CHAIN",
+   "ref": "FiniteCategory.invariant-plane-variety",
+   "status": "INV2_VARIETY[17 components: 2 DETERMINED, 14 MODULI, 1 OBSTRUCTED (empty), 0 UNDERDETERMINED]",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "FiniteCategoryAlgebra extended after ccdrFinitePaths (initialization order fixed)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8144",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#p7InvariantPlanesAndExtension",
+   "status": "Session100CriticalDerivationTest#p7InvariantPlanesAndExtension",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "LocalCarrierAtlas: 16 complexes, 17 components, 13 shared fibres",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8145",
+   "kind": "CHAIN",
+   "ref": "LocalCarrierAtlas.p7-atlas > equivariant-transport",
+   "status": "EQUIVARIANT_TRANSPORT[native polar transport on spanning forests of 17 components; 2 singular edge(s) excluded]",
+   "class": "PROVEN",
+   "dependency": "T8144",
+   "note": "EquivariantLocalCarrierDescentAlgebra",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8146",
+   "kind": "OP",
+   "ref": "q-invariant-plane-variety",
+   "status": "INV2_VARIETY[17 components: 2 DETERMINED, 14 MODULI, 1 OBSTRUCTED (empty), 0 UNDERDETERMINED]",
+   "class": "PROVEN",
+   "dependency": "T8145",
+   "note": "invariant-plane variety: 2 DETERMINED / 14 MODULI / 1 OBSTRUCTED",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8147",
+   "kind": "CHECK",
+   "ref": "P7.moduli_dims",
+   "status": "checker P7.moduli_dims*: 1/1",
+   "class": "PROVEN",
+   "dependency": "T8146",
+   "note": "fifteen component varieties: 10 x dim 6, 4 x dim 2, 1 empty",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8148",
+   "kind": "OP",
+   "ref": "q-extension",
+   "status": "Q_EXTENSION[8 of 81 vertices determined (unique invariant plane on their component); others MODULI / OBSTRUCTED / off-component, not filled (AD-215)]",
+   "class": "PROVEN",
+   "dependency": "T8146",
+   "note": "Q non-root extension: 8 of 81 vertices determined, no assignment",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8149",
+   "kind": "OP",
+   "ref": "p7-path-independence",
+   "status": "PATH_INDEPENDENCE[10 of 17 components with trivial holonomy (every plane path independent); others: exactly Inv_2; glued atlas: 2 component(s); cycle basis complete true]",
+   "class": "PROVEN",
+   "dependency": "T8145",
+   "note": "full path-groupoid independence on fundamental cycles",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8150",
+   "kind": "OP",
+   "ref": "q-fibre-product",
+   "status": "Q_FIBRE_PRODUCT_EMPTY[13 shared fibres: 6 empty, 1 unique, 6 moduli]",
+   "class": "PATH_DEPENDENT_OR_NO_GO",
+   "dependency": "T8146",
+   "note": "Q fibre product: 6 empty, 1 unique, 6 moduli",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8151",
+   "kind": "OP",
+   "ref": "q-descent-determined",
+   "status": "Q_FIBRE_PRODUCT_EMPTY[13 shared fibres: 6 empty, 1 unique, 6 moduli]",
+   "class": "PATH_DEPENDENT_OR_NO_GO",
+   "dependency": "T8150",
+   "note": "QD1",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8152",
+   "kind": "CHAIN",
+   "ref": "LocalCarrierAtlas.p7-atlas > overlap-compare",
+   "status": "OVERLAP_RECOUNT[277 pairs (S99: 277); by reason {BOTH_MODULI=197, BOTH_UNIQUE=1, ONE_EMPTY_INV2=34, UNIQUE_AND_MODULI=45}; S99 certified 1]",
+   "class": "PROVEN",
+   "dependency": "T8145",
+   "note": "overlap recount 277",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8153",
+   "kind": "CHAIN",
+   "ref": "LocalCarrierAtlas.p7-atlas > cocycle",
+   "status": "GROUPOID_COCYCLE_NONTRIVIAL[16 of 39 fundamental-cycle holonomies non-identity on the glued atlas; no Cech H^1 assigned]",
+   "class": "PROVEN",
+   "dependency": "T8149",
+   "note": "cocycle 16 of 39 non-identity",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8154",
+   "kind": "OP",
+   "ref": "p7-descent",
+   "status": "Q_DESCENT_OBSTRUCTED[glued atlas of 16 complexes: component through 26 fibres has empty Inv_2 ((1,1)(4,1))]",
+   "class": "PATH_DEPENDENT_OR_NO_GO",
+   "dependency": "T8153",
+   "note": "global descent obstructed (also without CX15)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8155",
+   "kind": "CHAIN",
+   "ref": "LocalCarrierAtlas.p7-atlas > edge-selector-compatibility",
+   "status": "EDGE_SELECTOR_DATA_ABSENT[no native A1 edge selector on P7-S99]",
+   "class": "NOT_DERIVED",
+   "dependency": "T8154",
+   "note": "no native A1 edge selector",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8156",
+   "kind": "CHAIN",
+   "ref": "LocalCarrierAtlas.p7-atlas > obstruction-witness",
+   "status": "Q_DESCENT_OBSTRUCTED[pairwise: 19 of 120 complex pairs obstructed]",
+   "class": "PATH_DEPENDENT_OR_NO_GO",
+   "dependency": "T8154",
+   "note": "no-assignment scan: 19 of 120 pairs obstructed",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8157",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#a3SelectorTheorem",
+   "status": "Session100CriticalDerivationTest#a3SelectorTheorem",
+   "class": "PROVEN",
+   "dependency": "T8154",
+   "note": "A3 selector theorem specification",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8158",
+   "kind": "CHECK",
+   "ref": "A3.5_candidates",
+   "status": "checker A3.5_candidates*: 1/1",
+   "class": "PROVEN",
+   "dependency": "T8157",
+   "note": "five A3 candidates evaluated",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8159",
+   "kind": "CHECK",
+   "ref": "A3.invariant_distinction",
+   "status": "checker A3.invariant_distinction*: 1/1",
+   "class": "PROVEN",
+   "dependency": "T8158",
+   "note": "A3 equivariance column",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8160",
+   "kind": "CHECK",
+   "ref": "A3.descent_evidence_hash",
+   "status": "checker A3.descent_evidence_hash*: 1/1",
+   "class": "PROVEN",
+   "dependency": "T8158",
+   "note": "A3 existence / uniqueness tied to the run's descent hash",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8161",
+   "kind": "OP",
+   "ref": "a3-selector-theorem",
+   "status": "A3_NOT_SELECTED[5 candidate selectors, each A3_TARGET_SHAPED with its failing condition; constructor: A3_FINITE_MAP_NOT_DERIVED]",
+   "class": "NOT_DERIVED",
+   "dependency": "T8158-T8160",
+   "note": "A3_NOT_SELECTED",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8162",
+   "kind": "CHAIN",
+   "ref": "FiniteDiracModuli(Q(i)).jgammad-constructor-input",
+   "status": "NOT_APPLICABLE[J / gamma / D constructor input absent: A3_FINITE_MAP_NOT_DERIVED]",
+   "class": "NOT_DERIVED",
+   "dependency": "T8161",
+   "note": "spectral constructor rerun: no selector output (A3_FINITE_MAP_NOT_DERIVED)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8163",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#p7PathIndependenceAndDescent",
+   "status": "Session100CriticalDerivationTest#p7PathIndependenceAndDescent",
+   "class": "PROVEN",
+   "dependency": "T8143-T8162",
+   "note": "descent / Q / A3 family registered",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8164",
+   "kind": "CHAIN",
+   "ref": "LocalCarrierAtlas.p7-atlas > descent-uniqueness",
+   "status": "Q_DESCENT_OBSTRUCTED[glued atlas of 16 complexes: component through 26 fibres has empty Inv_2 ((1,1)(4,1))]",
+   "class": "PATH_DEPENDENT_OR_NO_GO",
+   "dependency": "T8163",
+   "note": "graph rejections descent / A3: no local choice made",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8165",
+   "kind": "CHECK",
+   "ref": "P7,A3",
+   "status": "checker P7,A3*: 19/19",
+   "class": "PROVEN",
+   "dependency": "T8146-T8161",
+   "note": "independent checker Block E",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8166",
+   "kind": "VERIFY",
+   "ref": "mutants:E",
+   "status": "verifier mutants:E",
+   "class": "PROVEN",
+   "dependency": "T8165",
+   "note": "Block E mutants killed",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8167",
+   "kind": "FILE",
+   "ref": "docs/audit/P7_DESCENT_A3_S100.md",
+   "status": "docs/audit/P7_DESCENT_A3_S100.md",
+   "class": "PROVEN",
+   "dependency": "T8143-T8166",
+   "note": "Block E ledger",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8168",
+   "kind": "XOP",
+   "ref": "RootSystem(A-G).kac-coordinates|m=4",
+   "status": "KAC_COORDINATES[m = 4: 10 solutions of s0 + sum a_i s_i = m, 7 primitive; SCAN]",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "RootSystemAlgebra Kac extension",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8169",
+   "kind": "CHAIN",
+   "ref": "RootSystem(A-G).grading-by-labels",
+   "status": "KAC_GRADING[m = 5, g0 = A4+A4, g1 = 1 constituent(s) of total dim 50, complex; SCAN]",
+   "class": "PROVEN",
+   "dependency": "T8168",
+   "note": "grade-zero subalgebra",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8170",
+   "kind": "XOP",
+   "ref": "e8-graded-constituents|[0, 1, 0, 0, 0, 0, 0, 0, 0]",
+   "status": "KAC_GRADING[m = 2, g0 = D8, g1 = 1 constituent(s) of total dim 128, self-conjugate on the semisimple part; SCAN]",
+   "class": "PROVEN",
+   "dependency": "T8169",
+   "note": "graded root pieces: D8, g1 = 128",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8171",
+   "kind": "CHAIN",
+   "ref": "MatrixLie(Q).graded-constituents",
+   "status": "KAC_GRADING[m = 5, g0 = A4+A4, g1 = 1 constituent(s) of total dim 50, complex; SCAN]",
+   "class": "PROVEN",
+   "dependency": "T8169",
+   "note": "MatrixLieRepresentationAlgebra constituents",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8172",
+   "kind": "XOP",
+   "ref": "e8-graded-constituents|[0, 0, 0, 0, 0, 0, 0, 0, 1]",
+   "status": "KAC_GRADING[m = 2, g0 = A1+E7, g1 = 1 constituent(s) of total dim 112, self-conjugate on the semisimple part; SCAN]",
+   "class": "PROVEN",
+   "dependency": "T8170",
+   "note": "graded self-conjugacy: A1+E7 g1 = 112",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8173",
+   "kind": "OP",
+   "ref": "e8-graded-anomaly",
+   "status": "ANOMALOUS_SCAN[m = 5, g0 = A4+A4; factor^3 false, factor^2-center true, center^3 true, grav true; SCAN]",
+   "class": "NOT_DERIVED",
+   "dependency": "T8171",
+   "note": "full applicable anomaly tests on A4+A4 (anomalous, SCAN)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8174",
+   "kind": "CHECK",
+   "ref": "E8.raw_per_order",
+   "status": "checker E8.raw_per_order*: 1/1",
+   "class": "PROVEN",
+   "dependency": "T8168",
+   "note": "scan orders 2-10",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8175",
+   "kind": "OP",
+   "ref": "e8-kac-scan",
+   "status": "KAC_SCAN_COMPLETE[orders 2..16: 3285 Kac coordinates, 3080 primitive classes analysed; 56 g0 types; 163 with g1 = 0; among nonempty g1: 561 self-conjugate (semisimple part), 2 anomaly-free (cubic + mixed gravitational); consistency failures 0; all SCAN, NATIVE-INDUCED 0]",
+   "class": "PROVEN",
+   "dependency": "T8168",
+   "note": "scan orders 11-16; 3285 raw / 3080 primitive",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8176",
+   "kind": "CHECK",
+   "ref": "E8.no_native_induced",
+   "status": "checker E8.no_native_induced*: 1/1",
+   "class": "NOT_DERIVED",
+   "dependency": "T8175",
+   "note": "native-induced classification: 0 NATIVE-INDUCED (no carrier induction certificate)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8177",
+   "kind": "CHECK",
+   "ref": "E8.multiplicity_not_family",
+   "status": "checker E8.multiplicity_not_family*: 1/1",
+   "class": "PROVEN",
+   "dependency": "T8175",
+   "note": "multiplicity report (not read as family number)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8178",
+   "kind": "XOP",
+   "ref": "e8-graded-constituents|[1, 0, 0, 0, 0, 0, 0, 0, 1]",
+   "status": "KAC_GRADING[m = 3, g0 = E7 + u(1)^1, g1 = 2 constituent(s) of total dim 57, self-conjugate on the semisimple part; SCAN]",
+   "class": "PROVEN",
+   "dependency": "T8173",
+   "note": "anomaly-qualified chiral candidates: E7 + u(1), g1 = 57 (SCAN)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8179",
+   "kind": "OP",
+   "ref": "e8-graded-anomaly",
+   "status": "ANOMALOUS_SCAN[m = 5, g0 = A4+A4; factor^3 false, factor^2-center true, center^3 true, grav true; SCAN]",
+   "class": "NOT_DERIVED",
+   "dependency": "T8176",
+   "note": "E8 -> SM recompute NOT_APPLICABLE (no native-induced grading)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8180",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#e8KacScan",
+   "status": "Session100CriticalDerivationTest#e8KacScan",
+   "class": "PROVEN",
+   "dependency": "T8175",
+   "note": "non-insertion scan: no hardcoded hypercharge / family count",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8181",
+   "kind": "CHAIN",
+   "ref": "LocalBRSTComplex(Q).anomaly-descent",
+   "status": "ANOMALOUS_SCAN[m = 5, g0 = A4+A4; factor^3 false, factor^2-center true, center^3 true, grav true; SCAN]",
+   "class": "NOT_DERIVED",
+   "dependency": "T8173",
+   "note": "LocalBRSTCohomologyAlgebra extension",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8182",
+   "kind": "XOP",
+   "ref": "e8-kac-scan|[2, 16, 100]",
+   "status": "SEARCH_INCOMPLETE[cap 100 < raw 3285; orders 2..16: 3285 Kac coordinates, 85 primitive classes analysed; 27 g0 types; 2 with g1 = 0; among nonempty g1: 20 self-conjugate (semisimple part), 2 anomaly-free (cubic + mixed gravitational); consistency failures 0; all SCAN, NATIVE-INDUCED 0]",
+   "class": "UNDERDETERMINED",
+   "dependency": "T8175",
+   "note": "KacGradingResult: cap hit => SEARCH_INCOMPLETE",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8183",
+   "kind": "CHECK",
+   "ref": "E8.A4+A4_record",
+   "status": "checker E8.A4+A4_record*: 1/1",
+   "class": "PROVEN",
+   "dependency": "T8168-T8182",
+   "note": "E8 family registered; A4+A4 record",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8184",
+   "kind": "CHECK",
+   "ref": "E8.",
+   "status": "checker E8.*: 18/18",
+   "class": "PROVEN",
+   "dependency": "T8175",
+   "note": "independent E8 checker (root system rebuilt from Cartan matrix)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8185",
+   "kind": "FILE",
+   "ref": "docs/audit/E8_KAC_SCAN_S100.md",
+   "status": "docs/audit/E8_KAC_SCAN_S100.md",
+   "class": "PROVEN",
+   "dependency": "T8168-T8184",
+   "note": "E8 budget and ledger",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8186",
+   "kind": "FILE",
+   "ref": "docs/audit/evidence/session100/preregistration/SOURCE_QUOTES_S100.json",
+   "status": "docs/audit/evidence/session100/preregistration/SOURCE_QUOTES_S100.json",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "KA1 quote decomposition (Q99-3.7.1c)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8187",
+   "kind": "OP",
+   "ref": "fold-kk-action-criterion",
+   "status": "CRITERION_PARTIAL[2 of 6 criteria source-quoted; Killing field, action and truncation ABSENT; adoption NOT YET]",
+   "class": "NOT_DERIVED",
+   "dependency": "T8186",
+   "note": "KA1 criterion partial: 2 of 6 source-quoted",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8188",
+   "kind": "OP",
+   "ref": "p7-fermionic-realization",
+   "status": "FERMIONIC_REALIZATION_NOT_DERIVED[gauge rep CONDITIONAL; carrier BOSONIC_DIMENSION_MATCH_ONLY; Lorentz BLOCKED (product lemma exact, conditional); chirality NOT_DERIVED; J/gamma/D NOT_APPLICABLE]",
+   "class": "NOT_DERIVED",
+   "dependency": "-",
+   "note": "fermionic five-way record",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8189",
+   "kind": "CHECK",
+   "ref": "FR.five_components",
+   "status": "checker FR.five_components*: 1/1",
+   "class": "CONDITIONAL",
+   "dependency": "T8188",
+   "note": "gauge representation provenance CONDITIONAL",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8190",
+   "kind": "CHAIN",
+   "ref": "LocalCarrierAtlas.p7-atlas > fermionic-carrier-descent",
+   "status": "FERMIONIC_CARRIER_ABSENT[no fermionic state carrier on the P7 fibres (BOSONIC_DIMENSION_MATCH_ONLY)]",
+   "class": "NOT_DERIVED",
+   "dependency": "T8188",
+   "note": "fermionic state carrier absent (bosonic dimension match only)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8191",
+   "kind": "OP",
+   "ref": "p7-lorentz-compatibility",
+   "status": "LORENTZ_BLOCKED[no native Lorentz datum; exact real Cl(3,1) product lemma holds conditionally on an external spinor factor]",
+   "class": "NOT_DERIVED",
+   "dependency": "T8188",
+   "note": "Lorentz compatibility blocked (product lemma exact, conditional)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8192",
+   "kind": "CHECK",
+   "ref": "FR.not_derived",
+   "status": "checker FR.not_derived*: 1/1",
+   "class": "NOT_DERIVED",
+   "dependency": "T8190",
+   "note": "chirality of actual representation not derived (no certified grading)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8193",
+   "kind": "CHECK",
+   "ref": "FR.Cl(3,1)",
+   "status": "checker FR.Cl(3,1)*: 1/1",
+   "class": "CONDITIONAL",
+   "dependency": "T8191",
+   "note": "Dirac / real structure only on the conditional product carrier",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8194",
+   "kind": "CHECK",
+   "ref": "FR.lemma_matches",
+   "status": "checker FR.lemma_matches*: 1/1",
+   "class": "NOT_DERIVED",
+   "dependency": "T8190",
+   "note": "fermionic carrier descent: absent remains absent",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8195",
+   "kind": "OP",
+   "ref": "fold-fibre-spin-lift",
+   "status": "SPIN_LIFTS[T^1: 2 spin structures (H^1(T^1; Z/2)), all retained; no native selection]",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "SpinGeometryAlgebra extension: all spin structures retained",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8196",
+   "kind": "CHECK",
+   "ref": "KA1.2_of_6",
+   "status": "checker KA1.2_of_6*: 1/1",
+   "class": "NOT_DERIVED",
+   "dependency": "T8187",
+   "note": "equivariant Dirac NOT_APPLICABLE (KA1 not met)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8197",
+   "kind": "OP",
+   "ref": "fold-burst-index",
+   "status": "BURST_INDEX[T^6: 0 (flat torus, no flux: A-hat genus vanishes); no chirality from the burst]",
+   "class": "PROVEN",
+   "dependency": "T8195",
+   "note": "index transport along burst: T^6 index 0; T^1 UNDEFINED",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8198",
+   "kind": "CHECK",
+   "ref": "E8.A4+A4_anomalous",
+   "status": "checker E8.A4+A4_anomalous*: 1/1",
+   "class": "NOT_DERIVED",
+   "dependency": "T8176",
+   "note": "anomalies on derived pieces NOT_APPLICABLE (no derived carrier); A4+A4 diagnostic only",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8199",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#constrainedEvolutionSystemAdditions",
+   "status": "Session100CriticalDerivationTest#constrainedEvolutionSystemAdditions",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "E33 completion audit: six algebra extensions added",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8200",
+   "kind": "XOP",
+   "ref": "fold-fibre-spin-lift|[6]",
+   "status": "SPIN_LIFTS[T^6: 64 spin structures (H^1(T^6; Z/2)), all retained; no native selection]",
+   "class": "PROVEN",
+   "dependency": "T8199",
+   "note": "ExceptionalLie / EquivariantIndex consolidation: one op path per spin lift",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8201",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#fermionicRealizationAndChiral",
+   "status": "Session100CriticalDerivationTest#fermionicRealizationAndChiral",
+   "class": "PROVEN",
+   "dependency": "T8188-T8200",
+   "note": "typed result v2",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8202",
+   "kind": "CHAIN",
+   "ref": "SpinAtlas(Q).fold-fibre-spin-lift",
+   "status": "SPIN_LIFTS[T^2: 4 spin structures (H^1(T^2; Z/2)), all retained; no native selection]",
+   "class": "PROVEN",
+   "dependency": "T8201",
+   "note": "registration chiral / fermion; gauge table rejected as fermionic carrier",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8203",
+   "kind": "CHECK",
+   "ref": "FR,SP,KA1",
+   "status": "checker FR,SP,KA1*: 11/11",
+   "class": "PROVEN",
+   "dependency": "T8186-T8202",
+   "note": "independent checker Block G",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8204",
+   "kind": "VERIFY",
+   "ref": "mutants:G",
+   "status": "verifier mutants:G",
+   "class": "PROVEN",
+   "dependency": "T8203",
+   "note": "Block G mutants killed",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8205",
+   "kind": "FILE",
+   "ref": "docs/audit/CHIRAL_SECTOR_S100.md",
+   "status": "docs/audit/CHIRAL_SECTOR_S100.md",
+   "class": "PROVEN",
+   "dependency": "T8186-T8204",
+   "note": "Block G regression / ledger",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8206",
+   "kind": "TEST",
+   "ref": "Session100CriticalDerivationTest#sst100ModesAndGate",
+   "status": "Session100CriticalDerivationTest#sst100ModesAndGate",
+   "class": "PROVEN",
+   "dependency": "T8076-T8205",
+   "note": "SST100Inputs: same-run typed entries with hashes",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8207",
+   "kind": "CHECK",
+   "ref": "SST.inputs_hash_ok",
+   "status": "checker SST.inputs_hash_ok*: 1/1",
+   "class": "PROVEN",
+   "dependency": "T8206",
+   "note": "10 arrow certificates, each with its exact obstruction",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8208",
+   "kind": "SST",
+   "ref": "STRICT",
+   "status": "STRICT: 0/10 closed",
+   "class": "NOT_DERIVED",
+   "dependency": "T8207",
+   "note": "STRICT gate 0/10",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8209",
+   "kind": "SST",
+   "ref": "SPLIT_ALL",
+   "status": "SPLIT_ALL: 1/10 closed",
+   "class": "CONDITIONAL",
+   "dependency": "T8207",
+   "note": "SPLIT_ALL 1/10 (separate; AD-85 pending)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8210",
+   "kind": "SST",
+   "ref": "FIXTURE",
+   "status": "FIXTURE: 0/10 closed",
+   "class": "PROVEN",
+   "dependency": "T8207",
+   "note": "FIXTURE record separate: 0/10, fixture gate false",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8211",
+   "kind": "CHECK",
+   "ref": "SST.STRICT_0/10",
+   "status": "checker SST.STRICT_0/10*: 1/1",
+   "class": "NOT_DERIVED",
+   "dependency": "T8208",
+   "note": "common origin not derived",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8212",
+   "kind": "CHECK",
+   "ref": "R1.hash",
+   "status": "checker R1.hash*: 30/30",
+   "class": "PROVEN",
+   "dependency": "T8206",
+   "note": "evidence granularity: per-op hashes",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8213",
+   "kind": "MAVEN",
+   "ref": "s98",
+   "status": "Maven chunk s98: 10 tests, 0 failing",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "regressions S93-S99 (chunks s99 .. s70_79)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8214",
+   "kind": "CHECK",
+   "ref": "R1.upstream",
+   "status": "checker R1.upstream*: 22/22",
+   "class": "PROVEN",
+   "dependency": "T8206",
+   "note": "architecture acceptance: same-run upstream links",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8215",
+   "kind": "MAVEN",
+   "ref": "focused",
+   "status": "Maven chunk focused: 19 tests, 0 failing",
+   "class": "PROVEN",
+   "dependency": "T8214",
+   "note": "Maven focused on FINAL groupimp tree",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8216",
+   "kind": "MAVEN",
+   "ref": "all1880",
+   "status": "Maven chunk all1880: 1 tests, 1 failing (known pre-existing NPE)",
+   "class": "PROVEN",
+   "dependency": "T8215",
+   "note": "Maven regression chunks (all1880 known NPE classified)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8217",
+   "kind": "CHECK",
+   "ref": "",
+   "status": "checker all*: 219/219",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "independent checker (all families)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8218",
+   "kind": "VERIFY",
+   "ref": "checks",
+   "status": "verifier checks",
+   "class": "PROVEN",
+   "dependency": "T8217",
+   "note": "verifier",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8219",
+   "kind": "VERIFY",
+   "ref": "mutants",
+   "status": "verifier mutants",
+   "class": "PROVEN",
+   "dependency": "T8218",
+   "note": "mutation suite",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8220",
+   "kind": "FILE",
+   "ref": "mathematics-coverage/index.json",
+   "status": "mathematics-coverage/index.json",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "coverage shards",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8221",
+   "kind": "REL",
+   "ref": "check_public_tree100.py",
+   "status": "release record check_public_tree100.py",
+   "class": "PROVEN",
+   "dependency": "T8224",
+   "note": "public-tree profile",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8222",
+   "kind": "REL",
+   "ref": "WEB_UPLOAD_FIXUP_S100.md",
+   "status": "release record WEB_UPLOAD_FIXUP_S100.md",
+   "class": "PROVEN",
+   "dependency": "T8224",
+   "note": "public delta and fixup",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8223",
+   "kind": "REL",
+   "ref": "session100.bundle",
+   "status": "release record session100.bundle",
+   "class": "PROVEN",
+   "dependency": "T8224",
+   "note": "bundle (all refs)",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8224",
+   "kind": "REL",
+   "ref": "reproduce100.sh",
+   "status": "release record reproduce100.sh",
+   "class": "PROVEN",
+   "dependency": "T8215-T8220",
+   "note": "release fixpoint",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8225",
+   "kind": "FILE",
+   "ref": "docs/audit/FOLD_EVENT_THEOREM_S100.md",
+   "status": "docs/audit/FOLD_EVENT_THEOREM_S100.md",
+   "class": "PROVEN",
+   "dependency": "T8076-T8142",
+   "note": "fold-event theorem document",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8226",
+   "kind": "FILE",
+   "ref": "docs/audit/P7_DESCENT_A3_S100.md",
+   "status": "docs/audit/P7_DESCENT_A3_S100.md",
+   "class": "PROVEN",
+   "dependency": "T8143-T8167",
+   "note": "cascade and P7 documents",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8227",
+   "kind": "REL",
+   "ref": "RELEASE_S100.json",
+   "status": "release record RELEASE_S100.json",
+   "class": "PROVEN",
+   "dependency": "T8224",
+   "note": "report, handoff, release manifest",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8228",
+   "kind": "REL",
+   "ref": "hash-consistency",
+   "status": "release record hash-consistency",
+   "class": "PROVEN",
+   "dependency": "T8227",
+   "note": "hash consistency across report / handoff / manifest",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8229",
+   "kind": "FILE",
+   "ref": "docs/audit/AUTHOR_QUESTIONS_S100.md",
+   "status": "docs/audit/AUTHOR_QUESTIONS_S100.md",
+   "class": "PROVEN",
+   "dependency": "-",
+   "note": "AD-224 onward",
+   "evidence_ok": true
+  },
+  {
+   "task": "T8230",
+   "kind": "REL",
+   "ref": "terminal",
+   "status": "release record terminal",
+   "class": "PROVEN",
+   "dependency": "T8061-T8229",
+   "note": "terminal: next pointer T8231",
+   "evidence_ok": true
+  }
+ ]
+}
