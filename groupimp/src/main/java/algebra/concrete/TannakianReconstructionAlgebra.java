@@ -31,5 +31,6 @@ public final class TannakianReconstructionAlgebra extends ConcreteAlgebra<Tannak
         law("tensor and direct-sum are associative up to the canonical reordering of words; dual is an involution on objects; dimension is multiplicative under tensor and additive under direct-sum.");
         law("reconstruct-lie(A) is the dimension of the image of g_T (stabiliser of the frozen native tensors) in End(A); compact-form(A) holds iff g_T acts by anti-Hermitian matrices.");
         law("add-tensor-premise uses the coordinate plane span(e1, e2) as a PREMISE (not derived from the native data): its value is labelled premise-dependent.");
+            CCDRFinitePathSession99Operations.extendTannakian(this, m); // Session 99 section 6.5 extension
     }
 }

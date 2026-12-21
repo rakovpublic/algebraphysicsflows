@@ -44,6 +44,19 @@ public final class FoldEventRankAnalysis {
         int qe = ord.size(); List<String> as = new ArrayList<>(); as.add("FIXTURE values chi0, f, gamma = " + Arrays.toString(fixture)); as.add("immediate re-trigger branch tau_retrigger < tau_relax assumed for the chain (timing order UNDERDETERMINED)");
         String st = "AVALANCHE_CONDITIONAL[q_eff = " + qe + " <= D - 4 = " + (d - 4) + " by the source endpoint rule (terminal 5 -> 4, Q-3.7.2c); timing order TIMING_ORDER_UNDERDETERMINED; couplings/residues fixture-only]";
         return new AvalancheResult("fold-avalanche", DerivationProvenance.FIXTURE, st, as, Arrays.asList("Q-3.7.2c"), d, l.clone(), ord.stream().mapToInt(Integer::intValue).toArray(), chi.toArray(new Rational[0]), qe, true, "TIMING_ORDER_UNDERDETERMINED"); }
+    /**
+     * Session 99 (E28 repair, AD-205): adapter from a fold-cascade-recurrence result (SHORTEST_EXTENT, RETRIGGER_BEFORE_RELAX, constant FIXTURE couplings) to the S97 AvalancheResult type.
+     * The cascade is computed by the registered fold-cascade-recurrence operation; this adapter only re-indexes the per-stage axes (indices into the shrinking extent list) to the original
+     * axes and copies chi and the event count. The S97 status/assumption text is kept so the JSON (and its hash) is unchanged.
+     */
+    public static AvalancheResult fromCascade(int d, Rational[] l, Rational[] fixture, StructuralResults.CascadeResult cr) {
+        if (cr == null || !cr.valid()) throw MathFailure.invalid("fold-avalanche adapter: a valid typed CascadeResult is required");
+        if (!"SHORTEST_EXTENT".equals(cr.s("selection_rule")) || !"RETRIGGER_BEFORE_RELAX".equals(cr.s("timing_branch")) || cr.i("D") != d) throw MathFailure.invalid("fold-avalanche adapter: cascade must use SHORTEST_EXTENT, RETRIGGER_BEFORE_RELAX and the same D");
+        List<Integer> alive = new ArrayList<>(); for (int i = 0; i < l.length; i++) alive.add(i); List<Integer> ord = new ArrayList<>(); for (Map<String, Object> st : cr.<Map<String, Object>>list("stages")) ord.add(alive.remove((int) (Integer) st.get("axis")));
+        Rational[] chi = cr.rats("chi"); int qe = cr.i("events"); if (ord.size() != qe || chi.length != qe + 1) throw MathFailure.invalid("fold-avalanche adapter: stage/chi mismatch");
+        List<String> as = new ArrayList<>(); as.add("FIXTURE values chi0, f, gamma = " + Arrays.toString(fixture)); as.add("immediate re-trigger branch tau_retrigger < tau_relax assumed for the chain (timing order UNDERDETERMINED)");
+        String st = "AVALANCHE_CONDITIONAL[q_eff = " + qe + " <= D - 4 = " + (d - 4) + " by the source endpoint rule (terminal 5 -> 4, Q-3.7.2c); timing order TIMING_ORDER_UNDERDETERMINED; couplings/residues fixture-only]";
+        return new AvalancheResult("fold-avalanche", DerivationProvenance.FIXTURE, st, as, Arrays.asList("Q-3.7.2c"), d, l.clone(), ord.stream().mapToInt(Integer::intValue).toArray(), chi, qe, true, "TIMING_ORDER_UNDERDETERMINED"); }
     /** Event rank from the typed update operator (typed flow input). */
     public static EventRankResult eventRank(UpdateOperatorResult u) {
         if (!UpdateOperatorResult.isValid(u)) throw MathFailure.invalid("event rank: a valid typed update-operator result is required");

@@ -34,6 +34,7 @@ public final class EquivariantIndexAlgebra extends ConcreteAlgebra<IndexProblem>
         law("equivariant-index is defined only for a certified action on the cells, its canonical cochain lift and an equivariant operator (else INDEX_ACTION_NOT_DEFINED); characters equal the Lefschetz numbers at actual fixed cells; for a free action they vanish off the identity and the virtual index is (index/|G|) x Reg, which neither forces a zero ordinary index nor removes chirality.");
         law("eta-boundary: eta = signature of the declared symmetric boundary operator, h = dim ker, correction -(eta + h)/2; without a declared boundary BOUNDARY_INDEX_NOT_DEFINED.");
         law("spectral-flow-index is the spectral flow of a bifurcation-algebra family (no index without a native family).");
+            CCDRFinitePathSession99Operations.extendIndex(this, m); // Session 99 section 6.5 extension
     }
     @SuppressWarnings("unchecked") static List<int[]> cast(Object o) { return (List<int[]>) o; }
     static int whole(RationalVector v, int i) { if (i >= v.dimension()) throw MathFailure.invalid("argument too short"); Rational q = v.get(i); if (!q.denominator().equals(BigInteger.ONE)) throw MathFailure.invalid("integer entry expected"); return q.numerator().intValueExact(); }

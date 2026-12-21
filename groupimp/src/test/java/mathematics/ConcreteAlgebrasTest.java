@@ -505,6 +505,10 @@ public class ConcreteAlgebrasTest {
                 // FiniteSpacetimeExactTest, MandateFiniteDynamicsExactTest, CFSConstrainedExactTest,
                 // FiniteAlgebraFieldActionExactTest. Every added operation has native item/flow coverage.
             }
+            if(algebra==math.constrainedEvolutionEvents) {
+                count+=algebra.operations().size();
+                continue; // Session 99 mandatory algebra: every operation is dispatched through AlgebraFlow in Session99CriticalDerivationTest.
+            }
             if(algebra==math.equivariantBifurcation || algebra==math.spectralTripleDeformation || algebra==math.exceptionalLieRepresentation || algebra==math.equivariantIndex) {
                 count+=algebra.operations().size();
                 continue; // Session 98 algebras: every operation is dispatched through AlgebraFlow in Session98CriticalDerivationTest.

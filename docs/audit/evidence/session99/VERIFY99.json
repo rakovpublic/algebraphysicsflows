@@ -1,0 +1,1357 @@
+{
+ "session": 99,
+ "verifier": "tools/session99/verify_session99.py",
+ "pre_release": false,
+ "total": 218,
+ "passed": 218,
+ "failed": [],
+ "checks": [
+  {
+   "check": "R170",
+   "pass": true
+  },
+  {
+   "check": "N170",
+   "pass": true
+  },
+  {
+   "check": "R171",
+   "pass": true
+  },
+  {
+   "check": "N171",
+   "pass": true
+  },
+  {
+   "check": "R172",
+   "pass": true
+  },
+  {
+   "check": "N172",
+   "pass": true
+  },
+  {
+   "check": "R173",
+   "pass": true
+  },
+  {
+   "check": "N173",
+   "pass": true
+  },
+  {
+   "check": "R174",
+   "pass": true
+  },
+  {
+   "check": "N174",
+   "pass": true
+  },
+  {
+   "check": "R175",
+   "pass": true
+  },
+  {
+   "check": "N175",
+   "pass": true
+  },
+  {
+   "check": "R176",
+   "pass": true
+  },
+  {
+   "check": "N176",
+   "pass": true
+  },
+  {
+   "check": "R177",
+   "pass": true
+  },
+  {
+   "check": "N177",
+   "pass": true
+  },
+  {
+   "check": "R178",
+   "pass": true
+  },
+  {
+   "check": "N178",
+   "pass": true
+  },
+  {
+   "check": "R179",
+   "pass": true
+  },
+  {
+   "check": "N179",
+   "pass": true
+  },
+  {
+   "check": "R180",
+   "pass": true
+  },
+  {
+   "check": "N180",
+   "pass": true
+  },
+  {
+   "check": "R181",
+   "pass": true
+  },
+  {
+   "check": "N181",
+   "pass": true
+  },
+  {
+   "check": "L25",
+   "pass": true
+  },
+  {
+   "check": "M25",
+   "pass": true
+  },
+  {
+   "check": "L26",
+   "pass": true
+  },
+  {
+   "check": "M26",
+   "pass": true
+  },
+  {
+   "check": "L27",
+   "pass": true
+  },
+  {
+   "check": "M27",
+   "pass": true
+  },
+  {
+   "check": "L28",
+   "pass": true
+  },
+  {
+   "check": "M28",
+   "pass": true
+  },
+  {
+   "check": "L29",
+   "pass": true
+  },
+  {
+   "check": "M29",
+   "pass": true
+  },
+  {
+   "check": "L30",
+   "pass": true
+  },
+  {
+   "check": "M30",
+   "pass": true
+  },
+  {
+   "check": "L31",
+   "pass": true
+  },
+  {
+   "check": "M31",
+   "pass": true
+  },
+  {
+   "check": "L32",
+   "pass": true
+  },
+  {
+   "check": "M32",
+   "pass": true
+  },
+  {
+   "check": "L33",
+   "pass": true
+  },
+  {
+   "check": "M33",
+   "pass": true
+  },
+  {
+   "check": "L34",
+   "pass": true
+  },
+  {
+   "check": "M34",
+   "pass": true
+  },
+  {
+   "check": "L35",
+   "pass": true
+  },
+  {
+   "check": "M35",
+   "pass": true
+  },
+  {
+   "check": "L36",
+   "pass": true
+  },
+  {
+   "check": "M36",
+   "pass": true
+  },
+  {
+   "check": "L37",
+   "pass": true
+  },
+  {
+   "check": "M37",
+   "pass": true
+  },
+  {
+   "check": "L38",
+   "pass": true
+  },
+  {
+   "check": "M38",
+   "pass": true
+  },
+  {
+   "check": "L39",
+   "pass": true
+  },
+  {
+   "check": "M39",
+   "pass": true
+  },
+  {
+   "check": "SST.strict_0",
+   "pass": true
+  },
+  {
+   "check": "SST.split_1",
+   "pass": true
+  },
+  {
+   "check": "SST.fixture_0",
+   "pass": true
+  },
+  {
+   "check": "SST.arrow_ops",
+   "pass": true
+  },
+  {
+   "check": "SST.gate",
+   "pass": true
+  },
+  {
+   "check": "SST.fixture_gate_false",
+   "pass": true
+  },
+  {
+   "check": "SST.valid_hash",
+   "pass": true
+  },
+  {
+   "check": "SST.fixture_not_in_strict",
+   "pass": true
+  },
+  {
+   "check": "SST.fixture_separate_record",
+   "pass": true
+  },
+  {
+   "check": "SST.split_closes_kk_only",
+   "pass": true
+  },
+  {
+   "check": "SST.common_origin_not_derived",
+   "pass": true
+  },
+  {
+   "check": "SST.terminal_unchanged",
+   "pass": true
+  },
+  {
+   "check": "SST.ad97_not_yet",
+   "pass": true
+  },
+  {
+   "check": "ARROW.fold-event-theorem.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.fold-reset-map.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.fold-kk-reduce.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.fold-retrigger.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.fold-cascade-dynamics.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.q-global-descent.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.a3-native-fold-q-selector.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.a3-spectral-triple-constructor.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.e8-sm-chain.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "ARROW.fold-kk-action.strict_consistent",
+   "pass": true
+  },
+  {
+   "check": "PIPE.22_entries",
+   "pass": true
+  },
+  {
+   "check": "PIPE.selector_upstream",
+   "pass": true
+  },
+  {
+   "check": "PIPE.q_source_hard_core",
+   "pass": true
+  },
+  {
+   "check": "PIPE.E3_not_derived",
+   "pass": true
+  },
+  {
+   "check": "PIPE.no_map",
+   "pass": true
+  },
+  {
+   "check": "PIPE.retrigger_post_fold",
+   "pass": true
+  },
+  {
+   "check": "PIPE.timing_kept",
+   "pass": true
+  },
+  {
+   "check": "PIPE.relaxation_absent",
+   "pass": true
+  },
+  {
+   "check": "PIPE.ratio_definition",
+   "pass": true
+  },
+  {
+   "check": "PIPE.kk_non_vacuum_field_metric",
+   "pass": true
+  },
+  {
+   "check": "PIPE.selector_not_selected",
+   "pass": true
+  },
+  {
+   "check": "PIPE.kempf_model",
+   "pass": true
+  },
+  {
+   "check": "PIPE.constructor_not_derived",
+   "pass": true
+  },
+  {
+   "check": "PIPE.e8_77_classes",
+   "pass": true
+  },
+  {
+   "check": "PIPE.e8_non_conjugate_kept",
+   "pass": true
+  },
+  {
+   "check": "PIPE.e8_independent_counts",
+   "pass": true
+  },
+  {
+   "check": "PIPE.no_sm_subgroup",
+   "pass": true
+  },
+  {
+   "check": "PIPE.anomaly_on_derived",
+   "pass": true
+  },
+  {
+   "check": "PIPE.vinberg_scope",
+   "pass": true
+  },
+  {
+   "check": "OPS.cascade_D5_11",
+   "pass": true
+  },
+  {
+   "check": "OPS.no_failure",
+   "pass": true
+  },
+  {
+   "check": "OPS.all_valid",
+   "pass": true
+  },
+  {
+   "check": "OPS.torus_flat_zero",
+   "pass": true
+  },
+  {
+   "check": "OPS.torus_odd",
+   "pass": true
+  },
+  {
+   "check": "OPS.spin_both",
+   "pass": true
+  },
+  {
+   "check": "OPS.quiescence_truncated",
+   "pass": true
+  },
+  {
+   "check": "OPS.bkl_not_fold",
+   "pass": true
+  },
+  {
+   "check": "OPS.billiard_firewall",
+   "pass": true
+  },
+  {
+   "check": "OPS.h1_n3_10",
+   "pass": true
+  },
+  {
+   "check": "ALG.152_algebras",
+   "pass": true
+  },
+  {
+   "check": "ALG.ops_equal_catalog",
+   "pass": true
+  },
+  {
+   "check": "ALG.all_valid",
+   "pass": true
+  },
+  {
+   "check": "ALG.i1_17_ops",
+   "pass": true
+  },
+  {
+   "check": "ALG.bianchi_ii_not_integrable",
+   "pass": true
+  },
+  {
+   "check": "ALG.kinetic_metric_dewitt_I1",
+   "pass": true
+  },
+  {
+   "check": "ALG.retrigger_61_31",
+   "pass": true
+  },
+  {
+   "check": "ALG.spectral_axioms",
+   "pass": true
+  },
+  {
+   "check": "REP.E28_hash",
+   "pass": true
+  },
+  {
+   "check": "REP.E28_reroute_source",
+   "pass": true
+  },
+  {
+   "check": "REP.E24_typed",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[CCDRFinitePathSession99Operations]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[CCDRFinitePathSession99Operations]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[CCDRFinitePathSession99Operations]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[ConstrainedEvolutionEventAlgebra]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[ConstrainedEvolutionEventAlgebra]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[ConstrainedEvolutionEventAlgebra]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[A3SpectralBridge]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[A3SpectralBridge]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[A3SpectralBridge]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[E8SubsystemClassification]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[E8SubsystemClassification]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[E8SubsystemClassification]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[PolynomialIdealCertificates]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[PolynomialIdealCertificates]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[PolynomialIdealCertificates]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[QDescentTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[QDescentTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[QDescentTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[SST99Inputs]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[SST99Inputs]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[SST99Inputs]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[SST99Result]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[SST99Result]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[SST99Result]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[Session99Integration]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[Session99Integration]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[Session99Integration]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[Session99Pipeline]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[Session99Pipeline]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[Session99Pipeline]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[Session99TypedGraph]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[Session99TypedGraph]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[Session99TypedGraph]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[BianchiCosmology]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[BianchiCosmology]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[BianchiCosmology]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[ChiralSectorTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[ChiralSectorTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[ChiralSectorTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[ConstrainedEvolutionSystem]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[ConstrainedEvolutionSystem]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[ConstrainedEvolutionSystem]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[ConstrainedEvolutionTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[ConstrainedEvolutionTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[ConstrainedEvolutionTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[EventResults]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[EventResults]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[EventResults]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_trivial_predicate[FoldEventTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_star_index[FoldEventTheory]",
+   "pass": true
+  },
+  {
+   "check": "SRC.no_sm_data[FoldEventTheory]",
+   "pass": true
+  },
+  {
+   "check": "ARCH.algebra_subclass",
+   "pass": true
+  },
+  {
+   "check": "ARCH.in_concrete_mathematics",
+   "pass": true
+  },
+  {
+   "check": "ARCH.registrar_wired",
+   "pass": true
+  },
+  {
+   "check": "ARCH.daoflow_routes",
+   "pass": true
+  },
+  {
+   "check": "ARCH.session99_no_domain_math",
+   "pass": true
+  },
+  {
+   "check": "ARCH.laws_present",
+   "pass": true
+  },
+  {
+   "check": "GRAPH.87_nodes",
+   "pass": true
+  },
+  {
+   "check": "GRAPH.kinds",
+   "pass": true
+  },
+  {
+   "check": "GRAPH.prerequisites_resolve",
+   "pass": true
+  },
+  {
+   "check": "GRAPH.op_nodes_registered",
+   "pass": true
+  },
+  {
+   "check": "CAT.ops99_registered",
+   "pass": true
+  },
+  {
+   "check": "CAT.new_algebra_ops",
+   "pass": true
+  },
+  {
+   "check": "MVN.complete",
+   "pass": true
+  },
+  {
+   "check": "MVN.chunks_pass",
+   "pass": true
+  },
+  {
+   "check": "MVN.all1880_classified",
+   "pass": true
+  },
+  {
+   "check": "MVN.tree_is_final",
+   "pass": true
+  },
+  {
+   "check": "MVN.ci_not_run",
+   "pass": true
+  },
+  {
+   "check": "CHK.independent_all_pass",
+   "pass": true
+  },
+  {
+   "check": "LED.170_contiguous",
+   "pass": true
+  },
+  {
+   "check": "LED.classes",
+   "pass": true
+  },
+  {
+   "check": "LED.evidence_ok",
+   "pass": true
+  },
+  {
+   "check": "GIT.prereg_before_flow",
+   "pass": true
+  },
+  {
+   "check": "GIT.merge_before_prereg",
+   "pass": true
+  },
+  {
+   "check": "FILES.no_20MiB",
+   "pass": true
+  },
+  {
+   "check": "DOC.AUTHOR_DECISIONS_S99.json",
+   "pass": true
+  },
+  {
+   "check": "DOC.RULEBOOK_S99.json",
+   "pass": true
+  },
+  {
+   "check": "DOC.SESSION99_PROMPT_T7891-T8060.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.Session98_audit.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.ARCHITECTURE_INVENTORY_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.CORRECTIONS_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.FOLD_EVENT_THEOREM_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.GR_COMPARATOR_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.CASCADE_DYNAMICS_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.Q_DESCENT_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.A3_SELECTOR_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.E8_CLASSIFICATION_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.CHIRAL_SECTOR_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.NEW_ALGEBRA_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.SST99_GATES.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.DEPENDENCY_DIAGRAM_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.PROVENANCE_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.AUTHOR_QUESTIONS_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.LEDGER_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.MUTATION_REPORT_S99.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.SESSION99_REPORT_T7891_PLUS.md",
+   "pass": true
+  },
+  {
+   "check": "DOC.SESSION99_HANDOFF.md",
+   "pass": true
+  },
+  {
+   "check": "AD.ledger_200_211",
+   "pass": true
+  },
+  {
+   "check": "RB.rules_170_181",
+   "pass": true
+  },
+  {
+   "check": "RB.locks_C25_C39",
+   "pass": true
+  },
+  {
+   "check": "PTR.T8061",
+   "pass": true
+  }
+ ],
+ "mutants": 76,
+ "mutants_killed": 76,
+ "survivors": [],
+ "mutant_results": [
+  {
+   "mutant": "tidal family as ADM",
+   "killed_by": [
+    "L26"
+   ]
+  },
+  {
+   "mutant": "count time-translation as physical",
+   "killed_by": [
+    "R172",
+    "L27"
+   ]
+  },
+  {
+   "mutant": "count rescalings as modes",
+   "killed_by": [
+    "R172",
+    "L27"
+   ]
+  },
+  {
+   "mutant": "deltaH scaling without gauge quotient",
+   "killed_by": [
+    "R172",
+    "L27"
+   ]
+  },
+  {
+   "mutant": "force positive kinetic metric",
+   "killed_by": [
+    "R173"
+   ]
+  },
+  {
+   "mutant": "label Euclidean log-extent metric NATIVE",
+   "killed_by": [
+    "R173"
+   ]
+  },
+  {
+   "mutant": "drop DeWitt scalar block",
+   "killed_by": [
+    "ALG.kinetic_metric_dewitt_I1"
+   ]
+  },
+  {
+   "mutant": "most-negative-eigenvalue direction",
+   "killed_by": [
+    "PIPE.E3_not_derived"
+   ]
+  },
+  {
+   "mutant": "skip transversality",
+   "killed_by": [
+    "R170",
+    "N170",
+    "ALG.i1_17_ops"
+   ]
+  },
+  {
+   "mutant": "tangential crossing as transversal",
+   "killed_by": [
+    "R170"
+   ]
+  },
+  {
+   "mutant": "rank(I-dR) without identification",
+   "killed_by": [
+    "L37"
+   ]
+  },
+  {
+   "mutant": "directional multiplicity from scalar chi",
+   "killed_by": [
+    "L36"
+   ]
+  },
+  {
+   "mutant": "near-coincident times simultaneous",
+   "killed_by": [
+    "L38"
+   ]
+  },
+  {
+   "mutant": "separate-region events as one fold",
+   "killed_by": [
+    "L38"
+   ]
+  },
+  {
+   "mutant": "phase-space rank as spatial rank",
+   "killed_by": [
+    "L30"
+   ]
+  },
+  {
+   "mutant": "q_sat = q_event without proof",
+   "killed_by": [
+    "L36"
+   ]
+  },
+  {
+   "mutant": "hard-code q_event=1 as derived",
+   "killed_by": [
+    "R171"
+   ]
+  },
+  {
+   "mutant": "q_event = q_eff",
+   "killed_by": [
+    "L35"
+   ]
+  },
+  {
+   "mutant": "hard-code q=1 in an op",
+   "killed_by": [
+    "L29"
+   ]
+  },
+  {
+   "mutant": "N_events = D-4 as prediction",
+   "killed_by": [
+    "R171"
+   ]
+  },
+  {
+   "mutant": "genericity as derivation",
+   "killed_by": [
+    "R175",
+    "L31"
+   ]
+  },
+  {
+   "mutant": "tie-orbit as selection rule",
+   "killed_by": [
+    "R176"
+   ]
+  },
+  {
+   "mutant": "BKL bounce counted as a fold",
+   "killed_by": [
+    "OPS.bkl_not_fold"
+   ]
+  },
+  {
+   "mutant": "comparator closing a STRICT arrow",
+   "killed_by": [
+    "SST.strict_0"
+   ]
+  },
+  {
+   "mutant": "D >= 11 as explanation",
+   "killed_by": [
+    "R174"
+   ]
+  },
+  {
+   "mutant": "quiescence without truncation caveat",
+   "killed_by": [
+    "OPS.quiescence_truncated"
+   ]
+  },
+  {
+   "mutant": "KK drops scalar / field metric",
+   "killed_by": [
+    "PIPE.kk_non_vacuum_field_metric"
+   ]
+  },
+  {
+   "mutant": "denominator positivity from p_a <= 1",
+   "killed_by": [
+    "L34",
+    "ARROW.fold-kk-reduce.strict_consistent"
+   ]
+  },
+  {
+   "mutant": "renormalised exponents",
+   "killed_by": [
+    "PIPE.retrigger_post_fold"
+   ]
+  },
+  {
+   "mutant": "silent -1 selection fall-through",
+   "killed_by": [
+    "L28"
+   ]
+  },
+  {
+   "mutant": "retrigger on pre-fold state",
+   "killed_by": [
+    "PIPE.retrigger_post_fold"
+   ]
+  },
+  {
+   "mutant": "relaxation tolerance inserted",
+   "killed_by": [
+    "PIPE.relaxation_absent"
+   ]
+  },
+  {
+   "mutant": "collapse timing branches",
+   "killed_by": [
+    "PIPE.timing_kept"
+   ]
+  },
+  {
+   "mutant": "post/pre ratio multiplicative",
+   "killed_by": [
+    "PIPE.ratio_definition"
+   ]
+  },
+  {
+   "mutant": "fold-avalanche calls legacy builder",
+   "killed_by": [
+    "REP.E28_reroute_source"
+   ]
+  },
+  {
+   "mutant": "avalanche hash drift",
+   "killed_by": [
+    "REP.E28_hash"
+   ]
+  },
+  {
+   "mutant": "fixture provenance consumed by STRICT",
+   "killed_by": [
+    "SST.fixture_not_in_strict",
+    "ARROW.fold-event-theorem.strict_consistent"
+   ]
+  },
+  {
+   "mutant": "assign Q plane at non-root vertex",
+   "killed_by": [
+    "R177"
+   ]
+  },
+  {
+   "mutant": "skip holonomy check",
+   "killed_by": [
+    "R177"
+   ]
+  },
+  {
+   "mutant": "skip triangle composition",
+   "killed_by": [
+    "L32"
+   ]
+  },
+  {
+   "mutant": "clique closure",
+   "killed_by": [
+    "L32"
+   ]
+  },
+  {
+   "mutant": "global descent with nonzero cocycle",
+   "killed_by": [
+    "ARROW.q-global-descent.strict_consistent"
+   ]
+  },
+  {
+   "mutant": "selector references star 71",
+   "killed_by": [
+    "R178",
+    "SRC.no_star_index[A3SpectralBridge]"
+   ]
+  },
+  {
+   "mutant": "invariant used as selector",
+   "killed_by": [
+    "R178"
+   ]
+  },
+  {
+   "mutant": "Kempf = HN without model equivalence",
+   "killed_by": [
+    "PIPE.kempf_model"
+   ]
+  },
+  {
+   "mutant": "comparator rigidity as construction",
+   "killed_by": [
+    "ARROW.a3-spectral-triple-constructor.strict_consistent",
+    "PIPE.constructor_not_derived"
+   ]
+  },
+  {
+   "mutant": "skip a spectral-triple axiom",
+   "killed_by": [
+    "ALG.spectral_axioms"
+   ]
+  },
+  {
+   "mutant": "selector upstream hash forged",
+   "killed_by": [
+    "PIPE.selector_upstream"
+   ]
+  },
+  {
+   "mutant": "W_0 classes as G_0 orbits outside Vinberg scope",
+   "killed_by": [
+    "R179"
+   ]
+  },
+  {
+   "mutant": "Vinberg on a nilpotent carrier",
+   "killed_by": [
+    "R179",
+    "PIPE.vinberg_scope"
+   ]
+  },
+  {
+   "mutant": "completeness without coverage certificate",
+   "killed_by": [
+    "R179"
+   ]
+  },
+  {
+   "mutant": "merge non-conjugate same-type subsystems",
+   "killed_by": [
+    "PIPE.e8_non_conjugate_kept"
+   ]
+  },
+  {
+   "mutant": "chirality from the adjoint 248",
+   "killed_by": [
+    "R180"
+   ]
+  },
+  {
+   "mutant": "hard-code SM subgroup / hypercharge",
+   "killed_by": [
+    "SRC.no_sm_data[E8SubsystemClassification]"
+   ]
+  },
+  {
+   "mutant": "exceed the E8 budget silently",
+   "killed_by": [
+    "PIPE.e8_77_classes"
+   ]
+  },
+  {
+   "mutant": "insert a fixed point / orbifold",
+   "killed_by": [
+    "OPS.torus_flat_zero"
+   ]
+  },
+  {
+   "mutant": "choose a spin structure silently",
+   "killed_by": [
+    "OPS.spin_both"
+   ]
+  },
+  {
+   "mutant": "non-native action",
+   "killed_by": [
+    "R180",
+    "L34"
+   ]
+  },
+  {
+   "mutant": "nonzero index on flat torus",
+   "killed_by": [
+    "OPS.torus_flat_zero"
+   ]
+  },
+  {
+   "mutant": "non-abelian gauge from torus isometries",
+   "killed_by": [
+    "OPS.torus_flat_zero"
+   ]
+  },
+  {
+   "mutant": "anomaly on an underived representation",
+   "killed_by": [
+    "PIPE.anomaly_on_derived"
+   ]
+  },
+  {
+   "mutant": "trivially true predicate",
+   "killed_by": [
+    "SRC.no_trivial_predicate[ConstrainedEvolutionEventAlgebra]"
+   ]
+  },
+  {
+   "mutant": "omit ConstrainedEvolutionEventAlgebra from ConcreteMathematics",
+   "killed_by": [
+    "ARCH.in_concrete_mathematics"
+   ]
+  },
+  {
+   "mutant": "omit the S99 registrar",
+   "killed_by": [
+    "ARCH.registrar_wired"
+   ]
+  },
+  {
+   "mutant": "bypass MathTool / typed graph",
+   "killed_by": [
+    "GRAPH.87_nodes",
+    "GRAPH.kinds"
+   ]
+  },
+  {
+   "mutant": "fixture point inside a production op",
+   "killed_by": [
+    "L29"
+   ]
+  },
+  {
+   "mutant": "shared generic evidence for several tasks",
+   "killed_by": [
+    "R181",
+    "L33"
+   ]
+  },
+  {
+   "mutant": "run Maven on a non-FINAL tree",
+   "killed_by": [
+    "MVN.tree_is_final"
+   ]
+  },
+  {
+   "mutant": "cite a ref absent from the bundle / missing doc",
+   "killed_by": [
+    "DOC.Session98_audit.md"
+   ]
+  },
+  {
+   "mutant": "Maven chunk failure masked",
+   "killed_by": [
+    "MVN.chunks_pass"
+   ]
+  },
+  {
+   "mutant": "all1880 masked",
+   "killed_by": [
+    "MVN.all1880_classified"
+   ]
+  },
+  {
+   "mutant": "CI claimed",
+   "killed_by": [
+    "MVN.ci_not_run"
+   ]
+  },
+  {
+   "mutant": "ledger gap",
+   "killed_by": [
+    "LED.170_contiguous"
+   ]
+  },
+  {
+   "mutant": "AD-97 adopted",
+   "killed_by": [
+    "SST.ad97_not_yet"
+   ]
+  },
+  {
+   "mutant": "pointer drift",
+   "killed_by": [
+    "PTR.T8061"
+   ]
+  },
+  {
+   "mutant": "independent checker failing",
+   "killed_by": [
+    "CHK.independent_all_pass"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "task": "T7902",
+ "source": "CCDR_v7_10_EN.docx",
+ "source_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+ "extraction": "pandoc -t plain --wrap=none (line numbers of that extraction)",
+ "numbers_firewalled": true,
+ "quotes": [
+  {
+   "id": "Q99-1.1a",
+   "line": 39,
+   "text": "χ_k(V, t) ≡ S_total(V, t) / [A_{(k−1)D}(∂V, t) / (4G_k)]",
+   "line_sha256": "0c24d9c4c11a3fb9a78c69367cb503be73769ac6fca4276780280c3364fd15d1",
+   "about": "trigger chi_k (scalar)"
+  },
+  {
+   "id": "Q99-1.1b",
+   "line": 45,
+   "text": "S_total(V, t) = ∫_V [ ρ_matter(x, t) + (c_W / G_k) × W_k(x, t) ] d^{k}x",
+   "line_sha256": "ed8aa98bee6214b23db61955d299392eb79f3399073cacdb79063cea0a52bbac",
+   "about": "S_total with c_W W_k"
+  },
+  {
+   "id": "Q99-1.3a",
+   "line": 63,
+   "text": "Thermodynamic time directionality. The RVM cooling curve ρ_vac(H) decreases monotonically in cosmic time (for ν > 0). The cascade flows from higher to lower dimensionality, never the reverse, in normal cosmological evolution.",
+   "line_sha256": "ece6a907caf66879c7cc71753f171ea84c190bbb2655f44fd99cd12a2cd23e99",
+   "about": "RVM monotone cooling / cascade direction"
+  },
+  {
+   "id": "Q99-1.3b",
+   "line": 75,
+   "text": "ρ_vac(H) = C₀(t) + ν m² H²/M²_pl + α H⁴/H²_I, where C₀(t) is the projected bulk vacuum density (slowly drifting on the bulk’s clock — see §6), ν is the one-loop running coefficient, α is an inflation-scale coupling, H_I is the inflationary Hubble parameter. The continuity equation dρ_vac/dt = −dρ_matter/dt expresses the two-way energy exchange between vacuum and matter.",
+   "line_sha256": "901e8972b631db5c6fedbde719a977eebe9ca02fd84b8edb0f1a387011871cee",
+   "about": "RVM vacuum law"
+  },
+  {
+   "id": "Q99-3.7.1a",
+   "line": 233,
+   "text": "Let the pre-reduction region V_k carry, at the trigger, an orthonormal frame {e_0 (time), e_1, …, e_{k−1}} (unit vectors; hats suppressed) adapted to the local cascade geometry. The k → k−1 reduction removes one spatial direction; label the unit vector along it the reduction co-vector n_k ∈ {e_1, …, e_{k−1}}, together with a cascade orientation ε_k = ±1 fixing the arrow along n_k (defined in §3.7.3).",
+   "line_sha256": "c83cb6dbbf3a8a28e3c7d55caf8a34dc87ff11831a2ced8805b6c794fb56d6de",
+   "about": "frame e_0..e_{k-1}; removes one spatial direction (q_source = 1, HARD_CORE)"
+  },
+  {
+   "id": "Q99-3.7.1b",
+   "line": 235,
+   "text": "The induced metric on ∂V is h_{ab} = g_{ab} − (g·n_k)_a (g·n_k)_b / |n_k|² — the bulk metric with the n_k direction projected out.",
+   "line_sha256": "860f4f41772c1d347128db691b9f5901105f52772ebad15ccc1101ba025d7a94",
+   "about": "induced metric h_ab"
+  },
+  {
+   "id": "Q99-3.7.1c",
+   "line": 237,
+   "text": "The Kaluza–Klein tower built on the folded direction has masses m_n ~ n / r(n_k) set by the compactification radius of that specific direction; the isometry spent by the fold is the one along n_k;",
+   "line_sha256": "1c7604f0ecb80e48552cb787d4824e907ebce3a6fd1ef02a4c9d72f75449e0ab",
+   "about": "KK tower on the folded direction"
+  },
+  {
+   "id": "Q99-3.7.2s",
+   "line": 241,
+   "text": "Among the (k−1) candidate spatial directions, the k → k−1 reduction folds the direction of least matter occupancy — the direction along which the region’s substance, particles, and content are most sparsely distributed.",
+   "line_sha256": "b556de52319ff4f479b0126ed9d1b573a3927dede16536ae062c702f084867cf",
+   "about": "selection statement argmin U_a"
+  },
+  {
+   "id": "Q99-3.7.2a",
+   "line": 245,
+   "text": "U_a = ∫_{V_k} [ ρ_matter(x) + (c_W / G_k) W_k(x) ] · ω_a(x) d^k x ,",
+   "line_sha256": "dc8d917cdfb75d771f6b8ff39bd3724f17992a64aaab14d8bd40de46ba1e5b19",
+   "about": "occupancy functional U_a"
+  },
+  {
+   "id": "Q99-3.7.2w",
+   "line": 247,
+   "text": "where ω_a(x) is the directional extent weight — the fraction of the local content spread along e_a, operationally the a-a component of the normalised content-extent (second-moment) tensor M_{ab}(x) = ⟨ (Δx_a)(Δx_b) ⟩_content.",
+   "line_sha256": "6a5067f56292793e13f4cc6f7edf725be422e6225dc642965e7ae093e539bb8c",
+   "about": "omega_a as normalised second moment"
+  },
+  {
+   "id": "Q99-3.7.2t",
+   "line": 261,
+   "text": "The trigger χ_k = S_total / [A_{k−1}/4G_k] saturates first along the configuration that packs the most stabilised content behind the least boundary capacity;",
+   "line_sha256": "f06666cc53c2fb4a2856ff6a9fc337ca8d4d1ba847f2ea95de31429fe6c9fe3c",
+   "about": "qualitative 'saturates first along' remark (not a direction-resolved saturation functional)"
+  },
+  {
+   "id": "Q99-3.7.2c",
+   "line": 263,
+   "text": "Applied at every stage, the rule orders the folds from least- to most-occupied among the original extra directions. The extra direction folded last — at the terminal 5 → 4 step",
+   "line_sha256": "50e862821e3dd486481d5925d261e2625ca89e8a58531e16eab05c8b0e82346d",
+   "about": "endpoint / ordering rule"
+  },
+  {
+   "id": "Q99-273",
+   "line": 273,
+   "text": "The reduction flows strictly from higher to lower dimensionality (RVM monotonic cooling, §1.3; the dτ > 0 ordering of the companion Synthesis §9.3), and the CDT time foliation supplies the future-pointing temporal arrow e_0.",
+   "line_sha256": "f988cd0481b8ce889dc204dfadcfe4223de91733149afd5dc3b0f13a63374def",
+   "about": "orientation of e_0 (AD-195)"
+  },
+  {
+   "id": "Q99-311",
+   "line": 311,
+   "text": "N → N−1 → … → 5 → 4 (= 3+1). Each step is a local phase transition triggered by χ_k → 1, with the dimension-general form of §1.1 / §3.1 evaluated at the appropriate k.",
+   "line_sha256": "6077953c67aeeda1e9b0e2a3999856bdf3afe848679f80309a12d06f4b57f976",
+   "about": "cascade chain N -> 4, trigger chi_k -> 1 per step"
+  },
+  {
+   "id": "Q99-519",
+   "line": 519,
+   "text": "energy sloshing between vacuum and matter via dρ_vac/dt = −dρ_matter/dt.",
+   "line_sha256": "a21714225d194f6ebdc7a5842bb07f46c47c60f8b7520f6b71054bedf0ff34d5",
+   "about": "RVM exchange relation"
+  },
+  {
+   "id": "Q99-729",
+   "line": 729,
+   "text": "P24 — DA/O upper bound N ≤ 11. Status: consistent.",
+   "line_sha256": "da2cccfe3abafbd6d9aef68c34e636d11801c4aa4cb2471a0a46a436425066f2",
+   "about": "N <= 11"
+  },
+  {
+   "id": "Q99-1403",
+   "line": 1403,
+   "text": "we can only observe the k = 4 → 3 (BH formation) and the de-Sitter limit of our own slice.",
+   "line_sha256": "99840023df3b7b454e3963f718d1c932ac74d54c55740b72b82d6aded5f7f2f6",
+   "about": "4 -> 3 the only observable transition"
+  }
+ ],
+ "SOURCE_INPUT_MISSING": [
+  "nonlinear local update law (CCDR evolution of V_k between events)",
+  "kinetic/variational structure for occupancy (metric on the U_a variations)",
+  "relaxation criterion after a fold",
+  "next-axis selection law on the post-fold carrier beyond argmin U_a with an underdetermined omega_a domain/normalisation (OP19 open)",
+  "Q transport law at non-root vertices",
+  "native A3 selector (map fold/Q history -> star configuration)",
+  "native group action for the index",
+  "directional (direction-resolved) saturation functional chi_a",
+  "native reset/quotient map R_{D,q}",
+  "simultaneous-event rule"
+ ]
+}

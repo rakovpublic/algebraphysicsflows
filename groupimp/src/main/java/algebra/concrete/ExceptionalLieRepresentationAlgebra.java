@@ -30,6 +30,7 @@ public final class ExceptionalLieRepresentationAlgebra extends ConcreteAlgebra<E
         law("jacobi-certificate checks antisymmetry on all ordered pairs and the Jacobi identity on all unordered basis triples of the integral E8 bracket; for G2/F4 no exact structure constants exist in the repository (NOT_IMPLEMENTED_RESOURCE_LIMIT).");
         law("highest-weight-module: Weyl dimension prod (lambda + rho, alpha)/(rho, alpha) equals the Freudenthal total; multiplicities are integral and constant on Weyl orbits (E8: 248 = 240 x 1 + 8; 3875 = 2160 x 1 + 240 x 7 + 35).");
         law("carrier-subalgebra / carrier-branching / carrier-classification are E8-only; types are read from (rank, #roots) per component; classification stays PARTIAL without an exhaustiveness proof.");
+            CCDRFinitePathSession99Operations.extendExceptional(this, m); // Session 99 section 6.5 extension
     }
     static void e8(ExceptionalLieData L) { if (!"E8".equals(L.type)) throw MathFailure.undefined("carrier operations are defined for E8 only"); }
     static int[] weight(ExceptionalLieData L, RationalVector v) { if (v.dimension() != L.rank) throw MathFailure.invalid("highest weight needs " + L.rank + " fundamental coordinates"); int[] o = new int[L.rank]; for (int i = 0; i < o.length; i++) { Rational q = v.get(i); if (!q.denominator().equals(BigInteger.ONE)) throw MathFailure.invalid("integral weight"); o[i] = q.numerator().intValueExact(); } return o; }

@@ -1,0 +1,54 @@
+{
+ "task": "T7896",
+ "errata": [
+  {
+   "id": "E23",
+   "location": "CCDRFinitePathSession98Operations fold-bifurcation-adm; EquivariantBifurcationAlgebra kasner_circle_spectral_flow",
+   "finding": "both run on CompactificationRankTheory.kasnerCircleTidal() (tidal operator) labelled ADM",
+   "lock": "C2/C26",
+   "repair": "T7922: ADM delta-H family A(p) = -I - p 1^T on the Kasner circle, gauge-reduced log-time state; tidal family relabelled; regression test"
+  },
+  {
+   "id": "E24",
+   "location": "CCDRFinitePathSession98Operations fold-index-family",
+   "finding": "hard-coded vacuum point (-1/2,1/2,1/2,1/2) in a production op",
+   "lock": "C29",
+   "repair": "T8033: consumes a typed carrier from fold-reset-map; point moved to tests"
+  },
+  {
+   "id": "E25",
+   "location": "CascadeRecurrence.select",
+   "finding": "LEAST_OCCUPANCY / SHORTEST_AT_TRIGGER fall through to default: return -1",
+   "lock": "C28",
+   "repair": "T7946: exhaustive switch, SHORTEST_AT_TRIGGER on trigger-surface extents, LEAST_OCCUPANCY only with a content model else SELECTION_RULE_NOT_IMPLEMENTED"
+  },
+  {
+   "id": "E26",
+   "location": "QStarStructureAnalysis.qMorphisms",
+   "finding": "root-only certification: 276/277 candidates undecided because local Q is known only at component roots",
+   "lock": "C32",
+   "repair": "T7966-T7985: local-q-fibre / q-plane-transport at non-root vertices with holonomy certificates; root-only counts kept as regression"
+  },
+  {
+   "id": "E27",
+   "location": "S98 evidence ledger",
+   "finding": "one Maven method as evidence for T7738/40/41/42/45/46/47 and T7736/T7739; declared examples labelled NATIVE",
+   "lock": "C33",
+   "repair": "T8047: per-task assertion IDs; DECLARED provenance on declared families"
+  },
+  {
+   "id": "E28",
+   "location": "CCDRFinitePathSession97Operations fold-avalanche",
+   "finding": "calls the legacy FoldEventRankAnalysis.avalanche builder",
+   "lock": "AD-205",
+   "repair": "T7947-T7949: delegate to fold-cascade-recurrence via MathTool; six acceptance tests"
+  }
+ ],
+ "new_locks": [
+  "C35",
+  "C36",
+  "C37",
+  "C38",
+  "C39"
+ ]
+}

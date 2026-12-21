@@ -85,6 +85,17 @@ public final class CompactificationRankTheory {
         List<Rational[][]> coeffs = new ArrayList<>(Arrays.asList(c)); while (coeffs.size() > 1 && ExactMatrices.eq(coeffs.get(coeffs.size() - 1), ExactMatrices.zero(3, 3))) coeffs.remove(coeffs.size() - 1);
         return EquivariantOperatorFamily.trivial("kasner-circle-tidal", coeffs, ExactMatrices.id(3), "SOURCE_DECLARED[orthonormal spatial frame, Euclidean]"); }
 
+    /**
+     * Session 99 (E23 repair, T7893): the linearised ADM generator along the Kasner circle (n = 3), cleared of the positive denominator: -D I - N 1^T with N = (-u, 1 + u, u(1 + u)),
+     * D = 1 + u + u^2 (the S97/S98 A(p) = -I - p 1^T evaluated on p = N / D, times D). Its spectrum is {-D, -D, -2D} (constant after division by D > 0) and it is not self-adjoint for the
+     * declared Euclidean frame (rank-one N 1^T term), so a spectral flow is not defined: SELF_ADJOINTNESS_NOT_CERTIFIED. The S98 tidal family stays available under its own name.
+     */
+    public static EquivariantOperatorFamily kasnerCircleADM() { Rational[][][] c = new Rational[3][][]; for (int k = 0; k < 3; k++) c[k] = ExactMatrices.zero(3, 3);
+        Polynomial u = new Polynomial(ZERO, ONE), D = new Polynomial(ONE, ONE, ONE); Polynomial[] N = {u.negate(), new Polynomial(ONE, ONE), u.multiply(new Polynomial(ONE, ONE))};
+        for (int i = 0; i < 3; i++) for (int j = 0; j < 3; j++) { Polynomial t = N[i].negate(); if (i == j) t = t.subtract(D); for (int k = 0; k <= t.degree(); k++) c[k][i][j] = c[k][i][j].add(t.coefficient(k)); }
+        List<Rational[][]> coeffs = new ArrayList<>(Arrays.asList(c)); while (coeffs.size() > 1 && ExactMatrices.eq(coeffs.get(coeffs.size() - 1), ExactMatrices.zero(3, 3))) coeffs.remove(coeffs.size() - 1);
+        return EquivariantOperatorFamily.trivial("kasner-circle-adm", coeffs, ExactMatrices.id(3), "SOURCE_DECLARED[orthonormal spatial frame, Euclidean]"); }
+
     // ------------------------------------------------------------------------------------------------ the theorem record
     public static final List<String> LEMMAS = L(
             "q_fold = q_shrink: NOT_IDENTIFIED (q_shrink >= 2 forward for every nontrivial point while q_fold = 1 by R3; counterexample W1)",
@@ -94,7 +105,7 @@ public final class CompactificationRankTheory {
         Rational[] pt = p == null ? w1(n) : p; Map<String, Object> r1 = r1(n), r2 = r2(pt); Map<String, Object> r3 = new LinkedHashMap<>(); r3.put("q_fold", 1); r3.put("provenance", "HARD_CORE"); r3.put("quotes", L("Q98-3.7.2c", "Q98-311")); r3.put("statement", "elementary fold removes one direction (source rule, not derived)");
         Map<String, Object> r4 = new LinkedHashMap<>(); List<int[]> table = new ArrayList<>(); for (int D = 5; D <= 11; D++) table.add(new int[]{D, D - 4}); r4.put("bound", "q_eff <= D - 4"); r4.put("table", table); r4.put("provenance", "SOURCE_ENDPOINT_RULE (terminal 5 -> 4)");
         Map<String, Object> worked = new LinkedHashMap<>(); Rational[] wp = {r(-1, 3), r(2, 3), r(2, 3)}; int[] s = signs(wp); worked.put("p", wp); worked.put("q_shrink_forward", s[0]); worked.put("q_shrink_backward", s[1]); worked.put("q_mode_backward_deltaH", r2(wp).get("q_mode_backward_deltaH")); worked.put("q_fold", 1); worked.put("tie", tieEquivariance(wp)); worked.put("axis_selection", "AXIS_SELECTION_RULE_ABSENT");
-        SpectralFlowResult sf = EquivariantBifurcationTheory.spectralFlow("kasner-circle-flow", kasnerCircleTidal(), r(-1, 2), r(1, 2));
+        SpectralFlowResult sf = EquivariantBifurcationTheory.spectralFlow("kasner-circle-flow", kasnerCircleADM(), r(-1, 2), r(1, 2)); /* E23: ADM family, not the tidal family */
         String st = "RANK_THEOREM_R1_R4[n = " + n + ": R1 PROVEN (2 <= q_shrink_fwd <= n-1, 1 <= q_shrink_bwd <= n-2; exhaustive rational box " + r1.get("exhaustive_points") + " points, bounds " + r1.get("exhaustive_bounds_hold") + "); R2 ADM operator DERIVED (E22: S97 placeholder superseded); R3 q_fold = 1 HARD_CORE; R4 q_eff <= D-4 SOURCE_ENDPOINT_RULE; identification lemmas NOT_IDENTIFIED]";
         return new RankTheoremResult(op, DerivationProvenance.DERIVED, st, L("vacuum Kasner/Bianchi I", "q_fold = 1 is HARD_CORE, never derived"), L("Q98-3.7.2c", "Q98-311", "Q98-233"),
                 CertifiedResult.c().put("n", n).put("p", pt).put("R1", r1).put("R1_proof", R1_PROOF).put("R2", r2).put("R3", r3).put("R4", r4).put("R5", "SEE fold-kk-reduce (carrier transition)").put("identification_lemmas", LEMMAS).put("q_fold_provenance", "HARD_CORE")

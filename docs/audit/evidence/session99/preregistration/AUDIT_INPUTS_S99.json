@@ -1,0 +1,53 @@
+{
+ "task": "T7893",
+ "inputs": {
+  "Session90_audit.md": {
+   "present": true,
+   "sha256": "3a42d2df88c8b7bb21c7058fc52736c68a9a5f64245d8d414c62ee13c8d1ce1f"
+  },
+  "Session91_audit.md": {
+   "present": true,
+   "sha256": "c4a03e486e1397a22f6a3ff866fe0907cdbb637059b3e869f9dddb614c2f7f99"
+  },
+  "Session92_audit.md": {
+   "present": true,
+   "sha256": "f5b249b13d07b636380453a5b1041af4d1bc889c6d6f9be5f5bbbbc71d7aa733"
+  },
+  "Session93_audit.md": {
+   "present": true,
+   "sha256": "035c66b102cc02e09bf9ba260ad62661094b3d33403db12a6f4f90211f2727df"
+  },
+  "Session94_audit.md": {
+   "present": true,
+   "sha256": "781bfcf171d9ef8730cc20437e4880e50aba73a65c8946ca04c231bf9e0064ba"
+  },
+  "Session95_audit.md": {
+   "present": true,
+   "sha256": "2e2d0e403efd820f8dd667feea423fafe9548153e457792330739590d6e97200"
+  },
+  "Session96_audit.md": {
+   "present": true,
+   "sha256": "def3ab9575bfd4846df03ef19470ef41c5516e74b7cdf7cad6f0756843b392ec"
+  },
+  "Session97_audit.md": {
+   "present": true,
+   "sha256": "9c398683a693fe14de20f968c6acb7a724080f07ead388b1b8693481375234b2"
+  },
+  "Session98_audit.md": {
+   "present": true,
+   "sha256": "c50cebf111579114c023fe68b58c5a02a4259c840377f78b7a63321436e8f902"
+  }
+ },
+ "missing": [],
+ "prompts_S93_S99": {
+  "SESSION93_PROMPT_T6871-T7040.md": "567f879734577e4f6cd7e562f8dbf074db7d958f9c930c2ad7a543676df4b531",
+  "SESSION94_PROMPT_T7041-T7210.md": "3c76ad730449f30cb349ff2cb96cbcff3f0d3bc839dfe91ec7ebdea41a983d82",
+  "SESSION95_PROMPT_T7211-T7380.md": "880e62678af547b2c6c494430c4061e90bcd0c0c2002578749a68eb7beb2f606",
+  "SESSION96_PROMPT_T7381-T7550.md": "10285b69ca351ce85e5b081fd1bf617b5eba5ce3e9fd98cf62a22899f47c2271",
+  "SESSION97_PROMPT_T7551-T7720.md": "2a52bb1903eb2952d7b6f2a01df75762d515fd9313130bfbaaf197f403b36dd0",
+  "SESSION98_PROMPT_T7721-T7890.md": "85966a092beb671aaf9b525e7dbc849fc8ab7c3361cff3270f77cc79668f469f",
+  "SESSION99_PROMPT_T7891-T8060.md": "b8fb2b92003b5db01337ed22b5f179bf0e146b8fb4fb5cae3cec244e6b1893fd"
+ },
+ "Session98_audit_origin": "author-supplied (co-scientist-outputs/CCDR Standard Model derivation audit/Session98_audit.md), placed at docs/audit/inputs/ in S99-PREREG",
+ "restored_from_bundle": "Session92/93/96_audit.md and prompts SESSION93/94/97 are absent on the live head; present at S98-FINAL (restored by S99-MERGE)"
+}

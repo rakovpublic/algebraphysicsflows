@@ -4218,5 +4218,53 @@ public final class DAOModuleFlow {
         IAlgebraFlow<Boolean> f=m.flow(m.finiteVectors,Collections.singletonList(new RationalVector(mathematics.numbers.Rational.of(0)))).performAlgebraTransfer("CCDRFinitePath.sst98-inputs").performAlgebraTransfer("CCDRFinitePath.sst98-arrow-certificate").performAlgebraTransfer("CCDRFinitePath.sst98-gate");
         return mathematics.jordan.Session98TypedGraph.checkOutput("sst98-gate",f.<Boolean>collectAlgebraItems().get(0).getResult());
     }
+    /** Session 99 (E24): typed S98 chain vector -&gt; first op -&gt; ... -&gt; last op (each output type checked against the S98 typed graph). */
+    public static Object typed98Chain(ConcreteMathematics m,RationalVector v,String... ops) {
+        IAlgebraFlow<?> f=m.flow(m.finiteVectors,Collections.singletonList(v)); Object last=null;
+        for(String op:ops){ mathematics.jordan.Session98TypedGraph.node(op); f=f.performAlgebraTransfer("CCDRFinitePath."+op); }
+        last=f.collectAlgebraItems().get(0).getResult(); return mathematics.jordan.Session98TypedGraph.checkOutput(ops[ops.length-1],last);
+    }
     // Session 98 typed flows END
+    // Session 99 typed flows BEGIN
+    /** Typed S99 entry: vector -&gt; CCDRFinitePath.op (output type checked against the S99 typed graph). */
+    public static <T> T typed99(ConcreteMathematics m,String op,RationalVector v) {
+        mathematics.jordan.Session99TypedGraph.node(op);
+        IAlgebraFlow<T> f=m.flow(m.finiteVectors,Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath."+op);
+        return mathematics.jordan.Session99TypedGraph.checkOutput(op,f.<T>collectAlgebraItems().get(0).getResult());
+    }
+    /** Typed S99 chain: vector -&gt; first op -&gt; ... -&gt; last op (CCDRFinitePath ops; output of the last checked against the S99 typed graph). */
+    public static Object typed99Chain(ConcreteMathematics m,RationalVector v,String... ops) {
+        IAlgebraFlow<?> f=m.flow(m.finiteVectors,Collections.singletonList(v));
+        for(String op:ops){ mathematics.jordan.Session99TypedGraph.node(op); f=step99(f,"CCDRFinitePath."+op); }
+        return mathematics.jordan.Session99TypedGraph.checkOutput(ops[ops.length-1],f.collectAlgebraItems().get(0).getResult());
+    }
+    /** Typed chain on an S99 algebra: input algebra -&gt; transfer ops (full names "Algebra.op") -&gt; result (last op checked against the S99 typed graph by its "Algebra.op" id). */
+    public static Object algebra99(ConcreteMathematics m,algebra.concrete.ConcreteAlgebra<?> inputAlgebra,Object input,String... transfers) {
+        @SuppressWarnings({"rawtypes","unchecked"}) IAlgebraFlow<?> f=m.flow((algebra.concrete.ConcreteAlgebra)inputAlgebra,Collections.singletonList(input));
+        for(String t:transfers) f=step99(f,t);
+        String last=transfers[transfers.length-1]; String id=last.contains("(")?last.substring(0,last.indexOf('('))+last.substring(last.indexOf(").")+1):last;
+        Object r=f.collectAlgebraItems().get(0).getResult(); if(mathematics.jordan.Session99TypedGraph.nodes().containsKey(id)) mathematics.jordan.Session99TypedGraph.checkOutput(id,r); return r;
+    }
+    /** One MathTool step: an algebra transfer, or (for an operation whose input and output carrier coincide) the registered one-operand operation; full name first, then the
+     * operation's own name on the current algebra. */
+    static IAlgebraFlow<?> step99(IAlgebraFlow<?> f,String name) {
+        String bare=name.contains(").")?name.substring(name.indexOf(").")+2):name.substring(name.indexOf('.')+1);
+        RuntimeException first=null;
+        for(String n:new String[]{name,bare}){
+            try{ return f.performAlgebraTransfer(n); }catch(exceptions.UnsupportedOperationException ex){ if(first==null) first=ex; }
+            try{ return f.performOneOperandOperation(n); }catch(exceptions.UnsupportedOperationException ex){ if(first==null) first=ex; }
+        }
+        throw first;
+    }
+    /** Typed chain: [fixture] -&gt; sst99-inputs (SST99Inputs) -&gt; sst99-arrow-certificate | sst99-split-all | sst99-fixture-gate (SST99Result). */
+    public static mathematics.jordan.SST99Result sst99(ConcreteMathematics m,boolean fixture,String certificateOp) {
+        IAlgebraFlow<mathematics.jordan.SST99Result> f=m.flow(m.finiteVectors,Collections.singletonList(new RationalVector(mathematics.numbers.Rational.of(fixture?1:0)))).performAlgebraTransfer("CCDRFinitePath.sst99-inputs").performAlgebraTransfer("CCDRFinitePath."+certificateOp);
+        return mathematics.jordan.Session99TypedGraph.checkOutput(certificateOp,f.<mathematics.jordan.SST99Result>collectAlgebraItems().get(0).getResult());
+    }
+    /** Typed chain: [0] -&gt; sst99-inputs -&gt; sst99-arrow-certificate -&gt; sst99-gate (Boolean). */
+    public static Boolean sst99Gate(ConcreteMathematics m) {
+        IAlgebraFlow<Boolean> f=m.flow(m.finiteVectors,Collections.singletonList(new RationalVector(mathematics.numbers.Rational.of(0)))).performAlgebraTransfer("CCDRFinitePath.sst99-inputs").performAlgebraTransfer("CCDRFinitePath.sst99-arrow-certificate").performAlgebraTransfer("CCDRFinitePath.sst99-gate");
+        return mathematics.jordan.Session99TypedGraph.checkOutput("sst99-gate",f.<Boolean>collectAlgebraItems().get(0).getResult());
+    }
+    // Session 99 typed flows END
 }

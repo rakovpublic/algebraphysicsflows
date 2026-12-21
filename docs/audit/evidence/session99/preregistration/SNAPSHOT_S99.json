@@ -1,0 +1,76 @@
+{
+ "task": "T7891",
+ "remote": "https://github.com/rakovpublic/algebraphysicsflows",
+ "branch": "ccdr-derivation-audit",
+ "live_head": "bc3a78ded10a834bfa192e0b0dd038c289ed01b1",
+ "live_tree": "29a7d57cd52d9f88ece8255e63d0cb30b6f00e8c",
+ "live_parents": [
+  "dce43eb2c248ef76117f1e3d409437dcffaf49fe"
+ ],
+ "live_commit_time": "2026-12-21T08:48:15+02:00",
+ "live_subject": "upd",
+ "fetched": "git fetch origin ccdr-derivation-audit on 2026-12-21 (S99 session)",
+ "expected_live_head_matches": true,
+ "groupimp_tree_live": "3a4937f950537aff6fc1ea311893d386ad5cd11f",
+ "groupimp_tree_S98_FINAL": "3a4937f950537aff6fc1ea311893d386ad5cd11f",
+ "groupimp_tree_identity_vs_3a4937f9": true,
+ "divergence_vs_S98_FINAL": {
+  "live_only_commits": 1,
+  "s98_only_commits": 112
+ },
+ "live_vs_S98_FINAL": {
+  "deleted_paths": [
+   ".gitattributes",
+   "docs/audit/ARCHITECTURE_INVENTORY_S97.md",
+   "docs/audit/ARCH_REMEDIATION_S97.md",
+   "docs/audit/AUTHOR_DECISIONS_S97.json",
+   "docs/audit/CORRECTIONS_S97.md",
+   "docs/audit/DEPENDENCY_DIAGRAM_S97.md",
+   "docs/audit/MAVEN_S97.md",
+   "docs/audit/PROVENANCE_S97.md",
+   "docs/audit/RULEBOOK_S97.json",
+   "docs/audit/SST96_LAYERED_STRUCTURAL_THEOREM.md",
+   "docs/audit/SST97_GATES.md",
+   "docs/audit/SST98_GATES.md",
+   "docs/audit/TASK_PLAN_S97.md",
+   "docs/audit/evidence/session97/CHECK_INDEPENDENT97.json",
+   "docs/audit/evidence/session97/MAVEN_S97.json",
+   "docs/audit/evidence/session97/RELEASE_PLAN_S97.json",
+   "docs/audit/evidence/session97/TASK7551_PLUS_TASK_LEDGER.json",
+   "docs/audit/evidence/session97/TELEMETRY97.json",
+   "docs/audit/evidence/session97/VERIFY97.json",
+   "docs/audit/evidence/session97/evidence97.json",
+   "docs/audit/evidence/session97/preregistration/ARCHITECTURE_INVENTORY_S97.json",
+   "docs/audit/evidence/session97/preregistration/ARCH_REMEDIATION_PLAN_S97.json",
+   "docs/audit/evidence/session97/preregistration/AUDIT_INPUTS_S97.json",
+   "docs/audit/evidence/session97/preregistration/BASELINE_S97.json",
+   "docs/audit/evidence/session97/preregistration/BUNDLE_S96.json",
+   "docs/audit/evidence/session97/preregistration/CORRECTION_REGISTER_S97.json",
+   "docs/audit/evidence/session97/preregistration/DISCLOSURE_S97.json",
+   "docs/audit/evidence/session97/preregistration/ERRATA_S97.json",
+   "docs/audit/evidence/session97/preregistration/FREEZE_DATA97.json",
+   "docs/audit/evidence/session97/preregistration/MERGE_S97.json",
+   "docs/audit/evidence/session97/preregistration/PR-GATE-32.json",
+   "docs/audit/evidence/session97/preregistration/PROVENANCE_SCHEMA_S97.json",
+   "docs/audit/evidence/session97/preregistration/SNAPSHOT_S97.json",
+   "docs/audit/evidence/session97/preregistration/TASK_PLAN_S97.json",
+   "docs/audit/evidence/session97/preregistration/UNITS_S97.json",
+   "docs/audit/inputs/Session92_audit.md",
+   "docs/audit/inputs/Session93_audit.md",
+   "docs/audit/inputs/Session96_audit.md",
+   "docs/prompts/SESSION93_PROMPT_T6871-T7040.md",
+   "docs/prompts/SESSION94_PROMPT_T7041-T7210.md",
+   "docs/prompts/SESSION97_PROMPT_T7551-T7720.md"
+  ],
+  "added_paths": [
+   "mathematics-coverage.json",
+   "pax_global_header"
+  ],
+  "mode_changes": 116
+ },
+ "dirty_state": "clean checkout (no local modifications at preflight)",
+ "remotes": [
+  "origin = GitHub (fetch only; no push credentials)",
+  "local98 = clone of session98.bundle"
+ ]
+}

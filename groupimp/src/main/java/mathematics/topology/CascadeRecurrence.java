@@ -20,8 +20,17 @@ public final class CascadeRecurrence {
     /** One typed stage: index, dimension, f_i, gamma_i, r_i = A_pre/A_post, selection rule, timing branch, removed axis, per-field provenance. */
     public static Map<String, Object> stage(int i, int k, Rational f, Rational g, Rational r, Selection sel, Timing t, int axis, String prov) { Map<String, Object> o = new LinkedHashMap<>(); o.put("i", i); o.put("k", k); o.put("carrier", "K_{" + k + "," + (i - 1) + "} box quotient (pre-event)");
         o.put("f", f); o.put("gamma", g); o.put("r", r); o.put("r_orientation", "A_pre/A_post"); o.put("selection", sel.name()); o.put("timing", t.name()); o.put("axis", axis); o.put("provenance", prov); return o; }
-    static int select(Selection s, Rational[] ext, int[] branchAxes, int stage) { switch (s) { case SHORTEST_EXTENT: { int b = 0; for (int i = 1; i < ext.length; i++) if (ext[i].compareTo(ext[b]) < 0) b = i; return b; }
-        case BRANCH_SELECTED: return branchAxes != null && stage < branchAxes.length && branchAxes[stage] < ext.length ? branchAxes[stage] : -1; default: return -1; } }
+    /** Session 99 (E25 repair, T7946): exhaustive switch, no default fall-through. Returns the axis or a negative value (typed reason in the second slot). */
+    static int select(Selection s, Rational[] ext, int[] branchAxes, int stage) { return (Integer) selectTyped(s, ext, branchAxes, stage)[0]; }
+    public static Object[] selectTyped(Selection s, Rational[] ext, int[] branchAxes, int stage) {
+        switch (s) {
+            case SHORTEST_EXTENT: { int b = 0; for (int i = 1; i < ext.length; i++) if (ext[i].compareTo(ext[b]) < 0) b = i; return new Object[]{b, null}; }
+            case BRANCH_SELECTED: return branchAxes != null && stage < branchAxes.length && branchAxes[stage] >= 0 && branchAxes[stage] < ext.length ? new Object[]{branchAxes[stage], null} : new Object[]{-1, "SELECTION_RULE_NOT_DEFINED[BRANCH_SELECTED: no declared axis for stage " + (stage + 1) + "]"};
+            case SHORTEST_AT_TRIGGER: return new Object[]{-1, "SELECTION_RULE_NOT_IMPLEMENTED[SHORTEST_AT_TRIGGER: needs trigger-surface and flow; implemented on ConstrainedEvolutionSystem carriers by fold-cascade-dynamics]"};
+            case LEAST_OCCUPANCY: return new Object[]{-1, "SELECTION_RULE_NOT_IMPLEMENTED[LEAST_OCCUPANCY: functional undefined on K_{" + (ext.length + 1) + "," + stage + "}]"};
+            case NOT_DEFINED: return new Object[]{-1, "SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]"};
+        }
+        throw new IllegalStateException("unreachable: exhaustive selection switch"); }
 
     /**
      * @param fixture per-stage {chi0, f_1..f_(D-4), gamma_1..gamma_(D-4)} (FIXTURE values) or null for the symbolic statement only.
@@ -35,7 +44,7 @@ public final class CascadeRecurrence {
             if (c != null && c.compareTo(ONE) < 0) { stop = i == 0 ? "NO_FIRST_EVENT[chi^(0) < 1]" : "UNDERSHOOT[chi^(" + i + ") < 1]"; break; }
             if (i >= 1 && timing == Timing.EQUAL) { stop = "TIMING_ORDER_UNDERDETERMINED[tau_retrig = tau_relax: no source boundary rule]"; break; }
             if (i >= 1 && timing == Timing.RETRIGGER_AFTER_RELAX) { stop = "RELAXATION_LAW_ABSENT[tau_retrig > tau_relax: no relaxation map]"; break; }
-            Rational[] e = cur.toArray(new Rational[0]); int a = select(sel, e, branchAxes, i); if (a < 0) { stop = "SELECTION_RULE_NOT_DEFINED[" + sel + "]"; break; }
+            Rational[] e = cur.toArray(new Rational[0]); Object[] so = selectTyped(sel, e, branchAxes, i); int a = (Integer) so[0]; if (a < 0) { stop = (String) so[1]; break; }
             Rational[] q = CCDRBoxFoldGeometry.rankQQuotient(e, new int[]{a}); Rational r = q[2]; if (!r.equals(q[0].divide(q[1]))) throw MathFailure.invalid("ratio orientation");
             Rational used = swapRatio ? ONE.divide(r) : r; Rational f = fixture == null ? null : fixture[1 + i], g = fixture == null ? null : fixture[1 + maxE + i];
             product = product + " (1 - f_" + (i + 1) + ") gamma_(" + k + ",1) " + r; conditions.add("event " + (i + 1) + " admissible iff " + (i == 0 ? "chi^(0)" : product.substring(0, product.lastIndexOf(" (1 - f_"))) + " >= 1");

@@ -1,0 +1,64 @@
+{
+ "task": "T7904",
+ "predictions": [
+  {
+   "id": "P-H1",
+   "claim": "Bianchi-I vacuum, lapse 1: constrained linear solutions = time translation (-eps p/t^2) + (n-2) neutral Kasner-sphere moves (c/t, 1^T c = p^T c = 0) + n constant rescalings; physical homogeneous growing modes 0 in both orientations (n = 3..10)",
+   "falsifier": "a constrained solution outside this span, or a gauge-invariant ratio growing in one orientation"
+  },
+  {
+   "id": "P-DEWITT",
+   "claim": "G = I - 1 1^T (+ (1/2) G_AB scalar block): signature (n-1, 1) (+ m positive); Hamiltonian constraint = null cone; Euclidean (= identity) on 1^T dbeta = 0; S98 log-extent Gram equals the DeWitt restriction exactly",
+   "falsifier": "different inertia or a nonzero difference of Gram matrices"
+  },
+  {
+   "id": "P-BKL",
+   "claim": "DeWitt reflection in the wall alpha = 2 beta_1 maps Kasner p to p' = (-p1, p2 + 2p1, p3 + 2p1)/(1 + 2p1); sum p' = 1, sum p'^2 = 1; selected axis = the negative exponent; bounce (n unchanged)",
+   "falsifier": "constraint failure"
+  },
+  {
+   "id": "P-BILLIARD",
+   "claim": "stable Kasner (all 1 + p_a - p_b - p_c > 0) exists at D = 11 with the rational witness (-5421, -5421, -4776, 4309 x 7)/14545 (minimum wall 506/14545); D <= 10 none (Demaret-Henneaux-Spindel, EXTERNAL_THEOREM); FIREWALL: never an explanation of N <= 11",
+   "falsifier": "witness fails a constraint or a wall"
+  },
+  {
+   "id": "P-LANDING",
+   "claim": "KK fold on axis a lands in the all-positive region iff p_i > -p_a/(d-3) for all i != a; folding the unique negative axis of W1 lands there for d = 5..11",
+   "falsifier": "a point violating the equivalence"
+  },
+  {
+   "id": "P-G2",
+   "claim": "at an S_m tie the post-fold carriers of all tied axes coincide up to permutation (exponents, scalar velocities, field metric); exact on (-1/3, 2/3, 2/3) and S_m ties m <= 6, d <= 11",
+   "falsifier": "non-isometric post-fold carriers for tied axes"
+  },
+  {
+   "id": "P-TORUS",
+   "claim": "direct T^q reduction field metric 2(delta_ab + 1/(d'-2)) on radions equals the sequential metric after sigma_j' = sigma_j + sum_{i<j} sigma_i/(d-2-i) ...; q vectors, q(q-1)/2 axions both ways",
+   "falsifier": "metric or count mismatch"
+  },
+  {
+   "id": "P-Q",
+   "claim": "first Q target: one certified shared-vertex gluing with a non-root occurrence and a verified composition law; otherwise exact reason",
+   "falsifier": "n/a (investigate only, AD-203)"
+  },
+  {
+   "id": "P-E8",
+   "claim": "closed root subsystems of E8 enumerated by iterated extended/ordinary diagram deletions; W-classes decided by a canonical form; same-type non-conjugate pairs detected; Vinberg scope = semisimple carriers only (S98 root-support carriers are nilpotent)",
+   "falsifier": "independent count mismatch"
+  },
+  {
+   "id": "P-K1",
+   "claim": "flat T^q: Isom_0 = U(1)^q abelian; even q: twisted chiral Dirac index 0 (A-hat = 1, flat Chern character); odd q: ODD_DIMENSIONAL_CHIRAL_INDEX_NOT_DEFINED",
+   "falsifier": "nonzero index on an exact flat instance"
+  }
+ ],
+ "limits": {
+  "E8_cap": 4000,
+  "E8_cap_unchanged_AD_204": true,
+  "maven_heap": "-Xmx4g (8 GB host)",
+  "subsystem_enumeration_cap": "none needed (finite; stop at fixpoint)",
+  "Q_reroot_budget": "Session95Poly / Kato budgets as in S95; overrun -> BLOCKED_WITH_EXACT_REASON",
+  "stopping_rules": "E8 bounded search stops at the 4000 candidate cap; Q scaling only after one certified gluing",
+  "independent_checks": "tools/session99/check_independent99.py (no session imports, no Java-generated expectations)"
+ }
+}

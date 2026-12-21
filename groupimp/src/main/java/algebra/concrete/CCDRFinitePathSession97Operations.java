@@ -46,7 +46,11 @@ final class CCDRFinitePathSession97Operations {
             vinberg = ConcreteAlgebra.carrier("VinbergCarrierResult", VinbergCarrierResult.class, "Vinberg carrier criteria for an E8 Z5 support (support is not a carrier)", VinbergCarrierResult::isValid);
             sst = ConcreteAlgebra.carrier("SST97Result", SST97Result.class, "SST-97 arrow certificate (verdict orchestration only)", SST97Result::isValid); } }
 
-    static Carriers register(CCDRFinitePathAlgebra a, ConcreteMathematics math) { Carriers c = new Carriers(); Algebra<RationalVector> vec = math.finiteVectors.algebra();
+    /** Session 99 (E28): MathTool runner of CCDRFinitePath.fold-cascade-recurrence, bound at registration (static, so the serialisable operation lambda captures no MathTool). */
+    private static volatile java.util.function.Function<RationalVector, Object> CASCADE_RUN;
+    static Object cascadeRun(RationalVector x) { java.util.function.Function<RationalVector, Object> f = CASCADE_RUN; if (f == null) throw MathFailure.undefined("fold-avalanche runs fold-cascade-recurrence through the MathTool; construct ConcreteMathematics"); return f.apply(x); }
+    static Carriers register(CCDRFinitePathAlgebra a, ConcreteMathematics math) { Carriers c = new Carriers();
+        synchronized (CCDRFinitePathSession97Operations.class) { if (CASCADE_RUN == null) CASCADE_RUN = x -> math.flow(math.finiteVectors, java.util.Collections.singletonList(x)).performAlgebraTransfer("CCDRFinitePath.fold-cascade-recurrence").collectAlgebraItems().get(0).getResult(); } Algebra<RationalVector> vec = math.finiteVectors.algebra();
         // 1 occupancy typing
         a.unary("fold-chi-dimension", vec, c.chi, true, v -> { int[] x = ints(v, 2, "[reading code, k]"); return ChiDimensionAnalysis.analyse(ChiReading.of(x[0]), x[1]); });
         a.unary("fold-occupancy-branch", vec, c.occupancy, true, v -> { int n = whole(at(v, 2)); need(v.dimension() == 3 + 2 * n, "[branch, reading, n, matter_1..n, weyl_1..n]");
@@ -71,7 +75,12 @@ final class CCDRFinitePathSession97Operations {
         a.unary("fold-event-rank", c.update, c.eventRank, true, FoldEventRankAnalysis::eventRank);
         a.unary("fold-direct-vs-sequential", vec, c.sequential, true, v -> { int n = whole(at(v, 0)); int q = whole(at(v, 1 + n)); int base = 2 + n + q; need(v.dimension() == base || v.dimension() == base + 1 + 2 * q, "[n, l_1..n, q, s_1..q] or + [chi0, f_1..f_q, gamma_1..gamma_q] (FIXTURE)");
             return FoldEventRankAnalysis.sequentialVersusDirect(slice(v, 1, n), wholes(v, 2 + n, q), v.dimension() == base ? null : slice(v, base, 1 + 2 * q)); });
-        a.unary("fold-avalanche", vec, c.avalanche, true, v -> { int d = whole(at(v, 0)); need(v.dimension() == d + 3, "[D, l_1..l_(D-1), chi0, f, gamma] (FIXTURE)"); return FoldEventRankAnalysis.avalanche(d, slice(v, 1, d - 1), slice(v, d, 3)); });
+        a.unary("fold-avalanche", vec, c.avalanche, true, v -> { int d = whole(at(v, 0)); need(v.dimension() == d + 3, "[D, l_1..l_(D-1), chi0, f, gamma] (FIXTURE)"); if (d < 5 || d > 11) throw MathFailure.invalid("avalanche: 5 <= D <= 11 with D - 1 spatial extents");
+            // Session 99 E28 / AD-205: reroute through the registered fold-cascade-recurrence (SHORTEST_EXTENT, RETRIGGER_BEFORE_RELAX, constant FIXTURE couplings), executed by the MathTool flow.
+            int m = d - 4; Rational[] x = new Rational[d + 6 + 2 * m]; int p = 0; x[p++] = Rational.of(d); for (int i = 1; i < d; i++) x[p++] = at(v, i); x[p++] = Rational.ZERO; x[p++] = Rational.ZERO; x[p++] = Rational.ZERO; x[p++] = Rational.ZERO; x[p++] = Rational.ONE; x[p++] = at(v, d);
+            for (int i = 0; i < m; i++) x[p++] = at(v, d + 1); for (int i = 0; i < m; i++) x[p++] = at(v, d + 2);
+            Object r = cascadeRun(new RationalVector(x));
+            return FoldEventRankAnalysis.fromCascade(d, slice(v, 1, d - 1), slice(v, d, 3), (mathematics.topology.StructuralResults.CascadeResult) r); });
         // 4 Q descent census (per complex: GraphHolonomyStar q-kato-transport / q-descent-object)
         a.unary("q-transport-census", vec, c.qTransport, true, v -> { ints(v, 0, "[]"); return ProjectorTransportDescent.transport(-1); });
         a.unary("q-intercomponent-probe", vec, c.qDescent, true, v -> { ints(v, 0, "[]"); return ProjectorTransportDescent.descent(-1); });

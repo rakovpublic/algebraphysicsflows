@@ -1,0 +1,11 @@
+{
+ "task": "T7895",
+ "expected": {
+  "check_independent98": "109/109",
+  "verify_session98": "147/147",
+  "mutants": "97/97",
+  "reproduce98": "regenerated tree equals committed"
+ },
+ "procedure": "fresh clone of session98.bundle (/tmp clone, branch session98) -> tools/session98/reproduce98.sh; then tools/session98/regression98.sh chunks offline on the S98-FINAL groupimp tree (-Xmx4g)",
+ "recorded_in": "docs/audit/evidence/session99/REPRO_S98.json (written after the run; the run started before PREREG and touches no source; disclosed)"
+}

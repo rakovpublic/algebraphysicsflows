@@ -1,0 +1,866 @@
+{
+ "task": "T7904",
+ "count": 170,
+ "blocks": {
+  "A": 15,
+  "B": 40,
+  "C": 20,
+  "D": 20,
+  "E": 20,
+  "F": 20,
+  "G": 15,
+  "H": 20
+ },
+ "tasks": [
+  {
+   "id": "T7891",
+   "block": "A",
+   "title": "Live repository preflight"
+  },
+  {
+   "id": "T7892",
+   "block": "A",
+   "title": "S98 bundle and release verification"
+  },
+  {
+   "id": "T7893",
+   "block": "A",
+   "title": "Audit-input recovery"
+  },
+  {
+   "id": "T7894",
+   "block": "A",
+   "title": "S99-MERGE public reconciliation"
+  },
+  {
+   "id": "T7895",
+   "block": "A",
+   "title": "S98 reproduction at S99-MERGE"
+  },
+  {
+   "id": "T7896",
+   "block": "A",
+   "title": "Correction register E23–E28 and C35–C39"
+  },
+  {
+   "id": "T7897",
+   "block": "A",
+   "title": "AD ledger"
+  },
+  {
+   "id": "T7898",
+   "block": "A",
+   "title": "Rulebook 170–181 and locks C25–C39"
+  },
+  {
+   "id": "T7899",
+   "block": "A",
+   "title": "Architecture inventory"
+  },
+  {
+   "id": "T7900",
+   "block": "A",
+   "title": "Native-input carrier audit"
+  },
+  {
+   "id": "T7901",
+   "block": "A",
+   "title": "Typed schema plan"
+  },
+  {
+   "id": "T7902",
+   "block": "A",
+   "title": "Source quote pack for the event law"
+  },
+  {
+   "id": "T7903",
+   "block": "A",
+   "title": "Capacity plan"
+  },
+  {
+   "id": "T7904",
+   "block": "A",
+   "title": "Preregistration"
+  },
+  {
+   "id": "T7905",
+   "block": "A",
+   "title": "S99-PREREG commit"
+  },
+  {
+   "id": "T7906",
+   "block": "B",
+   "title": "`ConstrainedEvolutionSystem` carrier"
+  },
+  {
+   "id": "T7907",
+   "block": "B",
+   "title": "Carrier predicate and constraint-preservation certificate"
+  },
+  {
+   "id": "T7908",
+   "block": "B",
+   "title": "Op `constraint-manifold`"
+  },
+  {
+   "id": "T7909",
+   "block": "B",
+   "title": "Op `constraint-preserving-vector-field`"
+  },
+  {
+   "id": "T7910",
+   "block": "B",
+   "title": "Op `native-kinetic-metric`"
+  },
+  {
+   "id": "T7911",
+   "block": "B",
+   "title": "Op `constrained-hessian`"
+  },
+  {
+   "id": "T7912",
+   "block": "B",
+   "title": "Op `nonlinear-flow`"
+  },
+  {
+   "id": "T7913",
+   "block": "B",
+   "title": "Ops `saturation-functional` and `trigger-surface`"
+  },
+  {
+   "id": "T7914",
+   "block": "B",
+   "title": "Op `event-transversality`"
+  },
+  {
+   "id": "T7915",
+   "block": "B",
+   "title": "Op `fold-direction`"
+  },
+  {
+   "id": "T7916",
+   "block": "B",
+   "title": "Ops `fold-reset-map` and `post-fold-carrier`"
+  },
+  {
+   "id": "T7917",
+   "block": "B",
+   "title": "Ops `spatial-fibration`, `directional-saturation-data`, `relaxation-dynamics`, `retrigger-time`, `event-sequence`, `simultaneous-event-rank`"
+  },
+  {
+   "id": "T7918",
+   "block": "B",
+   "title": "Algebra class, laws and vertical slice"
+  },
+  {
+   "id": "T7919",
+   "block": "B",
+   "title": "Instance I1: GR_BULK Bianchi-I / Kasner–scalar system"
+  },
+  {
+   "id": "T7920",
+   "block": "B",
+   "title": "H1: gauge-reduced homogeneous spectrum"
+  },
+  {
+   "id": "T7921",
+   "block": "B",
+   "title": "AD-200 scoped no-go for the homogeneous route"
+  },
+  {
+   "id": "T7922",
+   "block": "B",
+   "title": "Repair E23 (tidal ≠ ADM)"
+  },
+  {
+   "id": "T7923",
+   "block": "B",
+   "title": "DeWitt supermetric derivation (AD-208)"
+  },
+  {
+   "id": "T7924",
+   "block": "B",
+   "title": "DeWitt restriction and S98 relabel"
+  },
+  {
+   "id": "T7925",
+   "block": "B",
+   "title": "Occupancy constrained Hessian with the DeWitt metric"
+  },
+  {
+   "id": "T7926",
+   "block": "B",
+   "title": "E1/E2 on the FIXTURE content law"
+  },
+  {
+   "id": "T7927",
+   "block": "B",
+   "title": "E3: direction candidates at the trigger"
+  },
+  {
+   "id": "T7928",
+   "block": "B",
+   "title": "E4: `q_event` definition and value"
+  },
+  {
+   "id": "T7929",
+   "block": "B",
+   "title": "E5/E6 and the event theorem record"
+  },
+  {
+   "id": "T7930",
+   "block": "B",
+   "title": "G1: genericity of selection ties"
+  },
+  {
+   "id": "T7931",
+   "block": "B",
+   "title": "G2: tie-orbit uniqueness"
+  },
+  {
+   "id": "T7932",
+   "block": "B",
+   "title": "Simultaneous versus sequential reduction"
+  },
+  {
+   "id": "T7933",
+   "block": "B",
+   "title": "GR comparator 1: Bianchi II exact transition"
+  },
+  {
+   "id": "T7934",
+   "block": "B",
+   "title": "GR comparator 2: billiard walls and the D ≥ 11 threshold"
+  },
+  {
+   "id": "T7935",
+   "block": "B",
+   "title": "GR comparator 3: scalar quiescence and KK landing"
+  },
+  {
+   "id": "T7936",
+   "block": "B",
+   "title": "Comparator-to-theorem map"
+  },
+  {
+   "id": "T7937",
+   "block": "B",
+   "title": "Nonlinear CCDR law search"
+  },
+  {
+   "id": "T7938",
+   "block": "B",
+   "title": "No-map theorem (AD-200 iii)"
+  },
+  {
+   "id": "T7939",
+   "block": "B",
+   "title": "CCDR instance I3"
+  },
+  {
+   "id": "T7940",
+   "block": "B",
+   "title": "Registration: event family"
+  },
+  {
+   "id": "T7941",
+   "block": "B",
+   "title": "Compactification-amount table"
+  },
+  {
+   "id": "T7942",
+   "block": "B",
+   "title": "Multi-direction event-rank investigation"
+  },
+  {
+   "id": "T7943",
+   "block": "B",
+   "title": "Independent checker: Block B"
+  },
+  {
+   "id": "T7944",
+   "block": "B",
+   "title": "Mutants: Block B"
+  },
+  {
+   "id": "T7945",
+   "block": "B",
+   "title": "Block B capacity ledger"
+  },
+  {
+   "id": "T7946",
+   "block": "C",
+   "title": "Repair E25: selection rules"
+  },
+  {
+   "id": "T7947",
+   "block": "C",
+   "title": "AD-205 reroute"
+  },
+  {
+   "id": "T7948",
+   "block": "C",
+   "title": "AD-205 acceptance tests 1–3"
+  },
+  {
+   "id": "T7949",
+   "block": "C",
+   "title": "AD-205 acceptance tests 4–6"
+  },
+  {
+   "id": "T7950",
+   "block": "C",
+   "title": "Non-vacuum KK input"
+  },
+  {
+   "id": "T7951",
+   "block": "C",
+   "title": "Full chain to `K_{4,D−4}`"
+  },
+  {
+   "id": "T7952",
+   "block": "C",
+   "title": "Post-fold evolution"
+  },
+  {
+   "id": "T7953",
+   "block": "C",
+   "title": "χ on the post-fold carrier"
+  },
+  {
+   "id": "T7954",
+   "block": "C",
+   "title": "Retrigger time"
+  },
+  {
+   "id": "T7955",
+   "block": "C",
+   "title": "Relaxation"
+  },
+  {
+   "id": "T7956",
+   "block": "C",
+   "title": "Timing comparison"
+  },
+  {
+   "id": "T7957",
+   "block": "C",
+   "title": "Conditional `N_events` per branch"
+  },
+  {
+   "id": "T7958",
+   "block": "C",
+   "title": "Stage-wise tie handling"
+  },
+  {
+   "id": "T7959",
+   "block": "C",
+   "title": "Quiescence interaction"
+  },
+  {
+   "id": "T7960",
+   "block": "C",
+   "title": "Direct versus sequential in the cascade"
+  },
+  {
+   "id": "T7961",
+   "block": "C",
+   "title": "q_eff bound theorem"
+  },
+  {
+   "id": "T7962",
+   "block": "C",
+   "title": "Typed `CascadeDynamicsResult` and registration"
+  },
+  {
+   "id": "T7963",
+   "block": "C",
+   "title": "Regression: S98 cascade"
+  },
+  {
+   "id": "T7964",
+   "block": "C",
+   "title": "Independent checker: Block C"
+  },
+  {
+   "id": "T7965",
+   "block": "C",
+   "title": "Block C capacity ledger"
+  },
+  {
+   "id": "T7966",
+   "block": "D",
+   "title": "Carrier adequacy decision"
+  },
+  {
+   "id": "T7967",
+   "block": "D",
+   "title": "Op `local-q-fibre`"
+  },
+  {
+   "id": "T7968",
+   "block": "D",
+   "title": "Op `q-plane-transport`"
+  },
+  {
+   "id": "T7969",
+   "block": "D",
+   "title": "In-component holonomy"
+  },
+  {
+   "id": "T7970",
+   "block": "D",
+   "title": "Recompute the 13 shared fibres"
+  },
+  {
+   "id": "T7971",
+   "block": "D",
+   "title": "Op `overlap-intertwiner`"
+  },
+  {
+   "id": "T7972",
+   "block": "D",
+   "title": "First certified shared-vertex gluing"
+  },
+  {
+   "id": "T7973",
+   "block": "D",
+   "title": "Compatibility with the local Q operation"
+  },
+  {
+   "id": "T7974",
+   "block": "D",
+   "title": "Composition on overlap triangles"
+  },
+  {
+   "id": "T7975",
+   "block": "D",
+   "title": "Op `cocycle-obstruction`"
+  },
+  {
+   "id": "T7976",
+   "block": "D",
+   "title": "Groupoid laws"
+  },
+  {
+   "id": "T7977",
+   "block": "D",
+   "title": "Recount the 277 candidates"
+  },
+  {
+   "id": "T7978",
+   "block": "D",
+   "title": "Groupoid connectivity"
+  },
+  {
+   "id": "T7979",
+   "block": "D",
+   "title": "Op `shared-vertex-descent`"
+  },
+  {
+   "id": "T7980",
+   "block": "D",
+   "title": "Op `global-q-descent`"
+  },
+  {
+   "id": "T7981",
+   "block": "D",
+   "title": "Tannakian reconstruction of the descended object"
+  },
+  {
+   "id": "T7982",
+   "block": "D",
+   "title": "No-assignment scan"
+  },
+  {
+   "id": "T7983",
+   "block": "D",
+   "title": "Typed `QDescentResult` and registration"
+  },
+  {
+   "id": "T7984",
+   "block": "D",
+   "title": "Regression and independent checker: Block D"
+  },
+  {
+   "id": "T7985",
+   "block": "D",
+   "title": "Block D capacity ledger"
+  },
+  {
+   "id": "T7986",
+   "block": "E",
+   "title": "RII extension inventory"
+  },
+  {
+   "id": "T7987",
+   "block": "E",
+   "title": "Op `native-fold-q-selector`"
+  },
+  {
+   "id": "T7988",
+   "block": "E",
+   "title": "Op `equivariant-star-map`"
+  },
+  {
+   "id": "T7989",
+   "block": "E",
+   "title": "Op `stable-orbit-uniqueness`"
+  },
+  {
+   "id": "T7990",
+   "block": "E",
+   "title": "Op `hilbert-mumford-certificate`"
+  },
+  {
+   "id": "T7991",
+   "block": "E",
+   "title": "Op `kempf-optimality`"
+  },
+  {
+   "id": "T7992",
+   "block": "E",
+   "title": "Selector run"
+  },
+  {
+   "id": "T7993",
+   "block": "E",
+   "title": "Invariant ≠ selector test"
+  },
+  {
+   "id": "T7994",
+   "block": "E",
+   "title": "No-star-index scan"
+  },
+  {
+   "id": "T7995",
+   "block": "E",
+   "title": "Constructor signature: A3 → (A, H, D, J, Γ)"
+  },
+  {
+   "id": "T7996",
+   "block": "E",
+   "title": "Constructor run"
+  },
+  {
+   "id": "T7997",
+   "block": "E",
+   "title": "Spectral-triple axiom checks"
+  },
+  {
+   "id": "T7998",
+   "block": "E",
+   "title": "Deformation complex of a constructed triple"
+  },
+  {
+   "id": "T7999",
+   "block": "E",
+   "title": "Comparator ≠ construction test"
+  },
+  {
+   "id": "T8000",
+   "block": "E",
+   "title": "Native deformation definition search"
+  },
+  {
+   "id": "T8001",
+   "block": "E",
+   "title": "Q-extension uniqueness with descent data"
+  },
+  {
+   "id": "T8002",
+   "block": "E",
+   "title": "Typed results"
+  },
+  {
+   "id": "T8003",
+   "block": "E",
+   "title": "Registration"
+  },
+  {
+   "id": "T8004",
+   "block": "E",
+   "title": "Regression: S98 A3/deformation"
+  },
+  {
+   "id": "T8005",
+   "block": "E",
+   "title": "Block E capacity ledger"
+  },
+  {
+   "id": "T8006",
+   "block": "F",
+   "title": "E8 extension inventory"
+  },
+  {
+   "id": "T8007",
+   "block": "F",
+   "title": "Admissible carrier class"
+  },
+  {
+   "id": "T8008",
+   "block": "F",
+   "title": "Closed-subsystem parametrisation"
+  },
+  {
+   "id": "T8009",
+   "block": "F",
+   "title": "W-conjugacy"
+  },
+  {
+   "id": "T8010",
+   "block": "F",
+   "title": "Exhaustive-coverage certificate"
+  },
+  {
+   "id": "T8011",
+   "block": "F",
+   "title": "Non-regular carriers"
+  },
+  {
+   "id": "T8012",
+   "block": "F",
+   "title": "Op Weyl orbit/stabiliser"
+  },
+  {
+   "id": "T8013",
+   "block": "F",
+   "title": "Op centraliser classification"
+  },
+  {
+   "id": "T8014",
+   "block": "F",
+   "title": "Vinberg closure (AD-210)"
+  },
+  {
+   "id": "T8015",
+   "block": "F",
+   "title": "Bounded remainder"
+  },
+  {
+   "id": "T8016",
+   "block": "F",
+   "title": "Graded embedding tests"
+  },
+  {
+   "id": "T8017",
+   "block": "F",
+   "title": "Graded chirality test"
+  },
+  {
+   "id": "T8018",
+   "block": "F",
+   "title": "C25 relabel"
+  },
+  {
+   "id": "T8019",
+   "block": "F",
+   "title": "E8 → SM chain recompute"
+  },
+  {
+   "id": "T8020",
+   "block": "F",
+   "title": "SM-data non-insertion scan"
+  },
+  {
+   "id": "T8021",
+   "block": "F",
+   "title": "Independent checker: E8"
+  },
+  {
+   "id": "T8022",
+   "block": "F",
+   "title": "Typed `E8ClassificationResult`"
+  },
+  {
+   "id": "T8023",
+   "block": "F",
+   "title": "Registration"
+  },
+  {
+   "id": "T8024",
+   "block": "F",
+   "title": "Budget accounting"
+  },
+  {
+   "id": "T8025",
+   "block": "F",
+   "title": "Block F capacity ledger"
+  },
+  {
+   "id": "T8026",
+   "block": "G",
+   "title": "Chiral-sector extension inventory"
+  },
+  {
+   "id": "T8027",
+   "block": "G",
+   "title": "Op `native-group-action`: KK circle U(1)"
+  },
+  {
+   "id": "T8028",
+   "block": "G",
+   "title": "Spin lifts and lift cocycle"
+  },
+  {
+   "id": "T8029",
+   "block": "G",
+   "title": "Equivariant Dirac and KK charge lattice"
+  },
+  {
+   "id": "T8030",
+   "block": "G",
+   "title": "Index transport along `R_{D,q}`"
+  },
+  {
+   "id": "T8031",
+   "block": "G",
+   "title": "K1a: torus isometry theorem"
+  },
+  {
+   "id": "T8032",
+   "block": "G",
+   "title": "K1b: flat-twisted Dirac index"
+  },
+  {
+   "id": "T8033",
+   "block": "G",
+   "title": "Repair E24"
+  },
+  {
+   "id": "T8034",
+   "block": "G",
+   "title": "Boundary/η route with the KK action"
+  },
+  {
+   "id": "T8035",
+   "block": "G",
+   "title": "Anomalies on derived representations"
+  },
+  {
+   "id": "T8036",
+   "block": "G",
+   "title": "Algebraic-route interface"
+  },
+  {
+   "id": "T8037",
+   "block": "G",
+   "title": "Typed `ChiralSectorResult`"
+  },
+  {
+   "id": "T8038",
+   "block": "G",
+   "title": "Registration"
+  },
+  {
+   "id": "T8039",
+   "block": "G",
+   "title": "Regression: S98 index"
+  },
+  {
+   "id": "T8040",
+   "block": "G",
+   "title": "Block G capacity ledger"
+  },
+  {
+   "id": "T8041",
+   "block": "H",
+   "title": "`SST99Inputs`"
+  },
+  {
+   "id": "T8042",
+   "block": "H",
+   "title": "Arrow certificates (10 arrows)"
+  },
+  {
+   "id": "T8043",
+   "block": "H",
+   "title": "STRICT gate"
+  },
+  {
+   "id": "T8044",
+   "block": "H",
+   "title": "SPLIT_ALL gate"
+  },
+  {
+   "id": "T8045",
+   "block": "H",
+   "title": "FIXTURE gate"
+  },
+  {
+   "id": "T8046",
+   "block": "H",
+   "title": "Common origin"
+  },
+  {
+   "id": "T8047",
+   "block": "H",
+   "title": "Evidence granularity (E27)"
+  },
+  {
+   "id": "T8048",
+   "block": "H",
+   "title": "Regressions S93–S98"
+  },
+  {
+   "id": "T8049",
+   "block": "H",
+   "title": "Architecture acceptance (§6.7)"
+  },
+  {
+   "id": "T8050",
+   "block": "H",
+   "title": "Maven on FINAL"
+  },
+  {
+   "id": "T8051",
+   "block": "H",
+   "title": "Independent checker"
+  },
+  {
+   "id": "T8052",
+   "block": "H",
+   "title": "Verifier"
+  },
+  {
+   "id": "T8053",
+   "block": "H",
+   "title": "Mutation suite"
+  },
+  {
+   "id": "T8054",
+   "block": "H",
+   "title": "Coverage"
+  },
+  {
+   "id": "T8055",
+   "block": "H",
+   "title": "Public delta and WEB_UPLOAD_FIXUP"
+  },
+  {
+   "id": "T8056",
+   "block": "H",
+   "title": "Bundle"
+  },
+  {
+   "id": "T8057",
+   "block": "H",
+   "title": "Release fixpoint"
+  },
+  {
+   "id": "T8058",
+   "block": "H",
+   "title": "Report, handoff, release manifest"
+  },
+  {
+   "id": "T8059",
+   "block": "H",
+   "title": "Author questions"
+  },
+  {
+   "id": "T8060",
+   "block": "H",
+   "title": "Terminal"
+  }
+ ]
+}

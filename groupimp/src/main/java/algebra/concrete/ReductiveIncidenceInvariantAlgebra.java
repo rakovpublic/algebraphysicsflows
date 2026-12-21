@@ -47,6 +47,7 @@ public final class ReductiveIncidenceInvariantAlgebra extends ConcreteAlgebra<In
         law("character-decomposition and invariant-dimension decompose the GL5 character of the multidegree component of the free ring (total degree at most 6) into SL5 irreducibles.");
         law("Point operations (decomposable, incidence-covariant, brackets, nullcone, Hesselink, traces, closures, stabiliser) are undefined on rings without a star point; nullcone data are torus-level (standard and flag-adapted torus).");
         law("molien-weyl is NOT_RUN: Molien-Weyl residue integration is not implemented; the character route is the implemented invariant count.");
+            CCDRFinitePathSession99Operations.extendReductive(this, m); // Session 99 section 6.5 extension
     }
     static int starOf(IncidenceInvariantRing r) { if(r.star<0) throw MathFailure.undefined("Mumford/HN need a ring with a native star point (build it with star)"); return r.star; }
 }

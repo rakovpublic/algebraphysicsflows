@@ -25,5 +25,6 @@ public final class SpectralTripleDeformationAlgebra extends ConcreteAlgebra<Defo
         law("representation-deformation: H^1(A, End H) = derivations A -> End H modulo inner ones; separable algebras have rigid representations.");
         law("q-carrier-deformation is Q_EXTENSION_NOT_DEFINED: the source supplies no Q-carrier deformation complex.");
         law("No deformation result is a family count (family_count_from_cohomology = false).");
+            CCDRFinitePathSession99Operations.extendSpectralTriple(this, m); // Session 99 section 6.5 extension
     }
 }

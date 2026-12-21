@@ -4,7 +4,7 @@ fold-bifurcation-adm	OP	bifurcation	CCDRFinitePath	RationalVector	BifurcationRes
 fold-bifurcation-cluster	OP	bifurcation	CCDRFinitePath	RationalVector	BifurcationResult	fold-rank-theorem	S_n tied-cluster equivariant branching (DECLARED test family)
 fold-bifurcation-occupancy	OP	bifurcation	CCDRFinitePath	RationalVector	StabilityOperatorResult	-	occupancy Hessian with branch and norm provenance
 fold-kk-reduce	OP	carrier	CCDRFinitePath	RationalVector	CarrierTransitionResult	fold-rank-theorem	K_{d,m} -> K_{d-1,m+1} SOURCE_CONDITIONAL
-fold-index-family	OP	index	CCDRFinitePath	RationalVector	IndexResult	fold-kk-reduce	INDEX_FAMILY_NOT_DEFINED
+fold-index-family	OP	index	CCDRFinitePath	CarrierTransitionResult	IndexResult	fold-kk-reduce	INDEX_FAMILY_NOT_DEFINED
 fold-nu-bridge	OP	trigger	CCDRFinitePath	RationalVector	NuTriggerBridgeResult	fold-kk-reduce	symbolic nu only
 fold-cascade-recurrence	OP	cascade	CCDRFinitePath	RationalVector	CascadeResult	fold-kk-reduce,fold-nu-bridge	declared selection never closes
 q-shared-vertex-morphism	OP	q	CCDRFinitePath	RationalVector	QMorphismResult	-	no clique closure

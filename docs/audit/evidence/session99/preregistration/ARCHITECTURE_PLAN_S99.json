@@ -1,0 +1,53 @@
+{
+ "tasks": [
+  "T7899",
+  "T7901"
+ ],
+ "pipeline": "Algebra -> concrete builder / registered operations -> MathTool -> typed flow",
+ "new_algebra": {
+  "class": "algebra.concrete.ConstrainedEvolutionEventAlgebra",
+  "carrier": "mathematics.topology.ConstrainedEvolutionSystem",
+  "field": "constrainedEvolutionEvents",
+  "ops": [
+   "constraint-manifold",
+   "constraint-preserving-vector-field",
+   "native-kinetic-metric",
+   "constrained-hessian",
+   "nonlinear-flow",
+   "saturation-functional",
+   "trigger-surface",
+   "spatial-fibration",
+   "directional-saturation-data",
+   "event-transversality",
+   "fold-direction",
+   "fold-reset-map",
+   "post-fold-carrier",
+   "relaxation-dynamics",
+   "retrigger-time",
+   "event-sequence",
+   "simultaneous-event-rank"
+  ]
+ },
+ "builders": {
+  "ConstrainedEvolutionTheory": "the 17 operations on a system (general mathematics)",
+  "BianchiCosmology": "GR_BULK Bianchi-I / Kasner-scalar / Bianchi-II systems, H1, DeWitt, BKL, billiards, quiescence, KK landing, direct T^q vs sequential, G1/G2",
+  "FoldEventTheory": "CCDR I3 system from quoted data, E1-E6 assembly, no-map theorem, compactification amount, cascade dynamics",
+  "QDescentTheory (jordan)": "local Q fibres, transport, intertwiners, cocycle, descent",
+  "E8SubsystemClassification (jordan)": "closed root subsystems of E8, W-conjugacy, coverage, centralisers, Vinberg scope, graded pieces",
+  "ChiralSectorTheory": "KK U(1) action, spin lifts, Dirac on T^q, index transport, K1a/K1b",
+  "A3SpectralBridge (jordan)": "native selector signature, star-map/HM/Kempf on the selector image, spectral-triple constructor and axiom checks",
+  "PolynomialIdealCertificates (jordan)": "cofactor / Groebner ideal-membership certificates"
+ },
+ "typed_results": "mathematics.topology.EventResults (ConstraintManifoldResult ... ChiralSectorResult), SST99Inputs / SST99Result (mathematics.jordan)",
+ "registrar": "CCDRFinitePathSession99Operations.register(this, math) after the S98 registrar in CCDRFinitePathAlgebra",
+ "extensions": {
+  "(a)": "FiniteCategoryAlgebra + TannakianReconstructionAlgebra: local-q-fibre, q-plane-transport, overlap-intertwiner, cocycle-obstruction, shared-vertex-descent, global-q-descent",
+  "(b)": "ReductiveIncidenceInvariantAlgebra: native-fold-q-selector, equivariant-star-map, hilbert-mumford-certificate, kempf-optimality, stable-orbit-uniqueness",
+  "(c)": "RootSystemAlgebra + ExceptionalLieRepresentationAlgebra + MatrixLieRepresentationAlgebra: closed-subsystem-parametrisation, weyl-orbit-stabiliser, centraliser-classification, graded-embedding, exhaustive-coverage-certificate, vinberg-conjugacy",
+  "(d)": "SpinGeometryAlgebra + EquivariantIndexAlgebra + LocalBRSTCohomologyAlgebra: native-group-action, spin-lift, lift-cocycle, equivariant-dirac, index-transport, derived-anomaly",
+  "(e)": "SpectralTripleDeformationAlgebra + FiniteDiracModuliAlgebra: native-spectral-triple-constructor, spectral-triple-axioms"
+ },
+ "no_LocalQSystemAlgebra": "unless T7966 negative proof",
+ "no_RootSubsystemOrbitAlgebra": "unless T8006 negative proof",
+ "no_parallel_engine": true
+}

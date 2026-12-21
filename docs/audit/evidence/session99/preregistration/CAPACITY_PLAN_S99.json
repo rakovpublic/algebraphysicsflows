@@ -1,0 +1,27 @@
+{
+ "task": "T7903",
+ "priority": [
+  "Block A",
+  "Block B core (algebra, I1 slice, H1, DeWitt, transversality, E1-E6, amount table, G1/G2, comparators)",
+  "Block C (retrigger on the post-fold carrier, AD-205)",
+  "Block D (transport + one certified gluing)",
+  "Block E (selector signature)",
+  "Block F (E8 parametrisation)",
+  "Block G (KK action, spin lifts)",
+  "Block H (integration, verification, release)"
+ ],
+ "ledger_columns": [
+  "completed_with_evidence",
+  "conditional",
+  "exact_no_go",
+  "source_blocked",
+  "resource_limited"
+ ],
+ "may_terminate_NOT_IMPLEMENTED_RESOURCE_LIMIT": [
+  "T7998 (deformation complex of a constructed triple: only if a triple is constructed)",
+  "T8013 (centralisers beyond root-subsystem data)",
+  "T8034 (boundary / eta route)",
+  "T7981 (Tannakian reconstruction of a descended object)"
+ ],
+ "never_resource_limited": "Block B core tasks T7906-T7942"
+}

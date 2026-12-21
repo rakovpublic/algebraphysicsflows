@@ -144,7 +144,7 @@ public class Session98CriticalDerivationTest {
         assertEquals(1, eta.i("bulk_index")); IndexResult nob = ev((IndexResult) run(M.equivariantIndex, "eta-boundary", plain, e())); assertTrue(nob.status().startsWith("BOUNDARY_INDEX_NOT_DEFINED"));
         IndexResult sfi = ev((IndexResult) run(M.equivariantIndex, "spectral-flow-index", BifurcationExamples.symmetricStandard(3), v(-1, 1))); assertEquals(2, sfi.i("spectral_flow"));
         assertTrue(ev(op("fold-index-free-quotient", e())).status().startsWith("INDEX_ACTION_NOT_DEFINED")); assertTrue(ev(op("fold-index-boundary", e())).status().startsWith("BOUNDARY_INDEX_NOT_DEFINED"));
-        assertTrue(ev(op("fold-index-family", e())).status().startsWith("INDEX_FAMILY_NOT_DEFINED"));
+        assertTrue(ev((IndexResult) DAOModuleFlow.typed98Chain(M, vr(r(5, 1), r(-1, 2), r(1, 2), r(1, 2), r(1, 2), Rational.ONE, Rational.ZERO), "fold-kk-reduce", "fold-index-family")).status().startsWith("INDEX_FAMILY_NOT_DEFINED")); // S99 E24: typed carrier; the point lives in the test
         AnomalyResult an = ev(op("sm-anomaly-derived", v(2))); assertTrue(an.status().startsWith("ANOMALY_TRACES_VECTOR_LIKE")); assertFalse(an.z("chirality_derived"));
     }
 

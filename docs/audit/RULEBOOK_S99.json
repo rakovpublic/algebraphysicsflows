@@ -1,0 +1,145 @@
+{
+ "session": 99,
+ "carried": "Rules 1-169 unchanged (RULEBOOK_S98.json) including correction locks C1-C24",
+ "new": [
+  {
+   "rule": 170,
+   "name": "Event-map rule",
+   "text": "a fold event is a typed `ConstrainedEvolutionSystem` construction with trigger surface, transversality, direction, reset map, post-fold carrier and next-event data; each part has its own provenance and verdict."
+  },
+  {
+   "rule": 171,
+   "name": "q_event rule",
+   "text": "`q_event` is the coordinate-free spatial fibre dimension of the reset/quotient map. `rank(I − dR)` is a diagnostic only under a declared identification. `q_event`, `N_events`, `q_eff`, `q_mode`, `q_shrink` are distinct."
+  },
+  {
+   "rule": 172,
+   "name": "Gauge rule",
+   "text": "mode counts are reported only after quotienting gauge modes (time translation, coordinate rescalings); scaling-dependent counts are not physical."
+  },
+  {
+   "rule": 173,
+   "name": "Kinetic-metric rule",
+   "text": "a metric enters only with provenance (native / derived from an action / declared). Inertia is reported; positivity is never forced."
+  },
+  {
+   "rule": 174,
+   "name": "Comparator rule",
+   "text": "GR/BKL/billiard/quiescence results are EXTERNAL_COMPARATOR; they never close a native arrow; numerical coincidences (D ≥ 11) are firewall-flagged."
+  },
+  {
+   "rule": 175,
+   "name": "Genericity rule",
+   "text": "genericity or measure-zero arguments support but do not derive the hard core."
+  },
+  {
+   "rule": 176,
+   "name": "Tie-orbit rule",
+   "text": "tie uniqueness up to isometry is not a selection rule."
+  },
+  {
+   "rule": 177,
+   "name": "Q-transport rule",
+   "text": "local Q data at non-root vertices come from a transport law with path-independence certificates, never from assignment."
+  },
+  {
+   "rule": 178,
+   "name": "Selector-input rule",
+   "text": "the A3 selector consumes typed native fold/Q carriers; production code may not reference a preselected star."
+  },
+  {
+   "rule": 179,
+   "name": "E8-completeness rule",
+   "text": "completeness requires an exhaustive parametrisation; `G_0 = W(c)` only via checked Vinberg hypotheses on semisimple carriers."
+  },
+  {
+   "rule": 180,
+   "name": "Chirality rule",
+   "text": "chirality is tested only on complex/graded or spinorial representations with a native/conditional action and lift; a self-conjugate representation is vector-like by construction."
+  },
+  {
+   "rule": 181,
+   "name": "Evidence-granularity rule",
+   "text": "each task's evidence points to a task-specific assertion (test method, assertion ID or typed-result field). One generic test may not serve as sole evidence for several tasks. General-mathematics examples are `DECLARED`."
+  }
+ ],
+ "correction_locks": [
+  {
+   "id": "C25",
+   "name": "adjoint self-conjugacy",
+   "text": "the adjoint of a real form is self-conjugate; a vector-like adjoint branching is BY_CONSTRUCTION, not evidence about chirality."
+  },
+  {
+   "id": "C26",
+   "name": "tidal ≠ ADM (E23)",
+   "text": "`fold-bifurcation-adm` and the Kasner-circle spectral flow must use the ADM δH operator / log-time state, not `kasnerCircleTidal()`."
+  },
+  {
+   "id": "C27",
+   "name": "gauge modes",
+   "text": "the δH `p`-mode is time translation and constant δβ are rescalings; quotient them before counting."
+  },
+  {
+   "id": "C28",
+   "name": "declared enum ≠ implemented",
+   "text": "an unimplemented declared rule returns `NOT_IMPLEMENTED`, never a silent fall-through."
+  },
+  {
+   "id": "C29",
+   "name": "no fixtures in production ops (E24)",
+   "text": "production ops consume typed carriers; fixed points live in tests."
+  },
+  {
+   "id": "C30",
+   "name": "q_event definition",
+   "text": "fibre dimension, coordinate-free; `rank(I−dR)` needs a declared identification and is diagnostic only."
+  },
+  {
+   "id": "C31",
+   "name": "genericity",
+   "text": "measure-zero simultaneity is not a derivation of `q_event = 1`; flow-invariant tie strata must be handled explicitly."
+  },
+  {
+   "id": "C32",
+   "name": "Q transport (E26)",
+   "text": "no plane assignment; transport plus holonomy certificate; root-only certification is a data limit, not a failure count."
+  },
+  {
+   "id": "C33",
+   "name": "evidence granularity (E27)",
+   "text": "task-specific evidence; correct provenance for declared examples."
+  },
+  {
+   "id": "C34",
+   "name": "KK comparator scope",
+   "text": "the abelian/vector-like KK result is a GR_BULK/KK comparator NO_GO; it does not rule out the algebraic route and does not insert extra structure."
+  },
+  {
+   "id": "C35",
+   "name": "source rank versus derived rank",
+   "text": "`q_source=1` is the CCDR hard-core source assertion; `q_event^native` is computed only from an actual derived native reset map. Never present the source assertion as a dynamical derivation."
+  },
+  {
+   "id": "C36",
+   "name": "scalar trigger is not directional saturation",
+   "text": "scalar `χ_D` reaching one does not provide directional multiplicity or a selected spatial subspace. Directional data are source-supplied or typed ABSENT."
+  },
+  {
+   "id": "C37",
+   "name": "spatial rank only",
+   "text": "`q_event` is the spatial fibre dimension of the reset/quotient map, not a phase-space, tangent, momentum, scalar, gauge or time-variable rank. Stratum-dependent ranks are reported separately."
+  },
+  {
+   "id": "C38",
+   "name": "exact simultaneity",
+   "text": "simultaneous directions require proof that their first event times coincide exactly (or lie on a flow-invariant simultaneous stratum); tolerance-based near-coincidence and separate-region events do not count as one multidimensional local event."
+  },
+  {
+   "id": "C39",
+   "name": "time-dependent flow and torus field content",
+   "text": "non-autonomous flows use two-time composition; direct torus reductions retain all moduli/vectors before a declared consistent truncation; odd-dimensional Dirac data are not mislabeled as a chiral index."
+  }
+ ],
+ "tests": "each rule / lock has one positive and one negative executable check in tools/session99/verify_session99.py (R170..R181, N170..N181, L25..L39, M25..M39)",
+ "numbering_ok": true
+}

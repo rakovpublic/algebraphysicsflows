@@ -162,6 +162,7 @@ public final class ConcreteMathematics implements IMathToolInitializer {
     public final SpectralTripleDeformationAlgebra spectralTripleDeformation;
     public final ExceptionalLieRepresentationAlgebra exceptionalLieRepresentation;
     public final EquivariantIndexAlgebra equivariantIndex;
+    public final ConstrainedEvolutionEventAlgebra constrainedEvolutionEvents;
     public final TannakianReconstructionAlgebra tannakianReconstruction;
     public final MathTool mathTool=new MathTool("concrete-mathematics");
     private final List<ConcreteAlgebra<?>> algebras;
@@ -345,6 +346,7 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         spectralTripleDeformation=new SpectralTripleDeformationAlgebra(this); values.add(spectralTripleDeformation);
         exceptionalLieRepresentation=new ExceptionalLieRepresentationAlgebra(this); values.add(exceptionalLieRepresentation);
         equivariantIndex=new EquivariantIndexAlgebra(this,equivariantBifurcation); values.add(equivariantIndex);
+        constrainedEvolutionEvents=new ConstrainedEvolutionEventAlgebra(this); values.add(constrainedEvolutionEvents);
         values.addAll(fields); algebras=Collections.unmodifiableList(values);
         for(ConcreteAlgebra<?> algebra : algebras) {
             algebra.register(mathTool);

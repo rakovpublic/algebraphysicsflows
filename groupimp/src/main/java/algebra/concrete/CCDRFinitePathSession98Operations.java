@@ -53,7 +53,7 @@ final class CCDRFinitePathSession98Operations {
 
     static Carriers register(CCDRFinitePathAlgebra a, ConcreteMathematics math) { Carriers c = new Carriers(); Algebra<RationalVector> vec = math.finiteVectors.algebra();
         // 1 bifurcation / rank
-        a.unary("fold-bifurcation-adm", vec, c.bifurcation, true, v -> { need(v.dimension() == 0, "[]"); return EquivariantBifurcationTheory.linearOnly("fold-bifurcation-adm", CompactificationRankTheory.kasnerCircleTidal(), "no native nonlinear ADM update equation beyond the linearised Bianchi I generator (S97 E22)", false); });
+        a.unary("fold-bifurcation-adm", vec, c.bifurcation, true, v -> { need(v.dimension() == 0, "[]"); return EquivariantBifurcationTheory.linearOnly("fold-bifurcation-adm", CompactificationRankTheory.kasnerCircleADM(), "no native nonlinear ADM update equation beyond the linearised Bianchi I generator (S97 E22)", false); });
         a.unary("fold-bifurcation-occupancy", vec, c.stability, true, v -> { int n = whole(at(v, 1)); need(v.dimension() == 4 + 2 * n, "[branch, n, matter_1..n, weyl_1..n, axis, declared inner product 0/1]");
             return OccupancyHessianAnalysis.analyse("fold-bifurcation-occupancy", OccupancyBranch.of(whole(at(v, 0))), slice(v, 2, n), slice(v, 2 + n, n), whole(at(v, 2 + 2 * n)), range(whole(at(v, 3 + 2 * n)), 0, 1) == 1); });
         a.unary("fold-bifurcation-cluster", vec, c.bifurcation, true, v -> EquivariantBifurcationTheory.branching("fold-bifurcation-cluster", BifurcationExamples.symmetricStandardEquation(range(ints(v, 1, "[n]")[0], 2, 5))));
@@ -86,8 +86,11 @@ final class CCDRFinitePathSession98Operations {
         // 8 index
         a.unary("fold-index-free-quotient", vec, c.index, true, v -> { need(v.dimension() == 0, "[]"); return EquivariantIndexTheory.foldFreeQuotient("fold-index-free-quotient"); });
         a.unary("fold-index-boundary", vec, c.index, true, v -> { need(v.dimension() == 0, "[]"); return EquivariantIndexTheory.foldBoundary("fold-index-boundary"); });
-        a.unary("fold-index-family", vec, c.index, true, v -> { need(v.dimension() == 0, "[]"); return EquivariantIndexTheory.foldFamily("fold-index-family", KaluzaKleinReduction.transition("fold-kk-reduce", KaluzaKleinReduction.vacuum(new Rational[]{Rational.of(-1, 2), Rational.of(1, 2), Rational.of(1, 2), Rational.of(1, 2)}), new int[]{0}).status()); });
-        a.unary("sm-anomaly-derived", vec, c.anomaly, true, v -> { int cls = ints(v, 1, "[carrier class]")[0]; java.util.List<Rational[]> w = new java.util.ArrayList<>(); java.util.List<Integer> m = new java.util.ArrayList<>(); ExceptionalLieAlgorithms.adjointTorusWeights(cls, w, m);
+        a.unary("fold-index-family", c.carrier, c.index, true, t -> EquivariantIndexTheory.foldFamily("fold-index-family", t.status() + "; upstream " + t.resultHash().substring(0, 12))); // Session 99 E24 repair: typed carrier input, no hard-coded point
+        a.unary("sm-anomaly-derived", vec, c.anomaly, true, v -> { if (v.dimension() == 2) { int[] gx = ints(v, 2, "[1, grade]"); need(gx[0] == 1, "[1, grade] (Session 99 graded piece)"); // Session 99 (T8038): anomaly on a derived complex graded piece
+                java.util.List<Rational[]> gw = mathematics.jordan.E8SubsystemClassification.gradeWeights(gx[1]); int[] gc = new int[gw.size()], gm = new int[gw.size()]; java.util.Arrays.fill(gc, 1); java.util.Arrays.fill(gm, 1);
+                return EquivariantIndexTheory.anomaly("sm-anomaly-derived", "E8 graded piece g_" + gx[1] + " of the derived Z-grading (E8ClassificationResult CHIRAL_CANDIDATE; 4D Weyl assignment NOT_DERIVED)", gw, gc, gm, true, false); }
+            int cls = ints(v, 1, "[carrier class] or [1, grade]")[0]; java.util.List<Rational[]> w = new java.util.ArrayList<>(); java.util.List<Integer> m = new java.util.ArrayList<>(); ExceptionalLieAlgorithms.adjointTorusWeights(cls, w, m);
             int[] ch = new int[w.size()]; java.util.Arrays.fill(ch, 1); int[] mm = new int[m.size()]; for (int i = 0; i < mm.length; i++) mm[i] = m.get(i);
             return EquivariantIndexTheory.anomaly("sm-anomaly-derived", "E8 carrier class " + cls + " adjoint 248 on the carrier torus", w, ch, mm, true, false); });
         // 9 integration (orchestration only)
@@ -104,7 +107,7 @@ final class CCDRFinitePathSession98Operations {
         a.law("Session 98: e8-* operations name subalgebra types only from (rank, #roots) per component; the adjoint branching is self-conjugate, so chirality is not derived; hypercharge is never inserted.");
         a.law("Session 98: fold-index-free-quotient / fold-index-boundary / fold-index-family return INDEX_ACTION_NOT_DEFINED / BOUNDARY_INDEX_NOT_DEFINED / INDEX_FAMILY_NOT_DEFINED: no native action, boundary problem or Dirac family is supplied by the source.");
         a.law("Session 98: sst98-* are orchestration only: inputs come from one MathTool pipeline run (run id, input/result/upstream hashes); STRICT, SPLIT_ALL and FIXTURE are separate; fixture, manual, stale and hash-mismatched inputs are rejected; a fixture never closes an arrow.");
-        Session98Pipeline.bind((name, v) -> { algebraflow.IAlgebraFlow<Object> f = math.flow(math.finiteVectors, java.util.Collections.singletonList(v)).performAlgebraTransfer("CCDRFinitePath." + name); return f.collectAlgebraItems().get(0).getResult(); });
+        Session98Pipeline.bind((name, v) -> { algebraflow.IAlgebraFlow<?> f = math.flow(math.finiteVectors, java.util.Collections.singletonList(v)); for (String n : name.split(">")) f = f.performAlgebraTransfer("CCDRFinitePath." + n); return f.collectAlgebraItems().get(0).getResult(); });
         return c; }
 
     static void need(boolean b, String what) { if (!b) throw MathFailure.invalid("argument " + what); }
