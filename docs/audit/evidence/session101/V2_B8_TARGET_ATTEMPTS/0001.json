@@ -1,0 +1,39 @@
+{
+  "status": "DEFERRED_AT_USER_REQUEST_UNFINISHED",
+  "evidence_epoch": "B8",
+  "attempt": 1,
+  "full_suite_deferred_to_session_end": true,
+  "full_170_acceptance": false,
+  "native_positive_verifier_implemented": false,
+  "controller_sha256": "1ac509e45a198b3ca793f4bf602657638d6c944ab74488a6b37a5d8266922cd2",
+  "source_commit": "5691a3c92107d427a68fc4d2c4cd26dac4a68331",
+  "production_tree": "c42534485d7c2e888a2b87cc2c3c37b07d27787f",
+  "test_tree": "f308cd254ce5b929ddc514c5a26387f054f23ef4",
+  "source_digest": "06853654e4a35e09fc76179340f6662bf370a442a145797383255d145172c345",
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-B",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-DargLine=-Xmx1g",
+    "-DforkCount=1",
+    "-DreuseForks=false",
+    "-Dtest=SuppliedFiniteSpectralCertificateTest,ContinuationComplexSpectralExactTest#allEvenKoSignsUseActualAntiunitaryConjugationAndValidateGradings+realStructureOrderZeroUsesTheOppositeStarAlgebraNotJustOriginalGenerators",
+    "test"
+  ],
+  "exit_code": 143,
+  "log_sha256": "f5ced5d1086a3f7c1d14add92e9ed4a11d6d834a3b519f3a1d817716afe6a77c",
+  "suites": [],
+  "totals": {
+    "tests": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "error": "User deferred targeted execution",
+  "interruption_signals": [
+    15
+  ],
+  "mathematical_failure_inferred": false,
+  "elapsed_seconds": 729.3696995700002
+}

@@ -1,0 +1,34 @@
+{
+  "exit_code": 1,
+  "timed_out": false,
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-o",
+    "-B",
+    "-Dmaven.compiler.useIncrementalCompilation=false",
+    "-Dtest=Session90CriticalDerivationTest",
+    "-DargLine=-Xmx1g",
+    "test"
+  ],
+  "profile": "S90 bounded completion attempt",
+  "log_sha256": "355044ec76817ec80541dfcc0d87b252d9c431edf1b419015b30f5e283f326ab",
+  "suites": [
+    {
+      "name": "mathematics.jordan.Session90CriticalDerivationTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "1",
+      "skipped": "0",
+      "time": "37.818",
+      "errors_detail": [
+        {
+          "testcase": "blockGHTerminal",
+          "type": "java.lang.IllegalStateException",
+          "message": "PR-SEM89.json not readable at ../docs/audit/evidence/session89/preregistration/PR-SEM89.json",
+          "stack": "java.lang.IllegalStateException: PR-SEM89.json not readable at ../docs/audit/evidence/session89/preregistration/PR-SEM89.json\n\tat mathematics.jordan.Session89Selection.declaredDim(Session89Selection.java:94)\n\tat mathematics.jordan.Session89Selection.run(Session89Selection.java:138)\n\tat mathematics.jordan.Session89Selection.lambda$runOf$1(Session89Selection.java:149)\n\tat java.base/java.util.HashMap.computeIfAbsent(HashMap.java:1220)\n\tat mathematics.jordan.Session89Selection.runOf(Session89Selection.java:149)\n\tat mathematics.jordan.Session89Selection.primary(Session89Selection.java:150)\n\tat mathematics.jordan.Session89Selection.lambda$ablation89$6(Session89Selection.java:228)\n\tat mathematics.jordan.Session77Base.cached(Session77Base.java:23)\n\tat mathematics.jordan.Session89Selection.ablation89(Session89Selection.java:228)\n\tat mathematics.jordan.Session90Terminal.lambda$ablationRecount90$1(Session90Terminal.java:31)\n\tat mathematics.jordan.Session90Terminal.tableOf(Session90Terminal.java:21)\n\tat mathematics.jordan.Session90Terminal.ablationRecount90(Session90Terminal.java:31)\n\tat algebra.concrete.CCDRFinitePathSession90Operations.lambda$register$f87061d8$11(CCDRFinitePathSession90Operations.java:21)\n\tat operations.simple.TransferOperation.performOperation(TransferOperation.java:17)\n\tat algebra.imp.AbstractAlgebra.performAlgebraTransfer(AbstractAlgebra.java:110)\n\tat algebraflow.imp.AlgebraFlow$8.perform(AlgebraFlow.java:241)\n\tat algebraflow.imp.AlgebraFlow.collectAlgebraItems(AlgebraFlow.java:494)\n\tat mathematics.jordan.Session69Rows.get(Session69Rows.java:20)\n\tat mathematics.jordan.Session90CriticalDerivationTest.blockGHTerminal(Session90CriticalDerivationTest.java:71)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:569)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)\n\tat org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)\n\tat org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:413)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)\n\tat org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)\n\tat org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)\n\tat org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)\n\tat org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)\nCaused by: java.nio.file.NoSuchFileException: ../docs/audit/evidence/session89/preregistration/PR-SEM89.json\n\tat java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92)\n\tat java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)\n\tat java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)\n\tat java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:218)\n\tat java.base/java.nio.file.Files.newByteChannel(Files.java:380)\n\tat java.base/java.nio.file.Files.newByteChannel(Files.java:432)\n\tat java.base/java.nio.file.Files.readAllBytes(Files.java:3288)\n\tat mathematics.jordan.Session89Selection.declaredDim(Session89Selection.java:93)\n\t... 46 more\n"
+        }
+      ]
+    }
+  ]
+}

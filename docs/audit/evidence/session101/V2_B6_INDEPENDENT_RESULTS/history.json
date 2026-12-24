@@ -1,0 +1,1534 @@
+{
+  "profile": "INDEPENDENT_ACTUAL_FINITE_LOCAL_WORDS_NOT_PHYSICAL_BURST_CLOSURE",
+  "passed": 380,
+  "total": 380,
+  "actual_composition_attempts": 15,
+  "actual_constituent_records": 50,
+  "constituent_exact_checks": 2801,
+  "unique_constituent_operation_references": 140,
+  "unique_word_operation_references": 28,
+  "uses_Java_expected_values": false,
+  "native_queue_or_fairness_or_physical_closure": false,
+  "checks": [
+    {
+      "id": "actual_composition_attempts",
+      "pass": true
+    },
+    {
+      "id": "left-associated.left.policy",
+      "pass": true
+    },
+    {
+      "id": "left-associated.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "left-associated.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "left-associated.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "left-associated.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "left-associated.left.producer",
+      "pass": true
+    },
+    {
+      "id": "left-associated.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "left-associated.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "left-associated.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "left-associated.right.policy",
+      "pass": true
+    },
+    {
+      "id": "left-associated.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "left-associated.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "left-associated.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "left-associated.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "left-associated.right.producer",
+      "pass": true
+    },
+    {
+      "id": "left-associated.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "left-associated.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "left-associated.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "left-associated.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "left-associated.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "left-associated.output.policy",
+      "pass": true
+    },
+    {
+      "id": "left-associated.output.valid_word",
+      "pass": true
+    },
+    {
+      "id": "left-associated.output.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "left-associated.output.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "left-associated.output.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "left-associated.output.producer",
+      "pass": true
+    },
+    {
+      "id": "left-associated.output.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "left-associated.output.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "left-associated.output.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "left-associated.concatenation_not_sorting",
+      "pass": true
+    },
+    {
+      "id": "left-associated.unique_maximal_same_ordinal_segments",
+      "pass": true
+    },
+    {
+      "id": "right-associated.left.policy",
+      "pass": true
+    },
+    {
+      "id": "right-associated.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "right-associated.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "right-associated.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "right-associated.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "right-associated.left.producer",
+      "pass": true
+    },
+    {
+      "id": "right-associated.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "right-associated.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "right-associated.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "right-associated.right.policy",
+      "pass": true
+    },
+    {
+      "id": "right-associated.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "right-associated.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "right-associated.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "right-associated.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "right-associated.right.producer",
+      "pass": true
+    },
+    {
+      "id": "right-associated.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "right-associated.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "right-associated.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "right-associated.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "right-associated.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "right-associated.output.policy",
+      "pass": true
+    },
+    {
+      "id": "right-associated.output.valid_word",
+      "pass": true
+    },
+    {
+      "id": "right-associated.output.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "right-associated.output.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "right-associated.output.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "right-associated.output.producer",
+      "pass": true
+    },
+    {
+      "id": "right-associated.output.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "right-associated.output.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "right-associated.output.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "right-associated.concatenation_not_sorting",
+      "pass": true
+    },
+    {
+      "id": "right-associated.unique_maximal_same_ordinal_segments",
+      "pass": true
+    },
+    {
+      "id": "empty-left.left.policy",
+      "pass": true
+    },
+    {
+      "id": "empty-left.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "empty-left.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "empty-left.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "empty-left.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "empty-left.left.producer",
+      "pass": true
+    },
+    {
+      "id": "empty-left.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "empty-left.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "empty-left.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "empty-left.right.policy",
+      "pass": true
+    },
+    {
+      "id": "empty-left.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "empty-left.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "empty-left.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "empty-left.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "empty-left.right.producer",
+      "pass": true
+    },
+    {
+      "id": "empty-left.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "empty-left.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "empty-left.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "empty-left.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "empty-left.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "empty-left.output.policy",
+      "pass": true
+    },
+    {
+      "id": "empty-left.output.valid_word",
+      "pass": true
+    },
+    {
+      "id": "empty-left.output.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "empty-left.output.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "empty-left.output.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "empty-left.output.producer",
+      "pass": true
+    },
+    {
+      "id": "empty-left.output.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "empty-left.output.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "empty-left.output.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "empty-left.concatenation_not_sorting",
+      "pass": true
+    },
+    {
+      "id": "empty-left.unique_maximal_same_ordinal_segments",
+      "pass": true
+    },
+    {
+      "id": "empty-right.left.policy",
+      "pass": true
+    },
+    {
+      "id": "empty-right.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "empty-right.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "empty-right.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "empty-right.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "empty-right.left.producer",
+      "pass": true
+    },
+    {
+      "id": "empty-right.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "empty-right.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "empty-right.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "empty-right.right.policy",
+      "pass": true
+    },
+    {
+      "id": "empty-right.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "empty-right.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "empty-right.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "empty-right.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "empty-right.right.producer",
+      "pass": true
+    },
+    {
+      "id": "empty-right.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "empty-right.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "empty-right.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "empty-right.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "empty-right.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "empty-right.output.policy",
+      "pass": true
+    },
+    {
+      "id": "empty-right.output.valid_word",
+      "pass": true
+    },
+    {
+      "id": "empty-right.output.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "empty-right.output.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "empty-right.output.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "empty-right.output.producer",
+      "pass": true
+    },
+    {
+      "id": "empty-right.output.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "empty-right.output.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "empty-right.output.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "empty-right.concatenation_not_sorting",
+      "pass": true
+    },
+    {
+      "id": "empty-right.unique_maximal_same_ordinal_segments",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.left.policy",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.left.producer",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.right.policy",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.right.producer",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.output.policy",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.output.valid_word",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.output.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.output.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.output.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.output.producer",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.output.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.output.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.output.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.concatenation_not_sorting",
+      "pass": true
+    },
+    {
+      "id": "mixed-ordinals.unique_maximal_same_ordinal_segments",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.left.policy",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.left.producer",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.right.policy",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.right.producer",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "state-discontinuity.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.left.policy",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.left.producer",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.right.policy",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.right.producer",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "duplicate-id.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.left.policy",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.left.producer",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.right.policy",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.right.producer",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "time-ordinal-disagreement.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.left.policy",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.left.producer",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.right.policy",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.right.producer",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "decreasing-ordinal.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "cross-region.left.policy",
+      "pass": true
+    },
+    {
+      "id": "cross-region.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "cross-region.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "cross-region.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "cross-region.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "cross-region.left.producer",
+      "pass": true
+    },
+    {
+      "id": "cross-region.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "cross-region.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "cross-region.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "cross-region.right.policy",
+      "pass": true
+    },
+    {
+      "id": "cross-region.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "cross-region.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "cross-region.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "cross-region.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "cross-region.right.producer",
+      "pass": true
+    },
+    {
+      "id": "cross-region.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "cross-region.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "cross-region.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "cross-region.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "cross-region.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.left.policy",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.left.producer",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.right.policy",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.right.producer",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "mixed-policy.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.left.policy",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.left.producer",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.right.policy",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.right.producer",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "zero-time-forbidden.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.left.policy",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.left.producer",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.right.policy",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.right.producer",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.output.policy",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.output.valid_word",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.output.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.output.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.output.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.output.producer",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.output.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.output.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.output.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.concatenation_not_sorting",
+      "pass": true
+    },
+    {
+      "id": "positive-time-allowed.unique_maximal_same_ordinal_segments",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.left.policy",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.left.producer",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.right.policy",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.right.producer",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.output.policy",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.output.valid_word",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.output.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.output.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.output.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.output.producer",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.output.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.output.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.output.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.concatenation_not_sorting",
+      "pass": true
+    },
+    {
+      "id": "declared-tie-word.unique_maximal_same_ordinal_segments",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.left.policy",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.left.valid_word",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.left.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.left.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.left.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.left.producer",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.left.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.left.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.left.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.right.policy",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.right.valid_word",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.right.actual_event_keys",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.right.events_and_rank",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.right.not_native_fair_or_closed",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.right.producer",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.right.canonical_input",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.right.canonical_output",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.right.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.actual_registered_attempt",
+      "pass": true
+    },
+    {
+      "id": "reversed-declared-tie.acceptance_recomputed",
+      "pass": true
+    },
+    {
+      "id": "associative_word_result",
+      "pass": true
+    },
+    {
+      "id": "all_actual_event_mathematics_recomputed",
+      "pass": true
+    }
+  ]
+}

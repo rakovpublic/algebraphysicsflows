@@ -23,6 +23,7 @@ final class Session95Wedderburn {
     static final class Block { int n, m, rank, dimAe; boolean quadratic, sign, unitsOK, unitsInProfile; RationalComplex[][][] e0, e1; RationalComplex[] delta; }
     static final class Cert { Session94Field K; int d, dimA, dimAstar, dimC, dimZ, zTries, splitQuadratics; boolean closedUnderStar, idemOK, centralOK, orthoOK, sumOK, selfAdjOK, blocked; String reason = ""; List<Block> blocks = new ArrayList<>();
         List<RationalComplex[][][]> A = new ArrayList<>(), comm = new ArrayList<>(), Z = new ArrayList<>(); RationalComplex[][][] G, Gi, z0; List<RationalComplex[][][]> gens;
+        String centralSplitMethod="CHARACTERISTIC_POLYNOMIAL_PROFILE";int centralSeedsReceived,centralSeedsAccepted;
         List<int[]> types() { List<int[]> o = new ArrayList<>(); for (Block b : blocks) o.add(new int[]{b.n, b.m}); o.sort((x, y) -> x[0] != y[0] ? x[0] - y[0] : x[1] - y[1]); return o; } }
 
     // ------------------------------------------------------------------------------------------------------------ K helpers
@@ -31,6 +32,27 @@ final class Session95Wedderburn {
     static RationalComplex[][][] star(Session94Field K, RationalComplex[][][] X, RationalComplex[][][] G, RationalComplex[][][] Gi) { return K.mulM(Gi, K.mulM(K.adj(X), G)); }
     static RationalComplex[][][] comb(Session94Field K, List<RationalComplex[][][]> B, List<RationalComplex[]> c) { RationalComplex[][][] o = K.zeroM(B.get(0).length, B.get(0).length); for (int i = 0; i < B.size(); i++) if (!K.isZero(c.get(i))) o = K.addM(o, K.scaleM(B.get(i), c.get(i))); return o; }
     static boolean commutes(Session94Field K, RationalComplex[][][] a, RationalComplex[][][] b) { return K.eqM(K.mulM(a, b), K.mulM(b, a)); }
+
+    /** Existing commutant equations generalized to explicitly matched representation-generator tuples.
+     * No identification of unrelated groups/cycles is supplied: callers must state that matching themselves.
+     * Solutions are targetDimension x sourceDimension matrices X with X A_j = B_j X. */
+    static List<RationalComplex[][][]> intertwinerBasis(Session94Field K,List<RationalComplex[][][]> source,List<RationalComplex[][][]> target,int sourceDimension,int targetDimension) {
+        Session85Base.need(sourceDimension>0&&targetDimension>0&&source.size()==target.size(),"matched representation generator tuples and positive dimensions required");
+        int ns=sourceDimension,nt=targetDimension;Session94Kato.Ech E=new Session94Kato.Ech(K);
+        for(int g=0;g<source.size();g++) {
+            RationalComplex[][][] A=source.get(g),B=target.get(g);Session85Base.need(A.length==ns&&B.length==nt,"representation dimensions");
+            for(RationalComplex[][] row:A)Session85Base.need(row.length==ns,"square source representation");for(RationalComplex[][] row:B)Session85Base.need(row.length==nt,"square target representation");
+            for(int i=0;i<nt;i++)for(int j=0;j<ns;j++) {
+                RationalComplex[][] row=new RationalComplex[nt*ns][];for(int t=0;t<row.length;t++)row[t]=K.zero();
+                for(int t=0;t<ns;t++)row[i*ns+t]=K.add(row[i*ns+t],A[t][j]);
+                for(int t=0;t<nt;t++)row[t*ns+j]=K.sub(row[t*ns+j],B[i][t]);E.add(row);
+            }
+        }
+        // Same equation and pivot order; only independent echelon rows stay live, not every raw equation.
+        List<RationalComplex[][][]> out=new ArrayList<>();for(RationalComplex[][] v:K.kernel(E.rows.toArray(new RationalComplex[0][][]),nt*ns)) {
+            RationalComplex[][][] X=K.zeroM(nt,ns);for(int i=0;i<nt;i++)for(int j=0;j<ns;j++)X[i][j]=v[i*ns+j];out.add(X);
+        }return out;
+    }
 
     // ------------------------------------------------------------------------------------------------------------ polynomials over K (index = degree)
     static RationalComplex[][] ptrim(Session94Field K, RationalComplex[][] p) { int d = p.length - 1; while (d > 0 && K.isZero(p[d])) d--; return Arrays.copyOf(p, d + 1); }
@@ -61,7 +83,9 @@ final class Session95Wedderburn {
     static RationalComplex[][][][] pair(Block b) { return new RationalComplex[][][][]{b.e0, b.e1}; }
 
     // ------------------------------------------------------------------------------------------------------------ main certificate
-    static Cert certify(Session94Field K, List<RationalComplex[][][]> gens, RationalComplex[][][] G) { Cert c = new Cert(); c.K = K; c.gens = gens; int d = G.length; c.d = d; c.G = G; c.Gi = inv(K, G);
+    static Cert certify(Session94Field K,List<RationalComplex[][][]> gens,RationalComplex[][][] G){return certify(K,gens,G,Collections.emptyList());}
+    /** Optional existing spectral projectors are independently checked for membership, centrality, idempotence and h-self-adjointness before refinement. */
+    static Cert certify(Session94Field K,List<RationalComplex[][][]> gens,RationalComplex[][][] G,List<RationalComplex[][][]> centralSeeds) { Cert c = new Cert(); c.K = K; c.gens = gens; int d = G.length; c.d = d; c.G = G; c.Gi = inv(K, G);
         // closure under products and the h-adjoint
         List<RationalComplex[][][]> all = new ArrayList<>(); for (RationalComplex[][][] g : gens) { all.add(g); all.add(star(K, g, G, c.Gi)); }
         Session94Kato.Ech E = new Session94Kato.Ech(K); RationalComplex[][][] I = K.idM(d); E.add(K.flat(I)); c.A.add(I);
@@ -71,14 +95,17 @@ final class Session95Wedderburn {
         for (int i = 0; i < c.A.size(); i++) for (RationalComplex[][][] g : all) { RationalComplex[][][] m = K.mulM(g, c.A.get(i)); if (E.add(K.flat(m))) c.A.add(m); }
         c.dimAstar = E.dim(); c.closedUnderStar = true; for (RationalComplex[][][] a : c.A) { Session94Kato.Ech t = new Session94Kato.Ech(K); for (RationalComplex[][] r : E.rows) t.add(r.clone()); if (t.add(K.flat(star(K, a, G, c.Gi)))) c.closedUnderStar = false; }
         // commutant of the generators and their adjoints
-        List<RationalComplex[][]> eqs = new ArrayList<>(); for (RationalComplex[][][] H : all) for (int i = 0; i < d; i++) for (int j = 0; j < d; j++) { RationalComplex[][] row = new RationalComplex[d * d][]; for (int t = 0; t < d * d; t++) row[t] = K.zero();
-            for (int t = 0; t < d; t++) { row[i * d + t] = K.add(row[i * d + t], H[t][j]); row[t * d + j] = K.sub(row[t * d + j], H[i][t]); } eqs.add(row); }
-        Session94Kato.Ech Ec = new Session94Kato.Ech(K); for (RationalComplex[][] r : eqs) Ec.add(r); List<RationalComplex[][]> ker = K.kernel(Ec.rows.toArray(new RationalComplex[0][][]), d * d);
-        for (RationalComplex[][] v : ker) c.comm.add(Session94Kato.unflat(K, v, d)); c.dimC = c.comm.size();
+        c.comm = intertwinerBasis(K,all,all,d,d); c.dimC = c.comm.size();
         // centre = A cap A'
         int na = c.A.size(), nc = c.comm.size(); RationalComplex[][][] M = K.zeroM(d * d, na + nc); for (int j = 0; j < na; j++) { RationalComplex[][] f = K.flat(c.A.get(j)); for (int r = 0; r < d * d; r++) M[r][j] = f[r]; }
         for (int j = 0; j < nc; j++) { RationalComplex[][] f = K.flat(c.comm.get(j)); for (int r = 0; r < d * d; r++) M[r][na + j] = f[r]; }
         for (RationalComplex[][] v : K.kernel(M, na + nc)) { List<RationalComplex[]> co = new ArrayList<>(); for (int j = 0; j < na; j++) co.add(v[j]); c.Z.add(comb(K, c.A, co)); } c.dimZ = c.Z.size();
+        c.centralSeedsReceived=centralSeeds.size();List<RationalComplex[][][]> refined=refineKnownCentralProjectors(c,all,centralSeeds);
+        if(!centralSeeds.isEmpty()&&refined.size()==c.dimZ) {
+            c.centralSplitMethod="VALIDATED_CENTRAL_PROJECTOR_REFINEMENT";c.z0=K.zeroM(d,d);int label=0;
+            for(RationalComplex[][][] e:refined){Block b=new Block();b.e0=e;b.e1=K.zeroM(d,d);b.delta=K.zero();c.blocks.add(b);c.z0=K.addM(c.z0,K.scaleM(e,K.of(Qi.of(++label,0))));}
+            return finishCertificate(c,all);
+        }
         // self-adjoint generic central element and the factorisation of its characteristic polynomial
         RationalComplex[][] sqf = null; List<Object[]> fac = null;
         for (int tr = 1; tr <= 6; tr++) { RationalComplex[][][] z = K.zeroM(d, d); for (int j = 0; j < c.Z.size(); j++) { RationalComplex[][][] zj = c.Z.get(j), zs = star(K, zj, G, c.Gi);
@@ -98,7 +125,11 @@ final class Session95Wedderburn {
         if (quads.size() == 1) { RationalComplex[][] f = quads.get(0); RationalComplex[] t = K.neg(f[1]), n = f[0]; RationalComplex[] half = K.of(Qi.of(Rational.of(1, 2))); RationalComplex[] th = K.mul(t, half);
             RationalComplex[] delta = K.sub(K.mul(th, th), n); RationalComplex[][][] Eq = K.subM(K.idM(d), lin); RationalComplex[][][] w = K.mulM(Eq, K.subM(c.z0, K.scaleM(K.idM(d), th)));
             for (boolean sg : new boolean[]{true, false}) { Block b = new Block(); b.quadratic = true; b.sign = sg; b.delta = delta; b.e0 = K.scaleM(Eq, half); b.e1 = K.scaleM(w, K.mul(K.inv(K.scale(delta, Qi.of(2, 0))), sg ? K.one() : K.neg(K.one()))); c.blocks.add(b); } }
-        // certificate identities
+        return finishCertificate(c,all);
+    }
+    private static Cert finishCertificate(Cert c,List<RationalComplex[][][]> all) {
+        Session94Field K=c.K;int d=c.d;RationalComplex[][][] G=c.G;
+        // The same certificate identities and matrix-unit checks apply to both splitting routes.
         c.idemOK = c.centralOK = c.orthoOK = c.selfAdjOK = true; RationalComplex[][][][] sum = {K.zeroM(d, d), K.zeroM(d, d)};
         for (int i = 0; i < c.blocks.size(); i++) { Block b = c.blocks.get(i); RationalComplex[] dl = b.delta; RationalComplex[][][][] e = pair(b); if (!seq(K, smul(K, e, e, dl), e)) c.idemOK = false;
             if (!K.eqM(star(K, b.e0, G, c.Gi), b.e0) || !K.eqM(star(K, b.e1, G, c.Gi), b.e1)) c.selfAdjOK = false;
@@ -116,6 +147,19 @@ final class Session95Wedderburn {
             if (b.m != 1) { b.unitsInProfile = false; c.reason += "block (n, m) = (" + n + ", " + b.m + ") outside the matrix-unit profile; "; continue; }
             b.unitsInProfile = true; b.unitsOK = matrixUnits(K, c, b, ae); }
         return c; }
+
+    private static List<RationalComplex[][][]> refineKnownCentralProjectors(Cert c,List<RationalComplex[][][]> generators,List<RationalComplex[][][]> seeds) {
+        Session94Field K=c.K;int d=c.d;List<RationalComplex[][][]> pieces=new ArrayList<>();pieces.add(K.idM(d));
+        for(RationalComplex[][][] seed:seeds) {
+            Session85Base.need(seed.length==d,"central seed shape");for(RationalComplex[][] row:seed)Session85Base.need(row.length==d,"central seed shape");
+            if(K.isZeroM(seed)||!K.eqM(K.mulM(seed,seed),seed)||!K.eqM(star(K,seed,c.G,c.Gi),seed))continue;
+            boolean central=true;for(RationalComplex[][][] g:generators)if(!commutes(K,seed,g)){central=false;break;}if(!central)continue;
+            Session94Kato.Ech span=new Session94Kato.Ech(K);for(RationalComplex[][][] a:c.A)span.add(K.flat(a));if(span.add(K.flat(seed)))continue;
+            c.centralSeedsAccepted++;List<RationalComplex[][][]> next=new ArrayList<>();
+            for(RationalComplex[][][] p:pieces){RationalComplex[][][] left=K.mulM(p,seed),right=K.subM(p,left);if(!K.isZeroM(left))next.add(left);if(!K.isZeroM(right))next.add(right);}
+            pieces=next;if(pieces.size()==c.dimZ)break;
+        }return pieces;
+    }
 
     /** Matrix units for a K-rational block with m = 1: h-orthogonal basis of range(e), e_ab = v_a v_b^dagger G / n_b. */
     static boolean matrixUnits(Session94Field K, Cert c, Block b, Session94Kato.Ech ae) { int d = c.d; RationalComplex[][][] e = b.e0; List<RationalComplex[][]> cols = new ArrayList<>();

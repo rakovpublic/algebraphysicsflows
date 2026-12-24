@@ -1,0 +1,20 @@
+{
+  "profile": "ACTUAL_HISTORY_CATALOG_AND_INSTANCE_ISOLATION",
+  "snapshot_commit": "c938a6f74c08abd7e235cc2cdffddae21c41fcd4",
+  "tests": 2,
+  "failures": 0,
+  "errors": 0,
+  "exit_code": 0,
+  "methods": [
+    "registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated",
+    "runtimeRegistrationsMatchTheCoverageManifest"
+  ],
+  "command": "bash tools/session101/maven101.sh -o -B -Dtest=ConcreteAlgebrasTest#registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated+runtimeRegistrationsMatchTheCoverageManifest test",
+  "stdout_sha256": "825aa76695e377489ac794de46dd3d7904fec12c05929fcded3f1c7b860873d5",
+  "xml_sha256": "9eeb9a787e51b47f9bf6de50d07db8855e46c6c9a18acf16e3c4dea2dcad803c",
+  "catalog_sha256": "ec4dd0e2d9ad3f88bd850f8dbd90ffab75e8de5ea3721e89e55b4c0b7ba9c3dd",
+  "concepts": 5611,
+  "domains": 226,
+  "scoped_operations": 29,
+  "full_170_acceptance": false
+}

@@ -59,15 +59,19 @@ final class Session94Kato {
 
     // ---------------------------------------------------------------------------------------------------------------- holonomy analysis
     static final class Comp { int root; List<Integer> verts = new ArrayList<>(); List<int[]> cyc = new ArrayList<>(); List<RationalComplex[][][]> hol = new ArrayList<>(); int nonId, dimA, dimC, dimZ, q2class, q2famDim, q2count, qExtracted;
+        /** Metadata captured from the existing BFS; no second forest/transport computation. */
+        Map<Integer,Integer> forestParent = new LinkedHashMap<>(); Map<Integer,RationalComplex[][][]> fromRoot = new LinkedHashMap<>();
         List<int[]> types = new ArrayList<>(); int nTypeSolutions; RationalComplex[][][] Qbasis; List<RationalComplex[]> detH = new ArrayList<>(); boolean allDetInQi = true, allDetOne = true; int qInvariantChecked = -1; List<RationalComplex[][][]> algebra; }
     static final class Result { Graph g; Session94Field K; List<Edge> edges = new ArrayList<>(); Map<String, Edge> byKey = new HashMap<>(); List<Comp> comps = new ArrayList<>(); int singular;
         List<int[]> triRows = new ArrayList<>(); List<RationalComplex[][][]> triHol = new ArrayList<>(); List<Boolean> triDefined = new ArrayList<>(); List<RationalComplex[]> triDet = new ArrayList<>(); List<RationalComplex> triBargmann = new ArrayList<>(); }
 
     static List<Integer> pivots(Sp L) { List<Integer> o = new ArrayList<>(); for (RationalComplex[] b : L.vecs()) { int c = 0; while (Qi.isZero(b[c])) c++; o.add(c); } return o; }
     /** Matrix (over K) of an ambient endomorphism H of L_root in the rref basis of L_root (coordinates = pivot entries). */
-    static RationalComplex[][][] restrict(Session94Field K, RationalComplex[][][] H, Sp L) { List<RationalComplex[]> B = L.vecs(); List<Integer> pv = pivots(L); int d = B.size(); RationalComplex[][][] M = K.zeroM(d, d);
+    static RationalComplex[][][] restrict(Session94Field K, RationalComplex[][][] H, Sp L) { return restrict(K,H,L,L); }
+    /** Exact source/target coordinate map; rejects an ambient image outside the stated target fibre. */
+    static RationalComplex[][][] restrict(Session94Field K, RationalComplex[][][] H, Sp L, Sp target) { List<RationalComplex[]> B = L.vecs(), targetB = target.vecs(); List<Integer> pv = pivots(target); int d = B.size(); RationalComplex[][][] M = K.zeroM(targetB.size(), d);
         for (int j = 0; j < d; j++) { RationalComplex[][] v = new RationalComplex[10][]; for (int a = 0; a < 10; a++) { RationalComplex[] s = K.zero(); for (int b = 0; b < 10; b++) if (!Qi.isZero(B.get(j)[b])) s = K.add(s, K.scale(H[a][b], B.get(j)[b])); v[a] = s; }
-            RationalComplex[][] back = new RationalComplex[10][]; for (int a = 0; a < 10; a++) back[a] = K.zero(); for (int i = 0; i < d; i++) { M[i][j] = v[pv.get(i)]; for (int a = 0; a < 10; a++) if (!Qi.isZero(B.get(i)[a])) back[a] = K.add(back[a], K.scale(M[i][j], B.get(i)[a])); }
+            RationalComplex[][] back = new RationalComplex[10][]; for (int a = 0; a < 10; a++) back[a] = K.zero(); for (int i = 0; i < targetB.size(); i++) { M[i][j] = v[pv.get(i)]; for (int a = 0; a < 10; a++) if (!Qi.isZero(targetB.get(i)[a])) back[a] = K.add(back[a], K.scale(M[i][j], targetB.get(i)[a])); }
             for (int a = 0; a < 10; a++) need(K.eq(back[a], v[a]), "holonomy preserves the base fibre"); }
         return M; }
     static String key(int x, int y) { return x + ">" + y; }
@@ -82,8 +86,8 @@ final class Session94Kato {
         List<List<Integer>> adj = new ArrayList<>(); for (int i = 0; i < n; i++) adj.add(new ArrayList<>()); Set<Integer> touched = new TreeSet<>();
         for (int[] e : g.edges) { touched.add(e[0]); touched.add(e[1]); if (r.byKey.get(key(e[0], e[1])).singular) continue; adj.get(e[0]).add(e[1]); adj.get(e[1]).add(e[0]); }
         Map<Integer, RationalComplex[][][]> G = new HashMap<>(); Set<String> tree = new HashSet<>(); Map<Integer, Integer> compOf = new HashMap<>();
-        for (int root : touched) { if (G.containsKey(root)) continue; Comp c = new Comp(); c.root = root; G.put(root, K.lift(P(g.L.get(root)))); Deque<Integer> dq = new ArrayDeque<>(); dq.add(root);
-            while (!dq.isEmpty()) { int v = dq.poll(); c.verts.add(v); compOf.put(v, r.comps.size()); for (int w : adj.get(v)) if (!G.containsKey(w)) { G.put(w, K.mulM(Uc.get(key(v, w)), G.get(v))); tree.add(Math.min(v, w) + "-" + Math.max(v, w)); dq.add(w); } }
+        for (int root : touched) { if (G.containsKey(root)) continue; Comp c = new Comp(); c.root = root; G.put(root, K.lift(P(g.L.get(root)))); c.forestParent.put(root,-1); c.fromRoot.put(root,G.get(root)); Deque<Integer> dq = new ArrayDeque<>(); dq.add(root);
+            while (!dq.isEmpty()) { int v = dq.poll(); c.verts.add(v); compOf.put(v, r.comps.size()); for (int w : adj.get(v)) if (!G.containsKey(w)) { G.put(w, K.mulM(Uc.get(key(v, w)), G.get(v))); c.forestParent.put(w,v); c.fromRoot.put(w,G.get(w)); tree.add(Math.min(v, w) + "-" + Math.max(v, w)); dq.add(w); } }
             r.comps.add(c); }
         for (int[] e : g.edges) { if (r.byKey.get(key(e[0], e[1])).singular || tree.contains(e[0] + "-" + e[1])) continue; Comp c = r.comps.get(compOf.get(e[0]));
             RationalComplex[][][] H = K.mulM(K.adj(G.get(e[1])), K.mulM(Uc.get(key(e[0], e[1])), G.get(e[0]))); c.cyc.add(e.clone()); c.hol.add(restrict(K, H, g.L.get(c.root))); }

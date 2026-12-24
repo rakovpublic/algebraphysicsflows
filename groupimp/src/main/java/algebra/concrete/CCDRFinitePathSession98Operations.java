@@ -17,7 +17,8 @@ import java.math.BigInteger;
  */
 final class CCDRFinitePathSession98Operations {
     private CCDRFinitePathSession98Operations() {}
-    static final class Carriers {
+    static final class Carriers implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
         final Algebra<SpectralDecompositionResult> spectral; final Algebra<IsotypicResult> isotypic; final Algebra<SpectralFlowResult> flow; final Algebra<MorseIndexResult> morse; final Algebra<CrossingResult> crossing;
         final Algebra<IsotropyResult> isotropy; final Algebra<BifurcationResult> bifurcation; final Algebra<PersistenceResult> persistence; final Algebra<RankTheoremResult> rank; final Algebra<CarrierTransitionResult> carrier;
         final Algebra<StabilityOperatorResult> stability; final Algebra<NuTriggerBridgeResult> nu; final Algebra<CascadeResult> cascade; final Algebra<DeformationResult> deformation; final Algebra<QMorphismResult> qMorphism;

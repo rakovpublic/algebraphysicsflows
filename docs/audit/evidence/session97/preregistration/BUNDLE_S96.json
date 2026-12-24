@@ -1,0 +1,80 @@
+{
+ "task": "T7552",
+ "S96_chain": {
+  "S96-MERGE": {
+   "ref": "S96-MERGE",
+   "sha": "3f4a14254987c62372ff3d47b4e6d7fda68f779d",
+   "tree": "706778349bcbe6b7cbf4ccf2fbc995fac3b56e9f",
+   "parents": [
+    "8bc660c5860e951c4042d91070f4a6a26eabc699",
+    "54c554d083dc91f164cac0b6f8b5091051401801"
+   ],
+   "date": "2026-12-20 17:40:31 +0000",
+   "subject": "S96-MERGE: two-parent merge of live public head 54c554d0 ('upd') into S95-FINAL2 8bc660c5 keeping the S95-FINAL2 tree (restores .gitattributes, .gitignore, Session92_audit.md, SESSION93/94 prompts, ma"
+  },
+  "S96-PREREG": {
+   "ref": "S96-PREREG",
+   "sha": "60ec6649a875f62179fe10cd59aed4a9416a6b65",
+   "tree": "95be93327b9a593be4f2a439dbac975b1afbb632",
+   "parents": [
+    "3f4a14254987c62372ff3d47b4e6d7fda68f779d"
+   ],
+   "date": "2026-12-20 18:32:51 +0000",
+   "subject": "S96-PREREG (T7381-T7395): live preflight (public 54c554d0), S95 bundle verified (9 tags, FINAL2 tree ok), Session95_audit.md recovered + Session93_audit.md restored from the author workspace, S96-MERG"
+  },
+  "S96-FLOW": {
+   "ref": "S96-FLOW",
+   "sha": "d0751ec65ca8f01254fdb9cb261411bec2580e30",
+   "tree": "ecc416fa642126a2dcb07c2b4f075429e18f41cc",
+   "parents": [
+    "60ec6649a875f62179fe10cd59aed4a9416a6b65"
+   ],
+   "date": "2026-12-20 18:41:13 +0000",
+   "subject": "S96-FLOW (T7396-T7546): Session 96 operations on the existing CCDRFinitePath algebra via CCDRFinitePathSession96Operations (20 Vec(Q)->Mat(Q) row ops; carriers OccupancyTensor / FoldDirection with fol"
+  },
+  "S96-FLOW2": {
+   "ref": "S96-FLOW2",
+   "sha": "91cb42bebde4639cf29f109830bb2adb862a335b",
+   "tree": "4bdde73ee2bc7dcae7d117075b115d62576f07a3",
+   "parents": [
+    "d0751ec65ca8f01254fdb9cb261411bec2580e30"
+   ],
+   "date": "2026-12-20 19:00:40 +0000",
+   "subject": "S96-FLOW2: T7542 provenance-closure label names its verdict range (T7396-T7541); label text only, no row/class/op change; disclosed post-FLOW src/main change"
+  },
+  "S96-RESULTS": {
+   "ref": "S96-RESULTS",
+   "sha": "998119b6303d26c90e618c94b089a0c68452b2af",
+   "tree": "29481c1227d767a65a245e6af5b338d9da30915a",
+   "parents": [
+    "91cb42bebde4639cf29f109830bb2adb862a335b"
+   ],
+   "date": "2026-12-20 19:29:46 +0000",
+   "subject": "S96-RESULTS: OPS_ROWS re-exported after S96-FLOW2 (151 Java verdicts, STRICT=SPLIT_ALL=SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]); ledger 170/170 terminal; independent 25/25; Maven focused 11, s95 9, s94 9"
+  },
+  "S96-VERIFY": {
+   "ref": "S96-VERIFY",
+   "sha": "e261c84b7d8100d1f542c88ad2cc33f3c46a6f9a",
+   "tree": "1f7898c1b82b6813b19bfbd1f1085db476e0ca2a",
+   "parents": [
+    "998119b6303d26c90e618c94b089a0c68452b2af"
+   ],
+   "date": "2026-12-20 19:30:03 +0000",
+   "subject": "S96-VERIFY: telemetry with S96-RESULTS tag; writer/verifier fixpoint 152/152, mutants 74/74"
+  },
+  "S96-FINAL": {
+   "ref": "S96-FINAL",
+   "sha": "388a89f0fd98c96a3d5cbf55e5d64b3bfadae069",
+   "tree": "6f7b32e112859c52d0aa1a624c796512f5c33e66",
+   "parents": [
+    "e261c84b7d8100d1f542c88ad2cc33f3c46a6f9a"
+   ],
+   "date": "2026-12-20 19:30:37 +0000",
+   "subject": "S96-FINAL: release-candidate checks on S96-VERIFY recorded (archive union = tree 17363; delta vs 54c554d0 dry-run = target; CONTENT/WEB_UPLOAD dry-run PASS); verify 152/152, mutants 74/74, fixpoint"
+  }
+ },
+ "bundle": null,
+ "bundle_verify": null,
+ "bundle_note": "S96 bundle file not present in this sandbox; the S96 chain is verified from the tags in the clone",
+ "CI": "CI_NOT_RUN"
+}

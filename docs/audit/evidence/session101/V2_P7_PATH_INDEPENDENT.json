@@ -1,0 +1,181 @@
+{
+  "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+  "input_sha256": "f401c3d39d55eee249000c202c5f3b697aaaecf3718c2e2fc844001f61568491",
+  "matrix_observations_sha256": "b3e3857e9100387a2b9cd8838b4c418ee5b7974ca0597fec6577e3d4e6f4e4e4",
+  "checks": 3245,
+  "failures": 0,
+  "producer": {
+    "operation_id": "LocalCarrierAtlas.p7-path-presentation",
+    "run_id": "LocalCarrierAtlas.p7-path-presentation:1",
+    "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
+    "input_hash": "dc6ef7a8c2b29d3ad13d7fc124954f54b6c96cb6fad7725a4ccb8319bbc95521",
+    "output_hash": "1a765f834f7c5ed136fa8f124998b86fa194f9660f1b365f4f3f046bf1fac611",
+    "payload_sha256": "8e7d7319469d369985260b41c3d355c6a9b4b3183a44833d09ea12a20337ff37",
+    "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+    "region": "P7-S99",
+    "provenance": "NATIVE"
+  },
+  "components": [
+    {
+      "component": "0:0",
+      "vertices": 4,
+      "edges": 6,
+      "independent_cycles": 3,
+      "vector_path_independent": true,
+      "every_two_plane_independent": true,
+      "checks": 140
+    },
+    {
+      "component": "1:0",
+      "vertices": 4,
+      "edges": 6,
+      "independent_cycles": 3,
+      "vector_path_independent": false,
+      "every_two_plane_independent": false,
+      "checks": 149
+    },
+    {
+      "component": "2:0",
+      "vertices": 4,
+      "edges": 4,
+      "independent_cycles": 1,
+      "vector_path_independent": true,
+      "every_two_plane_independent": true,
+      "checks": 88
+    },
+    {
+      "component": "3:0",
+      "vertices": 4,
+      "edges": 4,
+      "independent_cycles": 1,
+      "vector_path_independent": true,
+      "every_two_plane_independent": true,
+      "checks": 92
+    },
+    {
+      "component": "4:0",
+      "vertices": 6,
+      "edges": 8,
+      "independent_cycles": 3,
+      "vector_path_independent": false,
+      "every_two_plane_independent": false,
+      "checks": 201
+    },
+    {
+      "component": "5:0",
+      "vertices": 8,
+      "edges": 14,
+      "independent_cycles": 7,
+      "vector_path_independent": true,
+      "every_two_plane_independent": true,
+      "checks": 332
+    },
+    {
+      "component": "6:0",
+      "vertices": 7,
+      "edges": 21,
+      "independent_cycles": 15,
+      "vector_path_independent": true,
+      "every_two_plane_independent": true,
+      "checks": 503
+    },
+    {
+      "component": "7:0",
+      "vertices": 4,
+      "edges": 6,
+      "independent_cycles": 3,
+      "vector_path_independent": false,
+      "every_two_plane_independent": false,
+      "checks": 149
+    },
+    {
+      "component": "8:0",
+      "vertices": 7,
+      "edges": 9,
+      "independent_cycles": 3,
+      "vector_path_independent": false,
+      "every_two_plane_independent": false,
+      "checks": 222
+    },
+    {
+      "component": "9:0",
+      "vertices": 6,
+      "edges": 11,
+      "independent_cycles": 6,
+      "vector_path_independent": false,
+      "every_two_plane_independent": false,
+      "checks": 267
+    },
+    {
+      "component": "10:0",
+      "vertices": 2,
+      "edges": 1,
+      "independent_cycles": 0,
+      "vector_path_independent": true,
+      "every_two_plane_independent": true,
+      "checks": 28
+    },
+    {
+      "component": "10:1",
+      "vertices": 2,
+      "edges": 1,
+      "independent_cycles": 0,
+      "vector_path_independent": true,
+      "every_two_plane_independent": true,
+      "checks": 28
+    },
+    {
+      "component": "11:0",
+      "vertices": 4,
+      "edges": 4,
+      "independent_cycles": 1,
+      "vector_path_independent": true,
+      "every_two_plane_independent": true,
+      "checks": 90
+    },
+    {
+      "component": "12:0",
+      "vertices": 3,
+      "edges": 3,
+      "independent_cycles": 1,
+      "vector_path_independent": true,
+      "every_two_plane_independent": true,
+      "checks": 71
+    },
+    {
+      "component": "13:0",
+      "vertices": 7,
+      "edges": 13,
+      "independent_cycles": 7,
+      "vector_path_independent": true,
+      "every_two_plane_independent": true,
+      "checks": 303
+    },
+    {
+      "component": "14:0",
+      "vertices": 4,
+      "edges": 6,
+      "independent_cycles": 3,
+      "vector_path_independent": false,
+      "every_two_plane_independent": false,
+      "checks": 149
+    },
+    {
+      "component": "15:0",
+      "vertices": 5,
+      "edges": 10,
+      "independent_cycles": 6,
+      "vector_path_independent": false,
+      "every_two_plane_independent": false,
+      "checks": 253
+    }
+  ],
+  "nonsingular_edges": 127,
+  "singular_edges": 2,
+  "fundamental_cycles": 63,
+  "actual_ambient_moved_plane_witnesses": 24,
+  "elapsed_seconds": 2.177,
+  "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+  "uses_Java_expected_values": false,
+  "full_170_acceptance": false
+}

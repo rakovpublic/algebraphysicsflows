@@ -1,0 +1,200 @@
+{
+  "status": "PASS_SCOPED",
+  "profile": "T8341-T8370 reconciled182-method production regression, serial separate per-class JVMs to prevent cross-class cache retention, same1GiB cap; Maven timestamp-incremental compile after prior full1056-source build; full clean release acceptance not claimed",
+  "started_utc": "2026-12-22T17:50:36Z",
+  "full_170_acceptance": false,
+  "CI": "CI_NOT_RUN",
+  "before": {
+    "commit": "28435c7df23167a41c971815815f7084a4cd9951",
+    "root_tree": "fdbdd0e7875744eddccf81000a9f6f88b23d6bca",
+    "production_tree": "9e964500d390cfce231362d070fa0515aac2bce7",
+    "test_tree": "e848b8be069a2d17aae3315c5c3422ed4c5e747a",
+    "differs_from_commit": [],
+    "aggregate_sha256": "bfca3e6b3c715881d93c2d20cf62a37433040fd5b307b35f6bb7230e48aa2e9b"
+  },
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-o",
+    "-B",
+    "-Dstyle.color=never",
+    "-Dmaven.compiler.useIncrementalCompilation=false",
+    "-Dtest=Session101SafeguardsTest,NativeTransitionAndResetTest,SpatialSpectralFlagTest,AlgebraicSpectralFlagTest,ResetStateTransportTest,LocalQueueEventTest,P7ExactMatrixTest,P7PathGroupoidTest,P7OrientationSystemTest,P7TransporterComparisonTest,P7QDescentAuditTest,P7QEqualiserTest,P7A3CarrierTest,P7FrameFamilyTest,FermionicCircleDomainTest,Session100CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest+registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated",
+    "-DargLine=-Xmx1g",
+    "-DforkCount=1",
+    "-DreuseForks=false",
+    "-Dp7.qdescent.observations=/tmp/s101v2-q5/observations",
+    "-Dp7.catalog.observations=/tmp/s101v2-q5/catalog.tsv",
+    "-Dp7.q.observations=/tmp/s101v2-q5/q-equalisers.json",
+    "-Dp7.a3.observations=/tmp/s101v2-q5/a3-prerequisites.json",
+    "-Dp7.carrier.observations=/tmp/s101v2-q5/intrinsic-carrier.json",
+    "-Dp7.family.observations=/tmp/s101v2-q5/frame-family.json",
+    "-Dfermionic.observations=/tmp/s101v2-q5/fermionic",
+    "-Dp7.transporter.observations=/tmp/s101v2-q5/transporters.json",
+    "-Dp7.orientation.observations=/tmp/s101v2-q5/orientation.json",
+    "-Dp7.path.observations=/tmp/s101v2-q5/paths.json",
+    "-Dp7.observations=/tmp/s101v2-q5/matrices.json",
+    "test"
+  ],
+  "module_root": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/groupimp",
+  "memory_caps": {
+    "Maven": "1GiB",
+    "Surefire": "1GiB"
+  },
+  "maven_exit_code": 0,
+  "suites": [
+    {
+      "name": "mathematics.jordan.P7QDescentAuditTest",
+      "tests": "10",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "36.906"
+    },
+    {
+      "name": "mathematics.jordan.P7OrientationSystemTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "12.285"
+    },
+    {
+      "name": "mathematics.jordan.Session100CriticalDerivationTest",
+      "tests": "17",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "61.593"
+    },
+    {
+      "name": "mathematics.ConcreteAlgebrasTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "5.293"
+    },
+    {
+      "name": "mathematics.jordan.NativeTransitionAndResetTest",
+      "tests": "17",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.987"
+    },
+    {
+      "name": "mathematics.jordan.Session101SafeguardsTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.587"
+    },
+    {
+      "name": "mathematics.jordan.FermionicCircleDomainTest",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "28.146"
+    },
+    {
+      "name": "mathematics.jordan.P7QEqualiserTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "25.845"
+    },
+    {
+      "name": "mathematics.jordan.P7ExactMatrixTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "4.487"
+    },
+    {
+      "name": "mathematics.jordan.P7PathGroupoidTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "4.523"
+    },
+    {
+      "name": "mathematics.jordan.P7A3CarrierTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "26.673"
+    },
+    {
+      "name": "mathematics.jordan.SpatialSpectralFlagTest",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.705"
+    },
+    {
+      "name": "mathematics.jordan.AlgebraicSpectralFlagTest",
+      "tests": "13",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.624"
+    },
+    {
+      "name": "mathematics.jordan.P7FrameFamilyTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "12.222"
+    },
+    {
+      "name": "mathematics.jordan.LocalQueueEventTest",
+      "tests": "24",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "2.706"
+    },
+    {
+      "name": "mathematics.jordan.ResetStateTransportTest",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "2.141"
+    },
+    {
+      "name": "mathematics.jordan.P7TransporterComparisonTest",
+      "tests": "14",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "13.359"
+    }
+  ],
+  "totals": {
+    "tests": 182,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "log_sha256": "ed983b55ab8916d5b60e53fc6475ace6ecb45356930a18b1d2674d181cbe7b32",
+  "after": {
+    "commit": "28435c7df23167a41c971815815f7084a4cd9951",
+    "root_tree": "fdbdd0e7875744eddccf81000a9f6f88b23d6bca",
+    "production_tree": "9e964500d390cfce231362d070fa0515aac2bce7",
+    "test_tree": "e848b8be069a2d17aae3315c5c3422ed4c5e747a",
+    "differs_from_commit": [],
+    "aggregate_sha256": "bfca3e6b3c715881d93c2d20cf62a37433040fd5b307b35f6bb7230e48aa2e9b"
+  },
+  "source_inputs_unchanged": true,
+  "finished_utc": "2026-12-22T17:56:54Z"
+}

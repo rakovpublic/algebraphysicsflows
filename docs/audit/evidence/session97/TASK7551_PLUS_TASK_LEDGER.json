@@ -1,0 +1,2682 @@
+{
+ "session": 97,
+ "tasks": [
+  {
+   "task": "T7551",
+   "star": true,
+   "block": "A",
+   "title": "Live repository preflight",
+   "deps": [],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PREFLIGHT_RECORDED[S97-MERGE 52d928a4 (tree 6f7b32e1) with parents S96-FINAL 388a89f0 and live public head 9dfcbf5a; divergence recorded; nothing pushed]",
+   "source": "prereg:SNAPSHOT_S97"
+  },
+  {
+   "task": "T7552",
+   "star": true,
+   "block": "A",
+   "title": "S96 bundle and release verification",
+   "deps": [
+    "T7551"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "CONDITIONAL[S96 chain S96-MERGE, S96-PREREG, S96-FLOW, S96-FLOW2, S96-RESULTS, S96-VERIFY, S96-FINAL present as tags in the working clone (7 refs); S96 bundle file not present in this sandbox; the S96 chain is verified from the tags in the clone; no CI run]",
+   "source": "prereg:BUNDLE_S96"
+  },
+  {
+   "task": "T7553",
+   "star": true,
+   "block": "A",
+   "title": "Audit-input recovery",
+   "deps": [
+    "T7552"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[Session96_audit.md recovered to docs/audit/inputs (sha256 def3ab9575bf); revised prompt copied to docs/prompts]",
+   "source": "prereg:AUDIT_INPUTS_S97"
+  },
+  {
+   "task": "T7554",
+   "star": true,
+   "block": "A",
+   "title": "S97-MERGE public reconciliation",
+   "deps": [
+    "T7553"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[two-parent merge; tree = S96-FINAL tree: True; 2 paths restored; pax_global_header after merge: False; monolith tracked: False]",
+   "source": "prereg:MERGE_S97"
+  },
+  {
+   "task": "T7555",
+   "star": true,
+   "block": "A",
+   "title": "S96 regression reproduction",
+   "deps": [
+    "T7554"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "CONDITIONAL[verify96 152/152, mutants 74/74, independent 25/25; Maven focused/s95/s94/s88_93 reproduced at S97-MERGE; s80_86/s70_79 inherited at baseline (mount outage) and re-run in S97 on the session97-wip src tree (57 and 69 tests, 0 failing)]",
+   "source": "prereg:BASELINE_S97"
+  },
+  {
+   "task": "T7556",
+   "star": true,
+   "block": "A",
+   "title": "S96 errata register",
+   "deps": [
+    "T7555"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[errata E1-E17 frozen; E15-E17 come from S97 probes and are disclosed]",
+   "source": "prereg:ERRATA_S97"
+  },
+  {
+   "task": "T7557",
+   "star": true,
+   "block": "A",
+   "title": "AD ledger",
+   "deps": [
+    "T7556"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "EXPLICIT_USER_DECISION",
+   "label": "PROVEN[AD ledger AD-173..AD-186 (14 decisions; 7 with defaults applied, 7 with defaults awaiting the author); AD-97 NOT YET; AD-85 open; next AD-187]",
+   "source": "docs/audit/AUTHOR_DECISIONS_S97.json"
+  },
+  {
+   "task": "T7558",
+   "star": true,
+   "block": "A",
+   "title": "Rulebook merge",
+   "deps": [
+    "T7557"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[rules 147-157 appended (11 rules), numbering contiguous after rule 146]",
+   "source": "docs/audit/RULEBOOK_S97.json"
+  },
+  {
+   "task": "T7559",
+   "star": true,
+   "block": "A",
+   "title": "Mathematical correction register S97",
+   "deps": [
+    "T7558"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[corrections C1-C12 frozen; each mapped to its resolving task in CORRECTIONS_S97.md]",
+   "source": "prereg:CORRECTION_REGISTER_S97"
+  },
+  {
+   "task": "T7560",
+   "star": true,
+   "block": "A",
+   "title": "Architecture inventory",
+   "deps": [
+    "T7559"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[registrar CCDRFinitePathAlgebra (registrar, not the domain Algebra; Rule 157); 20 S96 row ops; x -> true predicates in the S96 registrar before S97: 0; builders and domain algebras classified by role (C12)]",
+   "source": "prereg:ARCHITECTURE_INVENTORY_S97"
+  },
+  {
+   "task": "T7561",
+   "star": true,
+   "block": "A",
+   "title": "Architecture remediation plan (AD-185)",
+   "deps": [
+    "T7560"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[remediation plan: 20 S96 row ops become deprecated adapters with typed successors; adapters call the legacy row builders (identity by construction plus SHA-256); the deviation from re-deriving rows from typed results is disclosed (AD-187)]",
+   "source": "prereg:ARCH_REMEDIATION_PLAN_S97"
+  },
+  {
+   "task": "T7562",
+   "star": true,
+   "block": "A",
+   "title": "Data and fixture freeze",
+   "deps": [
+    "T7561"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[6 input blobs and 4 fixtures frozen at S97-MERGE]",
+   "source": "prereg:FREEZE_DATA97"
+  },
+  {
+   "task": "T7563",
+   "star": true,
+   "block": "A",
+   "title": "Units and provenance schema",
+   "deps": [
+    "T7562"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[units: hbar = c = 1; exponents are length exponents; 9 provenance classes, STRICT-admissible NATIVE, DERIVED]",
+   "source": "prereg:UNITS_S97+PROVENANCE_SCHEMA_S97"
+  },
+  {
+   "task": "T7564",
+   "star": true,
+   "block": "A",
+   "title": "PREREG commit",
+   "deps": [
+    "T7563"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "DECLARED",
+   "label": "CONDITIONAL[S97-PREREG holds preregistration documents only (0 src/main changes); not blind: probe runs and WIP commits (refs/heads/session97-wip) preceded it, disclosed in DISCLOSURE_S97]",
+   "source": "prereg:DISCLOSURE_S97"
+  },
+  {
+   "task": "T7565",
+   "star": true,
+   "block": "A",
+   "title": "A-block stop gate",
+   "deps": [
+    "T7564"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[PR-GATE-32: preceding terminal 14/14; prereg src/main changes 0; source gaps recorded: no bulk field equation in the source (UPDATE_LAW_ABSENT); no content evolution law; no G_k recurrence beyond RS 5->4]",
+   "source": "prereg:PR-GATE-32"
+  },
+  {
+   "task": "T7566",
+   "star": true,
+   "block": "B",
+   "title": "Source quotation ledger",
+   "deps": [
+    "T7565"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "SOURCE_QUOTES[Q-1.1a/b/c (χ_k; entropy-density quote present: True), Q-3.1 (χ_5 with d^4x, [G_5] = L³, [A_4D] = L⁴), Q-3.7.1 (k -> k-1 steps), Q-3.7.2a (U_a), P40 (c_W as holographic-anomaly coefficient)]",
+   "source": "java:fold-chi-dimension+docx"
+  },
+  {
+   "task": "T7567",
+   "star": true,
+   "block": "B",
+   "title": "R-ENT dimensional reading",
+   "deps": [
+    "T7565",
+    "T7566"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "CONDITIONAL[R-ENT: [chi] = L^0, [c_W] = L^3 for every k = 4..11 (matter summand matches the source's entropy density); a dimensionless chi needs [c_W] = L³, against the source's O(1) c_W]",
+   "source": "java:fold-chi-dimension"
+  },
+  {
+   "task": "T7568",
+   "star": true,
+   "block": "B",
+   "title": "R-MASS dimensional reading",
+   "deps": [
+    "T7565",
+    "T7567"
+   ],
+   "class": 6,
+   "class_name": "PATH_DEPENDENT_OR_NO_GO",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "NO_GO[R-MASS: [chi] = L^0, [c_W] = L^2; SOURCE_CONFLICT: the source states rho_matter is an entropy density, and an energy density needs an unstated conversion]",
+   "source": "java:fold-chi-dimension"
+  },
+  {
+   "task": "T7569",
+   "star": true,
+   "block": "B",
+   "title": "Source-notation consistency",
+   "deps": [
+    "T7565",
+    "T7568"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[literal §1.1: [chi] = L^-1, [c_W] = L^2 (the §3.1 general display, d^(k-1)x dt over a k-dimensional region, counts the same); literal §3.1 (k = 5): [chi] = L^-1, [c_W] = L^3; the source's 'dimensionless' claim holds in no literal reading (SOURCE_INCONSISTENT)]",
+   "source": "java:fold-chi-dimension"
+  },
+  {
+   "task": "T7570",
+   "star": true,
+   "block": "B",
+   "title": "Supersede S96 T7432",
+   "deps": [
+    "T7565",
+    "T7569"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[supersedes S96 T7432 'L^-1': that is the literal §1.1 count; the verdict is now per reading (Rule 148): literal L^-1, R-ENT L^0 with [c_W] = L³, R-MASS L^0 with [c_W] = L² and a source conflict]",
+   "source": "java:fold-chi-dimension"
+  },
+  {
+   "task": "T7571",
+   "star": true,
+   "block": "B",
+   "title": "Quotient law in both readings",
+   "deps": [
+    "T7565",
+    "T7570"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "CONDITIONAL[quotient law in R-ENT: chi'/chi = gamma_(k,q) (1 - f) R_S with the exact box ratio R_S (e.g. 26/7); in R-MASS the shape scale R of an anisotropic box is not defined by the source (UNDERDETERMINED)]",
+   "source": "java:fold-quotient-rank-q"
+  },
+  {
+   "task": "T7572",
+   "star": true,
+   "block": "B",
+   "title": "Holographic-anomaly reading of c_W",
+   "deps": [
+    "T7565",
+    "T7571"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "EXTERNAL_COMPARATOR",
+   "label": "UNDERDETERMINED[the source calls c_W the holographic-anomaly coefficient ('ngfully. The coefficient c_W is an O(1) holographic-anomaly factor (c_W ≈ 1/(8π²) in standard AdS/CFT settings, with O(1'); the 4D boundary trace anomaly c W² - a E (Henningson-Skenderis 1998) has its C² term only for boundary dimension 4 (k = 5), where c is dimensionless but multiplies a boundary density; χ_5 integrates the bulk C_5² over V_5, so R-ENT still needs [c_W] = L³: the reading fixes a number, not the dimension]",
+   "source": "docx+external"
+  },
+  {
+   "task": "T7573",
+   "star": true,
+   "block": "B",
+   "title": "c_W dimension table",
+   "deps": [
+    "T7565",
+    "T7572"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[c_W table at k = 5: literal §1.1 [chi] = L^-1, [c_W] = L^2; literal §3.1 [chi] = L^-1, [c_W] = L^3; R-ENT [chi] = L^0, [c_W] = L^3; R-MASS [chi] = L^0, [c_W] = L^2; anomaly reading dimensionless only as a boundary coefficient; no length inserted]",
+   "source": "java:fold-chi-dimension"
+  },
+  {
+   "task": "T7574",
+   "star": true,
+   "block": "B",
+   "title": "SOURCE_FAITHFUL branch record",
+   "deps": [
+    "T7565",
+    "T7573"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "UNDERDETERMINED[SOURCE_FAITHFUL branch: SOURCE_SPECIFICATION_INCOMPLETE[SOURCE_FAITHFUL, LITERAL_1_1: inertia [2, 1, 0]; selectors argmin [1], argmax [0], E_<0 [1], argmin|.| [1]; matter argmin reversed true]]",
+   "source": "java:fold-occupancy-branch"
+  },
+  {
+   "task": "T7575",
+   "star": true,
+   "block": "B",
+   "title": "Region and origin dependence",
+   "deps": [
+    "T7565",
+    "T7574"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[region/origin dependence: parallel-axis theorem True; uncentred moments additive True; centred moments additive False; the tensor depends on the origin and region choice]",
+   "source": "java:fold-occupancy-branch"
+  },
+  {
+   "task": "T7576",
+   "star": true,
+   "block": "B",
+   "title": "ℓ_k comparator (AD-174)",
+   "deps": [
+    "T7565",
+    "T7575"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "CONDITIONAL",
+   "label": "CONDITIONAL[comparator c_W = c~_W l_k³ with l_k = G_k^(1/(k-2)) (G exponent 1): a labelled CONDITIONAL comparator (AD-174) that no typed arrow consumes]",
+   "source": "java:fold-chi-dimension"
+  },
+  {
+   "task": "T7577",
+   "star": true,
+   "block": "B",
+   "title": "Weyl E/B split, k = 4",
+   "deps": [
+    "T7565",
+    "T7576"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[k = 4: C² = 8(|E|² - |B|²) = 4|E|² - 4|H|² + |D|² exact on 6 fixtures (e.g. |E|² 16, |B|² 2, C² 112); trace-free True, Bianchi True]",
+   "source": "java:fold-weyl-eb-split"
+  },
+  {
+   "task": "T7578",
+   "star": true,
+   "block": "B",
+   "title": "Frame dependence of the split",
+   "deps": [
+    "T7565",
+    "T7577"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[frame dependence: a boost moves |E|² 16 -> 13817/128 while C² = 112 stays invariant (C² invariant on all 12 fixtures: True)]",
+   "source": "java:fold-weyl-eb-split"
+  },
+  {
+   "task": "T7579",
+   "star": true,
+   "block": "B",
+   "title": "k-dimensional Weyl decomposition",
+   "deps": [
+    "T7565",
+    "T7578"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "CONDITIONAL[k = 5: WEYL_FRAME_SPLIT[C^2 = 4|E|^2 - 4|H|^2 + |D|^2 exact; C^2 sign 1 (sign-indefinite); split frame-dependent true; super-energy T_0000 >= 0 CONDITIONAL[frame e_0]]; verified on 6 k = 5 fixtures; k > 5 not computed]",
+   "source": "java:fold-weyl-eb-split"
+  },
+  {
+   "task": "T7580",
+   "star": true,
+   "block": "B",
+   "title": "Positive super-energy candidate (AD-181; repaired transcription)",
+   "deps": [
+    "T7565",
+    "T7579"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "EXTERNAL_COMPARATOR",
+   "label": "CONDITIONAL[positive super-energy candidate: T_0000 >= 0 on all fixtures (True); k = 4 Bel-Robinson fit verified (True); positivity for k > 4 cited (Senovilla), not derived; kept separate from the signed C² term (C11)]",
+   "source": "java:fold-weyl-eb-split"
+  },
+  {
+   "task": "T7581",
+   "star": true,
+   "block": "B",
+   "title": "Matter-part positivity",
+   "deps": [
+    "T7565",
+    "T7580"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "PREMISE_SUPPLIED",
+   "label": "CONDITIONAL[matter-part positivity needs an energy condition the source does not state; second moments are PSD by construction, the sign of the matter density is a premise]",
+   "source": "java:fold-occupancy-branch"
+  },
+  {
+   "task": "T7582",
+   "star": true,
+   "block": "B",
+   "title": "SIGNED branch carrier",
+   "deps": [
+    "T7565",
+    "T7581"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[SIGNED carrier: OCCUPANCY_SIGN_INDEFINITE[SIGNED, LITERAL_1_1: inertia [2, 1, 0]; selectors argmin [1], argmax [0], E_<0 [1], argmin|.| [1]; matter argmin reversed true]; frame covariant True (Sylvester inertia)]",
+   "source": "java:fold-occupancy-branch"
+  },
+  {
+   "task": "T7583",
+   "star": true,
+   "block": "B",
+   "title": "Selector comparison on signed tensors",
+   "deps": [
+    "T7565",
+    "T7582"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[four spectral selectors, equivariant on all 20 signed records (True), pairwise distinct on 4/20 (e.g. total ['-3', '-1', '3']: argmin [0], argmax [2], E_<0 [0, 1], argmin|.| [1]); with one negative eigenvalue argmin = E_<0]",
+   "source": "java:fold-occupancy-branch"
+  },
+  {
+   "task": "T7584",
+   "star": true,
+   "block": "B",
+   "title": "Signed-selector countermodels",
+   "deps": [
+    "T7565",
+    "T7583"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[countermodel: the Weyl summand reverses the least-occupied matter axis on 12/20 signed records]",
+   "source": "java:fold-occupancy-branch"
+  },
+  {
+   "task": "T7585",
+   "star": true,
+   "block": "B",
+   "title": "OP19 bridging per branch",
+   "deps": [
+    "T7565",
+    "T7584"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "NOT_DERIVED[OP19 bridge 'least occupancy = lowest A/V' fails in every branch: the S96 counterexample (U = 0, equal-volume boxes with different A/V) is carried unchanged through the byte-identical fold-op19-bridge-96 adapter]",
+   "source": "adapter:fold-op19-bridge-96"
+  },
+  {
+   "task": "T7586",
+   "star": true,
+   "block": "B",
+   "title": "Occupancy → mode arrow",
+   "deps": [
+    "T7565",
+    "T7585"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "DECLARED",
+   "label": "NOT_DERIVED[occupancy -> mode: the occupancy tensor is a static functional in every branch; no source law maps it to a dynamical mode]",
+   "source": "java:sst97-arrow-certificate"
+  },
+  {
+   "task": "T7587",
+   "star": true,
+   "block": "B",
+   "title": "Typed occupancy results",
+   "deps": [
+    "T7565",
+    "T7586"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[typed OccupancyTensorResult: branch enum SOURCE_FAITHFUL / SIGNED / POSITIVE_MEASURE times reading enum, registered as CCDRFinitePath.fold-occupancy-branch; 60 records]",
+   "source": "java:fold-occupancy-branch"
+  },
+  {
+   "task": "T7588",
+   "star": true,
+   "block": "B",
+   "title": "Negative tests",
+   "deps": [
+    "T7565",
+    "T7587"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[negative tests: 9 invalid occupancy/chi inputs rejected with typed failures; branch-merge and selector mutants killed (MUTATION_S97)]",
+   "source": "test:Session97CriticalDerivationTest"
+  },
+  {
+   "task": "T7589",
+   "star": true,
+   "block": "B",
+   "title": "Branch verdict matrix",
+   "deps": [
+    "T7565",
+    "T7588"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[branch x reading matrix: POSITIVE_MEASURE/LITERAL_1_1 PSD; POSITIVE_MEASURE/LITERAL_3_1 PSD; POSITIVE_MEASURE/R_ENT PSD; POSITIVE_MEASURE/R_MASS PSD; SIGNED/LITERAL_1_1 PSD; SIGNED/LITERAL_1_1 signed; SIGNED/LITERAL_3_1 PSD; SIGNED/LITERAL_3_1 signed; SIGNED/R_ENT PSD; SIGNED/R_ENT signed; SIGNED/R_MASS PSD; SIGNED/R_MASS signed; SOURCE_FAITHFUL/LITERAL_1_1 PSD; SOURCE_FAITHFUL/LITERAL_1_1 signed; SOURCE_FAITHFUL/LITERAL_3_1 PSD; SOURCE_FAITHFUL/LITERAL_3_1 signed; SOURCE_FAITHFUL/R_ENT PSD; SOURCE_FAITHFUL/R_ENT signed; SOURCE_FAITHFUL/R_MASS PSD; SOURCE_FAITHFUL/R_MASS signed]",
+   "source": "java:fold-occupancy-branch"
+  },
+  {
+   "task": "T7590",
+   "star": true,
+   "block": "B",
+   "title": "Block B terminal",
+   "deps": [
+    "T7566",
+    "T7567",
+    "T7568",
+    "T7569",
+    "T7570",
+    "T7571",
+    "T7572",
+    "T7573",
+    "T7574",
+    "T7575",
+    "T7576",
+    "T7577",
+    "T7578",
+    "T7579",
+    "T7580",
+    "T7581",
+    "T7582",
+    "T7583",
+    "T7584",
+    "T7585",
+    "T7586",
+    "T7587",
+    "T7588",
+    "T7589"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "CONDITIONAL[OCCUPANCY_TYPED_S97: SOURCE_FAITHFUL SOURCE_SPECIFICATION_INCOMPLETE; SIGNED well-typed and sign-indefinite, selector undetermined (four selectors disagree); POSITIVE_MEASURE PSD by premise; chi: R-ENT consistent with [c_W] = L³ (not O(1)), R-MASS source conflict, literal readings L^-1]",
+   "source": "java:fold-occupancy-branch"
+  },
+  {
+   "task": "T7591",
+   "star": true,
+   "block": "C",
+   "title": "AD-175 update-law text search",
+   "deps": [
+    "T7565"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "DECLARED",
+   "label": "NOT_DERIVED[UPDATE_LAW_ABSENT: CCDR v7.10 / Synthesis v3.9 searched for 10 update and evolution terms, 0 paragraph hits (none); the only Einstein-equation mention is Synthesis 'Einstein equations from δQ = TdS on horizons. MOND from de Sitter entanglement entropy. Th', an alternative-framework summary, not a fold update law]",
+   "source": "docx:text-search"
+  },
+  {
+   "task": "T7592",
+   "star": true,
+   "block": "C",
+   "title": "Source-faithful update verdict",
+   "deps": [
+    "T7565",
+    "T7591"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "DECLARED",
+   "label": "NOT_DERIVED[source-faithful branch: no state update U_lambda links an unstable mode to a fold direction; UPDATE_LAW_ABSENT stands (AD-175)]",
+   "source": "docx:text-search"
+  },
+  {
+   "task": "T7593",
+   "star": true,
+   "block": "C",
+   "title": "Audit `compactification-selection-tensor`",
+   "deps": [
+    "T7565",
+    "T7592"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[S50 compactification-selection-tensor audit: t² E_i = p_i (1 - p_i) = ['-18/49', '12/49', '6/49']; 'minimise u^T S u' selects [0] = argmin p [0], the least-focusing (forward-contracting) axis, not the most-focusing one (interpretive erratum E17)]",
+   "source": "java:fold-tidal-operator"
+  },
+  {
+   "task": "T7594",
+   "star": true,
+   "block": "C",
+   "title": "Audit `op19-occupancy-isoperimetry` GR row",
+   "deps": [
+    "T7565",
+    "T7593"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[SIGN_ERRATUM (E16): GR axis response +(D-3)/(D-2) against S50's 1/(D-2) - 1, D = 4..12 (9 cases)]",
+   "source": "java:fold-sign-reconcile"
+  },
+  {
+   "task": "T7595",
+   "star": true,
+   "block": "C",
+   "title": "Audit fold-transport ops",
+   "deps": [
+    "T7565",
+    "T7594"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[fold-transport rows (holonomy action, orientation rule, gamma/f lifts) are static holonomy and lift data with no time evolution; they pass byte-identically through the S96 adapters; no update content]",
+   "source": "scan:CCDRFinitePathSession96Operations"
+  },
+  {
+   "task": "T7596",
+   "star": true,
+   "block": "C",
+   "title": "GR-bulk branch declaration (AD-180)",
+   "deps": [
+    "T7565",
+    "T7595"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "CONDITIONAL[GR-bulk branch declared SOURCE_CONDITIONAL[GR_BULK] (AD-180): the source invokes G_5 and a bulk Weyl term but states no bulk field equation; branch results never close a STRICT arrow]",
+   "source": "java:fold-bianchi1-flow"
+  },
+  {
+   "task": "T7597",
+   "star": true,
+   "block": "C",
+   "title": "ADM/state-update linearisation",
+   "deps": [
+    "T7565",
+    "T7596"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "CONDITIONAL[UPDATE_OPERATOR_HOMOGENEOUS_ONLY[ADM Bianchi-I linearisation: spectrum t*lambda in {0 (x3, semisimple true), -1 (x2), -2 (x1)}; non-normal; direction-blind; constraint-reduced multiplicities [3, 1, 1]; q_mode forward 0, backward 2 (DECLARED sign convention Re lambda > 0, non-auto]",
+   "source": "java:fold-bianchi1-flow"
+  },
+  {
+   "task": "T7598",
+   "star": true,
+   "block": "C",
+   "title": "Jacobi/tidal operator and Raychaudhuri",
+   "deps": [
+    "T7565",
+    "T7597"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[Jacobi/tidal operator t² E = p(1 - p): Raychaudhuri True, vacuum trace zero True; it acts on separation vectors and is not the ADM linearisation (C2)]",
+   "source": "java:fold-tidal-operator"
+  },
+  {
+   "task": "T7599",
+   "star": true,
+   "block": "C",
+   "title": "Bianchi-I equations",
+   "deps": [
+    "T7565",
+    "T7598"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "CONDITIONAL[Bianchi-I: vacuum Kasner exact (sum p = sum p² = 1); the perfect-fluid branch is not computed (no source equation of state)]",
+   "source": "java:fold-bianchi1-flow"
+  },
+  {
+   "task": "T7600",
+   "star": true,
+   "block": "C",
+   "title": "Kasner-sphere classification",
+   "deps": [
+    "T7565",
+    "T7599"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[Kasner classification for n = 3..10: KASNER_CLASSIFIED[n = 10: nontrivial points have n+ >= 2 and n- >= 1 (proof: all p >= 0 forces sum p^2 <= (sum p)^2 with equality only at trivial points; a single positive p_1 = 1 + |sum negatives| > 1); every such pattern has a rational witness: true; max-exp]",
+   "source": "java:fold-kasner-classify"
+  },
+  {
+   "task": "T7601",
+   "star": true,
+   "block": "C",
+   "title": "χ_k(t) on the comoving box",
+   "deps": [
+    "T7565",
+    "T7600"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "CONDITIONAL[chi_k(t) on a comoving Kasner box: geometry-only area A(t) exact; content (a) constant comoving S as a labelled FIXTURE, (b) no source content law found, (c) otherwise UNDERDETERMINED (C3)]",
+   "source": "java:fold-trigger-time"
+  },
+  {
+   "task": "T7602",
+   "star": true,
+   "block": "C",
+   "title": "First trigger time",
+   "deps": [
+    "T7565",
+    "T7601"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "UNDERDETERMINED[TRIGGER_TIME_UNDERDETERMINED[content evolution law absent; R-ENT measure repair SOURCE_CONDITIONAL; CONDITIONAL lemma: A(t) strictly increasing so chi(t) = 1 has a unique root, s* in [746006009997/1099511627776, 373003004999/549755813888] with t = s^]",
+   "source": "java:fold-trigger-time"
+  },
+  {
+   "task": "T7603",
+   "star": true,
+   "block": "C",
+   "title": "Asymptotic direction theorem",
+   "deps": [
+    "T7565",
+    "T7602"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[asymptotic direction (geometry only): as t -> 0+ the shortest axis is argmax p ([2]) on all 3 fixtures]",
+   "source": "java:fold-trigger-time"
+  },
+  {
+   "task": "T7604",
+   "star": true,
+   "block": "C",
+   "title": "Finite-time discrepancy",
+   "deps": [
+    "T7565",
+    "T7603"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[finite-time discrepancy: at the trigger bracket the shortest axis differs from the asymptotic argmax p on 3/3 fixtures]",
+   "source": "java:fold-trigger-time"
+  },
+  {
+   "task": "T7605",
+   "star": true,
+   "block": "C",
+   "title": "Eigenframes of K, ℰ and region tensor",
+   "deps": [
+    "T7565",
+    "T7604"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[diagonal Bianchi-I: K, E and the box region tensor share the coordinate eigenframe (True); their extrema disagree on 5/5 fixtures]",
+   "source": "java:fold-tidal-operator"
+  },
+  {
+   "task": "T7606",
+   "star": true,
+   "block": "C",
+   "title": "Rotated frames",
+   "deps": [
+    "T7565",
+    "T7605"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "THEOREM",
+   "label": "UNDERDETERMINED[rotated frames: the tidal/K analysis is rotation-equivariant (True), but a rotated region needs a region-transport rule and a content law the source does not give; the rotated-box trigger is not computed]",
+   "source": "java:fold-tidal-operator"
+  },
+  {
+   "task": "T7607",
+   "star": true,
+   "block": "C",
+   "title": "Perturbation stability along the flow",
+   "deps": [
+    "T7565",
+    "T7606"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "THEOREM",
+   "label": "CONDITIONAL[gap along the flow: spectral gap 1 (t·lambda units) on generic fixtures, stable for simple spectra (Davis-Kahan); degenerate points such as p = (-1/3, 2/3, 2/3) are excluded]",
+   "source": "java:fold-instability-eigenspace"
+  },
+  {
+   "task": "T7608",
+   "star": true,
+   "block": "C",
+   "title": "SELECTION_THEOREM",
+   "deps": [
+    "T7565",
+    "T7607"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "THEOREM",
+   "label": "CONDITIONAL[SELECTION_THEOREM_TIME_ORIENTATION_DEPENDENT: an isolated extremal eigenspace of a self-adjoint equivariant operator is the unique equivariant selection, but the two time orientations select different extrema (selection [0], orientation determined False)]",
+   "source": "java:fold-dynamics-theorem"
+  },
+  {
+   "task": "T7609",
+   "star": true,
+   "block": "C",
+   "title": "DYNAMICS_THEOREM",
+   "deps": [
+    "T7565",
+    "T7608"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "THEOREM",
+   "label": "NOT_DERIVED[SELECTION_THEOREM_TIME_ORIENTATION_DEPENDENT / DYNAMICS_NOT_DERIVED[q_mode 2, native mode-to-fold map ABSENT, q_fold UNDERDETERMINED; S50 selection [0]; orientation NOT_DETERMINED; selection does not upgrade dynamics]]",
+   "source": "java:fold-dynamics-theorem"
+  },
+  {
+   "task": "T7610",
+   "star": true,
+   "block": "C",
+   "title": "Sign reconciliation",
+   "deps": [
+    "T7565",
+    "T7609"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[sign reconciliation: argmin p [0], argmax p [2], argmax tidal [1] and the S50 selection [0] are distinct objects; GR sign erratum E16; time orientation not fixed]",
+   "source": "java:fold-sign-reconcile"
+  },
+  {
+   "task": "T7611",
+   "star": true,
+   "block": "C",
+   "title": "χ-gradient flow comparator",
+   "deps": [
+    "T7565",
+    "T7610"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "DECLARED",
+   "label": "UNDERDETERMINED[the S95 chi-gradient flow stays an implementation-supplied COMPARATOR (Rule 150); no numerical comparison on shared fixtures was computed in S97; it enters no NATIVE arrow]",
+   "source": "typed-graph:R2"
+  },
+  {
+   "task": "T7612",
+   "star": true,
+   "block": "C",
+   "title": "Non-self-adjoint fallback",
+   "deps": [
+    "T7565",
+    "T7611"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[non-self-adjoint fallback: the ADM generator is non-normal (True); unstable eigenvalues ['1', '2'] with Jordan defects [0, 0, 0] (semisimple on the unstable part)]",
+   "source": "java:fold-instability-eigenspace"
+  },
+  {
+   "task": "T7613",
+   "star": true,
+   "block": "C",
+   "title": "Equivariance of mode → direction",
+   "deps": [
+    "T7565",
+    "T7612"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[permutation equivariance: the update spectrum is direction-blind (True); every axis carries the same eigenvalues, so the spectrum cannot choose a fold direction]",
+   "source": "java:fold-bianchi1-flow"
+  },
+  {
+   "task": "T7614",
+   "star": true,
+   "block": "C",
+   "title": "Gap certificate",
+   "deps": [
+    "T7565",
+    "T7613"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[gap 1 certified on all 10 instability records; degenerate Kasner points are Case 2 (non-generic, tie derivative -2/3)]",
+   "source": "java:fold-instability-eigenspace"
+  },
+  {
+   "task": "T7615",
+   "star": true,
+   "block": "C",
+   "title": "Orientation from dynamics",
+   "deps": [
+    "T7565",
+    "T7614"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "THEOREM",
+   "label": "NOT_DERIVED[ORIENTATION_NOT_DETERMINED: x -> -x and time reversal leave the selection data invariant (orientation-flip invariant on all tidal fixtures: True); no native orientation]",
+   "source": "java:fold-tidal-operator"
+  },
+  {
+   "task": "T7616",
+   "star": true,
+   "block": "C",
+   "title": "Compatibility with the quotient",
+   "deps": [
+    "T7565",
+    "T7615"
+   ],
+   "class": 6,
+   "class_name": "PATH_DEPENDENT_OR_NO_GO",
+   "provenance": "THEOREM",
+   "label": "NO_GO[CARRIER_NOT_PRESERVED: the post-fold carrier is vacuum Kasner only if the removed exponent vanishes; otherwise the remaining exponents violate sum p = sum p² = 1]",
+   "source": "java:fold-tidal-operator"
+  },
+  {
+   "task": "T7617",
+   "star": true,
+   "block": "C",
+   "title": "Typed dynamics results",
+   "deps": [
+    "T7565",
+    "T7616"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[typed UpdateOperatorResult, TidalOperatorResult, InstabilityEigenspaceResult and ModeDirectionResult registered (fold-bianchi1-flow, fold-tidal-operator, fold-instability-eigenspace, fold-dynamics-theorem)]",
+   "source": "java:CCDRFinitePathSession97Operations"
+  },
+  {
+   "task": "T7618",
+   "star": true,
+   "block": "C",
+   "title": "Negative tests",
+   "deps": [
+    "T7565",
+    "T7617"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[negative tests: a TidalOperatorResult offered to C-DYNAMICS or C-UPDATE-LAW is rejected by type; non-Kasner exponents and bad orientation codes rejected (0 typed failures)]",
+   "source": "typed-graph:admission"
+  },
+  {
+   "task": "T7619",
+   "star": true,
+   "block": "C",
+   "title": "Arrow verdicts",
+   "deps": [
+    "T7565",
+    "T7618"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "DECLARED",
+   "label": "NOT_DERIVED[arrows: occupancy -> mode missing; mode -> direction missing (no native map); direction -> fold only as the source declaration that each k -> k-1 step removes one direction (Q-3.7.1b)]",
+   "source": "java:sst97-arrow-certificate"
+  },
+  {
+   "task": "T7620",
+   "star": true,
+   "block": "C",
+   "title": "Block C terminal",
+   "deps": [
+    "T7591",
+    "T7592",
+    "T7593",
+    "T7594",
+    "T7595",
+    "T7596",
+    "T7597",
+    "T7598",
+    "T7599",
+    "T7600",
+    "T7601",
+    "T7602",
+    "T7603",
+    "T7604",
+    "T7605",
+    "T7606",
+    "T7607",
+    "T7608",
+    "T7609",
+    "T7610",
+    "T7611",
+    "T7612",
+    "T7613",
+    "T7614",
+    "T7615",
+    "T7616",
+    "T7617",
+    "T7618",
+    "T7619"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "NOT_DERIVED[FOLD_DIRECTION_S97: selection SELECTION_THEOREM_TIME_ORIENTATION_DEPENDENT; dynamics DYNAMICS_NOT_DERIVED; branch GR_BULK SOURCE_CONDITIONAL; ORIENTATION_NOT_DETERMINED; CARRIER_NOT_PRESERVED]",
+   "source": "java:fold-dynamics-theorem"
+  },
+  {
+   "task": "T7621",
+   "star": true,
+   "block": "D",
+   "title": "Four-theorem split",
+   "deps": [
+    "T7565"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[four-theorem split typed: T-PRED (TriggerTimeResult), T-DIR (ModeDirectionResult), T-QUOT (QuotientLawResult), T-RET (SequentialDirectResult, AvalancheResult)]",
+   "source": "java:typed-graph"
+  },
+  {
+   "task": "T7622",
+   "star": true,
+   "block": "D",
+   "title": "T-PRED",
+   "deps": [
+    "T7565",
+    "T7621"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "UNDERDETERMINED[T-PRED: the predicate chi_k >= 1 is regional (source-faithful); its time is TRIGGER_TIME_UNDERDETERMINED (no content law); GR-bulk branch conditional]",
+   "source": "java:fold-trigger-predicate"
+  },
+  {
+   "task": "T7623",
+   "star": true,
+   "block": "D",
+   "title": "T-DIR",
+   "deps": [
+    "T7565",
+    "T7622"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "THEOREM",
+   "label": "NOT_DERIVED[T-DIR imports Block C: selection time-orientation dependent, dynamics not derived]",
+   "source": "java:fold-dynamics-theorem"
+  },
+  {
+   "task": "T7624",
+   "star": true,
+   "block": "D",
+   "title": "Polytope/zonotope quotient",
+   "deps": [
+    "T7565",
+    "T7623"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "CONDITIONAL[zonotopes: the axis zonotope is the box (ratio 11/5); general zonotopes have exact volumes but boundary measures with non-square radicands (UNAVAILABLE_EXACT, 2 cases)]",
+   "source": "java:fold-polytope-quotient"
+  },
+  {
+   "task": "T7625",
+   "star": true,
+   "block": "D",
+   "title": "Ellipsoid rank-q projection volume",
+   "deps": [
+    "T7565",
+    "T7624"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[ellipsoid rank-q volume: det(U^T A U) = det A · det(W^T A^-1 W) (Schur complement) on 2 cases (diag(1,4,9): det 36)]",
+   "source": "java:fold-ellipsoid-projection-q"
+  },
+  {
+   "task": "T7626",
+   "star": true,
+   "block": "D",
+   "title": "Ellipsoid boundary measure",
+   "deps": [
+    "T7565",
+    "T7625"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "THEOREM",
+   "label": "UNDERDETERMINED[ellipsoid boundary measure UNAVAILABLE_EXACT; it depends on the full projected spectrum, not only on the projected volume]",
+   "source": "java:fold-ellipsoid-projection-q"
+  },
+  {
+   "task": "T7627",
+   "star": true,
+   "block": "D",
+   "title": "G_k recurrence search (AD-186)",
+   "deps": [
+    "T7565",
+    "T7626"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "DECLARED",
+   "label": "NOT_DERIVED[G_RECURRENCE_ABSENT: CCDR paragraphs with G_k 9, G_5 9, k_RS 1, 'recurren' 1; the only relation is the Randall-Sundrum 5 -> 4 scaling ('undrum-type embeddings G_5 ~ G_4/k_RS with k_RS the inverse warp scale'), SOURCE_CONDITIONAL[5 -> 4], not extrapolated]",
+   "source": "docx:text-search"
+  },
+  {
+   "task": "T7628",
+   "star": true,
+   "block": "D",
+   "title": "Rank-q box quotient",
+   "deps": [
+    "T7565",
+    "T7627"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[rank-q box quotient: a box has boundary measure 2V·sum 1/l_i, so A_pre/A_post = prod_S l_a · Sigma/Sigma'_S; exact on 41 boxes (extents (1,2,3,5), S = {0,2}: 61/7)]",
+   "source": "java:fold-quotient-rank-q"
+  },
+  {
+   "task": "T7629",
+   "star": true,
+   "block": "D",
+   "title": "χ_(k−q)/χ_k",
+   "deps": [
+    "T7565",
+    "T7628"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "CONDITIONAL[chi_(k-q)/chi_k = gamma_(k,q) (1 - f_(k,q)) R_S in R-ENT with gamma_(k,q) = G_(k-q)/G_k symbolic (C5); R-MASS needs a source shape scale R (UNDERDETERMINED)]",
+   "source": "java:fold-quotient-rank-q"
+  },
+  {
+   "task": "T7630",
+   "star": true,
+   "block": "D",
+   "title": "T-QUOT verdict",
+   "deps": [
+    "T7565",
+    "T7629"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "CONDITIONAL[T-QUOT: boxes and axis zonotopes exact; general zonotopes and ellipsoids volume-only (QUOTIENT_LAW_VOLUME_ONLY)]",
+   "source": "java:fold-polytope-quotient"
+  },
+  {
+   "task": "T7631",
+   "star": true,
+   "block": "D",
+   "title": "T-RET",
+   "deps": [
+    "T7565",
+    "T7630"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "UNDERDETERMINED[T-RET: the direct law chi' = chi (1 - f_(k,q)) gamma_(k,q) R_S and the sequential stage recurrence are symbolic in f and gamma; the re-trigger condition cannot be decided without them]",
+   "source": "java:fold-direct-vs-sequential"
+  },
+  {
+   "task": "T7632",
+   "star": true,
+   "block": "D",
+   "title": "EventRankResult",
+   "deps": [
+    "T7565",
+    "T7631"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[EventRankResult keeps q_mode, q_fold, q_eff and the tau provenance distinct (C4); 5 records]",
+   "source": "java:fold-event-rank"
+  },
+  {
+   "task": "T7633",
+   "star": true,
+   "block": "D",
+   "title": "Threshold τ",
+   "deps": [
+    "T7565",
+    "T7632"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "UNDERDETERMINED[TAU_UNDERDETERMINED: the source gives no threshold time scale for a fold event]",
+   "source": "java:fold-event-rank"
+  },
+  {
+   "task": "T7634",
+   "star": true,
+   "block": "D",
+   "title": "Compute mode and fold ranks",
+   "deps": [
+    "T7565",
+    "T7633"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "THEOREM",
+   "label": "UNDERDETERMINED[q_mode forward 0 / backward 2; q_fold not computed (mode-to-fold map absent); q_mode = q_fold not identified]",
+   "source": "java:fold-event-rank"
+  },
+  {
+   "task": "T7635",
+   "star": true,
+   "block": "D",
+   "title": "Decisive test 1",
+   "deps": [
+    "T7565",
+    "T7634"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "THEOREM",
+   "label": "UNDERDETERMINED[decisive test 1 (two unstable eigenvalues crossing together): backward unstable eigenvalues ['1', '2'] are direction-blind; direct rank-2 and sequential areas telescope (61/7 = 61/31 · 31/7); residues and legality need f and gamma]",
+   "source": "java:fold-direct-vs-sequential"
+  },
+  {
+   "task": "T7636",
+   "star": true,
+   "block": "D",
+   "title": "Decisive test 2",
+   "deps": [
+    "T7565",
+    "T7635"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "UNDERDETERMINED[decisive test 2 (threefold): q = 3 boxes telescope exactly (5 cases with n <= 5); intermediates order-independent only for equal extents; residues symbolic; n up to 10 not computed]",
+   "source": "java:fold-direct-vs-sequential"
+  },
+  {
+   "task": "T7637",
+   "star": true,
+   "block": "D",
+   "title": "Decisive test 3",
+   "deps": [
+    "T7565",
+    "T7636"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "THEOREM",
+   "label": "UNDERDETERMINED[decisive test 3 (nearly degenerate): the update spectrum carries no axis label, so no crossing order follows from it; the trigger order by extents needs content data]",
+   "source": "java:fold-event-rank"
+  },
+  {
+   "task": "T7638",
+   "star": true,
+   "block": "D",
+   "title": "Decisive test 4",
+   "deps": [
+    "T7565",
+    "T7637"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "THEOREM",
+   "label": "UNDERDETERMINED[decisive test 4 (perturbed cluster): Kasner ties are transversal (tie derivative -2/3), so a degenerate cluster splits at first order; without the mode-to-fold map the event order is not determined]",
+   "source": "java:fold-kasner-classify"
+  },
+  {
+   "task": "T7639",
+   "star": true,
+   "block": "D",
+   "title": "Decisive test 5",
+   "deps": [
+    "T7565",
+    "T7638"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[decisive test 5 (two sequential orders): final regions isometric (True); intermediate ratios order-dependent (True: 61/31 · 31/7 vs 61/17 · 17/7)]",
+   "source": "java:fold-direct-vs-sequential"
+  },
+  {
+   "task": "T7640",
+   "star": true,
+   "block": "D",
+   "title": "Decisive test 6",
+   "deps": [
+    "T7565",
+    "T7639"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "THEOREM",
+   "label": "UNDERDETERMINED[decisive test 6 (direct vs q successive): areas telescope exactly (True); prod gamma_(k-i,1) = gamma_(k,q) by definition; (1 - f_(k,q)) vs prod (1 - f_i) not derived]",
+   "source": "java:fold-direct-vs-sequential"
+  },
+  {
+   "task": "T7641",
+   "star": true,
+   "block": "D",
+   "title": "Decisive test 7",
+   "deps": [
+    "T7565",
+    "T7640"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "FIXTURE",
+   "label": "CONDITIONAL[decisive test 7 (admissibility at every stage): legal on the declared fixture ([1, 1]), order-dependent legality False; in general conditional on f and gamma]",
+   "source": "java:fold-direct-vs-sequential"
+  },
+  {
+   "task": "T7642",
+   "star": true,
+   "block": "D",
+   "title": "Degenerate cluster: cascade up to isometry",
+   "deps": [
+    "T7565",
+    "T7641"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[degenerate cluster up to isometry: equal extents give order-independent intermediates (2 cases, e.g. extents ['2', '2', '2', '5'])]",
+   "source": "java:fold-direct-vs-sequential"
+  },
+  {
+   "task": "T7643",
+   "star": true,
+   "block": "D",
+   "title": "Kasner degenerate cluster",
+   "deps": [
+    "T7565",
+    "T7642"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "THEOREM",
+   "label": "UNDERDETERMINED[Kasner cluster p = (-1/3, 2/3, 2/3): two equal exponents; Case 2 versus Case 3 cannot be decided without the mode-to-fold map]",
+   "source": "java:fold-event-rank"
+  },
+  {
+   "task": "T7644",
+   "star": true,
+   "block": "D",
+   "title": "Avalanche theorem",
+   "deps": [
+    "T7565",
+    "T7643"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "CONDITIONAL[avalanche recurrence chi^(i+1) = chi^(i) (1 - f_i) gamma_i r_i exact on 14 FIXTURE chains (f = 0, gamma = 1); AVALANCHE_CONDITIONAL[q_eff = 1 <= D - 4 = 1 by the source endpoint rule (terminal 5 -> 4, Q-3.7.2c); timing order TIMING_ORDER_UNDERDETERMINED; coupl]",
+   "source": "java:fold-avalanche"
+  },
+  {
+   "task": "T7645",
+   "star": true,
+   "block": "D",
+   "title": "Avalanche in the Kasner model",
+   "deps": [
+    "T7565",
+    "T7644"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "UNDERDETERMINED[the Kasner avalanche needs the content law and the order of tau_retrig and tau_relax (three cases, C6): TIMING_ORDER_UNDERDETERMINED; fixture chains give (D, q_eff) [(5, 1), (6, 2), (7, 3), (8, 4), (9, 5), (10, 6), (11, 7)]]",
+   "source": "java:fold-avalanche"
+  },
+  {
+   "task": "T7646",
+   "star": true,
+   "block": "D",
+   "title": "Endpoint and termination",
+   "deps": [
+    "T7565",
+    "T7645"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[q_eff <= D - 4 on every chain (True) by the source endpoint rule (terminal 5 -> 4, Q-3.7.2c); the direct rank-q endpoint gives q <= k - 4]",
+   "source": "java:fold-avalanche"
+  },
+  {
+   "task": "T7647",
+   "star": true,
+   "block": "D",
+   "title": "Genericity of Case 2 in source state space",
+   "deps": [
+    "T7565",
+    "T7646"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[Case 2 is non-generic: Kasner ties are transversal (True), so tie loci have codimension >= 1]",
+   "source": "java:fold-kasner-classify"
+  },
+  {
+   "task": "T7648",
+   "star": true,
+   "block": "D",
+   "title": "Outcome-A hypothesis audit",
+   "deps": [
+    "T7565",
+    "T7647"
+   ],
+   "class": 6,
+   "class_name": "PATH_DEPENDENT_OR_NO_GO",
+   "provenance": "THEOREM",
+   "label": "NO_GO[Outcome-A hypothesis 'simple relevant instability at every trigger' fails in the homogeneous GR-bulk model: backward q_mode = n - 1 >= 2 at every Kasner point (2 at n = 3); the other hypotheses are not decidable]",
+   "source": "java:fold-event-rank"
+  },
+  {
+   "task": "T7649",
+   "star": true,
+   "block": "D",
+   "title": "q_max verdict",
+   "deps": [
+    "T7565",
+    "T7648"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "THEOREM",
+   "label": "UNDERDETERMINED[Q_MAX_UNDERDETERMINED: q_fold not computable (map absent, tau underdetermined); q_eff reported separately with q_eff <= D - 4]",
+   "source": "java:fold-event-rank"
+  },
+  {
+   "task": "T7650",
+   "star": true,
+   "block": "D",
+   "title": "Block D terminal",
+   "deps": [
+    "T7621",
+    "T7622",
+    "T7623",
+    "T7624",
+    "T7625",
+    "T7626",
+    "T7627",
+    "T7628",
+    "T7629",
+    "T7630",
+    "T7631",
+    "T7632",
+    "T7633",
+    "T7634",
+    "T7635",
+    "T7636",
+    "T7637",
+    "T7638",
+    "T7639",
+    "T7640",
+    "T7641",
+    "T7642",
+    "T7643",
+    "T7644",
+    "T7645",
+    "T7646",
+    "T7647",
+    "T7648",
+    "T7649"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "UNDERDETERMINED[TRIGGER_S97: T-PRED underdetermined (content law); T-DIR not derived; T-QUOT exact for boxes and axis zonotopes, volume-only for ellipsoids and zonotopes; T-RET underdetermined; Q_MAX_UNDERDETERMINED; AVALANCHE_CONDITIONAL]",
+   "source": "java:fold-event-rank"
+  },
+  {
+   "task": "T7651",
+   "star": true,
+   "block": "E",
+   "title": "Q input regression",
+   "deps": [
+    "T7565"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[Q inputs regressed: q-generator-96 rows byte-identical through the deprecated adapter (SHA-256 table)]",
+   "source": "adapter:q-generator-96"
+  },
+  {
+   "task": "T7652",
+   "star": true,
+   "block": "E",
+   "title": "Component classification",
+   "deps": [
+    "T7565",
+    "T7651"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[17 components classified: unique invariant plane 2, plane family 14, none 1]",
+   "source": "java:q-descent-object"
+  },
+  {
+   "task": "T7653",
+   "star": true,
+   "block": "E",
+   "title": "Native transition inventory",
+   "deps": [
+    "T7565",
+    "T7652"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[native transition inventory: 129 edges (2 singular), all inside components; no native inter-component map]",
+   "source": "java:q-kato-transport"
+  },
+  {
+   "task": "T7654",
+   "star": true,
+   "block": "E",
+   "title": "Native discrete projector transport / Kato gate",
+   "deps": [
+    "T7565",
+    "T7653"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[DISCRETE_PROJECTOR_TRANSPORT: intertwining True, isometric True, groupoid inverse True; Kato transport not applicable (no continuous gapped family, C7)]",
+   "source": "java:q-kato-transport"
+  },
+  {
+   "task": "T7655",
+   "star": true,
+   "block": "E",
+   "title": "Gap persistence",
+   "deps": [
+    "T7565",
+    "T7654"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "CONDITIONAL[gap persistence: 127 regular edges; 2 singular edges marked where the projector rank jumps]",
+   "source": "java:q-kato-transport"
+  },
+  {
+   "task": "T7656",
+   "star": true,
+   "block": "E",
+   "title": "Path independence",
+   "deps": [
+    "T7565",
+    "T7655"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[path dependence: 63 cycles, 39 with identity holonomy, 24 non-trivial]",
+   "source": "java:q-kato-transport"
+  },
+  {
+   "task": "T7657",
+   "star": true,
+   "block": "E",
+   "title": "Curvature on curved triangles",
+   "deps": [
+    "T7565",
+    "T7656"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[curvature: 92 defined triangles, 58 flat, 34 curved]",
+   "source": "java:q-kato-transport"
+  },
+  {
+   "task": "T7658",
+   "star": true,
+   "block": "E",
+   "title": "Descent object per component",
+   "deps": [
+    "T7565",
+    "T7657"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "CONDITIONAL[descent: LOCAL_DESCENT on 2 components; a global Q exists only on single-component complexes (7, 14)]",
+   "source": "java:q-descent-object"
+  },
+  {
+   "task": "T7659",
+   "star": true,
+   "block": "E",
+   "title": "Cocycle verification",
+   "deps": [
+    "T7565",
+    "T7658"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[cocycle identity exact on the 58 flat triangles and violated on the 34 curved ones (exact over Q(i))]",
+   "source": "java:q-kato-transport"
+  },
+  {
+   "task": "T7660",
+   "star": true,
+   "block": "E",
+   "title": "Generator–connection compatibility",
+   "deps": [
+    "T7565",
+    "T7659"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "UNDERDETERMINED[generator-connection compatibility not computed separately; on unique-plane components the invariant plane is holonomy-invariant by the descent test itself]",
+   "source": "java:q-descent-object"
+  },
+  {
+   "task": "T7661",
+   "star": true,
+   "block": "E",
+   "title": "Components without local Q",
+   "deps": [
+    "T7565",
+    "T7660"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[components without a unique local Q: 14 with a plane family, 1 with none (invariant-subspace dimensions as certificates)]",
+   "source": "java:q-descent-object"
+  },
+  {
+   "task": "T7662",
+   "star": true,
+   "block": "E",
+   "title": "Inter-component investigation (AD-176)",
+   "deps": [
+    "T7565",
+    "T7661"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "NOT_DERIVED[GLUING_ABSENT: 0 native inter-component transitions; shared vertex fibres give no native identification]",
+   "source": "java:q-descent-object"
+  },
+  {
+   "task": "T7663",
+   "star": true,
+   "block": "E",
+   "title": "Composite-path holonomy",
+   "deps": [
+    "T7565",
+    "T7662"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "NOT_DERIVED[composite-path holonomy across components undefined (GLUING_ABSENT)]",
+   "source": "java:q-descent-object"
+  },
+  {
+   "task": "T7664",
+   "star": true,
+   "block": "E",
+   "title": "Clique-closure negative control",
+   "deps": [
+    "T7565",
+    "T7663"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[clique-closure negative control rejected as non-native (AD-161); consumer C-GLOBAL-Q rejects local and census inputs]",
+   "source": "typed-graph:R6"
+  },
+  {
+   "task": "T7665",
+   "star": true,
+   "block": "E",
+   "title": "Kähler-angle countermodel",
+   "deps": [
+    "T7565",
+    "T7664"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[the S96 Kähler-angle countermodel is carried unchanged through the byte-identical q-gluing-96 adapter]",
+   "source": "adapter:q-gluing-96"
+  },
+  {
+   "task": "T7666",
+   "star": true,
+   "block": "E",
+   "title": "Tannakian regression",
+   "deps": [
+    "T7565",
+    "T7665"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[Tannakian regression End_T(L) = C carried through the byte-identical S96 adapter rows]",
+   "source": "adapter:q-generator-96"
+  },
+  {
+   "task": "T7667",
+   "star": true,
+   "block": "E",
+   "title": "Typed Q results",
+   "deps": [
+    "T7565",
+    "T7666"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[typed Q results on GraphHolonomyStarAlgebra (q-kato-transport, q-descent-object); the S96 Q ops are deprecated adapters]",
+   "source": "java:GraphHolonomyStarAlgebra"
+  },
+  {
+   "task": "T7668",
+   "star": true,
+   "block": "E",
+   "title": "Negative tests",
+   "deps": [
+    "T7565",
+    "T7667"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[negative tests: C-GLOBAL-Q rejects local Q and the census; invalid complex indices rejected (0 typed failures)]",
+   "source": "typed-graph:admission"
+  },
+  {
+   "task": "T7669",
+   "star": true,
+   "block": "E",
+   "title": "fold → Q arrow",
+   "deps": [
+    "T7565",
+    "T7668"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "DECLARED",
+   "label": "NOT_DERIVED[fold -> Q missing: the fold subspace is not computed natively]",
+   "source": "java:sst97-arrow-certificate"
+  },
+  {
+   "task": "T7670",
+   "star": true,
+   "block": "E",
+   "title": "Block E terminal",
+   "deps": [
+    "T7651",
+    "T7652",
+    "T7653",
+    "T7654",
+    "T7655",
+    "T7656",
+    "T7657",
+    "T7658",
+    "T7659",
+    "T7660",
+    "T7661",
+    "T7662",
+    "T7663",
+    "T7664",
+    "T7665",
+    "T7666",
+    "T7667",
+    "T7668",
+    "T7669"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "CONDITIONAL[Q_CARRIER_S97: per component unique 2 / family 14 / none 1; global GLUING_ABSENT; a global Q only on single-component complexes]",
+   "source": "java:q-descent-object"
+  },
+  {
+   "task": "T7671",
+   "star": true,
+   "block": "F",
+   "title": "GIT model regression",
+   "deps": [
+    "T7565"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[GIT model: SL(5) acting diagonally on Gr(2,5)^k, linearisation O(1,...,1), planes N_i over Q(i)]",
+   "source": "java:a3-mumford-certificate"
+  },
+  {
+   "task": "T7672",
+   "star": true,
+   "block": "F",
+   "title": "Mumford subspace criterion",
+   "deps": [
+    "T7565",
+    "T7671"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[Mumford subspace criterion: unstable iff some U has sum dim(N_i ∩ U) > (2k/5) dim U; Hilbert-Mumford weights agree on all 83 unstable witnesses (True)]",
+   "source": "java:a3-mumford-certificate"
+  },
+  {
+   "task": "T7673",
+   "star": true,
+   "block": "F",
+   "title": "Supermodularity",
+   "deps": [
+    "T7565",
+    "T7672"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[supermodularity of U -> sum dim(N_i ∩ U) (dim(N ∩ (U+V)) + dim(N ∩ U ∩ V) >= dim(N ∩ U) + dim(N ∩ V)); used for the uniqueness of vertex realisers, not for finiteness (C8)]",
+   "source": "java:a3-mumford-certificate"
+  },
+  {
+   "task": "T7674",
+   "star": true,
+   "block": "F",
+   "title": "Finite reduction / exact incidence decision",
+   "deps": [
+    "T7565",
+    "T7673"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[finite reduction by exact incidence strata: d = 1 pairwise intersections, d = 4 maximal families, d = 3 quotient-line candidates, d = 2 common roots of binary quadratics over Q(i); d = 1 and d = 4 re-decided independently by the Python checker, d = 2, 3 by the Java strata]",
+   "source": "java:a3-mumford-certificate"
+  },
+  {
+   "task": "T7675",
+   "star": true,
+   "block": "F",
+   "title": "Destabilising certificates for the 64",
+   "deps": [
+    "T7565",
+    "T7674"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[rational destabilising certificates for all 83 unstable stars (rational True), re-verified independently over Q(i)]",
+   "source": "java:a3-mumford-certificate"
+  },
+  {
+   "task": "T7676",
+   "star": true,
+   "block": "F",
+   "title": "The 3 unclassified stars",
+   "deps": [
+    "T7565",
+    "T7675"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[the S96-unclassified stars are unstable with certificates (stars [15, 16, 61])]",
+   "source": "java:a3-mumford-certificate"
+  },
+  {
+   "task": "T7677",
+   "star": true,
+   "block": "F",
+   "title": "The 17 semistable",
+   "deps": [
+    "T7565",
+    "T7676"
+   ],
+   "class": 6,
+   "class_name": "PATH_DEPENDENT_OR_NO_GO",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "NO_GO[MODEL_DISTINCTION (E15): 16 S96 'semistable' stars are unstable under the Mumford criterion; stable: star [71]]",
+   "source": "java:a3-mumford-certificate"
+  },
+  {
+   "task": "T7678",
+   "star": true,
+   "block": "F",
+   "title": "Torus discrepancy",
+   "deps": [
+    "T7565",
+    "T7677"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "UNDERDETERMINED[the S96 63/64 flag-torus vs standard-torus discrepancy is not re-explained: the S97 certificates are subspace witnesses, not torus-adapted weights]",
+   "source": "java:a3-mumford-certificate"
+  },
+  {
+   "task": "T7679",
+   "star": true,
+   "block": "F",
+   "title": "Model equivalence (AD-184)",
+   "deps": [
+    "T7565",
+    "T7678"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "EXTERNAL_COMPARATOR",
+   "label": "NOT_DERIVED[model equivalence with the quiver HN problem not proved, so Kempf = HN stays EXTERNAL_COMPARATOR_ONLY (C9)]",
+   "source": "java:a3-hn-filtration"
+  },
+  {
+   "task": "T7680",
+   "star": true,
+   "block": "F",
+   "title": "HN filtration algorithm",
+   "deps": [
+    "T7565",
+    "T7679"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[HN filtration from the incidence polygon (concave majorant): realisers rational (True) and nested (True) on 84 stars]",
+   "source": "java:a3-hn-filtration"
+  },
+  {
+   "task": "T7681",
+   "star": true,
+   "block": "F",
+   "title": "Kempf optimal one-parameter subgroups",
+   "deps": [
+    "T7565",
+    "T7680"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "THEOREM",
+   "label": "PROVEN[direct Kempf optimal weights (polygon slopes minus 2k/5) for all 83/83 unstable stars]",
+   "source": "java:a3-hn-filtration"
+  },
+  {
+   "task": "T7682",
+   "star": true,
+   "block": "F",
+   "title": "Comparison with S96",
+   "deps": [
+    "T7565",
+    "T7681"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[comparison with S96: 13/13 certified S96 optima agree in block type]",
+   "source": "java:a3-hn-filtration"
+  },
+  {
+   "task": "T7683",
+   "star": true,
+   "block": "F",
+   "title": "HN-type census",
+   "deps": [
+    "T7565",
+    "T7682"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[HN-type census {14=10, 23=22, 32=10, 41=8, 122=8, 131=10, 221=7, 311=1, 1121=6, 1211=1}]",
+   "source": "java:a3-selection-audit"
+  },
+  {
+   "task": "T7684",
+   "star": true,
+   "block": "F",
+   "title": "Parabolic and conjugacy",
+   "deps": [
+    "T7565",
+    "T7683"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "EXTERNAL_COMPARATOR",
+   "label": "CONDITIONAL[the optimal parabolic is the stabiliser of the HN flag, unique up to P-conjugacy by Kempf's theorem (cited, not re-proved)]",
+   "source": "java:a3-hn-filtration"
+  },
+  {
+   "task": "T7685",
+   "star": true,
+   "block": "F",
+   "title": "Label-plane audit",
+   "deps": [
+    "T7565",
+    "T7684"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[label-plane audit: type (2,3) 22, with label-plane piece 14 (one-line 13 of 13); the label-type selector is declared (target-shaped), not native]",
+   "source": "java:a3-selection-audit"
+  },
+  {
+   "task": "T7686",
+   "star": true,
+   "block": "F",
+   "title": "Cascade flag vs HN",
+   "deps": [
+    "T7565",
+    "T7685"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "DECLARED",
+   "label": "UNDERDETERMINED[cascade flag vs HN flag: the recursive cascade flag is undefined (AD-169)]",
+   "source": "java:a3-selection-audit"
+  },
+  {
+   "task": "T7687",
+   "star": true,
+   "block": "F",
+   "title": "A3 selection condition",
+   "deps": [
+    "T7565",
+    "T7686"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "DECLARED",
+   "label": "NOT_DERIVED[A3_NOT_SELECTED: no native selector beyond the optimal filtration (Rule 156)]",
+   "source": "java:a3-selection-audit"
+  },
+  {
+   "task": "T7688",
+   "star": true,
+   "block": "F",
+   "title": "Typed HN results",
+   "deps": [
+    "T7565",
+    "T7687"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[typed MumfordCertificateResult, HNFiltrationResult and HNCensusResult on ReductiveIncidenceInvariantAlgebra; a3-kempf-96 is a byte-identical deprecated adapter]",
+   "source": "java:ReductiveIncidenceInvariantAlgebra"
+  },
+  {
+   "task": "T7689",
+   "star": true,
+   "block": "F",
+   "title": "Negative tests",
+   "deps": [
+    "T7565",
+    "T7688"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[negative tests: C-KEMPF-HN rejects the comparator route; invalid stars rejected (0 typed failures); torus-only mutant killed]",
+   "source": "typed-graph:admission"
+  },
+  {
+   "task": "T7690",
+   "star": true,
+   "block": "F",
+   "title": "Block F terminal",
+   "deps": [
+    "T7671",
+    "T7672",
+    "T7673",
+    "T7674",
+    "T7675",
+    "T7676",
+    "T7677",
+    "T7678",
+    "T7679",
+    "T7680",
+    "T7681",
+    "T7682",
+    "T7683",
+    "T7684",
+    "T7685",
+    "T7686",
+    "T7687",
+    "T7688",
+    "T7689"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "NOT_DERIVED[A3_KEMPF_S97: 84/84 stars classified (83 unstable, 1 stable); direct Kempf optima 83/83; A3_NOT_SELECTED]",
+   "source": "java:a3-selection-audit"
+  },
+  {
+   "task": "T7691",
+   "star": true,
+   "block": "G",
+   "title": "Input regression",
+   "deps": [
+    "T7565"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[107 W_0-orbit representatives from S96 algorithm B; E8 roots and Z5 grading regenerated independently by the Python checker]",
+   "source": "java:e8-carrier-closure"
+  },
+  {
+   "task": "T7692",
+   "star": true,
+   "block": "G",
+   "title": "Exact graded carrier construction and closure",
+   "deps": [
+    "T7565",
+    "T7691"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[graded carrier construction: e_S = sum of the root vectors of S (Frenkel-Kac cocycle), graded closure Psi-hat, exact dimensions of c_0 and c_1]",
+   "source": "java:e8-carrier-closure"
+  },
+  {
+   "task": "T7693",
+   "star": true,
+   "block": "G",
+   "title": "Semisimplicity",
+   "deps": [
+    "T7565",
+    "T7692"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[semisimplicity (non-zero Gram determinant): 107/107]",
+   "source": "java:e8-carrier-closure"
+  },
+  {
+   "task": "T7694",
+   "star": true,
+   "block": "G",
+   "title": "Regularity",
+   "deps": [
+    "T7565",
+    "T7693"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[regularity (ad e: c_0 -> c_1 surjective): 107/107]",
+   "source": "java:e8-carrier-closure"
+  },
+  {
+   "task": "T7695",
+   "star": true,
+   "block": "G",
+   "title": "Completeness criterion",
+   "deps": [
+    "T7565",
+    "T7694"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "CONDITIONAL[completeness as generated (Psi-hat = Psi_S): 78/107; Vinberg's completeness for non-generated supports not decided]",
+   "source": "java:e8-carrier-closure"
+  },
+  {
+   "task": "T7696",
+   "star": true,
+   "block": "G",
+   "title": "Local flatness criterion",
+   "deps": [
+    "T7565",
+    "T7695"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[local flatness (dim c_0 = dim c_1): 88/107]",
+   "source": "java:e8-carrier-closure"
+  },
+  {
+   "task": "T7697",
+   "star": true,
+   "block": "G",
+   "title": "Carrier table",
+   "deps": [
+    "T7565",
+    "T7696"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[carrier table: 107 rows (pi-system, Psi, Psi-hat, Psi_S, c_0, c_1, rank ad e, flags); 88 carriers]",
+   "source": "java:e8-carrier-closure"
+  },
+  {
+   "task": "T7698",
+   "star": true,
+   "block": "G",
+   "title": "Weyl equivalence",
+   "deps": [
+    "T7565",
+    "T7697"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[W_0 classes of carriers (|W_0| = 14400): 87]",
+   "source": "java:e8-carrier-closure"
+  },
+  {
+   "task": "T7699",
+   "star": true,
+   "block": "G",
+   "title": "Independent implementation",
+   "deps": [
+    "T7565",
+    "T7698"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[independent checker 48/48 checks (standard library only; E8 roots, cocycle, ranks and W_0 classes recomputed)]",
+   "source": "tools/session97/check_independent97.py"
+  },
+  {
+   "task": "T7700",
+   "star": true,
+   "block": "G",
+   "title": "Typed results",
+   "deps": [
+    "T7565",
+    "T7699"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[typed VinbergCarrierResult (e8-carrier-closure); the S96 E8 ops are byte-identical deprecated adapters]",
+   "source": "java:VinbergCarrierBuilder"
+  },
+  {
+   "task": "T7701",
+   "star": true,
+   "block": "G",
+   "title": "Resource budget",
+   "deps": [
+    "T7565",
+    "T7700"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[resource budget: the carrier census runs inside the bounded export (wall time in TELEMETRY97.json, outside the fixpoint)]",
+   "source": "telemetry"
+  },
+  {
+   "task": "T7702",
+   "star": true,
+   "block": "G",
+   "title": "Block G terminal",
+   "deps": [
+    "T7691",
+    "T7692",
+    "T7693",
+    "T7694",
+    "T7695",
+    "T7696",
+    "T7697",
+    "T7698",
+    "T7699",
+    "T7700",
+    "T7701"
+   ],
+   "class": 3,
+   "class_name": "UNDERDETERMINED",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "UNDERDETERMINED[E8_CARRIER_CLASSIFICATION_PARTIAL: 88 carriers and 87 W_0-classes among root-support candidates; carriers without a root support not covered; G_0-conjugacy beyond W_0 not decided]",
+   "source": "java:e8-carrier-closure"
+  },
+  {
+   "task": "T7703",
+   "star": true,
+   "block": "H",
+   "title": "Integration graph",
+   "deps": [
+    "T7590",
+    "T7620",
+    "T7650",
+    "T7670",
+    "T7690",
+    "T7702"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "DECLARED",
+   "label": "NOT_DERIVED[integration graph, nine arrows: occupancy->mode missing; mode->direction missing; direction->fold missing; fold->Q missing; Q->A3 missing; A3->finite comparator missing; finite comparator->spectral missing; ->orientation/chirality missing; transition->SM objects missing]",
+   "source": "java:sst97-arrow-certificate"
+  },
+  {
+   "task": "T7704",
+   "star": true,
+   "block": "H",
+   "title": "Compactification chain summary",
+   "deps": [
+    "T7565",
+    "T7703"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[provenance closure: 26 OP nodes, 8 typed consumers; no PREMISE/FIXTURE/COMPARATOR object closes a NATIVE or DERIVED arrow (3/13 admissions accepted, each by rule)]",
+   "source": "typed-graph"
+  },
+  {
+   "task": "T7705",
+   "star": true,
+   "block": "H",
+   "title": "Provenance closure",
+   "deps": [
+    "T7565",
+    "T7704"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "CONDITIONAL[STRICT (governs): 0/9 arrows closed; terminal SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]]",
+   "source": "java:sst97-gate"
+  },
+  {
+   "task": "T7706",
+   "star": true,
+   "block": "H",
+   "title": "SST-97 STRICT",
+   "deps": [
+    "T7565",
+    "T7705"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "SOURCE_CONDITIONAL",
+   "label": "CONDITIONAL[SPLIT_ALL (separate, AD-85 open): 0/9 arrows closed; terminal SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]]",
+   "source": "java:sst97-gate"
+  },
+  {
+   "task": "T7707",
+   "star": true,
+   "block": "H",
+   "title": "SST-97 SPLIT_ALL",
+   "deps": [
+    "T7565",
+    "T7706"
+   ],
+   "class": 4,
+   "class_name": "NOT_DERIVED",
+   "provenance": "DECLARED",
+   "label": "NOT_DERIVED[common origin: SEPARATE_PROGRAMMES (missing links mode -> direction, direction -> fold, fold -> Q, Q -> A3, A3 -> finite comparator, transition -> SM objects)]",
+   "source": "java:sst97-arrow-certificate"
+  },
+  {
+   "task": "T7708",
+   "star": true,
+   "block": "H",
+   "title": "Comparator and chirality regression",
+   "deps": [
+    "T7565",
+    "T7707"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[typed graph acyclic and closed: 34 nodes (26 OP, 8 CONSUMER R1-R8); diagram generated in DEPENDENCY_DIAGRAM_S97.md]",
+   "source": "java:Session97TypedGraph"
+  },
+  {
+   "task": "T7709",
+   "star": true,
+   "block": "H",
+   "title": "Common-origin verdict",
+   "deps": [
+    "T7565",
+    "T7708"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[admission tests: 13 offers, 3 accepted, 10 rejected with typed reasons]",
+   "source": "java:Session97TypedGraph"
+  },
+  {
+   "task": "T7710",
+   "star": true,
+   "block": "H",
+   "title": "Gate v32 and diagram",
+   "deps": [
+    "T7565",
+    "T7709"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[architecture remediation: the 20 S96 row ops are deprecated adapters with byte-identical rows (SHA-256); real predicates replace every x -> true (0 left); every S97 family has an end-to-end flow test]",
+   "source": "test:Session97AdapterHashTest"
+  },
+  {
+   "task": "T7711",
+   "star": true,
+   "block": "H",
+   "title": "Remediation check (AD-185)",
+   "deps": [
+    "T7565",
+    "T7710"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[Maven chunks: focused 12 tests, 0 failing; s96 9 tests, 0 failing; s95 9 tests, 0 failing; s94 9 tests, 0 failing; s88_93 42 tests, 0 failing; s80_86 57 tests, 0 failing; s70_79 69 tests, 0 failing]",
+   "source": "docs/audit/evidence/session97/MAVEN_S97.json"
+  },
+  {
+   "task": "T7712",
+   "star": true,
+   "block": "H",
+   "title": "Architecture acceptance tests",
+   "deps": [
+    "T7565",
+    "T7711"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[verify_session97.py 149/149 checks, mutants 73/73]",
+   "source": "tools/session97/verify_session97.py"
+  },
+  {
+   "task": "T7713",
+   "star": true,
+   "block": "H",
+   "title": "Typed graph and scenario matrix",
+   "deps": [
+    "T7565",
+    "T7712"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[independent checker 48/48; standard library only, no session imports]",
+   "source": "tools/session97/check_independent97.py"
+  },
+  {
+   "task": "T7714",
+   "star": true,
+   "block": "H",
+   "title": "Complete ledger",
+   "deps": [
+    "T7565",
+    "T7713"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "FINITE_COMPUTATION",
+   "label": "PROVEN[reproduce97.sh chains preregistration, optional export, independent checker, writer and verifier; fixpoint: the regenerated tree equals the committed tree]",
+   "source": "tools/session97/reproduce97.sh"
+  },
+  {
+   "task": "T7715",
+   "star": true,
+   "block": "H",
+   "title": "Maven",
+   "deps": [
+    "T7565",
+    "T7714"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[corrections C1-C12 each resolved by an explicit verdict (CORRECTIONS_S97.md)]",
+   "source": "docs/audit/CORRECTIONS_S97.md"
+  },
+  {
+   "task": "T7716",
+   "star": true,
+   "block": "H",
+   "title": "Verifier, independent checker, mutants",
+   "deps": [
+    "T7565",
+    "T7715"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[provenance matrix per typed operation (PROVENANCE_S97.md)]",
+   "source": "docs/audit/PROVENANCE_S97.md"
+  },
+  {
+   "task": "T7717",
+   "star": true,
+   "block": "H",
+   "title": "Reproduction script and coverage",
+   "deps": [
+    "T7565",
+    "T7716"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[author questions AD-187..AD-193 recorded with defaults in SESSION97_HANDOFF.md]",
+   "source": "SESSION97_HANDOFF.md"
+  },
+  {
+   "task": "T7718",
+   "star": true,
+   "block": "H",
+   "title": "Fixpoint and FINAL",
+   "deps": [
+    "T7565",
+    "T7717"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[report and handoff generated from evidence; the first handoff line carries the release rule; next pointer T7721]",
+   "source": "SESSION97_REPORT_T7551_PLUS.md"
+  },
+  {
+   "task": "T7719",
+   "star": true,
+   "block": "H",
+   "title": "Release artefacts",
+   "deps": [
+    "T7565",
+    "T7718"
+   ],
+   "class": 0,
+   "class_name": "PROVEN",
+   "provenance": "DECLARED",
+   "label": "PROVEN[release artefacts: session97.bundle (refs session80-86, 88-97), PUBLIC_DELTA_S97.zip against 9dfcbf5a, WEB_UPLOAD_FIXUP_S97.md, RELEASE_S97.json; nothing pushed; no CI run]",
+   "source": "RELEASE_S97.json"
+  },
+  {
+   "task": "T7720",
+   "star": true,
+   "block": "H",
+   "title": "Handoff",
+   "deps": [
+    "T7703",
+    "T7704",
+    "T7705",
+    "T7706",
+    "T7707",
+    "T7708",
+    "T7709",
+    "T7710",
+    "T7711",
+    "T7712",
+    "T7713",
+    "T7714",
+    "T7715",
+    "T7716",
+    "T7717",
+    "T7718",
+    "T7719"
+   ],
+   "class": 1,
+   "class_name": "CONDITIONAL",
+   "provenance": "DECLARED",
+   "label": "CONDITIONAL[Session 97 closed: STRICT SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*] governs; AD-97 NOT YET; AD-85 open; author questions AD-187..AD-193 carry defaults; next task T7721]",
+   "source": "SESSION97_HANDOFF.md"
+  }
+ ],
+ "count": 170,
+ "stars": 170,
+ "class_counts": {
+  "CONDITIONAL": 29,
+  "NOT_DERIVED": 18,
+  "PATH_DEPENDENT_OR_NO_GO": 4,
+  "PROVEN": 96,
+  "UNDERDETERMINED": 23
+ },
+ "rule55_violations": 0,
+ "violations": [],
+ "writer": "tools/session97/write_session97.py"
+}

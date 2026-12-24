@@ -7,8 +7,10 @@ import mathematics.jordan.LocalCarrierDescentTheory;
 import mathematics.jordan.QStarStructureAnalysis;
 import mathematics.jordan.SST100Inputs;
 import mathematics.jordan.SST100Result;
+import mathematics.jordan.SST101Result;
 import mathematics.jordan.Session100Integration;
 import mathematics.jordan.Session100Pipeline;
+import mathematics.jordan.Session101CurrentFlow;
 import mathematics.linear.RationalVector;
 import mathematics.linear.SymmetricTensorSelection;
 import mathematics.numbers.Rational;
@@ -39,14 +41,19 @@ import static algebra.concrete.CCDRFinitePathSession99Operations.*;
 public final class CCDRFinitePathSession100Operations {
     private CCDRFinitePathSession100Operations() {}
 
-    static final class Carriers {
+    static final class Carriers implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
         final Algebra<OccupancyTensorResult> occupancy; final Algebra<SelectionSubspaceResult> selection; final Algebra<SourceFrameSelectionResult> frame; final Algebra<SelectionCodimensionResult> codim;
         final Algebra<SelectionRuleComparison> rules; final Algebra<ProductRegionResult> product; final Algebra<CapacityRatioResult> capacity; final Algebra<TimingBranchResult> timing; final Algebra<BurstResult> burst;
         final Algebra<MetricResetResult> reset; final Algebra<FirstHitResult> firstHit; final Algebra<HardCoreTestResult> hardCore; final Algebra<CompactificationAmountTable> amount; final Algebra<CompressionResult> compression;
         final Algebra<DirectBurstResult> directBurst; final Algebra<EndpointResult> endpoint; final Algebra<InvariantPlaneVariety> inv2; final Algebra<QExtensionResult> qExt; final Algebra<PathIndependenceResult> paths;
         final Algebra<DescentResult> descent; final Algebra<A3SelectorTheoremResult> a3; final Algebra<FermionicRealizationResult> fermion; final Algebra<KacGradingResult> kac; final Algebra<QuoteCriterionResult> quote;
-        final Algebra<SpinIndexResult> spin; final Algebra<CascadeHistory> history; final Algebra<LocalCarrierAtlas> atlas; final Algebra<SST100Inputs> sstInputs; final Algebra<SST100Result> sst;
+        final Algebra<SpinIndexResult> spin; final Algebra<CascadeHistory> history; final Algebra<LocalCarrierAtlas> atlas; final Algebra<SST100Inputs> sstInputs; final Algebra<SST100Result> sst;final Algebra<SST101Result> sst101;
+        final Algebra<Session101CurrentFlow.Request> currentInputs;
+        final Algebra<Session101CurrentFlow.Result> currentResults;
         Carriers() {
+            currentInputs=ConcreteAlgebra.carrier("SST101CurrentRequest",Session101CurrentFlow.Request.class,"Explicit current branch inputs;no hidden update/reset/queue or physical premises",x->x!=null&&x.isValid());
+            currentResults=ConcreteAlgebra.carrier("SST101CurrentFlow",Session101CurrentFlow.Result.class,"Actual current MathTool routes with consumed typed parents;not full current graph or physical gate",x->x!=null&&x.isValid());
             occupancy = c("S100OccupancyTensorResult", OccupancyTensorResult.class, "Session 100 (class S100Results.OccupancyTensorResult; carrier name distinct from the S97 topology OccupancyTensorResult) occupancy tensor U with kernel class, measure branch and trace identity");
             selection = c("SelectionSubspaceResult", SelectionSubspaceResult.class, "Lowest eigenspace E_min of U# = g^-1 U with exact multiplicity q_sel");
             frame = c("SourceFrameSelectionResult", SourceFrameSelectionResult.class, "Source-frame selection (fixed frame / all unit directions / eigenframe) with q_frame");
@@ -75,7 +82,8 @@ public final class CCDRFinitePathSession100Operations {
             history = ConcreteAlgebra.carrier("CascadeHistory", CascadeHistory.class, "Cascade history: word of elementary events with region, ordinal, rank kind and reset / capacity references", h -> h != null && h.isValid());
             atlas = ConcreteAlgebra.carrier("LocalCarrierAtlas", LocalCarrierAtlas.class, "P7 local-carrier atlas over the S99 complexes (no stored Q data)", x -> x != null && x.isValid());
             sstInputs = ConcreteAlgebra.carrier("SST100Inputs", SST100Inputs.class, "Same-run MathTool pipeline inputs of SST-100 with hashes", SST100Inputs::isValid);
-            sst = ConcreteAlgebra.carrier("SST100Result", SST100Result.class, "SST-100 arrow certificate (verdict orchestration only)", SST100Result::isValid); }
+            sst = ConcreteAlgebra.carrier("SST100Result", SST100Result.class, "SST-100 arrow certificate (verdict orchestration only)", SST100Result::isValid);
+            sst101=ConcreteAlgebra.carrier("SST101Result",SST101Result.class,"Current registered-flow trace with separate historical result;not native physical closure",SST101Result::isValid); }
         static <T extends CertifiedResult> Algebra<T> c(String name, Class<T> k, String d) { return ConcreteAlgebra.carrier(name, k, d, r -> r != null && r.valid()); } }
 
     // ---------------------------------------------------------------------------------------------------------------- decoding
@@ -90,7 +98,7 @@ public final class CCDRFinitePathSession100Operations {
     static LocalCarrierAtlas atlas(RationalVector v) { if (v.dimension() == 0) return LocalCarrierDescentTheory.atlas(); int k = whole(at(v, 0)); need(v.dimension() == k + 1 && k >= 1, "[k, c_1..c_k]"); return LocalCarrierDescentTheory.atlas(wholes(v, 1, k)); }
     static Rational[][] I(int n) { return SymmetricTensorSelection.identity(n); }
 
-    static Carriers register(CCDRFinitePathAlgebra a, ConcreteMathematics math) { Carriers c = new Carriers(); Algebra<RationalVector> vec = math.finiteVectors.algebra();
+    static Carriers register(CCDRFinitePathAlgebra a, ConcreteMathematics math) { Carriers c = new Carriers(); Algebra<RationalVector> vec = math.finiteVectors.algebra();Session100Pipeline.Executor executor=Session100Pipeline.executor(math);
         // 1 occupancy tensor and selection (Block B)
         a.unary("fold-occupancy-tensor-v2", vec, c.occupancy, true, v -> OccupancySelectionTheory.occupancy("fold-occupancy-tensor-v2", modelOnly(v)));
         a.unary("fold-selection-subspace", vec, c.selection, true, v -> { OccupancySelectionTheory.Model m = modelOnly(v); return OccupancySelectionTheory.selection("fold-selection-subspace", I(m.n), OccupancySelectionTheory.tensor(m), "content model declared (hypothesis)", m.signed()); });
@@ -131,14 +139,28 @@ public final class CCDRFinitePathSession100Operations {
         a.unary("fold-kk-action-criterion", vec, c.quote, true, v -> { ints(v, 0, "[]"); return FermionicRealizationTheory.ka1("fold-kk-action-criterion"); });
         a.unary("fold-fibre-spin-lift", vec, c.spin, true, v -> FermionicRealizationTheory.spinLift("fold-fibre-spin-lift", ints(v, 1, "[q]")[0]));
         a.unary("fold-burst-index", vec, c.spin, true, v -> FermionicRealizationTheory.burstIndex("fold-burst-index", ints(v, 1, "[q]")[0]));
+        a.unary("declared-circle-spin-spectrum",vec,c.spin,true,v->FermionicRealizationTheory.circleModes("CCDRFinitePath.declared-circle-spin-spectrum",v));
+        a.unary("declared-orbifold-parity-spectrum",vec,c.spin,true,v->FermionicRealizationTheory.orbifoldModes("CCDRFinitePath.declared-orbifold-parity-spectrum",v));
         a.unary("p7-fermionic-realization", vec, c.fermion, true, v -> { ints(v, 0, "[]"); return FermionicRealizationTheory.realization("p7-fermionic-realization"); });
         a.unary("p7-lorentz-compatibility", vec, c.fermion, true, v -> { ints(v, 0, "[]"); return FermionicRealizationTheory.lorentz("p7-lorentz-compatibility"); });
         // 6 integration (orchestration only)
-        a.unary("sst100-inputs", vec, c.sstInputs, true, v -> Session100Pipeline.run(range(ints(v, 1, "[fixture 0/1]")[0], 0, 1) == 1));
+        a.unary("sst101-compactification-inputs",vec,c.sstInputs,true,v->{ints(v,0,"[]");return Session100Pipeline.runBranch(Session100Pipeline.Branch.COMPACTIFICATION,executor);});
+        a.unary("sst101-p7-inputs",vec,c.sstInputs,true,v->{ints(v,0,"[]");return Session100Pipeline.runBranch(Session100Pipeline.Branch.P7,executor);});
+        a.unary("sst100-inputs", vec, c.sstInputs, true, v -> Session100Pipeline.run(range(ints(v, 1, "[fixture 0/1]")[0], 0, 1) == 1,executor));
         a.unary("sst100-arrow-certificate", c.sstInputs, c.sst, true, in -> Session100Integration.arrows(in, SST100Result.Mode.STRICT));
         a.unary("sst100-split-all", c.sstInputs, c.sst, true, in -> Session100Integration.arrows(in, SST100Result.Mode.SPLIT_ALL));
         a.unary("sst100-fixture-gate", c.sstInputs, c.sst, true, in -> Session100Integration.arrows(in, SST100Result.Mode.FIXTURE));
         a.unary("sst100-gate", c.sst, math.booleans.algebra(), false, Session100Integration::gate);
+        a.unary("sst101-current-strict",c.currentInputs,c.currentResults,true,in->Session101CurrentFlow.run(math,in,Session101CurrentFlow.Mode.STRICT));
+        a.unary("sst101-current-split-all",c.currentInputs,c.currentResults,true,in->Session101CurrentFlow.run(math,in,Session101CurrentFlow.Mode.SPLIT_ALL));
+        a.unary("sst101-current-fixture",c.currentInputs,c.currentResults,true,in->Session101CurrentFlow.run(math,in,Session101CurrentFlow.Mode.FIXTURE));
+        a.unary("sst101-current-valid",c.currentResults,math.booleans.algebra(),false,Session101CurrentFlow.Result::isValid);
+        a.law("Current flow routes execute each chosen branch through this actual MathTool owner and retain consumed parent objects. Q/A3/fermion audits consume the traced Q/A3/reference,not hidden reconstructions. Reset consumes the actual transition post-state,including null when absent;no pre-state fallback. Current route validity is diagnostic,not complete S101 graph or native physics admission. STRICT/SPLIT_ALL/FIXTURE are separately executed;historical ten-arrow gate unchanged.");
+        a.unary("sst101-trace-strict",c.sstInputs,c.sst101,true,in->SST101Result.compute(in,SST100Result.Mode.STRICT));
+        a.unary("sst101-trace-split-all",c.sstInputs,c.sst101,true,in->SST101Result.compute(in,SST100Result.Mode.SPLIT_ALL));
+        a.unary("sst101-trace-fixture",c.sstInputs,c.sst101,true,in->SST101Result.compute(in,SST100Result.Mode.FIXTURE));
+        a.unary("sst101-trace-valid",c.sst101,math.booleans.algebra(),false,SST101Result::isValid);
+        a.law("S101 trace:retain actual certificate and atlas outputs,canonical full-content hashes and preceding prerequisite bindings;explicit owner executor,no first-instance global callback. Legacy10-arrow gate is separate;trace validity never certifies native S101 physics or a new denominator.");
         a.law("Session 100: fold-occupancy-tensor computes U = sum rho_i |P_i| Mhat(P_i) exactly for a declared content model; the SOURCE_FAITHFUL kernel is NOT_COMPUTABLE; tr U = S_total on the positive-measure branch; q_sat is never stored.");
         a.law("Session 100: fold-selection-subspace returns E_min of U# = g^-1 U with q_sel from the exact gcd chain of the characteristic polynomial; q_sel, q_frame, q_metric, q_source and q_event^native are separate fields.");
         a.law("Session 100: fold-metric-reset reports both completions (SINGLE q_metric = 1, PROJECTOR q_metric = q_sel) and adopts neither (AD-220); q_event^native stays NOT_COMPUTABLE; q_source = 1 stays HARD_CORE.");
@@ -147,7 +169,6 @@ public final class CCDRFinitePathSession100Operations {
         a.law("Session 100: a3-selector-theorem evaluates equivariance, existence, uniqueness and compatibility per candidate; an invariant is never a selector; E_min is excluded without a GeometricToCarrierMap (C60).");
         a.law("Session 100: e8-kac-* operations are SCAN entries (no native datum induces Kac coordinates); multiplicities are never read as a family number; cap hit <-> SEARCH_INCOMPLETE.");
         a.law("Session 100: sst100-* are orchestration only: same-run, hash-consistent pipeline inputs; STRICT, SPLIT_ALL and FIXTURE separate; comparator / fixture results never close an arrow; AD-97 NOT YET.");
-        Session100Pipeline.bind((name, v) -> { algebraflow.IAlgebraFlow<?> f = math.flow(math.finiteVectors, Collections.singletonList(v)); for (String n : name.split(">")) f = f.performAlgebraTransfer("CCDRFinitePath." + n); return f.collectAlgebraItems().get(0).getResult(); });
         return c; }
 
     /** A3 selector theorem input [theorem encoding, sel, timing] (same upstream recomputation as the S99 selector). */

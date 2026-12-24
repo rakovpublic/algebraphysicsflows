@@ -1,0 +1,62 @@
+{
+ "session": 97,
+ "carried": "Rules 1-146 unchanged (RULEBOOK_S96.json)",
+ "new": [
+  {
+   "rule": 147,
+   "name": "Three-branch occupancy rule",
+   "text": "SOURCE_FAITHFUL, SIGNED and POSITIVE_MEASURE occupancy objects are distinct types and never merged; no `|W|`, `W²` or Euclidean continuation without a source quotation."
+  },
+  {
+   "rule": 148,
+   "name": "Dimensional-closure rule",
+   "text": "χ_k must be dimensionless in a declared reading, and every summand of its integrand must have the same units. R-ENT requires an entropy-density matter term as well as `[c_W]=L³`; ordinary energy density does not qualify without a source-provided conversion. Otherwise record `DIMENSION_OPEN[reading]`; no length scale is introduced (`ℓ_k` only as a labelled comparator)."
+  },
+  {
+   "rule": 149,
+   "name": "Selection/dynamics rule",
+   "text": "`SELECTION_THEOREM` and `DYNAMICS_THEOREM` are separate verdicts; a tidal/Jacobi operator is not the ADM state-evolution linearisation; spectral results never upgrade the dynamics verdict."
+  },
+  {
+   "rule": 150,
+   "name": "Update-law provenance rule",
+   "text": "`U_λ` must be source-quoted or a typed SOURCE_CONDITIONAL branch with its quotation; implementation-supplied dynamics are COMPARATOR only. The derivative/generator acts on the actual declared state carrier and includes stated gauge/constraint data."
+  },
+  {
+   "rule": 151,
+   "name": "Inner-product rule",
+   "text": "self-adjointness is stated with respect to a source-derived inner product on the operator's actual carrier; the Jacobi operator on spatial separation vectors cannot supply a self-adjointness claim about the full ADM linearisation. Otherwise use the appropriate non-self-adjoint theory and label it."
+  },
+  {
+   "rule": 152,
+   "name": "Event-rank rule",
+   "text": "distinguish `q_mode=dim E_unstable`, `q_fold=dim W_fold` (event rank), and `q_eff` (sequential rank-one event count). Compute `q_fold`; never fix it to 1 in code. A degenerate extremal eigenspace is not a simultaneous fold absent a native mode-to-fold/update map. A property of the implemented quotient is `BY_CONSTRUCTION`, not a property of the process."
+  },
+  {
+   "rule": 153,
+   "name": "Sequential/direct rule",
+   "text": "equivalence requires equal final state, legality at every intermediate stage, stage-dependent residue accounting, rank-q versus rank-one coupling factors, and admissibility; equality of one final scalar is insufficient. Constant residue is a special case only."
+  },
+  {
+   "rule": 154,
+   "name": "Threshold rule",
+   "text": "every instability threshold `τ` is derived from the trigger/update law; no numeric constant. The threshold defines the unstable mode space, not the fold rank unless the native mode-to-fold map is proved."
+  },
+  {
+   "rule": 155,
+   "name": "Descent rule",
+   "text": "local Q objects glue only through native transitions with path independence and a verified cocycle; construct the descent object; clique closure is forbidden. Use Kato transport only for a continuous gapped projector family; otherwise define/name the discrete graph transport."
+  },
+  {
+   "rule": 156,
+   "name": "Kempf/HN rule",
+   "text": "instability needs an exact destabilising certificate; semistability needs an exhaustive proof by a genuinely finite reduction or exact incidence-stratum decision. Supermodularity alone does not prove finitely many candidate subspaces. Kempf=HN is used only after the GIT model is proved equivalent to the cited quiver model; otherwise use direct Kempf optimisation or mark the correspondence comparator-only. Optimal filtration ≠ A3 selection."
+  },
+  {
+   "rule": 157,
+   "name": "Architecture-conformance rule",
+   "text": "new operations return typed result records with real domain predicates (no `x -> true`); preserve the distinct roles `domain Algebra → concrete builder/registered operation → MathTool → typed flow`; `CCDRFinitePathAlgebra` is the registrar, not the domain Algebra; topology-layer implementation components are not silently relabelled as Algebra classes. No domain mathematics in session-suffixed static helpers. Update the typed graph; every family has an end-to-end MathTool + typed-graph test; session-suffixed `Vec→Mat` row operations are only deprecated export adapters."
+  }
+ ],
+ "numbering_ok": true
+}

@@ -1,0 +1,376 @@
+{
+  "profile": "S101_LITERAL_GOVERNANCE_AND_EXECUTED_EXAMPLE_BINDING",
+  "prompt": "docs/prompts/SESSION101_PROMPT_T8231-T8400_SOL61.md",
+  "prompt_sha256": "a6c80e43fdea2e1a99e3f00287ffe8db719413030e3b26f061651f8345d45095",
+  "author_master_sha256": "799daea900716b912ef82d6aaac9a70a0beac10ec306dcbbd82e711ab6cb14f2",
+  "runtime_record": "docs/audit/evidence/session101/V2_B6_FOCUSED.json",
+  "runtime_record_sha256": "00ff0523597012bc250059d38ab45367d2ad72e34e90d89c6a44846f164ca2b5",
+  "runtime_source_record": "docs/audit/evidence/session101/V2_B6_SOURCE_INPUTS.json",
+  "runtime_source_record_sha256": "09afb8ecccaf225819b1e4bb8ff661fb5b32a2a54dc31aa807322032e6c07d22",
+  "coverage": [
+    {
+      "id": "R197",
+      "positive_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#declaredTranslationIsExactAndNotNative"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#missingOrderingAndQueueNeverSupplyALaw",
+        "mathematics.jordan.NativeTransitionAndResetTest#rehashedAbsentLawCannotClaimWellPosednessOrConstraintInvariance"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "R198",
+      "positive_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#declaredTranslationIsExactAndNotNative"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#alteredActualTransitionCannotPassItsValidityPredicate"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "R199",
+      "positive_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#explicitSemigroupCompositionAndIdentity"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#missingOrderingAndQueueNeverSupplyALaw"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "R200",
+      "positive_contract_methods": [
+        "mathematics.jordan.LocalQueueEventTest#realProducersRankAndHardCoreContextRemainSeparate"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.LocalQueueEventTest#sourcePointsRegionsAndInstanceOwnershipAreChecked",
+        "mathematics.jordan.NativeTransitionAndResetTest#compositionRejectsDifferentLawStateAndRegion"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "R201",
+      "positive_contract_methods": [
+        "mathematics.jordan.OccupancyFirewallClassificationTest#allFiveClassificationLabelsComeFromActualRegisteredOperations"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.OccupancyFirewallClassificationTest#contradictoryMissingDataFlagsAndBogusTensorsReject",
+        "mathematics.jordan.OccupancyFirewallClassificationTest#equalCountsDoNotPromoteANonEigenframe"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "R202",
+      "positive_contract_methods": [
+        "mathematics.jordan.SpatialSpectralFlagTest#actualGapProjectorAndEigenspaces"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.SpatialSpectralFlagTest#tiesReturnWholeClusterNotAnAssignedLine"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "R203",
+      "positive_contract_methods": [
+        "mathematics.jordan.SpatialSpectralFlagTest#restrictionStaysConditionalAndChecksPostTensor"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.SpatialSpectralFlagTest#nonEigenlineCompressionDoesNotDeleteAnEigenvalue"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "R204",
+      "positive_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#blockJacobiansKeepFullAndSpatialKernelsSeparate"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#missingResetNeverFillsAnyRank"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "R205",
+      "positive_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#arbitrarySpatialInclusionIsActuallyUsed"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.LocalQueueEventTest#actualSpatialRankCannotBeReplacedByPrescribedOne"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "R206",
+      "positive_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#nonsmoothAndSingularFibresAreNotJacobianNullities"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#nonsmoothAndSingularFibresAreNotJacobianNullities"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law",
+      "branch_explanation": "The same existing method tests differentiable nonzero points and the nondifferentiable zero point; it also separates smooth singular nullity from fibre dimension."
+    },
+    {
+      "id": "R207",
+      "positive_contract_methods": [
+        "mathematics.jordan.ResetStateTransportTest#actualPostStateAndProducerAreRetained"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.ResetStateTransportTest#absentMapOrPointNeverUsesThePreStateAsPostState",
+        "mathematics.jordan.ResetStateTransportTest#prefoldSatisfactionCannotReplacePostfoldSatisfaction"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "R208",
+      "positive_contract_methods": [
+        "mathematics.jordan.LocalQueueEventTest#serializationPreservesPolicyAndActualParents",
+        "mathematics.jordan.P7TransporterComparisonTest#registeredComparisonExportsFiveDifferentlyTypedCandidates"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.LocalQueueEventTest#historyCompositionIsAssociativeOnlyOnCompatibleActualWords",
+        "mathematics.jordan.P7TransporterComparisonTest#winnerFallbackOrPhysicalPromotionAndMutableOutputRejected"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "C61",
+      "positive_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#explicitSemigroupCompositionAndIdentity"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#missingOrderingAndQueueNeverSupplyALaw"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "C62",
+      "positive_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#declaredTranslationIsExactAndNotNative"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#alteredActualTransitionCannotPassItsValidityPredicate"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "C63",
+      "positive_contract_methods": [
+        "mathematics.jordan.OccupancyFirewallClassificationTest#allFiveClassificationLabelsComeFromActualRegisteredOperations"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.OccupancyFirewallClassificationTest#contradictoryMissingDataFlagsAndBogusTensorsReject",
+        "mathematics.jordan.OccupancyFirewallClassificationTest#equalCountsDoNotPromoteANonEigenframe"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "C64",
+      "positive_contract_methods": [
+        "mathematics.jordan.Session101SafeguardsTest#strictFrameCaseAndMetricSharp"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.Session101SafeguardsTest#nonEigenframeCanAttainMinimum"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "C65",
+      "positive_contract_methods": [
+        "mathematics.jordan.SpatialSpectralFlagTest#actualGapProjectorAndEigenspaces"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.SpatialSpectralFlagTest#tiesReturnWholeClusterNotAnAssignedLine"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "C66",
+      "positive_contract_methods": [
+        "mathematics.jordan.SpatialSpectralFlagTest#restrictionStaysConditionalAndChecksPostTensor"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.SpatialSpectralFlagTest#nonEigenlineCompressionDoesNotDeleteAnEigenvalue"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "C67",
+      "positive_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#arbitrarySpatialInclusionIsActuallyUsed"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.LocalQueueEventTest#actualSpatialRankCannotBeReplacedByPrescribedOne"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "C68",
+      "positive_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#nonsmoothAndSingularFibresAreNotJacobianNullities"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#nonsmoothAndSingularFibresAreNotJacobianNullities"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law",
+      "branch_explanation": "The same existing method tests differentiable nonzero points and the nondifferentiable zero point; it also separates smooth singular nullity from fibre dimension."
+    },
+    {
+      "id": "C69",
+      "positive_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#blockJacobiansKeepFullAndSpatialKernelsSeparate"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.NativeTransitionAndResetTest#blockJacobiansKeepFullAndSpatialKernelsSeparate",
+        "mathematics.jordan.LocalQueueEventTest#actualSpatialRankCannotBeReplacedByPrescribedOne"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "C70",
+      "positive_contract_methods": [
+        "mathematics.jordan.LocalQueueEventTest#serializationPreservesPolicyAndActualParents",
+        "mathematics.jordan.P7TransporterComparisonTest#registeredComparisonExportsFiveDifferentlyTypedCandidates"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.LocalQueueEventTest#historyCompositionIsAssociativeOnlyOnCompatibleActualWords",
+        "mathematics.jordan.P7TransporterComparisonTest#winnerFallbackOrPhysicalPromotionAndMutableOutputRejected"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "C71",
+      "positive_contract_methods": [
+        "mathematics.jordan.ResetStateTransportTest#actualPostStateAndProducerAreRetained"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.ResetStateTransportTest#absentMapOrPointNeverUsesThePreStateAsPostState",
+        "mathematics.jordan.ResetStateTransportTest#prefoldSatisfactionCannotReplacePostfoldSatisfaction"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    },
+    {
+      "id": "C72",
+      "positive_contract_methods": [
+        "mathematics.jordan.LocalQueueEventTest#serializationPreservesPolicyAndActualParents",
+        "mathematics.jordan.P7TransporterComparisonTest#registeredComparisonExportsFiveDifferentlyTypedCandidates"
+      ],
+      "negative_contract_methods": [
+        "mathematics.jordan.LocalQueueEventTest#historyCompositionIsAssociativeOnlyOnCompatibleActualWords",
+        "mathematics.jordan.P7TransporterComparisonTest#winnerFallbackOrPhysicalPromotionAndMutableOutputRejected"
+      ],
+      "scope": "Executed contract examples on declared/comparator or valid absent-input branches, NOT a supplied native physical law"
+    }
+  ],
+  "s100_migration": {
+    "source": "docs/audit/RULEBOOK_S100.json",
+    "source_sha256": "03ad1b1f5d31393b960ebb0772bf873f4912443305644666ce67ac81fbb32898",
+    "unchanged_new_rules": [
+      {
+        "old": "R182",
+        "current": "R182",
+        "text": "Selection data (`U_ab`, \u00a73.7.2) and saturation data (`\u03c7_a`) are distinct types; neither is coerced to the other.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R183",
+        "current": "R183",
+        "text": "`q_sel` is certified by exact eigen-multiplicity, never numerically.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R184",
+        "current": "R184",
+        "text": "Every SOURCE_DERIVED result carries a kernel-independence or content-independence certificate, or names the extra input.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R185",
+        "current": "R185",
+        "text": "A burst is a word of events; `q_burst` is never stored as an event rank.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R186",
+        "current": "R186",
+        "text": "`\u03c7\u207a` after a fold is computed from the capacity ratio of the actual post-fold region; the content-law fixture never decides timing.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R187",
+        "current": "R187",
+        "text": "`f_i` and `\u03c6_i` are typed, stage-indexed quantities; `f_i` is never numeric in production.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R188",
+        "current": "R188",
+        "text": "The reset completion (SINGLE / PROJECTOR) is explicit on every event; the default is \"both reported\".",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R189",
+        "current": "R189",
+        "text": "Source-internal contradictions (SF*) are recorded with exact witnesses and an AD question; never silently resolved.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R190",
+        "current": "R190",
+        "text": "Kac-scan gradings are labelled NATIVE-INDUCED or SCAN; only NATIVE-INDUCED may feed the SST arrow.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R191",
+        "current": "R191",
+        "text": "Q determined by descent requires a fibre-product certificate; no local choice.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R192",
+        "current": "R192",
+        "text": "`CompactificationCascadeAlgebra` events must reference a producing reset op ID and a capacity-ratio op ID.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R193",
+        "current": "R193",
+        "text": "A quote-criterion evaluation (KA1) never changes an adoption status.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R194",
+        "current": "R194",
+        "text": "An invariant that distinguishes a candidate is never a selector; A3 selection needs equivariance, existence, uniqueness and compatibility certificates.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R195",
+        "current": "R195",
+        "text": "Fermionic realisation is five separately certified components; a gauge representation or matching dimensions never certify a fermionic carrier, Lorentz compatibility or chirality.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      },
+      {
+        "old": "R196",
+        "current": "R196",
+        "text": "Every local datum and transport map in the P7 atlas carries provenance; the descent algebra never fills an absent datum.",
+        "namespace": "S100_CARRIED_UNCHANGED"
+      }
+    ],
+    "earlier_chain": "Rules1\u2013181 remain carried by the original S100/S99 references, not independently re-proved here"
+  },
+  "legacy_collision_policy": {
+    "live_namespace": "AUTHOR_MASTER_799daea9_SOL61_a6c80e43",
+    "legacy_namespace": "LEGACY_ASSISTANT_DRAFT_NOT_AUTHOR_MASTER",
+    "unrecovered_conflicting_original_texts": "NOT_RECOVERED_NO_TEXT_INVENTED",
+    "full_all_ref_history_search": "NOT_COMPLETED: git log --all on rulebook exceeded120-second read-only budget"
+  },
+  "native_positive_physical_inputs_supplied": false,
+  "all_repository_rule_semantics_proved": false,
+  "full_170_acceptance": false,
+  "evidence_epoch": "B6",
+  "runtime_expected_methods": 282,
+  "binding_scope": "Actual B6 focused282 and matching complete current Java/pom source record; existing24 literal rule/lock examples reexecuted,not full semantics."
+}

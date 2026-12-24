@@ -1,0 +1,144 @@
+{
+  "status": "FAIL_OR_INCOMPLETE",
+  "full_170_acceptance": false,
+  "scope": "B3_IMPLEMENTATION_ACTUAL_CHANGED_CLASSES_BASELINE",
+  "started_utc": "2026-12-23T12:46:38Z",
+  "before": {
+    "commit": "51db0a4103368b1140dd8ca0a534855727ebdf3d",
+    "root_tree": "a03826468424e2438dfc8d7c8d2e6e88cac6ba59",
+    "production_tree": "1e248111b46e66f9e76fc9faffe855b541c586dc",
+    "test_tree": "a3eab397ea7ab2bcbb9e0837471cd3e0421d9c03",
+    "differs_from_commit": [],
+    "aggregate_sha256": "e359ea0d88fc935f32a6b7185488531a303cfeee6bef0c66be06323ba96dcbfd"
+  },
+  "expected_methods": {
+    "OccupancyFirewallClassificationTest": 17,
+    "NativeTransitionAndResetTest": 19,
+    "Session101MutationContractTest": 7
+  },
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-o",
+    "-B",
+    "-Dstyle.color=never",
+    "-Dmaven.compiler.useIncrementalCompilation=false",
+    "-Dtest=OccupancyFirewallClassificationTest,NativeTransitionAndResetTest,Session101MutationContractTest",
+    "-Ds101.b3.observations=/tmp/s101v2-b3-baseline/observations.json",
+    "-DargLine=-Xmx1g",
+    "-DforkCount=1",
+    "-DreuseForks=false",
+    "test"
+  ],
+  "maven_pid": 24865,
+  "exit_code": 1,
+  "suites": [
+    {
+      "name": "mathematics.jordan.OccupancyFirewallClassificationTest",
+      "tests": "17",
+      "failures": "1",
+      "errors": "1",
+      "skipped": "0",
+      "time": "6.488",
+      "methods": [
+        "registeredGeneralizedFramePathIsDiscoverable",
+        "scalarAndDirectionalSaturationStaySeparateOnActualSystems",
+        "oneAttainingAxisDoesNotMakeTheWholeFrameAnEigenframe",
+        "tiedMinimumPreservesAllAxesAndNoChosenLine",
+        "equalCountsDoNotPromoteANonEigenframe",
+        "signedAndZeroTraceAreNotRenormalized",
+        "frameAbsenceAndPresenceBothRejectSaturation",
+        "rehashedFlagsCannotReplaceActualFrameMathematics",
+        "allFourPhysicalObjectTypesAreDistinct",
+        "contradictoryMissingDataFlagsAndBogusTensorsReject",
+        "allFiveClassificationLabelsComeFromActualRegisteredOperations",
+        "serializableRequestAndMathToolKeepNewOperationUsable",
+        "occupancyAndSelectionRejectSaturationInEveryDataBranch",
+        "generalizedEigenframeUsesMetricRaisedTensor",
+        "malformedFrameRejectsEvenWhenTensorIsAbsent",
+        "exportActualFrameAndOccupancyInputsForIndependentCheck",
+        "exactNonuniformWitnessAndCapacityMismatchRemainInProduction"
+      ],
+      "problems": [
+        {
+          "method": "scalarAndDirectionalSaturationStaySeparateOnActualSystems",
+          "type": "error",
+          "message": "Missing operation ConstrainedEvolutionSystem.saturation",
+          "text": "exceptions.UnsupportedOperationException: Missing operation ConstrainedEvolutionSystem.saturation\n\tat algebraflow.imp.AlgebraFlow.performAlgebraTransfer(AlgebraFlow.java:234)\n\tat mathematics.jordan.OccupancyFirewallClassificationTest.run(OccupancyFirewallClassificationTest.java:24)\n\tat mathematics.jordan.OccupancyFirewallClassificationTest.scalarAndDirectionalSaturationStaySeparateOnActualSystems(OccupancyFirewallClassificationTest.java:76)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:569)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)\n\tat org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)\n\tat org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:413)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)\n\tat org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)\n\tat org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)\n\tat org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)\n\tat org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)\n"
+        },
+        {
+          "method": "generalizedEigenframeUsesMetricRaisedTensor",
+          "type": "failure",
+          "message": null,
+          "text": "java.lang.AssertionError\n\tat org.junit.Assert.fail(Assert.java:87)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat org.junit.Assert.assertFalse(Assert.java:65)\n\tat org.junit.Assert.assertFalse(Assert.java:75)\n\tat mathematics.jordan.OccupancyFirewallClassificationTest.generalizedEigenframeUsesMetricRaisedTensor(OccupancyFirewallClassificationTest.java:43)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:569)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)\n\tat org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)\n\tat org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:413)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)\n\tat org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)\n\tat org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)\n\tat org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)\n\tat org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)\n"
+        }
+      ]
+    },
+    {
+      "name": "mathematics.jordan.NativeTransitionAndResetTest",
+      "tests": "19",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "2.352",
+      "methods": [
+        "declaredTranslationIsExactAndNotNative",
+        "missingOrderingAndQueueNeverSupplyALaw",
+        "malformedMatricesAndNoninjectiveSpatialDirectionsReject",
+        "missingResetNeverFillsAnyRank",
+        "compositionRejectsDifferentLawStateAndRegion",
+        "invocationIdentityDoesNotDestabilizeMathematicalHash",
+        "arbitrarySpatialInclusionIsActuallyUsed",
+        "explicitSemigroupCompositionAndIdentity",
+        "constraintsUseExactGeneratorAndSeparateResiduals",
+        "localityAndWellPosednessStayInDeclaredDomain",
+        "blockJacobiansKeepFullAndSpatialKernelsSeparate",
+        "nonsmoothAndSingularFibresAreNotJacobianNullities",
+        "exactDomainsRejectEightyMalformedInputCases",
+        "defensiveCopiesProtectConstraintsAndRankWitnesses",
+        "alteredActualTransitionCannotPassItsValidityPredicate",
+        "translationDimensionEndpointsAndPublicLawRepresentation",
+        "rehashedAbsentLawCannotClaimWellPosednessOrConstraintInvariance",
+        "registeredAlgebrasAndOperationsAreDiscoverable",
+        "auxiliaryCarrierFlowRetainsMathToolInstanceIsolation"
+      ],
+      "problems": []
+    },
+    {
+      "name": "mathematics.jordan.Session101MutationContractTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.147",
+      "methods": [
+        "invalidExistenceTypesDoNotBecomeDescentTruthValues",
+        "determinedQNeedsActualFibreProductEvidenceAndNoLocalChoice",
+        "scopedA3NegativeAuditStillChecksItsRequiredGuards",
+        "explicitInvalidMemberCatchDoesNotValidateMalformedFermionicData",
+        "legacyExactKernelGridAndSymbolicMetricBranchesAreExercised",
+        "zeroRankIntrinsicCarrierIsNotAValidPositiveRankCarrier",
+        "malformedFoldRowsAndMissingComponentConjugacyFailClosed"
+      ],
+      "problems": []
+    }
+  ],
+  "actual_tests": {
+    "tests": 43,
+    "failures": 1,
+    "errors": 1,
+    "skipped": 0
+  },
+  "after": {
+    "commit": "51db0a4103368b1140dd8ca0a534855727ebdf3d",
+    "root_tree": "a03826468424e2438dfc8d7c8d2e6e88cac6ba59",
+    "production_tree": "1e248111b46e66f9e76fc9faffe855b541c586dc",
+    "test_tree": "a3eab397ea7ab2bcbb9e0837471cd3e0421d9c03",
+    "differs_from_commit": [],
+    "aggregate_sha256": "e359ea0d88fc935f32a6b7185488531a303cfeee6bef0c66be06323ba96dcbfd"
+  },
+  "source_inputs_unchanged": true,
+  "log_sha256": "f605f46fa7b33fe4b3c7c4269538e99e0c597c415bf7da993906bbcfeea942f8",
+  "observations_sha256": "fd65e653541574bcf495dcfeea84c0448d33cd1b4681f9d5097b223db7db84ef",
+  "finished_utc": "2026-12-23T12:50:22Z"
+}

@@ -1,0 +1,268 @@
+{
+  "profile": "S101_HISTORY_DOMAIN_ACTUAL_MAVEN",
+  "source_commit": "6e4459e85b34b7445c2f8e5a6a95ebcf77b52f44",
+  "source_tree": "74a6a6ec2160d998bc1aabf46dcf7bca4bc736be",
+  "java_source_tree": "03222e375112294f47e08dec7f11617ab8a71f33",
+  "command": "bash tools/session101/maven101.sh -o -B -Dtest=LocalQueueEventTest,ResetStateTransportTest,AlgebraicSpectralFlagTest,SpatialSpectralFlagTest,NativeTransitionAndResetTest,Session101SafeguardsTest,Session100CriticalDerivationTest test",
+  "exit_code": 0,
+  "tests": 103,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "classes": {
+    "LocalQueueEventTest": {
+      "tests": 24,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "methods": [
+        "transferSymbolRequiresItsOwnEquation",
+        "actualSpatialRankCannotBeReplacedByPrescribedOne",
+        "positiveElapsedTimeAndZeroTimeSegmentsRemainDistinct",
+        "oneEventPerOrdinalIsNotTheFiniteZeroTimeWordPolicy",
+        "absentPolicyOrProducerCannotMakeAnEvent",
+        "emptyWordsAreBothIdentitiesAndDoNotInventNativeStatus",
+        "warpedInputDoesNotUseTheFlatBoxCapacityFormula",
+        "explicitAxisIsNotAShortestAxisSubstitution",
+        "completeDeclaredPolicyCapIncludesBothEndpoints",
+        "publicProducerPayloadsContainActualMathematicalData",
+        "exportActualPolicyBoundaryAndProducerRecords",
+        "exactBoundaryTrichotomyUnderEveryExplicitBoundaryRule",
+        "realProducersRankAndHardCoreContextRemainSeparate",
+        "serializationPreservesPolicyAndActualParents",
+        "historyCompositionIsAssociativeOnlyOnCompatibleActualWords",
+        "coordinateGeometryNeedsMoreThanRankEquality",
+        "zeroContentDoesNotDefineAZeroOverZeroFraction",
+        "rightLimitCandidateConventionIsExplicitNotDefault",
+        "exportActualMultiEventCompositionTraces",
+        "sourcePointsRegionsAndInstanceOwnershipAreChecked",
+        "tiesStayUnresolvedUnlessComparatorWordIsExplicit",
+        "postPredicateIsNeitherFutureExecutionNorFinality",
+        "decreasingOrdinalsAndRepeatedIdsFailAtTheActualWordBoundary",
+        "exactDeclaredLossIsComputedNotFitted"
+      ],
+      "xml_sha256": "17461aa34a3261f8e8d43bc807fab88cdc85af8e533aed04b9acf9e8e86a26b6"
+    },
+    "ResetStateTransportTest": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "methods": [
+        "certificatesSurviveSerialization",
+        "witnessedModuleIdentityHoldsBeyondOnePoint",
+        "absentMapOrPointNeverUsesThePreStateAsPostState",
+        "constantResidualIsIndependentOfGeneratorCommutation",
+        "dimensionsAreValidatedEvenWhenPointIsAbsent",
+        "nonlinearMapValueIsNotDerivativeTimesState",
+        "exportActualResetAndConstraintOperations",
+        "agreeingFixtureDoesNotProveTransport",
+        "prefoldSatisfactionCannotReplacePostfoldSatisfaction",
+        "offConstraintPointDoesNotInvalidateTheModuleIdentity",
+        "nonlinearPointAgreementDoesNotProveAnUnimplementedModuleMap",
+        "actualPostStateAndProducerAreRetained"
+      ],
+      "xml_sha256": "b9b6b04d54d2b70b464706962469b4aecab0bb6436d3aa704ad9a73714590964"
+    },
+    "AlgebraicSpectralFlagTest": {
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "methods": [
+        "everyAlgebraicCoefficientIsMetricCovariant",
+        "coefficientBudgetReportsAnActualResourceReason",
+        "signedZeroTraceDoesNotGetNormalized",
+        "exactCertificateSurvivesSerialization",
+        "repeatedRationalEndpointInAMixedSpectrumCountsCorrectly",
+        "algebraicExtremeCutsAreZeroAndIdentity",
+        "quadraticUsesExplicitPolynomialProjectorNotADecimal",
+        "immutableCertificateAndAnActuallyExhaustedBudget",
+        "tripleIrrationalTieHasNontrivialGrassmannModuli",
+        "irrationalMultiplicityReturnsClusterAndModuli",
+        "exportActualAlgebraicOperationRecords",
+        "irreducibleCubicHasEveryOrderedEigenspace",
+        "scalarPrimitiveAndInvalidMetricBoundary"
+      ],
+      "xml_sha256": "42bba88b34a4f59cb48aa05199658dd5900ef9c666f402ec184e67c9b101b270"
+    },
+    "SpatialSpectralFlagTest": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "methods": [
+        "irrationalSpectrumHasAnExactAlgebraicProjector",
+        "metricCovarianceUsesRaisedTensorNotRawCoordinates",
+        "lowerClusterAndGrassmannDimensionAreExact",
+        "missingDataAreTypedAndNotFilled",
+        "invalidSpatialInputsReject",
+        "restrictionStaysConditionalAndChecksPostTensor",
+        "tiesReturnWholeClusterNotAnAssignedLine",
+        "exportActualTypedOperationIdentitiesForIndependentAudit",
+        "extremeCutsAreWholeOrZeroSubspaces",
+        "signedAndZeroTraceTensorsAreNotNormalized",
+        "nonEigenlineCompressionDoesNotDeleteAnEigenvalue",
+        "actualGapProjectorAndEigenspaces"
+      ],
+      "xml_sha256": "090bf45fe44e23c80b316e7e66f5e3932e605b5ccb5dca6873384aa015ca474d"
+    },
+    "NativeTransitionAndResetTest": {
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "methods": [
+        "declaredTranslationIsExactAndNotNative",
+        "missingOrderingAndQueueNeverSupplyALaw",
+        "malformedMatricesAndNoninjectiveSpatialDirectionsReject",
+        "missingResetNeverFillsAnyRank",
+        "compositionRejectsDifferentLawStateAndRegion",
+        "invocationIdentityDoesNotDestabilizeMathematicalHash",
+        "arbitrarySpatialInclusionIsActuallyUsed",
+        "explicitSemigroupCompositionAndIdentity",
+        "constraintsUseExactGeneratorAndSeparateResiduals",
+        "localityAndWellPosednessStayInDeclaredDomain",
+        "blockJacobiansKeepFullAndSpatialKernelsSeparate",
+        "nonsmoothAndSingularFibresAreNotJacobianNullities",
+        "exactDomainsRejectEightyMalformedInputCases",
+        "defensiveCopiesProtectConstraintsAndRankWitnesses",
+        "translationDimensionEndpointsAndPublicLawRepresentation",
+        "registeredAlgebrasAndOperationsAreDiscoverable",
+        "auxiliaryCarrierFlowRetainsMathToolInstanceIsolation"
+      ],
+      "xml_sha256": "9be6fca19fc0a9efa7c51224f30088e753881edb41a600cfd0bd497a9d4bcbc7"
+    },
+    "Session101SafeguardsTest": {
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "methods": [
+        "strictFrameCaseAndMetricSharp",
+        "distinctMissingInputsThroughMathTool",
+        "fieldCountsAreNotFullEquivalence",
+        "comparatorQueueDoesNotFireOrChooseTie",
+        "nonEigenframeCanAttainMinimum",
+        "nonuniformCounterexampleIsExact",
+        "rejectIncompleteAndNonUnitFrames",
+        "registeredResetTransportNeverReportsPreStateAsPostState"
+      ],
+      "xml_sha256": "9f52062e6568a1f1d32df53e2d6f7c9517b38cbdb891061987b6dcb5b9ef7c26"
+    },
+    "Session100CriticalDerivationTest": {
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "methods": [
+        "p7InvariantPlanesAndExtension",
+        "sst100ModesAndGate",
+        "occupancyTensorAndSelection",
+        "metricResetBothCompletions",
+        "firstHitAndTrigger",
+        "typedGraph",
+        "selectionRulesSF1",
+        "cascadeHistoryLaws",
+        "constrainedEvolutionSystemAdditions",
+        "ad205HashPreserved",
+        "capacityTimingBurst",
+        "fermionicRealizationAndChiral",
+        "p7PathIndependenceAndDescent",
+        "a3SelectorTheorem",
+        "sst100Rejections",
+        "e8KacScan",
+        "requiredGraphRejections"
+      ],
+      "xml_sha256": "875a476ad406971298c17e662fa9d6488d00417fbdd59d54d5ca15f30e2250e5"
+    }
+  },
+  "new_slice_tests": {
+    "tests": 24,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "methods": [
+      "transferSymbolRequiresItsOwnEquation",
+      "actualSpatialRankCannotBeReplacedByPrescribedOne",
+      "positiveElapsedTimeAndZeroTimeSegmentsRemainDistinct",
+      "oneEventPerOrdinalIsNotTheFiniteZeroTimeWordPolicy",
+      "absentPolicyOrProducerCannotMakeAnEvent",
+      "emptyWordsAreBothIdentitiesAndDoNotInventNativeStatus",
+      "warpedInputDoesNotUseTheFlatBoxCapacityFormula",
+      "explicitAxisIsNotAShortestAxisSubstitution",
+      "completeDeclaredPolicyCapIncludesBothEndpoints",
+      "publicProducerPayloadsContainActualMathematicalData",
+      "exportActualPolicyBoundaryAndProducerRecords",
+      "exactBoundaryTrichotomyUnderEveryExplicitBoundaryRule",
+      "realProducersRankAndHardCoreContextRemainSeparate",
+      "serializationPreservesPolicyAndActualParents",
+      "historyCompositionIsAssociativeOnlyOnCompatibleActualWords",
+      "coordinateGeometryNeedsMoreThanRankEquality",
+      "zeroContentDoesNotDefineAZeroOverZeroFraction",
+      "rightLimitCandidateConventionIsExplicitNotDefault",
+      "exportActualMultiEventCompositionTraces",
+      "sourcePointsRegionsAndInstanceOwnershipAreChecked",
+      "tiesStayUnresolvedUnlessComparatorWordIsExplicit",
+      "postPredicateIsNeitherFutureExecutionNorFinality",
+      "decreasingOrdinalsAndRepeatedIdsFailAtTheActualWordBoundary",
+      "exactDeclaredLossIsComputedNotFitted"
+    ],
+    "xml_sha256": "17461aa34a3261f8e8d43bc807fab88cdc85af8e533aed04b9acf9e8e86a26b6"
+  },
+  "stdout_sha256": "2137c2658bdd86b7a6b57872cc970eeff34ad71d7e2bcdc0604fe7f38a4721c5",
+  "observations": {
+    "HISTORY_WAVE_QUEUE_OBSERVATIONS_S101.jsonl": {
+      "sha256": "fde254b92682c097c8e3440c9682ade3653ca1fef8c4f6c482806e2812bca1aa",
+      "records": 30,
+      "checker": "HISTORY_WAVE_QUEUE_INDEPENDENT_S101.json",
+      "checks": 1487
+    },
+    "HISTORY_WAVE_RESET_OBSERVATIONS_S101.jsonl": {
+      "sha256": "143c3f95f48dff136b7e421ab1a34e53fed42f595bf7509193c3509b97a6175e",
+      "records": 12,
+      "checker": "HISTORY_WAVE_RESET_INDEPENDENT_S101.json",
+      "checks": 195
+    },
+    "HISTORY_WAVE_ALGEBRAIC_OBSERVATIONS_S101.jsonl": {
+      "sha256": "da10b56d1c3084678640aeb4e623e1500a9fcd0cf7e750fb3dc10bea49af8a85",
+      "records": 10,
+      "checker": "HISTORY_WAVE_ALGEBRAIC_INDEPENDENT_S101.json",
+      "checks": 247
+    },
+    "HISTORY_WAVE_RATIONAL_G7_OBSERVATIONS_S101.jsonl": {
+      "sha256": "0d16de6cd51d57045c047e5d2e4a1a20f8dc93fa34cb02a6e05337ae85bc1c63",
+      "records": 9,
+      "checker": "HISTORY_WAVE_RATIONAL_G7_INDEPENDENT_S101.json",
+      "checks": 248
+    },
+    "HISTORY_WORD_OBSERVATIONS_S101.jsonl": {
+      "sha256": "1b7100f9179aa7641d2926086b806374553554d8e4ecbfa4950b23206a3fbefa",
+      "records": 15,
+      "checker": "HISTORY_WORD_INDEPENDENT_S101.json",
+      "checks": 380
+    }
+  },
+  "current_source_independent_checks": {
+    "queue": 1487,
+    "reset-state": 195,
+    "algebraic": 247,
+    "spectral": 248,
+    "history": 380,
+    "history_constituents": 2751
+  },
+  "current_independent_total": 5308,
+  "unique_actual_operation_references": 354,
+  "environment": {
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "Maven": "3.9.11",
+    "Java": "17.0.21.1",
+    "manual_javac": false
+  },
+  "CI": "CI_NOT_RUN",
+  "native_physical_arrows_closed": 0,
+  "full_acceptance": false,
+  "native_queue_fairness_or_physical_closure": false,
+  "direct_sequential_physical_intertwiner": "NOT_IMPLEMENTED_NOT_PROVED",
+  "scalar_endpoint_is_permanent_finality": false
+}

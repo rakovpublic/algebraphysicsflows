@@ -1,0 +1,409 @@
+{
+  "profile": "B3_FULL_PROVIDED_DOCUMENT_TEXT_SEARCH_AND_REVIEWED_CASE_CLASSIFICATION",
+  "source_search_scope": "Both complete supplied Word document bodies,all descendant paragraphs including equation text. No external linked documents,figures-only assertions,other versions or full historical source corpus included. Search hits plus explicit context are reviewed,not automatically promoted to science.",
+  "sources": [
+    {
+      "path": "CCDR_v7_10_EN.docx",
+      "sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+      "xml_sha256": "4510a1c3691495cdd5860ac3ee6c155f11b59d144d83fd16f606d90a6599052c",
+      "body_paragraphs": 865,
+      "search_pattern": "occup|least[- ]matter|candidate spatial direction|directional extent|saturates first",
+      "all_match_paragraphs": [
+        15,
+        114,
+        120,
+        121,
+        122,
+        124,
+        126,
+        128,
+        130,
+        131,
+        132,
+        144,
+        150,
+        166
+      ],
+      "explicit_context_paragraphs": [
+        20,
+        21,
+        117,
+        123,
+        125,
+        129
+      ],
+      "reviewed_records": [
+        {
+          "paragraph": 15,
+          "matched_search": true,
+          "exact_text": "v7.10 update (dimension-identity selection and the origin of chirality; new core §3.7). v7.10 adds one new core section, §3.7, completing the §3.6 compactification principle along the two axes it left open. (i) Dimension-identity dependence: the post-reduction physics on both the holographic boundary and the stabilised interior is promoted to a functional of which spatial direction is folded — a reduction co-vector n_k plus a cascade orientation ε_k (the fold address) — not only of the count k; in an anisotropic bulk, distinct folds give inequivalent induced boundary metrics, KK spectra, and residual C ⊗ H ⊗ O automorphism content. (ii) Least-matter-occupancy selection rule: among the (k−1) candidate directions the reduction folds the one of least matter occupancy U_a = ∫ (ρ_matter + (c_W/G_k) W_k) · ω_a, shown — under the self-extent correlation registered as OP19 — to coincide with the direction whose removal yields the lowest area-to-volume ratio of the residual (k−1)-configuration, so the framework’s holographic-efficiency logic now fixes the axis as well as the shape. (iii) Origin of chirality: a 4+1D bulk fermion is non-chiral (no γ⁵ in odd d), and the oriented terminal 5 → 4 fold on an S¹/Z₂ fiber produces a single 4D Weyl zero mode whose handedness is sign(ε_5 · foliation arrow) — completing the §21.2(b) time-foliation reading rather than replacing it, with the identity of the folded direction selecting SU(2)_L (not SU(2)_R) of the residual Furey / Baez structure and δ_CP ~ sin θ_fold ~ ν tying the CP phase to the fold tilt. §3.7 registers three new pre-registered predictions — P-A30 (cosmic and weak parity violation share one sign), P-A31 (the chirality-defining fold is the largest-radius / lightest-KK extra direction), and P-A32 (residual statistical-anisotropy axis aligned with the parity axis) — plus the SM-derivation-arm sharpening SM-D11 (signed CDT simplex-orientation ↔ weak-handedness lock, extending BSM6), one new cross-bridge CL9 (three-way orientation consistency P-A30 ⊕ weak handedness ⊕ SM-D11 / BSM6, raising the bridge count from eight to nine), and two new open problems OP19 (proof that least-occupancy = lowest-A/V) and OP20 (uniqueness versus spontaneous selection of the terminal orientation ε_5). §3.7 is a geometric completion layer, not a hard-core axiom: if P-A30 / SM-D11 are decisively falsified the section reverts to a heuristic and the cascade core is unaffected. All v7.9 content (OP1–OP18 resolution, the universal coherent-stack realisation, P-A26–P-A29) is preserved unchanged.",
+          "text_sha256": "92c1d3f942f950c67b63752a27f68bf15cb123866161eb37830541c392e9c375",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 20,
+          "matched_search": false,
+          "exact_text": "χ_k(V, t) ≡ S_total(V, t) / [A_{(k−1)D}(∂V, t) / (4G_k)]",
+          "text_sha256": "0c24d9c4c11a3fb9a78c69367cb503be73769ac6fca4276780280c3364fd15d1",
+          "classification": "UNDERDETERMINED",
+          "reviewed_reason": "Scalar regional trigger/qualitative first-saturation wording supplies no directional chi_a or q_sat.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 21,
+          "matched_search": false,
+          "exact_text": "where V is a k-dimensional spatial region at time t, ∂V its (k−1)-dimensional boundary, A_{(k−1)D} the (k−1)-dimensional measure of the boundary, and G_k the Newton constant in the k-dimensional ambient spacetime (with [G_k] = L^{k−2} so that S = A/(4G_k) is dimensionless). When χ_k → 1, the k-dimensional description fails and the state of the region must be re-encoded on its (k−1)-dimensional boundary. Information is not lost, but the manifold on which the state is represented becomes lower-dimensional.",
+          "text_sha256": "0efae5f7caa14e628467e2489aaed8cb66f8b70a1db7411a76589272b01a98a9",
+          "classification": "UNDERDETERMINED",
+          "reviewed_reason": "Scalar regional trigger/qualitative first-saturation wording supplies no directional chi_a or q_sat.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 114,
+          "matched_search": true,
+          "exact_text": "Scope and relation to §3.6. §3.6 fixes the shape of the reducing boundary — the round (k−1)-sphere — under the implicit assumption that the surviving directions are isotropic. §3.7 supplies the two questions §3.6 leaves open: (i) which of the candidate spatial directions the reduction removes when the bulk region is anisotropic, and (ii) how the identity and orientation of that removed direction propagate into the physics on both sides of the reduction — in particular into the chirality of the 3+1D effective theory. The two sections compose: §3.7 selects the axis to fold and orients it; once the least-occupied axis is removed, the residual directions relax to the isotropic configuration whose extremal boundary is the (k−1)-sphere of §3.6. §3.7 modifies no prior commitment of §§1–3; it makes explicit a direction label that the scalar χ_k criterion suppresses.",
+          "text_sha256": "9c5b313c0b6abb50e81c263eaf6d215752ac46f2c03d63f4896ecb5353996c66",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 117,
+          "matched_search": false,
+          "exact_text": "We promote the folded direction to a primary datum of each reduction. Let the pre-reduction region V_k carry, at the trigger, an orthonormal frame {e_0 (time), e_1, …, e_{k−1}} (unit vectors; hats suppressed) adapted to the local cascade geometry. The k → k−1 reduction removes one spatial direction; label the unit vector along it the reduction co-vector n_k ∈ {e_1, …, e_{k−1}}, together with a cascade orientation ε_k = ±1 fixing the arrow along n_k (defined in §3.7.3). The pair (n_k, ε_k) is the fold address of the step. The post-reduction physics is a functional of the fold address, not only of k:",
+          "text_sha256": "c83cb6dbbf3a8a28e3c7d55caf8a34dc87ff11831a2ced8805b6c794fb56d6de",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 120,
+          "matched_search": true,
+          "exact_text": "3.7.2 The least-matter-occupancy selection rule (equivalence to lowest area-to-volume)",
+          "text_sha256": "cf33e5e32484b4433a9f7fcbecf16ef041e241dcc2ea28a6a242b902eeeca039",
+          "classification": "NOT_A_SELECTION_CASE",
+          "reviewed_reason": "Heading only or unrelated reducing-volume probability statement.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 121,
+          "matched_search": true,
+          "exact_text": "Selection statement. Among the (k−1) candidate spatial directions, the k → k−1 reduction folds the direction of least matter occupancy — the direction along which the region’s substance, particles, and content are most sparsely distributed. Equivalently, and provably so under the bridging proposition below, it folds the direction whose removal yields the lowest area-to-volume ratio of the resulting (k−1)-configuration, i.e. the smallest isoperimetric deformation from the round ball. This is the directional companion of §3.6: §3.6 chose the shape, §3.7.2 chooses the axis, by the same holographic-efficiency logic.",
+          "text_sha256": "b556de52319ff4f479b0126ed9d1b573a3927dede16536ae062c702f084867cf",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 122,
+          "matched_search": true,
+          "exact_text": "Directional occupancy. Resolve the entropic content of §1.1 along each candidate direction. The occupancy of direction e_a in V_k is",
+          "text_sha256": "af39172355065e1b727428b53d1fa9a6855b3de07f469b38ed4b3f2dd16dd00d",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 123,
+          "matched_search": false,
+          "exact_text": "U_a = ∫_{V_k} [ ρ_matter(x) + (c_W / G_k) W_k(x) ] · ω_a(x) d^k x ,",
+          "text_sha256": "dc8d917cdfb75d771f6b8ff39bd3724f17992a64aaab14d8bd40de46ba1e5b19",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 124,
+          "matched_search": true,
+          "exact_text": "where ω_a(x) is the directional extent weight — the fraction of the local content spread along e_a, operationally the a-a component of the normalised content-extent (second-moment) tensor M_{ab}(x) = ⟨ (Δx_a)(Δx_b) ⟩_content. U_a is large for a direction richly filled and extended by matter, small for a direction along which the region is thin and matter-poor. The reduction selects",
+          "text_sha256": "6a5067f56292793e13f4cc6f7edf725be422e6225dc642965e7ae093e539bb8c",
+          "classification": "UNDERDETERMINED",
+          "reviewed_reason": "Normalized local moment defined symbolically;window/support/origin needed for an instantiated tensor remain unspecified.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 125,
+          "matched_search": false,
+          "exact_text": "n_k = e_{a*} ,   a* = argmin_a U_a .",
+          "text_sha256": "bbc69e6c967e1f0d927d287d74bccdc936752dfa380f8bc31ee1e13d9274a903",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 126,
+          "matched_search": true,
+          "exact_text": "Why “least-occupied” is “lowest area-to-volume”: the bridging proposition. In a self-gravitating, crystallising medium the matter content of a direction and the geometric extent of the region along that direction are positively correlated: content sources curvature and swells the region along the directions it occupies, while a matter-poor direction stays geometrically thin. Write this as ℓ_a ≈ ℓ_0 (1 + c_g U_a / U_0) with c_g > 0 (the self-extent correlation, registered as OP19). Folding the thinnest direction — smallest ℓ_a, hence smallest U_a — is exactly the operation that minimises the isoperimetric ratio of the residual configuration,",
+          "text_sha256": "340f197b26f2d535afa91560f9de2f5cfcb79043a65f2d41b849ee4476d841ca",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 128,
+          "matched_search": true,
+          "exact_text": "because removing the shortest extent collapses the largest contribution to the boundary-to-bulk surplus. The plain area-to-volume intuition is the slab limit: a region of extents L^{k−2} × ε with ε ≪ L has its lower-dimensional area-to-volume ratio drop from O(1/ε) to O(1/L) when the thin ε-direction is folded — so the fold of the least-occupied direction is the fold that most reduces A/V. Hence",
+          "text_sha256": "c486dda1449c4707d506926790f81ad3c71a831ac54657ec71646750f1cb6af9",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 129,
+          "matched_search": false,
+          "exact_text": "argmin_a U_a = argmin_a I_{k−1}(fold a) ,",
+          "text_sha256": "c01209f586224a25595ef235deb43524d6d633b83a0bb04cafc4098a79807d53",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 130,
+          "matched_search": true,
+          "exact_text": "the least-matter-occupancy rule and the lowest-area-to-volume rule are the same rule under the self-extent correlation; the proof that c_g > 0 holds generically rather than as a modelling assumption is OP19.",
+          "text_sha256": "6f10ce81fdea703ad2731c5f07c4dbe0235f9e5531f4d68135713c144c3c47a4",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 131,
+          "matched_search": true,
+          "exact_text": "Consistency with the holographic trigger. The rule introduces no tension with §1.1. The trigger χ_k = S_total / [A_{k−1}/4G_k] saturates first along the configuration that packs the most stabilised content behind the least boundary capacity; folding the least-occupied direction is precisely the move that does so. §3.7.2 therefore identifies the direction in which the χ_k → 1 saturation is geometrically cheapest, and §3.6 then fixes the residual boundary as the round (k−1)-sphere.",
+          "text_sha256": "f06666cc53c2fb4a2856ff6a9fc337ca8d4d1ba847f2ea95de31429fe6c9fe3c",
+          "classification": "UNDERDETERMINED",
+          "reviewed_reason": "Scalar regional trigger/qualitative first-saturation wording supplies no directional chi_a or q_sat.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 132,
+          "matched_search": true,
+          "exact_text": "Consequence for the cascade history. Applied at every stage, the rule orders the folds from least- to most-occupied among the original extra directions. The extra direction folded last — at the terminal 5 → 4 step that produced our slice — is therefore the most-occupied (largest-extent, largest-radius) of the original extra directions. This single geometric fact does double duty: it is the direction whose KK and bulk-graviton modes are lightest (largest r, hence P-A31), and it is the direction whose orientation sets 3+1D chirality (§3.7.3).",
+          "text_sha256": "50e862821e3dd486481d5925d261e2625ca89e8a58531e16eab05c8b0e82346d",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 144,
+          "matched_search": true,
+          "exact_text": "P-A31 — The chirality-defining fold is the largest-radius extra direction (lightest-KK lock). Under the least-occupancy rule the terminal, chirality-defining direction is the most-occupied and hence largest-radius of the original extra directions, so its Kaluza–Klein and bulk-graviton modes are the lightest of the extra-dimensional spectrum: r_5 = max_a r_a. Pre-registered ordering: the lightest bulk-mode / fifth-force scale is associated specifically with the chirality-defining sector, not with a generic heavy extra direction. Decisive test: any ordering constraint relating sub-millimetre fifth-force / KK-graviton searches to the cascade-residue mass tower (P-A02). Layer 2/4.",
+          "text_sha256": "383d3ba23ffcca874fb179494cb941f68adb14b4b708a17a0c95ff311c541a9e",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 150,
+          "matched_search": true,
+          "exact_text": "OP19 — Equivalence of least-occupancy and lowest-area-to-volume selection. Prove that the self-extent correlation c_g > 0 — matter occupancy implies geometric extent — holds generically for χ_k → 1 regions, so that argmin_a U_a = argmin_a I_{k−1}(fold a) is a theorem rather than a modelling assumption. Resolution path: the isoperimetric machinery of §3.6 (Osserman) combined with a self-gravitating-extent lemma; conformal-bootstrap and CDT-IR tools (Resolution Path 7) for the strong-coupling regime.",
+          "text_sha256": "0dee72e85c0e147c03b6563bbea4310623460bd491048b5a0c3503bdf0eaa511",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 166,
+          "matched_search": true,
+          "exact_text": "The reducing-volume caveat of §4.2 admits quantitative structure. Each bulk species originates at some cascade stage k that itself occurred in the k-dimensional pre-image of our patch. Our patch is a specific volume that cascaded in our local history, so at every prior stage it occupied only a fraction of the then-larger volume. The probability that a species originating at stage k was present in our reducing volume is therefore geometric, not guaranteed.",
+          "text_sha256": "f5ea955a3054b50e891e71c146b5862d68a2b5f7d9152249db5e566eb077d59f",
+          "classification": "NOT_A_SELECTION_CASE",
+          "reviewed_reason": "Heading only or unrelated reducing-volume probability statement.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        }
+      ]
+    },
+    {
+      "path": "Synthesis_v3_9_EN.docx",
+      "sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+      "xml_sha256": "1aa993e6a8916378825ed9366cf3901e7fa087f900ec28192fc0f330248c2be3",
+      "body_paragraphs": 852,
+      "search_pattern": "occup|least[- ]matter|candidate spatial direction|directional extent|saturates first",
+      "all_match_paragraphs": [
+        13,
+        655,
+        656
+      ],
+      "explicit_context_paragraphs": [
+        654
+      ],
+      "reviewed_records": [
+        {
+          "paragraph": 13,
+          "matched_search": true,
+          "exact_text": "v3.9 update (dimension-identity selection and the oriented-fold completion of chirality; new §21.9). v3.9 adds one new SM-derivation section, §21.9, completing Stage 1(b) of the seven-stage chain (SU(2)_L from a CDT-foliation-broken Z₂) with its spatial half: the oriented terminal 5 → 4 compactification of the exact extra dimension. A 4+1D bulk fermion is non-chiral (no γ⁵ in odd d); the oriented S¹/Z₂ fold yields a single 4D Weyl zero mode with handedness sign(ε_5 · foliation arrow), so the Z₂ that §21.2.1(b) breaks is the orbifold parity of the folded direction and the identity of that direction selects SU(2)_L (not SU(2)_R) of the C ⊗ H ⊗ O / DA/O structure; δ_CP ~ sin θ_fold ~ ν ties the CKM CP phase (SM-D8) to the cascade coefficient with no new parameter. The geometric selection of the folded direction (least matter occupancy ⇔ lowest area-to-volume, OP19) is imported from the companion CCDR §3.7. §21.9 registers three new pre-registered predictions — P-A30 (cosmic and weak parity violation share one sign; LiteBIRD / CMB-S4), P-A31 (the chirality-defining fold is the largest-radius / lightest-KK extra direction), and P-A32 (residual statistical-anisotropy axis aligned with the parity axis) — the SM-derivation sharpening SM-D11 (signed CDT simplex-orientation ↔ weak-handedness lock, extending BSM6; also bulleted in §21.3), one new cross-bridge CL9 (§11.8 — three-way orientation consistency P-A30 ⊕ weak handedness ⊕ SM-D11 / BSM6, raising the bridge count from eight to nine and adding a second main-body ↔ SM-derivation joint observable beyond SM-D8), and two new open problems OP19 (proof that least-occupancy = lowest-A/V) and OP20 (uniqueness versus spontaneous selection of ε_5). §21.9 is a geometric completion layer, not a hard-core axiom: if P-A30 / SM-D11 are decisively falsified it reverts to a heuristic and Stage 1(b) stands alone. All v3.8 content (the v14-resolver OP1–OP18 status §17.bis, the universal coherent-stack CL8, P-A26–P-A29) is preserved unchanged.",
+          "text_sha256": "53eb1af4af1edddcda9f42bc94d21f4beb7551adc1fbb6f71d21f1782d1b2dc0",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 654,
+          "matched_search": false,
+          "exact_text": "The χ_k → 1 trigger is dimension-general but scalar: it records the count k, not which spatial direction is removed at the k → k−1 step (CCDR §3.7.1). In an anisotropic bulk the identity of the folded direction is physical — it fixes the induced boundary metric, the KK spectrum, and which automorphisms of the C ⊗ H ⊗ O structure survive as unbroken gauge symmetry. The folded direction is promoted to a primary datum, the fold address (n_k, ε_k): a reduction co-vector n_k (the unit vector along the removed direction) and a cascade orientation ε_k = ±1. For the SM-derivation chain the consequence is that which gauge factor is chiral, and with which handedness, is a function of the terminal fold address — not merely of the simplex combinatorics of Stage 1.",
+          "text_sha256": "8c89ef30a41906337823e6283fc2cf523574a82f319263f8eae83bc173f2863b",
+          "classification": "FRAME_DATA_ABSENT",
+          "reviewed_reason": "Fold address declared symbolically;no concrete adapted frame or occupancy tensor supplied by this passage.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 655,
+          "matched_search": true,
+          "exact_text": "21.9.2 Least-matter-occupancy selects the folded direction",
+          "text_sha256": "bb628abf41f0914de4b0eee17b8cc66b1ef537c6bbbccea2a39d7e06313fac48",
+          "classification": "NOT_A_SELECTION_CASE",
+          "reviewed_reason": "Heading only or unrelated reducing-volume probability statement.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        },
+        {
+          "paragraph": 656,
+          "matched_search": true,
+          "exact_text": "Among the (k−1) candidate spatial directions the reduction folds the one of least matter occupancy U_a = ∫ (ρ_matter + (c_W/G_k) W_k) · ω_a (CCDR §3.7.2). Under the self-extent correlation — matter content swells geometric extent, registered as OP19 — this coincides with the direction whose removal yields the lowest area-to-volume ratio of the residual configuration, so the same holographic-efficiency logic that §3.6 uses to fix the boundary shape now fixes the axis. Applied across the cascade, the direction folded last — at the terminal 5 → 4 step that produced our slice — is the most-occupied, hence largest-radius, surviving extra direction; its orientation sets 3+1D chirality (§21.9.3) and its KK modes are the lightest (P-A31).",
+          "text_sha256": "b4d2e883e25f39eac6e6058968939327e5236de71b0b4ae26d152076e31dc66e",
+          "classification": "FRAME_AXIS_SELECTION",
+          "reviewed_reason": "Discrete candidate-axis reading,or its explicitly conditional OP19 consequence,inherits the adapted orthonormal source-frame definition;not continuous optimization or an adopted eigenframe.",
+          "concrete_physical_frame_supplied": false,
+          "source_defined_directional_saturation_supplied": false,
+          "native_numeric_q_frame": null,
+          "native_q_sat": null
+        }
+      ]
+    }
+  ],
+  "production_call_sites": [
+    {
+      "path": "groupimp/src/main/java/mathematics/topology/S100SystemBridge.java",
+      "line": 29,
+      "source_sha256": "616ac4d7bebc78839eb03658f2277099da399c9c686ce17dde2e5c94b76e3f39",
+      "text": "public static S100Results.OccupancyTensorResult occupancy(String op, ConstrainedEvolutionSystem s) { return OccupancySelectionTheory.occupancy(op, model(s)); }",
+      "scope": "Call site uses the existing centrally classified source-frame/continuous/occupancy family;not every possible argument is executed."
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/topology/S100SystemBridge.java",
+      "line": 30,
+      "source_sha256": "616ac4d7bebc78839eb03658f2277099da399c9c686ce17dde2e5c94b76e3f39",
+      "text": "public static SelectionSubspaceResult selection(String op, ConstrainedEvolutionSystem s) { Rational[] L = lengths(s); return OccupancySelectionTheory.selection(op, SymmetricTensorSelection.identity(L.length), OccupancySelectionTheory.tensor(model(s)), UNIFORM + \" on system \" + s.name, false); }",
+      "scope": "Call site uses the existing centrally classified source-frame/continuous/occupancy family;not every possible argument is executed."
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/topology/SourceFrameSelectionRequest.java",
+      "line": 27,
+      "source_sha256": "2b68e76ccb28768403557f35c01b642d819725b0377a2206243baaa2552745d6",
+      "text": "return OccupancySelectionTheory.sourceFrame(op,array(metric),array(tensor),array(frame),frameProvenance+\";region=\"+region);",
+      "scope": "Call site uses the existing centrally classified source-frame/continuous/occupancy family;not every possible argument is executed."
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession100Operations.java",
+      "line": 96,
+      "source_sha256": "44152fa631bb0f8c66757194c099c8c0ec1700b10a3491337a06aa08e755ddda",
+      "text": "a.unary(\"fold-occupancy-tensor-v2\", vec, c.occupancy, true, v -> OccupancySelectionTheory.occupancy(\"fold-occupancy-tensor-v2\", modelOnly(v)));",
+      "scope": "Call site uses the existing centrally classified source-frame/continuous/occupancy family;not every possible argument is executed."
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession100Operations.java",
+      "line": 97,
+      "source_sha256": "44152fa631bb0f8c66757194c099c8c0ec1700b10a3491337a06aa08e755ddda",
+      "text": "a.unary(\"fold-selection-subspace\", vec, c.selection, true, v -> { OccupancySelectionTheory.Model m = modelOnly(v); return OccupancySelectionTheory.selection(\"fold-selection-subspace\", I(m.n), OccupancySelectionTheory.tensor(m), \"content model declared (hypothesis)\", m.signed()); });",
+      "scope": "Call site uses the existing centrally classified source-frame/continuous/occupancy family;not every possible argument is executed."
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession100Operations.java",
+      "line": 99,
+      "source_sha256": "44152fa631bb0f8c66757194c099c8c0ec1700b10a3491337a06aa08e755ddda",
+      "text": "need(v.dimension() == p + 1 + flag * m.n * m.n, \"[model, 0] or [model, 1, frame (n x n)]\"); return OccupancySelectionTheory.sourceFrame(\"fold-source-frame-selection\", I(m.n), OccupancySelectionTheory.tensor(m), flag == 0 ? null : matrix(v, p + 1, m.n, m.n), flag == 0 ? \"ABSENT\" : \"declared frame (hypothesis)\"); });",
+      "scope": "Call site uses the existing centrally classified source-frame/continuous/occupancy family;not every possible argument is executed."
+    }
+  ],
+  "runtime_classification_contract": {
+    "source_frame_missing": "FRAME_DATA_ABSENT",
+    "tensor_missing": "UNDERDETERMINED",
+    "supplied_non_eigenframe": "FRAME_AXIS_SELECTION",
+    "supplied_complete_eigenframe": "EIGENFRAME_CASE",
+    "separate_declared_all_direction_spectrum": "CONTINUOUS_SPECTRAL_SELECTION"
+  },
+  "separate_axes": [
+    "formal source reading",
+    "instantiated field availability",
+    "declared mathematical/comparator calculation",
+    "source-native physical closure"
+  ],
+  "q_frame_never_identified_with_q_sel_by_count_alone": true,
+  "formal_frame_is_not_a_supplied_numeric_frame": true,
+  "continuous_extension_not_adopted_as_discrete_source_rule": true,
+  "source_eigenframe_adopted": false,
+  "source_q_sat_supplied": false,
+  "status": "PASS_BOUNDED_DISCOVERY_AND_REVIEW",
+  "full_170_acceptance": false,
+  "checker_sha256": "6e80d68ec6ccd3eeffac7229c53a1cd6e53b702f9a5c8f0c524445a4f4fbb18d"
+}

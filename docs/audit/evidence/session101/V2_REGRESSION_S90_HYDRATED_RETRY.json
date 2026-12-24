@@ -1,0 +1,38 @@
+{
+  "profile": "S90 hydrated tracked runtime-input retry; actual Maven Surefire, existing unchanged Maven-compiled classes",
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-o",
+    "-B",
+    "-Dtest=Session90CriticalDerivationTest",
+    "-DargLine=-Xmx1g",
+    "surefire:test"
+  ],
+  "started_utc": "2026-12-22T19:18:53Z",
+  "source_commit": "316dd5c5f812a1a2a3073ba1a2f1e71b3b084f42",
+  "production_tree": "9e964500d390cfce231362d070fa0515aac2bce7",
+  "test_tree": "e848b8be069a2d17aae3315c5c3422ed4c5e747a",
+  "no_hand_javac": true,
+  "runtime_input": {
+    "path": "docs/audit/evidence/session89/preregistration/PR-SEM89.json",
+    "sha256": "c9e0142297f6f81f50cfcfb76e7d6b72e849c07c951ab577481967bb7373ef79",
+    "tracked_blob": "b2be427e247b961d89d86cc194ba858e22ba5fa5",
+    "reason": "previous sparse absence was not mathematical/source nonexistence"
+  },
+  "exit_code": 0,
+  "timed_out": false,
+  "log_sha256": "d0862278718d3c63b728c017dee0e33e51503e56f38dc5bea266cd9f9fb785de",
+  "suites": [
+    {
+      "name": "mathematics.jordan.Session90CriticalDerivationTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "22.376",
+      "errors_detail": []
+    }
+  ],
+  "finished_utc": "2026-12-22T19:19:19Z"
+}

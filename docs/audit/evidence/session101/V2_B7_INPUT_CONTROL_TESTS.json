@@ -1,0 +1,35 @@
+{
+  "profile": "TARGETED_REBOUND_OBSERVATION_FALSIFIERS_NOT_PRODUCTION_MUTANTS",
+  "tests": 10,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "inputs_unchanged": true,
+  "source_sha256": {
+    "tools/session101/check_independent101.py": "cc4f89734106db687120e0b1f5eddbb147e4dc820089cc0e486a9e1fd096bfe9",
+    "tools/session101/check_fermionic_input_absence101.py": "59ab97dabeaba86b610fe1dfc2e04a359e0904d6da9a4a42219c8fa0de4950ba",
+    "tools/session101/test_b7_input_absence101.py": "0c2233ff3c50b74faaf4a6741d5e3150acf7e0392fbd94aa8344934d6d80c7ea",
+    "tools/session101/run_b7_input_controls101.py": "a26e72b8ab55b401969b2e7eda8fbc723d24f8e3554b8fbe110e54898a2b6b19",
+    "tools/session101/run_b5_python_controls101.py": "7c80651c7291049df8e87a9718f213fba35e48b25fa614c416f9915adc34588b"
+  },
+  "raw_sha256": {
+    "jgd-input.json": "23c3d0694d0f149ae3e820e54cc937a87a993cd1b6f2225f98459c1e1abb7915",
+    "native-route.json": "0082f4c1a5becc4410f48529b98d03743dfa7f47d78523ac6bc5f5a5e88e54ee"
+  },
+  "method_ids": [
+    "test_b7_input_absence101.InputAbsenceControls.test_actual_current_route",
+    "test_b7_input_absence101.InputAbsenceControls.test_dirac_native_terminal_rejected",
+    "test_b7_input_absence101.InputAbsenceControls.test_gamma_prerequisites_cannot_disappear",
+    "test_b7_input_absence101.InputAbsenceControls.test_gauge_table_is_not_native_carrier",
+    "test_b7_input_absence101.InputAbsenceControls.test_missing_domain_erasure_rejected",
+    "test_b7_input_absence101.InputAbsenceControls.test_missing_extension_record_rejected",
+    "test_b7_input_absence101.InputAbsenceControls.test_native_chirality_not_filled_from_labels",
+    "test_b7_input_absence101.InputAbsenceControls.test_parent_selection_lie_rejected_even_with_rebound_parent_hash",
+    "test_b7_input_absence101.InputAbsenceControls.test_positive_native_verifier_flag_not_invented",
+    "test_b7_input_absence101.InputAbsenceControls.test_top_level_native_claim_rejected"
+  ],
+  "log_sha256": "124bc1bbd91d16a924865fa1b23c4ba1af835b2c0d458d6a01dab16e86e012d2",
+  "problems": [],
+  "full_170_acceptance": false
+}

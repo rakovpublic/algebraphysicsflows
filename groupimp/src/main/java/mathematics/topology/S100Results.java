@@ -9,6 +9,9 @@ import java.util.*;
  */
 public final class S100Results {
     private S100Results() {}
+    /** Discrete source axes and the continuous extension are distinct readings,not physical adoptions. */
+    public enum SelectionClassification { FRAME_AXIS_SELECTION, CONTINUOUS_SPECTRAL_SELECTION, EIGENFRAME_CASE, FRAME_DATA_ABSENT, UNDERDETERMINED }
+    static boolean occupancyOnly(CertifiedResult r) { return !r.has("q_sat") && !r.has("chi_D") && !r.has("chi_a") && !r.has("directional_saturation"); }
     static boolean st(CertifiedResult r, String... p) { for (String x : p) if (r.status().startsWith(x)) return true; return false; }
     static boolean absentOr(CertifiedResult r, String k, String prefix) { return !r.has(k) || String.valueOf(r.certificate().get(k)).startsWith(prefix); }
     abstract static class R extends CertifiedResult { private static final long serialVersionUID = 1L;
@@ -17,15 +20,28 @@ public final class S100Results {
     /** OT1: U_ab, trace identity, measure branch, zero-measure exclusions, kernel class. */
     public static final class OccupancyTensorResult extends R { private static final long serialVersionUID = 1L;
         public OccupancyTensorResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { if (st(this, "OCCUPANCY_TENSOR_NOT_COMPUTABLE")) return !has("U"); return has("U") && has("trace_identity") && has("measure_branch") && has("kernel") && !has("q_sat") && z("symmetric"); } }
+        protected boolean check() { try { return occupancyOnly(this) && OccupancySelectionTheory.validOccupancyTensor(this); } catch (RuntimeException malformed) { return false; } } }
     /** OT2/OT3: E_min = ker(U# - lambda_min), q_sel by exact multiplicity. */
     public static final class SelectionSubspaceResult extends R { private static final long serialVersionUID = 1L;
         public SelectionSubspaceResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { if (st(this, "SELECTION_NOT_COMPUTABLE")) return !has("q_sel"); return has("q_sel") && i("q_sel") >= 1 && z("multiplicity_exact") && z("metric_sharp_used") && !has("q_sat") && (!z("lambda_min_rational") || i("e_min_dimension") == i("q_sel")); } }
+        protected boolean check() { try { if (!occupancyOnly(this)) return false; if (st(this, "SELECTION_NOT_COMPUTABLE")) return !has("q_sel") && !has("e_min_basis"); return st(this,"E_MIN[") && has("q_sel") && i("q_sel") >= 1 && i("q_sel") <= i("n") && z("multiplicity_exact") && z("metric_sharp_used") && (!z("lambda_min_rational") || i("e_min_dimension") == i("q_sel")); } catch (RuntimeException malformed) { return false; } }
+        public SelectionClassification classification() { if (!valid()) throw new IllegalStateException("invalid selection certificate"); return st(this,"SELECTION_NOT_COMPUTABLE") ? SelectionClassification.UNDERDETERMINED : SelectionClassification.CONTINUOUS_SPECTRAL_SELECTION; } }
     /** Source-frame minimisers and q_frame (C53). */
     public static final class SourceFrameSelectionResult extends R { private static final long serialVersionUID = 1L;
         public SourceFrameSelectionResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { if (st(this, "SOURCE_FRAME_DATA_ABSENT")) return !has("q_frame"); return has("q_frame") && has("reading") && has("frame_g_orthonormal") && z("frame_g_orthonormal") && (z("eigenframe") || !z("q_frame_identified_with_q_sel")); } }
+        protected boolean check() { try {
+            if (!occupancyOnly(this)) return false;
+            if (st(this, "FRAME_AND_TENSOR_ABSENT")) return !has("q_frame") && !has("q_sel") && !z("frame_supplied") && !z("tensor_supplied");
+            if (st(this, "SOURCE_FRAME_DATA_ABSENT")) return !has("q_frame") && !has("q_sel") && !z("frame_supplied") && z("tensor_supplied");
+            if (st(this, "OCCUPANCY_TENSOR_ABSENT")) return !has("q_frame") && !has("q_sel") && z("frame_supplied") && !z("tensor_supplied");
+            return st(this, "SOURCE_FRAME_SELECTION") && z("frame_supplied") && z("tensor_supplied") && OccupancySelectionTheory.validSourceFrame(this);
+        } catch (RuntimeException malformed) { return false; } }
+        public SelectionClassification classification() {
+            if (!valid()) throw new IllegalStateException("invalid source-frame certificate");
+            if (st(this,"FRAME_AND_TENSOR_ABSENT","SOURCE_FRAME_DATA_ABSENT")) return SelectionClassification.FRAME_DATA_ABSENT;
+            if (st(this,"OCCUPANCY_TENSOR_ABSENT")) return SelectionClassification.UNDERDETERMINED;
+            return z("eigenframe") ? SelectionClassification.EIGENFRAME_CASE : SelectionClassification.FRAME_AXIS_SELECTION;
+        } }
     /** OT3: stratum codimension by exact tangent rank. */
     public static final class SelectionCodimensionResult extends R { private static final long serialVersionUID = 1L;
         public SelectionCodimensionResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
@@ -73,7 +89,7 @@ public final class S100Results {
     /** Direct (T^q) vs burst (q circles) carrier comparison. */
     public static final class DirectBurstResult extends R { private static final long serialVersionUID = 1L;
         public DirectBurstResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { return has("direct") && has("burst") && z("field_content_equal") == st(this, "HARD_CORE_INDISTINGUISHABLE"); } }
+        protected boolean check() { return has("direct") && has("burst") && (st(this, "FIELD_CONTENT_EQUAL", "DISTINGUISHABLE")) && z("field_content_equal") == st(this, "FIELD_CONTENT_EQUAL"); } }
     /** Endpoint check (CD4). */
     public static final class EndpointResult extends R { private static final long serialVersionUID = 1L;
         public EndpointResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
@@ -81,11 +97,42 @@ public final class S100Results {
     /** P7 per-component / per-vertex invariant plane variety Inv_2. */
     public static final class InvariantPlaneVariety extends R { private static final long serialVersionUID = 1L;
         public InvariantPlaneVariety(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { return list("components").size() > 0 && !z("local_choice_made"); } }
+        protected boolean check() { try {
+            if(list("components").isEmpty()||z("local_choice_made"))return false;
+            if(!Arrays.asList("LocalCarrierAtlas.p7-matrix-presentation","LocalCarrierAtlas.p7-glued-matrix-presentation","LocalCarrierAtlas.p7-shared-matrix-presentation").contains(operation()))return true;
+            if(!executionValid())return false;String inputHash=String.valueOf(((Map<?,?>)certificate().get("execution")).get("input_hash"));
+            for(Object value:list("components")){Map<?,?> c=(Map<?,?>)value;
+                if(!c.containsKey("cycle_holonomies")){if(!"RESOURCE_OR_PROFILE_LIMITED_NOT_OBSTRUCTED".equals(c.get("exact_status")))return false;continue;}
+                List<?> H=(List<?>)c.get("cycle_holonomies"),rows=(List<?>)c.get("holonomy_base_actions");if(rows.size()!=H.size()||((List<?>)c.get("invariance_ideal_generators_by_cycle")).size()!=H.size())return false;
+                for(int i=0;i<rows.size();i++){Map<?,?> row=(Map<?,?>)rows.get(i);if(!Integer.valueOf(i).equals(row.get("cycle_index"))||!Integer.valueOf(i).equals(row.get("invariance_equations_cycle_index"))||!(row.get("matrix_rank") instanceof Integer)||!(row.get("is_identity_matrix") instanceof Boolean))return false;int rank=(Integer)row.get("matrix_rank");
+                    if(rank<0||rank>5||!Boolean.valueOf(rank==5).equals(row.get("is_automorphism"))||Boolean.TRUE.equals(row.get("is_identity_matrix"))&&rank!=5)return false;
+                    if(!("T8340."+inputHash+"."+c.get("component")+"."+i).equals(row.get("assertion_id")))return false;
+                    if(!(rank==5?"IDENTITY_ON_COMMON_INV2_BASE":"AUTOMORPHISM_NOT_ESTABLISHED").equals(row.get("base_variety_action"))||!(rank==5?"INVERTIBLE_COMMON_INVARIANCE_IMPLIES_SAME_GRASSMANN_POINT":"NOT_APPLICABLE").equals(row.get("proof")))return false;
+                    for(String flag:Arrays.asList("plane_existence_derived","emptiness_inferred_from_nonidentity","tautological_fibre_triviality_derived","global_trivialization_derived"))if(!Boolean.FALSE.equals(row.get(flag)))return false;
+                }
+            }return true;
+        }catch(RuntimeException malformed){return false;} } }
     /** Q extension / fibre product. */
     public static final class QExtensionResult extends R { private static final long serialVersionUID = 1L;
         public QExtensionResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { return !z("local_choice_made") && has("rows") && (!st(this, "Q_DETERMINED") || z("fibre_product_certificate")); } }
+        protected boolean check() { try {if(z("local_choice_made")||!has("rows")||st(this,"Q_DETERMINED")&&!z("fibre_product_certificate"))return false;if(!"LocalCarrierAtlas.p7-q-descent-presentation".equals(operation()))return true;
+            if(!executionValid()||z("physical_Q_or_A3_derived")||!z("independent_of_spatial_spectral_flags")||!"SCHEME_FIBRE_PRODUCTS_OF_ALL_ACTUAL_SHARED_IDENTICAL_CANONICAL_FIBRES_NOT_PHYSICAL_Q".equals(s("fibre_product_certificate_scope")))return false;
+            Set<String> roots=new HashSet<>(),vertices=new HashSet<>();boolean complete=i("off_component_vertices")==0;
+            for(Map<String,Object> r:this.<Map<String,Object>>list("root_modules")){if(!roots.add((String)r.get("component"))||!(r.get("invariant_plane_ideal") instanceof Map))return false;Map<?,?> ideal=(Map<?,?>)r.get("invariant_plane_ideal");if(((List<?>)ideal.get("plucker_variables")).size()!=10||((List<?>)ideal.get("plucker_ideal_generators")).size()!=5||((List<?>)ideal.get("invariance_ideal_generators_by_cycle")).size()!=((List<?>)r.get("generators")).size())return false;complete&=classified(r);}
+            for(Map<String,Object> v:this.<Map<String,Object>>list("rows")){if(!vertices.add((String)v.get("occurrence")))return false;if(!v.containsKey("variety_transport")){if(!"INPUT_MISSING_VERTEX_OUTSIDE_CAPTURED_TRANSPORT_COMPONENT".equals(v.get("root_status"))||!Integer.valueOf(-1).equals(((List<?>)v.get("address")).get(1)))return false;complete=false;continue;}Map<?,?> t=(Map<?,?>)v.get("variety_transport");if(!roots.contains(t.get("root_component"))||!t.get("root_component").equals(v.get("component"))||!Boolean.TRUE.equals(t.get("projective_nonzero_required"))||!Boolean.TRUE.equals(t.get("entire_variety_not_chosen_plane"))||!"I_vertex(p)=I_root(exterior_square_inverse*p)".equals(t.get("ideal_definition")))return false;complete&=Boolean.TRUE.equals(t.get("isomorphism_verified"));for(String key:Arrays.asList("inverse_transport","exterior_square","exterior_square_inverse")){Map<?,?> matrix=(Map<?,?>)t.get(key);int n="inverse_transport".equals(key)?5:10;if(!Integer.valueOf(n).equals(matrix.get("rows"))||!Integer.valueOf(n).equals(matrix.get("columns")))return false;}}
+            Set<String> expected=new HashSet<>(),actual=new HashSet<>();Map<String,Integer> counts=new TreeMap<>();
+            for(Map<String,Object> g:this.<Map<String,Object>>list("shared_fibres")){List<?> ids=(List<?>)g.get("occurrences");if(!vertices.containsAll(ids)||!presentation(g.get("fibre_product_presentation"),ids,roots))return false;complete&=classified(g.get("simultaneous_single_fibre_equaliser"))&&Boolean.TRUE.equals(((Map<?,?>)g.get("fibre_product_presentation")).get("complete"));for(int a=0;a<ids.size();a++)for(int b=a+1;b<ids.size();b++){String x=(String)ids.get(a),y=(String)ids.get(b);if(!x.split(":")[0].equals(y.split(":")[0]))if(!expected.add(g.get("fibre")+"|"+x+"|"+y))return false;}}
+            int index=0;for(Map<String,Object> p:this.<Map<String,Object>>list("overlap_candidates")){String x=(String)p.get("first"),y=(String)p.get("second");if(!Integer.valueOf(++index).equals(p.get("candidate"))||!actual.add(p.get("fibre")+"|"+x+"|"+y)||!presentation(p.get("fibre_product_presentation"),Arrays.asList(x,y),roots))return false;Map<?,?> m=(Map<?,?>)p.get("equaliser");String status=String.valueOf(m.get("exact_status"));counts.put(status,counts.getOrDefault(status,0)+1);complete&=classified(m)&&Boolean.TRUE.equals(((Map<?,?>)p.get("fibre_product_presentation")).get("complete"));}
+            return expected.equals(actual)&&index==i("overlap_candidate_count")&&counts.equals(certificate().get("overlap_candidate_status_counts"))&&z("fibre_product_certificate")==complete;
+        }catch(RuntimeException malformed){return false;} }
+        private static boolean classified(Object raw){if(!(raw instanceof Map))return false;Map<?,?> m=(Map<?,?>)raw;return Boolean.TRUE.equals(m.get("semisimple_certificate_pass"))&&Arrays.asList("DETERMINED","MODULI","OBSTRUCTED_EMPTY").contains(m.get("exact_status"));}
+        private static boolean presentation(Object raw,List<?> ids,Set<String> roots){
+            if(!(raw instanceof Map))return false;Map<?,?> p=(Map<?,?>)raw;if(!"CLOSED_SUBSCHEME_OF_COMMON_PROJECTIVE_P9".equals(p.get("scheme_model"))||!Boolean.TRUE.equals(p.get("projective_nonzero_required"))||!Boolean.FALSE.equals(p.get("additional_glued_fibre_constraints_included"))||!(p.get("complete") instanceof Boolean)||!Integer.valueOf(64).equals(p.get("coefficient_mask_cap")))return false;
+            boolean complete=Boolean.TRUE.equals(p.get("complete"));List<?> rad=(List<?>)p.get("common_field_generators_squared");if(rad.size()>20||!Integer.valueOf(2<<rad.size()).equals(p.get("common_field_degree_over_Q"))||!"i maps to i;root positive square-root generators map in stored order to coefficient_generator_images before inverse-exterior substitution".equals(p.get("coefficient_base_change")))return false;
+            if(complete?(rad.size()>6||p.get("resource_frontier")!=null||p.get("incomplete_reason")!=null):!(p.get("incomplete_reason") instanceof String))return false;
+            List<?> terms=(List<?>)p.get("ideal_sum_terms");if(terms.size()!=ids.size())return false;for(int i=0;i<terms.size();i++){Map<?,?> t=(Map<?,?>)terms.get(i);boolean root=roots.contains(t.get("root_component"))&&String.valueOf(ids.get(i)).startsWith(t.get("root_component")+"@");if(!ids.get(i).equals(t.get("occurrence"))||(!root&&(complete||!String.valueOf(ids.get(i)).contains(":OFF@")))||!"occurrence.variety_transport.exterior_square_inverse*p".equals(t.get("substitution"))||!(t.get("coefficient_generator_images") instanceof List))return false;}return true;
+        }
+    }
     /** Path-groupoid independence via cycle basis (C52, C59). */
     public static final class PathIndependenceResult extends R { private static final long serialVersionUID = 1L;
         public PathIndependenceResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
@@ -93,16 +140,35 @@ public final class S100Results {
     /** Global descent existence / uniqueness / obstruction. */
     public static final class DescentResult extends R { private static final long serialVersionUID = 1L;
         public DescentResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { return has("existence") && has("uniqueness") && !z("cech_h1_used_without_cover") && !z("local_choice_made") && (!st(this, "Q_DESCENT_OBSTRUCTED") || has("witness")); } }
+        protected boolean check() {
+            if(!has("existence")||!has("uniqueness")||z("cech_h1_used_without_cover")||z("local_choice_made"))return false;
+            Object ex=certificate().get("existence");if(!(ex instanceof Boolean)&&!"UNDETERMINED".equals(ex))return false;
+            if(st(this,"Q_DESCENT_UNDERDETERMINED")&&!"UNDETERMINED".equals(ex))return false;
+            if(st(this,"Q_DESCENT_OBSTRUCTED")&&(!Boolean.FALSE.equals(ex)||!has("witness")))return false;
+            if(st(this,"Q_DESCENT_UNIQUE","Q_DESCENT_EXISTS_NOT_UNIQUE")&&!Boolean.TRUE.equals(ex))return false;
+            return true;
+        } }
     /** A3 selector theorem: equivariance, existence, uniqueness, compatibility (Rule 194). */
     public static final class A3SelectorTheoremResult extends R { private static final long serialVersionUID = 1L;
         public A3SelectorTheoremResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
         protected boolean check() { List<Map<String, Object>> cs = list("candidates"); if (cs.isEmpty()) return false; boolean any = false; for (Map<String, Object> c : cs) { boolean all = Boolean.TRUE.equals(c.get("equivariance")) && Boolean.TRUE.equals(c.get("existence")) && Boolean.TRUE.equals(c.get("uniqueness")) && Boolean.TRUE.equals(c.get("compatibility")); if (all) any = true; }
-            return any == st(this, "A3_SELECTED") && !z("invariant_used_as_selector"); } }
+            boolean valid=any == st(this, "A3_SELECTED") && !z("invariant_used_as_selector");
+            if(P7AuditInputs.a3Operation(operation())) {
+                if(!valid||any||!has("selected_native")||z("selected_native")||!z("spatial_spectral_flag_excluded")||!has("q_parent_payload")||!has("q_parent_execution")||!has("obligations")||!has("first_failing_condition"))return false;
+                if(!CertifiedResult.sha256(s("q_parent_payload")).equals(s("q_parent_hash"))||certificate().get("target_group")!=null||certificate().get("target_action")!=null||certificate().get("selector_map")!=null)return false;
+                Object q=certificate().get("q_global_existence");String first=Boolean.FALSE.equals(q)?"DESCENDED_Q_OBJECT_OBSTRUCTED":Boolean.TRUE.equals(q)?"TARGET_STAR_GROUP_ACTION_INPUT_MISSING":"Q_EXISTENCE_NOT_VERIFIED";return first.equals(s("first_failing_condition"));
+            }return valid; } }
     /** Fermionic realisation: five separately certified components (Rule 195, C50). */
     public static final class FermionicRealizationResult extends R { private static final long serialVersionUID = 1L;
-        public FermionicRealizationResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { return list("components").size() == 5 && !z("gauge_rep_certifies_fermions") && !z("dimension_match_certifies_carrier"); } }
+        private final A3SelectorTheoremResult nativeA3Parent;
+        private final FermionicRealizationResult referenceParent;
+        public A3SelectorTheoremResult nativeA3Parent(){return nativeA3Parent;}
+        public FermionicRealizationResult referenceParent(){return referenceParent;}
+        public FermionicRealizationResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { this(op,p,s,a,q,c,h,null,null); }
+        public FermionicRealizationResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h,A3SelectorTheoremResult nativeParent,FermionicRealizationResult reference) { super(op, p, s, a, q, immutableCertificate(c), h);this.nativeA3Parent=nativeParent;this.referenceParent=reference; }
+        protected boolean check() {
+            try{return FermionicRealizationTheory.validFermionicContract(this);}catch(RuntimeException malformed){return false;}
+        } }
     /** E8 Kac-coordinate grading scan (Rule 190, C49, C51). */
     public static final class KacGradingResult extends R { private static final long serialVersionUID = 1L;
         public KacGradingResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
@@ -113,6 +179,12 @@ public final class S100Results {
         protected boolean check() { return list("criteria").size() > 0 && !z("adoption_changed") && s("adoption").equals("NOT YET"); } }
     /** Spin lifts / burst index / Lorentz lemma records. */
     public static final class SpinIndexResult extends R { private static final long serialVersionUID = 1L;
-        public SpinIndexResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { return has("record") && !z("chirality_claimed_native"); } }
+        public SpinIndexResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, immutableCertificate(c), h); }
+        protected boolean check() {
+            try{
+                if(!has("record")||z("chirality_claimed_native")||!executionValid())return false;
+                if(st(this,"CONDITIONAL_CIRCLE_SPIN_SPECTRUM","CONDITIONAL_ORBIFOLD_PARITY_SPECTRUM"))return FermionicRealizationTheory.validDeclaredContract(this);
+                return FermionicRealizationTheory.validLegacySpinContract(this);
+            }catch(RuntimeException malformed){return false;}
+        } }
 }

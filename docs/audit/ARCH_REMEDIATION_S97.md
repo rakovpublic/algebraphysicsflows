@@ -1,0 +1,33 @@
+# Architecture remediation S97 (T7561, T7710)
+
+- DEPRECATED adapter (S97): CCDRFinitePath.fold-occupancy-96 -> typed successor CCDRFinitePath.fold-occupancy-branch; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.fold-projection-96 -> typed successor CCDRFinitePath.fold-quotient-rank-q; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.fold-rayleigh-96 -> typed successor CCDRFinitePath.fold-tidal-operator; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.fold-stability-96 -> typed successor CCDRFinitePath.fold-instability-eigenspace; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.fold-cascade-96 -> typed successor CCDRFinitePath.fold-avalanche; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.fold-transition-96 -> typed successor CCDRFinitePath.fold-direct-vs-sequential; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.q-generator-96 -> typed successor CCDRFinitePath.q-kato-transport; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.q-gluing-96 -> typed successor CCDRFinitePath.q-descent-object; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.a3-kempf-96 -> typed successor CCDRFinitePath.a3-hn-filtration; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.comparator-cc08-96 -> typed successor CCDRFinitePath.sst97-arrow-certificate; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.comparator-ccm07-96 -> typed successor CCDRFinitePath.sst97-arrow-certificate; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.comparator-native-96 -> typed successor CCDRFinitePath.sst97-arrow-certificate; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.fold-chirality-96 -> typed successor CCDRFinitePath.fold-dynamics-theorem; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.e8-support-enumerate -> typed successor CCDRFinitePath.e8-carrier-closure; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.e8-support-independent -> typed successor CCDRFinitePath.e8-carrier-closure; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.e8-vinberg-carrier -> typed successor CCDRFinitePath.e8-carrier-closure; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.provenance-96 -> typed successor CCDRFinitePath.sst97-gate; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.gate-96 -> typed successor CCDRFinitePath.sst97-gate; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.diagram-96 -> typed successor CCDRFinitePath.sst97-gate; rows unchanged (hash-checked).
+- DEPRECATED adapter (S97): CCDRFinitePath.export-session96 -> typed successor CCDRFinitePath.sst97-gate; rows unchanged (hash-checked).
+- S97 families return named immutable typed results; row tables are only deprecated S96 adapters. Carrier predicates are the results' own validity checks (no x -> true).
+- fold-tidal-operator is the Jacobi/geodesic-deviation operator on separation vectors; fold-bianchi1-flow is the (homogeneous) ADM update generator; neither is the other (Rule 149/151).
+- Local Q (q-kato-transport/q-descent-object per complex) is never global: q-intercomponent-probe records GLUING_ABSENT across components (Rule 153).
+- Kempf = HN is EXTERNAL_COMPARATOR_ONLY (model equivalence unproved); a3-hn-filtration gives direct Kempf weights from the incidence polygon (Rule 156).
+- A support is not an E8 carrier: e8-carrier-closure tests semisimple, complete, locally flat and regular separately (Rule 157).
+- Each path evaluates its own finite spacetime data and independent algebra input; no spacetime-to-gauge map or continuum limit is inferred.
+- Rooted strip transfer entries count explicit causal words; finite time blocking need not close in the original one-coupling family.
+- Finite causal-set Mobius matrices invert their own order zeta matrices; CFS variations differentiate the actual n=1 action on smooth spectral branches.
+
+- Real predicates (`OccupancyTensor::valid`, `FoldDirection::valid`) replace every `x -> true` in the S96 registrar; the verifier scans for regressions.
+- Deviation (disclosed, AD-187): adapters call the legacy row builders rather than re-deriving rows from typed results; byte identity is asserted by `Session97AdapterHashTest` against `session96-adapter-row-hashes.tsv`.

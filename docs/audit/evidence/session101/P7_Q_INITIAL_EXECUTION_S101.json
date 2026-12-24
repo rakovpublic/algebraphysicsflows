@@ -1,0 +1,56 @@
+{
+  "profile": "INITIAL_ACTUAL_Q_EQUALISER_RUN_NOT_FULL_WAVE_ACCEPTANCE",
+  "source_commit": "83360e34a72733abfa990378ab12fe9903ce8c89",
+  "Maven": {
+    "tests": 22,
+    "failures": 0,
+    "errors": 0,
+    "exit_code": 0
+  },
+  "observation_sha256": "cee37a0947c52228c1a5e5d3ccd780f11024ff2741d2f3d9235531e4562ebafd",
+  "producer": {
+    "operation_id": "LocalCarrierAtlas.p7-q-descent-presentation",
+    "run_id": "LocalCarrierAtlas.p7-q-descent-presentation:4",
+    "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
+    "input_hash": "dc6ef7a8c2b29d3ad13d7fc124954f54b6c96cb6fad7725a4ccb8319bbc95521",
+    "output_hash": "83b2f56ce2d7cec6ec9f1454129d8486846b9dd1c6467f3a81fcb37171a6fdcd",
+    "payload_sha256": "80e19cae60ce4493ce3b1fb021b08b44181540a2a49f8a615168ed8db4e66cf2",
+    "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+    "region": "P7-S99",
+    "provenance": "NATIVE"
+  },
+  "candidate_count": 277,
+  "status_counts": {
+    "DETERMINED": 46,
+    "ENGINE_PROFILE_NOT_VERIFIED": 4,
+    "MODULI": 186,
+    "OBSTRUCTED_EMPTY": 41
+  },
+  "initial_profile_limits": [
+    {
+      "candidate": 22,
+      "first": "1:0@0",
+      "second": "8:0@0",
+      "reason": "square-free factor of degree 5 (outside the quadratic profile)"
+    },
+    {
+      "candidate": 93,
+      "first": "8:0@0",
+      "second": "9:0@0",
+      "reason": "square-free factor of degree 5 (outside the quadratic profile)"
+    },
+    {
+      "candidate": 141,
+      "first": "1:0@1",
+      "second": "8:0@1",
+      "reason": "square-free factor of degree 5 (outside the quadratic profile)"
+    },
+    {
+      "candidate": 205,
+      "first": "8:0@1",
+      "second": "9:0@1",
+      "reason": "square-free factor of degree 5 (outside the quadratic profile)"
+    }
+  ],
+  "full_170_acceptance": false
+}

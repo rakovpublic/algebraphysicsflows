@@ -1,0 +1,909 @@
+{
+  "profile": "CURRENT_SOURCE_INVENTORY_WITH_SEPARATE_ACTUAL_RUNTIME_EVIDENCE",
+  "inventory": [
+    {
+      "name": "TransitionState",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/TransitionState.java",
+          "sha256": "4f9f43310684a9fac539875a68847131659d4798fb042e387a9cb4e899bd6947",
+          "source_lines": [
+            {
+              "line": 9,
+              "text": "public final class TransitionState implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Covered by NativeTransitionAndResetTest 16/16 Maven tests (declared/comparator and absence scope, not native physical derivation).",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "UpdateLaw",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/UpdateLaw.java",
+          "sha256": "d7f8140e554d25f4753a27d63eae6e6302a8bc1b040b7300239d4931e5b9a01d",
+          "source_lines": [
+            {
+              "line": 9,
+              "text": "public final class UpdateLaw implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Covered by NativeTransitionAndResetTest 16/16 Maven tests (declared/comparator and absence scope, not native physical derivation).",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "SpectralFlag",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/SpectralFlag.java",
+          "sha256": "d29076c21c8eaf4d1598437961e9f60a09b26a0af6f5fc8b42211a6c9364c3d6",
+          "source_lines": [
+            {
+              "line": 12,
+              "text": "public final class SpectralFlag implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Current64-test Maven run includes11 algebraic and12 spatial tests; exact algebraic gap/tie data and current independent certificates. No source-native law claim.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "OrientationLocalSystem",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/OrientationLocalSystem.java",
+          "sha256": "28e3928a1a2e159520424a79c43c3c65c399399563831c135c03e4adaa091d43",
+          "source_lines": [
+            {
+              "line": 12,
+              "text": "public final class OrientationLocalSystem extends CertifiedResult {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "ResetDifferentialCertificate",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/ResetDifferentialCertificate.java",
+          "sha256": "f9daa8255b05c203b6fa80998c6260c6edbb1ec54c4842c3ad721527eba9e442",
+          "source_lines": [
+            {
+              "line": 9,
+              "text": "public final class ResetDifferentialCertificate implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Actual current76 Maven cohort:16 differential/transition +12 state/transport tests; six reset operations, exact parent/child references. No native physical reset.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "EventQueuePolicy",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+          "sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+          "source_lines": [
+            {
+              "line": 8,
+              "text": "public final class EventQueuePolicy implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Actual current103-test cohort,24 queue/history tests;15 actual composition attempts,380 word+2751 constituent independent checks. No new engine, native queue or physical closure.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "NativeLocalDynamicsAlgebra",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/algebra/concrete/NativeLocalDynamicsAlgebra.java",
+          "sha256": "cd4ae79f469d0b8c17a44dcf97d0fa5a6caf68e6c17310e8f9f10fd59187dbe3",
+          "source_lines": [
+            {
+              "line": 7,
+              "text": "public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<TransitionState> {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Covered by NativeTransitionAndResetTest 16/16 Maven tests (declared/comparator and absence scope, not native physical derivation).",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "NativeResetDifferentialAlgebra",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/algebra/concrete/NativeResetDifferentialAlgebra.java",
+          "sha256": "c2598425d23a367dfc5622d6084bd1bc5e5e3651bf6b964050fd4a298619b1ef",
+          "source_lines": [
+            {
+              "line": 7,
+              "text": "public final class NativeResetDifferentialAlgebra extends ConcreteAlgebra<ResetDifferentialCertificate> {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Actual current76 Maven cohort:16 differential/transition +12 state/transport tests; six reset operations, exact parent/child references. No native physical reset.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "ConstrainedEvolutionEventAlgebra",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/algebra/concrete/ConstrainedEvolutionEventAlgebra.java",
+          "sha256": "4e1a8f0c5d1815b9d5fe3e050870d12b3f36a6579e36a25515fe57a3209605ef",
+          "source_lines": [
+            {
+              "line": 16,
+              "text": "public final class ConstrainedEvolutionEventAlgebra extends ConcreteAlgebra<ConstrainedEvolutionSystem> {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "CompactificationCascadeAlgebra",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/algebra/concrete/CompactificationCascadeAlgebra.java",
+          "sha256": "b4ebdc622964e4b7ac439db78aa01ba451b65b8155a277ca2671c7ef742d56fc",
+          "source_lines": [
+            {
+              "line": 20,
+              "text": "public final class CompactificationCascadeAlgebra extends ConcreteAlgebra<CascadeHistory> {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Actual current103-test cohort,24 queue/history tests;15 actual composition attempts,380 word+2751 constituent independent checks. No new engine, native queue or physical closure.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "EquivariantLocalCarrierDescentAlgebra",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java",
+          "sha256": "4e3aac0f948ba0de8c342114418e378b9fe4175c4c63ac0a0068a5aab01150e1",
+          "source_lines": [
+            {
+              "line": 22,
+              "text": "public final class EquivariantLocalCarrierDescentAlgebra extends ConcreteAlgebra<LocalCarrierAtlas> {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Existing family extended in place, one actual registered exact presentation;9 P7 tests,7809 independent matrix/variety checks; no physical selection.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "SymmetricTensorSelection",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/linear/SymmetricTensorSelection.java",
+          "sha256": "0d2f43c930d7770ba807bc81fbde687ad6d7f3b9c04e0ef0e308a8ce55324526",
+          "source_lines": [
+            {
+              "line": 17,
+              "text": "public final class SymmetricTensorSelection {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Current64-test Maven run includes11 algebraic and12 spatial tests; exact algebraic gap/tie data and current independent certificates. No source-native law claim.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "OccupancySelectionTheory",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/OccupancySelectionTheory.java",
+          "sha256": "83f0933f9fd7ffc7ca27b2fe26f11a64e5a87d57e8dfd3d8cf15f8ad82c840c6",
+          "source_lines": [
+            {
+              "line": 22,
+              "text": "public final class OccupancySelectionTheory {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "S100SystemBridge",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/S100SystemBridge.java",
+          "sha256": "616ac4d7bebc78839eb03658f2277099da399c9c686ce17dde2e5c94b76e3f39",
+          "source_lines": [
+            {
+              "line": 16,
+              "text": "public final class S100SystemBridge {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "CascadeHistory",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+          "sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+          "source_lines": [
+            {
+              "line": 13,
+              "text": "public final class CascadeHistory implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Actual current103-test cohort,24 queue/history tests;15 actual composition attempts,380 word+2751 constituent independent checks. No new engine, native queue or physical closure.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "Session94Kato",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/jordan/Session94Kato.java",
+          "sha256": "b163b58a1671183493433512f6d1908f3776b346cfae7478f2336aed4e0523e8",
+          "source_lines": [
+            {
+              "line": 23,
+              "text": "final class Session94Kato {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "Session95Holonomy",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/jordan/Session95Holonomy.java",
+          "sha256": "17032c744572396fa0937a7a99b9eacb66cfba5e939db069fd72a83605cf6ddf",
+          "source_lines": [
+            {
+              "line": 19,
+              "text": "public final class Session95Holonomy {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "Session95Wedderburn",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/jordan/Session95Wedderburn.java",
+          "sha256": "365596ee73ee93b5b7ade3b41f03cc8006ae1dbabbe41bf05c2138ae5a7165c9",
+          "source_lines": [
+            {
+              "line": 20,
+              "text": "final class Session95Wedderburn {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "LocalCarrierDescentTheory",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/jordan/LocalCarrierDescentTheory.java",
+          "sha256": "07db2899a3c1a73fc9d864fd4d85035fad1043052937af413f0212860bd6e3ea",
+          "source_lines": [
+            {
+              "line": 33,
+              "text": "public final class LocalCarrierDescentTheory {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Existing family extended in place, one actual registered exact presentation;9 P7 tests,7809 independent matrix/variety checks; no physical selection.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "SpinGeometryAlgebra",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/algebra/concrete/SpinGeometryAlgebra.java",
+          "sha256": "01d641cc53f0c278a33c320173be88dc76f57666402042ccdaec338635f857ab",
+          "source_lines": [
+            {
+              "line": 13,
+              "text": "public final class SpinGeometryAlgebra extends ConcreteAlgebra<ChartAtlas> {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "EquivariantIndexAlgebra",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/algebra/concrete/EquivariantIndexAlgebra.java",
+          "sha256": "c1dbb96021e40464557ace4bb3993feb5bee5055266ebd470082f4953c673034",
+          "source_lines": [
+            {
+              "line": 17,
+              "text": "public final class EquivariantIndexAlgebra extends ConcreteAlgebra<IndexProblem> {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "LocalBRSTCohomologyAlgebra",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/algebra/concrete/LocalBRSTCohomologyAlgebra.java",
+          "sha256": "493f6d9878660bfd57b1276555d304f4f37996d77a75b2c6323a61afcf474aa1",
+          "source_lines": [
+            {
+              "line": 14,
+              "text": "public final class LocalBRSTCohomologyAlgebra extends ConcreteAlgebra<LocalBRSTCohomology> {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "FiniteDiracModuliAlgebra",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/algebra/concrete/FiniteDiracModuliAlgebra.java",
+          "sha256": "b93009ea7b170555924f914f497a6f1a332ea6acc3bdb12c974edffc51670d76",
+          "source_lines": [
+            {
+              "line": 17,
+              "text": "public final class FiniteDiracModuliAlgebra extends ConcreteAlgebra<FiniteDiracModuli> {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "ConcreteMathematics",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java",
+          "sha256": "7f95dcf66ab32c8f547b42439efab63601443dc91427fb4e6e81aa1d9609965e",
+          "source_lines": [
+            {
+              "line": 12,
+              "text": "public final class ConcreteMathematics implements IMathToolInitializer {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "CCDRFinitePathSession100Operations",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession100Operations.java",
+          "sha256": "44152fa631bb0f8c66757194c099c8c0ec1700b10a3491337a06aa08e755ddda",
+          "source_lines": [
+            {
+              "line": 39,
+              "text": "public final class CCDRFinitePathSession100Operations {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "DerivationIdentity",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/DerivationIdentity.java",
+          "sha256": "9898312c138127bfd943ff8ce3befd0d71f813a919f1329c8185360125935a33",
+          "source_lines": [
+            {
+              "line": 11,
+              "text": "public final class DerivationIdentity implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Covered by NativeTransitionAndResetTest 16/16 Maven tests (declared/comparator and absence scope, not native physical derivation).",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "LocalTransitionRequest",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/LocalTransitionRequest.java",
+          "sha256": "18d0350529a2b4a9879086854e89e9693d9aacc45874293202b86086bf040b22",
+          "source_lines": [
+            {
+              "line": 9,
+              "text": "public final class LocalTransitionRequest implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Covered by NativeTransitionAndResetTest 16/16 Maven tests (declared/comparator and absence scope, not native physical derivation).",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "ResetDifferentialInput",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/ResetDifferentialInput.java",
+          "sha256": "710b75946875062d3de7a2e49d0a2e9660175a84c3f8e501f10731e6552bb7c0",
+          "source_lines": [
+            {
+              "line": 9,
+              "text": "public final class ResetDifferentialInput implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Covered by NativeTransitionAndResetTest 16/16 Maven tests (declared/comparator and absence scope, not native physical derivation).",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "SpectralFlagRequest",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/SpectralFlagRequest.java",
+          "sha256": "46e1d9e50038928a024bdf374f6e6fb09c4a3088394096c6880944a681e9c74e",
+          "source_lines": [
+            {
+              "line": 8,
+              "text": "public final class SpectralFlagRequest implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "SpatialSpectralFlagTest12/12 via registered MathTool operations; conditional/declared rational-split scope.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "SpectralRestrictionRequest",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/SpectralRestrictionRequest.java",
+          "sha256": "aa9bd5e1b9d60ab17a876093e5d66a23fe83af41311bbdd4f10f223420b1b349",
+          "source_lines": [
+            {
+              "line": 8,
+              "text": "public final class SpectralRestrictionRequest implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "SpatialSpectralFlagTest12/12 via registered MathTool operations; conditional/declared rational-split scope.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "SpectralRestrictionCertificate",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/SpectralRestrictionCertificate.java",
+          "sha256": "da490d24aeacd2da6cf9e12eab39e0129acff650747d24f718bc77ae06ea892f",
+          "source_lines": [
+            {
+              "line": 9,
+              "text": "public final class SpectralRestrictionCertificate implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "SpatialSpectralFlagTest12/12 via registered MathTool operations; conditional/declared rational-split scope.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "AlgebraicResolution",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/linear/SymmetricTensorSelection.java",
+          "sha256": "0d2f43c930d7770ba807bc81fbde687ad6d7f3b9c04e0ef0e308a8ce55324526",
+          "source_lines": [
+            {
+              "line": 135,
+              "text": "public static final class AlgebraicResolution implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Nested constituent of the existing spectral engine; not a new algebra/registry/parallel engine. AlgebraicSpectralFlagTest11/11 and independent certificate checks executed.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "RootInterval",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/linear/SymmetricTensorSelection.java",
+          "sha256": "0d2f43c930d7770ba807bc81fbde687ad6d7f3b9c04e0ef0e308a8ce55324526",
+          "source_lines": [
+            {
+              "line": 126,
+              "text": "public static final class RootInterval implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Nested constituent of the existing spectral engine; not a new algebra/registry/parallel engine. AlgebraicSpectralFlagTest11/11 and independent certificate checks executed.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "ProjectorSum",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/linear/SymmetricTensorSelection.java",
+          "sha256": "0d2f43c930d7770ba807bc81fbde687ad6d7f3b9c04e0ef0e308a8ce55324526",
+          "source_lines": [
+            {
+              "line": 152,
+              "text": "public static final class ProjectorSum implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Nested constituent of the existing spectral engine; not a new algebra/registry/parallel engine. AlgebraicSpectralFlagTest11/11 and independent certificate checks executed.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "SpectralLimit",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/linear/SymmetricTensorSelection.java",
+          "sha256": "0d2f43c930d7770ba807bc81fbde687ad6d7f3b9c04e0ef0e308a8ce55324526",
+          "source_lines": [
+            {
+              "line": 121,
+              "text": "public static final class SpectralLimit extends RuntimeException {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Nested constituent of the existing spectral engine; not a new algebra/registry/parallel engine. AlgebraicSpectralFlagTest11/11 and independent certificate checks executed.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "ResetStateRequest",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/ResetStateRequest.java",
+          "sha256": "2bc035026096482c7a852aef3f036fa08bb3a66ab91c1134a75dc822f8d6e3b3",
+          "source_lines": [
+            {
+              "line": 7,
+              "text": "public final class ResetStateRequest implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Existing reset family extension; actual12-test reset cohort and195 independent checks. Generic declared maps only; no full native physical ResetMap claim.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "ResetStateCertificate",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/ResetStateCertificate.java",
+          "sha256": "2a9bb44a5772b050b11c1963ff881c196a4c557d4280362e725163ec4161290a",
+          "source_lines": [
+            {
+              "line": 9,
+              "text": "public final class ResetStateCertificate implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Existing reset family extension; actual12-test reset cohort and195 independent checks. Generic declared maps only; no full native physical ResetMap claim.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "ContentTransferRequest",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/ContentTransferRequest.java",
+          "sha256": "0e3e18720686b24c052fb78d4527ead63cb07ba1b47d49d1cdc95b297aea8510",
+          "source_lines": [
+            {
+              "line": 6,
+              "text": "public final class ContentTransferRequest implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Actual current103-test cohort,24 queue/history tests;15 actual composition attempts,380 word+2751 constituent independent checks. No new engine, native queue or physical closure.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "ContentTransferCertificate",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/ContentTransferCertificate.java",
+          "sha256": "5d7aedec74f3f056bf5a216a4a3f3617409dd32f5ad15eb35ad15bc1bfd36a5a",
+          "source_lines": [
+            {
+              "line": 7,
+              "text": "public final class ContentTransferCertificate implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Actual current103-test cohort,24 queue/history tests;15 actual composition attempts,380 word+2751 constituent independent checks. No new engine, native queue or physical closure.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "CascadeStepRequest",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+          "sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+          "source_lines": [
+            {
+              "line": 8,
+              "text": "public final class CascadeStepRequest implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Actual current103-test cohort,24 queue/history tests;15 actual composition attempts,380 word+2751 constituent independent checks. No new engine, native queue or physical closure.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "CascadeState",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+          "sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+          "source_lines": [
+            {
+              "line": 9,
+              "text": "public final class CascadeState implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "historical_runtime_status": "Actual current103-test cohort,24 queue/history tests;15 actual composition attempts,380 word+2751 constituent independent checks. No new engine, native queue or physical closure.",
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "ResetMapDefinition",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/ResetMapDefinition.java",
+          "sha256": "77dd641447305330b9c6621124fd64d8c4f00225308312876b27195aaeb56cd2",
+          "source_lines": [
+            {
+              "line": 8,
+              "text": "public final class ResetMapDefinition implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "SpatialTangentEmbedding",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/SpatialTangentEmbedding.java",
+          "sha256": "e1078419d67b2119fa6ede2de3535acd7296d2c67d84fa42833dbe262669d041",
+          "source_lines": [
+            {
+              "line": 9,
+              "text": "public final class SpatialTangentEmbedding implements Serializable {"
+            }
+          ]
+        }
+      ],
+      "source_scope": "Current lexical source inventory only;source presence is not execution or native derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "SourceFrameSelectionRequest",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/SourceFrameSelectionRequest.java",
+          "source_lines": [],
+          "sha256": "2b68e76ccb28768403557f35c01b642d819725b0377a2206243baaa2552745d6"
+        }
+      ],
+      "source_scope": "Lexical presence is not full execution or physical derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "S100Results",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+          "source_lines": [],
+          "sha256": "17100a009a8182de1809e5960cd7fed62daf7a4c05c01b01ac92a061a7246632"
+        }
+      ],
+      "source_scope": "Lexical presence is not full execution or physical derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    },
+    {
+      "name": "EventResults",
+      "found": true,
+      "files": [
+        {
+          "path": "groupimp/src/main/java/mathematics/topology/EventResults.java",
+          "source_lines": [],
+          "sha256": "c1de84677a3f0ee59355bd9a93ebe5fddaefbc50db908a525fb51c72e2aabfc1"
+        }
+      ],
+      "source_scope": "Lexical presence is not full execution or physical derivation.",
+      "current_runtime_evidence": "V2_B3_FULL_MAVEN.json;source presence alone is not whole-class branch coverage or native physics."
+    }
+  ],
+  "new_registered_operation_ids": [
+    "LocalCarrierAtlas.p7-matrix-presentation",
+    "NativeLocalDynamics.constraint-action",
+    "NativeLocalDynamics.locality-check",
+    "NativeLocalDynamics.source-frame-selection",
+    "NativeLocalDynamics.spectral-flag",
+    "NativeLocalDynamics.spectral-restriction",
+    "NativeLocalDynamics.transition-apply",
+    "NativeLocalDynamics.transition-compose",
+    "NativeLocalDynamics.update-law-inspect",
+    "NativeLocalDynamics.well-posedness-check",
+    "NativeResetDifferential.apply-reset",
+    "NativeResetDifferential.constraint-transport",
+    "NativeResetDifferential.differentiate",
+    "NativeResetDifferential.fibre-analysis",
+    "NativeResetDifferential.full-nullity",
+    "NativeResetDifferential.rank-comparison",
+    "NativeResetDifferential.spatial-kernel",
+    "NativeResetDifferential.validate-map"
+  ],
+  "spectral_wave_execution": "64 actual Maven tests;247 algebraic+248 rational/G7 independent checks; general algebraic flag frontier closed within declared bounds.",
+  "reset_wave_execution": "76 actual Maven tests;690 current-source independent checks over43 operation references. General nonlinear module and physical multi-field reset remain unresolved.",
+  "queue_wave_execution": "93 actual Maven tests and2177 fresh current-source independent checks over186 actual op references;2 new algebra families plus existing cascade extended in place, not3 new algebras.",
+  "history_domain_wave": "Actual103 Maven;5308 current-source exact checks over354 op refs; unchanged existing production math engine; explicit remaining physical intertwiner/finality gap.",
+  "P7_exact_matrix_wave": {
+    "source_commit": "7e37f3431d058fdba52381da277e6fcd42e131f3",
+    "Maven_tests": 112,
+    "P7_tests": 9,
+    "P7_exact_independent_checks": 7809,
+    "current_independent_total": 13117,
+    "existing_family": "EquivariantLocalCarrierDescentAlgebra",
+    "new_algebras": 0,
+    "new_engines": 0,
+    "actual_components": 17,
+    "classification": {
+      "MODULI": 14,
+      "DETERMINED": 2,
+      "OBSTRUCTED_EMPTY": 1
+    }
+  },
+  "current_runtime_evidence": {
+    "catalog": "V2_B3_CURRENT_RAW/catalog.tsv",
+    "execution": "V2_B3_FULL_MAVEN.json",
+    "actual_single_suite_methods": 258,
+    "operations": 5066,
+    "NativeLocalDynamics_operations": 9,
+    "NativeResetDifferential_operations": 8,
+    "regression": "V2_B3_REGRESSIONS.json",
+    "native_physical_arrows_newly_closed": 0
+  },
+  "B4_functional_supplement": {
+    "production_tree": "13358fe53ac8008d23652289a98373cb1722be60",
+    "test_tree": "03a3e99c6f8efe6d1efc00ee6c385ddfbc7a3a56",
+    "production_changed": false,
+    "new_test_class": "mathematics.jordan.Session101ResidualBoundaryTest",
+    "focused_methods": 270,
+    "regression_unique_methods": 116,
+    "regression_classes": 13,
+    "bounded_mutation_sites": 255,
+    "bounded_mutations_killed": 255,
+    "new_engines": 0,
+    "native_physical_arrows_newly_closed": 0
+  }
+}

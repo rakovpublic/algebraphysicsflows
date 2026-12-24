@@ -1,0 +1,495 @@
+{
+  "profile": "S101_SCOPED_EXACT_MATH_NOT_JAVA",
+  "checks": [
+    {
+      "id": "B.frame_orthonormal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.not_eigenframe",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.attains_minimum_despite_not_eigenframe",
+      "pass": true,
+      "detail": "[Fraction(1, 1), Fraction(66, 25), Fraction(59, 25)]"
+    },
+    {
+      "id": "B.minimal_axis_is_eigenvector",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.strict_comparator",
+      "pass": true,
+      "detail": "[Fraction(57, 25), Fraction(43, 25)]"
+    },
+    {
+      "id": "B.strict_value",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.metric_frame_orthonormal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.metric_sharp_not_raw_U",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.metric_Rayleigh_values",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_idempotent_0_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_commutes_0_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_rank_0_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_idempotent_0_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_commutes_0_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_rank_0_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_idempotent_0_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_commutes_0_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_rank_0_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_idempotent_1_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_commutes_1_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_rank_1_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_idempotent_1_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_commutes_1_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_rank_1_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_idempotent_2_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_commutes_2_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.projector_rank_2_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.tie_line_not_canonical",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.tie_cluster_canonical",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.G7_literal_restriction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.G7_non_eigenvector_changes_spectrum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.restriction_not_re_evaluation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.nonuniform_total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.nonuniform_tensor",
+      "pass": true,
+      "detail": "[Fraction(300, 1001), Fraction(3, 1001), Fraction(2700, 1001)]"
+    },
+    {
+      "id": "B.nonuniform_trace",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.nonuniform_axis",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.shortest_axis_differs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C.area22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C.phi_0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C.product_identity_0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C.phi_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C.product_identity_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C.phi_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C.product_identity_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C.threshold_0",
+      "pass": true,
+      "detail": "11/8"
+    },
+    {
+      "id": "C.threshold_3/11",
+      "pass": true,
+      "detail": "1"
+    },
+    {
+      "id": "C.threshold_1/2",
+      "pass": true,
+      "detail": "11/16"
+    },
+    {
+      "id": "C.old_phi",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C.old_chi_comparator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.full_kernel_dim_-3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.spatial_kernel_dim_-3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.graph_vector_-3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.intersection_rank_-3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.full_kernel_dim_-2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.spatial_kernel_dim_-2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.graph_vector_-2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.intersection_rank_-2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.full_kernel_dim_-1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.spatial_kernel_dim_-1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.graph_vector_-1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.intersection_rank_-1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.full_kernel_dim_0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.spatial_kernel_dim_0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.graph_vector_0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.intersection_rank_0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.full_kernel_dim_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.spatial_kernel_dim_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.graph_vector_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.intersection_rank_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.full_kernel_dim_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.spatial_kernel_dim_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.graph_vector_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.intersection_rank_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.full_kernel_dim_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.spatial_kernel_dim_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.graph_vector_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.intersection_rank_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.x_squared_singular_fibre",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "D.absolute_value_one_sided_slopes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "E.conditional_split_rank_set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "E.conditional_split_no2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "E.nonidentity_holonomy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "E.nonidentity_preserves_plane",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "B.monotone_time_distinct_generators",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F.circle_zero_0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F.circle_zero_1/2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F.periodic_unprojected_zero_internal_dimension",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "F.reflection_derivative_sign",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "CONT.inclusion_injective",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "CONT.noncoordinate_spatial_nullity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "CONT.coordinate_spatial_nullity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "CONT.same_full_nullity_despite_different_spatial_nullities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "CONT.nonunit_injective_inclusion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "CONT.translation_semigroup",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "CONT.translation_identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "CONT.linear_constraint_invariance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "CONT.noninvariant_linear_constraint",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 97,
+  "total": 97,
+  "java_executed": false,
+  "p7_actual_matrices_recomputed": false,
+  "production_mutation_suite_run": false
+}

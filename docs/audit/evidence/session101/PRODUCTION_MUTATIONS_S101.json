@@ -1,0 +1,16 @@
+{
+  "rounds": [
+    "PRODUCTION_MUTATION_ROUND1_S101.json",
+    "PRODUCTION_MUTATION_ROUND2_S101.json"
+  ],
+  "unique_generated": 89,
+  "unique_executed": 87,
+  "assertion_killed": 83,
+  "survived": 4,
+  "no_coverage": 2,
+  "timed_out": 0,
+  "T8390_full_acceptance": false,
+  "source_java_tree": "03222e375112294f47e08dec7f11617ab8a71f33",
+  "input_cases_are_code_mutants": false,
+  "deduplication": "Same89 source/class/method/descriptor/operator/bytecode-index/block identities; retests not summed. Current per-mutant outcomes are round2."
+}

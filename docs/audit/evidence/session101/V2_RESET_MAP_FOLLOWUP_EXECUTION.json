@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "scope": "ACTUAL18_METHOD_CHANGED_CLASS_PLUS211_UNCHANGED_REUSED_METHODS; NOT_A_SINGLE229_TEST_RUN",
+  "started_utc": "2026-12-23T10:33:44Z",
+  "full_170_acceptance": false,
+  "unchanged_reuse_source_check": {
+    "production_tree": "b5bf2b671a39ecd925da4b47beeb9bb953824cec",
+    "changed_test_files_only": [
+      "groupimp/src/test/java/mathematics/jordan/PolynomialResetContractTest.java"
+    ],
+    "other_inputs_byte_identical": true
+  },
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-o",
+    "-B",
+    "-Dstyle.color=never",
+    "-Dmaven.compiler.useIncrementalCompilation=false",
+    "-Dtest=PolynomialResetContractTest",
+    "-DargLine=-Xmx1g",
+    "-DforkCount=1",
+    "-DreuseForks=false",
+    "test"
+  ],
+  "before": {
+    "commit": "e2e128a545b9e6847dc019d9a636953eeca43805",
+    "root_tree": "b8730509ed3899059f5b63a1dfc56f8cbeabb4dd",
+    "production_tree": "b5bf2b671a39ecd925da4b47beeb9bb953824cec",
+    "test_tree": "01e09afb55b03448052171fcd0bc91e425916b9f",
+    "differs_from_commit": [],
+    "aggregate_sha256": "a3853feb37b75720265e411adc4a498b6521d310ff41f80ca4536e685918a222"
+  },
+  "maven_pid": 769,
+  "exit_code": 0,
+  "suites": [
+    {
+      "name": "mathematics.jordan.PolynomialResetContractTest",
+      "tests": "18",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "2.235"
+    }
+  ],
+  "new_slice_tests": {
+    "tests": 18,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "after": {
+    "commit": "e2e128a545b9e6847dc019d9a636953eeca43805",
+    "root_tree": "b8730509ed3899059f5b63a1dfc56f8cbeabb4dd",
+    "production_tree": "b5bf2b671a39ecd925da4b47beeb9bb953824cec",
+    "test_tree": "01e09afb55b03448052171fcd0bc91e425916b9f",
+    "differs_from_commit": [],
+    "aggregate_sha256": "a3853feb37b75720265e411adc4a498b6521d310ff41f80ca4536e685918a222"
+  },
+  "source_inputs_unchanged": true,
+  "log_sha256": "7bb83f0593e608c2cadbfae18b278128e1c93a9b8e6835ba54d8e17e3e7c010f",
+  "latest_unique_methods": 229,
+  "reuse_counts": {
+    "prior_actual_cohort": 228,
+    "old_replaced_class_methods": 17,
+    "new_actual_class_methods": 18,
+    "unchanged_reused_methods": 211
+  },
+  "finished_utc": "2026-12-23T10:36:00Z"
+}

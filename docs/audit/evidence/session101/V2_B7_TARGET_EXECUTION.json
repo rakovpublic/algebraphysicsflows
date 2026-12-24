@@ -1,0 +1,80 @@
+{
+  "status": "PASS_SIX_TARGETED_METHODS_NOT_FULL_SUITE",
+  "evidence_epoch": "B7",
+  "full_suite_deferred_to_session_end": true,
+  "full_170_acceptance": false,
+  "positive_native_verifier_implemented": false,
+  "source_commit": "de3a9dc899cab51ae21c739be2bf00f511dca718",
+  "production_tree": "c06c617fdae2acdbbb0e2db7d0634cd6b54782fa",
+  "test_tree": "75ecbf04e062b4bee6c598c958366ed55cca925b",
+  "source_digest": "8efeced01a7663ae2c8b1046dc46b7f32d84d93733496f036b4293551c816471",
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-B",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-DargLine=-Xmx1g",
+    "-DforkCount=1",
+    "-DreuseForks=false",
+    "-Dtest=FermionicMissingInputContractTest,FermionicCircleDomainTest#JGammaDiracAndLocalFermionDescentDoNotInventInputs,Session100CriticalDerivationTest#fermionicRealizationAndChiral",
+    "test"
+  ],
+  "exit_code": 0,
+  "log_sha256": "f0a051aa8c74f1cecea15e11c0161ab47111d3c7270b72a249c561220f69fea5",
+  "suites": [
+    {
+      "name": "mathematics.jordan.FermionicCircleDomainTest",
+      "methods": [
+        "JGammaDiracAndLocalFermionDescentDoNotInventInputs"
+      ],
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "problems": []
+    },
+    {
+      "name": "mathematics.jordan.FermionicMissingInputContractTest",
+      "methods": [
+        "nativeAuditKeepsTwelveSeparateBlockedInputRecords",
+        "reboundNativeExtensionPromotionOrErasedPrerequisitesReject",
+        "legacyStatusAndExplicitDiracInputTerminalCoexist",
+        "reboundDiracInputClaimsCannotSupplyMissingPhysics"
+      ],
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "problems": []
+    },
+    {
+      "name": "mathematics.jordan.Session100CriticalDerivationTest",
+      "methods": [
+        "fermionicRealizationAndChiral"
+      ],
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "problems": []
+    }
+  ],
+  "totals": {
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "compiled_sha256": "c919f34f9065e56568f2f5f6fe19394da3484d4128e2a07554de2b86c41bc84f",
+  "raw_exports": {
+    "docs/audit/evidence/session101/V2_B7_RAW/jgd-input.json": {
+      "sha256": "23c3d0694d0f149ae3e820e54cc937a87a993cd1b6f2225f98459c1e1abb7915",
+      "bytes": 1580
+    },
+    "docs/audit/evidence/session101/V2_B7_RAW/native-route.json": {
+      "sha256": "0082f4c1a5becc4410f48529b98d03743dfa7f47d78523ac6bc5f5a5e88e54ee",
+      "bytes": 3809827
+    }
+  },
+  "source_inputs_unchanged": true
+}

@@ -1,0 +1,11 @@
+{
+ "task": "T7565",
+ "preceding_terminal": "14/14",
+ "prereg_src_main_changes": 0,
+ "source_gaps": [
+  "no bulk field equation in the source (UPDATE_LAW_ABSENT)",
+  "no content evolution law",
+  "no G_k recurrence beyond RS 5->4"
+ ],
+ "s96_reproduction": "PASS for verifier/mutants/independent and 4 of 6 Maven chunks; 2 chunks inherited (outage), re-run at S97 head"
+}

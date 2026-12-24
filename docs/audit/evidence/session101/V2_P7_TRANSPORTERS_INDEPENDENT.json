@@ -1,0 +1,134 @@
+{
+  "profile": "INDEPENDENT_EXACT_FIVE_TYPED_TRANSPORTER_CANDIDATES",
+  "input_sha256": "c90acd9f9ca4851de4d503eabbd4a71ad91b8ffd962d2ace007979ce2361cb00",
+  "paths_sha256": "f401c3d39d55eee249000c202c5f3b697aaaecf3718c2e2fc844001f61568491",
+  "orientation_sha256": "02a46f237f6206d3c1d1d3dc1bcc8d9ae13e4795ec03cf7b957bd3d2862a6e3e",
+  "matrices_sha256": "b3e3857e9100387a2b9cd8838b4c418ee5b7974ca0597fec6577e3d4e6f4e4e4",
+  "producer": {
+    "operation_id": "LocalCarrierAtlas.p7-transporter-comparison",
+    "run_id": "LocalCarrierAtlas.p7-transporter-comparison:664",
+    "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
+    "input_hash": "dc6ef7a8c2b29d3ad13d7fc124954f54b6c96cb6fad7725a4ccb8319bbc95521",
+    "output_hash": "cf5ce6a2dbfa2cd354c0727ea74455643d2b89f70b80b7b811c4d1e42ce1d97c",
+    "payload_sha256": "59b4cbf4109b5c657639aeb3220d08b064b05132cb02a78c468ff2f7936e2ce6",
+    "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+    "region": "P7-S99",
+    "provenance": "NATIVE"
+  },
+  "checks": 2763,
+  "failures": 0,
+  "edge_count": 129,
+  "fold_raw_target_matches": 2,
+  "fold_raw_target_mismatches": 127,
+  "sigma_requested_Q_target_matches": 2,
+  "polar_defined": 127,
+  "polar_singular_undefined": 2,
+  "native_self_intertwiner_spaces": [
+    {
+      "component": "0:0",
+      "dimension": 25,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "1:0",
+      "dimension": 11,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "2:0",
+      "dimension": 25,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "3:0",
+      "dimension": 25,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "4:0",
+      "dimension": 11,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "5:0",
+      "dimension": 25,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "6:0",
+      "dimension": 25,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "7:0",
+      "dimension": 5,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "8:0",
+      "dimension": 11,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "9:0",
+      "dimension": 11,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "10:0",
+      "dimension": 25,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "10:1",
+      "dimension": 25,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "11:0",
+      "dimension": 25,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "12:0",
+      "dimension": 25,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "13:0",
+      "dimension": 25,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "14:0",
+      "dimension": 5,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    },
+    {
+      "component": "15:0",
+      "dimension": 2,
+      "nonzero_singular_rank": 1,
+      "classification": "MODULI_OF_SELF_INTERTWINERS"
+    }
+  ],
+  "family_ideal_gap": "parameterized intertwiner-family ideal not expanded/solved; T8327 remains partial",
+  "elapsed_seconds": 3.925,
+  "uses_Java_expected_values": false,
+  "full_170_acceptance": false
+}

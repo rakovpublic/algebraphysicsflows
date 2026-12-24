@@ -1,0 +1,65 @@
+{
+  "profile": "S101_SPECTRAL_WAVE_MAVEN_ACTUAL",
+  "source_commit": "6857a1c5f544e04183f882ebd8b8670c4a085f68",
+  "source_tree": "0cbfba06c69565d630a569b9a7a98c035cd1664b",
+  "java_source_tree": "d1c318b6d5eac79024f473834dc4bdd929cc5140",
+  "module_root": "groupimp in immutable verification checkout",
+  "command": "bash tools/session101/maven101.sh -o -B -Dtest=SpatialSpectralFlagTest,NativeTransitionAndResetTest,Session101SafeguardsTest,Session100CriticalDerivationTest test",
+  "exit_code": 0,
+  "tests": 53,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "classes": {
+    "SpatialSpectralFlagTest": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "NativeTransitionAndResetTest": {
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "Session101SafeguardsTest": {
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "Session100CriticalDerivationTest": {
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "new_slice_tests": {
+    "tests": 16,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "spectral_tests": {
+    "tests": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "stdout_sha256": "9dd45c4c08af8b52043c5bf3955dda34b561129fbc88db6e81d52b46a64c7f22",
+  "source_observations": "SPECTRAL_OPERATION_OBSERVATIONS_S101.jsonl",
+  "source_observations_sha256": "33ff14bc6a6d655cb949b4c28192ee378d4bc4bc307d49515bb14989b637e7c6",
+  "observations_contain_actual_operation_run_ids": true,
+  "environment": {
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "MAVEN_HOME": "/tmp/ccdr-java-toolchain/maven",
+    "Java": "17.0.21.1",
+    "Maven": "3.9.11",
+    "manual_javac": false
+  },
+  "CI": "CI_NOT_RUN",
+  "resource_measurement": "Maven wall time in captured log; peak memory not measured, not claimed",
+  "remaining_scope": "No full170 acceptance; no general algebraic spectral extension or mutation acceptance"
+}

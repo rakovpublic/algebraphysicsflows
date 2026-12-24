@@ -1,0 +1,451 @@
+{
+  "profile": "INDEPENDENT_NINE_REQUESTED_C_SEMANTIC_REJECTION_CLASSES",
+  "status": "PASS_SCOPED",
+  "checks": [
+    {
+      "id": "unique_queue_labels",
+      "pass": true
+    },
+    {
+      "id": "required_records",
+      "pass": true
+    },
+    {
+      "id": "run1.expected_exit",
+      "pass": true
+    },
+    {
+      "id": "run1.report_exists",
+      "pass": true
+    },
+    {
+      "id": "run1.all_checks_pass",
+      "pass": true
+    },
+    {
+      "id": "run2.expected_exit",
+      "pass": true
+    },
+    {
+      "id": "run2.report_exists",
+      "pass": true
+    },
+    {
+      "id": "run2.all_checks_pass",
+      "pass": true
+    },
+    {
+      "id": "silent_queue.operands_imply_rejection",
+      "pass": true
+    },
+    {
+      "id": "run3.expected_exit",
+      "pass": true
+    },
+    {
+      "id": "run3.report_exists",
+      "pass": true
+    },
+    {
+      "id": "run3.exact_failure_observed",
+      "pass": true
+    },
+    {
+      "id": "mixed_policy.incompatible_raw_operands",
+      "pass": true
+    },
+    {
+      "id": "mixed_policy.actual_java_rejected",
+      "pass": true
+    },
+    {
+      "id": "run4.expected_exit",
+      "pass": true
+    },
+    {
+      "id": "run4.report_exists",
+      "pass": true
+    },
+    {
+      "id": "run4.exact_failure_observed",
+      "pass": true
+    },
+    {
+      "id": "cross_region_merge.incompatible_raw_operands",
+      "pass": true
+    },
+    {
+      "id": "cross_region_merge.actual_java_rejected",
+      "pass": true
+    },
+    {
+      "id": "run5.expected_exit",
+      "pass": true
+    },
+    {
+      "id": "run5.report_exists",
+      "pass": true
+    },
+    {
+      "id": "run5.exact_failure_observed",
+      "pass": true
+    },
+    {
+      "id": "default_tie_order.operands_imply_rejection",
+      "pass": true
+    },
+    {
+      "id": "run6.expected_exit",
+      "pass": true
+    },
+    {
+      "id": "run6.report_exists",
+      "pass": true
+    },
+    {
+      "id": "run6.exact_failure_observed",
+      "pass": true
+    },
+    {
+      "id": "loss_equals_capacity_auto_fire.operands_imply_rejection",
+      "pass": true
+    },
+    {
+      "id": "run7.expected_exit",
+      "pass": true
+    },
+    {
+      "id": "run7.report_exists",
+      "pass": true
+    },
+    {
+      "id": "run7.exact_failure_observed",
+      "pass": true
+    },
+    {
+      "id": "loss_below_capacity_without_policy.operands_imply_rejection",
+      "pass": true
+    },
+    {
+      "id": "run8.expected_exit",
+      "pass": true
+    },
+    {
+      "id": "run8.report_exists",
+      "pass": true
+    },
+    {
+      "id": "run8.exact_failure_observed",
+      "pass": true
+    },
+    {
+      "id": "event_without_reset.operands_imply_rejection",
+      "pass": true
+    },
+    {
+      "id": "run9.expected_exit",
+      "pass": true
+    },
+    {
+      "id": "run9.report_exists",
+      "pass": true
+    },
+    {
+      "id": "run9.exact_failure_observed",
+      "pass": true
+    },
+    {
+      "id": "old_state_used_as_post.actual_java_rejected",
+      "pass": true
+    },
+    {
+      "id": "old_state_used_as_post.operands_imply_rejection",
+      "pass": true
+    },
+    {
+      "id": "run10.expected_exit",
+      "pass": true
+    },
+    {
+      "id": "run10.report_exists",
+      "pass": true
+    },
+    {
+      "id": "run10.exact_failure_observed",
+      "pass": true
+    },
+    {
+      "id": "shortest_axis_substitution.distinct_axis",
+      "pass": true
+    },
+    {
+      "id": "shortest_axis_substitution.actual_alternative_rejected",
+      "pass": true
+    },
+    {
+      "id": "shortest_axis_substitution.operands_imply_rejection",
+      "pass": true
+    },
+    {
+      "id": "run11.expected_exit",
+      "pass": true
+    },
+    {
+      "id": "run11.report_exists",
+      "pass": true
+    },
+    {
+      "id": "run11.exact_failure_observed",
+      "pass": true
+    },
+    {
+      "id": "all_nine_requested_semantic_classes",
+      "pass": true
+    }
+  ],
+  "passed": 50,
+  "total": 50,
+  "entries": [
+    {
+      "semantic_class": "silent_queue",
+      "observed_case": "missing-policy",
+      "kind": "DECLARED_MODEL_CLAIM_FALSIFIER_NOT_PIT_BYTECODE",
+      "raw_observation_sha256": "a9636b8065a585cb247f1942d83268fb66a6b3c009277bfff5f2bb7d54cea514",
+      "independent_derivation": "No policy operand exists; no default queue can enable this candidate.",
+      "falsifier_run": 2,
+      "actual_checker_exit": 1
+    },
+    {
+      "semantic_class": "mixed_policy",
+      "observed_case": "mixed-policy",
+      "kind": "ACTUAL_JAVA_REJECTION_AND_CANONICALLY_REBOUND_SYNTHETIC_NONEMPTY_MERGE_FALSIFIER",
+      "independent_derivation": "Exact policy hashes/local regions must agree, independently rebuilt constituent states and word-domain checks pass.",
+      "falsifier_run": 3,
+      "actual_checker_exit": 1
+    },
+    {
+      "semantic_class": "cross_region_merge",
+      "observed_case": "cross-region",
+      "kind": "ACTUAL_JAVA_REJECTION_AND_CANONICALLY_REBOUND_SYNTHETIC_NONEMPTY_MERGE_FALSIFIER",
+      "independent_derivation": "Exact policy hashes/local regions must agree, independently rebuilt constituent states and word-domain checks pass.",
+      "falsifier_run": 4,
+      "actual_checker_exit": 1
+    },
+    {
+      "semantic_class": "default_tie_order",
+      "observed_case": "tie-RETURN_TIE_SET",
+      "kind": "DECLARED_MODEL_CLAIM_FALSIFIER_NOT_PIT_BYTECODE",
+      "raw_observation_sha256": "ea31e2910fe301c05a2366931807811b633882526eabfb76cb84f1df87f15bb9",
+      "independent_derivation": "An unresolved multi-element tie set supplies no selected word.",
+      "falsifier_run": 5,
+      "actual_checker_exit": 1
+    },
+    {
+      "semantic_class": "loss_equals_capacity_auto_fire",
+      "observed_case": "loss-equals-capacity-STRICT_ABOVE",
+      "kind": "DECLARED_MODEL_CLAIM_FALSIFIER_NOT_PIT_BYTECODE",
+      "raw_observation_sha256": "3f4959dd9c418bc01101bdc56782bb00d48f2f25d212feea5ea906adce64dae2",
+      "independent_derivation": {
+        "phi": "2/5",
+        "loss_fraction": "2/5",
+        "post_chi": "1",
+        "strict_above_one": false
+      },
+      "falsifier_run": 6,
+      "actual_checker_exit": 1
+    },
+    {
+      "semantic_class": "loss_below_capacity_without_policy",
+      "observed_case": "loss-below-capacity-no-policy",
+      "kind": "DECLARED_MODEL_CLAIM_FALSIFIER_NOT_PIT_BYTECODE",
+      "raw_observation_sha256": "188d3d28098cbe329fc4cd7374e835c755fce8e2c81d632ab4a6f1a8deae5dd0",
+      "independent_derivation": "Loss below the independently computed geometric capacity does not supply a missing event policy.",
+      "falsifier_run": 7,
+      "actual_checker_exit": 1
+    },
+    {
+      "semantic_class": "event_without_reset",
+      "observed_case": "missing-reset",
+      "kind": "DECLARED_MODEL_CLAIM_FALSIFIER_NOT_PIT_BYTECODE",
+      "raw_observation_sha256": "41080bc997d4befe6d9f8346857453c014eafba856e61fb87044ecc45cd66ed7",
+      "independent_derivation": "No actual reset/constraint producer exists, so no event-history element can be certified.",
+      "falsifier_run": 8,
+      "actual_checker_exit": 1
+    },
+    {
+      "semantic_class": "old_state_used_as_post",
+      "observed_case": "old-state-as-post",
+      "kind": "DECLARED_MODEL_CLAIM_FALSIFIER_NOT_PIT_BYTECODE",
+      "raw_observation_sha256": "0a6c42f1480cbbaa0b509447ace5860f75415d823ec5af1542603f48e4b625e5",
+      "independent_derivation": "Rebuild post-state coordinates/content/trigger snapshot from the actual reset and transfer; it differs from the pre-state commitment.",
+      "falsifier_run": 9,
+      "actual_checker_exit": 1
+    },
+    {
+      "semantic_class": "shortest_axis_substitution",
+      "observed_case": "explicit-nonshortest-axis",
+      "kind": "DECLARED_MODEL_CLAIM_FALSIFIER_NOT_PIT_BYTECODE",
+      "raw_observation_sha256": "99aa8ca524087215ab2758b3cf5887c9221d6cee71117d6d3eb22f70411d88bc",
+      "independent_derivation": "Recompute V,A,Vprime,Aprime for the explicitly supplied axis and actual reset; replacing it by argmin(length) changes phi and fails geometry intertwining.",
+      "falsifier_run": 10,
+      "actual_checker_exit": 1
+    }
+  ],
+  "runs": [
+    {
+      "kind": "queue",
+      "input_sha256": "5fa5019842d81d722d2915425a5637e32f19d9e177555c9141c6aec474ec438d",
+      "checker_sha256": "dc6360fce53f5551c8f363aa3cc174338f7d6425d3cea89c307c628107bc676c",
+      "exit_code": 0,
+      "report_sha256": "1518ecc9f71571bfac7a0823aa526b5175e5cee810e74a5eda7d35ea92f8fb37",
+      "failed_ids": [],
+      "checks": 1831,
+      "constituent_checks": null,
+      "claim_falsifier_not_production_mutant": false
+    },
+    {
+      "kind": "history",
+      "input_sha256": "5198884eba4d3e9c845530ddbb6eeb6427f7bbd715aa12c44dca1f4df0925fa3",
+      "checker_sha256": "08c7b2f94ea02300f3c12372919c49e8bb336e5f4d5e536f78dd298c1a85aaba",
+      "exit_code": 0,
+      "report_sha256": "e7bf6ecf82aa96c8609cf9fa1cbcd9e048abd80c1672ff30b3925e4aaf1e99b4",
+      "failed_ids": [],
+      "checks": 380,
+      "constituent_checks": 2801,
+      "claim_falsifier_not_production_mutant": false
+    },
+    {
+      "kind": "queue",
+      "input_sha256": "0aafeeaacd051ce0f2fc713d7c615160e90e0611d8f6308ba3cea99f3e55d33c",
+      "checker_sha256": "dc6360fce53f5551c8f363aa3cc174338f7d6425d3cea89c307c628107bc676c",
+      "exit_code": 1,
+      "report_sha256": "d3e8ab1ce84b324dcd6e97bbbc10212d3c2669ab7b69ebf249164e9932100f52",
+      "failed_ids": [
+        "missing-policy.exact_policy_outcome"
+      ],
+      "checks": 50,
+      "constituent_checks": null,
+      "claim_falsifier_not_production_mutant": true
+    },
+    {
+      "kind": "history",
+      "input_sha256": "0208495992948ce576fa5e07b06e49e11d0f6a899f24fadd2a9b69f68d7edb04",
+      "checker_sha256": "08c7b2f94ea02300f3c12372919c49e8bb336e5f4d5e536f78dd298c1a85aaba",
+      "exit_code": 1,
+      "report_sha256": "845e393362502b27dc3b2616474bf1d6fc51074ce59a59589c79d7b0f710906f",
+      "failed_ids": [
+        "mixed-policy.acceptance_recomputed",
+        "mixed-policy.output.valid_word"
+      ],
+      "checks": 391,
+      "constituent_checks": 2913,
+      "claim_falsifier_not_production_mutant": true
+    },
+    {
+      "kind": "history",
+      "input_sha256": "ef799f72d7dfc191aa89569b296ce0a4446d0ee3f339765c65b7dc217d458048",
+      "checker_sha256": "08c7b2f94ea02300f3c12372919c49e8bb336e5f4d5e536f78dd298c1a85aaba",
+      "exit_code": 1,
+      "report_sha256": "5565cbb378b6e3edea5ba1524df5db0ddf216d34af892f831192b71220d298a2",
+      "failed_ids": [
+        "cross-region.acceptance_recomputed",
+        "cross-region.output.valid_word"
+      ],
+      "checks": 391,
+      "constituent_checks": 2913,
+      "claim_falsifier_not_production_mutant": true
+    },
+    {
+      "kind": "queue",
+      "input_sha256": "2530d403d75dbd4f71347d18a6f24af08f94368bcea7914aa347750c7aea33fd",
+      "checker_sha256": "dc6360fce53f5551c8f363aa3cc174338f7d6425d3cea89c307c628107bc676c",
+      "exit_code": 1,
+      "report_sha256": "85544f3ac80b390c5ef7c9254e37081c7e406b1ab7c50b29d2216dfdef06dd00",
+      "failed_ids": [
+        "tie-RETURN_TIE_SET.exact_policy_outcome"
+      ],
+      "checks": 50,
+      "constituent_checks": null,
+      "claim_falsifier_not_production_mutant": true
+    },
+    {
+      "kind": "queue",
+      "input_sha256": "a156636f19a89f4ee412f372332e5790fa5a41ace2171ae3aff55b9297e4d793",
+      "checker_sha256": "dc6360fce53f5551c8f363aa3cc174338f7d6425d3cea89c307c628107bc676c",
+      "exit_code": 1,
+      "report_sha256": "adc20cc561295fa170896b141df0e1e67c906256a53da203e56d0f96ace1320f",
+      "failed_ids": [
+        "loss-equals-capacity-STRICT_ABOVE.exact_policy_outcome"
+      ],
+      "checks": 50,
+      "constituent_checks": null,
+      "claim_falsifier_not_production_mutant": true
+    },
+    {
+      "kind": "queue",
+      "input_sha256": "b2cfea3f413c19867bae942a82235eacd20989814bc527cc02888982f3141020",
+      "checker_sha256": "dc6360fce53f5551c8f363aa3cc174338f7d6425d3cea89c307c628107bc676c",
+      "exit_code": 1,
+      "report_sha256": "b77211a0c52ab4e1bf274b8e1d85c2211ad87cd6da8f10f7730cc0bd39a88c94",
+      "failed_ids": [
+        "loss-below-capacity-no-policy.exact_policy_outcome"
+      ],
+      "checks": 50,
+      "constituent_checks": null,
+      "claim_falsifier_not_production_mutant": true
+    },
+    {
+      "kind": "queue",
+      "input_sha256": "45e20fac63cf79806365337da62e1e88804c174111bf1b21b5c8a9f1ef8d1a96",
+      "checker_sha256": "dc6360fce53f5551c8f363aa3cc174338f7d6425d3cea89c307c628107bc676c",
+      "exit_code": 1,
+      "report_sha256": "fabd1839b6b27547bead8b21ae863d1dc87b32b61a6b8e52b2e325f873bdc76b",
+      "failed_ids": [
+        "missing-reset.exact_policy_outcome"
+      ],
+      "checks": 34,
+      "constituent_checks": null,
+      "claim_falsifier_not_production_mutant": true
+    },
+    {
+      "kind": "queue",
+      "input_sha256": "615fe5573237903f36dd78b9024bc29fc64a5bd84bccb4305d2182b4e4fa7ef2",
+      "checker_sha256": "dc6360fce53f5551c8f363aa3cc174338f7d6425d3cea89c307c628107bc676c",
+      "exit_code": 1,
+      "report_sha256": "d05c635223991a259c257cbd414c3f302110562d21ee0dc3e7a068e3e6b2f2b8",
+      "failed_ids": [
+        "old-state-as-post.actual_state_snapshots"
+      ],
+      "checks": 57,
+      "constituent_checks": null,
+      "claim_falsifier_not_production_mutant": true
+    },
+    {
+      "kind": "queue",
+      "input_sha256": "c4a73a53d49b7cf5dde871b0e00a799bae44a3a21e98f0a047fab3b97913c6f4",
+      "checker_sha256": "dc6360fce53f5551c8f363aa3cc174338f7d6425d3cea89c307c628107bc676c",
+      "exit_code": 1,
+      "report_sha256": "fda8541d87618231655c97bdc17e690885529c7ac6cef1bfd487e7dc40d3730d",
+      "failed_ids": [
+        "explicit-nonshortest-axis.capacity_ratio_recomputed",
+        "explicit-nonshortest-axis.actual_post_trigger",
+        "explicit-nonshortest-axis.actual_state_snapshots",
+        "explicit-nonshortest-axis.exact_policy_outcome",
+        "explicit-nonshortest-axis.no_history_from_disabled_candidate"
+      ],
+      "checks": 57,
+      "constituent_checks": null,
+      "claim_falsifier_not_production_mutant": true
+    }
+  ],
+  "uses_Java_expected_values": false,
+  "production_bytecode_mutants_counted_here": 0,
+  "scope": "Current explicitly declared finite queue/reset/transfer model and all nine listed T8293 semantic classes; claim falsifiers are NOT extra production PIT mutants. No native physics/full-session acceptance.",
+  "input_hashes": {
+    "session101-b6-corrupted-state.json": "a4f52458f2ddd921f86d512da91d03de914cd505f7e3b1827eaab37e9b0b0a77",
+    "session101-b6-semantic-observations.jsonl": "ee85e846a863acd96b16abddeb53f34224b8df4cbbcc35b7a177957ced68a836",
+    "session101-history-observations.jsonl": "30bae8eed312b25decf751454773c1e55bbe530dd399288f0d278b1ff85b6d91",
+    "session101-queue-observations.jsonl": "fb2ffed5b16db8a656dfcbc7cfd31354d8b881e516bb47b50536d3139469b9f4"
+  },
+  "full_170_acceptance": false
+}

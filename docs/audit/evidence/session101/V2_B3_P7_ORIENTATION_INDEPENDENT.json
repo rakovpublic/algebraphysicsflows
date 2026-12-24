@@ -1,0 +1,32 @@
+{
+  "profile": "INDEPENDENT_EXACT_ORIENTATION_BASES_AND_FOLD_CARRIER_AUDIT",
+  "input_sha256": "ed3c0b6381f56fe0f7e2e5ac7a567017230ca41978f7129f9356361eb5d6a808",
+  "path_observations_sha256": "b9551aa5b6f9970059f12799571de559f50104d422faacbc1c31efec3056703a",
+  "checks": 3356,
+  "failures": 0,
+  "producer": {
+    "operation_id": "LocalCarrierAtlas.p7-orientation-system",
+    "run_id": "LocalCarrierAtlas.p7-orientation-system:1",
+    "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
+    "input_hash": "dc6ef7a8c2b29d3ad13d7fc124954f54b6c96cb6fad7725a4ccb8319bbc95521",
+    "output_hash": "576b2588df09f22cca99cb7012c2127d20d2c75babd6ca6c8678f25fd9f24145",
+    "payload_sha256": "88ece4a4f16eee2af3fd554d35594869f55cbe4cfd7fae54d45994ca1d7d09d6",
+    "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+    "region": "P7-S99",
+    "provenance": "NATIVE"
+  },
+  "actual_local_edge_objects": 129,
+  "raw_target_matching_fold_maps": 2,
+  "raw_target_mismatching_fold_maps": 127,
+  "overlap_graph": {
+    "vertices": 129,
+    "edges": 350,
+    "components": 17,
+    "constant_Z2_H1_rank": 238,
+    "native_transition_class": "UNDEFINED_NOT_ZERO"
+  },
+  "elapsed_seconds": 4.067,
+  "uses_Java_expected_values": false,
+  "independent_scope": "actual spin/vector reversal matrices and real2-centre span; complete Lie-centralizer dimensions are existing-engine observations, not independently recomputed here",
+  "full_170_acceptance": false
+}

@@ -4,12 +4,14 @@ import mathematics.linear.*;
 import mathematics.structures.FiniteBlockK0;
 import mathematics.numbers.*;
 import mathematics.core.MathFailure;
+import mathematics.topology.FiniteSpectralTripleCertificate;
 import java.math.BigInteger;
 
 public final class ComplexOperatorAlgebra extends ConcreteAlgebra<ComplexOperator>{
     public final Algebra<ComplexRationalMatrix> matrices=carrier("GaussianMatrix(Qi)",ComplexRationalMatrix.class,"Finite exact Gaussian-rational matrices",a->true);
     public final Algebra<FiniteComplexSpectralTriple> triples=carrier("FiniteComplexSpectralTriple",FiniteComplexSpectralTriple.class,"Finite supplied complex spectral geometry",a->true);
     public final Algebra<FiniteComplexRealStructure> realStructures=carrier("FiniteComplexRealStructure",FiniteComplexRealStructure.class,"Antiunitary U K and standard KO signs",a->true);
+    public final Algebra<FiniteSpectralTripleCertificate> spectralCertificates=carrier("SuppliedFiniteSpectralCertificate",FiniteSpectralTripleCertificate.class,"Exact supplied finite-data verification and basis covariance;never a native fermion or analytic index",a->a!=null&&a.valid());
     public ComplexOperatorAlgebra(ConcreteMathematics m){
         super(carrier("ComplexOperator(Qi)",ComplexOperator.class,"Gaussian-rational finite matrix operator foundations",a->true),m.unit);
         closed("add",true,ComplexOperator::add);closed("compose",true,ComplexOperator::multiply);closed("commutator",true,ComplexOperator::commutator);closed("tensor",true,ComplexOperator::tensor);
@@ -37,6 +39,10 @@ public final class ComplexOperatorAlgebra extends ConcreteAlgebra<ComplexOperato
         unary("J-unitary-part",realStructures,algebra(),false,FiniteComplexRealStructure::unitaryPart);unary("KO-dimension",realStructures,m.naturals.algebra(),false,j->BigInteger.valueOf(j.koDimension()));
         binary("J-conjugate",realStructures,algebra(),algebra(),true,FiniteComplexRealStructure::conjugateByJ);
         binary("verify-real-structure",triples,realStructures,m.booleans.algebra(),false,(a,j)->j.verify(a));
+        binary("certify-real-triple",triples,realStructures,spectralCertificates,true,FiniteSpectralTripleCertificate::certify);
+        binary("transport-real-triple-certificate",spectralCertificates,algebra(),spectralCertificates,true,FiniteSpectralTripleCertificate::transport);
+        unary("certificate-relations-hold",spectralCertificates,m.booleans.algebra(),false,a->a.z("finite_relations_hold"));
+        law("Supplied finite spectral certificates carry actual typed triple/J,exact raw matrices and every KO,grading,order-zero/one residual including adjoints. Valid negative relation reports are not positive triples. Unitary basis covariance uses U'=W U W^T for antiunitary J;neither operation supplies native spacetime/descent/analytic-index inputs or promotes caller premises.");
         law("Matrices over Q(i) inside M_n(C), n<=8, conjugate-transpose adjoint, exact Hermitian Schur positivity. Norm squared requires rational Gram spectrum; no algebraic/numeric fallback. Not norm complete. Commutant basis is over Q, dimension solver n<=4.");
         law("Finite complex supplied *-representations and grading, true antiunitary J=U K with KO signs eps=(++----++), epsD=(+-+++-++), even epsGamma=(+,-,+,-), including adjoints in order-zero/one checks. No automatic spin/manifold reconstruction.");
         law("Even-left product D=D1 tensor 1+gamma1 tensor D2, represented generators and product grading, total H dimension<=8 and <=8 distinct supplied generators. Polynomial spectral action Tr p(D^2); finite heat-trace Taylor through degree12, NOT continuum Seeley-DeWitt coefficients.");

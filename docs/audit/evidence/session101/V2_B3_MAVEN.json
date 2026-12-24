@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "full_170_acceptance": false,
+  "scope": "B3_IMPLEMENTATION_ACTUAL_CHANGED_CLASSES_BASELINE",
+  "started_utc": "2026-12-23T12:53:54Z",
+  "before": {
+    "commit": "dccfb52ec0f7cf84ac7914e77776445f82924e80",
+    "root_tree": "a0e7d8196847c4e015f2abc59f883ee28bdfd997",
+    "production_tree": "13358fe53ac8008d23652289a98373cb1722be60",
+    "test_tree": "a8261d97f949066b2ef00e143704cf32aa812ce1",
+    "differs_from_commit": [],
+    "aggregate_sha256": "5581264dd4f7d304e8e102027f906e8a4c591cd78124a9f09a0f601926ae667a"
+  },
+  "expected_methods": {
+    "OccupancyFirewallClassificationTest": 17,
+    "NativeTransitionAndResetTest": 19,
+    "Session101MutationContractTest": 7
+  },
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-o",
+    "-B",
+    "-Dstyle.color=never",
+    "-Dmaven.compiler.useIncrementalCompilation=false",
+    "-Dtest=OccupancyFirewallClassificationTest,NativeTransitionAndResetTest,Session101MutationContractTest",
+    "-Ds101.b3.observations=/tmp/s101v2-b3-baseline-r2/observations.json",
+    "-DargLine=-Xmx1g",
+    "-DforkCount=1",
+    "-DreuseForks=false",
+    "test"
+  ],
+  "maven_pid": 28879,
+  "exit_code": 0,
+  "suites": [
+    {
+      "name": "mathematics.jordan.OccupancyFirewallClassificationTest",
+      "tests": "17",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "4.484",
+      "methods": [
+        "registeredGeneralizedFramePathIsDiscoverable",
+        "scalarAndDirectionalSaturationStaySeparateOnActualSystems",
+        "oneAttainingAxisDoesNotMakeTheWholeFrameAnEigenframe",
+        "tiedMinimumPreservesAllAxesAndNoChosenLine",
+        "equalCountsDoNotPromoteANonEigenframe",
+        "signedAndZeroTraceAreNotRenormalized",
+        "frameAbsenceAndPresenceBothRejectSaturation",
+        "rehashedFlagsCannotReplaceActualFrameMathematics",
+        "allFourPhysicalObjectTypesAreDistinct",
+        "contradictoryMissingDataFlagsAndBogusTensorsReject",
+        "allFiveClassificationLabelsComeFromActualRegisteredOperations",
+        "serializableRequestAndMathToolKeepNewOperationUsable",
+        "occupancyAndSelectionRejectSaturationInEveryDataBranch",
+        "generalizedEigenframeUsesMetricRaisedTensor",
+        "malformedFrameRejectsEvenWhenTensorIsAbsent",
+        "exportActualFrameAndOccupancyInputsForIndependentCheck",
+        "exactNonuniformWitnessAndCapacityMismatchRemainInProduction"
+      ],
+      "problems": []
+    },
+    {
+      "name": "mathematics.jordan.NativeTransitionAndResetTest",
+      "tests": "19",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.78",
+      "methods": [
+        "declaredTranslationIsExactAndNotNative",
+        "missingOrderingAndQueueNeverSupplyALaw",
+        "malformedMatricesAndNoninjectiveSpatialDirectionsReject",
+        "missingResetNeverFillsAnyRank",
+        "compositionRejectsDifferentLawStateAndRegion",
+        "invocationIdentityDoesNotDestabilizeMathematicalHash",
+        "arbitrarySpatialInclusionIsActuallyUsed",
+        "explicitSemigroupCompositionAndIdentity",
+        "constraintsUseExactGeneratorAndSeparateResiduals",
+        "localityAndWellPosednessStayInDeclaredDomain",
+        "blockJacobiansKeepFullAndSpatialKernelsSeparate",
+        "nonsmoothAndSingularFibresAreNotJacobianNullities",
+        "exactDomainsRejectEightyMalformedInputCases",
+        "defensiveCopiesProtectConstraintsAndRankWitnesses",
+        "alteredActualTransitionCannotPassItsValidityPredicate",
+        "translationDimensionEndpointsAndPublicLawRepresentation",
+        "rehashedAbsentLawCannotClaimWellPosednessOrConstraintInvariance",
+        "registeredAlgebrasAndOperationsAreDiscoverable",
+        "auxiliaryCarrierFlowRetainsMathToolInstanceIsolation"
+      ],
+      "problems": []
+    },
+    {
+      "name": "mathematics.jordan.Session101MutationContractTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.108",
+      "methods": [
+        "invalidExistenceTypesDoNotBecomeDescentTruthValues",
+        "determinedQNeedsActualFibreProductEvidenceAndNoLocalChoice",
+        "scopedA3NegativeAuditStillChecksItsRequiredGuards",
+        "explicitInvalidMemberCatchDoesNotValidateMalformedFermionicData",
+        "legacyExactKernelGridAndSymbolicMetricBranchesAreExercised",
+        "zeroRankIntrinsicCarrierIsNotAValidPositiveRankCarrier",
+        "malformedFoldRowsAndMissingComponentConjugacyFailClosed"
+      ],
+      "problems": []
+    }
+  ],
+  "actual_tests": {
+    "tests": 43,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "after": {
+    "commit": "dccfb52ec0f7cf84ac7914e77776445f82924e80",
+    "root_tree": "a0e7d8196847c4e015f2abc59f883ee28bdfd997",
+    "production_tree": "13358fe53ac8008d23652289a98373cb1722be60",
+    "test_tree": "a8261d97f949066b2ef00e143704cf32aa812ce1",
+    "differs_from_commit": [],
+    "aggregate_sha256": "5581264dd4f7d304e8e102027f906e8a4c591cd78124a9f09a0f601926ae667a"
+  },
+  "source_inputs_unchanged": true,
+  "log_sha256": "c09334ed62675933997d19b225357c1299100dd0aa088958fad7ab4b0de36f92",
+  "observations_sha256": "9bef67771baf87482c08bd443793a9a0e1ff95c9df90c9fb4c50895c0f4e3abd",
+  "finished_utc": "2026-12-23T12:57:11Z"
+}

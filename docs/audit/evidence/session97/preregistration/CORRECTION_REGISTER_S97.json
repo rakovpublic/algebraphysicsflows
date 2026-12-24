@@ -1,0 +1,66 @@
+{
+ "task": "T7559",
+ "status": "PREREGISTERED_PROOF_OBLIGATIONS",
+ "corrections": [
+  {
+   "id": "C1",
+   "title": "R-ENT is not automatically dimensionally closed.",
+   "text": "With `[G_k]=L^(k−2)` and `[W_k]=L^−4`, an entropy density on a `(k−1)`-dimensional spatial slice has `[s]=L^−(k−1)` and requires `[c_W]=L^3` in `(c_W/G_k)W_k`. But the source integrand explicitly writes `ρ_matter`; if that is ordinary energy density `[ρ]=L^−k`, it cannot be added to an entropy density without a source-specified conversion. Do not invent one. R-ENT is `DIMENSION_OPEN[R_ENT: matter/Weyl dimensions mismatch]` unless the source provides a common entropy-density convention or conversion."
+  },
+  {
+   "id": "C2",
+   "title": "Tidal operator is not ADM evolution linearisation.",
+   "text": "`ℰ^a_b=R^a_(0b0)` is the Jacobi/geodesic-deviation operator acting on separation vectors. It is not the Fréchet derivative of Einstein/ADM state evolution on `X=(h_ab,K_ab)` merely by notation or self-adjointness. Build the ADM evolution generator/linearisation on constraint-satisfying data (with lapse, shift, gauge, constraints, and boundary conditions stated) separately. A map from that linearisation to the Jacobi operator or to a fold subspace must be derived; otherwise the link is absent or comparator-only."
+  },
+  {
+   "id": "C3",
+   "title": "Kasner geometry does not specify content evolution.",
+   "text": "Vacuum Kasner fixes scale factors, not `S(t)` or `M(t)`. Compute geometry-only formulas, then separate (a) constant comoving content, (b) a source-derived content law if found, and (c) underdetermined content evolution. Do not claim a unique trigger time without the content law and all normalisations."
+  },
+  {
+   "id": "C4",
+   "title": "Three ranks, not one.",
+   "text": "`q_mode := dim E_unstable`, `q_fold := dim W_fold`, and `q_eff := number of successive rank-one fold events` are distinct. The event rank is `q_fold`; `q_max := sup q_fold(X)` over the admissible native state domain. Identify `q_mode=q_fold` only after proving the mode-to-fold map has the required rank/dimension-preserving property. An avalanche does not establish a rank-q event."
+  },
+  {
+   "id": "C5",
+   "title": "Rank-q re-triggering uses rank-q couplings.",
+   "text": "Define `γ_(k,q):=G_(k−q)/G_k` (or the exactly derived reading-specific coupling) rather than reusing rank-one `γ_k`. In the mass reading define the shape scale `R`, retained content `M'`, and their transformation explicitly. For sequential events use stage-dependent `f_i`, `γ_(k−i,1)`, and `r_i`; constant `f` is only a special case. Compare direct rank-q residue `1−f_(k,q)` with the product of sequential residues, never assume they coincide."
+  },
+  {
+   "id": "C6",
+   "title": "Avalanche timing is a three-case problem.",
+   "text": "Analyse `τ_retrig<τ_relax`, `τ_retrig>τ_relax`, and `τ_retrig=τ_relax` separately. Equality requires an explicitly defined source boundary rule; absent that it is `TIMING_ORDER_UNDERDETERMINED`."
+  },
+  {
+   "id": "C7",
+   "title": "Kato transport requires a continuous gapped family.",
+   "text": "On a finite graph, first define the native edge transport/connection and verify edge intertwining and path composition. Call it Kato transport only if a continuous projector family and a gap along the path are actually supplied. Otherwise call it discrete projector transport."
+  },
+  {
+   "id": "C8",
+   "title": "Mumford supermodularity does not by itself give finitely many candidate subspaces.",
+   "text": "The values `dim(N_i∩U)` take finitely many patterns, but subspaces `U` realising a pattern can form a continuum. Prove a genuine finite reduction, or decide the finite rank-pattern incidence problem exactly (e.g. via determinantal/Grassmannian strata over the exact coefficient field). Return `FINITE_REDUCTION_NOT_PROVED` if neither is completed. Never infer a finite list of actual `U` from supermodularity alone."
+  },
+  {
+   "id": "C9",
+   "title": "Kempf = HN is gated by model equivalence.",
+   "text": "If the exact `SL(5)` action, linearisation, norm, dimension vector, and King parameter are not proved equivalent to the cited quiver problem, do not import the HN correspondence. Run direct Kempf optimal one-parameter-subgroup optimisation as a separate exact route, or leave the correspondence `EXTERNAL_COMPARATOR_ONLY`."
+  },
+  {
+   "id": "C10",
+   "title": "Vinberg support is not a carrier.",
+   "text": "For each E8 candidate specify the grading, exact element `e_S` as a root-vector sum with coefficients, the candidate graded subalgebra `𝔰=⊕𝔰_i`, its bracket closure, and the toral/normalising data. Test semisimplicity, local flatness, regularity, and completeness independently using quoted exact criteria. No support-only classification."
+  },
+  {
+   "id": "C11",
+   "title": "AD-181 transcription repair is not an author decision.",
+   "text": "The source table row was truncated. Preserve its conservative intent: investigate a positive super-energy candidate separately from the signed `C²` source term; in dimensions above four derive the dimension-specific electric/magnetic/spatial-Weyl decomposition and precise positive contraction from a cited theorem. Do not assume `|E|²+|B|²` is the complete higher-dimensional expression."
+  },
+  {
+   "id": "C12",
+   "title": "Architecture roles are not to be blurred.",
+   "text": "`CCDRFinitePathAlgebra` is the registrar. `FoldTransportDynamics` and `CCDRBoxFoldGeometry` are existing topical implementation components/builders; do not call them domain Algebra objects merely because of their names or package. Identify the actual existing Algebra contract/domain owner, keep builder and registrar layers distinct, and preserve the required pipeline in §6."
+  }
+ ]
+}

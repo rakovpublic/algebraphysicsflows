@@ -1,0 +1,11 @@
+{
+  "source_commit": "23781f5ac531205d3721e511f498273603ea885a",
+  "tests": 2,
+  "failures": 1,
+  "errors": 0,
+  "skipped": 0,
+  "method": "ConcreteAlgebrasTest.runtimeRegistrationsMatchTheCoverageManifest",
+  "reason": "Generated resource catalog was not staged in first metadata snapshot: resource12 operations versus actual14. This snapshot was rejected, not called green.",
+  "stdout_sha256": "2bd03a5cc88a4271fe9885372f74eb5447387471c66dfc57d9dd81a670a6a408",
+  "correction": "Commit complete generated coverage shards and actual resource catalog, bind their hashes, then repeat both catalog/isolation tests."
+}

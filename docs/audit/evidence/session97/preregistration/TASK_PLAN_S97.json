@@ -1,0 +1,1834 @@
+{
+ "task": "T7551-T7565",
+ "count": 170,
+ "contiguous": true,
+ "stars": 170,
+ "acyclic": true,
+ "blocks": {
+  "A": 15,
+  "B": 25,
+  "C": 30,
+  "D": 30,
+  "E": 20,
+  "F": 20,
+  "G": 12,
+  "H": 18
+ },
+ "tasks": [
+  {
+   "task": "T7551",
+   "star": true,
+   "title": "Live repository preflight",
+   "block": "A",
+   "deps": []
+  },
+  {
+   "task": "T7552",
+   "star": true,
+   "title": "S96 bundle and release verification",
+   "block": "A",
+   "deps": [
+    "T7551"
+   ]
+  },
+  {
+   "task": "T7553",
+   "star": true,
+   "title": "Audit-input recovery",
+   "block": "A",
+   "deps": [
+    "T7552"
+   ]
+  },
+  {
+   "task": "T7554",
+   "star": true,
+   "title": "S97-MERGE public reconciliation",
+   "block": "A",
+   "deps": [
+    "T7553"
+   ]
+  },
+  {
+   "task": "T7555",
+   "star": true,
+   "title": "S96 regression reproduction",
+   "block": "A",
+   "deps": [
+    "T7554"
+   ]
+  },
+  {
+   "task": "T7556",
+   "star": true,
+   "title": "S96 errata register",
+   "block": "A",
+   "deps": [
+    "T7555"
+   ]
+  },
+  {
+   "task": "T7557",
+   "star": true,
+   "title": "AD ledger",
+   "block": "A",
+   "deps": [
+    "T7556"
+   ]
+  },
+  {
+   "task": "T7558",
+   "star": true,
+   "title": "Rulebook merge",
+   "block": "A",
+   "deps": [
+    "T7557"
+   ]
+  },
+  {
+   "task": "T7559",
+   "star": true,
+   "title": "Mathematical correction register S97",
+   "block": "A",
+   "deps": [
+    "T7558"
+   ]
+  },
+  {
+   "task": "T7560",
+   "star": true,
+   "title": "Architecture inventory",
+   "block": "A",
+   "deps": [
+    "T7559"
+   ]
+  },
+  {
+   "task": "T7561",
+   "star": true,
+   "title": "Architecture remediation plan (AD-185)",
+   "block": "A",
+   "deps": [
+    "T7560"
+   ]
+  },
+  {
+   "task": "T7562",
+   "star": true,
+   "title": "Data and fixture freeze",
+   "block": "A",
+   "deps": [
+    "T7561"
+   ]
+  },
+  {
+   "task": "T7563",
+   "star": true,
+   "title": "Units and provenance schema",
+   "block": "A",
+   "deps": [
+    "T7562"
+   ]
+  },
+  {
+   "task": "T7564",
+   "star": true,
+   "title": "PREREG commit",
+   "block": "A",
+   "deps": [
+    "T7563"
+   ]
+  },
+  {
+   "task": "T7565",
+   "star": true,
+   "title": "A-block stop gate",
+   "block": "A",
+   "deps": [
+    "T7564"
+   ]
+  },
+  {
+   "task": "T7566",
+   "star": true,
+   "title": "Source quotation ledger",
+   "block": "B",
+   "deps": [
+    "T7565"
+   ]
+  },
+  {
+   "task": "T7567",
+   "star": true,
+   "title": "R-ENT dimensional reading",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7566"
+   ]
+  },
+  {
+   "task": "T7568",
+   "star": true,
+   "title": "R-MASS dimensional reading",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7567"
+   ]
+  },
+  {
+   "task": "T7569",
+   "star": true,
+   "title": "Source-notation consistency",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7568"
+   ]
+  },
+  {
+   "task": "T7570",
+   "star": true,
+   "title": "Supersede S96 T7432",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7569"
+   ]
+  },
+  {
+   "task": "T7571",
+   "star": true,
+   "title": "Quotient law in both readings",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7570"
+   ]
+  },
+  {
+   "task": "T7572",
+   "star": true,
+   "title": "Holographic-anomaly reading of c_W",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7571"
+   ]
+  },
+  {
+   "task": "T7573",
+   "star": true,
+   "title": "c_W dimension table",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7572"
+   ]
+  },
+  {
+   "task": "T7574",
+   "star": true,
+   "title": "SOURCE_FAITHFUL branch record",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7573"
+   ]
+  },
+  {
+   "task": "T7575",
+   "star": true,
+   "title": "Region and origin dependence",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7574"
+   ]
+  },
+  {
+   "task": "T7576",
+   "star": true,
+   "title": "ℓ_k comparator (AD-174)",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7575"
+   ]
+  },
+  {
+   "task": "T7577",
+   "star": true,
+   "title": "Weyl E/B split, k = 4",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7576"
+   ]
+  },
+  {
+   "task": "T7578",
+   "star": true,
+   "title": "Frame dependence of the split",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7577"
+   ]
+  },
+  {
+   "task": "T7579",
+   "star": true,
+   "title": "k-dimensional Weyl decomposition",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7578"
+   ]
+  },
+  {
+   "task": "T7580",
+   "star": true,
+   "title": "Positive super-energy candidate (AD-181; repaired transcription)",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7579"
+   ]
+  },
+  {
+   "task": "T7581",
+   "star": true,
+   "title": "Matter-part positivity",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7580"
+   ]
+  },
+  {
+   "task": "T7582",
+   "star": true,
+   "title": "SIGNED branch carrier",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7581"
+   ]
+  },
+  {
+   "task": "T7583",
+   "star": true,
+   "title": "Selector comparison on signed tensors",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7582"
+   ]
+  },
+  {
+   "task": "T7584",
+   "star": true,
+   "title": "Signed-selector countermodels",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7583"
+   ]
+  },
+  {
+   "task": "T7585",
+   "star": true,
+   "title": "OP19 bridging per branch",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7584"
+   ]
+  },
+  {
+   "task": "T7586",
+   "star": true,
+   "title": "Occupancy → mode arrow",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7585"
+   ]
+  },
+  {
+   "task": "T7587",
+   "star": true,
+   "title": "Typed occupancy results",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7586"
+   ]
+  },
+  {
+   "task": "T7588",
+   "star": true,
+   "title": "Negative tests",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7587"
+   ]
+  },
+  {
+   "task": "T7589",
+   "star": true,
+   "title": "Branch verdict matrix",
+   "block": "B",
+   "deps": [
+    "T7565",
+    "T7588"
+   ]
+  },
+  {
+   "task": "T7590",
+   "star": true,
+   "title": "Block B terminal",
+   "block": "B",
+   "deps": [
+    "T7566",
+    "T7567",
+    "T7568",
+    "T7569",
+    "T7570",
+    "T7571",
+    "T7572",
+    "T7573",
+    "T7574",
+    "T7575",
+    "T7576",
+    "T7577",
+    "T7578",
+    "T7579",
+    "T7580",
+    "T7581",
+    "T7582",
+    "T7583",
+    "T7584",
+    "T7585",
+    "T7586",
+    "T7587",
+    "T7588",
+    "T7589"
+   ]
+  },
+  {
+   "task": "T7591",
+   "star": true,
+   "title": "AD-175 update-law text search",
+   "block": "C",
+   "deps": [
+    "T7565"
+   ]
+  },
+  {
+   "task": "T7592",
+   "star": true,
+   "title": "Source-faithful update verdict",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7591"
+   ]
+  },
+  {
+   "task": "T7593",
+   "star": true,
+   "title": "Audit `compactification-selection-tensor`",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7592"
+   ]
+  },
+  {
+   "task": "T7594",
+   "star": true,
+   "title": "Audit `op19-occupancy-isoperimetry` GR row",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7593"
+   ]
+  },
+  {
+   "task": "T7595",
+   "star": true,
+   "title": "Audit fold-transport ops",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7594"
+   ]
+  },
+  {
+   "task": "T7596",
+   "star": true,
+   "title": "GR-bulk branch declaration (AD-180)",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7595"
+   ]
+  },
+  {
+   "task": "T7597",
+   "star": true,
+   "title": "ADM/state-update linearisation",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7596"
+   ]
+  },
+  {
+   "task": "T7598",
+   "star": true,
+   "title": "Jacobi/tidal operator and Raychaudhuri",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7597"
+   ]
+  },
+  {
+   "task": "T7599",
+   "star": true,
+   "title": "Bianchi-I equations",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7598"
+   ]
+  },
+  {
+   "task": "T7600",
+   "star": true,
+   "title": "Kasner-sphere classification",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7599"
+   ]
+  },
+  {
+   "task": "T7601",
+   "star": true,
+   "title": "χ_k(t) on the comoving box",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7600"
+   ]
+  },
+  {
+   "task": "T7602",
+   "star": true,
+   "title": "First trigger time",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7601"
+   ]
+  },
+  {
+   "task": "T7603",
+   "star": true,
+   "title": "Asymptotic direction theorem",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7602"
+   ]
+  },
+  {
+   "task": "T7604",
+   "star": true,
+   "title": "Finite-time discrepancy",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7603"
+   ]
+  },
+  {
+   "task": "T7605",
+   "star": true,
+   "title": "Eigenframes of K, ℰ and region tensor",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7604"
+   ]
+  },
+  {
+   "task": "T7606",
+   "star": true,
+   "title": "Rotated frames",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7605"
+   ]
+  },
+  {
+   "task": "T7607",
+   "star": true,
+   "title": "Perturbation stability along the flow",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7606"
+   ]
+  },
+  {
+   "task": "T7608",
+   "star": true,
+   "title": "SELECTION_THEOREM",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7607"
+   ]
+  },
+  {
+   "task": "T7609",
+   "star": true,
+   "title": "DYNAMICS_THEOREM",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7608"
+   ]
+  },
+  {
+   "task": "T7610",
+   "star": true,
+   "title": "Sign reconciliation",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7609"
+   ]
+  },
+  {
+   "task": "T7611",
+   "star": true,
+   "title": "χ-gradient flow comparator",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7610"
+   ]
+  },
+  {
+   "task": "T7612",
+   "star": true,
+   "title": "Non-self-adjoint fallback",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7611"
+   ]
+  },
+  {
+   "task": "T7613",
+   "star": true,
+   "title": "Equivariance of mode → direction",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7612"
+   ]
+  },
+  {
+   "task": "T7614",
+   "star": true,
+   "title": "Gap certificate",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7613"
+   ]
+  },
+  {
+   "task": "T7615",
+   "star": true,
+   "title": "Orientation from dynamics",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7614"
+   ]
+  },
+  {
+   "task": "T7616",
+   "star": true,
+   "title": "Compatibility with the quotient",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7615"
+   ]
+  },
+  {
+   "task": "T7617",
+   "star": true,
+   "title": "Typed dynamics results",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7616"
+   ]
+  },
+  {
+   "task": "T7618",
+   "star": true,
+   "title": "Negative tests",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7617"
+   ]
+  },
+  {
+   "task": "T7619",
+   "star": true,
+   "title": "Arrow verdicts",
+   "block": "C",
+   "deps": [
+    "T7565",
+    "T7618"
+   ]
+  },
+  {
+   "task": "T7620",
+   "star": true,
+   "title": "Block C terminal",
+   "block": "C",
+   "deps": [
+    "T7591",
+    "T7592",
+    "T7593",
+    "T7594",
+    "T7595",
+    "T7596",
+    "T7597",
+    "T7598",
+    "T7599",
+    "T7600",
+    "T7601",
+    "T7602",
+    "T7603",
+    "T7604",
+    "T7605",
+    "T7606",
+    "T7607",
+    "T7608",
+    "T7609",
+    "T7610",
+    "T7611",
+    "T7612",
+    "T7613",
+    "T7614",
+    "T7615",
+    "T7616",
+    "T7617",
+    "T7618",
+    "T7619"
+   ]
+  },
+  {
+   "task": "T7621",
+   "star": true,
+   "title": "Four-theorem split",
+   "block": "D",
+   "deps": [
+    "T7565"
+   ]
+  },
+  {
+   "task": "T7622",
+   "star": true,
+   "title": "T-PRED",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7621"
+   ]
+  },
+  {
+   "task": "T7623",
+   "star": true,
+   "title": "T-DIR",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7622"
+   ]
+  },
+  {
+   "task": "T7624",
+   "star": true,
+   "title": "Polytope/zonotope quotient",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7623"
+   ]
+  },
+  {
+   "task": "T7625",
+   "star": true,
+   "title": "Ellipsoid rank-q projection volume",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7624"
+   ]
+  },
+  {
+   "task": "T7626",
+   "star": true,
+   "title": "Ellipsoid boundary measure",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7625"
+   ]
+  },
+  {
+   "task": "T7627",
+   "star": true,
+   "title": "G_k recurrence search (AD-186)",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7626"
+   ]
+  },
+  {
+   "task": "T7628",
+   "star": true,
+   "title": "Rank-q box quotient",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7627"
+   ]
+  },
+  {
+   "task": "T7629",
+   "star": true,
+   "title": "χ_(k−q)/χ_k",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7628"
+   ]
+  },
+  {
+   "task": "T7630",
+   "star": true,
+   "title": "T-QUOT verdict",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7629"
+   ]
+  },
+  {
+   "task": "T7631",
+   "star": true,
+   "title": "T-RET",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7630"
+   ]
+  },
+  {
+   "task": "T7632",
+   "star": true,
+   "title": "EventRankResult",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7631"
+   ]
+  },
+  {
+   "task": "T7633",
+   "star": true,
+   "title": "Threshold τ",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7632"
+   ]
+  },
+  {
+   "task": "T7634",
+   "star": true,
+   "title": "Compute mode and fold ranks",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7633"
+   ]
+  },
+  {
+   "task": "T7635",
+   "star": true,
+   "title": "Decisive test 1",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7634"
+   ]
+  },
+  {
+   "task": "T7636",
+   "star": true,
+   "title": "Decisive test 2",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7635"
+   ]
+  },
+  {
+   "task": "T7637",
+   "star": true,
+   "title": "Decisive test 3",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7636"
+   ]
+  },
+  {
+   "task": "T7638",
+   "star": true,
+   "title": "Decisive test 4",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7637"
+   ]
+  },
+  {
+   "task": "T7639",
+   "star": true,
+   "title": "Decisive test 5",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7638"
+   ]
+  },
+  {
+   "task": "T7640",
+   "star": true,
+   "title": "Decisive test 6",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7639"
+   ]
+  },
+  {
+   "task": "T7641",
+   "star": true,
+   "title": "Decisive test 7",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7640"
+   ]
+  },
+  {
+   "task": "T7642",
+   "star": true,
+   "title": "Degenerate cluster: cascade up to isometry",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7641"
+   ]
+  },
+  {
+   "task": "T7643",
+   "star": true,
+   "title": "Kasner degenerate cluster",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7642"
+   ]
+  },
+  {
+   "task": "T7644",
+   "star": true,
+   "title": "Avalanche theorem",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7643"
+   ]
+  },
+  {
+   "task": "T7645",
+   "star": true,
+   "title": "Avalanche in the Kasner model",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7644"
+   ]
+  },
+  {
+   "task": "T7646",
+   "star": true,
+   "title": "Endpoint and termination",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7645"
+   ]
+  },
+  {
+   "task": "T7647",
+   "star": true,
+   "title": "Genericity of Case 2 in source state space",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7646"
+   ]
+  },
+  {
+   "task": "T7648",
+   "star": true,
+   "title": "Outcome-A hypothesis audit",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7647"
+   ]
+  },
+  {
+   "task": "T7649",
+   "star": true,
+   "title": "q_max verdict",
+   "block": "D",
+   "deps": [
+    "T7565",
+    "T7648"
+   ]
+  },
+  {
+   "task": "T7650",
+   "star": true,
+   "title": "Block D terminal",
+   "block": "D",
+   "deps": [
+    "T7621",
+    "T7622",
+    "T7623",
+    "T7624",
+    "T7625",
+    "T7626",
+    "T7627",
+    "T7628",
+    "T7629",
+    "T7630",
+    "T7631",
+    "T7632",
+    "T7633",
+    "T7634",
+    "T7635",
+    "T7636",
+    "T7637",
+    "T7638",
+    "T7639",
+    "T7640",
+    "T7641",
+    "T7642",
+    "T7643",
+    "T7644",
+    "T7645",
+    "T7646",
+    "T7647",
+    "T7648",
+    "T7649"
+   ]
+  },
+  {
+   "task": "T7651",
+   "star": true,
+   "title": "Q input regression",
+   "block": "E",
+   "deps": [
+    "T7565"
+   ]
+  },
+  {
+   "task": "T7652",
+   "star": true,
+   "title": "Component classification",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7651"
+   ]
+  },
+  {
+   "task": "T7653",
+   "star": true,
+   "title": "Native transition inventory",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7652"
+   ]
+  },
+  {
+   "task": "T7654",
+   "star": true,
+   "title": "Native discrete projector transport / Kato gate",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7653"
+   ]
+  },
+  {
+   "task": "T7655",
+   "star": true,
+   "title": "Gap persistence",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7654"
+   ]
+  },
+  {
+   "task": "T7656",
+   "star": true,
+   "title": "Path independence",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7655"
+   ]
+  },
+  {
+   "task": "T7657",
+   "star": true,
+   "title": "Curvature on curved triangles",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7656"
+   ]
+  },
+  {
+   "task": "T7658",
+   "star": true,
+   "title": "Descent object per component",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7657"
+   ]
+  },
+  {
+   "task": "T7659",
+   "star": true,
+   "title": "Cocycle verification",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7658"
+   ]
+  },
+  {
+   "task": "T7660",
+   "star": true,
+   "title": "Generator–connection compatibility",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7659"
+   ]
+  },
+  {
+   "task": "T7661",
+   "star": true,
+   "title": "Components without local Q",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7660"
+   ]
+  },
+  {
+   "task": "T7662",
+   "star": true,
+   "title": "Inter-component investigation (AD-176)",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7661"
+   ]
+  },
+  {
+   "task": "T7663",
+   "star": true,
+   "title": "Composite-path holonomy",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7662"
+   ]
+  },
+  {
+   "task": "T7664",
+   "star": true,
+   "title": "Clique-closure negative control",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7663"
+   ]
+  },
+  {
+   "task": "T7665",
+   "star": true,
+   "title": "Kähler-angle countermodel",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7664"
+   ]
+  },
+  {
+   "task": "T7666",
+   "star": true,
+   "title": "Tannakian regression",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7665"
+   ]
+  },
+  {
+   "task": "T7667",
+   "star": true,
+   "title": "Typed Q results",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7666"
+   ]
+  },
+  {
+   "task": "T7668",
+   "star": true,
+   "title": "Negative tests",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7667"
+   ]
+  },
+  {
+   "task": "T7669",
+   "star": true,
+   "title": "fold → Q arrow",
+   "block": "E",
+   "deps": [
+    "T7565",
+    "T7668"
+   ]
+  },
+  {
+   "task": "T7670",
+   "star": true,
+   "title": "Block E terminal",
+   "block": "E",
+   "deps": [
+    "T7651",
+    "T7652",
+    "T7653",
+    "T7654",
+    "T7655",
+    "T7656",
+    "T7657",
+    "T7658",
+    "T7659",
+    "T7660",
+    "T7661",
+    "T7662",
+    "T7663",
+    "T7664",
+    "T7665",
+    "T7666",
+    "T7667",
+    "T7668",
+    "T7669"
+   ]
+  },
+  {
+   "task": "T7671",
+   "star": true,
+   "title": "GIT model regression",
+   "block": "F",
+   "deps": [
+    "T7565"
+   ]
+  },
+  {
+   "task": "T7672",
+   "star": true,
+   "title": "Mumford subspace criterion",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7671"
+   ]
+  },
+  {
+   "task": "T7673",
+   "star": true,
+   "title": "Supermodularity",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7672"
+   ]
+  },
+  {
+   "task": "T7674",
+   "star": true,
+   "title": "Finite reduction / exact incidence decision",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7673"
+   ]
+  },
+  {
+   "task": "T7675",
+   "star": true,
+   "title": "Destabilising certificates for the 64",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7674"
+   ]
+  },
+  {
+   "task": "T7676",
+   "star": true,
+   "title": "The 3 unclassified stars",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7675"
+   ]
+  },
+  {
+   "task": "T7677",
+   "star": true,
+   "title": "The 17 semistable",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7676"
+   ]
+  },
+  {
+   "task": "T7678",
+   "star": true,
+   "title": "Torus discrepancy",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7677"
+   ]
+  },
+  {
+   "task": "T7679",
+   "star": true,
+   "title": "Model equivalence (AD-184)",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7678"
+   ]
+  },
+  {
+   "task": "T7680",
+   "star": true,
+   "title": "HN filtration algorithm",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7679"
+   ]
+  },
+  {
+   "task": "T7681",
+   "star": true,
+   "title": "Kempf optimal one-parameter subgroups",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7680"
+   ]
+  },
+  {
+   "task": "T7682",
+   "star": true,
+   "title": "Comparison with S96",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7681"
+   ]
+  },
+  {
+   "task": "T7683",
+   "star": true,
+   "title": "HN-type census",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7682"
+   ]
+  },
+  {
+   "task": "T7684",
+   "star": true,
+   "title": "Parabolic and conjugacy",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7683"
+   ]
+  },
+  {
+   "task": "T7685",
+   "star": true,
+   "title": "Label-plane audit",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7684"
+   ]
+  },
+  {
+   "task": "T7686",
+   "star": true,
+   "title": "Cascade flag vs HN",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7685"
+   ]
+  },
+  {
+   "task": "T7687",
+   "star": true,
+   "title": "A3 selection condition",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7686"
+   ]
+  },
+  {
+   "task": "T7688",
+   "star": true,
+   "title": "Typed HN results",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7687"
+   ]
+  },
+  {
+   "task": "T7689",
+   "star": true,
+   "title": "Negative tests",
+   "block": "F",
+   "deps": [
+    "T7565",
+    "T7688"
+   ]
+  },
+  {
+   "task": "T7690",
+   "star": true,
+   "title": "Block F terminal",
+   "block": "F",
+   "deps": [
+    "T7671",
+    "T7672",
+    "T7673",
+    "T7674",
+    "T7675",
+    "T7676",
+    "T7677",
+    "T7678",
+    "T7679",
+    "T7680",
+    "T7681",
+    "T7682",
+    "T7683",
+    "T7684",
+    "T7685",
+    "T7686",
+    "T7687",
+    "T7688",
+    "T7689"
+   ]
+  },
+  {
+   "task": "T7691",
+   "star": true,
+   "title": "Input regression",
+   "block": "G",
+   "deps": [
+    "T7565"
+   ]
+  },
+  {
+   "task": "T7692",
+   "star": true,
+   "title": "Exact graded carrier construction and closure",
+   "block": "G",
+   "deps": [
+    "T7565",
+    "T7691"
+   ]
+  },
+  {
+   "task": "T7693",
+   "star": true,
+   "title": "Semisimplicity",
+   "block": "G",
+   "deps": [
+    "T7565",
+    "T7692"
+   ]
+  },
+  {
+   "task": "T7694",
+   "star": true,
+   "title": "Regularity",
+   "block": "G",
+   "deps": [
+    "T7565",
+    "T7693"
+   ]
+  },
+  {
+   "task": "T7695",
+   "star": true,
+   "title": "Completeness criterion",
+   "block": "G",
+   "deps": [
+    "T7565",
+    "T7694"
+   ]
+  },
+  {
+   "task": "T7696",
+   "star": true,
+   "title": "Local flatness criterion",
+   "block": "G",
+   "deps": [
+    "T7565",
+    "T7695"
+   ]
+  },
+  {
+   "task": "T7697",
+   "star": true,
+   "title": "Carrier table",
+   "block": "G",
+   "deps": [
+    "T7565",
+    "T7696"
+   ]
+  },
+  {
+   "task": "T7698",
+   "star": true,
+   "title": "Weyl equivalence",
+   "block": "G",
+   "deps": [
+    "T7565",
+    "T7697"
+   ]
+  },
+  {
+   "task": "T7699",
+   "star": true,
+   "title": "Independent implementation",
+   "block": "G",
+   "deps": [
+    "T7565",
+    "T7698"
+   ]
+  },
+  {
+   "task": "T7700",
+   "star": true,
+   "title": "Typed results",
+   "block": "G",
+   "deps": [
+    "T7565",
+    "T7699"
+   ]
+  },
+  {
+   "task": "T7701",
+   "star": true,
+   "title": "Resource budget",
+   "block": "G",
+   "deps": [
+    "T7565",
+    "T7700"
+   ]
+  },
+  {
+   "task": "T7702",
+   "star": true,
+   "title": "Block G terminal",
+   "block": "G",
+   "deps": [
+    "T7691",
+    "T7692",
+    "T7693",
+    "T7694",
+    "T7695",
+    "T7696",
+    "T7697",
+    "T7698",
+    "T7699",
+    "T7700",
+    "T7701"
+   ]
+  },
+  {
+   "task": "T7703",
+   "star": true,
+   "title": "Integration graph",
+   "block": "H",
+   "deps": [
+    "T7590",
+    "T7620",
+    "T7650",
+    "T7670",
+    "T7690",
+    "T7702"
+   ]
+  },
+  {
+   "task": "T7704",
+   "star": true,
+   "title": "Compactification chain summary",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7703"
+   ]
+  },
+  {
+   "task": "T7705",
+   "star": true,
+   "title": "Provenance closure",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7704"
+   ]
+  },
+  {
+   "task": "T7706",
+   "star": true,
+   "title": "SST-97 STRICT",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7705"
+   ]
+  },
+  {
+   "task": "T7707",
+   "star": true,
+   "title": "SST-97 SPLIT_ALL",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7706"
+   ]
+  },
+  {
+   "task": "T7708",
+   "star": true,
+   "title": "Comparator and chirality regression",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7707"
+   ]
+  },
+  {
+   "task": "T7709",
+   "star": true,
+   "title": "Common-origin verdict",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7708"
+   ]
+  },
+  {
+   "task": "T7710",
+   "star": true,
+   "title": "Gate v32 and diagram",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7709"
+   ]
+  },
+  {
+   "task": "T7711",
+   "star": true,
+   "title": "Remediation check (AD-185)",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7710"
+   ]
+  },
+  {
+   "task": "T7712",
+   "star": true,
+   "title": "Architecture acceptance tests",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7711"
+   ]
+  },
+  {
+   "task": "T7713",
+   "star": true,
+   "title": "Typed graph and scenario matrix",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7712"
+   ]
+  },
+  {
+   "task": "T7714",
+   "star": true,
+   "title": "Complete ledger",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7713"
+   ]
+  },
+  {
+   "task": "T7715",
+   "star": true,
+   "title": "Maven",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7714"
+   ]
+  },
+  {
+   "task": "T7716",
+   "star": true,
+   "title": "Verifier, independent checker, mutants",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7715"
+   ]
+  },
+  {
+   "task": "T7717",
+   "star": true,
+   "title": "Reproduction script and coverage",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7716"
+   ]
+  },
+  {
+   "task": "T7718",
+   "star": true,
+   "title": "Fixpoint and FINAL",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7717"
+   ]
+  },
+  {
+   "task": "T7719",
+   "star": true,
+   "title": "Release artefacts",
+   "block": "H",
+   "deps": [
+    "T7565",
+    "T7718"
+   ]
+  },
+  {
+   "task": "T7720",
+   "star": true,
+   "title": "Handoff",
+   "block": "H",
+   "deps": [
+    "T7703",
+    "T7704",
+    "T7705",
+    "T7706",
+    "T7707",
+    "T7708",
+    "T7709",
+    "T7710",
+    "T7711",
+    "T7712",
+    "T7713",
+    "T7714",
+    "T7715",
+    "T7716",
+    "T7717",
+    "T7718",
+    "T7719"
+   ]
+  }
+ ]
+}

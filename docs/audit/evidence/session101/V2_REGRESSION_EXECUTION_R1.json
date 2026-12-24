@@ -1,0 +1,139 @@
+{
+  "profile": "S90-S100 critical classes plus S97/S98 adapter hashes; sequential per-class1GiB JVMs",
+  "full_170_acceptance": false,
+  "CI": "CI_NOT_RUN",
+  "source_commit": "28435c7df23167a41c971815815f7084a4cd9951",
+  "production_tree": "9e964500d390cfce231362d070fa0515aac2bce7",
+  "test_tree": "e848b8be069a2d17aae3315c5c3422ed4c5e747a",
+  "started_utc": "2026-12-22T17:58:20Z",
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-o",
+    "-B",
+    "-Dmaven.compiler.useIncrementalCompilation=false",
+    "-Dtest=Session90CriticalDerivationTest,Session91CriticalDerivationTest,Session92CriticalDerivationTest,Session93CriticalDerivationTest,Session94CriticalDerivationTest,Session95CriticalDerivationTest,Session96CriticalDerivationTest,Session97CriticalDerivationTest,Session98CriticalDerivationTest,Session99CriticalDerivationTest,Session100CriticalDerivationTest,Session97AdapterHashTest,Session98AdapterHashTest",
+    "-DforkCount=1",
+    "-DreuseForks=false",
+    "-DargLine=-Xmx1g",
+    "test"
+  ],
+  "status": "BUDGET_EXHAUSTED_PARTIAL_REPORTS_NOT_SUPPRESSED",
+  "exception": "Traceback (most recent call last):\n  File \"/tmp/s101v2_regression.py\", line 10, in <module>\n    with(T/'maven.log').open('w')as f:a['exit_code']=subprocess.run(cmd,cwd=R/'groupimp',stdout=f,stderr=subprocess.STDOUT,env=dict(os.environ,MAVEN_OPTS='-Xmx1g',JAVA_HOME='/tmp/ccdr-java-toolchain/jdk'),timeout=1800).returncode\n                                                     ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/subprocess.py\", line 557, in run\n    stdout, stderr = process.communicate(input, timeout=timeout)\n                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/subprocess.py\", line 1221, in communicate\n    stdout, stderr = self._communicate(input, endtime, timeout)\n                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/subprocess.py\", line 2179, in _communicate\n    self.wait(timeout=self._remaining_time(endtime))\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/subprocess.py\", line 1279, in wait\n    return self._wait(timeout=timeout)\n           ~~~~~~~~~~^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/subprocess.py\", line 2076, in _wait\n    raise TimeoutExpired(self.args, timeout)\nsubprocess.TimeoutExpired: Command '['bash', '/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh', '-o', '-B', '-Dmaven.compiler.useIncrementalCompilation=false', '-Dtest=Session90CriticalDerivationTest,Session91CriticalDerivationTest,Session92CriticalDerivationTest,Session93CriticalDerivationTest,Session94CriticalDerivationTest,Session95CriticalDerivationTest,Session96CriticalDerivationTest,Session97CriticalDerivationTest,Session98CriticalDerivationTest,Session99CriticalDerivationTest,Session100CriticalDerivationTest,Session97AdapterHashTest,Session98AdapterHashTest', '-DforkCount=1', '-DreuseForks=false', '-DargLine=-Xmx1g', 'test']' timed out after 1800 seconds\n",
+  "finished_utc": "2026-12-22T18:28:20Z",
+  "suites": [
+    {
+      "name": "mathematics.jordan.Session97CriticalDerivationTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "268.856"
+    },
+    {
+      "name": "mathematics.jordan.Session100CriticalDerivationTest",
+      "tests": "17",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "58.003"
+    },
+    {
+      "name": "algebra.concrete.Session98AdapterHashTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.691"
+    },
+    {
+      "name": "mathematics.jordan.Session91CriticalDerivationTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "29.554"
+    },
+    {
+      "name": "mathematics.jordan.Session98CriticalDerivationTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "158.976"
+    },
+    {
+      "name": "mathematics.jordan.Session93CriticalDerivationTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "34.657"
+    },
+    {
+      "name": "algebra.concrete.Session97AdapterHashTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "1",
+      "skipped": "0",
+      "time": "190.022"
+    },
+    {
+      "name": "mathematics.jordan.Session95CriticalDerivationTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "111.844"
+    },
+    {
+      "name": "mathematics.jordan.Session92CriticalDerivationTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "47.185"
+    },
+    {
+      "name": "mathematics.jordan.Session94CriticalDerivationTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "403.227"
+    },
+    {
+      "name": "mathematics.jordan.Session99CriticalDerivationTest",
+      "tests": "23",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "40.809"
+    }
+  ],
+  "errors": [
+    {
+      "class": "algebra.concrete.Session97AdapterHashTest",
+      "test": "deprecatedAdaptersAreByteIdentical",
+      "type": "java.lang.OutOfMemoryError",
+      "message": "Java heap space",
+      "stack": "java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.math.MutableBigInteger.<init>(MutableBigInteger.java:103)\n\tat java.base/java.math.BigInteger.divideKnuth(BigInteger.java:2320)\n\tat java.base/java.math.BigInteger.divide(BigInteger.java:2305)\n\tat mathematics.numbers.Rational.<init>(Rational.java:18)\n\tat mathematics.numbers.Rational.add(Rational.java:25)\n\tat mathematics.numbers.RationalComplex.add(RationalComplex.java:12)\n\tat mathematics.numbers.RationalComplex.subtract(RationalComplex.java:14)\n\tat mathematics.jordan.Session94Field.sub(Session94Field.java:38)\n\tat mathematics.jordan.Session95Wedderburn.intertwinerBasis(Session95Wedderburn.java:48)\n\tat mathematics.jordan.Session95Wedderburn.certify(Session95Wedderburn.java:98)\n\tat mathematics.jordan.Session95Wedderburn.certify(Session95Wedderburn.java:86)\n\tat mathematics.jordan.Session95Holonomy.lambda$hhold95$4(Session95Holonomy.java:149)\n\tat mathematics.jordan.Session95Holonomy$$Lambda$5358/0x00007f7f403b78e8.get(Unknown Source)\n\tat mathematics.jordan.Session77Base.cached(Session77Base.java:23)\n\tat mathematics.jordan.Session95Holonomy.hhold95(Session95Holonomy.java:138)\n\tat algebra.concrete.CCDRFinitePathSession95Operations.lambda$register$f87061d8$3(CCDRFinitePathSession95Operations.java:15)\n\tat algebra.concrete.CCDRFinitePathSession95Operations$$Lambda$3276/0x00007f7f40258000.apply(Unknown Source)\n\tat operations.simple.TransferOperation.performOperation(TransferOperation.java:17)\n\tat algebra.imp.AbstractAlgebra.performAlgebraTransfer(AbstractAlgebra.java:110)\n\tat algebraflow.imp.AlgebraFlow$8.perform(AlgebraFlow.java:241)\n\tat algebraflow.imp.AlgebraFlow.collectAlgebraItems(AlgebraFlow.java:494)\n\tat algebra.concrete.CCDRFinitePathSession96Operations.table(CCDRFinitePathSession96Operations.java:67)\n\tat algebra.concrete.CCDRFinitePathSession96Operations.lambda$register$0(CCDRFinitePathSession96Operations.java:59)\n\tat algebra.concrete.CCDRFinitePathSession96Operations$$Lambda$3330/0x00007f7f40260880.apply(Unknown Source)\n\tat mathematics.jordan.Session96Terminal.run(Session96Terminal.java:41)\n\tat mathematics.jordan.Session96Terminal.registered(Session96Terminal.java:42)\n\tat mathematics.jordan.Session96Q.lambda$qGluing96$4(Session96Q.java:94)\n\tat mathematics.jordan.Session96Q$$Lambda$5348/0x00007f7f403adac8.get(Unknown Source)\n\tat mathematics.jordan.Session77Base.cached(Session77Base.java:23)\n\tat mathematics.jordan.Session96Q.qGluing96(Session96Q.java:93)\n\tat algebra.concrete.CCDRFinitePathSession96Operations.lambda$register$f87061d8$8(CCDRFinitePathSession96Operations.java:34)\n\tat algebra.concrete.CCDRFinitePathSession96Operations$$Lambda$3317/0x00007f7f4025eb88.apply(Unknown Source)\n"
+    }
+  ],
+  "totals": {
+    "tests": 100,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0
+  },
+  "completed_suite_count": 11,
+  "started_unreported_classes": [
+    "Session96CriticalDerivationTest"
+  ],
+  "not_started_before_timeout": [
+    "Session90CriticalDerivationTest"
+  ],
+  "log_sha256": "8bab37798871a6f9529bbd394349c23e67c3348f88ba7a331f3054d0488c2348",
+  "classification": "S97 adapter heap failure is observed, not asserted to be a known baseline; S96 budget exhaustion is not mathematical obstruction; no fresh NPE established in completed suites",
+  "active_own_jvm_after_timeout": false
+}

@@ -1,0 +1,490 @@
+{
+  "profile": "S101_LOCAL_MAVEN_REGRESSION_CHUNKS",
+  "tested_commit": "d0eb7ddb88be467c553f8a8b4f27d2b13596e041",
+  "java_source_tree": "d1ff443f0cc6e8677127713323baac5fdedc1d54",
+  "chunks": [
+    {
+      "chunk": "focused",
+      "selection": "Session100CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest+registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated",
+      "exit_code": 0,
+      "seconds": 128,
+      "counts": {
+        "tests": 19,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "issues": [],
+      "classes": {
+        "mathematics.ConcreteAlgebrasTest": {
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session100CriticalDerivationTest": {
+          "tests": 17,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "stdout_sha256": "a1af288775dd5fe673f92d8a9dc14291f5f217a75faea3a733b0483ab51d0875"
+    },
+    {
+      "chunk": "s99",
+      "selection": "Session99CriticalDerivationTest",
+      "exit_code": 0,
+      "seconds": 57,
+      "counts": {
+        "tests": 23,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "issues": [],
+      "classes": {
+        "mathematics.jordan.Session99CriticalDerivationTest": {
+          "tests": 23,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "stdout_sha256": "a5be0b30ba2e7a1e19eae3ab56f7b5de5d0a293734321781b0f88683c94b35d3"
+    },
+    {
+      "chunk": "s98",
+      "selection": "Session98CriticalDerivationTest,Session98AdapterHashTest",
+      "exit_code": 0,
+      "seconds": 177,
+      "counts": {
+        "tests": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "issues": [],
+      "classes": {
+        "algebra.concrete.Session98AdapterHashTest": {
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session98CriticalDerivationTest": {
+          "tests": 9,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "stdout_sha256": "acbc1354b4d891ddc8b43120da45df8490b9bd8d88ee0e05b8ee7bef7eb1f954"
+    },
+    {
+      "chunk": "s97",
+      "selection": "Session97CriticalDerivationTest,Session97AdapterHashTest",
+      "exit_code": 0,
+      "seconds": 356,
+      "counts": {
+        "tests": 10,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "issues": [],
+      "classes": {
+        "algebra.concrete.Session97AdapterHashTest": {
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session97CriticalDerivationTest": {
+          "tests": 9,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "stdout_sha256": "283af1cc9ded97b2fff4d146eecbaa03b4013da69f126d44319c4cf9813d4462"
+    },
+    {
+      "chunk": "s96",
+      "selection": "Session96CriticalDerivationTest",
+      "exit_code": 0,
+      "seconds": 331,
+      "counts": {
+        "tests": 9,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "issues": [],
+      "classes": {
+        "mathematics.jordan.Session96CriticalDerivationTest": {
+          "tests": 9,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "stdout_sha256": "5b6d947348526d2c035ff24105f27b581b0828dd5439fc9ce1f381d21d848ce8"
+    },
+    {
+      "chunk": "s95",
+      "selection": "Session95CriticalDerivationTest",
+      "exit_code": 0,
+      "seconds": 197,
+      "counts": {
+        "tests": 9,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "issues": [],
+      "classes": {
+        "mathematics.jordan.Session95CriticalDerivationTest": {
+          "tests": 9,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "stdout_sha256": "999b2657abf39d0abf1fe7a862e8a320f58bb05d746adbc4e3ea424f86698b69"
+    },
+    {
+      "chunk": "s94",
+      "selection": "Session94CriticalDerivationTest",
+      "exit_code": 0,
+      "seconds": 516,
+      "counts": {
+        "tests": 9,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "issues": [],
+      "classes": {
+        "mathematics.jordan.Session94CriticalDerivationTest": {
+          "tests": 9,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "stdout_sha256": "a94beeb4364320109f902b6e8683fcfe34b06eef2e0c054203ce10ebe4d0d47d"
+    },
+    {
+      "chunk": "s88_93",
+      "selection": "Session88CriticalDerivationTest,Session89CriticalDerivationTest,Session90CriticalDerivationTest,Session91CriticalDerivationTest,Session92CriticalDerivationTest,Session93CriticalDerivationTest",
+      "exit_code": 0,
+      "seconds": 316,
+      "counts": {
+        "tests": 42,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "issues": [],
+      "classes": {
+        "mathematics.jordan.Session88CriticalDerivationTest": {
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session89CriticalDerivationTest": {
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session90CriticalDerivationTest": {
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session91CriticalDerivationTest": {
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session92CriticalDerivationTest": {
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session93CriticalDerivationTest": {
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "stdout_sha256": "36241726527b6c8099feee4816ed7d0545e929820ab8a34c70171fc2dd1dcf34"
+    },
+    {
+      "chunk": "s80_86",
+      "selection": "Session80CriticalDerivationTest,Session81CriticalDerivationTest,Session82CriticalDerivationTest,Session83CriticalDerivationTest,Session84CriticalDerivationTest,Session85CriticalDerivationTest,Session86CriticalDerivationTest",
+      "exit_code": 0,
+      "seconds": 533,
+      "counts": {
+        "tests": 57,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "issues": [],
+      "classes": {
+        "mathematics.jordan.Session80CriticalDerivationTest": {
+          "tests": 9,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session81CriticalDerivationTest": {
+          "tests": 11,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session82CriticalDerivationTest": {
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session83CriticalDerivationTest": {
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session84CriticalDerivationTest": {
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session85CriticalDerivationTest": {
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session86CriticalDerivationTest": {
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "stdout_sha256": "b166ef577fe5ee2d177228899ebb0dd0017e84cd2a2e74ebe5dcbcca5087d4cc"
+    },
+    {
+      "chunk": "s70_79",
+      "selection": "Session70CriticalDerivationTest,Session71CriticalDerivationTest,Session72CriticalDerivationTest,Session73CriticalDerivationTest,Session74CriticalDerivationTest,Session75CriticalDerivationTest,Session76CriticalDerivationTest,Session77CriticalDerivationTest,Session78CriticalDerivationTest,Session79CriticalDerivationTest",
+      "exit_code": 0,
+      "seconds": 243,
+      "counts": {
+        "tests": 69,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "issues": [],
+      "classes": {
+        "mathematics.jordan.Session70CriticalDerivationTest": {
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session71CriticalDerivationTest": {
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session72CriticalDerivationTest": {
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session73CriticalDerivationTest": {
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session74CriticalDerivationTest": {
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session75CriticalDerivationTest": {
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session76CriticalDerivationTest": {
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session77CriticalDerivationTest": {
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session78CriticalDerivationTest": {
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "mathematics.jordan.Session79CriticalDerivationTest": {
+          "tests": 9,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      },
+      "stdout_sha256": "5119ab6a7e100c94d7d786fc46a52702e5691870dcf2e1fa8b4fa7a5364d0423"
+    },
+    {
+      "chunk": "all1880",
+      "selection": "ConcreteAlgebrasTest#all1880RegisteredOperationsReturnIndependentExpectedValues",
+      "exit_code": 1,
+      "seconds": 7,
+      "counts": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0
+      },
+      "issues": [
+        {
+          "class": "mathematics.ConcreteAlgebrasTest",
+          "test": "all1880RegisteredOperationsReturnIndependentExpectedValues",
+          "type": "java.lang.NullPointerException",
+          "message": "Cannot invoke \"String.split(String, int)\" because the return value of \"java.util.Map.get(Object)\" is null",
+          "first_frame": "mathematics.ConcreteAlgebrasTest.all1880RegisteredOperationsReturnIndependentExpectedValues(ConcreteAlgebrasTest.java:532)",
+          "stack_excerpt": [
+            "java.lang.NullPointerException: Cannot invoke \"String.split(String, int)\" because the return value of \"java.util.Map.get(Object)\" is null",
+            "\tat mathematics.ConcreteAlgebrasTest.all1880RegisteredOperationsReturnIndependentExpectedValues(ConcreteAlgebrasTest.java:532)",
+            "\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)",
+            "\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)",
+            "\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)",
+            "\tat java.base/java.lang.reflect.Method.invoke(Method.java:569)",
+            "\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)",
+            "\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)",
+            "\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)",
+            "\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)",
+            "\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)",
+            "\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)"
+          ]
+        }
+      ],
+      "classes": {
+        "mathematics.ConcreteAlgebrasTest": {
+          "tests": 1,
+          "failures": 0,
+          "errors": 1,
+          "skipped": 0
+        }
+      },
+      "stdout_sha256": "cf5b0fc87a0f5796069e470a60cfe8128a24f5297293a7b5bc5766772985aad8"
+    }
+  ],
+  "passing_chunks": 10,
+  "total_chunks": 11,
+  "all_green": false,
+  "known_baseline_failure": {
+    "verified_same_error_type_and_first_frame": true,
+    "baseline_commit": "de3578e283bfa43198e268b7a18bf1a9b24bbfb2",
+    "continuation_issue": {
+      "class": "mathematics.ConcreteAlgebrasTest",
+      "test": "all1880RegisteredOperationsReturnIndependentExpectedValues",
+      "type": "java.lang.NullPointerException",
+      "message": "Cannot invoke \"String.split(String, int)\" because the return value of \"java.util.Map.get(Object)\" is null",
+      "first_frame": "mathematics.ConcreteAlgebrasTest.all1880RegisteredOperationsReturnIndependentExpectedValues(ConcreteAlgebrasTest.java:532)",
+      "stack_excerpt": [
+        "java.lang.NullPointerException: Cannot invoke \"String.split(String, int)\" because the return value of \"java.util.Map.get(Object)\" is null",
+        "\tat mathematics.ConcreteAlgebrasTest.all1880RegisteredOperationsReturnIndependentExpectedValues(ConcreteAlgebrasTest.java:532)",
+        "\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)",
+        "\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)",
+        "\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)",
+        "\tat java.base/java.lang.reflect.Method.invoke(Method.java:569)",
+        "\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)",
+        "\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)",
+        "\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)",
+        "\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)",
+        "\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)",
+        "\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)"
+      ]
+    },
+    "baseline_issue": {
+      "class": "mathematics.ConcreteAlgebrasTest",
+      "test": "all1880RegisteredOperationsReturnIndependentExpectedValues",
+      "type": "java.lang.NullPointerException",
+      "message": "Cannot invoke \"String.split(String, int)\" because the return value of \"java.util.Map.get(Object)\" is null",
+      "first_frame": "mathematics.ConcreteAlgebrasTest.all1880RegisteredOperationsReturnIndependentExpectedValues(ConcreteAlgebrasTest.java:532)",
+      "stack_excerpt": [
+        "java.lang.NullPointerException: Cannot invoke \"String.split(String, int)\" because the return value of \"java.util.Map.get(Object)\" is null",
+        "\tat mathematics.ConcreteAlgebrasTest.all1880RegisteredOperationsReturnIndependentExpectedValues(ConcreteAlgebrasTest.java:532)",
+        "\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)",
+        "\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)",
+        "\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)",
+        "\tat java.base/java.lang.reflect.Method.invoke(Method.java:569)",
+        "\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)",
+        "\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)",
+        "\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)",
+        "\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)",
+        "\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)",
+        "\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)"
+      ]
+    }
+  },
+  "baseline_execution": {
+    "command": "mvn -o -B -Dtest=Session100CriticalDerivationTest,ConcreteAlgebrasTest#all1880RegisteredOperationsReturnIndependentExpectedValues test",
+    "exit_code": 1,
+    "counts": {
+      "tests": 18,
+      "failures": 0,
+      "errors": 1,
+      "skipped": 0
+    },
+    "classes": {
+      "mathematics.ConcreteAlgebrasTest": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0
+      },
+      "mathematics.jordan.Session100CriticalDerivationTest": {
+        "tests": 17,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    "stdout_sha256": "5d44af691ebb3b4d7c26263166afde98e52f5142667ef79da2a7b54e2f03f10f"
+  },
+  "CI": "CI_NOT_RUN",
+  "aggregate_counts_including_expected_error_and_repeated_S100_methods": {
+    "tests": 258,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0
+  }
+}

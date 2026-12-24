@@ -166,6 +166,8 @@ public final class ConcreteMathematics implements IMathToolInitializer {
     public final TannakianReconstructionAlgebra tannakianReconstruction;
     public final EquivariantLocalCarrierDescentAlgebra localCarrierDescent;
     public final CompactificationCascadeAlgebra compactificationCascades;
+    public final NativeLocalDynamicsAlgebra nativeLocalDynamics;
+    public final NativeResetDifferentialAlgebra nativeResetDifferentials;
     public final MathTool mathTool=new MathTool("concrete-mathematics");
     private final List<ConcreteAlgebra<?>> algebras;
     private final Map<String,OperationRegistration> operations=new LinkedHashMap<>();
@@ -349,7 +351,10 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         spectralTripleDeformation=new SpectralTripleDeformationAlgebra(this); values.add(spectralTripleDeformation);
         exceptionalLieRepresentation=new ExceptionalLieRepresentationAlgebra(this); values.add(exceptionalLieRepresentation);
         equivariantIndex=new EquivariantIndexAlgebra(this,equivariantBifurcation); values.add(equivariantIndex);
-        constrainedEvolutionEvents=new ConstrainedEvolutionEventAlgebra(this); values.add(constrainedEvolutionEvents); compactificationCascades=new CompactificationCascadeAlgebra(this); values.add(compactificationCascades);
+        constrainedEvolutionEvents=new ConstrainedEvolutionEventAlgebra(this); values.add(constrainedEvolutionEvents);
+        nativeLocalDynamics=new NativeLocalDynamicsAlgebra(this); values.add(nativeLocalDynamics);
+        nativeResetDifferentials=new NativeResetDifferentialAlgebra(this); values.add(nativeResetDifferentials);
+        compactificationCascades=new CompactificationCascadeAlgebra(this); values.add(compactificationCascades);
         values.addAll(fields); algebras=Collections.unmodifiableList(values);
         for(ConcreteAlgebra<?> algebra : algebras) {
             algebra.register(mathTool);
@@ -363,8 +368,12 @@ public final class ConcreteMathematics implements IMathToolInitializer {
     /** Descriptive registry only. Execution goes through Algebra and AlgebraFlow. */
     public Map<String,OperationRegistration> operations() { return Collections.unmodifiableMap(operations); }
     public <T> AlgebraFlow<T> flow(ConcreteAlgebra<T> algebra,List<T> input) {
-        String name=algebra.algebra().getAlgebraName();
-        if(mathTool.getAlgebra(name)!=algebra.algebra()) throw new IllegalArgumentException("The algebra belongs to a different MathTool");
-        return new AlgebraFlow<>(new ListAlgebraInput<>(algebra.algebra(),input),this,name);
+        return flow(algebra.algebra(),input);
+    }
+    /** Public typed entry for a registered auxiliary carrier, with the same MathTool-instance isolation. */
+    public <T> AlgebraFlow<T> flow(Algebra<T> algebra,List<T> input) {
+        String name=algebra.getAlgebraName();
+        if(mathTool.getAlgebra(name)!=algebra) throw new IllegalArgumentException("The algebra belongs to a different MathTool");
+        return new AlgebraFlow<>(new ListAlgebraInput<>(algebra,input),this,name);
     }
 }

@@ -1,0 +1,26 @@
+{
+  "status": "PASS_SCOPED_SOURCE_BOUND_AGGREGATE_NOT_SINGLE_RUN",
+  "latest_unique_methods": 240,
+  "original_actual_cohort": 228,
+  "replaced_old_methods": 58,
+  "latest_changed_new_actual_methods": 70,
+  "unaffected_reused_methods": 170,
+  "actual_runs": [
+    "V2_RESET_MAP_EXECUTION_R1.json",
+    "V2_RESET_MAP_FOLLOWUP_EXECUTION.json",
+    "V2_MUTATION_PREDICATE_BASELINE.json"
+  ],
+  "production_tree": "b5bf2b671a39ecd925da4b47beeb9bb953824cec",
+  "latest_test_tree": "fc28eb02aca0b543763caed2b999450d49d53fb1",
+  "source_manifest": "V2_RESET_ACCEPTED_INPUTS.json",
+  "changed_test_files_only": [
+    "groupimp/src/test/java/mathematics/jordan/LocalQueueEventTest.java",
+    "groupimp/src/test/java/mathematics/jordan/NativeTransitionAndResetTest.java",
+    "groupimp/src/test/java/mathematics/jordan/PolynomialResetContractTest.java",
+    "groupimp/src/test/java/mathematics/jordan/Session101MutationContractTest.java"
+  ],
+  "all_other_inputs_byte_identical": true,
+  "full_170_acceptance": false,
+  "single_240_method_run_executed": false,
+  "latest_baseline_source_commit": "88fca51fdc88c9e1f928028bb264528fe5a2f080"
+}

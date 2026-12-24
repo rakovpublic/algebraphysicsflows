@@ -1,0 +1,248 @@
+{
+ "checks": [
+  {
+   "check": "chi.exponents_all_readings",
+   "ok": true,
+   "detail": "25 records, mismatches []"
+  },
+  {
+   "check": "chi.R_ENT_dimensionless_cW_L3",
+   "ok": true,
+   "detail": "R-ENT: chi L^0 and [c_W] = L^3 for k = 4..11"
+  },
+  {
+   "check": "chi.literal_readings_not_dimensionless",
+   "ok": true,
+   "detail": "LITERAL_1_1 / LITERAL_3_1 give [chi] = L^-1"
+  },
+  {
+   "check": "chi.source_states_entropy_density",
+   "ok": true,
+   "detail": "CCDR_v7_10_EN.docx contains 'matter-entropy density' (summand matching for R-ENT is source-supported)"
+  },
+  {
+   "check": "chi.R_MASS_conflicts_with_source",
+   "ok": true,
+   "detail": "energy density is not an entropy density without a source conversion"
+  },
+  {
+   "check": "chi.cW_not_dimensionless_anywhere",
+   "ok": true,
+   "detail": "no reading makes c_W an O(1) number; no length inserted"
+  },
+  {
+   "check": "weyl.k4_identity_8(E2-B2)",
+   "ok": true,
+   "detail": "6 fixtures"
+  },
+  {
+   "check": "weyl.k4_identity_4E2-4H2+D2",
+   "ok": true,
+   "detail": "split identity"
+  },
+  {
+   "check": "weyl.C2_boost_invariant_split_not",
+   "ok": true,
+   "detail": "C^2 invariant, |E|^2 frame dependent"
+  },
+  {
+   "check": "weyl.signed",
+   "ok": true,
+   "detail": "C^2 sign-indefinite (Lorentzian)"
+  },
+  {
+   "check": "kasner.witnesses_on_sphere",
+   "ok": true,
+   "detail": "164 witnesses, n = 3..10"
+  },
+  {
+   "check": "kasner.witness_signs",
+   "ok": true,
+   "detail": "every nontrivial point has >= 2 positive and >= 1 negative exponent"
+  },
+  {
+   "check": "kasner.all_equal_impossible",
+   "ok": true,
+   "detail": "max multiplicity n impossible"
+  },
+  {
+   "check": "tidal.E_equals_p(1-p)",
+   "ok": true,
+   "detail": "5 fixtures"
+  },
+  {
+   "check": "tidal.extrema_independent",
+   "ok": true,
+   "detail": "argmin p and argmax E recomputed"
+  },
+  {
+   "check": "adm.spectrum_and_constraint_multiplicities",
+   "ok": true,
+   "detail": "5 fixtures; mismatches []"
+  },
+  {
+   "check": "adm.not_tidal",
+   "ok": true,
+   "detail": "ADM generator acts on (dalpha, dH) of dimension 2n; tidal operator on n separation vectors"
+  },
+  {
+   "check": "sign.GR_response",
+   "ok": true,
+   "detail": "D = 4..12"
+  },
+  {
+   "check": "quotient.box_records",
+   "ok": true,
+   "detail": "41 box rank-q cases"
+  },
+  {
+   "check": "quotient.box_from_boundary_measures",
+   "ok": true,
+   "detail": "41 cases; closed form prod_S l * Sigma / Sigma'_S equals measured ratio; mismatches []"
+  },
+  {
+   "check": "quotient.ellipsoid_boundary_unavailable",
+   "ok": true,
+   "detail": "volume exact, boundary UNAVAILABLE_EXACT"
+  },
+  {
+   "check": "quotient.ellipsoid_schur_identity",
+   "ok": true,
+   "detail": "det A * (W^T A^-1 W) = det(U^T A U) for W = e1"
+  },
+  {
+   "check": "quotient.axis_zonotope_equals_box",
+   "ok": true,
+   "detail": "zonotope sum of segments [0, g_i] with g = diag(1,2,3) is the box (1,2,3)"
+  },
+  {
+   "check": "sequential.telescoping_and_stage_ratios",
+   "ok": true,
+   "detail": "5 cases; mismatches []"
+  },
+  {
+   "check": "sequential.residue_composition_not_assumed",
+   "ok": true,
+   "detail": "(1 - f_(k,q)) vs prod (1 - f_i) left UNDERDETERMINED"
+  },
+  {
+   "check": "sequential.legality_recorded_only_with_fixture",
+   "ok": true,
+   "detail": "legality per order needs chi0/f/gamma (FIXTURE); without it no equivalence is claimed"
+  },
+  {
+   "check": "avalanche.recurrence_f0_gamma1",
+   "ok": true,
+   "detail": "14 chains (FIXTURE f = 0, gamma = 1); chi_(i+1) = chi_i r_i; mismatches []"
+  },
+  {
+   "check": "avalanche.qeff_le_D_minus_4",
+   "ok": true,
+   "detail": "endpoint rule"
+  },
+  {
+   "check": "avalanche.timing_three_cases_open",
+   "ok": true,
+   "detail": "tau_retrig <, >, = tau_relax not decided by the source"
+  },
+  {
+   "check": "mumford.raw_coverage",
+   "ok": true,
+   "detail": "84 stars"
+  },
+  {
+   "check": "mumford.witness_incidences_over_Q(i)",
+   "ok": true,
+   "detail": "witness subspaces recomputed; mismatches []"
+  },
+  {
+   "check": "mumford.D4_exact",
+   "ok": true,
+   "detail": "D(4) = k + max|J|, dim sum N_J <= 4; mismatches []"
+  },
+  {
+   "check": "mumford.D1_lower_bound",
+   "ok": true,
+   "detail": "pairwise-intersection lines"
+  },
+  {
+   "check": "mumford.unstable_certificates",
+   "ok": true,
+   "detail": "83 rational destabilising certificates"
+  },
+  {
+   "check": "mumford.stable_star_d1_d4",
+   "ok": true,
+   "detail": "star 71: d = 1, 4 decided here; d = 2, 3 rely on the Java stratum decision (not re-decided)"
+  },
+  {
+   "check": "kempf.weights_from_polygon",
+   "ok": true,
+   "detail": "84 stars; concave majorant slopes minus 2k/5; mismatches []"
+  },
+  {
+   "check": "kempf.hn_comparator_only",
+   "ok": true,
+   "detail": "Kempf = HN not imported"
+  },
+  {
+   "check": "e8.roots_regenerated",
+   "ok": true,
+   "detail": "D8 roots (doubled) + even half-integer spinor weights"
+  },
+  {
+   "check": "e8.grading_additive",
+   "ok": true,
+   "detail": "Z5 grade additive on root sums; g_0 has 40 roots (A4 x A4)"
+  },
+  {
+   "check": "e8.simple_roots_integral",
+   "ok": true,
+   "detail": "every root is an integral sign-coherent combination of the chosen simple roots"
+  },
+  {
+   "check": "e8.vinberg_criteria_all_107",
+   "ok": true,
+   "detail": "pi-system, Gram det, Psi, Psi-hat, Psi_S, c_0, c_1, rank ad e (independent cocycle); mismatches []"
+  },
+  {
+   "check": "e8.carrier_count",
+   "ok": true,
+   "detail": "carriers 88"
+  },
+  {
+   "check": "e8.W0_order",
+   "ok": true,
+   "detail": "|W_0| = 14400"
+  },
+  {
+   "check": "e8.W0_classes",
+   "ok": true,
+   "detail": "W_0-classes of carriers 87"
+  },
+  {
+   "check": "q.census_sums",
+   "ok": true,
+   "detail": "per-complex sums equal the census and the S96 inputs (94/58/63/39)"
+  },
+  {
+   "check": "q.components_and_planes",
+   "ok": true,
+   "detail": "17 components; 0 native inter-component transitions"
+  },
+  {
+   "check": "q.not_kato",
+   "ok": true,
+   "detail": "finite graph: discrete projector transport, not Kato"
+  },
+  {
+   "check": "graph.acyclic_and_closed",
+   "ok": true,
+   "detail": "34 nodes"
+  }
+ ],
+ "passed": 48,
+ "total": 48,
+ "imports": "standard library only (itertools, json, re, sys, zipfile, fractions, pathlib)",
+ "input": "docs/audit/evidence/session97/evidence97.json"
+}

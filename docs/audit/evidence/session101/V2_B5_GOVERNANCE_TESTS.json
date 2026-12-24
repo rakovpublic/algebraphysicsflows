@@ -1,0 +1,39 @@
+{
+  "profile": "VERIFIER_FALSIFICATION_CONTROLS_NOT_PRODUCTION_MUTANTS",
+  "group": "governance",
+  "tests": 18,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "source_inputs_unchanged": true,
+  "method_ids": [
+    "b5_governance_controls.Hashes.test_actual_prompt_count",
+    "b5_governance_controls.Hashes.test_boolean_not_string",
+    "b5_governance_controls.Hashes.test_key_order",
+    "b5_governance_controls.Hashes.test_literal_lock",
+    "b5_governance_controls.Hashes.test_literal_rule",
+    "b5_governance_controls.Hashes.test_other_lock_not_imported",
+    "b5_governance_controls.Hashes.test_producer_hash_not_excluded",
+    "b5_governance_controls.Hashes.test_provenance_bound",
+    "b5_governance_controls.Hashes.test_self_digest_excluded",
+    "b5_governance_controls.Hashes.test_unicode_exact",
+    "b5_governance_controls.Hashes.test_work_state_bound",
+    "b5_governance_controls.RuntimeBindingFalsifiers.test_completion_inflation",
+    "b5_governance_controls.RuntimeBindingFalsifiers.test_literal_definition_tamper",
+    "b5_governance_controls.RuntimeBindingFalsifiers.test_native_fixture_promotion",
+    "b5_governance_controls.RuntimeBindingFalsifiers.test_positive",
+    "b5_governance_controls.RuntimeBindingFalsifiers.test_semantic_inflation",
+    "b5_governance_controls.RuntimeBindingFalsifiers.test_task_record_tamper",
+    "b5_governance_controls.RuntimeBindingFalsifiers.test_unexecuted_method"
+  ],
+  "source_sha256": {
+    "tools/session101/test_governance_verification101.py": "4b817d54a961197b3ce7022d5f71e0b7ee768d8c27c470312c0c594ea73cc453",
+    "tools/session101/governance_verification101.py": "88d3a177105c1439ec3adcfcfdee9aff4374368a6153007096e071a1634de272",
+    "tools/session101/refresh_b5_governance101.py": "8d974be1924ae4cbc149833d60df42072a203c175ef7b4871e0e20138bace424",
+    "tools/session101/verify_session101.py": "6e1eaea0f4e7a050fc9d95fab31ac3674fed9898f158053959aaff50681297f7"
+  },
+  "log_sha256": "13ad0d847f61f0153247876058735e981b5b54d994962d80d5707f0017cf6b38",
+  "problems": [],
+  "full_170_acceptance": false
+}

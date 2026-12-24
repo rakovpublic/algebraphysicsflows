@@ -43,6 +43,44 @@ public abstract class CertifiedResult extends TypedDerivationResult {
         if (o instanceof Map) { StringBuilder b = new StringBuilder("{"); boolean f = true; for (Map.Entry<?, ?> e : ((Map<?, ?>) o).entrySet()) { b.append(f ? "" : ",").append(TypedJson.q(String.valueOf(e.getKey()))).append(':').append(enc(e.getValue())); f = false; } return b.append('}').toString(); }
         if (o instanceof CertifiedResult) return TypedJson.q(((CertifiedResult) o).resultHash());
         throw MathFailure.invalid("unsupported certificate value " + o.getClass().getSimpleName()); }
+    /** JSON payload excluding one certificate field; same header/order as json(), no invocation side effects. */
+    public final String jsonWithoutCertificateField(String field) {
+        Map<String,Object> c=new LinkedHashMap<>(cert);c.remove(field);TypedJson j=new TypedJson();
+        j.s("operation",operation()).s("provenance",provenance().name()).s("status",status()).ss("assumptions",assumptions()).ss("source_quotes",sourceQuotes());
+        j.raw("hypotheses",enc(new LinkedHashMap<String,Object>(hypotheses)));j.raw("certificate",enc(c));return j.close();
+    }
+    /** Real constructor invocation binding, not an authentication mechanism or a mathematical proof. */
+    public static Map<String,Object> executionCertificate(CertifiedResult payload,String input,String region) {
+        if(payload.has("execution"))throw MathFailure.invalid("execution must bind a fresh payload");
+        DerivationIdentity d=new DerivationIdentity(payload.operation(),input,payload.json(),region,payload.provenance());
+        Map<String,Object> e=c().put("operation_id",d.operationId).put("run_id",d.runId).put("input_canonical",input).put("input_hash",d.inputHash)
+            .put("output_hash",d.outputHash).put("payload_sha256",sha256(payload.json())).put("region",d.region).put("provenance",d.provenance.name())
+            .put("hash_convention","payload JSON before execution field; resultHash also includes execution").map();
+        return c().putAll(payload.certificate()).put("execution",e).map();
+    }
+    public final boolean executionValid() {
+        Object obj=cert.get("execution");if(!(obj instanceof Map))return false;Map<?,?> e=(Map<?,?>)obj;
+        for(String k:Arrays.asList("operation_id","run_id","input_canonical","input_hash","output_hash","payload_sha256","region","provenance"))if(!(e.get(k) instanceof String))return false;
+        String run=(String)e.get("run_id"),input=(String)e.get("input_canonical"),region=(String)e.get("region"),payload=jsonWithoutCertificateField("execution");
+        return operation().equals(e.get("operation_id"))&&run.startsWith(operation()+":")&&run.substring(operation().length()+1).matches("[1-9][0-9]*")&&!region.trim().isEmpty()
+            &&provenance().name().equals(e.get("provenance"))&&sha256(input).equals(e.get("input_hash"))&&sha256(payload).equals(e.get("payload_sha256"))
+            &&DerivationIdentity.digest(operation()+"\n"+sha256(input)+"\n"+region+"\n"+provenance()+"\n"+payload).equals(e.get("output_hash"));
+    }
+    /** Used only by result types opting into the strong immutable JSON-container contract. */
+    @SuppressWarnings("unchecked") protected static Map<String,Object> immutableCertificate(Map<String,Object> value) {
+        return (Map<String,Object>)freeze(value,new IdentityHashMap<Object,Boolean>(),0);
+    }
+    private static Object freeze(Object x,IdentityHashMap<Object,Boolean> active,int depth) {
+        if(depth>64)throw MathFailure.invalid("certificate nesting exceeds64");
+        if(x==null||x instanceof String||x instanceof Boolean||x instanceof Integer||x instanceof Long||x instanceof Rational||x instanceof Enum)return x;
+        if(active.put(x,Boolean.TRUE)!=null)throw MathFailure.invalid("cyclic certificate");
+        try {
+            if(x instanceof Map){Map<String,Object> y=new LinkedHashMap<>();for(Map.Entry<?,?> e:((Map<?,?>)x).entrySet()){if(!(e.getKey() instanceof String))throw MathFailure.invalid("string certificate keys required");y.put((String)e.getKey(),freeze(e.getValue(),active,depth+1));}return Collections.unmodifiableMap(y);}
+            List<Object> y=new ArrayList<>();if(x instanceof List){for(Object v:(List<?>)x)y.add(freeze(v,active,depth+1));return Collections.unmodifiableList(y);}
+            if(x.getClass().isArray()){for(int i=0;i<java.lang.reflect.Array.getLength(x);i++)y.add(freeze(java.lang.reflect.Array.get(x,i),active,depth+1));return Collections.unmodifiableList(y);}
+            throw MathFailure.invalid("unsupported immutable certificate value "+x.getClass().getName());
+        }finally{active.remove(x);}
+    }
     public static String sha256(String s) { try { byte[] d = MessageDigest.getInstance("SHA-256").digest(s.getBytes(StandardCharsets.UTF_8)); StringBuilder o = new StringBuilder(); for (byte x : d) o.append(String.format("%02x", x)); return o.toString(); } catch (Exception e) { throw new IllegalStateException(e); } }
     /** Small ordered-map builder for certificates. */
     public static final class C { final LinkedHashMap<String, Object> m = new LinkedHashMap<>(); public C put(String k, Object v) { m.put(k, v); return this; } public C putAll(Map<String, Object> o) { m.putAll(o); return this; } public Map<String, Object> map() { return m; } }

@@ -1,0 +1,191 @@
+25283:
+2026-12-22 21:48:54
+Full thread dump OpenJDK 64-Bit Server VM (17.0.21.1+2 mixed mode, sharing):
+
+Threads class SMR info:
+_java_thread_list=0x00007f6794001800, length=14, elements={
+0x00007f6818029ab0, 0x00007f6818168aa0, 0x00007f6818169e80, 0x00007f68181710a0,
+0x00007f6818172450, 0x00007f6818173860, 0x00007f6818175210, 0x00007f6818176740,
+0x00007f681817fba0, 0x00007f68181872d0, 0x00007f681818a7a0, 0x00007f68183dfd40,
+0x00007f68183efd40, 0x00007f6794000e20
+}
+
+"main" #1 prio=5 os_prio=0 cpu=181941.22ms elapsed=187.57s tid=0x00007f6818029ab0 nid=0x62c4 runnable  [0x00007f681fdfc000]
+   java.lang.Thread.State: RUNNABLE
+	at mathematics.jordan.Session95Terminal.find(Session95Terminal.java:56)
+	at mathematics.jordan.Session95Terminal.union(Session95Terminal.java:57)
+	at mathematics.jordan.Session96E8.algA(Session96E8.java:45)
+	- locked <0x00000000cdc59a58> (a java.lang.Class for mathematics.jordan.Session96E8)
+	at mathematics.jordan.Session96E8.lambda$enumerate$0(Session96E8.java:86)
+	at mathematics.jordan.Session96E8$$Lambda$5405/0x00007f67a43be210.get(Unknown Source)
+	at mathematics.jordan.Session77Base.cached(Session77Base.java:23)
+	- locked <0x00000000c11eb420> (a java.lang.Class for mathematics.jordan.Session77Base)
+	at mathematics.jordan.Session96E8.enumerate(Session96E8.java:84)
+	at algebra.concrete.CCDRFinitePathSession96Operations.lambda$register$f87061d8$14(CCDRFinitePathSession96Operations.java:46)
+	at algebra.concrete.CCDRFinitePathSession96Operations$$Lambda$3323/0x00007f67a425f628.apply(Unknown Source)
+	at operations.simple.TransferOperation.performOperation(TransferOperation.java:17)
+	at algebra.imp.AbstractAlgebra.performAlgebraTransfer(AbstractAlgebra.java:110)
+	at algebraflow.imp.AlgebraFlow$8.perform(AlgebraFlow.java:241)
+	at algebraflow.imp.AlgebraFlow.collectAlgebraItems(AlgebraFlow.java:494)
+	at mathematics.jordan.Session69Rows.get(Session69Rows.java:20)
+	at mathematics.jordan.Session96CriticalDerivationTest.blockHE8Supports(Session96CriticalDerivationTest.java:94)
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(java.base@17.0.21.1/Native Method)
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(java.base@17.0.21.1/NativeMethodAccessorImpl.java:77)
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(java.base@17.0.21.1/DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(java.base@17.0.21.1/Method.java:569)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+"Reference Handler" #2 daemon prio=10 os_prio=0 cpu=4.13ms elapsed=187.54s tid=0x00007f6818168aa0 nid=0x62cf waiting on condition  [0x00007f6800fab000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@17.0.21.1/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@17.0.21.1/Reference.java:253)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@17.0.21.1/Reference.java:215)
+
+"Finalizer" #3 daemon prio=8 os_prio=0 cpu=0.31ms elapsed=187.54s tid=0x00007f6818169e80 nid=0x62d0 in Object.wait()  [0x00007f6800eab000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait(java.base@17.0.21.1/Native Method)
+	- waiting on <0x00000000c0a01308> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.ReferenceQueue.remove(java.base@17.0.21.1/ReferenceQueue.java:155)
+	- locked <0x00000000c0a01308> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.ReferenceQueue.remove(java.base@17.0.21.1/ReferenceQueue.java:176)
+	at java.lang.ref.Finalizer$FinalizerThread.run(java.base@17.0.21.1/Finalizer.java:172)
+
+"Signal Dispatcher" #4 daemon prio=9 os_prio=0 cpu=0.50ms elapsed=187.54s tid=0x00007f68181710a0 nid=0x62d1 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Service Thread" #5 daemon prio=9 os_prio=0 cpu=11.12ms elapsed=187.54s tid=0x00007f6818172450 nid=0x62d2 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Monitor Deflation Thread" #6 daemon prio=9 os_prio=0 cpu=20.00ms elapsed=187.54s tid=0x00007f6818173860 nid=0x62d3 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"C2 CompilerThread0" #7 daemon prio=9 os_prio=0 cpu=13785.25ms elapsed=187.54s tid=0x00007f6818175210 nid=0x62d4 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+   No compile task
+
+"C1 CompilerThread0" #10 daemon prio=9 os_prio=0 cpu=1186.25ms elapsed=187.54s tid=0x00007f6818176740 nid=0x62d5 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+   No compile task
+
+"Sweeper thread" #11 daemon prio=9 os_prio=0 cpu=34.29ms elapsed=187.54s tid=0x00007f681817fba0 nid=0x62d6 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Notification Thread" #12 daemon prio=9 os_prio=0 cpu=0.11ms elapsed=187.54s tid=0x00007f68181872d0 nid=0x62d7 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Common-Cleaner" #13 daemon prio=8 os_prio=0 cpu=5.41ms elapsed=187.54s tid=0x00007f681818a7a0 nid=0x62d9 in Object.wait()  [0x00007f68002bd000]
+   java.lang.Thread.State: TIMED_WAITING (on object monitor)
+	at java.lang.Object.wait(java.base@17.0.21.1/Native Method)
+	- waiting on <0x00000000c0a00d28> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.ReferenceQueue.remove(java.base@17.0.21.1/ReferenceQueue.java:155)
+	- locked <0x00000000c0a00d28> (a java.lang.ref.ReferenceQueue$Lock)
+	at jdk.internal.ref.CleanerImpl.run(java.base@17.0.21.1/CleanerImpl.java:140)
+	at java.lang.Thread.run(java.base@17.0.21.1/Thread.java:840)
+	at jdk.internal.misc.InnocuousThread.run(java.base@17.0.21.1/InnocuousThread.java:162)
+
+"surefire-forkedjvm-stream-flusher" #14 daemon prio=5 os_prio=0 cpu=218.12ms elapsed=187.45s tid=0x00007f68183dfd40 nid=0x62db waiting on condition  [0x00007f67f1ffe000]
+   java.lang.Thread.State: TIMED_WAITING (parking)
+	at jdk.internal.misc.Unsafe.park(java.base@17.0.21.1/Native Method)
+	- parking to wait for  <0x00000000c0a014b8> (a java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject)
+	at java.util.concurrent.locks.LockSupport.parkNanos(java.base@17.0.21.1/LockSupport.java:252)
+	at java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(java.base@17.0.21.1/AbstractQueuedSynchronizer.java:1679)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(java.base@17.0.21.1/ScheduledThreadPoolExecutor.java:1182)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$DelayedWorkQueue.take(java.base@17.0.21.1/ScheduledThreadPoolExecutor.java:899)
+	at java.util.concurrent.ThreadPoolExecutor.getTask(java.base@17.0.21.1/ThreadPoolExecutor.java:1062)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(java.base@17.0.21.1/ThreadPoolExecutor.java:1122)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(java.base@17.0.21.1/ThreadPoolExecutor.java:635)
+	at java.lang.Thread.run(java.base@17.0.21.1/Thread.java:840)
+
+"surefire-forkedjvm-command-thread" #16 daemon prio=5 os_prio=0 cpu=5.55ms elapsed=187.44s tid=0x00007f68183efd40 nid=0x62dc runnable  [0x00007f67f1efe000]
+   java.lang.Thread.State: RUNNABLE
+	at java.io.FileInputStream.readBytes(java.base@17.0.21.1/Native Method)
+	at java.io.FileInputStream.read(java.base@17.0.21.1/FileInputStream.java:276)
+	at java.io.BufferedInputStream.read1(java.base@17.0.21.1/BufferedInputStream.java:282)
+	at java.io.BufferedInputStream.read(java.base@17.0.21.1/BufferedInputStream.java:343)
+	- locked <0x00000000c0a00f28> (a java.io.BufferedInputStream)
+	at java.io.BufferedInputStream.fill(java.base@17.0.21.1/BufferedInputStream.java:244)
+	at java.io.BufferedInputStream.read1(java.base@17.0.21.1/BufferedInputStream.java:284)
+	at java.io.BufferedInputStream.read(java.base@17.0.21.1/BufferedInputStream.java:343)
+	- locked <0x00000000c0a00f50> (a java.io.BufferedInputStream)
+	at org.apache.maven.surefire.api.util.internal.Channels$3.readImpl(Channels.java:169)
+	at org.apache.maven.surefire.api.util.internal.AbstractNoninterruptibleReadableChannel.read(AbstractNoninterruptibleReadableChannel.java:50)
+	at org.apache.maven.surefire.api.stream.AbstractStreamDecoder.read(AbstractStreamDecoder.java:430)
+	at org.apache.maven.surefire.api.stream.AbstractStreamDecoder.read(AbstractStreamDecoder.java:419)
+	at org.apache.maven.surefire.api.stream.AbstractStreamDecoder.readMessageType(AbstractStreamDecoder.java:116)
+	at org.apache.maven.surefire.booter.stream.CommandDecoder.decode(CommandDecoder.java:77)
+	at org.apache.maven.surefire.booter.spi.CommandChannelDecoder.decode(CommandChannelDecoder.java:60)
+	at org.apache.maven.surefire.booter.CommandReader$CommandRunnable.run(CommandReader.java:290)
+	at java.lang.Thread.run(java.base@17.0.21.1/Thread.java:840)
+
+"Attach Listener" #17 daemon prio=9 os_prio=0 cpu=0.43ms elapsed=0.10s tid=0x00007f6794000e20 nid=0x6ae7 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"G1 Refine#7" os_prio=0 cpu=20.37ms elapsed=155.79s tid=0x00007f6734000e20 nid=0x6327 runnable  
+
+"G1 Refine#6" os_prio=0 cpu=26.31ms elapsed=155.80s tid=0x00007f6730000ce0 nid=0x6326 runnable  
+
+"G1 Refine#5" os_prio=0 cpu=30.48ms elapsed=155.80s tid=0x00007f673c000ce0 nid=0x6325 runnable  
+
+"G1 Refine#4" os_prio=0 cpu=29.70ms elapsed=155.80s tid=0x00007f6738000ce0 nid=0x6324 runnable  
+
+"G1 Refine#3" os_prio=0 cpu=33.62ms elapsed=155.80s tid=0x00007f674814cd20 nid=0x6323 runnable  
+
+"G1 Refine#2" os_prio=0 cpu=50.48ms elapsed=155.80s tid=0x00007f6768403680 nid=0x6322 runnable  
+
+"G1 Refine#1" os_prio=0 cpu=63.97ms elapsed=155.80s tid=0x00007f67ec000e20 nid=0x6321 runnable  
+
+"G1 Conc#1" os_prio=0 cpu=9371.79ms elapsed=186.13s tid=0x00007f67f4000e20 nid=0x62e8 runnable  
+
+"GC Thread#7" os_prio=0 cpu=2084.03ms elapsed=186.27s tid=0x00007f67e8013290 nid=0x62e7 runnable  
+
+"GC Thread#6" os_prio=0 cpu=2144.06ms elapsed=186.28s tid=0x00007f67e8012a80 nid=0x62e6 runnable  
+
+"GC Thread#5" os_prio=0 cpu=2058.66ms elapsed=187.13s tid=0x00007f67e80086d0 nid=0x62e1 runnable  
+
+"GC Thread#4" os_prio=0 cpu=2014.46ms elapsed=187.14s tid=0x00007f67e8007cc0 nid=0x62e0 runnable  
+
+"GC Thread#3" os_prio=0 cpu=2165.43ms elapsed=187.14s tid=0x00007f67e80072b0 nid=0x62df runnable  
+
+"GC Thread#2" os_prio=0 cpu=2096.19ms elapsed=187.14s tid=0x00007f67e80068a0 nid=0x62de runnable  
+
+"GC Thread#1" os_prio=0 cpu=2169.77ms elapsed=187.14s tid=0x00007f67e8005e90 nid=0x62dd runnable  
+
+"VM Periodic Task Thread" os_prio=0 cpu=120.35ms elapsed=187.54s tid=0x00007f6818188c10 nid=0x62d8 waiting on condition  
+
+"VM Thread" os_prio=0 cpu=980.19ms elapsed=187.55s tid=0x00007f6818164ad0 nid=0x62ce runnable  
+
+"G1 Service" os_prio=0 cpu=73.96ms elapsed=187.56s tid=0x00007f681813c310 nid=0x62ca runnable  
+
+"G1 Refine#0" os_prio=0 cpu=136.69ms elapsed=187.56s tid=0x00007f681813b410 nid=0x62c9 runnable  
+
+"G1 Conc#0" os_prio=0 cpu=9353.94ms elapsed=187.56s tid=0x00007f6818071fb0 nid=0x62c8 runnable  
+
+"G1 Main Marker" os_prio=0 cpu=13.41ms elapsed=187.57s tid=0x00007f6818071040 nid=0x62c7 runnable  
+
+"GC Thread#0" os_prio=0 cpu=2119.84ms elapsed=187.57s tid=0x00007f6818067a30 nid=0x62c6 runnable  
+
+JNI global refs: 11, weak refs: 0
+

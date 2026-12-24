@@ -1,0 +1,1676 @@
+{
+  "status": "PASS_SCOPED",
+  "profile": "EXACT_NATIVE_VERTEX_OVERLAP_JOINT_GRAPH_DESCENT_AND_A3_NECESSARY_CONDITIONS",
+  "checks": 41651,
+  "reconciliation_checks": 1775,
+  "native_matrix_checks": 7827,
+  "native_path_checks": 3247,
+  "vertices": 81,
+  "non_root_extensions": 64,
+  "overlap_candidates": 277,
+  "overlap_reasons": {
+    "BOTH_MODULI": 197,
+    "UNIQUE_AND_MODULI": 45,
+    "ONE_EMPTY_INV2": 34,
+    "BOTH_UNIQUE": 1
+  },
+  "shared_fibres": 13,
+  "unique_overlap_comparisons": [
+    {
+      "left": [
+        7,
+        0,
+        0
+      ],
+      "right": [
+        14,
+        0,
+        0
+      ],
+      "intersection_dimension": 2,
+      "same_plane": true
+    }
+  ],
+  "legacy_fibre_product_semantics": "GLUED_SUBATLAS_CONSTRAINT_NOT_IDENTIFIED_WITH_SINGLE_FIBRE_EQUALISER",
+  "joint_presentations": [
+    {
+      "query": "GLUED",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "689e3bce9cdfd1fbb20c9c881be6319d69c117c7c548b52618c22b7bf249890b",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-glued-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-glued-matrix-presentation:1",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=5:GLUED",
+          "input_hash": "5ebb576db036fbcac640d51f221b55cc405969f30095da44d215d60df5292ead",
+          "output_hash": "902de5d028da4b0747ed15c842c920f899842ecbce76f64251c030129b2af535",
+          "payload_sha256": "564928709e1de3a8da126c7c087ea5e32540480668105a5f9b32f387e321aa32",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 2064,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
+            "field_generators_squared": [
+              2,
+              5,
+              3,
+              13,
+              29
+            ],
+            "dimA": 17,
+            "dimC": 2,
+            "dimZ": 2,
+            "types": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [],
+            "status": "OBSTRUCTED_EMPTY",
+            "checks": 1941
+          },
+          {
+            "component": "-1:1",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
+            "field_generators_squared": [
+              2,
+              5,
+              3,
+              13,
+              29
+            ],
+            "dimA": 1,
+            "dimC": 25,
+            "dimZ": 1,
+            "types": [
+              [
+                1,
+                5
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [
+              [
+                2,
+                6
+              ]
+            ],
+            "status": "MODULI",
+            "checks": 115
+          }
+        ],
+        "classification_counts": {
+          "OBSTRUCTED_EMPTY": 1,
+          "MODULI": 1
+        },
+        "elapsed_seconds": 64.621,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "b8ab048cc400e96dfd855345191c51b83aa0c0d8f1a6dee489137d141f9069ea",
+        "matrix_observations_sha256": "689e3bce9cdfd1fbb20c9c881be6319d69c117c7c548b52618c22b7bf249890b",
+        "checks": 1671,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-glued-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-glued-path-presentation:2",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=5:GLUED",
+          "input_hash": "5ebb576db036fbcac640d51f221b55cc405969f30095da44d215d60df5292ead",
+          "output_hash": "89fb64b2fb70fea4e2efaf91f61e53930d56e52568e6ebd857d1becb96dcba9e",
+          "payload_sha256": "4c467bef704afcd0e6e35d9485aafba707a4ef1248c31e88a4fd6243a12f9837",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 26,
+            "edges": 64,
+            "independent_cycles": 39,
+            "vector_path_independent": false,
+            "every_two_plane_independent": false,
+            "checks": 1566
+          },
+          {
+            "component": "-1:1",
+            "vertices": 2,
+            "edges": 1,
+            "independent_cycles": 0,
+            "vector_path_independent": true,
+            "every_two_plane_independent": true,
+            "checks": 28
+          }
+        ],
+        "nonsingular_edges": 65,
+        "singular_edges": 2,
+        "fundamental_cycles": 39,
+        "actual_ambient_moved_plane_witnesses": 16,
+        "elapsed_seconds": 7.965,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 28,
+      "edges": 67
+    },
+    {
+      "query": "SHARED:a42e7f88cb5fb703bf81c95b122f95c6bd100d14e7ddf25ea93844348f422a7b",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "3ec07ea23e6e598ecc4ea5960ac07e362919e7b74af55163b70b896349dd07fd",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:3",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:a42e7f88cb5fb703bf81c95b122f95c6bd100d14e7ddf25ea93844348f422a7b",
+          "input_hash": "3468316949ef87d727dc73e67afc3eec11e4c63504d44f3e524edab5ca753e8e",
+          "output_hash": "43e681c9365a75aa8d82e904b09522d6d8a71669df9114ef158efcd481a5f3e1",
+          "payload_sha256": "b92d3cb0818a0f567ef0a1bca3db20f1beea675d0e92b099445b5b4b3344550d",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 2064,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@513:10:[[(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]",
+            "field_generators_squared": [
+              2,
+              5,
+              3,
+              13,
+              29
+            ],
+            "dimA": 17,
+            "dimC": 2,
+            "dimZ": 2,
+            "types": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [],
+            "status": "OBSTRUCTED_EMPTY",
+            "checks": 1941
+          },
+          {
+            "component": "-1:1",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@513:10:[[(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]",
+            "field_generators_squared": [
+              2,
+              5,
+              3,
+              13,
+              29
+            ],
+            "dimA": 1,
+            "dimC": 25,
+            "dimZ": 1,
+            "types": [
+              [
+                1,
+                5
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [
+              [
+                2,
+                6
+              ]
+            ],
+            "status": "MODULI",
+            "checks": 115
+          }
+        ],
+        "classification_counts": {
+          "OBSTRUCTED_EMPTY": 1,
+          "MODULI": 1
+        },
+        "elapsed_seconds": 64.981,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "c1719d7aa43fa8ab5c4189fc3ef74cc7041c489cedfaf49b5e8de3e668c42a1e",
+        "matrix_observations_sha256": "3ec07ea23e6e598ecc4ea5960ac07e362919e7b74af55163b70b896349dd07fd",
+        "checks": 1671,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:4",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:a42e7f88cb5fb703bf81c95b122f95c6bd100d14e7ddf25ea93844348f422a7b",
+          "input_hash": "3468316949ef87d727dc73e67afc3eec11e4c63504d44f3e524edab5ca753e8e",
+          "output_hash": "44183a09fd7ddf69a56aa4f50096644428b4785337dfde7a2a5f2723e1115fdd",
+          "payload_sha256": "a74915a147cc1cff33b80016757e8df7cb198246e911aeddb5b86a50737c0c7b",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 26,
+            "edges": 64,
+            "independent_cycles": 39,
+            "vector_path_independent": false,
+            "every_two_plane_independent": false,
+            "checks": 1566
+          },
+          {
+            "component": "-1:1",
+            "vertices": 2,
+            "edges": 1,
+            "independent_cycles": 0,
+            "vector_path_independent": true,
+            "every_two_plane_independent": true,
+            "checks": 28
+          }
+        ],
+        "nonsingular_edges": 65,
+        "singular_edges": 2,
+        "fundamental_cycles": 39,
+        "actual_ambient_moved_plane_witnesses": 16,
+        "elapsed_seconds": 8.233,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 28,
+      "edges": 67
+    },
+    {
+      "query": "SHARED:050ab79a055d6e620d8e4986c231b9470a24ad60a553235ffc96f9c0426c2f4e",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "21df4194a837d421a3688780c33d2f1002855ae21ae3878f028ec13f2c5e465f",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:5",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:050ab79a055d6e620d8e4986c231b9470a24ad60a553235ffc96f9c0426c2f4e",
+          "input_hash": "f62e7de05730c0a8a6aaa4985dae4eb7c038f318fd18999e2c39eb40d64e8d62",
+          "output_hash": "df557116f25498e737c04cd60b4db2b54b8521894b085db9a13498fdd9e96679",
+          "payload_sha256": "794e0a4a1f118ebe91c18c34b4942e3597239d9cb44d177e74ff4298b3d16743",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 2067,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@514:10:[[(1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (-1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]#ROOT1",
+            "field_generators_squared": [
+              2,
+              5,
+              3,
+              13,
+              29
+            ],
+            "dimA": 17,
+            "dimC": 2,
+            "dimZ": 2,
+            "types": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [],
+            "status": "OBSTRUCTED_EMPTY",
+            "checks": 1944
+          },
+          {
+            "component": "-1:1",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@514:10:[[(1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (-1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]#ROOT1",
+            "field_generators_squared": [
+              2,
+              5,
+              3,
+              13,
+              29
+            ],
+            "dimA": 1,
+            "dimC": 25,
+            "dimZ": 1,
+            "types": [
+              [
+                1,
+                5
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [
+              [
+                2,
+                6
+              ]
+            ],
+            "status": "MODULI",
+            "checks": 115
+          }
+        ],
+        "classification_counts": {
+          "OBSTRUCTED_EMPTY": 1,
+          "MODULI": 1
+        },
+        "elapsed_seconds": 65.148,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "6b36778c954d5ad5a2aa7a0d30d6752ed94625e505638adfea71a97974ec314e",
+        "matrix_observations_sha256": "21df4194a837d421a3688780c33d2f1002855ae21ae3878f028ec13f2c5e465f",
+        "checks": 1525,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:6",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:050ab79a055d6e620d8e4986c231b9470a24ad60a553235ffc96f9c0426c2f4e",
+          "input_hash": "f62e7de05730c0a8a6aaa4985dae4eb7c038f318fd18999e2c39eb40d64e8d62",
+          "output_hash": "ecde1cba5780288b243cb2c789cb8cf929b2a18e72ddc0d147248d3443d7a28a",
+          "payload_sha256": "565945e8496b474d3c1628c583f89e204e3010126a4a7bb506a8e01a69611a3e",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 24,
+            "edges": 59,
+            "independent_cycles": 36,
+            "vector_path_independent": false,
+            "every_two_plane_independent": false,
+            "checks": 1424
+          },
+          {
+            "component": "-1:1",
+            "vertices": 2,
+            "edges": 1,
+            "independent_cycles": 0,
+            "vector_path_independent": true,
+            "every_two_plane_independent": true,
+            "checks": 28
+          }
+        ],
+        "nonsingular_edges": 60,
+        "singular_edges": 2,
+        "fundamental_cycles": 36,
+        "actual_ambient_moved_plane_witnesses": 12,
+        "elapsed_seconds": 6.401,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 26,
+      "edges": 62
+    },
+    {
+      "query": "SHARED:1cc1a8a9fcd97c18721f6bbf42a1d2f03baa5efbb6cf1f716f6a890ca7a1c27b",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "a4ad186d0da5d3d73fb260855ab0ef2884185133e207e398050b2b7e26b06acd",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:7",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:1cc1a8a9fcd97c18721f6bbf42a1d2f03baa5efbb6cf1f716f6a890ca7a1c27b",
+          "input_hash": "a123d2e8a9620e6e55dd68370cc393651c3ea673afbfcb9d320fb519a999d8ef",
+          "output_hash": "98fad4ccdbb59ce19ec956ace648c60337cf617482d63ed8d331a537f0a21a68",
+          "payload_sha256": "27d8f9c64c157647b67f1d149c74748da1b553ceb54da2772b130fa1bb41471d",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 1822,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@518:10:[[(1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1/2)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (-1/2)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]#ROOT2",
+            "field_generators_squared": [
+              2,
+              5,
+              13,
+              29,
+              3
+            ],
+            "dimA": 3,
+            "dimC": 11,
+            "dimZ": 3,
+            "types": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [
+              [
+                0,
+                0,
+                2,
+                2
+              ],
+              [
+                0,
+                1,
+                1,
+                2
+              ],
+              [
+                1,
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ]
+            ],
+            "status": "MODULI",
+            "checks": 1814
+          }
+        ],
+        "classification_counts": {
+          "MODULI": 1
+        },
+        "elapsed_seconds": 9.941,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "f68c7d4f25273fd587688b2314163bb79799bdc8c7e92f8cdd4eec13c0b2a41c",
+        "matrix_observations_sha256": "a4ad186d0da5d3d73fb260855ab0ef2884185133e207e398050b2b7e26b06acd",
+        "checks": 813,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:8",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:1cc1a8a9fcd97c18721f6bbf42a1d2f03baa5efbb6cf1f716f6a890ca7a1c27b",
+          "input_hash": "a123d2e8a9620e6e55dd68370cc393651c3ea673afbfcb9d320fb519a999d8ef",
+          "output_hash": "88cd4fed8e66621a002a29331f3ede04b8362e0fca98a16f144faeb1c1af28f6",
+          "payload_sha256": "0c8cba53eb571e4c626acd968e5c90a75af328e27883f3066f93f8486a062e53",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 13,
+            "edges": 33,
+            "independent_cycles": 21,
+            "vector_path_independent": false,
+            "every_two_plane_independent": false,
+            "checks": 780
+          }
+        ],
+        "nonsingular_edges": 33,
+        "singular_edges": 0,
+        "fundamental_cycles": 21,
+        "actual_ambient_moved_plane_witnesses": 5,
+        "elapsed_seconds": 3.623,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 13,
+      "edges": 33
+    },
+    {
+      "query": "SHARED:18f184edd678eba8bcbdb974de1293d511b60cf1c43a41630c8568fcdf747442",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "0e52798b0803d69043f72d3e669d25b13f94ee6f7dff5f2241ea15c9a7e7a5e5",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:9",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:18f184edd678eba8bcbdb974de1293d511b60cf1c43a41630c8568fcdf747442",
+          "input_hash": "a5b67841de11ff4a3114016d387246c04325ea586283d2066b21f52933e61202",
+          "output_hash": "d87aee8c8dc36b1f2997adfb5b8dd15968e5bba54b14b8bef073373300c27af3",
+          "payload_sha256": "f2e5df4582d0af0821aa18cdcf614de04f157c1ecc967d524fa526f3e20aa462",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 572,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@518:10:[[(1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1/3)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (-1/3)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]#ROOT3",
+            "field_generators_squared": [
+              2,
+              5,
+              13,
+              29
+            ],
+            "dimA": 1,
+            "dimC": 25,
+            "dimZ": 1,
+            "types": [
+              [
+                1,
+                5
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [
+              [
+                2,
+                6
+              ]
+            ],
+            "status": "MODULI",
+            "checks": 564
+          }
+        ],
+        "classification_counts": {
+          "MODULI": 1
+        },
+        "elapsed_seconds": 2.219,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "66fdd4583230bd2381f58d58d2a15504770264bcea8bfe02a19b7890ec1d28d1",
+        "matrix_observations_sha256": "0e52798b0803d69043f72d3e669d25b13f94ee6f7dff5f2241ea15c9a7e7a5e5",
+        "checks": 524,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:10",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:18f184edd678eba8bcbdb974de1293d511b60cf1c43a41630c8568fcdf747442",
+          "input_hash": "a5b67841de11ff4a3114016d387246c04325ea586283d2066b21f52933e61202",
+          "output_hash": "5292e5645b6f74a42dec3ff282846ad2d2a3e0c030bf581f42d282210f60f696",
+          "payload_sha256": "4b276fe94cb7ccdb0bd4d3f30ea9c208e351377999ecbda8c937592d69a75508",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 7,
+            "edges": 21,
+            "independent_cycles": 15,
+            "vector_path_independent": true,
+            "every_two_plane_independent": true,
+            "checks": 503
+          }
+        ],
+        "nonsingular_edges": 21,
+        "singular_edges": 0,
+        "fundamental_cycles": 15,
+        "actual_ambient_moved_plane_witnesses": 0,
+        "elapsed_seconds": 1.957,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 7,
+      "edges": 21
+    },
+    {
+      "query": "SHARED:2980fd4cab4241c9bc6468a1943e4e575c2dee4b3fddc10204e23aa8c2b5b392",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "036dc78276067436ad45ad4e1507de5a6788bb38a22463c444fe9ab1ac66be83",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:11",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:2980fd4cab4241c9bc6468a1943e4e575c2dee4b3fddc10204e23aa8c2b5b392",
+          "input_hash": "df8706936bffc92598bd044013610201469dd8926ed75750db9399083f89dc90",
+          "output_hash": "0cdb2c31a8ac86da0b96ae01448fd19c8976bf0532192a9fd9793e44f17a2af9",
+          "payload_sha256": "9221b88b621840ae163ecfce141e3a0e781792a55f0149478a797e1377d7f7e4",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 1700,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@514:10:[[(1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (-1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]#ROOT2",
+            "field_generators_squared": [
+              2,
+              3,
+              5
+            ],
+            "dimA": 17,
+            "dimC": 2,
+            "dimZ": 2,
+            "types": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [],
+            "status": "OBSTRUCTED_EMPTY",
+            "checks": 1692
+          }
+        ],
+        "classification_counts": {
+          "OBSTRUCTED_EMPTY": 1
+        },
+        "elapsed_seconds": 7.437,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "4993ba959bc3c2a53068d94ed1c70b4114344f00f6eb48a7d0a3dc0acc107d40",
+        "matrix_observations_sha256": "036dc78276067436ad45ad4e1507de5a6788bb38a22463c444fe9ab1ac66be83",
+        "checks": 474,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:12",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:2980fd4cab4241c9bc6468a1943e4e575c2dee4b3fddc10204e23aa8c2b5b392",
+          "input_hash": "df8706936bffc92598bd044013610201469dd8926ed75750db9399083f89dc90",
+          "output_hash": "9b2c6ff604e31822ac109e6fce071267a6947b344f88bd9137bf369903f70015",
+          "payload_sha256": "d993ed2cd5d155a7361389da0b4a15cc5c9fe9da76bccde1b8333a41459a49b1",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 8,
+            "edges": 18,
+            "independent_cycles": 11,
+            "vector_path_independent": false,
+            "every_two_plane_independent": false,
+            "checks": 451
+          }
+        ],
+        "nonsingular_edges": 18,
+        "singular_edges": 0,
+        "fundamental_cycles": 11,
+        "actual_ambient_moved_plane_witnesses": 11,
+        "elapsed_seconds": 1.059,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 8,
+      "edges": 18
+    },
+    {
+      "query": "SHARED:8c754fae807c4a446167fd90923dd6d411f630f6e4d3de7a5d0b0f9f2d361144",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "03aec8ab64af4c895b0ee0c6b7bca1b3cf23c6810e6bbe03cdeab5e522e29991",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:13",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:8c754fae807c4a446167fd90923dd6d411f630f6e4d3de7a5d0b0f9f2d361144",
+          "input_hash": "9e8ba99fa4c75cd414f1d3d44a3bfbb38460db7b123549b591d151635c8265c2",
+          "output_hash": "aca44994283ba424d6338a54486b228c8a02baff2fbcb762e6d1cc4712986960",
+          "payload_sha256": "93ff6f5c01d2b0f84f979e1d6497d7b75bd8e20b96b8ff63ed4fd0be38e1a998",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 1741,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@515:10:[[(1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (1)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (-1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (-1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]#ROOT3",
+            "field_generators_squared": [
+              2,
+              3,
+              5
+            ],
+            "dimA": 3,
+            "dimC": 11,
+            "dimZ": 3,
+            "types": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [
+              [
+                0,
+                0,
+                2,
+                2
+              ],
+              [
+                0,
+                1,
+                1,
+                2
+              ],
+              [
+                1,
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ]
+            ],
+            "status": "MODULI",
+            "checks": 1733
+          }
+        ],
+        "classification_counts": {
+          "MODULI": 1
+        },
+        "elapsed_seconds": 1.04,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "d857e53746e9232466983e72f00b9577ebcc3062e700165d463077b5383cc2ab",
+        "matrix_observations_sha256": "03aec8ab64af4c895b0ee0c6b7bca1b3cf23c6810e6bbe03cdeab5e522e29991",
+        "checks": 291,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:14",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:8c754fae807c4a446167fd90923dd6d411f630f6e4d3de7a5d0b0f9f2d361144",
+          "input_hash": "9e8ba99fa4c75cd414f1d3d44a3bfbb38460db7b123549b591d151635c8265c2",
+          "output_hash": "b814bf94f39aea5e3d12ea29d489ea256de600aa4e882e88837a651265098c10",
+          "payload_sha256": "b8a7a288eb93cd95c8ec4dc75e80e596afbd3876195d80f6c3bfb6e05f82dd33",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 6,
+            "edges": 11,
+            "independent_cycles": 6,
+            "vector_path_independent": false,
+            "every_two_plane_independent": false,
+            "checks": 272
+          }
+        ],
+        "nonsingular_edges": 11,
+        "singular_edges": 0,
+        "fundamental_cycles": 6,
+        "actual_ambient_moved_plane_witnesses": 6,
+        "elapsed_seconds": 0.495,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 6,
+      "edges": 11
+    },
+    {
+      "query": "SHARED:d87ae30fbe73daa33cdc600ac7c454e324add5eeb37a37cd97543a0418d02b5d",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "4eee70f8eb4e87b15e3e093df56bcb90f4a58b361354c1fdd8daef02e642cb71",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:15",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:d87ae30fbe73daa33cdc600ac7c454e324add5eeb37a37cd97543a0418d02b5d",
+          "input_hash": "b1b8a7c244ebdf2733074baa657e9ceb9bb317914d1633eb266c46586493f876",
+          "output_hash": "7c3c4e14f229b5ac329debb743292e4803caebd5f5ec40ad6b36b85cbf9f545d",
+          "payload_sha256": "06feb4601f767305f8fae2a7a8cbbb87fa619f6c7c3f07de7c64c3fe64a943a6",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 940,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@514:10:[[(0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (-1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]#ROOT2",
+            "field_generators_squared": [
+              2,
+              5
+            ],
+            "dimA": 17,
+            "dimC": 2,
+            "dimZ": 2,
+            "types": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [],
+            "status": "OBSTRUCTED_EMPTY",
+            "checks": 932
+          }
+        ],
+        "classification_counts": {
+          "OBSTRUCTED_EMPTY": 1
+        },
+        "elapsed_seconds": 3.748,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "d583382edb63a50cf14afcedc586172b6c2f2caccd92920a21b16eddd4918583",
+        "matrix_observations_sha256": "4eee70f8eb4e87b15e3e093df56bcb90f4a58b361354c1fdd8daef02e642cb71",
+        "checks": 681,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:16",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:d87ae30fbe73daa33cdc600ac7c454e324add5eeb37a37cd97543a0418d02b5d",
+          "input_hash": "b1b8a7c244ebdf2733074baa657e9ceb9bb317914d1633eb266c46586493f876",
+          "output_hash": "14ce1a6f16b0ee88a5c02d83d5917c341cde7c59d643ce9e4f8fbdc1839093b4",
+          "payload_sha256": "5831dd78b60cd92aee7420af0bb5eb38efa5f749d4df691b5b2376bd6886a54b",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 14,
+            "edges": 26,
+            "independent_cycles": 13,
+            "vector_path_independent": false,
+            "every_two_plane_independent": false,
+            "checks": 632
+          }
+        ],
+        "nonsingular_edges": 26,
+        "singular_edges": 2,
+        "fundamental_cycles": 13,
+        "actual_ambient_moved_plane_witnesses": 4,
+        "elapsed_seconds": 1.227,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 14,
+      "edges": 28
+    },
+    {
+      "query": "SHARED:dc231f2871751cbc61a41386ae0721506d2bbd5d5e1501fa12871b6211de52bc",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "ce504371417cae5d8fb6987178ca5dfd045d95d89b5a279b4a26d70888f9c3f2",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:17",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:dc231f2871751cbc61a41386ae0721506d2bbd5d5e1501fa12871b6211de52bc",
+          "input_hash": "01044e5ad18c6063bde29b5a7ab7c87acae7e7b37f3a7468bfe31c6b3c0fc50c",
+          "output_hash": "e763fd70002c91335df5095c49e53d8e88b9689bb8146ef33ca4126a847d3fdc",
+          "payload_sha256": "4d72cf611e7e1490e2a4c9d139ae5af98b985d329b4d389d348edbc940553f3c",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 713,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@515:10:[[(1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (-1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (-1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]#ROOT2",
+            "field_generators_squared": [
+              2,
+              6,
+              5
+            ],
+            "dimA": 10,
+            "dimC": 5,
+            "dimZ": 2,
+            "types": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [
+              [
+                2,
+                0,
+                0
+              ]
+            ],
+            "status": "DETERMINED",
+            "checks": 705
+          }
+        ],
+        "classification_counts": {
+          "DETERMINED": 1
+        },
+        "elapsed_seconds": 3.165,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "eeea1fd208aca2eed6808f62d5b1a9ed1b339eeb81dacfc4e4b816eb9cfdd2cc",
+        "matrix_observations_sha256": "ce504371417cae5d8fb6987178ca5dfd045d95d89b5a279b4a26d70888f9c3f2",
+        "checks": 640,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:18",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:dc231f2871751cbc61a41386ae0721506d2bbd5d5e1501fa12871b6211de52bc",
+          "input_hash": "01044e5ad18c6063bde29b5a7ab7c87acae7e7b37f3a7468bfe31c6b3c0fc50c",
+          "output_hash": "71bc67e59f64b09dd217593032d3d32da0ce55de01a1f4ce14606670abcd4ae9",
+          "payload_sha256": "494db5ad0721fcf1bd9b7ce522792ab239f380154c64c70c5b81d5cb468999e3",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 14,
+            "edges": 25,
+            "independent_cycles": 12,
+            "vector_path_independent": false,
+            "every_two_plane_independent": false,
+            "checks": 591
+          }
+        ],
+        "nonsingular_edges": 25,
+        "singular_edges": 2,
+        "fundamental_cycles": 12,
+        "actual_ambient_moved_plane_witnesses": 3,
+        "elapsed_seconds": 0.725,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 14,
+      "edges": 27
+    },
+    {
+      "query": "SHARED:a90068b9bdb38d9a69bf91abd40136719186ae3e3feebcf4e038c88ea4fbf0b8",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "c201c027f8dfb2bbb9f26f1d0891412766c65c4311bdeac1a0889d2ff55435e4",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:19",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:a90068b9bdb38d9a69bf91abd40136719186ae3e3feebcf4e038c88ea4fbf0b8",
+          "input_hash": "d4cefd47774f7516bccbab12b3c5ea1fdd6e306c886a80304c88121890dcb60a",
+          "output_hash": "420c1cfba6587637b8a87065563a18dbb86170e91da2fe1b0a97fac720ae2b7f",
+          "payload_sha256": "d78cfb6a82b1944bac1a5330e61c777de4756738d86466849d6caf967ff7eeb0",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 1366,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@514:10:[[(1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (-1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i]]#ROOT5",
+            "field_generators_squared": [
+              2,
+              6
+            ],
+            "dimA": 17,
+            "dimC": 2,
+            "dimZ": 2,
+            "types": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [],
+            "status": "OBSTRUCTED_EMPTY",
+            "checks": 1358
+          }
+        ],
+        "classification_counts": {
+          "OBSTRUCTED_EMPTY": 1
+        },
+        "elapsed_seconds": 3.111,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "0908e7f0b24982310c60e91ad0ec6512eec7e7a094f2f80296bd380656a025d8",
+        "matrix_observations_sha256": "c201c027f8dfb2bbb9f26f1d0891412766c65c4311bdeac1a0889d2ff55435e4",
+        "checks": 392,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:20",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:a90068b9bdb38d9a69bf91abd40136719186ae3e3feebcf4e038c88ea4fbf0b8",
+          "input_hash": "d4cefd47774f7516bccbab12b3c5ea1fdd6e306c886a80304c88121890dcb60a",
+          "output_hash": "80a73f950fb4d044f5831f1757665babb288edc7d78ac30478d2abe1e2c8866d",
+          "payload_sha256": "4f2902f9e649ee790aba1d8a24328de51a1e4cb76729d4eadfa9403da6157334",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 8,
+            "edges": 15,
+            "independent_cycles": 8,
+            "vector_path_independent": false,
+            "every_two_plane_independent": false,
+            "checks": 369
+          }
+        ],
+        "nonsingular_edges": 15,
+        "singular_edges": 0,
+        "fundamental_cycles": 8,
+        "actual_ambient_moved_plane_witnesses": 7,
+        "elapsed_seconds": 0.712,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 8,
+      "edges": 15
+    },
+    {
+      "query": "SHARED:a6a50bf53d94001024c6022c873588a3363103e1b0690d139066f174ca6601fb",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "3bcb84583dc5c217d47ead4185636e658d9f8935cfeef6b18d539ddaa62bec6a",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:21",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:a6a50bf53d94001024c6022c873588a3363103e1b0690d139066f174ca6601fb",
+          "input_hash": "b3f03dd69c19fbfb95652bea4cb441158ee6f88a0aabbb0b83a8844e5888052d",
+          "output_hash": "1fc89ad5122281cb0aeef2f31e99051475329635514e8001364f013b0903dc34",
+          "payload_sha256": "da62bea82200a3550ebb13e4c2f68d06d64ef512b8e3aa5db3944036bdbbb407",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 789,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@514:10:[[(1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (2)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (-2)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]#ROOT1",
+            "field_generators_squared": [
+              5,
+              2,
+              13,
+              29
+            ],
+            "dimA": 1,
+            "dimC": 25,
+            "dimZ": 1,
+            "types": [
+              [
+                1,
+                5
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [
+              [
+                2,
+                6
+              ]
+            ],
+            "status": "MODULI",
+            "checks": 781
+          }
+        ],
+        "classification_counts": {
+          "MODULI": 1
+        },
+        "elapsed_seconds": 2.923,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "90b4d2a4a3cf07b991cb57135c1e85cc35de1bbb2f73780777640f8fb231bea7",
+        "matrix_observations_sha256": "3bcb84583dc5c217d47ead4185636e658d9f8935cfeef6b18d539ddaa62bec6a",
+        "checks": 875,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:22",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:a6a50bf53d94001024c6022c873588a3363103e1b0690d139066f174ca6601fb",
+          "input_hash": "b3f03dd69c19fbfb95652bea4cb441158ee6f88a0aabbb0b83a8844e5888052d",
+          "output_hash": "2589c5bd89337340082ec9df7c094ffabf177fea9c655c4166ae60f09cde1293",
+          "payload_sha256": "22f2fde1811a4e1ae3518ba6a7acfaee2bbb303441fd48ebdd356a2068dfed9e",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 14,
+            "edges": 35,
+            "independent_cycles": 22,
+            "vector_path_independent": true,
+            "every_two_plane_independent": true,
+            "checks": 840
+          }
+        ],
+        "nonsingular_edges": 35,
+        "singular_edges": 0,
+        "fundamental_cycles": 22,
+        "actual_ambient_moved_plane_witnesses": 0,
+        "elapsed_seconds": 2.244,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 14,
+      "edges": 35
+    },
+    {
+      "query": "SHARED:0547f746537758c006fe03030d740bd4f80f0cf8c4b461bbf4ea75a0e6c94c7c",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "5f86bfb4a0a9df9340f6540e085ee46773640fbf756548058d45f43ef1e61b89",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:23",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:0547f746537758c006fe03030d740bd4f80f0cf8c4b461bbf4ea75a0e6c94c7c",
+          "input_hash": "90452f4603a3e85850ee1336d6535d00ebe2cf552fdb169e2049ff1a85f62bf4",
+          "output_hash": "4b7985ccd67bba4fa3b929a48e923f1da122143ca1056aaecf80c6d4d47caf41",
+          "payload_sha256": "642947bb952000a49ec83cc1405229ec5c5c55b603a1ebb420111d9c8e5697ca",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 603,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@518:10:[[(1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (2/3)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (-2/3)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]#ROOT3",
+            "field_generators_squared": [
+              5,
+              2,
+              13,
+              29
+            ],
+            "dimA": 1,
+            "dimC": 25,
+            "dimZ": 1,
+            "types": [
+              [
+                1,
+                5
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [
+              [
+                2,
+                6
+              ]
+            ],
+            "status": "MODULI",
+            "checks": 595
+          }
+        ],
+        "classification_counts": {
+          "MODULI": 1
+        },
+        "elapsed_seconds": 2.185,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "4c4dc5c69e63d0152ba35f4b83f91da25bd94840a3a918229a3ae5558b9e4fec",
+        "matrix_observations_sha256": "5f86bfb4a0a9df9340f6540e085ee46773640fbf756548058d45f43ef1e61b89",
+        "checks": 596,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:24",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:0547f746537758c006fe03030d740bd4f80f0cf8c4b461bbf4ea75a0e6c94c7c",
+          "input_hash": "90452f4603a3e85850ee1336d6535d00ebe2cf552fdb169e2049ff1a85f62bf4",
+          "output_hash": "a54badcaebe4af84a3a7e4586d31de36a406b6b1d1a39f8ed698de029606ffae",
+          "payload_sha256": "ccc8056ff3f0e5516cc63f623a961e8f0010977afbface8c34ded55640c859a1",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 9,
+            "edges": 24,
+            "independent_cycles": 16,
+            "vector_path_independent": true,
+            "every_two_plane_independent": true,
+            "checks": 571
+          }
+        ],
+        "nonsingular_edges": 24,
+        "singular_edges": 0,
+        "fundamental_cycles": 16,
+        "actual_ambient_moved_plane_witnesses": 0,
+        "elapsed_seconds": 1.161,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 9,
+      "edges": 24
+    },
+    {
+      "query": "SHARED:1b030ccd81ba83af223fc619c896bb7699460b2101ce0ecfc43681bc2f9bf1d8",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "99e1592080244639639c6dbf754028d4d080fd46cac31f00bdf7f4a94bf0b558",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:25",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:1b030ccd81ba83af223fc619c896bb7699460b2101ce0ecfc43681bc2f9bf1d8",
+          "input_hash": "e108c3272af92272c4aa50de3b93f8f99043e6eb09ad2e83b119548ccf945d63",
+          "output_hash": "c3885752901033f35e02026d00fe2abe6c50f11956404e12c2df577b2e37f0dd",
+          "payload_sha256": "e62b3d596e333cf47b191ad5f635036f73a281ba41c3081a164de2233d887dd7",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 1274,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@514:10:[[(1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (-1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]#ROOT3",
+            "field_generators_squared": [
+              2
+            ],
+            "dimA": 17,
+            "dimC": 2,
+            "dimZ": 2,
+            "types": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [],
+            "status": "OBSTRUCTED_EMPTY",
+            "checks": 1266
+          }
+        ],
+        "classification_counts": {
+          "OBSTRUCTED_EMPTY": 1
+        },
+        "elapsed_seconds": 1.658,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "c85ac9a296c9c4a8b1b02432467027c1ada0f3b10be6dcbf47f74b3b1d1218b6",
+        "matrix_observations_sha256": "99e1592080244639639c6dbf754028d4d080fd46cac31f00bdf7f4a94bf0b558",
+        "checks": 270,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:26",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:1b030ccd81ba83af223fc619c896bb7699460b2101ce0ecfc43681bc2f9bf1d8",
+          "input_hash": "e108c3272af92272c4aa50de3b93f8f99043e6eb09ad2e83b119548ccf945d63",
+          "output_hash": "3d5171573b26b4521aaadf82b438c187aed0ae490314621c3987db17a72ba9f1",
+          "payload_sha256": "7942c67fb302d45ade2915613b1bd248f91f6001b78dcd950672115ebc6ffaee",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 5,
+            "edges": 10,
+            "independent_cycles": 6,
+            "vector_path_independent": false,
+            "every_two_plane_independent": false,
+            "checks": 253
+          }
+        ],
+        "nonsingular_edges": 10,
+        "singular_edges": 0,
+        "fundamental_cycles": 6,
+        "actual_ambient_moved_plane_witnesses": 6,
+        "elapsed_seconds": 0.527,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 5,
+      "edges": 10
+    },
+    {
+      "query": "SHARED:b5d8bd5c6e6fed8df6fc73a6c40d803284fa2388f5a7384bd30541f199c26633",
+      "matrix": {
+        "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+        "input_sha256": "9649118c38a1e1bbbcbc7c4478ae7ff8d0bdd06549399a1ca725a3b40c6b48db",
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-matrix-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-matrix-presentation:27",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:b5d8bd5c6e6fed8df6fc73a6c40d803284fa2388f5a7384bd30541f199c26633",
+          "input_hash": "5357e5bc9384dcab664f6f2cc18ea47e2a7f762453b6b407cc07022c5c39d5d6",
+          "output_hash": "4829f0273208db73bdc2dbd03d2194b71f295530fabb59b964fedb77af0c1ef0",
+          "payload_sha256": "5876e1938be52efd1df9fd7caa8ee07228f217448b940847a113010462cfef8c",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "checks": 316,
+        "failures": 0,
+        "components": [
+          {
+            "component": "-1:0",
+            "complex_id": "P7-IDENTITY-GLUED-v2-[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]@519:10:[[(1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1/2)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (-1/2)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (-1)+(0)i, (0)+(0)i, (0)+(0)i], [(0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (0)+(0)i, (1)+(0)i]]#ROOT3",
+            "field_generators_squared": [
+              2,
+              5,
+              13
+            ],
+            "dimA": 1,
+            "dimC": 25,
+            "dimZ": 1,
+            "types": [
+              [
+                1,
+                5
+              ]
+            ],
+            "ranks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "variety_dimension_vectors": [
+              [
+                2,
+                6
+              ]
+            ],
+            "status": "MODULI",
+            "checks": 308
+          }
+        ],
+        "classification_counts": {
+          "MODULI": 1
+        },
+        "elapsed_seconds": 0.592,
+        "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+        "full_170_acceptance": false
+      },
+      "path": {
+        "profile": "INDEPENDENT_EXACT_NATIVE_P7_POLAR_AND_COMPLETE_PATH_GROUPOID",
+        "input_sha256": "24bc680e9680ac6817c1387e842d36682ce011ceafd4e1b1256b6361c8514b81",
+        "matrix_observations_sha256": "9649118c38a1e1bbbcbc7c4478ae7ff8d0bdd06549399a1ca725a3b40c6b48db",
+        "checks": 348,
+        "failures": 0,
+        "producer": {
+          "operation_id": "LocalCarrierAtlas.p7-shared-path-presentation",
+          "run_id": "LocalCarrierAtlas.p7-shared-path-presentation:28",
+          "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]\nquery=71:SHARED:b5d8bd5c6e6fed8df6fc73a6c40d803284fa2388f5a7384bd30541f199c26633",
+          "input_hash": "5357e5bc9384dcab664f6f2cc18ea47e2a7f762453b6b407cc07022c5c39d5d6",
+          "output_hash": "18444fbec8f645667d7aa248943182c46a6acc7a1e2835c289bcdb7336867b91",
+          "payload_sha256": "89111972ab64876ee65929c9ad0999adb61ff6b596047a04f0a69dfd275a4c92",
+          "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+          "region": "P7-S99",
+          "provenance": "NATIVE"
+        },
+        "components": [
+          {
+            "component": "-1:0",
+            "vertices": 7,
+            "edges": 13,
+            "independent_cycles": 7,
+            "vector_path_independent": true,
+            "every_two_plane_independent": true,
+            "checks": 327
+          }
+        ],
+        "nonsingular_edges": 13,
+        "singular_edges": 0,
+        "fundamental_cycles": 7,
+        "actual_ambient_moved_plane_witnesses": 0,
+        "elapsed_seconds": 0.344,
+        "scope": "native finite polar transport and original captured forest only; no comparison-map winner or physical/A3 bridge",
+        "uses_Java_expected_values": false,
+        "full_170_acceptance": false
+      },
+      "vertices": 7,
+      "edges": 13
+    }
+  ],
+  "global_existence": false,
+  "A3_scope": "Necessary-condition rejection on actual candidate inputs; not a positive arbitrary-group equivariance/selector theorem",
+  "uses_Java_expected_values": false,
+  "full_170_acceptance": false,
+  "elapsed_seconds": 283.715,
+  "inputs": {
+    "a3.json": "fbc6e0b86fecd07c355e344cc82f62801b8225ada5c8b3cce4f8929a5e46e0ba",
+    "descent.json": "bbefa761c7fd7a876502dd49c235ea91327415aa5379042ae926e1c6c939fe59",
+    "extensions.json": "7169ce67ee52bca6fe56907a5acbf0e7233849c7cf2b29a2efbe403f884ef9f4",
+    "fibre-products.json": "c2078cb300d0ad276a4288f459da5e7d4a82c697ba216a59095924b992e66837",
+    "glued-matrices.json": "689e3bce9cdfd1fbb20c9c881be6319d69c117c7c548b52618c22b7bf249890b",
+    "glued-paths.json": "b8ab048cc400e96dfd855345191c51b83aa0c0d8f1a6dee489137d141f9069ea",
+    "overlaps.json": "de68b217958f8da16058ed3a5b9b766d86343a661a02000341295164aaf75e0a",
+    "shared-01-matrices.json": "3ec07ea23e6e598ecc4ea5960ac07e362919e7b74af55163b70b896349dd07fd",
+    "shared-01-paths.json": "c1719d7aa43fa8ab5c4189fc3ef74cc7041c489cedfaf49b5e8de3e668c42a1e",
+    "shared-02-matrices.json": "21df4194a837d421a3688780c33d2f1002855ae21ae3878f028ec13f2c5e465f",
+    "shared-02-paths.json": "6b36778c954d5ad5a2aa7a0d30d6752ed94625e505638adfea71a97974ec314e",
+    "shared-03-matrices.json": "a4ad186d0da5d3d73fb260855ab0ef2884185133e207e398050b2b7e26b06acd",
+    "shared-03-paths.json": "f68c7d4f25273fd587688b2314163bb79799bdc8c7e92f8cdd4eec13c0b2a41c",
+    "shared-04-matrices.json": "0e52798b0803d69043f72d3e669d25b13f94ee6f7dff5f2241ea15c9a7e7a5e5",
+    "shared-04-paths.json": "66fdd4583230bd2381f58d58d2a15504770264bcea8bfe02a19b7890ec1d28d1",
+    "shared-05-matrices.json": "036dc78276067436ad45ad4e1507de5a6788bb38a22463c444fe9ab1ac66be83",
+    "shared-05-paths.json": "4993ba959bc3c2a53068d94ed1c70b4114344f00f6eb48a7d0a3dc0acc107d40",
+    "shared-06-matrices.json": "03aec8ab64af4c895b0ee0c6b7bca1b3cf23c6810e6bbe03cdeab5e522e29991",
+    "shared-06-paths.json": "d857e53746e9232466983e72f00b9577ebcc3062e700165d463077b5383cc2ab",
+    "shared-07-matrices.json": "4eee70f8eb4e87b15e3e093df56bcb90f4a58b361354c1fdd8daef02e642cb71",
+    "shared-07-paths.json": "d583382edb63a50cf14afcedc586172b6c2f2caccd92920a21b16eddd4918583",
+    "shared-08-matrices.json": "ce504371417cae5d8fb6987178ca5dfd045d95d89b5a279b4a26d70888f9c3f2",
+    "shared-08-paths.json": "eeea1fd208aca2eed6808f62d5b1a9ed1b339eeb81dacfc4e4b816eb9cfdd2cc",
+    "shared-09-matrices.json": "c201c027f8dfb2bbb9f26f1d0891412766c65c4311bdeac1a0889d2ff55435e4",
+    "shared-09-paths.json": "0908e7f0b24982310c60e91ad0ec6512eec7e7a094f2f80296bd380656a025d8",
+    "shared-10-matrices.json": "3bcb84583dc5c217d47ead4185636e658d9f8935cfeef6b18d539ddaa62bec6a",
+    "shared-10-paths.json": "90b4d2a4a3cf07b991cb57135c1e85cc35de1bbb2f73780777640f8fb231bea7",
+    "shared-11-matrices.json": "5f86bfb4a0a9df9340f6540e085ee46773640fbf756548058d45f43ef1e61b89",
+    "shared-11-paths.json": "4c4dc5c69e63d0152ba35f4b83f91da25bd94840a3a918229a3ae5558b9e4fec",
+    "shared-12-matrices.json": "99e1592080244639639c6dbf754028d4d080fd46cac31f00bdf7f4a94bf0b558",
+    "shared-12-paths.json": "c85ac9a296c9c4a8b1b02432467027c1ada0f3b10be6dcbf47f74b3b1d1218b6",
+    "shared-13-matrices.json": "9649118c38a1e1bbbcbc7c4478ae7ff8d0bdd06549399a1ca725a3b40c6b48db",
+    "shared-13-paths.json": "24bc680e9680ac6817c1387e842d36682ce011ceafd4e1b1256b6361c8514b81"
+  }
+}

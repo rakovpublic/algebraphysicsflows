@@ -1,0 +1,12 @@
+# B6 literal task acceptance review — prospective criteria
+
+No acceptance is conferred by this file. Apply decisions only after the current source-bound execution/checker records actually pass; preserve the prior task row/digest in the review.
+
+- **T8295 candidate:** its literal reporting requirement may be accepted if the dedicated Block C ledger distinctly reports queue/transfer/cascade as declared/conditional/native-absent, expressly refuses type-existence promotion and gives the local next pointer T8296. This does not require inventing physical inputs, does not certify all other Block C tasks, and does not advance T8401.
+- **T8294 defer:** all nine named semantic claim/input fault classes may independently reject, but those synthetic falsifiers are not additional production mutants. Retain the task as unfinished pending the complete rejected-program-mutant/actual-engine provenance inventory; do not equate the new50-assertion report or eight controls with that missing obligation.
+- **T8293 defer:** actual113/115 kills and two survivors are not all requested semantic mutation acceptance. No survivor or unreachable-boundary waiver is adopted.
+- **Other packet tasks remain IN_PROGRESS:** a new finite corpus, targeted tests,17 checker profiles or492 bindings is not an all-operation, whole-repository rule/lock, provenance or all-area mutation theorem. Make their functional supplements current without changing the scientific verdict or hiding missing software.
+
+User scheduling instruction23Dec2026 23:34UTC: full tests and regression belong at session end. Stop broad sweeps while implementation continues; preserve the already completed282-method result and12 completed independent roles as historical B6 evidence, not current evidence for later changed production source. Targeted checks may accompany implementation. Do not call the stopped regression or remaining five independent roles failed or passed; mark deferred. No task closure is applied in this implementation checkpoint.
+
+Final verification-phase prerequisites for applying the reporting closure: actual B6 focused282 and required regression116 methods pass without skips; all17 independent checker roles execute against fresh B6 exports with source/raw/checker bindings unchanged; inventory50 and its eight controls pass; orchestration43, queue10 and governance18 controls pass. Governance binds the actual282-method B6 runtime, not a relabelled B4 record. The reporting-ledger decision must leave full170, FINAL release, new native physical arrows and T8401 advancement false/zero.

@@ -1,0 +1,706 @@
+{
+  "profile": "INDEPENDENT_EXACT_P7_MATRICES_AND_PROJECTIVE_VARIETIES",
+  "input_sha256": "82759dcd4c8107f2d96823f6aeaa28f6d5f37dfcb83a04b5e98aa9d762356ab8",
+  "producer": {
+    "operation_id": "LocalCarrierAtlas.p7-matrix-presentation",
+    "run_id": "LocalCarrierAtlas.p7-matrix-presentation:1",
+    "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
+    "input_hash": "dc6ef7a8c2b29d3ad13d7fc124954f54b6c96cb6fad7725a4ccb8319bbc95521",
+    "output_hash": "43243fa32167ca8bf3b837dab4d64f5294fd861c10aa912a923dd6103f2dcfbd",
+    "payload_sha256": "70ee6354f42d178c7c3cd32dcd816f165895aa7a2b2e3f26ee0bc483741ad3cb",
+    "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+    "region": "P7-S99",
+    "provenance": "NATIVE"
+  },
+  "checks": 7827,
+  "failures": 0,
+  "components": [
+    {
+      "component": "0:0",
+      "complex_id": "CX-LINE4",
+      "field_generators_squared": [
+        2,
+        5
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          2,
+          6
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 180
+    },
+    {
+      "component": "1:0",
+      "complex_id": "CX-PLANE",
+      "field_generators_squared": [
+        2,
+        3
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 904
+    },
+    {
+      "component": "2:0",
+      "complex_id": "CX-TWOLINE",
+      "field_generators_squared": [
+        2,
+        5
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          2,
+          6
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 118
+    },
+    {
+      "component": "3:0",
+      "complex_id": "CX-C4",
+      "field_generators_squared": [
+        2
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          2,
+          6
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 116
+    },
+    {
+      "component": "4:0",
+      "complex_id": "CX-C6",
+      "field_generators_squared": [
+        2,
+        6
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 904
+    },
+    {
+      "component": "5:0",
+      "complex_id": "CX-C4-REF",
+      "field_generators_squared": [
+        5,
+        2
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          2,
+          6
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 304
+    },
+    {
+      "component": "6:0",
+      "complex_id": "CX-LINE4-REF",
+      "field_generators_squared": [
+        5,
+        2,
+        13,
+        29
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          2,
+          6
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 564
+    },
+    {
+      "component": "7:0",
+      "complex_id": "CX-PL",
+      "field_generators_squared": [
+        2
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "status": "DETERMINED",
+      "checks": 600
+    },
+    {
+      "component": "8:0",
+      "complex_id": "CX-2CH",
+      "field_generators_squared": [
+        2
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 434
+    },
+    {
+      "component": "9:0",
+      "complex_id": "CX-MIX",
+      "field_generators_squared": [
+        2,
+        5,
+        3
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 1445
+    },
+    {
+      "component": "10:0",
+      "complex_id": "CX86-2COMP",
+      "field_generators_squared": [
+        2,
+        6
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          2,
+          6
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 87
+    },
+    {
+      "component": "10:1",
+      "complex_id": "CX86-2COMP",
+      "field_generators_squared": [
+        2,
+        6
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          2,
+          6
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 87
+    },
+    {
+      "component": "11:0",
+      "complex_id": "CX86-PROP",
+      "field_generators_squared": [
+        2,
+        5
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          2,
+          6
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 118
+    },
+    {
+      "component": "12:0",
+      "complex_id": "CX86-TRI",
+      "field_generators_squared": [
+        2,
+        5
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          2,
+          6
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 118
+    },
+    {
+      "component": "13:0",
+      "complex_id": "CX86-PROP-REF",
+      "field_generators_squared": [
+        5,
+        2,
+        13
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          2,
+          6
+        ]
+      ],
+      "status": "MODULI",
+      "checks": 308
+    },
+    {
+      "component": "14:0",
+      "complex_id": "CX86-PLANE3",
+      "field_generators_squared": [
+        2
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "status": "DETERMINED",
+      "checks": 600
+    },
+    {
+      "component": "15:0",
+      "complex_id": "CX86-PENCIL",
+      "field_generators_squared": [
+        2
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_dimension_vectors": [],
+      "status": "OBSTRUCTED_EMPTY",
+      "checks": 933
+    }
+  ],
+  "classification_counts": {
+    "MODULI": 14,
+    "DETERMINED": 2,
+    "OBSTRUCTED_EMPTY": 1
+  },
+  "elapsed_seconds": 5.655,
+  "scope": "existing finite P7 model; no native physical/A3/fermionic bridge; no candidate transporters beyond recovered native holonomies",
+  "full_170_acceptance": false
+}

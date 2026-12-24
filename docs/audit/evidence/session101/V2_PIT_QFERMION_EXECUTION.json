@@ -1,0 +1,1400 @@
+{
+  "name": "qfermion",
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/mutations_qfermion_v2.sh"
+  ],
+  "started_utc": "2026-12-22T18:37:43Z",
+  "script_sha256": "661f6b313a8e44a3f4ae3d59fd981d2bfbeb03780b4be844280f80e833ef71a1",
+  "exit_code": 0,
+  "timed_out": false,
+  "log_sha256": "9ab5d7f4339c755b5b8f9e8fe20433b267a9c180e8599d80c895bba68fae96ca",
+  "mutants": [
+    {
+      "id": "qfermion-1",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "FamilyCarrierAuditResult.java",
+      "mutatedClass": "mathematics.topology.FamilyCarrierAuditResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "9",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7FrameFamilyTest.noFamilyFromHistoryAndNoMutableFrame(mathematics.jordan.P7FrameFamilyTest)",
+      "description": "negated conditional",
+      "indexes": [
+        7
+      ],
+      "blocks": [
+        2
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/FamilyCarrierAuditResult.java",
+      "production_source_sha256": "4d0f1dc76cb3b89ae6d61befcd07e54d7ac64992593654294b850348a0fe4b08",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "69b05aa0f813ae4813f973292608a872169232b51c47c754f60e08bcca31bb96"
+    },
+    {
+      "id": "qfermion-2",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "FamilyCarrierAuditResult.java",
+      "mutatedClass": "mathematics.topology.FamilyCarrierAuditResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "9",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7FrameFamilyTest.noFamilyFromHistoryAndNoMutableFrame(mathematics.jordan.P7FrameFamilyTest)",
+      "description": "negated conditional",
+      "indexes": [
+        13
+      ],
+      "blocks": [
+        5
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/FamilyCarrierAuditResult.java",
+      "production_source_sha256": "4d0f1dc76cb3b89ae6d61befcd07e54d7ac64992593654294b850348a0fe4b08",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "1704163b521e32b2bf7ae8e4d553cf0f066b3f9242b62d791c104b68405f319d"
+    },
+    {
+      "id": "qfermion-3",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "FamilyCarrierAuditResult.java",
+      "mutatedClass": "mathematics.topology.FamilyCarrierAuditResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "9",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7FrameFamilyTest.noFamilyFromHistoryAndNoMutableFrame(mathematics.jordan.P7FrameFamilyTest)",
+      "description": "negated conditional",
+      "indexes": [
+        17
+      ],
+      "blocks": [
+        7
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/FamilyCarrierAuditResult.java",
+      "production_source_sha256": "4d0f1dc76cb3b89ae6d61befcd07e54d7ac64992593654294b850348a0fe4b08",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "95ad5df48fb8e15ef46795777832136edc16d22ec196e4df1eacdf4f2dc440cf"
+    },
+    {
+      "id": "qfermion-4",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "FamilyCarrierAuditResult.java",
+      "mutatedClass": "mathematics.topology.FamilyCarrierAuditResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "9",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7FrameFamilyTest.noFamilyFromHistoryAndNoMutableFrame(mathematics.jordan.P7FrameFamilyTest)",
+      "description": "negated conditional",
+      "indexes": [
+        21
+      ],
+      "blocks": [
+        9
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/FamilyCarrierAuditResult.java",
+      "production_source_sha256": "4d0f1dc76cb3b89ae6d61befcd07e54d7ac64992593654294b850348a0fe4b08",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "392f7fa31388162cd9d16c5f2a809a00906e94ad23a479e51e032a7eb082e110"
+    },
+    {
+      "id": "qfermion-5",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "FamilyCarrierAuditResult.java",
+      "mutatedClass": "mathematics.topology.FamilyCarrierAuditResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "9",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7FrameFamilyTest.noFamilyFromHistoryAndNoMutableFrame(mathematics.jordan.P7FrameFamilyTest)",
+      "description": "negated conditional",
+      "indexes": [
+        25
+      ],
+      "blocks": [
+        11
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/FamilyCarrierAuditResult.java",
+      "production_source_sha256": "4d0f1dc76cb3b89ae6d61befcd07e54d7ac64992593654294b850348a0fe4b08",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "66a622b71c87cb1bea7e8a31316358d767191a6420cb5d9af215079336c6e470"
+    },
+    {
+      "id": "qfermion-6",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "FamilyCarrierAuditResult.java",
+      "mutatedClass": "mathematics.topology.FamilyCarrierAuditResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "9",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7FrameFamilyTest.noFamilyFromHistoryAndNoMutableFrame(mathematics.jordan.P7FrameFamilyTest)",
+      "description": "negated conditional",
+      "indexes": [
+        29
+      ],
+      "blocks": [
+        13
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/FamilyCarrierAuditResult.java",
+      "production_source_sha256": "4d0f1dc76cb3b89ae6d61befcd07e54d7ac64992593654294b850348a0fe4b08",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "e4abbfe72424894e8817bc8a582af547a10d973f098ce4e7dbf7b6fac759a6db"
+    },
+    {
+      "id": "qfermion-7",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "FamilyCarrierAuditResult.java",
+      "mutatedClass": "mathematics.topology.FamilyCarrierAuditResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "9",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7FrameFamilyTest.noFamilyFromHistoryAndNoMutableFrame(mathematics.jordan.P7FrameFamilyTest)",
+      "description": "negated conditional",
+      "indexes": [
+        33
+      ],
+      "blocks": [
+        15
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/FamilyCarrierAuditResult.java",
+      "production_source_sha256": "4d0f1dc76cb3b89ae6d61befcd07e54d7ac64992593654294b850348a0fe4b08",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "924bdb39154c1522e203c7b1c72712edab00e7a449f05163dd00db614da83934"
+    },
+    {
+      "id": "qfermion-8",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "FamilyCarrierAuditResult.java",
+      "mutatedClass": "mathematics.topology.FamilyCarrierAuditResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "9",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7FrameFamilyTest.actualHistoricalTypedFlowAndRawExport(mathematics.jordan.P7FrameFamilyTest)",
+      "description": "negated conditional",
+      "indexes": [
+        37
+      ],
+      "blocks": [
+        17
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/FamilyCarrierAuditResult.java",
+      "production_source_sha256": "4d0f1dc76cb3b89ae6d61befcd07e54d7ac64992593654294b850348a0fe4b08",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "17adf6bbb488a9fe553dfecfe8b5421fcf4b5d42b4b1d2921832af9649a1196d"
+    },
+    {
+      "id": "qfermion-9",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "FamilyCarrierAuditResult.java",
+      "mutatedClass": "mathematics.topology.FamilyCarrierAuditResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "9",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        43
+      ],
+      "blocks": [
+        20
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/FamilyCarrierAuditResult.java",
+      "production_source_sha256": "4d0f1dc76cb3b89ae6d61befcd07e54d7ac64992593654294b850348a0fe4b08",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "ff368785c173429053f7c70b3db56fe348bce3d57fa3a26e8954d1741ec29297"
+    },
+    {
+      "id": "qfermion-10",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "FamilyCarrierAuditResult.java",
+      "mutatedClass": "mathematics.topology.FamilyCarrierAuditResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "9",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7FrameFamilyTest.actualHistoricalTypedFlowAndRawExport(mathematics.jordan.P7FrameFamilyTest)",
+      "description": "negated conditional",
+      "indexes": [
+        47
+      ],
+      "blocks": [
+        22
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/FamilyCarrierAuditResult.java",
+      "production_source_sha256": "4d0f1dc76cb3b89ae6d61befcd07e54d7ac64992593654294b850348a0fe4b08",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "f4fa65a03672194ed31f5d8eda8896588002b8c6885fca5fc2d66103834a313c"
+    },
+    {
+      "id": "qfermion-11",
+      "detected": "false",
+      "status": "SURVIVED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$A3SelectorTheoremResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "111",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        42
+      ],
+      "blocks": [
+        14
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "d8517f65cface5bf5275c6b14b5f5d8e9f6be61b10d45811e6511e672f5af1dd"
+    },
+    {
+      "id": "qfermion-12",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$A3SelectorTheoremResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "111",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        65
+      ],
+      "blocks": [
+        23
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "144c9d9f88c839a54fb344830d85047cc2cb7cb785cc2d0fb41fe9e1e73a8cce"
+    },
+    {
+      "id": "qfermion-13",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$A3SelectorTheoremResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "113",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        102
+      ],
+      "blocks": [
+        34
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "7c6e3495c163cf070237431ff469a6170f66c72007ad6f32e92f473010b2b30d"
+    },
+    {
+      "id": "qfermion-14",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$A3SelectorTheoremResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "114",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        112
+      ],
+      "blocks": [
+        38
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "28a93f31c5bc056d7470c46be845caea3932cf936dc9f9759646decae8994e0e"
+    },
+    {
+      "id": "qfermion-15",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$A3SelectorTheoremResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "114",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        124
+      ],
+      "blocks": [
+        44
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "53f52349f8215fc94fdef8d308af230939e3904624e8131165c25709485fdf80"
+    },
+    {
+      "id": "qfermion-16",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$A3SelectorTheoremResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "114",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        136
+      ],
+      "blocks": [
+        50
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "d288e871ab3c730e3678b82b700fcdf234a19f24948d1929d7be001cd9175725"
+    },
+    {
+      "id": "qfermion-17",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$A3SelectorTheoremResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "115",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        152
+      ],
+      "blocks": [
+        56
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "53bc34117ccd8f98bcf6dd95b1778ba309969ab94516f6a9e9d71cac67e07745"
+    },
+    {
+      "id": "qfermion-18",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$A3SelectorTheoremResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "115",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        167
+      ],
+      "blocks": [
+        65
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "4471e138830d43bc2293072ca9cbaf65d6fa9bfa59e9a1a2db449dd5569f533c"
+    },
+    {
+      "id": "qfermion-19",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$A3SelectorTheoremResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "116",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        184
+      ],
+      "blocks": [
+        70
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "ea170adf1e5bf8e73a9e1842e2db16eeda466a022e576dd31b51aed06c1b7552"
+    },
+    {
+      "id": "qfermion-20",
+      "detected": "false",
+      "status": "SURVIVED",
+      "numberOfTestsRun": "7",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$SpinIndexResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "139",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": null,
+      "description": "changed conditional boundary",
+      "indexes": [
+        47
+      ],
+      "blocks": [
+        15
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "692f96ff4dc421530946fa9a6b7ba34e17be7e1e49fd4273be1fceae108f7801"
+    },
+    {
+      "id": "qfermion-21",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$SpinIndexResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "138",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.FermionicCircleDomainTest.orbifoldProjectionIsExplicitAdditionalDataNotOrientation(mathematics.jordan.FermionicCircleDomainTest)",
+      "description": "negated conditional",
+      "indexes": [
+        6
+      ],
+      "blocks": [
+        1
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "c9e6f1fc09ff525f16e4c30b8688ee24e50fc6e6abfd44e0d68a3771119f412f"
+    },
+    {
+      "id": "qfermion-22",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$SpinIndexResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "138",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.FermionicCircleDomainTest.orbifoldProjectionIsExplicitAdditionalDataNotOrientation(mathematics.jordan.FermionicCircleDomainTest)",
+      "description": "negated conditional",
+      "indexes": [
+        10
+      ],
+      "blocks": [
+        3
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "8106f91a5ebc09b32a66369273c22be2cfdead6993e6d8fc8014c38cf91761de"
+    },
+    {
+      "id": "qfermion-23",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "7",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$SpinIndexResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "139",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.FermionicCircleDomainTest.conditionalModelCannotBeRelabelledNativeOrLoseItsDomain(mathematics.jordan.FermionicCircleDomainTest)",
+      "description": "negated conditional",
+      "indexes": [
+        30
+      ],
+      "blocks": [
+        6
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "62159c03469f5308edfe8d6cb71b77fff53fd6d350e478664923a3a519a7e31b"
+    },
+    {
+      "id": "qfermion-24",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$SpinIndexResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "139",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.FermionicCircleDomainTest.orbifoldProjectionIsExplicitAdditionalDataNotOrientation(mathematics.jordan.FermionicCircleDomainTest)",
+      "description": "negated conditional",
+      "indexes": [
+        34
+      ],
+      "blocks": [
+        8
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "0d96ffe6aee705d929dd02c0b3977ec87204c57a7fd0cf2160d18f48af6c2959"
+    },
+    {
+      "id": "qfermion-25",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$SpinIndexResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "139",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.FermionicCircleDomainTest.orbifoldProjectionIsExplicitAdditionalDataNotOrientation(mathematics.jordan.FermionicCircleDomainTest)",
+      "description": "negated conditional",
+      "indexes": [
+        38
+      ],
+      "blocks": [
+        10
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "bc219e03bf822f94220a90be5af0773b8adab6a94ae0faaa56f8d677b3199bbd"
+    },
+    {
+      "id": "qfermion-26",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$SpinIndexResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "139",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.FermionicCircleDomainTest.orbifoldProjectionIsExplicitAdditionalDataNotOrientation(mathematics.jordan.FermionicCircleDomainTest)",
+      "description": "negated conditional",
+      "indexes": [
+        42
+      ],
+      "blocks": [
+        12
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "2c51a899c820dcfc419a971d5547ee74cf79bf2413ac43e29724f618073cfe87"
+    },
+    {
+      "id": "qfermion-27",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$SpinIndexResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "139",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.FermionicCircleDomainTest.orbifoldProjectionIsExplicitAdditionalDataNotOrientation(mathematics.jordan.FermionicCircleDomainTest)",
+      "description": "negated conditional",
+      "indexes": [
+        47
+      ],
+      "blocks": [
+        15
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "0921bcf682b4fb7ccb912559570cc33297b796b4714df584219719050da039b5"
+    },
+    {
+      "id": "qfermion-28",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$SpinIndexResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "138",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator",
+      "killingTest": "mathematics.jordan.FermionicCircleDomainTest.conditionalModelCannotBeRelabelledNativeOrLoseItsDomain(mathematics.jordan.FermionicCircleDomainTest)",
+      "description": "replaced boolean return with true for mathematics/topology/S100Results$SpinIndexResult::check",
+      "indexes": [
+        14
+      ],
+      "blocks": [
+        4
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "666dea029a3c23cf67bd43e3ded38b3957b6bedc48899cdd7c26f4ed170e528d"
+    },
+    {
+      "id": "qfermion-29",
+      "detected": "false",
+      "status": "SURVIVED",
+      "numberOfTestsRun": "2",
+      "sourceFile": "IntrinsicCarrierResult.java",
+      "mutatedClass": "mathematics.topology.IntrinsicCarrierResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "10",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": null,
+      "description": "changed conditional boundary",
+      "indexes": [
+        11
+      ],
+      "blocks": [
+        4
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/IntrinsicCarrierResult.java",
+      "production_source_sha256": "b59606b1692140833e8436c934a0a26ec1b6e97f881bca6f729dd6e80ab0a046",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "2e5ce21c9486980780f2bce98250a23f9f3abc411441327c40f87055a4154bd2"
+    },
+    {
+      "id": "qfermion-30",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "IntrinsicCarrierResult.java",
+      "mutatedClass": "mathematics.topology.IntrinsicCarrierResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "12",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.IncrementsMutator",
+      "killingTest": "mathematics.jordan.P7A3CarrierTest.intrinsicCarrierExistsWithoutASelectedQ(mathematics.jordan.P7A3CarrierTest)",
+      "description": "Changed increment from 1 to -1",
+      "indexes": [
+        98
+      ],
+      "blocks": [
+        37
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/IntrinsicCarrierResult.java",
+      "production_source_sha256": "b59606b1692140833e8436c934a0a26ec1b6e97f881bca6f729dd6e80ab0a046",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "39603105f98b3a103a4836708254cce5f0e46cd48b4a24a34c6e9d1afdf8fdba"
+    },
+    {
+      "id": "qfermion-31",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "IntrinsicCarrierResult.java",
+      "mutatedClass": "mathematics.topology.IntrinsicCarrierResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "12",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.IncrementsMutator",
+      "killingTest": "mathematics.jordan.P7A3CarrierTest.intrinsicCarrierExistsWithoutASelectedQ(mathematics.jordan.P7A3CarrierTest)",
+      "description": "Changed increment from 1 to -1",
+      "indexes": [
+        122
+      ],
+      "blocks": [
+        46
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/IntrinsicCarrierResult.java",
+      "production_source_sha256": "b59606b1692140833e8436c934a0a26ec1b6e97f881bca6f729dd6e80ab0a046",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "64e513603fb5eae650dbcf87921e448b7b1aeab653ec82b20b194bb22d7ae9d9"
+    },
+    {
+      "id": "qfermion-32",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "IntrinsicCarrierResult.java",
+      "mutatedClass": "mathematics.topology.IntrinsicCarrierResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "13",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.MathMutator",
+      "killingTest": "mathematics.jordan.P7A3CarrierTest.intrinsicCarrierExistsWithoutASelectedQ(mathematics.jordan.P7A3CarrierTest)",
+      "description": "Replaced integer addition with subtraction",
+      "indexes": [
+        141
+      ],
+      "blocks": [
+        52
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/IntrinsicCarrierResult.java",
+      "production_source_sha256": "b59606b1692140833e8436c934a0a26ec1b6e97f881bca6f729dd6e80ab0a046",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "f5592579165c157f9fc0bbd89d71b896b91e298323f69efea7933e69f142df85"
+    },
+    {
+      "id": "qfermion-33",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "IntrinsicCarrierResult.java",
+      "mutatedClass": "mathematics.topology.IntrinsicCarrierResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "10",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7A3CarrierTest.intrinsicCarrierExistsWithoutASelectedQ(mathematics.jordan.P7A3CarrierTest)",
+      "description": "negated conditional",
+      "indexes": [
+        24
+      ],
+      "blocks": [
+        11
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/IntrinsicCarrierResult.java",
+      "production_source_sha256": "b59606b1692140833e8436c934a0a26ec1b6e97f881bca6f729dd6e80ab0a046",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "b0c276f0a32ebe2967619f5559a92a1a6f16f32ae2a9e7b21f097f70d9d14b11"
+    },
+    {
+      "id": "qfermion-34",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "IntrinsicCarrierResult.java",
+      "mutatedClass": "mathematics.topology.IntrinsicCarrierResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "11",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7A3CarrierTest.intrinsicCarrierExistsWithoutASelectedQ(mathematics.jordan.P7A3CarrierTest)",
+      "description": "negated conditional",
+      "indexes": [
+        49
+      ],
+      "blocks": [
+        21
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/IntrinsicCarrierResult.java",
+      "production_source_sha256": "b59606b1692140833e8436c934a0a26ec1b6e97f881bca6f729dd6e80ab0a046",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "ad68dface31966c5624322e9adba5d95cccb35d7fb8b548e8b2351649db3da22"
+    },
+    {
+      "id": "qfermion-35",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "IntrinsicCarrierResult.java",
+      "mutatedClass": "mathematics.topology.IntrinsicCarrierResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "12",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7A3CarrierTest.intrinsicCarrierExistsWithoutASelectedQ(mathematics.jordan.P7A3CarrierTest)",
+      "description": "negated conditional",
+      "indexes": [
+        91
+      ],
+      "blocks": [
+        35
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/IntrinsicCarrierResult.java",
+      "production_source_sha256": "b59606b1692140833e8436c934a0a26ec1b6e97f881bca6f729dd6e80ab0a046",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "3b2932517ae03084112ea4f29ff64bff5b405d69453d8853636468ff37c05e57"
+    },
+    {
+      "id": "qfermion-36",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "IntrinsicCarrierResult.java",
+      "mutatedClass": "mathematics.topology.IntrinsicCarrierResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "12",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7A3CarrierTest.intrinsicCarrierExistsWithoutASelectedQ(mathematics.jordan.P7A3CarrierTest)",
+      "description": "negated conditional",
+      "indexes": [
+        115
+      ],
+      "blocks": [
+        44
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/IntrinsicCarrierResult.java",
+      "production_source_sha256": "b59606b1692140833e8436c934a0a26ec1b6e97f881bca6f729dd6e80ab0a046",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "e0ff0ab1edf68733f141f74fc6b30a624bc959092b5ca37e3720ad52313f6b88"
+    },
+    {
+      "id": "qfermion-37",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "2",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$DescentResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "101",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7QDescentAuditTest.actualDescentCarriesCertifiedWitnessAndNoSectionUniqueness(mathematics.jordan.P7QDescentAuditTest)",
+      "description": "negated conditional",
+      "indexes": [
+        10
+      ],
+      "blocks": [
+        3
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "c760a01318da2d6ec57b506e7adb5d7877290ee4358911bfd86f84dd57b09a24"
+    },
+    {
+      "id": "qfermion-38",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "2",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$DescentResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "101",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7QDescentAuditTest.actualDescentCarriesCertifiedWitnessAndNoSectionUniqueness(mathematics.jordan.P7QDescentAuditTest)",
+      "description": "negated conditional",
+      "indexes": [
+        18
+      ],
+      "blocks": [
+        7
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "ca36a65115b6931bcc5edaf30b42a739b4c3f76beaf077f010f78b8f2e79f3e6"
+    },
+    {
+      "id": "qfermion-39",
+      "detected": "false",
+      "status": "SURVIVED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$DescentResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "102",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        38
+      ],
+      "blocks": [
+        13
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "808a2fda0d03cbd353fd9c1238c9f1d01763da70f8fa76678dda8e716b0c12db"
+    },
+    {
+      "id": "qfermion-40",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$DescentResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "103",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7QDescentAuditTest.contradictoryUnknownAndObstructionLabelsFailClosed(mathematics.jordan.P7QDescentAuditTest)",
+      "description": "negated conditional",
+      "indexes": [
+        56
+      ],
+      "blocks": [
+        18
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "d05967aadb319245e7ab2ae372898a6df9c4b34c8ecebf69f0bed7535085fc86"
+    },
+    {
+      "id": "qfermion-41",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$DescentResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "104",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7QDescentAuditTest.contradictoryUnknownAndObstructionLabelsFailClosed(mathematics.jordan.P7QDescentAuditTest)",
+      "description": "negated conditional",
+      "indexes": [
+        74
+      ],
+      "blocks": [
+        23
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "0ce9f2bbd0dd2306b7210c6ee9af806c47ea41fc1c5010169bc019b00574f2ff"
+    },
+    {
+      "id": "qfermion-42",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$DescentResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "105",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7QDescentAuditTest.actualDescentCarriesCertifiedWitnessAndNoSectionUniqueness(mathematics.jordan.P7QDescentAuditTest)",
+      "description": "negated conditional",
+      "indexes": [
+        98
+      ],
+      "blocks": [
+        28
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "fc4678843c58f87f154ae3c7eca5eb7102d41d708aa87e97be29e1151ee4fb06"
+    },
+    {
+      "id": "qfermion-43",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$DescentResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "104",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator",
+      "killingTest": "mathematics.jordan.P7QDescentAuditTest.contradictoryUnknownAndObstructionLabelsFailClosed(mathematics.jordan.P7QDescentAuditTest)",
+      "description": "replaced boolean return with true for mathematics/topology/S100Results$DescentResult::check",
+      "indexes": [
+        82
+      ],
+      "blocks": [
+        26
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "9e95ca54229aca6764525fd6e20b351b3db681e14b444294be30df81fd615315"
+    },
+    {
+      "id": "qfermion-44",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$FermionicRealizationResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "122",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        8
+      ],
+      "blocks": [
+        2
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "23c3e7f7d5b86300dc1e0bf04326def4a6dde67846a6e2a7fc48af356343fb92"
+    },
+    {
+      "id": "qfermion-45",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$FermionicRealizationResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "122",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.FermionicCircleDomainTest.nativeRouteKeepsFiveWayAndTwelveExtensionsSeparate(mathematics.jordan.FermionicCircleDomainTest)",
+      "description": "negated conditional",
+      "indexes": [
+        12
+      ],
+      "blocks": [
+        4
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "97d8ac6c4fe80d047b88cf5f112e10d1d65db6f89747440b60797921b1ce0d14"
+    },
+    {
+      "id": "qfermion-46",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$FermionicRealizationResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "122",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        16
+      ],
+      "blocks": [
+        6
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "55bc954019cfbbf055c6f2553b65dffaa1de84b9baa06f97f23b8c96fcad2057"
+    },
+    {
+      "id": "qfermion-47",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$FermionicRealizationResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "123",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.FermionicCircleDomainTest.nativeRouteKeepsFiveWayAndTwelveExtensionsSeparate(mathematics.jordan.FermionicCircleDomainTest)",
+      "description": "negated conditional",
+      "indexes": [
+        62
+      ],
+      "blocks": [
+        15
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "a0dd45d55632f0b42391a333d5cf40d2fa871bb7c04a0a33e3f6d1489ff7afe3"
+    },
+    {
+      "id": "qfermion-48",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$FermionicRealizationResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "123",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        66
+      ],
+      "blocks": [
+        17
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "531f4b3b49e08084087463d86fb014bfac211a493dd214fd74fa2c2d5aae6617"
+    },
+    {
+      "id": "qfermion-49",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$FermionicRealizationResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "122",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator",
+      "killingTest": "mathematics.jordan.FermionicCircleDomainTest.gaugeTableBosonicDimensionOrientationAndIncompleteAnomaliesCannotCertifyFermions(mathematics.jordan.FermionicCircleDomainTest)",
+      "description": "replaced boolean return with true for mathematics/topology/S100Results$FermionicRealizationResult::check",
+      "indexes": [
+        20
+      ],
+      "blocks": [
+        7
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "da20367563ca20c0b63baf7cc58c5b060dbdb0abd173a0a3d74c9c7c7f5c9e11"
+    },
+    {
+      "id": "qfermion-50",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$FermionicRealizationResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "123",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator",
+      "killingTest": "mathematics.jordan.FermionicCircleDomainTest.gaugeTableBosonicDimensionOrientationAndIncompleteAnomaliesCannotCertifyFermions(mathematics.jordan.FermionicCircleDomainTest)",
+      "description": "replaced boolean return with true for mathematics/topology/S100Results$FermionicRealizationResult::check",
+      "indexes": [
+        68
+      ],
+      "blocks": [
+        18
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "b90519e06414c24546cddc947ae08c89c609655cbae435926396d49657439bcf"
+    },
+    {
+      "id": "qfermion-51",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$QExtensionResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "92",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7A3CarrierTest.moduliAndSpatialFlagsDoNotBecomeSelectors(mathematics.jordan.P7A3CarrierTest)",
+      "description": "negated conditional",
+      "indexes": [
+        6
+      ],
+      "blocks": [
+        1
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "3e0cceb455fc12c82c31c7b5e30e0999817e66005d67e127e00a64a17c54e614"
+    },
+    {
+      "id": "qfermion-52",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$QExtensionResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "92",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7A3CarrierTest.moduliAndSpatialFlagsDoNotBecomeSelectors(mathematics.jordan.P7A3CarrierTest)",
+      "description": "negated conditional",
+      "indexes": [
+        10
+      ],
+      "blocks": [
+        3
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "5ca7470f7db9fb11b9a98d360a7e97531382aacac8b5be1b28ba24a6f8109aad"
+    },
+    {
+      "id": "qfermion-53",
+      "detected": "true",
+      "status": "KILLED",
+      "numberOfTestsRun": "1",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$QExtensionResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "92",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.P7A3CarrierTest.moduliAndSpatialFlagsDoNotBecomeSelectors(mathematics.jordan.P7A3CarrierTest)",
+      "description": "negated conditional",
+      "indexes": [
+        19
+      ],
+      "blocks": [
+        5
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": true,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "533884167a4e12edf59462cfffd3ee7acf1d8a0732e401b9eb5fb4be2ff23003"
+    },
+    {
+      "id": "qfermion-54",
+      "detected": "false",
+      "status": "NO_COVERAGE",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$QExtensionResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "92",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": null,
+      "description": "negated conditional",
+      "indexes": [
+        23
+      ],
+      "blocks": [
+        7
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "3fb453685cb97de70b8af23a8f85e90545060a5cb3b4e170d9bb5784450082d2"
+    },
+    {
+      "id": "qfermion-55",
+      "detected": "true",
+      "status": "TIMED_OUT",
+      "numberOfTestsRun": "0",
+      "sourceFile": "S100Results.java",
+      "mutatedClass": "mathematics.topology.S100Results$QExtensionResult",
+      "mutatedMethod": "check",
+      "methodDescription": "()Z",
+      "lineNumber": "92",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator",
+      "killingTest": null,
+      "description": "replaced boolean return with true for mathematics/topology/S100Results$QExtensionResult::check",
+      "indexes": [
+        33
+      ],
+      "blocks": [
+        10
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "production_source_sha256": "db2c214b65173c6899f3bf7abe57b593de4cc9b4efbed5868cf6af7074ff1afb",
+      "test_executed": false,
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTATION_NOT_INPUT_CASE",
+      "identity_sha256": "727496bc32e863badb2324c73a9361b022afa925a03f231ac91e9e9343ae06a0"
+    }
+  ],
+  "generated": 55,
+  "executed": 41,
+  "statuses": {
+    "KILLED": 37,
+    "TIMED_OUT": 13,
+    "SURVIVED": 4,
+    "NO_COVERAGE": 1
+  },
+  "finished_utc": "2026-12-22T18:52:12Z",
+  "raw_XML_sha256": "9609217dc9e9180e0df9a9b78a4a7e1fd3efc7f143af92960fb7677b5144e5c9",
+  "raw_XML_bytes": 34644
+}

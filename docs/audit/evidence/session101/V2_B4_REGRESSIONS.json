@@ -1,0 +1,1356 @@
+{
+  "profile": "ACTUAL_MAVEN_B4_REGRESSIONS",
+  "status": "PASS_SCOPED_ALL13_CLASSES",
+  "started_utc": "2026-12-23T18:19:37Z",
+  "full_170_acceptance": false,
+  "batches": [
+    {
+      "selector": "algebra.concrete.Session97AdapterHashTest",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-Dtest=algebra.concrete.Session97AdapterHashTest",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T13:27:33Z",
+      "pid": 1295,
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "algebra.concrete.Session97AdapterHashTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "384.058",
+          "methods": [
+            "deprecatedAdaptersAreByteIdentical"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "status": "PASS",
+      "log_sha256": "8295406b5d934449076a7ebce147c049077ea22b65c54bacad7b4129a60dddb4",
+      "finished_utc": "2026-12-23T13:34:04Z"
+    },
+    {
+      "selector": "algebra.concrete.Session98AdapterHashTest",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-Dtest=algebra.concrete.Session98AdapterHashTest",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T13:34:04Z",
+      "pid": 4791,
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "algebra.concrete.Session98AdapterHashTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.87",
+          "methods": [
+            "foldAvalancheIsByteIdenticalAndCascadeFixtureReproducesIt"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "status": "PASS",
+      "log_sha256": "af5558fdb36c9cf7e8b31ed25c49949ba2255b58ee0afe1e6841d1f8bd38a999",
+      "finished_utc": "2026-12-23T13:34:13Z"
+    },
+    {
+      "selector": "mathematics.jordan.Session95CriticalDerivationTest",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-Dtest=mathematics.jordan.Session95CriticalDerivationTest",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T13:34:13Z",
+      "pid": 4921,
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session95CriticalDerivationTest",
+          "tests": "9",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "145.15",
+          "methods": [
+            "blockGTrigger",
+            "blockESpectralComparator",
+            "blockCInvariants",
+            "blockDTannakian",
+            "mutations",
+            "blockBConnection",
+            "blockFOrientationFamily",
+            "blockHE8Supports",
+            "newConcreteAlgebras"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 9,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "status": "PASS",
+      "log_sha256": "69819e1f4b6cbd5c7ac78f1ca54f5e6b9d07f1e0cc9a0631cc778a3b75e1a32f",
+      "finished_utc": "2026-12-23T13:36:45Z"
+    },
+    {
+      "selector": "Session94CriticalDerivationTest#blockBConnection",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-Dtest=Session94CriticalDerivationTest#blockBConnection",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T14:09:42Z",
+      "pid": 8034,
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session94CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "26.43",
+          "methods": [
+            "blockBConnection"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "status": "PASS",
+      "log_sha256": "2bf28b942f558c8c737123347e11a3ce12190d3a91cf09949d73d7e18c8ab710",
+      "finished_utc": "2026-12-23T14:10:13Z"
+    },
+    {
+      "selector": "Session94CriticalDerivationTest#blockBTwoPatch",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-Dtest=Session94CriticalDerivationTest#blockBTwoPatch",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T14:10:14Z",
+      "pid": 8187,
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session94CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "75.427",
+          "methods": [
+            "blockBTwoPatch"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "status": "PASS",
+      "log_sha256": "959e264704dc75d1991afbb70694f8e61e0949dbb0c082f36746843a017d3550",
+      "finished_utc": "2026-12-23T14:11:33Z"
+    },
+    {
+      "selector": "Session94CriticalDerivationTest#blockCA3",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session94CriticalDerivationTest#blockCA3",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:19:48Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session94CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "57.94",
+          "methods": [
+            "blockCA3"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "edd11954f3353314d6037d38698b6487e669c31907a66d8130664e466a4baf97",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:20:50Z"
+    },
+    {
+      "selector": "Session94CriticalDerivationTest#blockDCarrier",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session94CriticalDerivationTest#blockDCarrier",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:20:50Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session94CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "6.154",
+          "methods": [
+            "blockDCarrier"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "ef17e2935403086a11aba9cb109c33b22b68f14c2f3282012d26b3633dc7ae5d",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:21:00Z"
+    },
+    {
+      "selector": "Session94CriticalDerivationTest#blockESpectral",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session94CriticalDerivationTest#blockESpectral",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:21:01Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session94CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "309.918",
+          "methods": [
+            "blockESpectral"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "2a4c118218cb779c483a24813ed127d281d53773d9558b9fbf989a2d298310e2",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:26:15Z"
+    },
+    {
+      "selector": "Session94CriticalDerivationTest#blockFFamily",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session94CriticalDerivationTest#blockFFamily",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:26:16Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session94CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "3.813",
+          "methods": [
+            "blockFFamily"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "99d43a7e49669d5e3fef0c7a349691936a89d39ff358be4c809c0ff42a9eaa65",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:26:24Z"
+    },
+    {
+      "selector": "Session94CriticalDerivationTest#blockGTransition",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session94CriticalDerivationTest#blockGTransition",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:26:24Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session94CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.861",
+          "methods": [
+            "blockGTransition"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "abc0cb24a29114e1d032065756aae24895e94531f1f37523fecabd479211c4b8",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:26:29Z"
+    },
+    {
+      "selector": "Session94CriticalDerivationTest#blockHTerminal",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session94CriticalDerivationTest#blockHTerminal",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:26:30Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session94CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "596.189",
+          "methods": [
+            "blockHTerminal"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "6313c3c6c21106dc5b5f388c454cb2d2c18c5e211e4651a81d3a3f8c40bea3bd",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:36:29Z"
+    },
+    {
+      "selector": "Session94CriticalDerivationTest#mutations",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session94CriticalDerivationTest#mutations",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:36:29Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session94CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "588.003",
+          "methods": [
+            "mutations"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "21b8c2bb69e47c23406f6469621350486c30255dda8009ffce75d2cddfd5e329",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:46:21Z"
+    },
+    {
+      "selector": "mathematics.jordan.Session90CriticalDerivationTest",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=mathematics.jordan.Session90CriticalDerivationTest",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:46:21Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session90CriticalDerivationTest",
+          "tests": "7",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "38.023",
+          "methods": [
+            "blockGHTerminal",
+            "blockAIntegration",
+            "blockDEOrientationTransport",
+            "mutations",
+            "blockBUpdateLaw",
+            "blockFFamily",
+            "blockCSpectral"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "1c33df7ce83fbda0945ced2563a5b1512aecd24bca79a9c56623d242c94f813b",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:47:04Z"
+    },
+    {
+      "selector": "mathematics.jordan.Session91CriticalDerivationTest",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=mathematics.jordan.Session91CriticalDerivationTest",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:47:05Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session91CriticalDerivationTest",
+          "tests": "6",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "49.528",
+          "methods": [
+            "blockBStateUpdate",
+            "blockDTransport",
+            "blockGTerminal",
+            "mutations",
+            "blockCSelection",
+            "blockEFOrientationFamily"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "abaf7bb235182b02037343c09ecc036531af8e33734e7fa9efdf091bd543cc38",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:48:00Z"
+    },
+    {
+      "selector": "mathematics.jordan.Session92CriticalDerivationTest",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=mathematics.jordan.Session92CriticalDerivationTest",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:48:00Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session92CriticalDerivationTest",
+          "tests": "8",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "71.375",
+          "methods": [
+            "blockHTerminal",
+            "blockGSMChain",
+            "blockCPathA",
+            "blockDPathB",
+            "blockEPathC",
+            "blockFPathD",
+            "mutations",
+            "blockBFoundations"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "1256cd603b998efcb5ca10171a39a986b79fa22559a6bef0ac2ce75ecccb7e1f",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:49:16Z"
+    },
+    {
+      "selector": "mathematics.jordan.Session93CriticalDerivationTest",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=mathematics.jordan.Session93CriticalDerivationTest",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:49:17Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session93CriticalDerivationTest",
+          "tests": "8",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "47.553",
+          "methods": [
+            "blockHTerminal",
+            "blockEA3",
+            "blockCLocal",
+            "blockGCarriers",
+            "mutations",
+            "blockBRank",
+            "blockFCarrier",
+            "blockDCapacity"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "5323f4500da24c3ba43a40349ad10b47aad89f2207e66e6f45efa2ca63b9b285",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:50:08Z"
+    },
+    {
+      "selector": "mathematics.jordan.Session97CriticalDerivationTest",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=mathematics.jordan.Session97CriticalDerivationTest",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:50:08Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session97CriticalDerivationTest",
+          "tests": "9",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "140.383",
+          "methods": [
+            "family1OccupancyTyping",
+            "family7IntegrationStrictAndSplitAll",
+            "family6E8CarriersSupportIsNotCarrier",
+            "architectureEveryS97OperationIsRegisteredDiscoverableAndTyped",
+            "family5MumfordHNKempf",
+            "family4QTransportAndDescentLocalIsNotGlobal",
+            "family2UpdateAndDynamicsSelectionIsNotDynamics",
+            "remediationS96CarriersHaveRealPredicates",
+            "family3TriggerQuotientEventRank"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 9,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "f8200a8c3c87474502039e5aa91b3c4542c000a0457305d48135500a8a27585b",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:52:32Z"
+    },
+    {
+      "selector": "mathematics.jordan.Session99CriticalDerivationTest",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=mathematics.jordan.Session99CriticalDerivationTest",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:52:33Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session99CriticalDerivationTest",
+          "tests": "23",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "36.695",
+          "methods": [
+            "e8Classification",
+            "typedSystemAndFibration",
+            "e23AdmFamilyNotTidal",
+            "qDescent",
+            "grComparators",
+            "eventTheoremE1toE6",
+            "amountNoMapGenericityTie",
+            "constrainedEvolutionEventAlgebra",
+            "chiralSector",
+            "e24IndexFamilyTyped",
+            "a3SelectorAndConstructor",
+            "typedGraphEdges",
+            "ad205HashPreserved",
+            "sst99Rejections",
+            "ad205FixtureProvenance",
+            "ad205ChiEqualsCascade",
+            "sst99ModesAndGate",
+            "ad205AdapterRejectsWrongCascade",
+            "spectralTripleAxiomsExact",
+            "resetRetriggerCascade",
+            "ad205RejectsBadInput",
+            "requiredGraphRejections",
+            "ad205BytecodeHasNoDirectAvalancheCall"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 23,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "b3524b23f8b74db79351f80b7a514fb42e8aa3826894b5e96811c8b5ba0634ea",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:53:12Z"
+    },
+    {
+      "selector": "mathematics.jordan.Session100CriticalDerivationTest",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=mathematics.jordan.Session100CriticalDerivationTest",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:53:13Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session100CriticalDerivationTest",
+          "tests": "17",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "83.864",
+          "methods": [
+            "p7InvariantPlanesAndExtension",
+            "sst100ModesAndGate",
+            "occupancyTensorAndSelection",
+            "metricResetBothCompletions",
+            "firstHitAndTrigger",
+            "typedGraph",
+            "selectionRulesSF1",
+            "cascadeHistoryLaws",
+            "constrainedEvolutionSystemAdditions",
+            "ad205HashPreserved",
+            "capacityTimingBurst",
+            "fermionicRealizationAndChiral",
+            "p7PathIndependenceAndDescent",
+            "a3SelectorTheorem",
+            "sst100Rejections",
+            "e8KacScan",
+            "requiredGraphRejections"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 17,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "74b6798b5e7aad8bff16bba67fb36546e1f64045d0d0c05aa79173488fec9740",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:54:40Z"
+    },
+    {
+      "selector": "mathematics.jordan.Session98CriticalDerivationTest",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=mathematics.jordan.Session98CriticalDerivationTest",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:54:40Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session98CriticalDerivationTest",
+          "tests": "9",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "154.751",
+          "methods": [
+            "sst98StrictSplitFixtureAndGate",
+            "deformationAlgebraAndComparators",
+            "qMorphismsHolonomyAndA3Star",
+            "architectureFourAlgebrasInOrderAndTypedGraph",
+            "equivariantIndexLocalisationEtaAndFoldScope",
+            "extensionsOfSixExistingAlgebras",
+            "bifurcationAlgebraSpectralFlowMorseIsotropyBranching",
+            "rankKaluzaKleinNuAndCascade",
+            "exceptionalLieJacobiWeylFreudenthalAndCarriers"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 9,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "0faf5a068e1d96c547cf0859a5f3ab88647e6d0c01e4e06b1f23e70def46fb1f",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:57:18Z"
+    },
+    {
+      "selector": "Session96CriticalDerivationTest#blockBOccupancyAndDirection",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session96CriticalDerivationTest#blockBOccupancyAndDirection",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:57:19Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session96CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.628",
+          "methods": [
+            "blockBOccupancyAndDirection"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "c940a6d962b41d16eda2198d60c6f10b096cee0d3be7e37f89a59751f63104c1",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:57:23Z"
+    },
+    {
+      "selector": "Session96CriticalDerivationTest#carriersOccupancyTensorAndFoldDirection",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session96CriticalDerivationTest#carriersOccupancyTensorAndFoldDirection",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:57:23Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session96CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.477",
+          "methods": [
+            "carriersOccupancyTensorAndFoldDirection"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "8754a2638c81fbc157a8dbe973f14f277f8394edf67c38a92f8eed1e51910fc5",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:57:28Z"
+    },
+    {
+      "selector": "Session96CriticalDerivationTest#blockCCoareaAndTransition",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session96CriticalDerivationTest#blockCCoareaAndTransition",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:57:28Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session96CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.495",
+          "methods": [
+            "blockCCoareaAndTransition"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "7afee2bf50b030aef47c94b20a40b740bbff89f8cd3a4106d97080851f322566",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:57:33Z"
+    },
+    {
+      "selector": "Session96CriticalDerivationTest#blockDQGenerators",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session96CriticalDerivationTest#blockDQGenerators",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:57:34Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session96CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "46.924",
+          "methods": [
+            "blockDQGenerators"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "ce2c0b31ea0b2eb65100abf1ac62c009c823c12bbd0ccf9c84d60a448bfbc484",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T18:58:24Z"
+    },
+    {
+      "selector": "Session96CriticalDerivationTest#blockEKempf",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session96CriticalDerivationTest#blockEKempf",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T18:58:24Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session96CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "197.167",
+          "methods": [
+            "blockEKempf"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "59200981be1f728bff41316605d74f2bc146d539a522d7954ce2771c9e65389b",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T19:01:44Z"
+    },
+    {
+      "selector": "Session96CriticalDerivationTest#blockFComparators",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session96CriticalDerivationTest#blockFComparators",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T19:01:45Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session96CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "10.141",
+          "methods": [
+            "blockFComparators"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "1072eb7f7e573fd1cef171090fb9e964a30c1c396ce59783b513fb5fc1596bf4",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T19:01:59Z"
+    },
+    {
+      "selector": "Session96CriticalDerivationTest#blockGChirality",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session96CriticalDerivationTest#blockGChirality",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T19:01:59Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session96CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "5.05",
+          "methods": [
+            "blockGChirality"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "1b9f6d11c954a1c3ecd40636e2f2bfcde0c288acd9562e88d2036f084e9e042a",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T19:02:08Z"
+    },
+    {
+      "selector": "Session96CriticalDerivationTest#blockHE8Supports",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session96CriticalDerivationTest#blockHE8Supports",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T19:02:08Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session96CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "95.678",
+          "methods": [
+            "blockHE8Supports"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "5b7779d72882d46663789993092e09eb644eccac7deb97f1197bbded800df6f9",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T19:03:48Z"
+    },
+    {
+      "selector": "Session96CriticalDerivationTest#mutations",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=Session96CriticalDerivationTest#mutations",
+        "surefire:test"
+      ],
+      "started_utc": "2026-12-23T19:03:48Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session96CriticalDerivationTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "10.177",
+          "methods": [
+            "mutations"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "545dc38fd7b1c73f07539f8f3c19564d728a93b97d4b75e2805ad692c49d9d8a",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T19:04:04Z"
+    }
+  ],
+  "Maven_heap": "256MiB",
+  "Surefire_heap": "1GiB",
+  "CI": "CI_NOT_RUN",
+  "before": {
+    "commit": "9da50508b4f96a778521c14b5eec03b6acea48a7",
+    "production_tree": "13358fe53ac8008d23652289a98373cb1722be60",
+    "test_tree": "03a3e99c6f8efe6d1efc00ee6c385ddfbc7a3a56"
+  },
+  "fresh_regressions": false,
+  "original_compiled_manifest_sha256": "fc2ba84aeaeb8dbaff99897119b508b2e4813aa1e53feb8ed83829bbb5829b7b",
+  "reconstructed_old_class_manifest_sha256": "fc2ba84aeaeb8dbaff99897119b508b2e4813aa1e53feb8ed83829bbb5829b7b",
+  "resumed_from": {
+    "path": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/docs/audit/evidence/session101/V2_B3_REGRESSIONS.json",
+    "completed_batches": 5,
+    "old_input_files_byte_identical": true,
+    "old_compiled_manifest_sha256": "fc2ba84aeaeb8dbaff99897119b508b2e4813aa1e53feb8ed83829bbb5829b7b",
+    "additional_test_files": [
+      "groupimp/src/test/java/mathematics/jordan/Session101ResidualBoundaryTest.java"
+    ]
+  },
+  "fragmentation_scope": "S94 and S96 each9 source methods separately;completed prior current-source batches retained only after byte/source checks",
+  "compiled_before_sha256": "6c8a9333afa343c43b61205b32742d5881970dd759aed43f98263cae13167d03",
+  "dependency_resolution": "OFFLINE",
+  "Maven_local_repository": "/tmp/ccdr-java-toolchain/m2",
+  "selectors": [
+    "algebra.concrete.Session97AdapterHashTest",
+    "algebra.concrete.Session98AdapterHashTest",
+    "mathematics.jordan.Session95CriticalDerivationTest",
+    "Session94CriticalDerivationTest#blockBConnection",
+    "Session94CriticalDerivationTest#blockBTwoPatch",
+    "Session94CriticalDerivationTest#blockCA3",
+    "Session94CriticalDerivationTest#blockDCarrier",
+    "Session94CriticalDerivationTest#blockESpectral",
+    "Session94CriticalDerivationTest#blockFFamily",
+    "Session94CriticalDerivationTest#blockGTransition",
+    "Session94CriticalDerivationTest#blockHTerminal",
+    "Session94CriticalDerivationTest#mutations",
+    "mathematics.jordan.Session90CriticalDerivationTest",
+    "mathematics.jordan.Session91CriticalDerivationTest",
+    "mathematics.jordan.Session92CriticalDerivationTest",
+    "mathematics.jordan.Session93CriticalDerivationTest",
+    "mathematics.jordan.Session97CriticalDerivationTest",
+    "mathematics.jordan.Session99CriticalDerivationTest",
+    "mathematics.jordan.Session100CriticalDerivationTest",
+    "mathematics.jordan.Session98CriticalDerivationTest",
+    "Session96CriticalDerivationTest#blockBOccupancyAndDirection",
+    "Session96CriticalDerivationTest#carriersOccupancyTensorAndFoldDirection",
+    "Session96CriticalDerivationTest#blockCCoareaAndTransition",
+    "Session96CriticalDerivationTest#blockDQGenerators",
+    "Session96CriticalDerivationTest#blockEKempf",
+    "Session96CriticalDerivationTest#blockFComparators",
+    "Session96CriticalDerivationTest#blockGChirality",
+    "Session96CriticalDerivationTest#blockHE8Supports",
+    "Session96CriticalDerivationTest#mutations"
+  ],
+  "expected_methods": 116,
+  "after": {
+    "commit": "9da50508b4f96a778521c14b5eec03b6acea48a7",
+    "production_tree": "13358fe53ac8008d23652289a98373cb1722be60",
+    "test_tree": "03a3e99c6f8efe6d1efc00ee6c385ddfbc7a3a56"
+  },
+  "source_inputs_unchanged": true,
+  "totals": {
+    "tests": 116,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "actual_unique_methods": 116,
+  "actual_unique_classes": 13,
+  "compiled_bytes_unchanged": true,
+  "finished_utc": "2026-12-23T19:04:21Z"
+}

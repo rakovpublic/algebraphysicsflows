@@ -17,7 +17,8 @@ import java.math.BigInteger;
 final class CCDRFinitePathSession97Operations {
     private CCDRFinitePathSession97Operations() {}
     /** The S97 typed carriers; one instance per MathTool, shared with GraphHolonomyStarAlgebra and ReductiveIncidenceInvariantAlgebra. */
-    static final class Carriers {
+    static final class Carriers implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
         final Algebra<ChiDimensionResult> chi; final Algebra<OccupancyTensorResult> occupancy; final Algebra<WeylDecompositionResult> weyl; final Algebra<KasnerClassificationResult> kasner; final Algebra<TidalOperatorResult> tidal;
         final Algebra<UpdateOperatorResult> update; final Algebra<InstabilityEigenspaceResult> instability; final Algebra<ModeDirectionResult> modeDirection; final Algebra<SignReconciliationResult> sign; final Algebra<TriggerTimeResult> trigger;
         final Algebra<QuotientLawResult> quotient; final Algebra<EventRankResult> eventRank; final Algebra<SequentialDirectResult> sequential; final Algebra<AvalancheResult> avalanche;

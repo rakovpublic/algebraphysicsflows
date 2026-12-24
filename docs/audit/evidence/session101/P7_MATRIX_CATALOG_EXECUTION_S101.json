@@ -1,0 +1,22 @@
+{
+  "profile": "ACTUAL_P7_CATALOG_AND_INSTANCE_ISOLATION",
+  "snapshot_commit": "9ca462b6ffcce646c646fa4db05ec2101694e3d3",
+  "tests": 2,
+  "failures": 0,
+  "errors": 0,
+  "exit_code": 0,
+  "methods": [
+    "registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated",
+    "runtimeRegistrationsMatchTheCoverageManifest"
+  ],
+  "command": "bash tools/session101/maven101.sh -o -B -Dtest=ConcreteAlgebrasTest#registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated+runtimeRegistrationsMatchTheCoverageManifest test",
+  "stdout_sha256": "82bb98b0c27f4d934dff9020886fae89ac8daca84442ad5671f21dae86780d23",
+  "xml_sha256": "dd878393c17590fd6431783a45ea5871f0f02d34d4c6b1361e2376179fa6e778",
+  "catalog_sha256": "24180b1c8ff02fe4f76504d13c119f3ef00fde880d7e31d3349de2d6bc72c005",
+  "concepts": 5612,
+  "domains": 226,
+  "existing_descent_family_operations": 14,
+  "new_registered_P7_operations": 1,
+  "new_P7_algebras": 0,
+  "full_170_acceptance": false
+}

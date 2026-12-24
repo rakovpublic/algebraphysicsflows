@@ -1,0 +1,1112 @@
+{
+  "profile": "EXACT_S100_FINAL_BUNDLE_CLONE",
+  "commit": "de3578e283bfa43198e268b7a18bf1a9b24bbfb2",
+  "command": "python3 tools/session100/check_independent100.py",
+  "result": {
+    "session": 100,
+    "checker": "tools/session100/check_independent100.py",
+    "imports": "stdlib only (fractions, itertools, hashlib, math, re, json)",
+    "checks": 219,
+    "pass": 219,
+    "fail": [],
+    "rows": [
+      {
+        "check": "R1.hash[fold-occupancy-tensor-v2]",
+        "pass": true,
+        "detail": "6f42e436667f227a"
+      },
+      {
+        "check": "R1.raw_parses[fold-occupancy-tensor-v2]",
+        "pass": true,
+        "detail": "fold-occupancy-tensor-v2"
+      },
+      {
+        "check": "R1.hash[fold-selection-subspace]",
+        "pass": true,
+        "detail": "15acc54d3fe55942"
+      },
+      {
+        "check": "R1.raw_parses[fold-selection-subspace]",
+        "pass": true,
+        "detail": "fold-selection-subspace"
+      },
+      {
+        "check": "R1.hash[fold-source-frame-selection]",
+        "pass": true,
+        "detail": "a03dc696da2a7937"
+      },
+      {
+        "check": "R1.raw_parses[fold-source-frame-selection]",
+        "pass": true,
+        "detail": "fold-source-frame-selection"
+      },
+      {
+        "check": "R1.hash[fold-selection-codimension]",
+        "pass": true,
+        "detail": "b3ca582ef6b50c79"
+      },
+      {
+        "check": "R1.raw_parses[fold-selection-codimension]",
+        "pass": true,
+        "detail": "fold-selection-codimension"
+      },
+      {
+        "check": "R1.hash[fold-selection-rules]",
+        "pass": true,
+        "detail": "9fd96f257e260e1f"
+      },
+      {
+        "check": "R1.raw_parses[fold-selection-rules]",
+        "pass": true,
+        "detail": "fold-selection-rules"
+      },
+      {
+        "check": "R1.hash[fold-hard-core-test]",
+        "pass": true,
+        "detail": "261c331e230d7168"
+      },
+      {
+        "check": "R1.raw_parses[fold-hard-core-test]",
+        "pass": true,
+        "detail": "fold-hard-core-test"
+      },
+      {
+        "check": "R1.hash[fold-compactification-amount-v2]",
+        "pass": true,
+        "detail": "8ecc3163ba55eab3"
+      },
+      {
+        "check": "R1.raw_parses[fold-compactification-amount-v2]",
+        "pass": true,
+        "detail": "fold-compactification-amount-v2"
+      },
+      {
+        "check": "R1.hash[fold-product-region]",
+        "pass": true,
+        "detail": "26468b7c648315f3"
+      },
+      {
+        "check": "R1.raw_parses[fold-product-region]",
+        "pass": true,
+        "detail": "fold-product-region"
+      },
+      {
+        "check": "R1.hash[fold-metric-reset]",
+        "pass": true,
+        "detail": "412ccb8629479253"
+      },
+      {
+        "check": "R1.raw_parses[fold-metric-reset]",
+        "pass": true,
+        "detail": "fold-metric-reset"
+      },
+      {
+        "check": "R1.hash[fold-trigger-reached]",
+        "pass": true,
+        "detail": "920b0d3ab1089256"
+      },
+      {
+        "check": "R1.raw_parses[fold-trigger-reached]",
+        "pass": true,
+        "detail": "fold-trigger-reached"
+      },
+      {
+        "check": "R1.hash[cascade-capacity-ratio]",
+        "pass": true,
+        "detail": "2b543e415a07e4a8"
+      },
+      {
+        "check": "R1.raw_parses[cascade-capacity-ratio]",
+        "pass": true,
+        "detail": "cascade-capacity-ratio"
+      },
+      {
+        "check": "R1.hash[cascade-timing-branch]",
+        "pass": true,
+        "detail": "f2332cb7253d8b23"
+      },
+      {
+        "check": "R1.raw_parses[cascade-timing-branch]",
+        "pass": true,
+        "detail": "cascade-timing-branch"
+      },
+      {
+        "check": "R1.hash[cascade-burst]",
+        "pass": true,
+        "detail": "fc1feeb50fafbb31"
+      },
+      {
+        "check": "R1.raw_parses[cascade-burst]",
+        "pass": true,
+        "detail": "cascade-burst"
+      },
+      {
+        "check": "R1.hash[cascade-endpoint]",
+        "pass": true,
+        "detail": "88d1614363d362c5"
+      },
+      {
+        "check": "R1.raw_parses[cascade-endpoint]",
+        "pass": true,
+        "detail": "cascade-endpoint"
+      },
+      {
+        "check": "R1.hash[cascade-direct-vs-burst]",
+        "pass": true,
+        "detail": "5bd4b313ea0869e9"
+      },
+      {
+        "check": "R1.raw_parses[cascade-direct-vs-burst]",
+        "pass": true,
+        "detail": "cascade-direct-vs-burst"
+      },
+      {
+        "check": "R1.hash[q-invariant-plane-variety]",
+        "pass": true,
+        "detail": "1ff1b021e04a6301"
+      },
+      {
+        "check": "R1.raw_parses[q-invariant-plane-variety]",
+        "pass": true,
+        "detail": "q-invariant-plane-variety"
+      },
+      {
+        "check": "R1.hash[q-extension]",
+        "pass": true,
+        "detail": "c9ca8a480e7d620b"
+      },
+      {
+        "check": "R1.raw_parses[q-extension]",
+        "pass": true,
+        "detail": "q-extension"
+      },
+      {
+        "check": "R1.hash[q-fibre-product]",
+        "pass": true,
+        "detail": "b92836ec53cad017"
+      },
+      {
+        "check": "R1.raw_parses[q-fibre-product]",
+        "pass": true,
+        "detail": "q-fibre-product"
+      },
+      {
+        "check": "R1.hash[q-descent-determined]",
+        "pass": true,
+        "detail": "5fb181dcb177cf77"
+      },
+      {
+        "check": "R1.raw_parses[q-descent-determined]",
+        "pass": true,
+        "detail": "q-descent-determined"
+      },
+      {
+        "check": "R1.hash[p7-path-independence]",
+        "pass": true,
+        "detail": "0d121a38fd4afb46"
+      },
+      {
+        "check": "R1.raw_parses[p7-path-independence]",
+        "pass": true,
+        "detail": "p7-path-independence"
+      },
+      {
+        "check": "R1.hash[p7-descent]",
+        "pass": true,
+        "detail": "53a7217557728885"
+      },
+      {
+        "check": "R1.raw_parses[p7-descent]",
+        "pass": true,
+        "detail": "p7-descent"
+      },
+      {
+        "check": "R1.hash[a3-selector-theorem]",
+        "pass": true,
+        "detail": "600b0ef60f3ced4e"
+      },
+      {
+        "check": "R1.raw_parses[a3-selector-theorem]",
+        "pass": true,
+        "detail": "a3-selector-theorem"
+      },
+      {
+        "check": "R1.hash[e8-kac-scan]",
+        "pass": true,
+        "detail": "53c1a41cf1a0c48c"
+      },
+      {
+        "check": "R1.raw_parses[e8-kac-scan]",
+        "pass": true,
+        "detail": "e8-kac-scan"
+      },
+      {
+        "check": "R1.hash[e8-graded-constituents]",
+        "pass": true,
+        "detail": "1178c619c30a5997"
+      },
+      {
+        "check": "R1.raw_parses[e8-graded-constituents]",
+        "pass": true,
+        "detail": "e8-graded-constituents"
+      },
+      {
+        "check": "R1.hash[e8-graded-anomaly]",
+        "pass": true,
+        "detail": "55fd93afacaafe06"
+      },
+      {
+        "check": "R1.raw_parses[e8-graded-anomaly]",
+        "pass": true,
+        "detail": "e8-graded-anomaly"
+      },
+      {
+        "check": "R1.hash[fold-kk-action-criterion]",
+        "pass": true,
+        "detail": "06c8c3fb92cb3cf9"
+      },
+      {
+        "check": "R1.raw_parses[fold-kk-action-criterion]",
+        "pass": true,
+        "detail": "fold-kk-action-criterion"
+      },
+      {
+        "check": "R1.hash[fold-fibre-spin-lift]",
+        "pass": true,
+        "detail": "de8f601890e2d586"
+      },
+      {
+        "check": "R1.raw_parses[fold-fibre-spin-lift]",
+        "pass": true,
+        "detail": "fold-fibre-spin-lift"
+      },
+      {
+        "check": "R1.hash[fold-burst-index]",
+        "pass": true,
+        "detail": "f07dfe8789800812"
+      },
+      {
+        "check": "R1.raw_parses[fold-burst-index]",
+        "pass": true,
+        "detail": "fold-burst-index"
+      },
+      {
+        "check": "R1.hash[p7-fermionic-realization]",
+        "pass": true,
+        "detail": "d8a9cb3d2899e825"
+      },
+      {
+        "check": "R1.raw_parses[p7-fermionic-realization]",
+        "pass": true,
+        "detail": "p7-fermionic-realization"
+      },
+      {
+        "check": "R1.hash[p7-lorentz-compatibility]",
+        "pass": true,
+        "detail": "6f70a33f988ff752"
+      },
+      {
+        "check": "R1.raw_parses[p7-lorentz-compatibility]",
+        "pass": true,
+        "detail": "p7-lorentz-compatibility"
+      },
+      {
+        "check": "R1.upstream[fold-selection-subspace<-fold-occupancy-tensor-v2]",
+        "pass": true,
+        "detail": "6f42e436667f227a"
+      },
+      {
+        "check": "R1.upstream[fold-source-frame-selection<-fold-selection-subspace]",
+        "pass": true,
+        "detail": "15acc54d3fe55942"
+      },
+      {
+        "check": "R1.upstream[fold-selection-rules<-fold-occupancy-tensor-v2]",
+        "pass": true,
+        "detail": "6f42e436667f227a"
+      },
+      {
+        "check": "R1.upstream[fold-hard-core-test<-fold-selection-subspace]",
+        "pass": true,
+        "detail": "15acc54d3fe55942"
+      },
+      {
+        "check": "R1.upstream[fold-metric-reset<-fold-selection-subspace]",
+        "pass": true,
+        "detail": "15acc54d3fe55942"
+      },
+      {
+        "check": "R1.upstream[cascade-capacity-ratio<-fold-product-region]",
+        "pass": true,
+        "detail": "26468b7c648315f3"
+      },
+      {
+        "check": "R1.upstream[cascade-timing-branch<-cascade-capacity-ratio]",
+        "pass": true,
+        "detail": "2b543e415a07e4a8"
+      },
+      {
+        "check": "R1.upstream[cascade-burst<-cascade-capacity-ratio]",
+        "pass": true,
+        "detail": "2b543e415a07e4a8"
+      },
+      {
+        "check": "R1.upstream[cascade-burst<-fold-metric-reset]",
+        "pass": true,
+        "detail": "412ccb8629479253"
+      },
+      {
+        "check": "R1.upstream[cascade-endpoint<-cascade-burst]",
+        "pass": true,
+        "detail": "fc1feeb50fafbb31"
+      },
+      {
+        "check": "R1.upstream[q-extension<-q-invariant-plane-variety]",
+        "pass": true,
+        "detail": "1ff1b021e04a6301"
+      },
+      {
+        "check": "R1.upstream[q-fibre-product<-q-invariant-plane-variety]",
+        "pass": true,
+        "detail": "1ff1b021e04a6301"
+      },
+      {
+        "check": "R1.upstream[q-descent-determined<-q-fibre-product]",
+        "pass": true,
+        "detail": "b92836ec53cad017"
+      },
+      {
+        "check": "R1.upstream[p7-descent<-p7-path-independence]",
+        "pass": true,
+        "detail": "0d121a38fd4afb46"
+      },
+      {
+        "check": "R1.upstream[p7-descent<-q-fibre-product]",
+        "pass": true,
+        "detail": "b92836ec53cad017"
+      },
+      {
+        "check": "R1.upstream[a3-selector-theorem<-p7-descent]",
+        "pass": true,
+        "detail": "53a7217557728885"
+      },
+      {
+        "check": "R1.upstream[e8-graded-constituents<-e8-kac-scan]",
+        "pass": true,
+        "detail": "53c1a41cf1a0c48c"
+      },
+      {
+        "check": "R1.upstream[e8-graded-anomaly<-e8-graded-constituents]",
+        "pass": true,
+        "detail": "1178c619c30a5997"
+      },
+      {
+        "check": "R1.upstream[fold-burst-index<-fold-fibre-spin-lift]",
+        "pass": true,
+        "detail": "de8f601890e2d586"
+      },
+      {
+        "check": "R1.upstream[p7-fermionic-realization<-a3-selector-theorem]",
+        "pass": true,
+        "detail": "600b0ef60f3ced4e"
+      },
+      {
+        "check": "R1.upstream[p7-lorentz-compatibility<-p7-fermionic-realization]",
+        "pass": true,
+        "detail": "d8a9cb3d2899e825"
+      },
+      {
+        "check": "R1.upstream_links_present",
+        "pass": true,
+        "detail": "21"
+      },
+      {
+        "check": "OT1.U_diag[I3 box (1,2,3,5)]",
+        "pass": true,
+        "detail": "[Fraction(10, 13), Fraction(40, 13), Fraction(90, 13), Fraction(250, 13)]"
+      },
+      {
+        "check": "OT1.U_offdiag_zero[I3 box (1,2,3,5)]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "OT1.symmetric[I3 box (1,2,3,5)]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "OT1.trace=S_total=V[I3 box (1,2,3,5)]",
+        "pass": true,
+        "detail": "30"
+      },
+      {
+        "check": "OT4.argmin_U=argmin_L[I3 box (1,2,3,5)]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "OT1.U_diag[cube (1,1,1,3)]",
+        "pass": true,
+        "detail": "[Fraction(1, 4), Fraction(1, 4), Fraction(1, 4), Fraction(9, 4)]"
+      },
+      {
+        "check": "OT1.U_offdiag_zero[cube (1,1,1,3)]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "OT1.symmetric[cube (1,1,1,3)]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "OT1.trace=S_total=V[cube (1,1,1,3)]",
+        "pass": true,
+        "detail": "3"
+      },
+      {
+        "check": "OT4.argmin_U=argmin_L[cube (1,1,1,3)]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "OT2.q_sel[[1, 1, 1, 3]]",
+        "pass": true,
+        "detail": "(3, '1/4')"
+      },
+      {
+        "check": "OT2.q_sel[[1, 1, 2]]",
+        "pass": true,
+        "detail": "(2, '1/3')"
+      },
+      {
+        "check": "OT2.q_sel[[2, 2, 3, 3, 7]]",
+        "pass": true,
+        "detail": "(2, '336/25')"
+      },
+      {
+        "check": "OT2.q_sel[I3]",
+        "pass": true,
+        "detail": "10/13"
+      },
+      {
+        "check": "OT2.rayleigh_non_eigenframe",
+        "pass": true,
+        "detail": "(Fraction(57, 25), Fraction(43, 25))"
+      },
+      {
+        "check": "OT3.codim[n=2,q=1]",
+        "pass": true,
+        "detail": "(0, 0)"
+      },
+      {
+        "check": "OT3.codim[n=2,q=2]",
+        "pass": true,
+        "detail": "(2, 2)"
+      },
+      {
+        "check": "OT3.codim[n=3,q=1]",
+        "pass": true,
+        "detail": "(0, 0)"
+      },
+      {
+        "check": "OT3.codim[n=3,q=2]",
+        "pass": true,
+        "detail": "(2, 2)"
+      },
+      {
+        "check": "OT3.codim[n=3,q=3]",
+        "pass": true,
+        "detail": "(5, 5)"
+      },
+      {
+        "check": "OT3.codim[n=4,q=1]",
+        "pass": true,
+        "detail": "(0, 0)"
+      },
+      {
+        "check": "OT3.codim[n=4,q=2]",
+        "pass": true,
+        "detail": "(2, 2)"
+      },
+      {
+        "check": "OT3.codim[n=4,q=3]",
+        "pass": true,
+        "detail": "(5, 5)"
+      },
+      {
+        "check": "OT3.codim[n=4,q=4]",
+        "pass": true,
+        "detail": "(9, 9)"
+      },
+      {
+        "check": "OT3.codim[n=5,q=1]",
+        "pass": true,
+        "detail": "(0, 0)"
+      },
+      {
+        "check": "OT3.codim[n=5,q=2]",
+        "pass": true,
+        "detail": "(2, 2)"
+      },
+      {
+        "check": "OT3.codim[n=5,q=3]",
+        "pass": true,
+        "detail": "(5, 5)"
+      },
+      {
+        "check": "OT3.codim[n=5,q=4]",
+        "pass": true,
+        "detail": "(9, 9)"
+      },
+      {
+        "check": "OT3.codim[n=5,q=5]",
+        "pass": true,
+        "detail": "(14, 14)"
+      },
+      {
+        "check": "OT3.codim[n=6,q=1]",
+        "pass": true,
+        "detail": "(0, 0)"
+      },
+      {
+        "check": "OT3.codim[n=6,q=2]",
+        "pass": true,
+        "detail": "(2, 2)"
+      },
+      {
+        "check": "OT3.codim[n=6,q=3]",
+        "pass": true,
+        "detail": "(5, 5)"
+      },
+      {
+        "check": "OT3.codim[n=6,q=4]",
+        "pass": true,
+        "detail": "(9, 9)"
+      },
+      {
+        "check": "OT3.codim[n=6,q=5]",
+        "pass": true,
+        "detail": "(14, 14)"
+      },
+      {
+        "check": "OT3.codim[n=6,q=6]",
+        "pass": true,
+        "detail": "(20, 20)"
+      },
+      {
+        "check": "OT3.rows_cover_n2..6",
+        "pass": true,
+        "detail": "20"
+      },
+      {
+        "check": "OT3.genericity_not_transferred",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SF1.witness_(1,1,1,3)_distinct",
+        "pass": true,
+        "detail": "([0, 1, 2], [3], [3])"
+      },
+      {
+        "check": "SF1.float_cross_check",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SF1.capacity=occupancy_on_uniform_boxes",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SF1.prereg_witness",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SF1.grid[n=3,L<=3]",
+        "pass": true,
+        "detail": "(10, 3, 0, 0)"
+      },
+      {
+        "check": "SF1.grid[n=4,L<=4]",
+        "pass": true,
+        "detail": "(35, 16, 2, 0)"
+      },
+      {
+        "check": "SF1.I3_box_agree",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.product_identity[n=2]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.product_identity[n=3]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.product_identity[n=4]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.product_identity[n=5]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.product_identity[n=6]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.product_identity[n=7]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.product_identity[n=8]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.product_identity[n=9]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.product_identity[n=10]",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.A_pre=122=62+2*30",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.phi=30/61",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.capacity_ratio=1-phi=31/61",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.chi+_f0=61/31(S99 E31)",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.f_symbolic_in_production",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD1.axis3_phi=6/61",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD2.trichotomy",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD3.burst_events=4",
+        "pass": true,
+        "detail": "4"
+      },
+      {
+        "check": "CD3.burst_phis",
+        "pass": true,
+        "detail": "['30030/70391', '15015/40361', '5005/12673', '1001/2556']"
+      },
+      {
+        "check": "CD3.events_rank_one_with_hashes",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD3.queue_absent_not_established",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD3.tie_typed",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD4.phi_5->4=1001/2556",
+        "pass": true,
+        "detail": "1001/2556"
+      },
+      {
+        "check": "CD4.no_physical_identification",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "CD3.direct_vs_burst[q=6]",
+        "pass": true,
+        "detail": "{'metric': 1, 'vectors': 6, 'scalars': 21}"
+      },
+      {
+        "check": "CD3.direct_vs_burst[q=1]",
+        "pass": true,
+        "detail": "{'metric': 1, 'vectors': 1, 'scalars': 1}"
+      },
+      {
+        "check": "CD3.direct_vs_burst[q=7]",
+        "pass": true,
+        "detail": "{'metric': 1, 'vectors': 7, 'scalars': 28}"
+      },
+      {
+        "check": "CD3.compression[axis 0]",
+        "pass": true,
+        "detail": "39/38"
+      },
+      {
+        "check": "CD3.compression[axis 3]",
+        "pass": true,
+        "detail": "39/14"
+      },
+      {
+        "check": "CD3.history_laws",
+        "pass": true,
+        "detail": "{'op': 'CascadeHistory laws', 'input': '[7, 1, 2, 3, 5, 7, 11, 13, 4]', 'events': 4, 'bursts': 1, 'q_eff': '{METRIC_ONLY=4}', 'associative': True, 'identity': True, 'q_eff_additive': True, 'reuse_rejected': True, 'canonical_key_sha256': 'c5c7243863cf2cc4642ba0473504d9a23480f63f8eb305bd3e9b61b9892b06"
+      },
+      {
+        "check": "NR1.SINGLE_q_metric=1",
+        "pass": true,
+        "detail": "1"
+      },
+      {
+        "check": "NR1.PROJECTOR_q_metric=3",
+        "pass": true,
+        "detail": "3"
+      },
+      {
+        "check": "NR1.h=g-nn^T(I3,SINGLE)",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "NR1.projector_tension_q_sel3",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "HC.q_source=1_HARD_CORE",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "FH.root_bracket",
+        "pass": true,
+        "detail": "(0.6798215000853816, 0.679821500086291)"
+      },
+      {
+        "check": "FH.forward_not_reached_fixture",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "FH.I3_vector_field_absent",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "P7.components=17",
+        "pass": true,
+        "detail": "17"
+      },
+      {
+        "check": "P7.2_determined_14_moduli_1_obstructed",
+        "pass": true,
+        "detail": "['MODULI', 'MODULI', 'MODULI', 'MODULI', 'MODULI', 'MODULI', 'MODULI', 'DETERMINED', 'MODULI', 'MODULI', 'MODULI', 'MODULI', 'MODULI', 'MODULI', 'MODULI', 'DETERMINED', 'OBSTRUCTED']"
+      },
+      {
+        "check": "P7.moduli_dims_10x6_4x2",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "P7.cycle_rank_E-V+1",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "P7.path_independence_10_of_17",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "P7.glued_V28_E67",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "P7.glued_cycle_rank",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "P7.descent_obstructed_with_witness",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "P7.13_shared_fibres",
+        "pass": true,
+        "detail": "13"
+      },
+      {
+        "check": "P7.fibre_product_6_1_6",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "P7.overlap_recount_277",
+        "pass": true,
+        "detail": "{'BOTH_MODULI': '197', 'BOTH_UNIQUE': '1', 'ONE_EMPTY_INV2': '34', 'UNIQUE_AND_MODULI': '45'}"
+      },
+      {
+        "check": "P7.pairwise_C(16,2)=120",
+        "pass": true,
+        "detail": "(120, 19)"
+      },
+      {
+        "check": "P7.cocycle_16_of_39",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "P7.q_extension_8_of_81",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "P7.without_cx15_obstructed",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "A3.5_candidates_none_all_four",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "A3.every_candidate_target_shaped",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "A3.descent_evidence_hash=run_descent",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "A3.invariant_distinction_only",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "E8.240_roots",
+        "pass": true,
+        "detail": "120"
+      },
+      {
+        "check": "E8.highest_root_marks",
+        "pass": true,
+        "detail": "(2, 3, 4, 6, 5, 4, 3, 2)"
+      },
+      {
+        "check": "E8.prompt_marks_multiset",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "E8.raw_per_order",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "E8.raw_total_3285",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "E8.primitive_3080",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "E8.g1_empty_per_order",
+        "pass": true,
+        "detail": "[0, 0, 0, 0, 0, 2, 2, 4, 4, 13, 8, 26, 23, 36, 45]"
+      },
+      {
+        "check": "E8.g1_empty_163",
+        "pass": true,
+        "detail": "163"
+      },
+      {
+        "check": "E8.dims[D8]",
+        "pass": true,
+        "detail": "(120, 128)"
+      },
+      {
+        "check": "E8.dims[A1+E7]",
+        "pass": true,
+        "detail": "(136, 112)"
+      },
+      {
+        "check": "E8.dims[E7+u1]",
+        "pass": true,
+        "detail": "(134, 57)"
+      },
+      {
+        "check": "E8.dims[A4+A4]",
+        "pass": true,
+        "detail": "(48, 50)"
+      },
+      {
+        "check": "E8.dim_sum_248",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "E8.A4+A4_record",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "E8.no_native_induced",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "E8.cap_hit_iff_incomplete",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "E8.multiplicity_not_family",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "E8.A4+A4_anomalous",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "KA1.2_of_6_source_quoted",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "KA1.adoption_not_yet",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "FR.Cl(3,1)_real_4x4",
+        "pass": true,
+        "detail": "{g_a, g_b} = 2 eta_ab"
+      },
+      {
+        "check": "FR.volume_square_-1",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "FR.five_components",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "FR.lemma_matches",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "FR.not_derived",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SP.spin_structures_2^1",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SP.spin_structures_2^3",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SP.spin_structures_2^6",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SP.burst_index_T6_0_T1_undefined",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SST.STRICT_0/10",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SST.SPLIT_ALL_1/10_capacity",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SST.FIXTURE_0/10_no_verdict",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SST.gate_true_fixture_gate_false",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SST.inputs_hash_ok",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SST.strict_no_fixture_input",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "SST.pointer",
+        "pass": true,
+        "detail": ""
+      },
+      {
+        "check": "AD205.hash",
+        "pass": true,
+        "detail": ""
+      }
+    ]
+  },
+  "maven_rerun": false,
+  "historical_maven_records_are_imported_not_current_run": true
+}

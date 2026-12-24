@@ -1,0 +1,133 @@
+{
+ "session": 97,
+ "tasks": "T7551-T7720",
+ "date": "2026-12-20",
+ "rules_new": "147-157",
+ "governance": "STRICT governs; SPLIT_ALL separate",
+ "adoption": {
+  "AD-97": "NOT YET"
+ },
+ "pending": [
+  "AD-85",
+  "AD-166..172 (DEFAULT_PENDING_AUTHOR as recorded in S96)"
+ ],
+ "binding": "AD-1..172 binding as recorded",
+ "decisions": [
+  {
+   "id": "AD-173",
+   "question": "Occupancy kernel",
+   "default": "Keep `SOURCE_SPECIFICATION_INCOMPLETE` for the source-faithful branch; run three separately typed branches (SOURCE_FAITHFUL / SIGNED / POSITIVE_MEASURE). No region, normalisation or origin chosen by the agent.",
+   "consequence": "Block B. Resolve before any physical trigger claim.",
+   "status": "DEFAULT_APPLIED",
+   "note": "author did not answer; external review endorses; not an adoption"
+  },
+  {
+   "id": "AD-174",
+   "question": "c_W units",
+   "default": "Leave symbolic and flagged; no new length scale. A reading via a length built only from source constants (e.g. `ℓ_k = G_k^{1/(k−2)}`, ħ = c = 1) may be computed as a labelled CONDITIONAL comparator, not used downstream.",
+   "consequence": "Block B T7572–T7576.",
+   "status": "DEFAULT_APPLIED",
+   "note": "author did not answer; external review endorses; not an adoption"
+  },
+  {
+   "id": "AD-175",
+   "question": "Update law",
+   "default": "YES, text search only, **highest priority**. Absent a quoted law, `UPDATE_LAW_ABSENT` stands for the source-faithful branch. A source-conditional branch (AD-180) may be investigated separately.",
+   "consequence": "Block C.",
+   "status": "DEFAULT_APPLIED",
+   "note": "author did not answer; external review endorses; not an adoption"
+  },
+  {
+   "id": "AD-176",
+   "question": "Q gluing",
+   "default": "YES, investigate-only; no clique closure (AD-161).",
+   "consequence": "Block E.",
+   "status": "DEFAULT_APPLIED",
+   "note": "author did not answer; external review endorses; not an adoption"
+  },
+  {
+   "id": "AD-177",
+   "question": "Kempf scope",
+   "default": "YES: all 64 certified-unstable stars plus the 3 unclassified, actual SL(5) action, linearisation and invariant norm, declared budget.",
+   "consequence": "Block F.",
+   "status": "DEFAULT_APPLIED",
+   "note": "author did not answer; external review endorses; not an adoption"
+  },
+  {
+   "id": "AD-178",
+   "question": "E8 carrier",
+   "default": "YES on the 107 representatives: closure, semisimplicity, regularity, completeness, local flatness, Weyl equivalence.",
+   "consequence": "Block G.",
+   "status": "DEFAULT_APPLIED",
+   "note": "author did not answer; external review endorses; not an adoption"
+  },
+  {
+   "id": "AD-179",
+   "question": "Orbifold fold",
+   "default": "NO (unchanged). Chirality stays `CHIRALITY_NOT_DERIVED[native]`; S¹/ℤ₂ CONDITIONAL.",
+   "consequence": "Regression only (T7708).",
+   "status": "DEFAULT_APPLIED",
+   "note": "author did not answer; external review endorses; not an adoption"
+  },
+  {
+   "id": "AD-180",
+   "question": "GR-bulk dynamics branch",
+   "default": "The pre-trigger bulk evolving by the k-dimensional Einstein equations (source: semiclassical regime §3.3; `G_k`; bulk Weyl `W_k`; anisotropic bulk §3.7.1) may be investigated as `SOURCE_CONDITIONAL[GR_BULK]`. Not adopted; never relabelled NATIVE.",
+   "consequence": "Block C dynamics branch.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "note": "new fail-closed default; not an adoption"
+  },
+  {
+   "id": "AD-181",
+   "question": "Weyl E/B split and positive weight",
+   "default": "Investigate the electric/magnetic split relative to the source frame `e_0` and a separately typed positive super-energy candidate. Keep the source `C²` term signed. For k>4 derive the dimension-specific electric, magnetic and spatial-Weyl pieces and precise positive contraction from a cited theorem; do not assume the four-dimensional two-term E/B expression generalises unchanged. The original cell is truncated; this is an editorial repair of conservative intent, not an author answer or adoption.",
+   "consequence": "Block B; see T7580 and `CORRECTIONS_S97.md`.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "note": "new fail-closed default; not an adoption"
+  },
+  {
+   "id": "AD-182",
+   "question": "Dimensional reading of χ",
+   "default": "Report both readings (entropy/area and mass/hoop, §3.1); choose neither.",
+   "consequence": "Block B.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "note": "new fail-closed default; not an adoption"
+  },
+  {
+   "id": "AD-183",
+   "question": "Event rank",
+   "default": "The hard-core rank-one event governs. Compute `q_mode` and derive `q_fold` only through a native mode-to-fold map; report `q_eff` separately as a sequential rank-one event count under all symbolic timing cases. Any native `q_fold>1` result is `HARD_CORE_TENSION`, not adopted.",
+   "consequence": "Block D.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "note": "new fail-closed default; not an adoption"
+  },
+  {
+   "id": "AD-184",
+   "question": "Kempf via Harder–Narasimhan",
+   "default": "The Kempf = HN correspondence for quiver representations (Zamora, Geom. Dedicata 170 (2014) 185–194, arXiv:1210.5475; Gómez–Sols–Zamora arXiv:1112.1886) may be used as an EXTERNAL_COMPARATOR **only after** the S97 GIT model (SL(5) on `Gr(2,5)^k`, symmetric `O(1)`) is proved equivalent to the subspace-quiver King θ-model used there.",
+   "consequence": "Block F.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "note": "new fail-closed default; not an adoption"
+  },
+  {
+   "id": "AD-185",
+   "question": "Architecture remediation",
+   "default": "YES: replace S96 row-table ops by typed families with typed results inside existing algebras; keep the `-96` IDs as deprecated export adapters with identical output; real domain predicates.",
+   "consequence": "Block A plan, Block H acceptance.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "note": "new fail-closed default; not an adoption"
+  },
+  {
+   "id": "AD-186",
+   "question": "G_k recurrence",
+   "default": "Text search only. `G_5 ∼ G_4/k_RS` is SOURCE_CONDITIONAL[RS, 5→4] and is not extrapolated to other k.",
+   "consequence": "T7627.",
+   "status": "DEFAULT_PENDING_AUTHOR",
+   "note": "new fail-closed default; not an adoption"
+  }
+ ],
+ "next_question_id": "AD-187",
+ "next_pointer": "T7721",
+ "source_input": "docs/prompts/SESSION97_PROMPT_T7551-T7720.md",
+ "source_sha256": "2a52bb1903eb2952d7b6f2a01df75762d515fd9313130bfbaaf197f403b36dd0"
+}

@@ -1,0 +1,18 @@
+{
+  "profile": "S101_WAVE_B_ACTUAL_RUNTIME_CATALOG_TESTS",
+  "source_commit": "8a58d2ee3eed5db8db832653c3dac097b664a498",
+  "java_source_tree": "d1c318b6d5eac79024f473834dc4bdd929cc5140",
+  "tests": 2,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "methods": [
+    "registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated",
+    "runtimeRegistrationsMatchTheCoverageManifest"
+  ],
+  "exit_code": 0,
+  "command": "bash tools/session101/maven101.sh -o -B -Dtest=ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest+registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated test",
+  "stdout_sha256": "ad400de6eec702ba5eff8938f4c86286a39140aa79de341e222ee315dab5a9e2",
+  "catalog_sha256": "e427be14bf2b7d37d128158f3170d13d6732f4a6f8358b6e15ed8ab5f8d3bd0b",
+  "CI": "CI_NOT_RUN"
+}

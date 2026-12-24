@@ -1,0 +1,15 @@
+{
+  "profile": "ACTUAL_LEGACY_SCOPED_VERIFIER_FINAL_RERUN_NOT_ORIGINAL_FULL_GATE",
+  "command": [
+    "python3",
+    "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/verify_session101.py",
+    "--output",
+    "co-scientist-outputs/Session 101_v2 maven java toolchain audit/SEMANTIC_VERIFIER_S101_V2.json"
+  ],
+  "cwd": "workspace root",
+  "exit_code": 1,
+  "stdout_and_stderr_merged": "verify_session101: 601/620 scoped artifact/source checks; full_acceptance=false\nFAIL {'id': 'hygiene.restored_then_regenerated.docs/CROSS_DOMAIN_OPERATION_CATALOG.md', 'pass': False, 'detail': ''}\nFAIL {'id': 'hygiene.restored_then_regenerated.docs/MATHEMATICS_COVERAGE.md', 'pass': False, 'detail': ''}\nFAIL {'id': 'hygiene.restored_then_regenerated.mathematics-coverage/concepts-05.json', 'pass': False, 'detail': ''}\nFAIL {'id': 'hygiene.restored_then_regenerated.mathematics-coverage/index.json', 'pass': False, 'detail': ''}\nFAIL {'id': 'release.mutations_not_fabricated', 'pass': False, 'detail': ''}\nFAIL {'id': 'continuation.source_hash.tools/session101/coverage101.py', 'pass': False, 'detail': ''}\nFAIL {'id': 'continuation.source_hash.tools/session101/verify_session101.py', 'pass': False, 'detail': ''}\nFAIL {'id': 'continuation.source_hash.mathematics-coverage/concepts-05.json', 'pass': False, 'detail': ''}\nFAIL {'id': 'continuation.source_hash.mathematics-coverage/index.json', 'pass': False, 'detail': ''}\nFAIL {'id': 'continuation.source_hash.groupimp/src/test/resources/mathematics/concrete-catalog.tsv', 'pass': False, 'detail': ''}\nFAIL {'id': 'continuation.source_hash.groupimp/src/main/java/mathematics/jordan/LocalCarrierDescentTheory.java', 'pass': False, 'detail': ''}\nFAIL {'id': 'continuation.source_hash.groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java', 'pass': False, 'detail': ''}\nFAIL {'id': 'continuation.source_hash.tools/session101/check_p7_matrices101.py', 'pass': False, 'detail': ''}\nFAIL {'id': 'algebraic.implementation_frontier_closed_not_native', 'pass': False, 'detail': ''}\nFAIL {'id': 'history.scoped_wave_not_native', 'pass': False, 'detail': ''}\nFAIL {'id': 'P7.wave_ids_and_partial_candidate_gate', 'pass': False, 'detail': ''}\nFAIL {'id': 'coverage.complete_snapshot.mathematics-coverage/concepts-05.json', 'pass': False, 'detail': ''}\nFAIL {'id': 'coverage.complete_snapshot.mathematics-coverage/index.json', 'pass': False, 'detail': ''}\nFAIL {'id': 'coverage.complete_snapshot.groupimp/src/test/resources/mathematics/concrete-catalog.tsv', 'pass': False, 'detail': ''}\n",
+  "script_sha256": "dda55c2c669ab881af565a689c6821a4fad5ac32d62019ad05e02d6c461febac",
+  "output_sha256": "4b81c590666811d8d9f3eb1ef7d37b846de7e1692ae03caf3ff914d72cbdd643",
+  "full_acceptance": false
+}

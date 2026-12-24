@@ -1,0 +1,11 @@
+# Session101_v2 prospective bounded mutation profile
+
+Baseline acceptance on commit b04d0c432f2198efe46e7f719d4eb63079fee6e8:138 Maven methods, zero failures/errors/skips, unchanged actual worktree inputs. Production subtree50f20446fe526773387ad34a43a6a04486ba49bc; test subtree81cf5f2fe4da7fe7281a39e758d78f1d40b54d82. Fresh independent P7 checks total17173; no source-native physical map or connection is adopted.
+
+Execute PIT1.17.4 against the existing ten bounded S101 carrier classes plus InvariantPlaneVariety, OrientationLocalSystem and TransporterComparisonResult. Class limit10; two worker threads; max512MiB per worker; isolated target only; baseline must pass. Record generated, covered/executed, assertion-killed, survivors, timeouts and no-coverage distinctly. A minimum80 executed mutants is an actual measured condition, not something inferred from the limit or old results. Failure to meet it remains explicit. In particular, killed evidence/input mutations are not substituted for production-bytecode mutations. This bounded profile is not full all-area T8390 acceptance, nor mutant coverage of every new producer method.
+
+Persist exact command, exit code, mutated classes/methods/lines/descriptions, input source/test trees, PIT XML hash and compact results, not target/raw build output. Surviving or uncovered mutants remain visible. No threshold is relaxed to claim whole-session release readiness.
+
+## Prospective diagnostic amendment after first execution
+
+The first PIT invocation exited1 during unmutated coverage: Session100CriticalDerivationTest was reported failing as a class, despite its17 methods passing in the138-test Surefire run. No mutations were executed and no PASS is claimed. The initial log does not establish the failure cause. Retry the identical class/test/mutator scope with verbose diagnostics, one worker and1GiB worker heap; keep the original failure and both exact commands. This is a declared execution-resource amendment, not a changed mathematical hypothesis, omitted failing test or increased P7 exact-arithmetic cap. If the baseline still fails, the bounded mutation obligation remains BLOCKED; do not remove that test merely to obtain green output.

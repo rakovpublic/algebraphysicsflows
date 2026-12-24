@@ -1,0 +1,2536 @@
+{
+  "status": "EXECUTED_ACTUAL_BOUNDED_PIT_NOT_ALL_AREA_ACCEPTANCE",
+  "profile": "ACTUAL_BOUNDED_QUEUE_POLICY_STATE_HISTORY_PIT",
+  "full_170_acceptance": false,
+  "all_area_mutation_acceptance": false,
+  "runs": [
+    {
+      "kind": "BASELINE",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-B",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=LocalQueueEventTest,NativeTransitionAndResetTest,Session101SafeguardsTest",
+        "surefire:test"
+      ],
+      "exit_code": 0,
+      "log_sha256": "08430d0172f325132a15a71e608a8c248fef798d7fbad6f017e6f6dc9f9ceb34"
+    },
+    {
+      "kind": "ACTUAL_PIT",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/mutations_queue_b5_v2.sh"
+      ],
+      "exit_code": 0,
+      "log_sha256": "00192f555321c3ba0ea5df7a0bccbeb5cb7b7aedc3aa0a0ed1c8bf358864044f"
+    }
+  ],
+  "source_commit": "e8d90e3ed54f4e23fd726e388e1ee40145c2781d",
+  "production_tree": "13358fe53ac8008d23652289a98373cb1722be60",
+  "test_tree": "03a3e99c6f8efe6d1efc00ee6c385ddfbc7a3a56",
+  "source_manifest_sha256": "941bdb2012706b08de62ab994d32996d1846ac73f122c0b6c07ebbe58b84e87a",
+  "compiled_manifest_sha256": "6c8a9333afa343c43b61205b32742d5881970dd759aed43f98263cae13167d03",
+  "recipe_sha256": "745ff5b02daa9362b20ed7795117f1d6c6565d31d8b43460b729999f90d0952b",
+  "baseline_expected_methods": 53,
+  "baseline": {
+    "totals": {
+      "tests": 53,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "actual_methods": {
+      "mathematics.jordan.LocalQueueEventTest": [
+        "transferSymbolRequiresItsOwnEquation",
+        "actualSpatialRankCannotBeReplacedByPrescribedOne",
+        "positiveElapsedTimeAndZeroTimeSegmentsRemainDistinct",
+        "oneEventPerOrdinalIsNotTheFiniteZeroTimeWordPolicy",
+        "absentPolicyOrProducerCannotMakeAnEvent",
+        "emptyWordsAreBothIdentitiesAndDoNotInventNativeStatus",
+        "warpedInputDoesNotUseTheFlatBoxCapacityFormula",
+        "explicitAxisIsNotAShortestAxisSubstitution",
+        "completeDeclaredPolicyCapIncludesBothEndpoints",
+        "publicProducerPayloadsContainActualMathematicalData",
+        "exportActualPolicyBoundaryAndProducerRecords",
+        "exactBoundaryTrichotomyUnderEveryExplicitBoundaryRule",
+        "realProducersRankAndHardCoreContextRemainSeparate",
+        "serializationPreservesPolicyAndActualParents",
+        "historyCompositionIsAssociativeOnlyOnCompatibleActualWords",
+        "coordinateGeometryNeedsMoreThanRankEquality",
+        "zeroContentDoesNotDefineAZeroOverZeroFraction",
+        "rightLimitCandidateConventionIsExplicitNotDefault",
+        "exportActualMultiEventCompositionTraces",
+        "alteredActualEventCannotPassItsValidityPredicate",
+        "sourcePointsRegionsAndInstanceOwnershipAreChecked",
+        "tiesStayUnresolvedUnlessComparatorWordIsExplicit",
+        "postPredicateIsNeitherFutureExecutionNorFinality",
+        "sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt",
+        "decreasingOrdinalsAndRepeatedIdsFailAtTheActualWordBoundary",
+        "exactDeclaredLossIsComputedNotFitted"
+      ],
+      "mathematics.jordan.Session101SafeguardsTest": [
+        "strictFrameCaseAndMetricSharp",
+        "distinctMissingInputsThroughMathTool",
+        "fieldCountsAreNotFullEquivalence",
+        "comparatorQueueDoesNotFireOrChooseTie",
+        "nonEigenframeCanAttainMinimum",
+        "nonuniformCounterexampleIsExact",
+        "rejectIncompleteAndNonUnitFrames",
+        "registeredResetTransportNeverReportsPreStateAsPostState"
+      ],
+      "mathematics.jordan.NativeTransitionAndResetTest": [
+        "declaredTranslationIsExactAndNotNative",
+        "missingOrderingAndQueueNeverSupplyALaw",
+        "malformedMatricesAndNoninjectiveSpatialDirectionsReject",
+        "missingResetNeverFillsAnyRank",
+        "compositionRejectsDifferentLawStateAndRegion",
+        "invocationIdentityDoesNotDestabilizeMathematicalHash",
+        "arbitrarySpatialInclusionIsActuallyUsed",
+        "explicitSemigroupCompositionAndIdentity",
+        "constraintsUseExactGeneratorAndSeparateResiduals",
+        "localityAndWellPosednessStayInDeclaredDomain",
+        "blockJacobiansKeepFullAndSpatialKernelsSeparate",
+        "nonsmoothAndSingularFibresAreNotJacobianNullities",
+        "exactDomainsRejectEightyMalformedInputCases",
+        "defensiveCopiesProtectConstraintsAndRankWitnesses",
+        "alteredActualTransitionCannotPassItsValidityPredicate",
+        "translationDimensionEndpointsAndPublicLawRepresentation",
+        "rehashedAbsentLawCannotClaimWellPosednessOrConstraintInvariance",
+        "registeredAlgebrasAndOperationsAreDiscoverable",
+        "auxiliaryCarrierFlowRetainsMathToolInstanceIsolation"
+      ]
+    }
+  },
+  "mutants": [
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "33",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "",
+      "status": "SURVIVED",
+      "detected": "false",
+      "tests_run": 22,
+      "indexes": [
+        "102"
+      ],
+      "blocks": [
+        "22"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "a34f6d2d2a848c6dddaf1eb0f1bc537062ab9afdf292459b354334598fb723d6"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "30",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "28"
+      ],
+      "blocks": [
+        "2"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "213fbe73aa5ee3501e5a979a6d814e1863d356f08901c882a43621d9174bcd2d"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "32",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.publicProducerPayloadsContainActualMathematicalData(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "66"
+      ],
+      "blocks": [
+        "12"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "b770d292924a4d7450c5314ed6cf8f0f8364dfe568a13c5c5f194a3098bceba8"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "33",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.publicProducerPayloadsContainActualMathematicalData(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "97"
+      ],
+      "blocks": [
+        "20"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "3b021dc40ba076c397da590a7b65801fb38eec32c0dcfc36fa74513e8abb640f"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "35",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.transferSymbolRequiresItsOwnEquation(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 3,
+      "indexes": [
+        "132"
+      ],
+      "blocks": [
+        "29"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "bcdc789e7daba79e7afeda0eb2d39ab1694c33d544fa0713b319bf4abab8b4d1"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "36",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.zeroContentDoesNotDefineAZeroOverZeroFraction(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "152"
+      ],
+      "blocks": [
+        "36"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "bd7e433e165aa0b35f8c38183d83f1eb3d8fe3c574894d0d663d7174d6c0c7e9"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "37",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "175"
+      ],
+      "blocks": [
+        "42"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "fe7b289b0f4ff53dba393f85145aaa4989da235d7e57cdf7eb45189b2c0e96ff"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "37",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.zeroContentDoesNotDefineAZeroOverZeroFraction(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "189"
+      ],
+      "blocks": [
+        "47"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "49ba7c24c7e3091993a7a06e600d28a9dd87fe3b824773644a79166bef23d1f9"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "40",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.postPredicateIsNeitherFutureExecutionNorFinality(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 9,
+      "indexes": [
+        "252"
+      ],
+      "blocks": [
+        "60"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "8662e8007c919f141cc0f650da1e60173b772f2d02f15252153c7b315752fa90"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "41",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "280"
+      ],
+      "blocks": [
+        "66"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "80e456fd0500c916a5ad8bc757f142df6a6bcada2d85a9662c7831f708b5deb4"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "43",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "316"
+      ],
+      "blocks": [
+        "73"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "ec741312c8ba2d69e3980ae543dab9fb5c60b46f413545a098447a10bc8d0978"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "44",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "349"
+      ],
+      "blocks": [
+        "80"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "dad51f07f0b3f815be6bb5357cb418a5cefec7d51ce6240a2667036941712100"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "44",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "365"
+      ],
+      "blocks": [
+        "84"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "df2487cdc5e112231b1232817060f12c82da5b9a7de8eb7c760b225b562b1d7b"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "45",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "388"
+      ],
+      "blocks": [
+        "90"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "64f67c62061ae94a4d9a68e409b1fbd87973336c279dba57d889c806486ff6ba"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "46",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "416"
+      ],
+      "blocks": [
+        "100"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "2ea4a2056de11752e5a1007a6af236c1d44f4227b4fc47fc30acf6c10a610abb"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "47",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "443"
+      ],
+      "blocks": [
+        "109"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "1e595b3784684dce0054b769119c0ba89ce8310e8f4fde85ff9ac050553d9ba1"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "48",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 13,
+      "indexes": [
+        "473"
+      ],
+      "blocks": [
+        "118"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "c01f7b960744950249fd6f54ddfe3888d494451b4f093b14b652407fac1dfe1b"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "49",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 13,
+      "indexes": [
+        "517"
+      ],
+      "blocks": [
+        "125"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "6d7a1058ed9a0c572303ad1b839c2f5000b712fd8bd84f920a323638c09f99ca"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "50",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.actualSpatialRankCannotBeReplacedByPrescribedOne(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 11,
+      "indexes": [
+        "539"
+      ],
+      "blocks": [
+        "130"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "dd4392bfc3facbbacef386d1b3cf8915d5c187bd36fb2fe111e4ca6f14b78c50"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "53",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.transferSymbolRequiresItsOwnEquation(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "574"
+      ],
+      "blocks": [
+        "136"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "352b985c51cb9dc4f56e7ca3723a264b899e9c88e5cb0436ff1d72fa849c9ecc"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "55",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.transferSymbolRequiresItsOwnEquation(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "599"
+      ],
+      "blocks": [
+        "141"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "f25bef7b28c67d3952ae972b595115b9178980b22b174241aa42a1975835b336"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "57",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "622"
+      ],
+      "blocks": [
+        "146"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "7247f93701f5d5a98fdab9fccb0b71d60934119b2a7665dd430917e2beb2e32f"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "59",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "649"
+      ],
+      "blocks": [
+        "151"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "a274d4eff5f640db333d326d7708b9e951de8baf5659513aefb6664f9729ec25"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "59",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "661"
+      ],
+      "blocks": [
+        "156"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "96b686ce2e66ecfc5ab993e928a86b6a4e392f7804f3a774563c217e25e0002e"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "60",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "680"
+      ],
+      "blocks": [
+        "160"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "08d012d697591fd25e1ae0e518342728c16130ad289fcde855f056156cface93"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "63",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "707"
+      ],
+      "blocks": [
+        "166"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "b59c827d3e3fd61dbc70cf93a93fe275a95792cec9ad06f5daafeab94610964b"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "64",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.tiesStayUnresolvedUnlessComparatorWordIsExplicit(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "724"
+      ],
+      "blocks": [
+        "171"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "c9e12eebfd4a8e0060973553e4a54df84f926dd1dbdd4a55b0d625b18e99a1eb"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeStepRequest;)V",
+      "lineNumber": "68",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "768"
+      ],
+      "blocks": [
+        "179"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "6e64943d26a5ec028729cc52b4a1b3e7f79de6ca6fadca60877935032075bed4"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "compare",
+      "methodDescription": "(Lmathematics/numbers/Rational;)Lmathematics/topology/CascadeState$Comparison;",
+      "lineNumber": "26",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "",
+      "status": "SURVIVED",
+      "detected": "false",
+      "tests_run": 23,
+      "indexes": [
+        "12"
+      ],
+      "blocks": [
+        "3"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "b24ad82c1909756462646e2326a0f9e2cad544b3ccec16aaebeff4b55d19069e"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "deletion",
+      "methodDescription": "(II)Lmathematics/linear/RationalMatrix;",
+      "lineNumber": "27",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "47"
+      ],
+      "blocks": [
+        "6"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "186f47a7be2c1690077bc03500069b4953900b2d474979b450ffbb491509a605"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "inside",
+      "methodDescription": "(Lmathematics/linear/RationalVector;[Lmathematics/numbers/Rational;)Z",
+      "lineNumber": "28",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "23"
+      ],
+      "blocks": [
+        "5"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "1ad74b945f2cfa3c3639512d38cd2b29823ccbe20b0fc482bb24581e16ad7340"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "inside",
+      "methodDescription": "(Lmathematics/linear/RationalVector;[Lmathematics/numbers/Rational;)Z",
+      "lineNumber": "28",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "36"
+      ],
+      "blocks": [
+        "11"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "ce0e3a85aa32999a515020a6df0c103cd53d381699473c2cbdb854a2c7e6d68a"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeState",
+      "mutatedMethod": "inside",
+      "methodDescription": "(Lmathematics/linear/RationalVector;[Lmathematics/numbers/Rational;)Z",
+      "lineNumber": "28",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator",
+      "killingTest": "",
+      "status": "NO_COVERAGE",
+      "detected": "false",
+      "tests_run": 0,
+      "indexes": [
+        "13"
+      ],
+      "blocks": [
+        "3"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "production_source_sha256": "197227ed1d00b8a93e85fceb228ae3fe222123fdcdc81b2fedab3123c8bac5fe",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "c671e10ea503374b69b3919b0655c3ed17a53ecb4f5ca5c6f868cbcae11140aa"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "46"
+      ],
+      "blocks": [
+        "5"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "3acc1ba741c89a52ca3cf809ec85f9cb26d18d5c70f44195328b8d9c135b2646"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "52"
+      ],
+      "blocks": [
+        "7"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "67cb8b833d42ec36fd7fbe161f9e818087e6d27be9cc91d2d251d27d664138a5"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "",
+      "status": "SURVIVED",
+      "detected": "false",
+      "tests_run": 24,
+      "indexes": [
+        "56"
+      ],
+      "blocks": [
+        "8"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "946b744d16a48f496e5b7ec8600d7fa0adfca9ac69f8d8fd48bb57313a5dc6c1"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.rightLimitCandidateConventionIsExplicitNotDefault(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 7,
+      "indexes": [
+        "58"
+      ],
+      "blocks": [
+        "9"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "cd0ba647db390e4800b0485666434be7aaefbc9e89f37a71226fcab41a3e38de"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "",
+      "status": "SURVIVED",
+      "detected": "false",
+      "tests_run": 24,
+      "indexes": [
+        "62"
+      ],
+      "blocks": [
+        "10"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "34498fb06322989710f42dd781b11d8b7646cf60dcce694260357a19b2a22805"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.zeroContentDoesNotDefineAZeroOverZeroFraction(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 6,
+      "indexes": [
+        "65"
+      ],
+      "blocks": [
+        "12"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "371575e61d4d9a802a04c68352064bac161b98d1da2de3d92f079a9b2f7b7f45"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "24",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "",
+      "status": "SURVIVED",
+      "detected": "false",
+      "tests_run": 24,
+      "indexes": [
+        "103"
+      ],
+      "blocks": [
+        "20"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "d672ff74d0ad3c92745fa98e2a3e0cede15a5b5a6e0d15e89d0bc4439979839d"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "26",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "153"
+      ],
+      "blocks": [
+        "37"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "452c967dec98c2db2e5f4775c0f2bcaaf01463652204d7dedbba780126b1fab8"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "46"
+      ],
+      "blocks": [
+        "5"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "849205ea6bc15e28a675f8b5432505e7d5c84ef0f62ca7d4aa414f66936d8989"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "48"
+      ],
+      "blocks": [
+        "6"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "a90a523a06e02bed2ad3492b51c7f04fcfff2b563148658113498d829bec8442"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "52"
+      ],
+      "blocks": [
+        "7"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "0316cbeb5658bbcfe50fda2c9329f303cde3ea10fb7c385c19146a3f60454005"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "56"
+      ],
+      "blocks": [
+        "8"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "933f4d2b6f1fec6a035815e5bb491b5bf80649d90c612dfc1f5650e5e0cf3841"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "58"
+      ],
+      "blocks": [
+        "9"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "1ab75929a0a207e0526901183db9449ba3407cbbb84efe16401851c33440e387"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "62"
+      ],
+      "blocks": [
+        "10"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "e42b9856ee36932b6c6c035ef4deaa802b3565fe6ea2ff9233421dd4c4845f09"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "23",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "65"
+      ],
+      "blocks": [
+        "12"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "2e761f9d513d0ac0b695ae1a0c5d647659f192764ff7a48d44d94c7e5602be9e"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "24",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "100"
+      ],
+      "blocks": [
+        "18"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "fcf574e6bf15d6622e910fd10ec8104101a2c2a8bcd9b45827204687aa946910"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "24",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "103"
+      ],
+      "blocks": [
+        "20"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "49b72f1b660e7c1ded70f6445c241e0308b748757be041dd3faa6622c8acff93"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "25",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sourcePointsRegionsAndInstanceOwnershipAreChecked(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 20,
+      "indexes": [
+        "119"
+      ],
+      "blocks": [
+        "24"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "c11aeeb00a64ce3a29f59fc910b12d51997c589e5b46a4942d25f27882fd134a"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "25",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "122"
+      ],
+      "blocks": [
+        "26"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "ad3ae0ac5cf500b4d00f9fb8d3cbd35fea2b07623364cfd259caf3541b9b2612"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "25",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "127"
+      ],
+      "blocks": [
+        "28"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "332d4f93593a0ae32f7dd7727da404191a4be34c48a5b20d05c23bc9ff4400a4"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "26",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.exportActualPolicyBoundaryAndProducerRecords(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 21,
+      "indexes": [
+        "139"
+      ],
+      "blocks": [
+        "31"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "3744d464876686796bc324f1f14110b05a402e11d167e802e87cb49174c8cea7"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "26",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "142"
+      ],
+      "blocks": [
+        "33"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "0b4fc8383c9084d7fa78a9c1b72f6ab557ad3069ad0c040533c9b8215d228007"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "26",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "148"
+      ],
+      "blocks": [
+        "35"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "9eacd96ec6f60fcda11e8643e85dc889028606308f8359d768e2d1ecefee259d"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "26",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "153"
+      ],
+      "blocks": [
+        "37"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "db5c1325db3c6a2854a388bf476616d568d088336c00bf577311c6d5ed81d25a"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "27",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.exportActualPolicyBoundaryAndProducerRecords(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 21,
+      "indexes": [
+        "165"
+      ],
+      "blocks": [
+        "40"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "157ee4e9b685314beff2c4bd1a5b39d59663fe8bdcb6a3cd23b09175db5a1abc"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "27",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "168"
+      ],
+      "blocks": [
+        "42"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "1aa05a8745db6d857c2705274d5a296c05524052902fa0b9ab047ce8d8ddd26f"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "27",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "174"
+      ],
+      "blocks": [
+        "44"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "d19af8b735312cb25c2b8b14f7899aeecc698ac775a0e322246d1c014dbb19d4"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "28",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.exportActualPolicyBoundaryAndProducerRecords(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 21,
+      "indexes": [
+        "186"
+      ],
+      "blocks": [
+        "47"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "8fb431ace637a2c54ccfa4dc76cb025b84249184889f1afedc1c5e0714fd1d3b"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "28",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "189"
+      ],
+      "blocks": [
+        "49"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "e9e65495dc56455323678137bb904d3a38304a8a0093fd39215e0530e3f8a006"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "28",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.warpedInputDoesNotUseTheFlatBoxCapacityFormula(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "195"
+      ],
+      "blocks": [
+        "51"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "834482e276b3058609de22de7d27e376151bca626bcb68ee710bb9677db3fea1"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "29",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sourcePointsRegionsAndInstanceOwnershipAreChecked(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 20,
+      "indexes": [
+        "207"
+      ],
+      "blocks": [
+        "54"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "06e274de2c56b378995376b613b7f1794edcce455b2871d1a7149ee4a5c3bbd2"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "29",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sourcePointsRegionsAndInstanceOwnershipAreChecked(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 20,
+      "indexes": [
+        "210"
+      ],
+      "blocks": [
+        "55"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "b12f8cb750e56178b88b6ae3d622ec6d68fc7fb2c51d7212918922d1d723fe8c"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeStepRequest",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;IILmathematics/topology/CascadeStepRequest$Geometry;Lmathematics/topology/EventQueuePolicy;Lmathematics/topology/TransitionState;Lmathematics/topology/ResetStateCertificate;Lmathematics/topology/ContentTransferCertificate;Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;Ljava/util/List;)V",
+      "lineNumber": "29",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sourcePointsRegionsAndInstanceOwnershipAreChecked(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 20,
+      "indexes": [
+        "212"
+      ],
+      "blocks": [
+        "56"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "production_source_sha256": "e3ec5c0b2af63a737f66c4842757a88160c545d53efb0118dea2652783ac1f72",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "192826b8eadfd181f353b8bcf9a22aa8a494ae4d8acc679f10f23a21441b4af1"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Lmathematics/topology/EventQueuePolicy;Ljava/util/List;Ljava/lang/String;)V",
+      "lineNumber": "47",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.realProducersRankAndHardCoreContextRemainSeparate(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "46"
+      ],
+      "blocks": [
+        "12"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "42407e7b640d01153461dbbc8cf89a816a5300785810da05cc2474e73c1f5661"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "canonicalKey",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "89",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.emptyWordsAreBothIdentitiesAndDoNotInventNativeStatus(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "7"
+      ],
+      "blocks": [
+        "0"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "8528f4cdedbb95b3f41233276d9f9eb96b2dc634e3ee979bcfa98b17abb9407a"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "canonicalKey",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "89",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "",
+      "status": "SURVIVED",
+      "detected": "false",
+      "tests_run": 10,
+      "indexes": [
+        "36"
+      ],
+      "blocks": [
+        "9"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "0c4d56c3b4997983b9b2ea0279d0770950de10c9a0f22495be3ed5cb42524f5e"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "composeUnder",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeHistory;)Lmathematics/topology/CascadeHistory;",
+      "lineNumber": "78",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "7"
+      ],
+      "blocks": [
+        "2"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "b2fe4c2461040a646db09721c62fe69bd0cb94678db3ccb28217542c907ca808"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "composeUnder",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeHistory;)Lmathematics/topology/CascadeHistory;",
+      "lineNumber": "79",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.emptyWordsAreBothIdentitiesAndDoNotInventNativeStatus(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 3,
+      "indexes": [
+        "21"
+      ],
+      "blocks": [
+        "7"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "ea0ac5d35f4cdbdf1a1fd6d180f727e37145ce1e8b12ef6cb978d8594438a038"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "composeUnder",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeHistory;)Lmathematics/topology/CascadeHistory;",
+      "lineNumber": "79",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "30"
+      ],
+      "blocks": [
+        "10"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "accef42909cde0f77df20c6001ba042062b38f2a0006fa9b3e0cd60a45311a5a"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "composeUnder",
+      "methodDescription": "(Ljava/lang/String;Lmathematics/topology/CascadeHistory;)Lmathematics/topology/CascadeHistory;",
+      "lineNumber": "81",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "72"
+      ],
+      "blocks": [
+        "20"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "90a3f5f85fe4309065c9f3a9691415af9d93739ee694b21c42ab9ca6ce5a5baa"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "55",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "",
+      "status": "SURVIVED",
+      "detected": "false",
+      "tests_run": 10,
+      "indexes": [
+        "36"
+      ],
+      "blocks": [
+        "9"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "ca518d2185ca9017a38a00cfa51cadc0cd8b5f17ccf484f19ede75d36352b391"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "70",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "239"
+      ],
+      "blocks": [
+        "54"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "b22caef441d9b5729b59d2ca82665de5e2e98b7c4b664f3fd04145e24ac2a6bc"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "70",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.historyCompositionIsAssociativeOnlyOnCompatibleActualWords(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "241"
+      ],
+      "blocks": [
+        "55"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "284215dc5f39baaeb0f47d30d90c616313b2328cc6c958adbd2ea0ee60c7ca2a"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "71",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "",
+      "status": "SURVIVED",
+      "detected": "false",
+      "tests_run": 2,
+      "indexes": [
+        "298"
+      ],
+      "blocks": [
+        "72"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "cd7e31e2345ac7caceb6950a54ea57977fe4f8ab76d7652e8776da1707ae1313"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "73",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "339"
+      ],
+      "blocks": [
+        "85"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "d9c755ee9a3d8e3608949daef0b09ac81fa02b9f44386eee8c051639894fc5d8"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "54",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.realProducersRankAndHardCoreContextRemainSeparate(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "15"
+      ],
+      "blocks": [
+        "3"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "8c1f2eb83fe134af5748ccd529bd132a3850a09c936b02f8b8fcf87d00c622b8"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "55",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.emptyWordsAreBothIdentitiesAndDoNotInventNativeStatus(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "29"
+      ],
+      "blocks": [
+        "7"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "f33020d1598041251d81fb234dc088d2caa9dc91b5936da822c9289dacb0ec74"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "58",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.realProducersRankAndHardCoreContextRemainSeparate(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "64"
+      ],
+      "blocks": [
+        "17"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "ecea9b65ff61fff2031299fe760c1076a06c618c1a26204ffed6b211d8e82361"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "59",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.realProducersRankAndHardCoreContextRemainSeparate(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "77"
+      ],
+      "blocks": [
+        "21"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "91924343c94eaa20d5ccaae8576174e8b5850a15329d0e6952f58e0762331a80"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "59",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.realProducersRankAndHardCoreContextRemainSeparate(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "85"
+      ],
+      "blocks": [
+        "24"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "195b21d5b2e327ca3243819a1d4a145ed5a66ae641f518433b8abf1e8404f232"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "61",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.realProducersRankAndHardCoreContextRemainSeparate(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "112"
+      ],
+      "blocks": [
+        "31"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "9c5995fa37b426696623fa2ec2d86f1e62425dd5d2cd6f771fd6bcd6bb59f9ac"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "62",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.realProducersRankAndHardCoreContextRemainSeparate(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "134"
+      ],
+      "blocks": [
+        "36"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "f2909b8af1a66e43b4ffb1a7be9e8969461976a5acae3a901ee3d5650c28e006"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "65",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "159"
+      ],
+      "blocks": [
+        "41"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "ebbfb96afc383416a89260419cf6ac45afa4b2b35df916616f988302ba98b81b"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "67",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "193"
+      ],
+      "blocks": [
+        "46"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "50301e87bef45ef89f0122b84bc561183465731f5bffca05b29fbb77f4502d61"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "68",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.oneEventPerOrdinalIsNotTheFiniteZeroTimeWordPolicy(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "210"
+      ],
+      "blocks": [
+        "49"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "bedd212efc4007bdbf382cee8b0dcac5e815b4f4f1219d18a0b1b5f3fb707dec"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "70",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "232"
+      ],
+      "blocks": [
+        "53"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "b56f443e7b1f61a51565c12c3dde04b4ce818d3301cf2a5b3644eb362f9a10f0"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "71",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.positiveElapsedTimeAndZeroTimeSegmentsRemainDistinct(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "260"
+      ],
+      "blocks": [
+        "60"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "b1dab40ef59cde93be18439bda832a24026c8718c00a83c1aa87d5ecaeb81588"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "71",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.positiveElapsedTimeAndZeroTimeSegmentsRemainDistinct(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "267"
+      ],
+      "blocks": [
+        "63"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "2f681c96869f08aaf077590979a28bfc42dcbc89ff8ac90b585ee405b5a13d8c"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "71",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "279"
+      ],
+      "blocks": [
+        "67"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "7b671db97bd3b9e7d2a735b677a11af2eb0d1a52d3da204f487242c726e7ad9c"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "invalidReason",
+      "methodDescription": "()Ljava/lang/String;",
+      "lineNumber": "73",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "312"
+      ],
+      "blocks": [
+        "75"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "f4051afa63e62a86eb964ae77b2a2f0c03f9d3ca3903bbcd2546c139b25df6c7"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "isValid",
+      "methodDescription": "()Z",
+      "lineNumber": "52",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.realProducersRankAndHardCoreContextRemainSeparate(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "8"
+      ],
+      "blocks": [
+        "2"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "2eeb5efb993429d8c6b6ba05b0ac761af0c434a5e6fd215f65b57572496c13ee"
+    },
+    {
+      "mutatedClass": "mathematics.topology.CascadeHistory",
+      "mutatedMethod": "isValid",
+      "methodDescription": "()Z",
+      "lineNumber": "52",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.realProducersRankAndHardCoreContextRemainSeparate(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "40"
+      ],
+      "blocks": [
+        "13"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "production_source_sha256": "b33cd78b57f92ceed0a2ab2a89a3cce4feaacd8091c6aaa12434825c4b4da867",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "524416dfc75a27b0b1546a5ce44f8b504d4410196af5c1a2c586b8f20ad328fd"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmathematics/topology/EventQueuePolicy$Boundary;Lmathematics/topology/EventQueuePolicy$Tie;Lmathematics/topology/EventQueuePolicy$Continuity;Lmathematics/topology/EventQueuePolicy$ZeroTime;Lmathematics/topology/EventQueuePolicy$Missing;Lmathematics/topology/EventQueuePolicy$Fairness;Lmathematics/topology/EventQueuePolicy$Termination;I)V",
+      "lineNumber": "32",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.completeDeclaredPolicyCapIncludesBothEndpoints(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "70"
+      ],
+      "blocks": [
+        "11"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "2a285e0b0bf222bb2bbb758ff391c91970eadbf8922477a5471f68a84ef78304"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmathematics/topology/EventQueuePolicy$Boundary;Lmathematics/topology/EventQueuePolicy$Tie;Lmathematics/topology/EventQueuePolicy$Continuity;Lmathematics/topology/EventQueuePolicy$ZeroTime;Lmathematics/topology/EventQueuePolicy$Missing;Lmathematics/topology/EventQueuePolicy$Fairness;Lmathematics/topology/EventQueuePolicy$Termination;I)V",
+      "lineNumber": "32",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.completeDeclaredPolicyCapIncludesBothEndpoints(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "73"
+      ],
+      "blocks": [
+        "12"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "26ae48b7aad706f21f231ca9ef31e2c8f6b7ac16cd230e98fe6627cb2cc447f3"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmathematics/topology/EventQueuePolicy$Boundary;Lmathematics/topology/EventQueuePolicy$Tie;Lmathematics/topology/EventQueuePolicy$Continuity;Lmathematics/topology/EventQueuePolicy$ZeroTime;Lmathematics/topology/EventQueuePolicy$Missing;Lmathematics/topology/EventQueuePolicy$Fairness;Lmathematics/topology/EventQueuePolicy$Termination;I)V",
+      "lineNumber": "32",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.completeDeclaredPolicyCapIncludesBothEndpoints(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "70"
+      ],
+      "blocks": [
+        "11"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "038759922947060e6b812bc862741b6f41fa28ee5934368095f8068ae479dc7f"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "<init>",
+      "methodDescription": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lmathematics/topology/EventQueuePolicy$Boundary;Lmathematics/topology/EventQueuePolicy$Tie;Lmathematics/topology/EventQueuePolicy$Continuity;Lmathematics/topology/EventQueuePolicy$ZeroTime;Lmathematics/topology/EventQueuePolicy$Missing;Lmathematics/topology/EventQueuePolicy$Fairness;Lmathematics/topology/EventQueuePolicy$Termination;I)V",
+      "lineNumber": "32",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.completeDeclaredPolicyCapIncludesBothEndpoints(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "73"
+      ],
+      "blocks": [
+        "12"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "669d1aa3224cdd5cb0449de31fcc96bcbe4a2afbf735ad49aa0373e693bc559f"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "compatible",
+      "methodDescription": "(Lmathematics/topology/EventQueuePolicy;)Z",
+      "lineNumber": "38",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.realProducersRankAndHardCoreContextRemainSeparate(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "4"
+      ],
+      "blocks": [
+        "0"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "f549fae21eabed7bba285deb466a1b63d1d0e3c25930790f2da9b03b1c720129"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "compatible",
+      "methodDescription": "(Lmathematics/topology/EventQueuePolicy;)Z",
+      "lineNumber": "38",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.realProducersRankAndHardCoreContextRemainSeparate(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "10"
+      ],
+      "blocks": [
+        "2"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "6b9a2e3267e67bdd702dfd400a651b6e57c55f952e821be2d93a5ff9e49b74c9"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "compatible",
+      "methodDescription": "(Lmathematics/topology/EventQueuePolicy;)Z",
+      "lineNumber": "38",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.realProducersRankAndHardCoreContextRemainSeparate(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "16"
+      ],
+      "blocks": [
+        "4"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "e7a5e0b7866582e6b6066c18f8b9bd94231cef84ccbd01ca0c93a08fd8a0c334"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "compatible",
+      "methodDescription": "(Lmathematics/topology/EventQueuePolicy;)Z",
+      "lineNumber": "38",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator",
+      "killingTest": "",
+      "status": "SURVIVED",
+      "detected": "false",
+      "tests_run": 10,
+      "indexes": [
+        "24"
+      ],
+      "blocks": [
+        "7"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "4979e2ba2fa47d8c7ac3a68839b7baca55eb5fbd1f139222f5c1b2b06df09def"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "enables",
+      "methodDescription": "(Lmathematics/numbers/Rational;)Z",
+      "lineNumber": "35",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.postPredicateIsNeitherFutureExecutionNorFinality(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "19"
+      ],
+      "blocks": [
+        "5"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "d31e9a0a158abe9ca1f6b0f6c7920c854c0daf68ca03e8ab8c0a02841c99585d"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "enables",
+      "methodDescription": "(Lmathematics/numbers/Rational;)Z",
+      "lineNumber": "35",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "35"
+      ],
+      "blocks": [
+        "10"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "78d8c75bf00904b354cb4d44cbf09f2e7ebd7eb06af63d1232cb3172d18c285a"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "enables",
+      "methodDescription": "(Lmathematics/numbers/Rational;)Z",
+      "lineNumber": "35",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.publicProducerPayloadsContainActualMathematicalData(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "4"
+      ],
+      "blocks": [
+        "0"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "dcf16af2cc949ee8b557bbe3d002d892747529f18e87238da6780cf045fac2d9"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "enables",
+      "methodDescription": "(Lmathematics/numbers/Rational;)Z",
+      "lineNumber": "35",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "15"
+      ],
+      "blocks": [
+        "3"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "147b5f20dcbab558a7d26635af44dbfc68634d8ac961a1c462f75be80fff9450"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "enables",
+      "methodDescription": "(Lmathematics/numbers/Rational;)Z",
+      "lineNumber": "35",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.rightLimitCandidateConventionIsExplicitNotDefault(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "19"
+      ],
+      "blocks": [
+        "5"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "a9067e8d855378c8ac42d7c61b588945daa77455ced87bcb03467da00878d05c"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "enables",
+      "methodDescription": "(Lmathematics/numbers/Rational;)Z",
+      "lineNumber": "35",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "31"
+      ],
+      "blocks": [
+        "8"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "98d090cf477ecf31034ca50f1447acb40fc14cddd810e1c9c54e19c08c5db8cd"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "enables",
+      "methodDescription": "(Lmathematics/numbers/Rational;)Z",
+      "lineNumber": "35",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.NegateConditionalsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.explicitAxisIsNotAShortestAxisSubstitution(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 2,
+      "indexes": [
+        "35"
+      ],
+      "blocks": [
+        "10"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "7f44a58790de580a164f9b21d32cdb2bee3b36e16ffd787929c88b856c1ad7a7"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "enables",
+      "methodDescription": "(Lmathematics/numbers/Rational;)Z",
+      "lineNumber": "35",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.zeroContentDoesNotDefineAZeroOverZeroFraction(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 4,
+      "indexes": [
+        "43"
+      ],
+      "blocks": [
+        "13"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "9e45bc5f7f7b5c6ac9d7121e0782bfeedbb94c50999bf394b99e33ca2472d39b"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "isValid",
+      "methodDescription": "()Z",
+      "lineNumber": "37",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.completeDeclaredPolicyCapIncludesBothEndpoints(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "33"
+      ],
+      "blocks": [
+        "2"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "68d4d188660b9a5f2d3fb01d9944ce2eb3177420c37b85d0ef5ce9f46f7eb472"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "isValid",
+      "methodDescription": "()Z",
+      "lineNumber": "37",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator",
+      "killingTest": "",
+      "status": "SURVIVED",
+      "detected": "false",
+      "tests_run": 25,
+      "indexes": [
+        "33"
+      ],
+      "blocks": [
+        "2"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "79257a461e0d4bce4d6dec934f803cf5a7878bbeaf2bd7dd55e663ff2ce16941"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "isValid",
+      "methodDescription": "()Z",
+      "lineNumber": "37",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator",
+      "killingTest": "",
+      "status": "NO_COVERAGE",
+      "detected": "false",
+      "tests_run": 0,
+      "indexes": [
+        "39"
+      ],
+      "blocks": [
+        "3"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "cf344099cf60e0808a1206f963f2f8db0a0cef7c39a73795744e7a3334859519"
+    },
+    {
+      "mutatedClass": "mathematics.topology.EventQueuePolicy",
+      "mutatedMethod": "nativePolicy",
+      "methodDescription": "()Z",
+      "lineNumber": "36",
+      "mutator": "org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator",
+      "killingTest": "mathematics.jordan.LocalQueueEventTest.tiesStayUnresolvedUnlessComparatorWordIsExplicit(mathematics.jordan.LocalQueueEventTest)",
+      "status": "KILLED",
+      "detected": "true",
+      "tests_run": 1,
+      "indexes": [
+        "4"
+      ],
+      "blocks": [
+        "0"
+      ],
+      "production_source": "groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "production_source_sha256": "b29ec98c74a0e3ba9c85bbbbd79b402bfb56410e0b02090eb00c3558daa0c370",
+      "kind": "ACTUAL_PRODUCTION_BYTECODE_MUTANT_NOT_INPUT_CASE",
+      "site_id": "573e83c363ec67619062f84b3f2c1251eb2ec23d132813317be124fbb7b7d153"
+    }
+  ],
+  "counts": {
+    "SURVIVED": 10,
+    "KILLED": 103,
+    "NO_COVERAGE": 2
+  },
+  "unique_generated_sites": 115,
+  "generated": 115,
+  "xml_sha256": "e80d97c1b8d4de2933ad31de3ac3928d6ee88347227b60c769d5136b1ce5f1f2",
+  "source_and_class_bytes_unchanged": true,
+  "all_kills_executed_tests": true
+}

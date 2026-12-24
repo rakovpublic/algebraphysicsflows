@@ -1,0 +1,9 @@
+{
+  "source_commit": "042c813b9a7411743de0c2ad17bbb07d08c031ee",
+  "tests": 93,
+  "failures": 0,
+  "errors": 1,
+  "reason": "Root-carrier legacy burst-decomposition transfer uses its registered short local alias, not a qualified foreign-carrier alias",
+  "correction": "Use the actual registered alias; production registration remains unchanged.",
+  "stdout_sha256": "745b2917c00fd684ee0022de7c43d5f6d3d12fdf88c2b188996a6f96a443b0cf"
+}

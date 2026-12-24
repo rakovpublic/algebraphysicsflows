@@ -1,0 +1,45 @@
+{
+  "profile": "ACTUAL_IMMUTABLE_PUBLIC_S100_PYTHON_REPRODUCTION",
+  "commit": "5dcda20d3b899847d6fbc443cb89f34fb8e7eefc",
+  "tree": "c868b48eae43ecaadf74b49b3103eaa5bfe9d346",
+  "fixture": "/tmp/s101v2-public-profile",
+  "CI": "CI_NOT_RUN",
+  "runs": [
+    {
+      "command": [
+        "python3",
+        "-B",
+        "tools/session100/check_independent100.py"
+      ],
+      "cwd": "/tmp/s101v2-public-profile",
+      "exit_code": 1,
+      "seconds": 0.11429399999906309,
+      "script_sha256": "a94271988a0256bfdfdb5f7a8a8d4cbb3a6ce9c63022f465b764ce9a9f0e2630",
+      "stdout_sha256": "b22eb90a889fda04731b9e5b76bd2ca1cf2a69d1fa9eb294cc0885acd693b439",
+      "actual_output_created": false,
+      "result": null,
+      "stdout": "Traceback (most recent call last):\n  File \"/tmp/s101v2-public-profile/tools/session100/check_independent100.py\", line 13, in <module>\n    E = json.loads((EV / \"evidence100.json\").read_text(encoding=\"utf-8\")); P = E[\"pipeline\"]\n                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 788, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 772, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/tmp/s101v2-public-profile/docs/audit/evidence/session100/evidence100.json'\n",
+      "failure_classification": "FileNotFoundError:missing evidence100.json"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "tools/session100/verify_session100.py"
+      ],
+      "cwd": "/tmp/s101v2-public-profile",
+      "exit_code": 1,
+      "seconds": 0.21450199000537395,
+      "script_sha256": "ec612e2ec15ac1be8bd2ee1450c9e83d66a7e809f6555fb73f50159078b327c6",
+      "stdout_sha256": "9afa6a5df91bfbfcb87574932c900881beee1bc51d8d39b712bce4f02e068309",
+      "actual_output_created": false,
+      "result": null,
+      "stdout": "Traceback (most recent call last):\n  File \"/tmp/s101v2-public-profile/tools/session100/verify_session100.py\", line 448, in <module>\n    main()\n    ~~~~^^\n  File \"/tmp/s101v2-public-profile/tools/session100/verify_session100.py\", line 428, in main\n    W = load(); res = checks(W); fails = [n for n, ok in res if not ok]; base_ok = {n for n, ok in res if ok}\n  File \"/tmp/s101v2-public-profile/tools/session100/verify_session100.py\", line 55, in load\n    ledger = V.build(E, CI, MV)\n  File \"/tmp/s101v2-public-profile/tools/session100/verdicts100.py\", line 226, in build\n    st = status_of(E, kind, ref); ok = True; cls = fixed\n  File \"/tmp/s101v2-public-profile/tools/session100/verdicts100.py\", line 213, in status_of\n    if kind == \"OP\": return E[\"pipeline\"][ref][\"result\"][\"status\"]\n                            ~^^^^^^^^^^^^\nTypeError: 'NoneType' object is not subscriptable\n",
+      "failure_classification": "TypeError:None E after missing evidence100.json in verdicts100.status_of;no verifier checks completed"
+    }
+  ],
+  "classification": "PUBLIC_PROFILES_FAILED_BEFORE_CHECK_EXECUTION_MISSING_PUBLISHED_EVIDENCE",
+  "missing_public_input": "docs/audit/evidence/session100/evidence100.json",
+  "actual_public_checks_completed": 0,
+  "not_relabelled_as_bundle_profile": true
+}

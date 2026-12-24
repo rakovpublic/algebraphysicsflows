@@ -1,0 +1,57 @@
+{
+  "prior_unified_attempts": [
+    {
+      "commit": "02aa737a7dad71a33226596a4857ceb2d81c5523",
+      "report_sha256": "ab5753d3dcaf99cca604a31b5af8181a4129967c6f3acdaac96364d724fd3026",
+      "status": "FAIL_OR_INCOMPLETE",
+      "completed_profiles": 5,
+      "failed_role": null,
+      "error_type": "VerificationError",
+      "error": "Missing failure count",
+      "failed_checker_report_status": null,
+      "failed_checker_report_profile": null,
+      "failed_checker_report_sha256": null,
+      "log_tail": null,
+      "not_counted_as_a_pass": true
+    },
+    {
+      "commit": "5e8af453a593e4fab24fd531c69f6ef2f1af7f1b",
+      "report_sha256": "12b4edbcc926f4b4385fe18b4759285abb07069eea84474ce8fd66ed8f60f6e0",
+      "status": "FAIL_OR_INCOMPLETE",
+      "completed_profiles": 6,
+      "failed_role": "queue",
+      "error_type": "CheckerFailure",
+      "error": "Nonzero checker exit: queue",
+      "failed_checker_report_status": null,
+      "failed_checker_report_profile": null,
+      "failed_checker_report_sha256": null,
+      "log_tail": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/check_queue_event101.py\", line 72, in <module>\n    d=o['differential'];identity(k+'.differential',d);j,inc=mat(o['J']),mat(o['inclusion']);rj,rs=rank(j),rank(mm(j,inc));spatial=len(inc[0])-rs;nums=[rj,len(j[0])-rj,rs,spatial,len(j[0])-rj,spatial];payload=d['payload_canonical'].splitlines();check(k+'.actual_full_spatial_ranks',[int(x) for x in payload[3].split(':')]==nums and o['full_nullity']==nums[1] and o['spatial_nullity']==spatial)\n                                                                                                                                                                                                                                                                                          ~~~^^^\nValueError: invalid literal for int() with base 10: 'spatialConstantRank=true'\n",
+      "not_counted_as_a_pass": true
+    },
+    {
+      "commit": "7a4f47ab3bb4491a25304fcca239b5cd0d0884ab",
+      "report_sha256": "9ddfd8bd5a3cf7ca83f0915e765daf292b4949fbecc8f579407be8a18b63e800",
+      "status": "FAIL_OR_INCOMPLETE",
+      "completed_profiles": 13,
+      "failed_role": "p7_qdescent",
+      "error_type": "CheckerFailure",
+      "error": "Missing failure count",
+      "failed_checker_report_status": "PASS_SCOPED",
+      "failed_checker_report_profile": "EXACT_NATIVE_VERTEX_OVERLAP_JOINT_GRAPH_DESCENT_AND_A3_NECESSARY_CONDITIONS",
+      "failed_checker_report_sha256": "5ecb16af72a261bc00c8b0e9d0d3f124500a94a4346ecec7765e916d56033c71",
+      "log_tail": "0:0 MODULI 180 checks\n1:0 MODULI 904 checks\n2:0 MODULI 118 checks\n3:0 MODULI 116 checks\n4:0 MODULI 904 checks\n5:0 MODULI 304 checks\n6:0 MODULI 564 checks\n7:0 DETERMINED 600 checks\n8:0 MODULI 434 checks\n9:0 MODULI 1445 checks\n10:0 MODULI 87 checks\n10:1 MODULI 87 checks\n11:0 MODULI 118 checks\n12:0 MODULI 118 checks\n13:0 MODULI 308 checks\n14:0 DETERMINED 600 checks\n15:0 OBSTRUCTED_EMPTY 933 checks\n0:0 140 path/polar checks\n1:0 149 path/polar checks\n2:0 88 path/polar checks\n3:0 92 path/polar checks\n4:0 201 path/polar checks\n5:0 332 path/polar checks\n6:0 503 path/polar checks\n7:0 149 path/polar checks\n8:0 222 path/polar checks\n9:0 267 path/polar checks\n10:0 28 path/polar checks\n10:1 28 path/polar checks\n11:0 90 path/polar checks\n12:0 71 path/polar checks\n13:0 303 path/polar checks\n14:0 149 path/polar checks\n15:0 253 path/polar checks\n-1:0 OBSTRUCTED_EMPTY 1941 checks\n-1:1 MODULI 115 checks\n-1:0 1566 path/polar checks\n-1:1 28 path/polar checks\n-1:0 OBSTRUCTED_EMPTY 1941 checks\n-1:1 MODULI 115 checks\n-1:0 1566 path/polar checks\n-1:1 28 path/polar checks\n-1:0 OBSTRUCTED_EMPTY 1944 checks\n-1:1 MODULI 115 checks\n-1:0 1424 path/polar checks\n-1:1 28 path/polar checks\n-1:0 MODULI 1814 checks\n-1:0 780 path/polar checks\n-1:0 MODULI 564 checks\n-1:0 503 path/polar checks\n-1:0 OBSTRUCTED_EMPTY 1692 checks\n-1:0 451 path/polar checks\n-1:0 MODULI 1733 checks\n-1:0 272 path/polar checks\n-1:0 OBSTRUCTED_EMPTY 932 checks\n-1:0 632 path/polar checks\n-1:0 DETERMINED 705 checks\n-1:0 591 path/polar checks\n-1:0 OBSTRUCTED_EMPTY 1358 checks\n-1:0 369 path/polar checks\n-1:0 MODULI 781 checks\n-1:0 840 path/polar checks\n-1:0 MODULI 595 checks\n-1:0 571 path/polar checks\n-1:0 OBSTRUCTED_EMPTY 1266 checks\n-1:0 253 path/polar checks\n-1:0 MODULI 308 checks\n-1:0 327 path/polar checks\nPASS 41651 checks; 277 overlaps; 13 shared fibres\n",
+      "not_counted_as_a_pass": true
+    }
+  ],
+  "queue_intermediate_repair": "V2_B5_QUEUE_CHECKER_REPAIR.json",
+  "current_complete_run": "V2_B5_UNIFIED_RESULT.json",
+  "post_review_resource_interruption": {
+    "combined_command_timeout_seconds": 180,
+    "review_applied": true,
+    "current_governance_492_passed_before_timeout": true,
+    "18_control_rerun_completed_separately": true,
+    "not_a_mathematical_failure": true
+  },
+  "git_private_lock_recovery": "V2_B5_GIT_LOCK_RECOVERY.json",
+  "full_170_acceptance": false
+}

@@ -1,0 +1,23 @@
+{
+ "task": "T7563",
+ "convention": "hbar = c = 1; exponents are length exponents",
+ "symbols": {
+  "G_k": "L^(k-2)",
+  "W_k (Weyl^2)": "L^-4",
+  "A_(k-2)": "L^(k-2)",
+  "s (entropy density, R-ENT)": "L^-(k-1)",
+  "rho (energy density, R-MASS)": "L^-k",
+  "c_W (R-ENT)": "L^3",
+  "c_W (R-MASS)": "L^2",
+  "gamma_(k,q)": "G_(k-q)/G_k = L^-q",
+  "f_i, f_(k,q)": "dimensionless residues (symbolic)",
+  "tau": "derived threshold (no numeric constant)"
+ },
+ "no_numeric": [
+  "gamma",
+  "f",
+  "c_W",
+  "tau",
+  "q (event rank)"
+ ]
+}

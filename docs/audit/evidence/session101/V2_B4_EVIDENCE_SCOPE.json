@@ -1,0 +1,27 @@
+{
+  "profile": "B4_CURRENT_EVIDENCE_SCOPE_NOT_FULL_SESSION_ACCEPTANCE",
+  "tested_production_tree": "13358fe53ac8008d23652289a98373cb1722be60",
+  "tested_test_tree": "03a3e99c6f8efe6d1efc00ee6c385ddfbc7a3a56",
+  "current": {
+    "B4_BASELINE_V2.json": "Actual12-method boundary baseline PASS",
+    "B4_FOCUSED_V2.json": "Actual single270-method/25-class focused Maven PASS",
+    "B4_REGRESSIONS_V2.json": "Source/compiled-bound116 unique methods/13 regression classes PASS; actual per-selector reports",
+    "B4_CURRENT_INDEPENDENT_V2.json": "Nine fresh established independent profiles;90651 assertion executions,not distinct theorems",
+    "B4_CURRENT_MUTATIONS_V2.json": "Exactly255 actual production mutation sites,255 KILLED; bounded four profiles,not all-area acceptance",
+    "B4_VERIFICATION_V2.json": "B4 functional/evidence-integrity verifier,not original full semantic gate"
+  },
+  "historical": "B3_,RESET_,CURRENT_,REGRESSION_MAVEN and other older-named files retain their own source epochs. The old SESSION101_V2_PARTIAL_SOURCE.zip is the historical88f6f083 checkpoint,not B4. RELEASE_S101.json names the new B4 archive. Failed B4 attempts and prior253/2 result are preserved in Git history.",
+  "work_state_counts": {
+    "VERIFIED": 83,
+    "IN_PROGRESS": 87,
+    "NOT_STARTED": 0
+  },
+  "full_170_acceptance": false,
+  "session_complete": false,
+  "release_ready": false,
+  "T8401_advanced": false,
+  "native_physical_arrows_newly_closed": 0,
+  "all_area_mutation_acceptance": false,
+  "original_full_semantic_acceptance": false,
+  "CI": "CI_NOT_RUN"
+}

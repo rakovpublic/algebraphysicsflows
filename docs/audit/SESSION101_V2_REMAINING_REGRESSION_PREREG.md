@@ -1,0 +1,5 @@
+# Prospective completion of environment-interrupted regressions
+
+Current211 focus and nine independent profiles90651 assertions pass. S97 adapter passes1GiB. The clean S96 retry now passes all nine original methods in nine actual serial Maven Surefire forks,with unchanged source/compiled bytes; this is an explicit method-report aggregate,not a fabricated single XML suite. Five classes/29 tests currently have completed current-source reports. The earlier diagnostic and environment interruptions remain in history.
+
+Execute only the eight still-missing classes S90,S91,S92,S93,S97,S99,S100,S98 critical tests (skip any already completed). Same211-cohort compiled source,real groupimp Maven Surefire,serial1GiB JVMs,1800s total across this recovery. No assertions,math,field,budgets or source code changed; no JVM attach. Preserve every actual report/rejection and missing report. Latest unique class/method reports determine aggregate counts; never count an interrupted attempt as success or add repeated cases. Full170/semantic/mutation/final-release acceptance remains false regardless of this regression result.

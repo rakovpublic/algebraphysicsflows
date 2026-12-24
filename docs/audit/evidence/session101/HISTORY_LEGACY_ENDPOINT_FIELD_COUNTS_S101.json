@@ -1,0 +1,79 @@
+{
+  "source_commit": "6e4459e85b34b7445c2f8e5a6a95ebcf77b52f44",
+  "records": [
+    {
+      "result": {
+        "operation": "cascade-endpoint",
+        "provenance": "EXTERNAL_COMPARATOR",
+        "status": "BURST_ENDPOINT_TENSION[uniform-box scalar comparator; f_5->4 >= phi_5->4 = 1001/2556 is not a finality theorem; queue and stopping law absent]",
+        "assumptions": [
+          "uniform content",
+          "SOURCE_CONDITIONAL[KK relation G_{k-1} = G_k / l (AD-221)]"
+        ],
+        "source_quotes": [
+          "Q99-311",
+          "Q99-1403",
+          "Q99-3.7.2c"
+        ],
+        "hypotheses": {
+          "structural statement only": "PASS"
+        },
+        "certificate": {
+          "endpoint": 4,
+          "terminal_step": "5->4",
+          "phi_terminal": "1001/2556",
+          "stop_condition": "NO_NATIVE_FINALITY_THEOREM; scalar below-or-equal condition only: f_5->4 >= phi_5->4 = 1001/2556",
+          "burst_hypothesis_at_terminal": "f_5->4 < phi_5->4 would leave chi+ > 1 at D = 4; another event requires a complete queue/reset policy",
+          "physical_identification": false,
+          "source_endpoint": "Q99-311 (... -> 5 -> 4 (= 3+1)); Q99-1403 names 4 -> 3 as the observable (BH formation) step: no identification is made here (C48)",
+          "selector_kind": "UNIFORM_BOX_COMPARATOR",
+          "queue_semantics_complete": false,
+          "native_finality_derived": false
+        }
+      },
+      "result_sha256": "716b013c49ed027dd1b6c87c4eac8ab894c9d065539ee8ae1cb34373bdddbbf4",
+      "actual_producer_run_id": null,
+      "actual_producer_input_sha256": null,
+      "provenance_gap": "Legacy recorder exports result JSON, not per-operation run IDs/input hashes. No invented reference."
+    },
+    {
+      "result": {
+        "operation": "cascade-direct-vs-burst",
+        "provenance": "CONDITIONAL",
+        "status": "FIELD_CONTENT_EQUAL[comparator: q = 6 sequential circles and one T^6 give the same carrier field content (6 vectors, 21 scalars); carrier level only]",
+        "assumptions": [
+          "SOURCE_CONDITIONAL[KK relation G_{k-1} = G_k / l (AD-221)]",
+          "consistent truncation to zero modes"
+        ],
+        "source_quotes": [
+          "Q99-3.7.1a",
+          "Q99-3.7.1c"
+        ],
+        "hypotheses": {
+          "computed recursion": "PASS"
+        },
+        "certificate": {
+          "D": 10,
+          "q": 6,
+          "direct": {
+            "metric": 1,
+            "vectors": 6,
+            "scalars": 21
+          },
+          "burst": {
+            "metric": 1,
+            "vectors": 6,
+            "scalars": 21
+          },
+          "field_content_equal": true,
+          "recursion": "circle reduction: metric -> metric + vector + scalar, vector -> vector + scalar, scalar -> scalar; torus: metric -> metric + q vectors + q(q+1)/2 scalars"
+        }
+      },
+      "result_sha256": "d0c8575794f7280c9a5cd5cf5a64065e0c3cc1977b506e664a010a74ba74d31e",
+      "actual_producer_run_id": null,
+      "actual_producer_input_sha256": null,
+      "provenance_gap": "Legacy recorder exports result JSON, not per-operation run IDs/input hashes. No invented reference."
+    }
+  ],
+  "physical_intertwiner_or_finality_proved": false
+}

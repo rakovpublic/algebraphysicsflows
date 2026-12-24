@@ -1,0 +1,11631 @@
+{
+  "profile": "INDEPENDENT_EXACT_P7_Q_EQUALISERS_AND_NATIVE_GLOBAL_DESCENT",
+  "source_observation_sha256": "5d40b9c9137b2694102216c08f837ac0d731fbad25dc7bd99e54368cda2f99d8",
+  "producer": {
+    "operation_id": "LocalCarrierAtlas.p7-q-descent-presentation",
+    "run_id": "LocalCarrierAtlas.p7-q-descent-presentation:1",
+    "input_canonical": "LocalCarrierAtlas-v1\n6:P7-S99\n94:S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)\n16\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]",
+    "input_hash": "dc6ef7a8c2b29d3ad13d7fc124954f54b6c96cb6fad7725a4ccb8319bbc95521",
+    "output_hash": "32aa993610f3f6017f487a73684d3fa38c3af806fc09bb2974e02b74201ac83e",
+    "payload_sha256": "b358078c17de8db667c5ee47db0bdd36cff0a6415e4108d41c8be6a4726ee742",
+    "hash_convention": "output binds payload JSON before execution field; output_hash uses DerivationIdentity; resultHash additionally includes execution",
+    "region": "P7-S99",
+    "provenance": "NATIVE"
+  },
+  "checks": 26857,
+  "prerequisite_checks": {
+    "matrices": 7827,
+    "paths": 3247
+  },
+  "failures": 0,
+  "vertices": 81,
+  "shared_fibres": 13,
+  "overlap_candidates": 277,
+  "classification_counts": {
+    "MODULI": 190,
+    "DETERMINED": 46,
+    "OBSTRUCTED_EMPTY": 41
+  },
+  "individual_candidates": [
+    {
+      "candidate": 1,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "1:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 2,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "2:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 3,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "3:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 4,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "4:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 5,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "5:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 6,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "6:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 7,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "7:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 8,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "8:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 9,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "9:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 10,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "10:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 11,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "11:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 12,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "12:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 13,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "13:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 14,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "14:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 15,
+      "fibre": 1,
+      "first": "0:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 16,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "2:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 17,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "3:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 18,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "4:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 19,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "5:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 20,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "6:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 21,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "7:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 22,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "8:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "variety_components": 10
+    },
+    {
+      "candidate": 23,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "9:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 24,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "10:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 25,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "11:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 26,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "12:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 27,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "13:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 28,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "14:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 29,
+      "fibre": 1,
+      "first": "1:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 30,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "3:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 31,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "4:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 32,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "5:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 33,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "6:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 34,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "7:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 35,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "8:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 36,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "9:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 37,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "10:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 38,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "11:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 39,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "12:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 40,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "13:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 41,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "14:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 42,
+      "fibre": 1,
+      "first": "2:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 43,
+      "fibre": 1,
+      "first": "3:0@0",
+      "second": "4:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 44,
+      "fibre": 1,
+      "first": "3:0@0",
+      "second": "5:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 45,
+      "fibre": 1,
+      "first": "3:0@0",
+      "second": "6:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 46,
+      "fibre": 1,
+      "first": "3:0@0",
+      "second": "7:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 47,
+      "fibre": 1,
+      "first": "3:0@0",
+      "second": "8:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 48,
+      "fibre": 1,
+      "first": "3:0@0",
+      "second": "9:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 49,
+      "fibre": 1,
+      "first": "3:0@0",
+      "second": "10:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 50,
+      "fibre": 1,
+      "first": "3:0@0",
+      "second": "11:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 51,
+      "fibre": 1,
+      "first": "3:0@0",
+      "second": "12:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 52,
+      "fibre": 1,
+      "first": "3:0@0",
+      "second": "13:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 53,
+      "fibre": 1,
+      "first": "3:0@0",
+      "second": "14:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 54,
+      "fibre": 1,
+      "first": "3:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 55,
+      "fibre": 1,
+      "first": "4:0@0",
+      "second": "5:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 56,
+      "fibre": 1,
+      "first": "4:0@0",
+      "second": "6:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 57,
+      "fibre": 1,
+      "first": "4:0@0",
+      "second": "7:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 58,
+      "fibre": 1,
+      "first": "4:0@0",
+      "second": "8:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 59,
+      "fibre": 1,
+      "first": "4:0@0",
+      "second": "9:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 60,
+      "fibre": 1,
+      "first": "4:0@0",
+      "second": "10:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 61,
+      "fibre": 1,
+      "first": "4:0@0",
+      "second": "11:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 62,
+      "fibre": 1,
+      "first": "4:0@0",
+      "second": "12:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 63,
+      "fibre": 1,
+      "first": "4:0@0",
+      "second": "13:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 64,
+      "fibre": 1,
+      "first": "4:0@0",
+      "second": "14:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 65,
+      "fibre": 1,
+      "first": "4:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 66,
+      "fibre": 1,
+      "first": "5:0@0",
+      "second": "6:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 67,
+      "fibre": 1,
+      "first": "5:0@0",
+      "second": "7:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 68,
+      "fibre": 1,
+      "first": "5:0@0",
+      "second": "8:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 69,
+      "fibre": 1,
+      "first": "5:0@0",
+      "second": "9:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 70,
+      "fibre": 1,
+      "first": "5:0@0",
+      "second": "10:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 71,
+      "fibre": 1,
+      "first": "5:0@0",
+      "second": "11:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 72,
+      "fibre": 1,
+      "first": "5:0@0",
+      "second": "12:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 73,
+      "fibre": 1,
+      "first": "5:0@0",
+      "second": "13:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 74,
+      "fibre": 1,
+      "first": "5:0@0",
+      "second": "14:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 75,
+      "fibre": 1,
+      "first": "5:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 76,
+      "fibre": 1,
+      "first": "6:0@0",
+      "second": "7:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 77,
+      "fibre": 1,
+      "first": "6:0@0",
+      "second": "8:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 78,
+      "fibre": 1,
+      "first": "6:0@0",
+      "second": "9:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 79,
+      "fibre": 1,
+      "first": "6:0@0",
+      "second": "10:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 80,
+      "fibre": 1,
+      "first": "6:0@0",
+      "second": "11:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 81,
+      "fibre": 1,
+      "first": "6:0@0",
+      "second": "12:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 82,
+      "fibre": 1,
+      "first": "6:0@0",
+      "second": "13:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 83,
+      "fibre": 1,
+      "first": "6:0@0",
+      "second": "14:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 84,
+      "fibre": 1,
+      "first": "6:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 85,
+      "fibre": 1,
+      "first": "7:0@0",
+      "second": "8:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 86,
+      "fibre": 1,
+      "first": "7:0@0",
+      "second": "9:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 87,
+      "fibre": 1,
+      "first": "7:0@0",
+      "second": "10:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 88,
+      "fibre": 1,
+      "first": "7:0@0",
+      "second": "11:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 89,
+      "fibre": 1,
+      "first": "7:0@0",
+      "second": "12:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 90,
+      "fibre": 1,
+      "first": "7:0@0",
+      "second": "13:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 91,
+      "fibre": 1,
+      "first": "7:0@0",
+      "second": "14:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 92,
+      "fibre": 1,
+      "first": "7:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 93,
+      "fibre": 1,
+      "first": "8:0@0",
+      "second": "9:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "variety_components": 10
+    },
+    {
+      "candidate": 94,
+      "fibre": 1,
+      "first": "8:0@0",
+      "second": "10:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 95,
+      "fibre": 1,
+      "first": "8:0@0",
+      "second": "11:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 96,
+      "fibre": 1,
+      "first": "8:0@0",
+      "second": "12:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 97,
+      "fibre": 1,
+      "first": "8:0@0",
+      "second": "13:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 98,
+      "fibre": 1,
+      "first": "8:0@0",
+      "second": "14:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 99,
+      "fibre": 1,
+      "first": "8:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 100,
+      "fibre": 1,
+      "first": "9:0@0",
+      "second": "10:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 101,
+      "fibre": 1,
+      "first": "9:0@0",
+      "second": "11:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 102,
+      "fibre": 1,
+      "first": "9:0@0",
+      "second": "12:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 103,
+      "fibre": 1,
+      "first": "9:0@0",
+      "second": "13:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 104,
+      "fibre": 1,
+      "first": "9:0@0",
+      "second": "14:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 105,
+      "fibre": 1,
+      "first": "9:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 106,
+      "fibre": 1,
+      "first": "10:0@0",
+      "second": "11:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 107,
+      "fibre": 1,
+      "first": "10:0@0",
+      "second": "12:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 108,
+      "fibre": 1,
+      "first": "10:0@0",
+      "second": "13:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 109,
+      "fibre": 1,
+      "first": "10:0@0",
+      "second": "14:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 110,
+      "fibre": 1,
+      "first": "10:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 111,
+      "fibre": 1,
+      "first": "11:0@0",
+      "second": "12:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 112,
+      "fibre": 1,
+      "first": "11:0@0",
+      "second": "13:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 113,
+      "fibre": 1,
+      "first": "11:0@0",
+      "second": "14:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 114,
+      "fibre": 1,
+      "first": "11:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 115,
+      "fibre": 1,
+      "first": "12:0@0",
+      "second": "13:0@0",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 116,
+      "fibre": 1,
+      "first": "12:0@0",
+      "second": "14:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 117,
+      "fibre": 1,
+      "first": "12:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 118,
+      "fibre": 1,
+      "first": "13:0@0",
+      "second": "14:0@0",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 119,
+      "fibre": 1,
+      "first": "13:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 120,
+      "fibre": 1,
+      "first": "14:0@0",
+      "second": "15:0@0",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 121,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "1:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 122,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "2:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 123,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "3:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 124,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "4:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 125,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "5:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 126,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "6:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 127,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "7:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 128,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "8:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 129,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "9:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 130,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "10:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 131,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "11:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 132,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "12:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 133,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "13:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 134,
+      "fibre": 2,
+      "first": "0:0@1",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 135,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "2:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 136,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "3:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 137,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "4:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 138,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "5:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 139,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "6:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 140,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "7:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 141,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "8:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "variety_components": 10
+    },
+    {
+      "candidate": 142,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "9:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 143,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "10:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 144,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "11:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 145,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "12:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 146,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "13:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 147,
+      "fibre": 2,
+      "first": "1:0@1",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 148,
+      "fibre": 2,
+      "first": "2:0@1",
+      "second": "3:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 149,
+      "fibre": 2,
+      "first": "2:0@1",
+      "second": "4:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 150,
+      "fibre": 2,
+      "first": "2:0@1",
+      "second": "5:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 151,
+      "fibre": 2,
+      "first": "2:0@1",
+      "second": "6:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 152,
+      "fibre": 2,
+      "first": "2:0@1",
+      "second": "7:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 153,
+      "fibre": 2,
+      "first": "2:0@1",
+      "second": "8:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 154,
+      "fibre": 2,
+      "first": "2:0@1",
+      "second": "9:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 155,
+      "fibre": 2,
+      "first": "2:0@1",
+      "second": "10:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 156,
+      "fibre": 2,
+      "first": "2:0@1",
+      "second": "11:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 157,
+      "fibre": 2,
+      "first": "2:0@1",
+      "second": "12:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 158,
+      "fibre": 2,
+      "first": "2:0@1",
+      "second": "13:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 159,
+      "fibre": 2,
+      "first": "2:0@1",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 160,
+      "fibre": 2,
+      "first": "3:0@1",
+      "second": "4:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 161,
+      "fibre": 2,
+      "first": "3:0@1",
+      "second": "5:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 162,
+      "fibre": 2,
+      "first": "3:0@1",
+      "second": "6:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 163,
+      "fibre": 2,
+      "first": "3:0@1",
+      "second": "7:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 164,
+      "fibre": 2,
+      "first": "3:0@1",
+      "second": "8:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 165,
+      "fibre": 2,
+      "first": "3:0@1",
+      "second": "9:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 166,
+      "fibre": 2,
+      "first": "3:0@1",
+      "second": "10:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 167,
+      "fibre": 2,
+      "first": "3:0@1",
+      "second": "11:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 168,
+      "fibre": 2,
+      "first": "3:0@1",
+      "second": "12:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 169,
+      "fibre": 2,
+      "first": "3:0@1",
+      "second": "13:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 170,
+      "fibre": 2,
+      "first": "3:0@1",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 171,
+      "fibre": 2,
+      "first": "4:0@1",
+      "second": "5:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 172,
+      "fibre": 2,
+      "first": "4:0@1",
+      "second": "6:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 173,
+      "fibre": 2,
+      "first": "4:0@1",
+      "second": "7:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 174,
+      "fibre": 2,
+      "first": "4:0@1",
+      "second": "8:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 175,
+      "fibre": 2,
+      "first": "4:0@1",
+      "second": "9:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 176,
+      "fibre": 2,
+      "first": "4:0@1",
+      "second": "10:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 177,
+      "fibre": 2,
+      "first": "4:0@1",
+      "second": "11:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 178,
+      "fibre": 2,
+      "first": "4:0@1",
+      "second": "12:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 179,
+      "fibre": 2,
+      "first": "4:0@1",
+      "second": "13:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 180,
+      "fibre": 2,
+      "first": "4:0@1",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 181,
+      "fibre": 2,
+      "first": "5:0@2",
+      "second": "6:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 182,
+      "fibre": 2,
+      "first": "5:0@2",
+      "second": "7:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 183,
+      "fibre": 2,
+      "first": "5:0@2",
+      "second": "8:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 184,
+      "fibre": 2,
+      "first": "5:0@2",
+      "second": "9:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 185,
+      "fibre": 2,
+      "first": "5:0@2",
+      "second": "10:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 186,
+      "fibre": 2,
+      "first": "5:0@2",
+      "second": "11:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 187,
+      "fibre": 2,
+      "first": "5:0@2",
+      "second": "12:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 188,
+      "fibre": 2,
+      "first": "5:0@2",
+      "second": "13:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 189,
+      "fibre": 2,
+      "first": "5:0@2",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 190,
+      "fibre": 2,
+      "first": "6:0@2",
+      "second": "7:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 191,
+      "fibre": 2,
+      "first": "6:0@2",
+      "second": "8:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 192,
+      "fibre": 2,
+      "first": "6:0@2",
+      "second": "9:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 193,
+      "fibre": 2,
+      "first": "6:0@2",
+      "second": "10:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 194,
+      "fibre": 2,
+      "first": "6:0@2",
+      "second": "11:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 195,
+      "fibre": 2,
+      "first": "6:0@2",
+      "second": "12:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 196,
+      "fibre": 2,
+      "first": "6:0@2",
+      "second": "13:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 197,
+      "fibre": 2,
+      "first": "6:0@2",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 198,
+      "fibre": 2,
+      "first": "7:0@1",
+      "second": "8:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 199,
+      "fibre": 2,
+      "first": "7:0@1",
+      "second": "9:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 200,
+      "fibre": 2,
+      "first": "7:0@1",
+      "second": "10:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 201,
+      "fibre": 2,
+      "first": "7:0@1",
+      "second": "11:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 202,
+      "fibre": 2,
+      "first": "7:0@1",
+      "second": "12:0@1",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 203,
+      "fibre": 2,
+      "first": "7:0@1",
+      "second": "13:0@2",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 204,
+      "fibre": 2,
+      "first": "7:0@1",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 205,
+      "fibre": 2,
+      "first": "8:0@1",
+      "second": "9:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "variety_components": 10
+    },
+    {
+      "candidate": 206,
+      "fibre": 2,
+      "first": "8:0@1",
+      "second": "10:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 207,
+      "fibre": 2,
+      "first": "8:0@1",
+      "second": "11:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 208,
+      "fibre": 2,
+      "first": "8:0@1",
+      "second": "12:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 209,
+      "fibre": 2,
+      "first": "8:0@1",
+      "second": "13:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 210,
+      "fibre": 2,
+      "first": "8:0@1",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 211,
+      "fibre": 2,
+      "first": "9:0@1",
+      "second": "10:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 212,
+      "fibre": 2,
+      "first": "9:0@1",
+      "second": "11:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 213,
+      "fibre": 2,
+      "first": "9:0@1",
+      "second": "12:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 214,
+      "fibre": 2,
+      "first": "9:0@1",
+      "second": "13:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 215,
+      "fibre": 2,
+      "first": "9:0@1",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 216,
+      "fibre": 2,
+      "first": "10:0@1",
+      "second": "11:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 217,
+      "fibre": 2,
+      "first": "10:0@1",
+      "second": "12:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 218,
+      "fibre": 2,
+      "first": "10:0@1",
+      "second": "13:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 219,
+      "fibre": 2,
+      "first": "10:0@1",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 220,
+      "fibre": 2,
+      "first": "11:0@1",
+      "second": "12:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 221,
+      "fibre": 2,
+      "first": "11:0@1",
+      "second": "13:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 222,
+      "fibre": 2,
+      "first": "11:0@1",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 223,
+      "fibre": 2,
+      "first": "12:0@1",
+      "second": "13:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 224,
+      "fibre": 2,
+      "first": "12:0@1",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 225,
+      "fibre": 2,
+      "first": "13:0@2",
+      "second": "15:0@1",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 226,
+      "fibre": 3,
+      "first": "0:0@2",
+      "second": "2:0@3",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 227,
+      "fibre": 3,
+      "first": "0:0@2",
+      "second": "6:0@4",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 228,
+      "fibre": 3,
+      "first": "0:0@2",
+      "second": "9:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 229,
+      "fibre": 3,
+      "first": "0:0@2",
+      "second": "11:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 230,
+      "fibre": 3,
+      "first": "0:0@2",
+      "second": "12:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 231,
+      "fibre": 3,
+      "first": "0:0@2",
+      "second": "13:0@4",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 232,
+      "fibre": 3,
+      "first": "2:0@3",
+      "second": "6:0@4",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 233,
+      "fibre": 3,
+      "first": "2:0@3",
+      "second": "9:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 234,
+      "fibre": 3,
+      "first": "2:0@3",
+      "second": "11:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 235,
+      "fibre": 3,
+      "first": "2:0@3",
+      "second": "12:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 236,
+      "fibre": 3,
+      "first": "2:0@3",
+      "second": "13:0@4",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 237,
+      "fibre": 3,
+      "first": "6:0@4",
+      "second": "9:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 238,
+      "fibre": 3,
+      "first": "6:0@4",
+      "second": "11:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 239,
+      "fibre": 3,
+      "first": "6:0@4",
+      "second": "12:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 240,
+      "fibre": 3,
+      "first": "6:0@4",
+      "second": "13:0@4",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 241,
+      "fibre": 3,
+      "first": "9:0@2",
+      "second": "11:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 242,
+      "fibre": 3,
+      "first": "9:0@2",
+      "second": "12:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 243,
+      "fibre": 3,
+      "first": "9:0@2",
+      "second": "13:0@4",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 244,
+      "fibre": 3,
+      "first": "11:0@2",
+      "second": "12:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 245,
+      "fibre": 3,
+      "first": "11:0@2",
+      "second": "13:0@4",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 246,
+      "fibre": 3,
+      "first": "12:0@2",
+      "second": "13:0@4",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 247,
+      "fibre": 4,
+      "first": "0:0@3",
+      "second": "6:0@6",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 248,
+      "fibre": 5,
+      "first": "1:0@2",
+      "second": "7:0@2",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 249,
+      "fibre": 5,
+      "first": "1:0@2",
+      "second": "9:0@3",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 250,
+      "fibre": 5,
+      "first": "1:0@2",
+      "second": "15:0@2",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 251,
+      "fibre": 5,
+      "first": "7:0@2",
+      "second": "9:0@3",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 252,
+      "fibre": 5,
+      "first": "7:0@2",
+      "second": "15:0@2",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 253,
+      "fibre": 5,
+      "first": "9:0@3",
+      "second": "15:0@2",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 254,
+      "fibre": 6,
+      "first": "1:0@3",
+      "second": "9:0@4",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 255,
+      "fibre": 7,
+      "first": "2:0@2",
+      "second": "3:0@3",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 256,
+      "fibre": 7,
+      "first": "2:0@2",
+      "second": "5:0@6",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 257,
+      "fibre": 7,
+      "first": "2:0@2",
+      "second": "8:0@3",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 258,
+      "fibre": 7,
+      "first": "2:0@2",
+      "second": "14:0@3",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 259,
+      "fibre": 7,
+      "first": "3:0@3",
+      "second": "5:0@6",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 260,
+      "fibre": 7,
+      "first": "3:0@3",
+      "second": "8:0@3",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 261,
+      "fibre": 7,
+      "first": "3:0@3",
+      "second": "14:0@3",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 262,
+      "fibre": 7,
+      "first": "5:0@6",
+      "second": "8:0@3",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 263,
+      "fibre": 7,
+      "first": "5:0@6",
+      "second": "14:0@3",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 264,
+      "fibre": 7,
+      "first": "8:0@3",
+      "second": "14:0@3",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 265,
+      "fibre": 8,
+      "first": "3:0@2",
+      "second": "4:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 266,
+      "fibre": 8,
+      "first": "3:0@2",
+      "second": "5:0@4",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 267,
+      "fibre": 8,
+      "first": "3:0@2",
+      "second": "8:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 268,
+      "fibre": 8,
+      "first": "4:0@2",
+      "second": "5:0@4",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 269,
+      "fibre": 8,
+      "first": "4:0@2",
+      "second": "8:0@2",
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 270,
+      "fibre": 8,
+      "first": "5:0@4",
+      "second": "8:0@2",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "variety_components": 4
+    },
+    {
+      "candidate": 271,
+      "fibre": 9,
+      "first": "4:0@5",
+      "second": "15:0@4",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 272,
+      "fibre": 10,
+      "first": "5:0@1",
+      "second": "6:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 273,
+      "fibre": 10,
+      "first": "5:0@1",
+      "second": "13:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 274,
+      "fibre": 10,
+      "first": "6:0@1",
+      "second": "13:0@1",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 275,
+      "fibre": 11,
+      "first": "6:0@3",
+      "second": "13:0@3",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    },
+    {
+      "candidate": 276,
+      "fibre": 12,
+      "first": "7:0@3",
+      "second": "15:0@3",
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "variety_components": 0
+    },
+    {
+      "candidate": 277,
+      "fibre": 13,
+      "first": "11:0@3",
+      "second": "13:0@6",
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "variety_components": 1
+    }
+  ],
+  "global_components": [
+    {
+      "root": 0,
+      "vertices": 26,
+      "cycles": 39,
+      "status": "OBSTRUCTED_EMPTY"
+    },
+    {
+      "root": 22,
+      "vertices": 2,
+      "cycles": 0,
+      "status": "MODULI"
+    }
+  ],
+  "local_empty_obstruction_witnesses": [
+    "15:0"
+  ],
+  "unique_algebra_certificates_checked": 243,
+  "module_certificates": [
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 45,
+      "label": "root:0:0"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 120,
+      "label": "root:1:0"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 43,
+      "label": "root:2:0"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 43,
+      "label": "root:3:0"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 98,
+      "label": "root:4:0"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 49,
+      "label": "root:5:0"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 57,
+      "label": "root:6:0"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 76,
+      "label": "root:7:0"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 76,
+      "label": "root:8:0"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 167,
+      "label": "root:9:0"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 42,
+      "label": "root:10:0"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 42,
+      "label": "root:10:1"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 49,
+      "label": "root:13:0"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 76,
+      "label": "root:14:0"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 85,
+      "label": "root:15:0"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 166,
+      "label": "shared:1"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 159,
+      "label": "shared:2"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 195,
+      "label": "shared:3"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 60,
+      "label": "shared:4"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 113,
+      "label": "shared:5"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 170,
+      "label": "shared:6"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 86,
+      "label": "shared:7"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 87,
+      "label": "shared:8"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 92,
+      "label": "shared:9"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 71,
+      "label": "shared:10"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 64,
+      "label": "shared:11"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 88,
+      "label": "shared:12"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 50,
+      "label": "shared:13"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 123,
+      "label": "pair:1"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 46,
+      "label": "pair:2"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 101,
+      "label": "pair:4"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 52,
+      "label": "pair:5"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 60,
+      "label": "pair:6"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 79,
+      "label": "pair:7"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 79,
+      "label": "pair:8"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 170,
+      "label": "pair:9"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 45,
+      "label": "pair:10"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 52,
+      "label": "pair:13"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 79,
+      "label": "pair:14"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 88,
+      "label": "pair:15"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 121,
+      "label": "pair:16"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 121,
+      "label": "pair:17"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 97,
+      "label": "pair:18"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 127,
+      "label": "pair:19"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 135,
+      "label": "pair:20"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 97,
+      "label": "pair:21"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "dimA": 5,
+      "dimC": 5,
+      "dimZ": 5,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 10,
+      "checks": 204,
+      "label": "pair:22"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 170,
+      "label": "pair:23"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 127,
+      "label": "pair:27"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 97,
+      "label": "pair:28"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 96,
+      "label": "pair:29"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 44,
+      "label": "pair:30"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 99,
+      "label": "pair:31"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 50,
+      "label": "pair:32"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 58,
+      "label": "pair:33"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 77,
+      "label": "pair:34"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 77,
+      "label": "pair:35"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 168,
+      "label": "pair:36"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 43,
+      "label": "pair:37"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 50,
+      "label": "pair:40"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 77,
+      "label": "pair:41"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 86,
+      "label": "pair:42"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 99,
+      "label": "pair:43"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 77,
+      "label": "pair:46"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 77,
+      "label": "pair:47"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 43,
+      "label": "pair:49"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 77,
+      "label": "pair:53"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 86,
+      "label": "pair:54"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 105,
+      "label": "pair:55"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 113,
+      "label": "pair:56"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 81,
+      "label": "pair:57"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 79,
+      "label": "pair:58"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 118,
+      "label": "pair:59"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 99,
+      "label": "pair:61"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 105,
+      "label": "pair:63"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 81,
+      "label": "pair:64"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 92,
+      "label": "pair:65"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 64,
+      "label": "pair:66"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 83,
+      "label": "pair:67"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 83,
+      "label": "pair:68"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 174,
+      "label": "pair:69"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 49,
+      "label": "pair:70"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 50,
+      "label": "pair:71"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 56,
+      "label": "pair:73"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 83,
+      "label": "pair:74"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 92,
+      "label": "pair:75"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 91,
+      "label": "pair:76"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 91,
+      "label": "pair:77"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 182,
+      "label": "pair:78"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 57,
+      "label": "pair:79"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 58,
+      "label": "pair:80"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 91,
+      "label": "pair:83"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 100,
+      "label": "pair:84"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 77,
+      "label": "pair:85"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 118,
+      "label": "pair:86"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 76,
+      "label": "pair:87"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 77,
+      "label": "pair:88"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 83,
+      "label": "pair:90"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 88,
+      "label": "pair:91"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 88,
+      "label": "pair:92"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "dimA": 5,
+      "dimC": 5,
+      "dimZ": 5,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 10,
+      "checks": 267,
+      "label": "pair:93"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 76,
+      "label": "pair:94"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 77,
+      "label": "pair:95"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 83,
+      "label": "pair:97"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 77,
+      "label": "pair:98"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 88,
+      "label": "pair:99"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 168,
+      "label": "pair:101"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 174,
+      "label": "pair:103"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 118,
+      "label": "pair:104"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 107,
+      "label": "pair:105"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 43,
+      "label": "pair:106"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 49,
+      "label": "pair:108"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 76,
+      "label": "pair:109"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 85,
+      "label": "pair:110"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 83,
+      "label": "pair:118"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 92,
+      "label": "pair:119"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 92,
+      "label": "pair:120"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 123,
+      "label": "pair:121"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 46,
+      "label": "pair:122"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 101,
+      "label": "pair:124"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 52,
+      "label": "pair:125"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 60,
+      "label": "pair:126"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 79,
+      "label": "pair:127"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 79,
+      "label": "pair:128"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 170,
+      "label": "pair:129"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 45,
+      "label": "pair:130"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 52,
+      "label": "pair:133"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 88,
+      "label": "pair:134"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 121,
+      "label": "pair:135"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 121,
+      "label": "pair:136"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 97,
+      "label": "pair:137"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 127,
+      "label": "pair:138"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 135,
+      "label": "pair:139"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 97,
+      "label": "pair:140"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "dimA": 5,
+      "dimC": 5,
+      "dimZ": 5,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 10,
+      "checks": 204,
+      "label": "pair:141"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 170,
+      "label": "pair:142"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 120,
+      "label": "pair:143"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 127,
+      "label": "pair:146"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 96,
+      "label": "pair:147"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 44,
+      "label": "pair:148"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 99,
+      "label": "pair:149"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 50,
+      "label": "pair:150"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 58,
+      "label": "pair:151"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 77,
+      "label": "pair:152"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 77,
+      "label": "pair:153"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 168,
+      "label": "pair:154"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 43,
+      "label": "pair:155"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 50,
+      "label": "pair:158"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 86,
+      "label": "pair:159"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 99,
+      "label": "pair:160"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 77,
+      "label": "pair:163"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 77,
+      "label": "pair:164"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 43,
+      "label": "pair:166"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 86,
+      "label": "pair:170"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 105,
+      "label": "pair:171"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 113,
+      "label": "pair:172"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 81,
+      "label": "pair:173"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 79,
+      "label": "pair:174"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 118,
+      "label": "pair:175"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 98,
+      "label": "pair:176"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 99,
+      "label": "pair:177"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 105,
+      "label": "pair:179"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 92,
+      "label": "pair:180"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 64,
+      "label": "pair:181"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 83,
+      "label": "pair:182"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 83,
+      "label": "pair:183"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 174,
+      "label": "pair:184"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 49,
+      "label": "pair:185"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 50,
+      "label": "pair:186"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 56,
+      "label": "pair:188"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 92,
+      "label": "pair:189"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 91,
+      "label": "pair:190"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 91,
+      "label": "pair:191"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 182,
+      "label": "pair:192"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 57,
+      "label": "pair:193"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 58,
+      "label": "pair:194"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 100,
+      "label": "pair:197"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 77,
+      "label": "pair:198"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 118,
+      "label": "pair:199"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 76,
+      "label": "pair:200"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 77,
+      "label": "pair:201"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 83,
+      "label": "pair:203"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 88,
+      "label": "pair:204"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "dimA": 5,
+      "dimC": 5,
+      "dimZ": 5,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 10,
+      "checks": 267,
+      "label": "pair:205"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 76,
+      "label": "pair:206"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 77,
+      "label": "pair:207"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 83,
+      "label": "pair:209"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 88,
+      "label": "pair:210"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 167,
+      "label": "pair:211"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 168,
+      "label": "pair:212"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 174,
+      "label": "pair:214"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 107,
+      "label": "pair:215"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 43,
+      "label": "pair:216"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 49,
+      "label": "pair:218"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 85,
+      "label": "pair:219"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 92,
+      "label": "pair:225"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 46,
+      "label": "pair:226"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 60,
+      "label": "pair:227"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 170,
+      "label": "pair:228"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 52,
+      "label": "pair:231"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 58,
+      "label": "pair:232"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 168,
+      "label": "pair:233"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 44,
+      "label": "pair:234"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 50,
+      "label": "pair:236"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 182,
+      "label": "pair:237"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 58,
+      "label": "pair:238"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 64,
+      "label": "pair:240"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 168,
+      "label": "pair:241"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 174,
+      "label": "pair:243"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 97,
+      "label": "pair:248"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 170,
+      "label": "pair:249"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 96,
+      "label": "pair:250"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 118,
+      "label": "pair:251"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 88,
+      "label": "pair:252"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 107,
+      "label": "pair:253"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 77,
+      "label": "pair:257"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 77,
+      "label": "pair:258"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 77,
+      "label": "pair:260"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 77,
+      "label": "pair:261"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 83,
+      "label": "pair:262"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 83,
+      "label": "pair:263"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 77,
+      "label": "pair:264"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 99,
+      "label": "pair:265"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 50,
+      "label": "pair:266"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 77,
+      "label": "pair:267"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 105,
+      "label": "pair:268"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 79,
+      "label": "pair:269"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 83,
+      "label": "pair:270"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 64,
+      "label": "pair:272"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 56,
+      "label": "pair:273"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 146,
+      "label": "global:0"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 42,
+      "label": "global:22"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 139,
+      "label": "glued-through:2"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 182,
+      "label": "glued-through:3"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 57,
+      "label": "glued-through:4"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 110,
+      "label": "glued-through:5"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "dimA": 3,
+      "dimC": 11,
+      "dimZ": 3,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 4,
+      "checks": 189,
+      "label": "glued-through:6"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 84,
+      "label": "glued-through:7"
+    },
+    {
+      "status": "DETERMINED",
+      "types": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "dimA": 10,
+      "dimC": 5,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 85,
+      "label": "glued-through:8"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 91,
+      "label": "glued-through:9"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 58,
+      "label": "glued-through:11"
+    },
+    {
+      "status": "OBSTRUCTED_EMPTY",
+      "types": [
+        [
+          1,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "dimA": 17,
+      "dimC": 2,
+      "dimZ": 2,
+      "ranks": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "variety_components": 0,
+      "checks": 85,
+      "label": "glued-through:12"
+    },
+    {
+      "status": "MODULI",
+      "types": [
+        [
+          1,
+          5
+        ]
+      ],
+      "dimA": 1,
+      "dimC": 25,
+      "dimZ": 1,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "variety_components": 1,
+      "checks": 49,
+      "label": "glued-through:13"
+    }
+  ],
+  "identical_certificate_memoisation": true,
+  "elapsed_seconds": 105.595,
+  "uses_Java_expected_values": false,
+  "scope": "finite native identity-glued model only; no selected Q, physical connection, A3 selector or family number",
+  "full_170_acceptance": false
+}

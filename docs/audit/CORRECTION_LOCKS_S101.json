@@ -1,0 +1,66 @@
+{
+  "session": 101,
+  "source_prompt_sha256": "799daea900716b912ef82d6aaac9a70a0beac10ec306dcbbd82e711ab6cb14f2",
+  "locks": [
+    {
+      "id": "C61",
+      "rejection": "Reject `dτ>0`, monotone ordering or an endpoint recurrence as a local generator/update law.",
+      "full_production_enforcement": "NOT_COMPLETE"
+    },
+    {
+      "id": "C62",
+      "rejection": "Reject a `TransitionState` labelled native without a verified producer map, pre/post state and exact provenance.",
+      "full_production_enforcement": "NOT_COMPLETE"
+    },
+    {
+      "id": "C63",
+      "rejection": "Keep `SOURCE_FRAME_DATA_ABSENT`, `OCCUPANCY_TENSOR_ABSENT` and both-absent outcomes distinct.",
+      "full_production_enforcement": "NOT_COMPLETE"
+    },
+    {
+      "id": "C64",
+      "rejection": "Do not infer `min_a U(e_a,e_a)>λ_min` solely because the source frame is not an eigenframe; equality holds if any admissible axis lies in `E_min`.",
+      "full_production_enforcement": "NOT_COMPLETE"
+    },
+    {
+      "id": "C65",
+      "rejection": "Reject a canonical rank-k `SpectralFlag` when the cut splits a repeated eigenvalue; return the full tied cluster.",
+      "full_production_enforcement": "NOT_COMPLETE"
+    },
+    {
+      "id": "C66",
+      "rejection": "Keep G7/U-RESTRICT/S-EIG-1 conditional under AD-93; no native source promotion without adoption.",
+      "full_production_enforcement": "NOT_COMPLETE"
+    },
+    {
+      "id": "C67",
+      "rejection": "Keep `q_metric`, `q_fullJac`, `q_event^native` and `q_fibre` separate; derive event rank from the spatial-restricted map only.",
+      "full_production_enforcement": "NOT_COMPLETE"
+    },
+    {
+      "id": "C68",
+      "rejection": "Permit nonsmooth/stratified reset maps; do not fabricate a Jacobian at a singular event stratum.",
+      "full_production_enforcement": "NOT_COMPLETE"
+    },
+    {
+      "id": "C69",
+      "rejection": "For block `J=[[P,0],[B,C]]`, use `ker(P)∩ker(B)` for the spatial restriction; full nullity is not spatial nullity.",
+      "full_production_enforcement": "NOT_COMPLETE"
+    },
+    {
+      "id": "C70",
+      "rejection": "A queue policy must be stored with version/hash and local-region identity; histories under incompatible policies cannot compose.",
+      "full_production_enforcement": "NOT_COMPLETE"
+    },
+    {
+      "id": "C71",
+      "rejection": "If `postFold` or reset transport is absent, return `RESET_TRANSPORT_NOT_DERIVED`; never test the pre-fold state as a substitute.",
+      "full_production_enforcement": "NOT_COMPLETE"
+    },
+    {
+      "id": "C72",
+      "rejection": "Test FOLD/POLAR/SIGMA/PAIRING/INTERTWINER independently; no automatic candidate preference, fallback or path-coherence inference.",
+      "full_production_enforcement": "NOT_COMPLETE"
+    }
+  ]
+}

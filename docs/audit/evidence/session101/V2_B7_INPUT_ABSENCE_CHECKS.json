@@ -1,0 +1,653 @@
+{
+  "profile": "INDEPENDENT_NATIVE_FERMIONIC_INPUT_ABSENCE_CONTRACTS",
+  "status": "PASS_SCOPED_INPUT_ABSENCE",
+  "checks": [
+    {
+      "id": "jgd.operation",
+      "pass": true
+    },
+    {
+      "id": "jgd.run",
+      "pass": true
+    },
+    {
+      "id": "jgd.region",
+      "pass": true
+    },
+    {
+      "id": "jgd.provenance",
+      "pass": true
+    },
+    {
+      "id": "jgd.input_commitment",
+      "pass": true
+    },
+    {
+      "id": "jgd.payload_commitment",
+      "pass": true
+    },
+    {
+      "id": "jgd.output_commitment",
+      "pass": true
+    },
+    {
+      "id": "jgd.legacy_status_preserved",
+      "pass": true
+    },
+    {
+      "id": "jgd.explicit_terminal",
+      "pass": true
+    },
+    {
+      "id": "jgd.actual_input_absent",
+      "pass": true
+    },
+    {
+      "id": "jgd.no_native_chirality",
+      "pass": true
+    },
+    {
+      "id": "jgd.dirac.schema",
+      "pass": true
+    },
+    {
+      "id": "jgd.dirac.fields",
+      "pass": true
+    },
+    {
+      "id": "jgd.dirac.terminal",
+      "pass": true
+    },
+    {
+      "id": "jgd.dirac.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "jgd.dirac.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "jgd.dirac.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "jgd.dirac.all_missing",
+      "pass": true
+    },
+    {
+      "id": "jgd.dirac.not_positive",
+      "pass": true
+    },
+    {
+      "id": "jgd.dirac.verifier_not_fabricated",
+      "pass": true
+    },
+    {
+      "id": "native.operation",
+      "pass": true
+    },
+    {
+      "id": "native.run",
+      "pass": true
+    },
+    {
+      "id": "native.region",
+      "pass": true
+    },
+    {
+      "id": "native.provenance",
+      "pass": true
+    },
+    {
+      "id": "native.input_commitment",
+      "pass": true
+    },
+    {
+      "id": "native.payload_commitment",
+      "pass": true
+    },
+    {
+      "id": "native.output_commitment",
+      "pass": true
+    },
+    {
+      "id": "native.status",
+      "pass": true
+    },
+    {
+      "id": "native.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.dirac_terminal",
+      "pass": true
+    },
+    {
+      "id": "native.parent_commitment",
+      "pass": true
+    },
+    {
+      "id": "native.q_parent_commitment",
+      "pass": true
+    },
+    {
+      "id": "native.parent_route_absent",
+      "pass": true
+    },
+    {
+      "id": "native.input_binding",
+      "pass": true
+    },
+    {
+      "id": "native.reference_parent_commitment",
+      "pass": true
+    },
+    {
+      "id": "native.actual_inputs_null",
+      "pass": true
+    },
+    {
+      "id": "native.five_rows",
+      "pass": true
+    },
+    {
+      "id": "native.no_fixture_promotion",
+      "pass": true
+    },
+    {
+      "id": "native.twelve_extensions",
+      "pass": true
+    },
+    {
+      "id": "native.legacy_extensions_blocked",
+      "pass": true
+    },
+    {
+      "id": "native.exact_component_set",
+      "pass": true
+    },
+    {
+      "id": "native.component.gauge_representation.status",
+      "pass": true
+    },
+    {
+      "id": "native.component.gauge_representation.evidence",
+      "pass": true
+    },
+    {
+      "id": "native.component.fermionic_state_carrier.status",
+      "pass": true
+    },
+    {
+      "id": "native.component.fermionic_state_carrier.evidence",
+      "pass": true
+    },
+    {
+      "id": "native.component.lorentz_compatibility.status",
+      "pass": true
+    },
+    {
+      "id": "native.component.lorentz_compatibility.evidence",
+      "pass": true
+    },
+    {
+      "id": "native.component.chirality.status",
+      "pass": true
+    },
+    {
+      "id": "native.component.chirality.evidence",
+      "pass": true
+    },
+    {
+      "id": "native.component.real_structure_grading_dirac.status",
+      "pass": true
+    },
+    {
+      "id": "native.component.real_structure_grading_dirac.evidence",
+      "pass": true
+    },
+    {
+      "id": "native.native_graded_CAR_Clifford_state_module.schema",
+      "pass": true
+    },
+    {
+      "id": "native.native_graded_CAR_Clifford_state_module.fields",
+      "pass": true
+    },
+    {
+      "id": "native.native_graded_CAR_Clifford_state_module.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.native_graded_CAR_Clifford_state_module.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.native_graded_CAR_Clifford_state_module.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.native_graded_CAR_Clifford_state_module.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "native.native_graded_CAR_Clifford_state_module.all_missing",
+      "pass": true
+    },
+    {
+      "id": "native.native_graded_CAR_Clifford_state_module.not_positive",
+      "pass": true
+    },
+    {
+      "id": "native.native_graded_CAR_Clifford_state_module.verifier_not_fabricated",
+      "pass": true
+    },
+    {
+      "id": "native.native_spacetime_Spin_action.schema",
+      "pass": true
+    },
+    {
+      "id": "native.native_spacetime_Spin_action.fields",
+      "pass": true
+    },
+    {
+      "id": "native.native_spacetime_Spin_action.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.native_spacetime_Spin_action.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.native_spacetime_Spin_action.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.native_spacetime_Spin_action.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "native.native_spacetime_Spin_action.all_missing",
+      "pass": true
+    },
+    {
+      "id": "native.native_spacetime_Spin_action.not_positive",
+      "pass": true
+    },
+    {
+      "id": "native.native_spacetime_Spin_action.verifier_not_fabricated",
+      "pass": true
+    },
+    {
+      "id": "native.native_spinor_tensor_product.schema",
+      "pass": true
+    },
+    {
+      "id": "native.native_spinor_tensor_product.fields",
+      "pass": true
+    },
+    {
+      "id": "native.native_spinor_tensor_product.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.native_spinor_tensor_product.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.native_spinor_tensor_product.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.native_spinor_tensor_product.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "native.native_spinor_tensor_product.all_missing",
+      "pass": true
+    },
+    {
+      "id": "native.native_spinor_tensor_product.not_positive",
+      "pass": true
+    },
+    {
+      "id": "native.native_spinor_tensor_product.verifier_not_fabricated",
+      "pass": true
+    },
+    {
+      "id": "native.actual_chiral_module.schema",
+      "pass": true
+    },
+    {
+      "id": "native.actual_chiral_module.fields",
+      "pass": true
+    },
+    {
+      "id": "native.actual_chiral_module.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.actual_chiral_module.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.actual_chiral_module.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.actual_chiral_module.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "native.actual_chiral_module.all_missing",
+      "pass": true
+    },
+    {
+      "id": "native.actual_chiral_module.not_positive",
+      "pass": true
+    },
+    {
+      "id": "native.actual_chiral_module.verifier_not_fabricated",
+      "pass": true
+    },
+    {
+      "id": "native.Dirac_operator_connection_and_domain.schema",
+      "pass": true
+    },
+    {
+      "id": "native.Dirac_operator_connection_and_domain.fields",
+      "pass": true
+    },
+    {
+      "id": "native.Dirac_operator_connection_and_domain.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.Dirac_operator_connection_and_domain.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.Dirac_operator_connection_and_domain.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.Dirac_operator_connection_and_domain.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "native.Dirac_operator_connection_and_domain.all_missing",
+      "pass": true
+    },
+    {
+      "id": "native.Dirac_operator_connection_and_domain.not_positive",
+      "pass": true
+    },
+    {
+      "id": "native.Dirac_operator_connection_and_domain.verifier_not_fabricated",
+      "pass": true
+    },
+    {
+      "id": "native.real_structure_J.schema",
+      "pass": true
+    },
+    {
+      "id": "native.real_structure_J.fields",
+      "pass": true
+    },
+    {
+      "id": "native.real_structure_J.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.real_structure_J.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.real_structure_J.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.real_structure_J.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "native.real_structure_J.all_missing",
+      "pass": true
+    },
+    {
+      "id": "native.real_structure_J.not_positive",
+      "pass": true
+    },
+    {
+      "id": "native.real_structure_J.verifier_not_fabricated",
+      "pass": true
+    },
+    {
+      "id": "native.grading_gamma.schema",
+      "pass": true
+    },
+    {
+      "id": "native.grading_gamma.fields",
+      "pass": true
+    },
+    {
+      "id": "native.grading_gamma.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.grading_gamma.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.grading_gamma.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.grading_gamma.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "native.grading_gamma.all_missing",
+      "pass": true
+    },
+    {
+      "id": "native.grading_gamma.not_positive",
+      "pass": true
+    },
+    {
+      "id": "native.grading_gamma.verifier_not_fabricated",
+      "pass": true
+    },
+    {
+      "id": "native.first_order_and_KO_relations.schema",
+      "pass": true
+    },
+    {
+      "id": "native.first_order_and_KO_relations.fields",
+      "pass": true
+    },
+    {
+      "id": "native.first_order_and_KO_relations.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.first_order_and_KO_relations.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.first_order_and_KO_relations.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.first_order_and_KO_relations.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "native.first_order_and_KO_relations.all_missing",
+      "pass": true
+    },
+    {
+      "id": "native.first_order_and_KO_relations.not_positive",
+      "pass": true
+    },
+    {
+      "id": "native.first_order_and_KO_relations.verifier_not_fabricated",
+      "pass": true
+    },
+    {
+      "id": "native.fermionic_local_module_descent.schema",
+      "pass": true
+    },
+    {
+      "id": "native.fermionic_local_module_descent.fields",
+      "pass": true
+    },
+    {
+      "id": "native.fermionic_local_module_descent.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.fermionic_local_module_descent.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.fermionic_local_module_descent.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.fermionic_local_module_descent.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "native.fermionic_local_module_descent.all_missing",
+      "pass": true
+    },
+    {
+      "id": "native.fermionic_local_module_descent.not_positive",
+      "pass": true
+    },
+    {
+      "id": "native.fermionic_local_module_descent.verifier_not_fabricated",
+      "pass": true
+    },
+    {
+      "id": "native.elliptic_index_with_analytic_domain.schema",
+      "pass": true
+    },
+    {
+      "id": "native.elliptic_index_with_analytic_domain.fields",
+      "pass": true
+    },
+    {
+      "id": "native.elliptic_index_with_analytic_domain.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.elliptic_index_with_analytic_domain.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.elliptic_index_with_analytic_domain.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.elliptic_index_with_analytic_domain.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "native.elliptic_index_with_analytic_domain.all_missing",
+      "pass": true
+    },
+    {
+      "id": "native.elliptic_index_with_analytic_domain.not_positive",
+      "pass": true
+    },
+    {
+      "id": "native.elliptic_index_with_analytic_domain.verifier_not_fabricated",
+      "pass": true
+    },
+    {
+      "id": "native.burst_direct_domain_intertwiner.schema",
+      "pass": true
+    },
+    {
+      "id": "native.burst_direct_domain_intertwiner.fields",
+      "pass": true
+    },
+    {
+      "id": "native.burst_direct_domain_intertwiner.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.burst_direct_domain_intertwiner.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.burst_direct_domain_intertwiner.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.burst_direct_domain_intertwiner.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "native.burst_direct_domain_intertwiner.all_missing",
+      "pass": true
+    },
+    {
+      "id": "native.burst_direct_domain_intertwiner.not_positive",
+      "pass": true
+    },
+    {
+      "id": "native.burst_direct_domain_intertwiner.verifier_not_fabricated",
+      "pass": true
+    },
+    {
+      "id": "native.full_anomalies_on_actual_derived_modules.schema",
+      "pass": true
+    },
+    {
+      "id": "native.full_anomalies_on_actual_derived_modules.fields",
+      "pass": true
+    },
+    {
+      "id": "native.full_anomalies_on_actual_derived_modules.terminal",
+      "pass": true
+    },
+    {
+      "id": "native.full_anomalies_on_actual_derived_modules.required_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.full_anomalies_on_actual_derived_modules.missing_inputs",
+      "pass": true
+    },
+    {
+      "id": "native.full_anomalies_on_actual_derived_modules.supplied_domain",
+      "pass": true
+    },
+    {
+      "id": "native.full_anomalies_on_actual_derived_modules.all_missing",
+      "pass": true
+    },
+    {
+      "id": "native.full_anomalies_on_actual_derived_modules.not_positive",
+      "pass": true
+    },
+    {
+      "id": "native.full_anomalies_on_actual_derived_modules.verifier_not_fabricated",
+      "pass": true
+    }
+  ],
+  "total": 159,
+  "passed": 159,
+  "uses_Java_expected_values": false,
+  "positive_native_verifier_implemented": false,
+  "native_physical_arrows_newly_closed": 0,
+  "full_170_acceptance": false,
+  "scope": "Actual blocked constructor route and legacy-compatible explicit Dirac diagnostic only; not a native construction or a universal nonexistence theorem.",
+  "input_hashes": {
+    "jgd-input.json": "23c3d0694d0f149ae3e820e54cc937a87a993cd1b6f2225f98459c1e1abb7915",
+    "native-route.json": "0082f4c1a5becc4410f48529b98d03743dfa7f47d78523ac6bc5f5a5e88e54ee"
+  }
+}

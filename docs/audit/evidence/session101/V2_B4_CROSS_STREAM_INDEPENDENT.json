@@ -1,0 +1,637 @@
+{
+  "profile": "INDEPENDENT_ACTUAL_CROSS_STREAM_GATE_AND_PROVENANCE_RECONCILIATION",
+  "new_checks": 2223,
+  "failures": 0,
+  "source_observation_sha256": "ff2e9ad52ff9da16726ee112e1e3c734a51b5f96c89f03edbbdde6a1bcf59f91",
+  "actual_modes": {
+    "STRICT": {
+      "closed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closed_count": 0,
+      "denominator": 10,
+      "terminal": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+      "common_origin": "COMMON_ORIGIN_NOT_DERIVED[fold->Q false, Q->A3 false, finite/fermion false, E8 native-induced false, index/chirality false]",
+      "integrity_gate": true,
+      "run_id": "8b43d18f-3d26-4f22-a70a-1e26a4d9d515",
+      "input_hash": "cc550d101ee7342180975157b6414f1b7e895f2b937f4c6499f1cb4762c89387"
+    },
+    "SPLIT_ALL": {
+      "closed": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closed_count": 1,
+      "denominator": 10,
+      "terminal": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+      "common_origin": "COMMON_ORIGIN_NOT_DERIVED[fold->Q false, Q->A3 false, finite/fermion false, E8 native-induced false, index/chirality false]",
+      "integrity_gate": true,
+      "run_id": "25ce6afa-5b9b-4065-bd8f-89aa4967a88f",
+      "input_hash": "405f2e0bec095481b66960c88cf5d13763fc8dcdbd5ac3d4da396da171cab75e"
+    },
+    "FIXTURE": {
+      "closed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closed_count": 0,
+      "denominator": 10,
+      "terminal": "FIXTURE_ONLY[no verdict]",
+      "common_origin": "COMMON_ORIGIN_NOT_DERIVED[fold->Q false, Q->A3 false, finite/fermion false, E8 native-induced false, index/chirality false]",
+      "integrity_gate": false,
+      "run_id": "6e50f92f-d8b9-4abe-af3e-152eeac730cf",
+      "input_hash": "6d7320e054d8e0ab99deb6d7ddb3d3a5dac9a78edf63372b5d07fe51c8566917"
+    }
+  },
+  "provenance_labels": [
+    "NATIVE",
+    "DERIVED",
+    "SOURCE_CONDITIONAL",
+    "CONDITIONAL",
+    "DECLARED",
+    "PREMISE_SUPPLIED",
+    "BY_CONSTRUCTION",
+    "FIXTURE",
+    "EXTERNAL_COMPARATOR",
+    "HARD_CORE",
+    "EXTERNAL_THEOREM",
+    "SOURCE_DERIVED",
+    "SOURCE_QUOTED",
+    "SOURCE_QUOTED_PARTIAL",
+    "TRIVIAL_WITNESS",
+    "READING",
+    "NUMERIC_WITNESS"
+  ],
+  "admission_controls": 204,
+  "common_origin_control_assignments": 1024,
+  "actual_SOURCE_DERIVED_entries": 0,
+  "SOURCE_DERIVED_label_alone_admitted_in_current_SST100": false,
+  "actual_typed_result_consumer_edges": [
+    {
+      "mode": "STRICT",
+      "producer": "CCDRFinitePath.fold-trigger-reached",
+      "producer_result_hash": "920b0d3ab1089256dd7dc5c0227b666acf763fdfc951a282c5aae9aabe511bc2",
+      "consumer": "CCDRFinitePath.sst100-arrow-certificate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "CONDITIONAL",
+      "status": "VECTOR_FIELD_ABSENT[ABSENT[SOURCE_INPUT_MISSING: nonlinear local update law for V_k between events] (AD-212)]",
+      "hypotheses": {
+        "flow": "NOT_APPLICABLE"
+      },
+      "source_quotes": [
+        "Q99-1.1a",
+        "Q99-311"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "STRICT",
+      "producer": "CCDRFinitePath.fold-selection-subspace",
+      "producer_result_hash": "15acc54d3fe5594206237fcfab4b4c8984921bcdcff82b955c49833f9acf7e02",
+      "consumer": "CCDRFinitePath.sst100-arrow-certificate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "CONDITIONAL",
+      "status": "E_MIN[q_sel = 1, lambda_min = 10/13, U# = g^-1 U; LEAST_OCCUPANCY_READING]",
+      "hypotheses": {
+        "multiplicity by exact gcd chain": "PASS",
+        "diagonalisable (square-free part annihilates U#)": "PASS"
+      },
+      "source_quotes": [
+        "Q99-3.7.2s",
+        "Q99-3.7.2a",
+        "Q99-3.7.2w"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "STRICT",
+      "producer": "CCDRFinitePath.fold-metric-reset",
+      "producer_result_hash": "412ccb86294792538793e04849ce7e410b7777509d5adeac3b9c8de426b79431",
+      "consumer": "CCDRFinitePath.sst100-arrow-certificate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "SOURCE_CONDITIONAL",
+      "status": "SOURCE_QUOTED_PARTIAL[metric component only: h = g - ...; q_metric = 1; full reset NOT_COMPUTABLE (AD-214)]",
+      "hypotheses": {
+        "exact kernel dimension equals q_metric": "PASS"
+      },
+      "source_quotes": [
+        "Q99-3.7.1a",
+        "Q99-3.7.1b"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "STRICT",
+      "producer": "CCDRFinitePath.cascade-capacity-ratio",
+      "producer_result_hash": "2b543e415a07e4a8387d5d89d4da78afdd05d8f94ce366caec15e59adf1fc918",
+      "consumer": "CCDRFinitePath.sst100-arrow-certificate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "SOURCE_CONDITIONAL",
+      "status": "CAPACITY_RATIO[C_post / C_pre = 1 - phi = 31/61; chi+ = (1 - f) * 61/31]",
+      "hypotheses": {
+        "product identity": "PASS",
+        "KK relation (source-conditional)": "NOT_CHECKED"
+      },
+      "source_quotes": [
+        "Q99-1.1a",
+        "Q99-3.7.1b",
+        "Q99-3.7.1c",
+        "Q100-3.7.2b-6"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "STRICT",
+      "producer": "CCDRFinitePath.cascade-burst",
+      "producer_result_hash": "b6e1dab0b69d87a7f3a5fed9202c720ff8cefd4c890de25b5b45e242384f881e",
+      "consumer": "CCDRFinitePath.sst100-arrow-certificate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "EXTERNAL_COMPARATOR",
+      "status": "BURST_NOT_ESTABLISHED[UNIFORM_BOX_COMPARATOR; 4 symbolic candidate steps, no executed events; complete queue policy/reset/transfer absent]",
+      "hypotheses": {
+        "queue execution": "NOT_APPLICABLE"
+      },
+      "source_quotes": [
+        "Q99-1.1a",
+        "Q99-3.7.1b",
+        "Q99-3.7.1c",
+        "Q100-3.7.2b-6"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "STRICT",
+      "producer": "CCDRFinitePath.p7-descent",
+      "producer_result_hash": "e23363bd48dcfca23f90874d0e14248e41565c1da737879439b9a86d1ee7e28d",
+      "consumer": "CCDRFinitePath.sst100-arrow-certificate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "NATIVE",
+      "status": "Q_DESCENT_OBSTRUCTED",
+      "hypotheses": {
+        "native transport only": "PASS"
+      },
+      "source_quotes": [
+        "P7 native data: OG+(5,10) fibres and polar transport (Session 94 Kato analysis)"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "STRICT",
+      "producer": "CCDRFinitePath.a3-selector-theorem",
+      "producer_result_hash": "fbc6e0b86fecd07c355e344cc82f62801b8225ada5c8b3cce4f8929a5e46e0ba",
+      "consumer": "CCDRFinitePath.sst100-arrow-certificate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "NATIVE",
+      "status": "A3_NOT_SELECTED[5 candidate selectors, each A3_TARGET_SHAPED with its failing condition; constructor: A3_FINITE_MAP_NOT_DERIVED]",
+      "hypotheses": {
+        "every condition evaluated per candidate": "PASS"
+      },
+      "source_quotes": [
+        "P7 native data: OG+(5,10) fibres and polar transport (Session 94 Kato analysis)"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "STRICT",
+      "producer": "CCDRFinitePath.p7-fermionic-realization",
+      "producer_result_hash": "3a4206dc79c6d99320fa22dac0c537fe933ef270e86ecb400b627144ecefcd52",
+      "consumer": "CCDRFinitePath.sst100-arrow-certificate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "CONDITIONAL",
+      "status": "FERMIONIC_REALIZATION_NOT_DERIVED[gauge rep CONDITIONAL; carrier BOSONIC_DIMENSION_MATCH_ONLY; Lorentz BLOCKED (product lemma exact, conditional); chirality NOT_DERIVED; J/gamma/D NOT_APPLICABLE]",
+      "hypotheses": {
+        "Cl(3,1) relations exact": "PASS",
+        "commutation exact": "PASS"
+      },
+      "source_quotes": [
+        "Q100-3.7.3-3"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "STRICT",
+      "producer": "CCDRFinitePath.e8-kac-scan",
+      "producer_result_hash": "53c1a41cf1a0c48c997f210cb840b626381edc9ba55a2dd27e395eb4ddd4af42",
+      "consumer": "CCDRFinitePath.sst100-arrow-certificate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "CONDITIONAL",
+      "status": "KAC_SCAN_COMPLETE[orders 2..16: 3285 Kac coordinates, 3080 primitive classes analysed; 56 g0 types; 163 with g1 = 0; among nonempty g1: 561 self-conjugate (semisimple part), 2 anomaly-free (cubic + mixed gravitational); consistency failures 0; all SCAN, NATIVE-INDUCED 0]",
+      "hypotheses": {
+        "type from simple roots = type from extended diagram": "PASS",
+        "sum of constituent dimensions = dim g1": "PASS"
+      },
+      "source_quotes": [
+        "Q100-OP19"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "STRICT",
+      "producer": "CCDRFinitePath.fold-kk-action-criterion",
+      "producer_result_hash": "06c8c3fb92cb3cf9148d63c89fcfb729e66e02d2032ad0745efb480a6c8b084f",
+      "consumer": "CCDRFinitePath.sst100-arrow-certificate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "SOURCE_CONDITIONAL",
+      "status": "CRITERION_PARTIAL[2 of 6 criteria source-quoted; Killing field, action and truncation ABSENT; adoption NOT YET]",
+      "hypotheses": {
+        "criteria evaluated separately": "PASS"
+      },
+      "source_quotes": [
+        "Q99-3.7.1c"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "SPLIT_ALL",
+      "producer": "CCDRFinitePath.fold-trigger-reached",
+      "producer_result_hash": "920b0d3ab1089256dd7dc5c0227b666acf763fdfc951a282c5aae9aabe511bc2",
+      "consumer": "CCDRFinitePath.sst100-split-all",
+      "consumer_input": "SST100Inputs",
+      "provenance": "CONDITIONAL",
+      "status": "VECTOR_FIELD_ABSENT[ABSENT[SOURCE_INPUT_MISSING: nonlinear local update law for V_k between events] (AD-212)]",
+      "hypotheses": {
+        "flow": "NOT_APPLICABLE"
+      },
+      "source_quotes": [
+        "Q99-1.1a",
+        "Q99-311"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "SPLIT_ALL",
+      "producer": "CCDRFinitePath.fold-selection-subspace",
+      "producer_result_hash": "15acc54d3fe5594206237fcfab4b4c8984921bcdcff82b955c49833f9acf7e02",
+      "consumer": "CCDRFinitePath.sst100-split-all",
+      "consumer_input": "SST100Inputs",
+      "provenance": "CONDITIONAL",
+      "status": "E_MIN[q_sel = 1, lambda_min = 10/13, U# = g^-1 U; LEAST_OCCUPANCY_READING]",
+      "hypotheses": {
+        "multiplicity by exact gcd chain": "PASS",
+        "diagonalisable (square-free part annihilates U#)": "PASS"
+      },
+      "source_quotes": [
+        "Q99-3.7.2s",
+        "Q99-3.7.2a",
+        "Q99-3.7.2w"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "SPLIT_ALL",
+      "producer": "CCDRFinitePath.fold-metric-reset",
+      "producer_result_hash": "412ccb86294792538793e04849ce7e410b7777509d5adeac3b9c8de426b79431",
+      "consumer": "CCDRFinitePath.sst100-split-all",
+      "consumer_input": "SST100Inputs",
+      "provenance": "SOURCE_CONDITIONAL",
+      "status": "SOURCE_QUOTED_PARTIAL[metric component only: h = g - ...; q_metric = 1; full reset NOT_COMPUTABLE (AD-214)]",
+      "hypotheses": {
+        "exact kernel dimension equals q_metric": "PASS"
+      },
+      "source_quotes": [
+        "Q99-3.7.1a",
+        "Q99-3.7.1b"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "SPLIT_ALL",
+      "producer": "CCDRFinitePath.cascade-capacity-ratio",
+      "producer_result_hash": "2b543e415a07e4a8387d5d89d4da78afdd05d8f94ce366caec15e59adf1fc918",
+      "consumer": "CCDRFinitePath.sst100-split-all",
+      "consumer_input": "SST100Inputs",
+      "provenance": "SOURCE_CONDITIONAL",
+      "status": "CAPACITY_RATIO[C_post / C_pre = 1 - phi = 31/61; chi+ = (1 - f) * 61/31]",
+      "hypotheses": {
+        "product identity": "PASS",
+        "KK relation (source-conditional)": "NOT_CHECKED"
+      },
+      "source_quotes": [
+        "Q99-1.1a",
+        "Q99-3.7.1b",
+        "Q99-3.7.1c",
+        "Q100-3.7.2b-6"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "SPLIT_ALL",
+      "producer": "CCDRFinitePath.cascade-burst",
+      "producer_result_hash": "b6e1dab0b69d87a7f3a5fed9202c720ff8cefd4c890de25b5b45e242384f881e",
+      "consumer": "CCDRFinitePath.sst100-split-all",
+      "consumer_input": "SST100Inputs",
+      "provenance": "EXTERNAL_COMPARATOR",
+      "status": "BURST_NOT_ESTABLISHED[UNIFORM_BOX_COMPARATOR; 4 symbolic candidate steps, no executed events; complete queue policy/reset/transfer absent]",
+      "hypotheses": {
+        "queue execution": "NOT_APPLICABLE"
+      },
+      "source_quotes": [
+        "Q99-1.1a",
+        "Q99-3.7.1b",
+        "Q99-3.7.1c",
+        "Q100-3.7.2b-6"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "SPLIT_ALL",
+      "producer": "CCDRFinitePath.p7-descent",
+      "producer_result_hash": "e23363bd48dcfca23f90874d0e14248e41565c1da737879439b9a86d1ee7e28d",
+      "consumer": "CCDRFinitePath.sst100-split-all",
+      "consumer_input": "SST100Inputs",
+      "provenance": "NATIVE",
+      "status": "Q_DESCENT_OBSTRUCTED",
+      "hypotheses": {
+        "native transport only": "PASS"
+      },
+      "source_quotes": [
+        "P7 native data: OG+(5,10) fibres and polar transport (Session 94 Kato analysis)"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "SPLIT_ALL",
+      "producer": "CCDRFinitePath.a3-selector-theorem",
+      "producer_result_hash": "fbc6e0b86fecd07c355e344cc82f62801b8225ada5c8b3cce4f8929a5e46e0ba",
+      "consumer": "CCDRFinitePath.sst100-split-all",
+      "consumer_input": "SST100Inputs",
+      "provenance": "NATIVE",
+      "status": "A3_NOT_SELECTED[5 candidate selectors, each A3_TARGET_SHAPED with its failing condition; constructor: A3_FINITE_MAP_NOT_DERIVED]",
+      "hypotheses": {
+        "every condition evaluated per candidate": "PASS"
+      },
+      "source_quotes": [
+        "P7 native data: OG+(5,10) fibres and polar transport (Session 94 Kato analysis)"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "SPLIT_ALL",
+      "producer": "CCDRFinitePath.p7-fermionic-realization",
+      "producer_result_hash": "b6660d00db5e73691379068905de9353dd84415ca9383223b12af15c5281fb15",
+      "consumer": "CCDRFinitePath.sst100-split-all",
+      "consumer_input": "SST100Inputs",
+      "provenance": "CONDITIONAL",
+      "status": "FERMIONIC_REALIZATION_NOT_DERIVED[gauge rep CONDITIONAL; carrier BOSONIC_DIMENSION_MATCH_ONLY; Lorentz BLOCKED (product lemma exact, conditional); chirality NOT_DERIVED; J/gamma/D NOT_APPLICABLE]",
+      "hypotheses": {
+        "Cl(3,1) relations exact": "PASS",
+        "commutation exact": "PASS"
+      },
+      "source_quotes": [
+        "Q100-3.7.3-3"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "SPLIT_ALL",
+      "producer": "CCDRFinitePath.e8-kac-scan",
+      "producer_result_hash": "53c1a41cf1a0c48c997f210cb840b626381edc9ba55a2dd27e395eb4ddd4af42",
+      "consumer": "CCDRFinitePath.sst100-split-all",
+      "consumer_input": "SST100Inputs",
+      "provenance": "CONDITIONAL",
+      "status": "KAC_SCAN_COMPLETE[orders 2..16: 3285 Kac coordinates, 3080 primitive classes analysed; 56 g0 types; 163 with g1 = 0; among nonempty g1: 561 self-conjugate (semisimple part), 2 anomaly-free (cubic + mixed gravitational); consistency failures 0; all SCAN, NATIVE-INDUCED 0]",
+      "hypotheses": {
+        "type from simple roots = type from extended diagram": "PASS",
+        "sum of constituent dimensions = dim g1": "PASS"
+      },
+      "source_quotes": [
+        "Q100-OP19"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "SPLIT_ALL",
+      "producer": "CCDRFinitePath.fold-kk-action-criterion",
+      "producer_result_hash": "06c8c3fb92cb3cf9148d63c89fcfb729e66e02d2032ad0745efb480a6c8b084f",
+      "consumer": "CCDRFinitePath.sst100-split-all",
+      "consumer_input": "SST100Inputs",
+      "provenance": "SOURCE_CONDITIONAL",
+      "status": "CRITERION_PARTIAL[2 of 6 criteria source-quoted; Killing field, action and truncation ABSENT; adoption NOT YET]",
+      "hypotheses": {
+        "criteria evaluated separately": "PASS"
+      },
+      "source_quotes": [
+        "Q99-3.7.1c"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "FIXTURE",
+      "producer": "CCDRFinitePath.fold-trigger-reached",
+      "producer_result_hash": "920b0d3ab1089256dd7dc5c0227b666acf763fdfc951a282c5aae9aabe511bc2",
+      "consumer": "CCDRFinitePath.sst100-fixture-gate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "CONDITIONAL",
+      "status": "VECTOR_FIELD_ABSENT[ABSENT[SOURCE_INPUT_MISSING: nonlinear local update law for V_k between events] (AD-212)]",
+      "hypotheses": {
+        "flow": "NOT_APPLICABLE"
+      },
+      "source_quotes": [
+        "Q99-1.1a",
+        "Q99-311"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "FIXTURE",
+      "producer": "CCDRFinitePath.fold-selection-subspace",
+      "producer_result_hash": "15acc54d3fe5594206237fcfab4b4c8984921bcdcff82b955c49833f9acf7e02",
+      "consumer": "CCDRFinitePath.sst100-fixture-gate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "CONDITIONAL",
+      "status": "E_MIN[q_sel = 1, lambda_min = 10/13, U# = g^-1 U; LEAST_OCCUPANCY_READING]",
+      "hypotheses": {
+        "multiplicity by exact gcd chain": "PASS",
+        "diagonalisable (square-free part annihilates U#)": "PASS"
+      },
+      "source_quotes": [
+        "Q99-3.7.2s",
+        "Q99-3.7.2a",
+        "Q99-3.7.2w"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "FIXTURE",
+      "producer": "CCDRFinitePath.fold-metric-reset",
+      "producer_result_hash": "412ccb86294792538793e04849ce7e410b7777509d5adeac3b9c8de426b79431",
+      "consumer": "CCDRFinitePath.sst100-fixture-gate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "SOURCE_CONDITIONAL",
+      "status": "SOURCE_QUOTED_PARTIAL[metric component only: h = g - ...; q_metric = 1; full reset NOT_COMPUTABLE (AD-214)]",
+      "hypotheses": {
+        "exact kernel dimension equals q_metric": "PASS"
+      },
+      "source_quotes": [
+        "Q99-3.7.1a",
+        "Q99-3.7.1b"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "FIXTURE",
+      "producer": "CCDRFinitePath.cascade-capacity-ratio",
+      "producer_result_hash": "2b543e415a07e4a8387d5d89d4da78afdd05d8f94ce366caec15e59adf1fc918",
+      "consumer": "CCDRFinitePath.sst100-fixture-gate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "SOURCE_CONDITIONAL",
+      "status": "CAPACITY_RATIO[C_post / C_pre = 1 - phi = 31/61; chi+ = (1 - f) * 61/31]",
+      "hypotheses": {
+        "product identity": "PASS",
+        "KK relation (source-conditional)": "NOT_CHECKED"
+      },
+      "source_quotes": [
+        "Q99-1.1a",
+        "Q99-3.7.1b",
+        "Q99-3.7.1c",
+        "Q100-3.7.2b-6"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "FIXTURE",
+      "producer": "CCDRFinitePath.cascade-burst",
+      "producer_result_hash": "b6e1dab0b69d87a7f3a5fed9202c720ff8cefd4c890de25b5b45e242384f881e",
+      "consumer": "CCDRFinitePath.sst100-fixture-gate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "EXTERNAL_COMPARATOR",
+      "status": "BURST_NOT_ESTABLISHED[UNIFORM_BOX_COMPARATOR; 4 symbolic candidate steps, no executed events; complete queue policy/reset/transfer absent]",
+      "hypotheses": {
+        "queue execution": "NOT_APPLICABLE"
+      },
+      "source_quotes": [
+        "Q99-1.1a",
+        "Q99-3.7.1b",
+        "Q99-3.7.1c",
+        "Q100-3.7.2b-6"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "FIXTURE",
+      "producer": "CCDRFinitePath.p7-descent",
+      "producer_result_hash": "e23363bd48dcfca23f90874d0e14248e41565c1da737879439b9a86d1ee7e28d",
+      "consumer": "CCDRFinitePath.sst100-fixture-gate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "NATIVE",
+      "status": "Q_DESCENT_OBSTRUCTED",
+      "hypotheses": {
+        "native transport only": "PASS"
+      },
+      "source_quotes": [
+        "P7 native data: OG+(5,10) fibres and polar transport (Session 94 Kato analysis)"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "FIXTURE",
+      "producer": "CCDRFinitePath.a3-selector-theorem",
+      "producer_result_hash": "fbc6e0b86fecd07c355e344cc82f62801b8225ada5c8b3cce4f8929a5e46e0ba",
+      "consumer": "CCDRFinitePath.sst100-fixture-gate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "NATIVE",
+      "status": "A3_NOT_SELECTED[5 candidate selectors, each A3_TARGET_SHAPED with its failing condition; constructor: A3_FINITE_MAP_NOT_DERIVED]",
+      "hypotheses": {
+        "every condition evaluated per candidate": "PASS"
+      },
+      "source_quotes": [
+        "P7 native data: OG+(5,10) fibres and polar transport (Session 94 Kato analysis)"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "FIXTURE",
+      "producer": "CCDRFinitePath.p7-fermionic-realization",
+      "producer_result_hash": "4fd68f578f9f844bc2b5ac38a0398e6a2a1146a0955093fbab344efea6f59ed5",
+      "consumer": "CCDRFinitePath.sst100-fixture-gate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "CONDITIONAL",
+      "status": "FERMIONIC_REALIZATION_NOT_DERIVED[gauge rep CONDITIONAL; carrier BOSONIC_DIMENSION_MATCH_ONLY; Lorentz BLOCKED (product lemma exact, conditional); chirality NOT_DERIVED; J/gamma/D NOT_APPLICABLE]",
+      "hypotheses": {
+        "Cl(3,1) relations exact": "PASS",
+        "commutation exact": "PASS"
+      },
+      "source_quotes": [
+        "Q100-3.7.3-3"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "FIXTURE",
+      "producer": "CCDRFinitePath.e8-kac-scan",
+      "producer_result_hash": "53c1a41cf1a0c48c997f210cb840b626381edc9ba55a2dd27e395eb4ddd4af42",
+      "consumer": "CCDRFinitePath.sst100-fixture-gate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "CONDITIONAL",
+      "status": "KAC_SCAN_COMPLETE[orders 2..16: 3285 Kac coordinates, 3080 primitive classes analysed; 56 g0 types; 163 with g1 = 0; among nonempty g1: 561 self-conjugate (semisimple part), 2 anomaly-free (cubic + mixed gravitational); consistency failures 0; all SCAN, NATIVE-INDUCED 0]",
+      "hypotheses": {
+        "type from simple roots = type from extended diagram": "PASS",
+        "sum of constituent dimensions = dim g1": "PASS"
+      },
+      "source_quotes": [
+        "Q100-OP19"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    },
+    {
+      "mode": "FIXTURE",
+      "producer": "CCDRFinitePath.fold-kk-action-criterion",
+      "producer_result_hash": "06c8c3fb92cb3cf9148d63c89fcfb729e66e02d2032ad0745efb480a6c8b084f",
+      "consumer": "CCDRFinitePath.sst100-fixture-gate",
+      "consumer_input": "SST100Inputs",
+      "provenance": "SOURCE_CONDITIONAL",
+      "status": "CRITERION_PARTIAL[2 of 6 criteria source-quoted; Killing field, action and truncation ABSENT; adoption NOT YET]",
+      "hypotheses": {
+        "criteria evaluated separately": "PASS"
+      },
+      "source_quotes": [
+        "Q99-3.7.1c"
+      ],
+      "edge_kind": "ACTUAL_RESULT_ENTRY_IN_TYPED_AGGREGATE_NOT_A_CROSS_STREAM_PHYSICAL_BRIDGE"
+    }
+  ],
+  "historical_noncertified_prerequisite_payloads_not_exported": [
+    "p7-local-atlas"
+  ],
+  "historical_graph_prerequisite_is_not_a_public_typed_argument_transfer": true,
+  "historical_terminal_scope": "Current registered legacy producers re-executed;not original-tree Maven runs or a reproduction of every historical mathematical theorem.",
+  "separate_refined_audit_map": {
+    "status": "NOT_EVALUATED_V2_PEER_FERMION_TERMINAL_NOT_IMPORTED",
+    "historical_denominator": 10,
+    "peer_refined_denominator": 13,
+    "is_production_gate": false
+  },
+  "known_global_orchestration_state": "Existing Session100Pipeline first-owner static RUN binding and typed-graph/cache singletons are present; this test is not a repository-wide absence-of-global-state proof.",
+  "architecture_is_repository_wide_theorem": false,
+  "new_production_mutants_executed_by_this_checker": 0,
+  "uses_Java_expected_values": false,
+  "physical_native_arrows_closed": 0,
+  "full_170_acceptance": false,
+  "peer_fermion_terminal_checked": false,
+  "elapsed_seconds": 0.041
+}

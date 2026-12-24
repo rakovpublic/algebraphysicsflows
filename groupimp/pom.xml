@@ -10,7 +10,12 @@
     <properties>
         <maven.compiler.source>1.8</maven.compiler.source>
         <maven.compiler.target>1.8</maven.compiler.target>
+        <!-- The v2 wrapper supplies its private build path; ordinary external builds retain target/. -->
+        <s101.build.directory>${project.basedir}/target</s101.build.directory>
     </properties>
+    <build>
+        <directory>${s101.build.directory}</directory>
+    </build>
     <dependencies>
         <dependency>
             <groupId>junit</groupId>

@@ -1,0 +1,13 @@
+# Existing-engine extension after the first actual equaliser run
+
+Source83360e34a72733abfa990378ab12fe9903ce8c89 passed22 Maven tests (7 Q+9 matrix+6 path). Actual data recount277 cross-complex overlap candidates on13 common fibres,81 vertex occurrences,0 off-component vertices. Initial results:46 determined,186 moduli,41 empty and4 existing-engine profile limits. Every simultaneous common-fibre constraint algebra agrees with its separately computed glued-subatlas algebra in this particular dataset; their definitions nevertheless differ.
+
+The4 precise profile limits are candidates22,93,141,205: pairs of components1:0/8:0 or8:0/9:0 at the first two shared fibres. Each actual joint algebra has dimA=dimC=dimZ=5 and is commutative. The old central-characteristic-polynomial route reports a square-free factor of degree5 outside its quadratic profile. This is a software limitation, not a no-go. The input component algebras each already have three exact K-rational central spectral projectors of ranks1,1,3.
+
+## Proposed reusable extension, before its new test run
+
+Extend **the existing Session95Wedderburn.certify**, not a new solver, with optional already-computed projector seeds. Independently validate each seed's dimensions, algebra membership, commutation with all joint generators/adjoints, idempotence and h-self-adjointness. Reject nonmembers/noncentral/nonprojector candidates; they cannot inject a choice. For accepted central projectors refine identity pieces by p→pe and p(1−e), dropping zero pieces. These are orthogonal central self-adjoint projectors. If the number of nonzero pieces reaches the independently computed centre dimension, all pieces are primitive. Feed them into the **same existing certificate identities, block-rank, matrix-unit and Grassmann-variety checks**. Otherwise fall back to the unchanged characteristic-polynomial route and retain any honest unsupported status.
+
+For joint Q queries only, seed with actual certified component central projectors conjugated by the already captured native root-to-vertex map and re-expressed in the actual common field. These are intrinsic algebra data, not an assigned Q plane. Their order does not choose an invariant plane. The four commutative joint algebras should refine to five rank1 projectors, giving ten isolated invariant2-planes, not a unique selected Q; this prediction must pass actual Maven and independent matrix verification.
+
+Test the four actual cases and explicit nonmember/noncentral seed rejection. Re-run native matrix/path regressions. No source/physical connection/A3/family/chirality premise is adopted, and the entire T8341–T8350 wave remains unaccepted until its full evidence and remaining tasks are complete.

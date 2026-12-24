@@ -1,0 +1,10 @@
+{
+  "status": "REJECTED_BEFORE_ACCEPTANCE",
+  "first_regeneration_concepts": 5621,
+  "duplicate_operation_ids": 10,
+  "cause": "Legacy cascade rows had CCDRFinitePathAlgebra subfield, so subfield-only removal failed.",
+  "fix": "Replace exact registered operation IDs as well as scoped subfields; assert global unique IDs.",
+  "corrected_concepts": 5611,
+  "corrected_domains": 226,
+  "coverage_validator": "5611 concepts,226 domains,9 extension proposals passed"
+}

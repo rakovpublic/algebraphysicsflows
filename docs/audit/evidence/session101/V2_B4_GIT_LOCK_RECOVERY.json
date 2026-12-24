@@ -1,0 +1,21 @@
+{
+  "profile": "PRIVATE_WORKTREE_STALE_REFERENCE_LOCK_RECOVERY",
+  "observed_utc": "2026-12-23T17:51:52Z",
+  "lock_scope": ".git/worktrees/session101_v2/HEAD.lock only; original session101 worktree untouched",
+  "size_bytes": 0,
+  "mtime_utc": "2026-12-23T17:39:49.528381+00:00",
+  "active_git_processes_observed": 0,
+  "additional_wait_seconds": 123,
+  "preserved_as": ".git/worktrees/session101_v2/HEAD.lock.stale-20261223T175152Z",
+  "action": "Moved the stale empty private-worktree lock, retaining its content; no reset, source deletion, peer termination, or original-worktree change.",
+  "commit_retried_after_preservation": true,
+  "additional_stale_branch_lock": {
+    "path": ".git/refs/heads/session101_v2.lock",
+    "size_bytes": 41,
+    "mtime_utc": "2026-12-23T17:39:49.533086+00:00",
+    "contents_equal_already_committed_HEAD": "ef1dc77c493c74ac7c7ff4c865654a80eae08b8d",
+    "active_git_processes_observed": 0,
+    "preserved_as": ".git/refs/heads/session101_v2.lock.stale-20261223T175152Z"
+  },
+  "mathematical_conclusion": "NONE"
+}

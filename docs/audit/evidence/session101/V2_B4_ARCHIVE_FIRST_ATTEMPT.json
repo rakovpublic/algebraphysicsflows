@@ -1,0 +1,18 @@
+{
+  "status": "ARCHIVE_METADATA_MODE_VERIFICATION_FAILED_NOT_SOURCE_FAILURE",
+  "functional_checkpoint_commit": "c5e5dbcb453343ea7d558b1eee0c8b7eedee85bc",
+  "functional_checkpoint_tag": "S101-V2-B4-PARTIAL",
+  "functional_evidence_gate": "29/29 PASS before and after metadata reconciliation",
+  "work_state_counts": {"VERIFIED": 83, "IN_PROGRESS": 87, "NOT_STARTED": 0},
+  "git_archive_blob_count": 18383,
+  "zip_entry_set_exactly_committed_blobs": true,
+  "zip_crc": "PASS",
+  "mode_diagnosis": {
+    "100644_git_blobs_with_implicit_DOS_zero_mode": 18260,
+    "100755_git_blobs_with_explicit_UNIX_mode": 123,
+    "first_mismatch": "algebraphysicsflows/.context/dirac_method.java"
+  },
+  "acceptance": "Not accepted as a canonical-mode delivery archive; old external RELEASE was not updated.",
+  "prospective_repair": "Retain this first attempt in Git. Rebuild the next partial checkpoint with git archive, then normalize only creator-system and external-attribute fields in its ZIP central directory from exact Git modes. Prove compressed payload/local-header prefix unchanged, then verify every Git blob/mode and every ZIP CRC. No Java/test changes or mathematical conclusions.",
+  "full_170_acceptance": false
+}

@@ -1,0 +1,82 @@
+{
+  "profile": "PREREGISTERED_LITERAL_TASK_CONDITIONAL_ACCEPTANCE_REVIEW",
+  "pre_review_commit": "f9d90c603581b7a29108bb39e59b70ec213f3ad3",
+  "preregistration": "docs/audit/SESSION101_V2_B5_ACCEPTANCE_REVIEW_PREREG.md",
+  "preregistration_sha256": "df570adf6ede92fb7466639fd4a25b849e7304c7ca81c72641970e57a94a97b6",
+  "unified_result_sha256": "81571d9803c925a13ae361056c6c966f904753ac211499329230a5b88aa8f47b",
+  "independent_fermionic_sha256": "abc47e56caa69ec5e40ebf9712818871b42de296499e6b9fab2a3f17d967b8b9",
+  "analytic_argument": "docs/audit/FERMIONIC_LORENTZ_CHIRALITY_S101.md",
+  "analytic_argument_sha256": "29df5a8b286ddf53f7da9ec2336a2757b4345b466c2f1bd48c57b3397d9d2caa",
+  "pre_review_counts": {
+    "VERIFIED": 83,
+    "IN_PROGRESS": 87,
+    "NOT_STARTED": 0
+  },
+  "decisions": {
+    "T8355": {
+      "decision": "ACCEPT_CONDITIONAL_LITERAL_TASK",
+      "criteria": [
+        "The literal task expressly permits a declared Dirac operator",
+        "Both spin structures, H1 twisted domain, exact radius and all-integer zero-mode argument are implemented",
+        "Seven independent circle exports include zero and nonzero display windows; the integer condition, not truncation, proves the zero spectrum"
+      ],
+      "methods": [
+        "mathematics.jordan.FermionicCircleDomainTest#periodicCircleRetainsBothDeclaredSectorsEvenAtZeroWindow",
+        "mathematics.jordan.FermionicCircleDomainTest#antiperiodicCircleHasNoZeroModeAndAClosedDisplayedPairSet",
+        "mathematics.jordan.FermionicCircleDomainTest#radiusIsExactAndNotANativeMetricChoice",
+        "mathematics.jordan.FermionicCircleDomainTest#badRadiusSpinSignsWindowsAndIncompleteDomainsAreRejected"
+      ],
+      "raw": "circle-periodic-0.json",
+      "mathematical_verdict": "CONDITIONAL_DECLARED_CIRCLE_SPIN_SPECTRUM",
+      "prior_record_sha256": "f00872c5c428e3110c4ce72022f7da75c2adb269550103996bafd62238f253d4",
+      "literal_task_specification": "Analyze periodic and antiperiodic S\u00b9 spin structures and exact zero-mode spectrum under a declared Dirac operator."
+    },
+    "T8357": {
+      "decision": "ACCEPT_CONDITIONAL_LITERAL_TASK",
+      "criteria": [
+        "The literal task expressly requests a separate conditional parity/orbifold branch",
+        "All four endpoint-sign choices carry operator, domain, parity/projectors and extra-premise declarations",
+        "Independent exact eigen-equations, endpoint projectors and boundary-form checks pass; the source document supplies the maximal-isotropic/self-adjoint argument"
+      ],
+      "methods": [
+        "mathematics.jordan.FermionicCircleDomainTest#fourOrbifoldEndpointDomainsHaveTheExactConditionalIndex",
+        "mathematics.jordan.FermionicCircleDomainTest#orbifoldProjectionIsExplicitAdditionalDataNotOrientation",
+        "mathematics.jordan.FermionicCircleDomainTest#equalAndOppositeEndpointCasesDoNotSilentlyShareASpectrum",
+        "mathematics.jordan.FermionicCircleDomainTest#conditionalModelCannotBeRelabelledNativeOrLoseItsDomain"
+      ],
+      "raw": "orbifold-1-1.json",
+      "mathematical_verdict": "CONDITIONAL_SEPARATE_ORBIFOLD_OPERATOR_AND_DOMAIN",
+      "prior_record_sha256": "5bebf50e8524d64d71825bfb2b12942440c4c3d4cad20caf09c196eeb26285c8",
+      "literal_task_specification": "Analyze S\u00b9/Z\u2082 parity projection as a separate conditional model. State boundary/domain data, action on spinors, surviving modes and added premise."
+    },
+    "T8365": {
+      "decision": "ACCEPT_CONDITIONAL_LITERAL_TASK",
+      "criteria": [
+        "Only the specified declared interval operator/domain receives this index",
+        "The analytic document states the domain, invertible principal symbol, finite interval/compact resolvent and kernel/adjoint-cokernel argument",
+        "All four index values are independently recomputed; an odd-circle spectator count is not relabelled a chiral index or native physical module"
+      ],
+      "methods": [
+        "mathematics.jordan.FermionicCircleDomainTest#fourOrbifoldEndpointDomainsHaveTheExactConditionalIndex",
+        "mathematics.jordan.FermionicResultContractTest#hashConsistentOrbifoldIndexDomainAndMatrixForgeriesFail",
+        "mathematics.jordan.FermionicCircleDomainTest#conditionalModelCannotBeRelabelledNativeOrLoseItsDomain"
+      ],
+      "raw": "orbifold-1-1.json",
+      "mathematical_verdict": "CONDITIONAL_INTERVAL_FREDHOLM_INDEX",
+      "prior_record_sha256": "a283c0d46044b91ab742dad5bca02feb62f2f1be71decb5f1fd186a81f0d24b1",
+      "literal_task_specification": "Compute index only for a defined elliptic operator, domain, spin structure and compactness/analytic hypotheses. Distinguish index from chirality count."
+    },
+    "T8294": {
+      "decision": "DEFER_UNCOMPLETED_REJECTION_INVENTORY",
+      "criteria": [
+        "The repaired independent C profiles genuinely pass1516 queue and380 history checks plus2801 constituent checks",
+        "A complete independent inventory tying every requested semantic mutant/rejection to its recomputed outcome is not yet established",
+        "Do not replace all rejected mutant outcomes with the current finite corpus or a generic passing score; the10 survived/2 uncovered production sites remain explicit in the mutation tasks"
+      ],
+      "prior_record_sha256": "6453c9a9bcefaca6663c3b6b77a01932289d4410941ad1cc2bf6c554ab0e3dd9",
+      "literal_task_specification": "Independently recompute queue traces, event counts, capacity formula and all rejected mutant outcomes."
+    }
+  },
+  "native_physical_arrows_newly_closed": 0,
+  "full_170_acceptance": false
+}

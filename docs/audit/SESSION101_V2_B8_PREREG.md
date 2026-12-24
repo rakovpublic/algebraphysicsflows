@@ -1,0 +1,19 @@
+# B8 prospective implementation packet
+
+Base:00401b1347f5ea2c267a30d9be703f498cd6bc5f. No active v2 Maven job observed. User24Dec2026 requires implementation first and full tests/regression only at session end.
+
+Planning window:T8361,T8362,T8363,T8366,T8368,T8370,T8383,T8384,T8388. This does not promise closure of every original task.
+
+Ready dependencies:existing ComplexOperatorAlgebra, FiniteComplexSpectralTriple, FiniteComplexRealStructure and exact Gaussian-rational matrix operations. Existing finite verifier checks antiunitary J=UK, standard KO signs, grading and order-zero/first-order conditions including adjoints. Extend it; do not introduce another algebra, general solver, native physical premise or a replacement status-only engine.
+
+Implementation:typed immutable finite spectral certificate on supplied H=C^n,n<=8,<=8 represented generators, entire finite Hilbert-space domain. Retain actual typed triple/J and export exact raw inputs and residual matrices. Positive relation verification and valid negative relation reports are separate from certificate validity. PREMISE_SUPPLIED provenance; never native fermionic/Spin/descent/index/anomaly closure. A second registered operation transports the actual finite data by a supplied unitary W, with D'=WDW*,a'=WaW*,gamma'=WgammaW*,U'=WUW^T. Preserve typed parent and exact residuals. This is basis covariance, not spatial/descent/index transport. Add a typed Boolean inspection consumer and integrate the existing catalog/sampler.
+
+Non-goals:do not solve Dirac moduli, synthesize representations or new general polynomial/ideal algorithms, supply physical carrier/spin/connection/domain inputs, infer an index from a finite kernel/queue, or replace the blocked native B7 route. Its positive-native flags remain false.
+
+Falsifiers:all eight KO dimensions; genuine imaginary coefficients; noncommutative positive first-order example versus failed first-order example; omitted-adjoint false positive; incorrect WUW* instead of WUW^T; nonunitary/dimension/parity/cap failures; fresh consistently rebound false verdicts/residuals/raw inputs/parents; immutable snapshots and pure validation; serialization; actual MathTool/AlgebraFlow discovery and all three new catalog entries. Independent Python recomputes Gaussian-rational residuals from observations, never Java expected answers. Observation controls are not production mutants.
+
+Historical scheduling before the09:47 update:commit implementation before Maven; freeze Java/controller during one targeted Maven run, bounded JVM<=1GiB and private target only. Planned ten new targeted test methods plus two narrowly selected existing complex spectral compatibility methods. Capture exact inputs/compiled manifests,12 actual method results and raw exports. No full focused suite, historical regression or broad independent sweep. Preserve any failed attempt before repair. No task promotion/full acceptance by count alone.
+
+24Dec09:47 policy supersession:all compilation/tests/checkers are deferred to the final gate. B8 implementation is committed; its in-flight compile was stopped with exit143 and no executed test methods. This is not an executed acceptance result.
+
+B9 next ready cluster:T8296,T8298,T8310–T8314,T8317,T8318,T8383–T8385,T8388. Extend existing reset algebra with an immutable rank-record producer and separate GEOMETRY/MATTER/WEYL/GAUGE/CONTENT/OTHER coefficient-level field-transfer audit. Reuse addressed polynomial maps and exact supplied-identity checking only; no equation solver, invented native map or tangent/fibre inference. Every field needs its own matching addresses and polynomial identity, and pointwise equality must not imply global preservation. Absent map/schema/post-state remain separate. Author typed-flow/falsifier/checker code, static diff review only, commit COMMITTED_UNVERIFIED, then continue ready work. The window is not a declaration that every listed original requirement closes.

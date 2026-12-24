@@ -1,0 +1,19 @@
+{
+ "task": "T7563",
+ "classes": [
+  "NATIVE",
+  "DERIVED",
+  "SOURCE_CONDITIONAL",
+  "CONDITIONAL",
+  "DECLARED",
+  "PREMISE_SUPPLIED",
+  "BY_CONSTRUCTION",
+  "FIXTURE",
+  "EXTERNAL_COMPARATOR"
+ ],
+ "strict_admissible": [
+  "NATIVE",
+  "DERIVED"
+ ],
+ "rule": "no PREMISE_SUPPLIED / FIXTURE / EXTERNAL_COMPARATOR object enters an arrow claimed NATIVE/DERIVED (T7705)"
+}

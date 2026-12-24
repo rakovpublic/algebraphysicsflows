@@ -1,0 +1,3025 @@
+{
+  "profile": "S101_SCOPED_STATIC_ARTIFACTS_NOT_FULL_ACCEPTANCE",
+  "total": 601,
+  "passed": 601,
+  "checks": [
+    {
+      "id": "preflight.missing_recomputed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "preflight.extra_recomputed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "preflight.content_recomputed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "preflight.modes_recomputed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "preflight.same_Java_subtree",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.absent.mathematics-coverage.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.absent.pax_global_header",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored..gitattributes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/ARCHITECTURE_INVENTORY_S97.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/ARCH_REMEDIATION_S97.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/AUTHOR_DECISIONS_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/CORRECTIONS_S97.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/DEPENDENCY_DIAGRAM_S97.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/MAVEN_S97.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/PROVENANCE_S97.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/RULEBOOK_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/SST96_LAYERED_STRUCTURAL_THEOREM.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/SST97_GATES.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/SST98_GATES.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/SST99_GATES.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/TASK_PLAN_S97.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/CHECK_INDEPENDENT97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/MAVEN_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/RELEASE_PLAN_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/TASK7551_PLUS_TASK_LEDGER.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/TELEMETRY97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/VERIFY97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/evidence97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/ARCHITECTURE_INVENTORY_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/ARCH_REMEDIATION_PLAN_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/AUDIT_INPUTS_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/BASELINE_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/BUNDLE_S96.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/CORRECTION_REGISTER_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/DISCLOSURE_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/ERRATA_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/FREEZE_DATA97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/MERGE_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/PR-GATE-32.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/PROVENANCE_SCHEMA_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/SNAPSHOT_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/TASK_PLAN_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/evidence/session97/preregistration/UNITS_S97.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/inputs/Session92_audit.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/inputs/Session93_audit.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/audit/inputs/Session96_audit.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/prompts/SESSION93_PROMPT_T6871-T7040.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/prompts/SESSION94_PROMPT_T7041-T7210.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored.docs/prompts/SESSION97_PROMPT_T7551-T7720.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_content..gitignore",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_then_regenerated.docs/CROSS_DOMAIN_OPERATION_CATALOG.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_then_regenerated.docs/MATHEMATICS_COVERAGE.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_then_regenerated.mathematics-coverage/concepts-02.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_then_regenerated.mathematics-coverage/concepts-03.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_then_regenerated.mathematics-coverage/concepts-04.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_then_regenerated.mathematics-coverage/concepts-05.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_then_regenerated.mathematics-coverage/index.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.absence_branch.FRAME_AND_TENSOR_ABSENT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.absence_branch.SOURCE_FRAME_DATA_ABSENT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.absence_branch.OCCUPANCY_TENSOR_ABSENT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.frame_shape_guard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.frame_unit_guard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.equality_branch",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.no_prestate_fallback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.transport_absence_typed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.post_tangency_separate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.uniform_comparator_provenance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.bridge_tie_guard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.no_shortest_helper_calls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.no_hidden_true_queue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.no_tie_first_choice",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.history_rejects_missing_policy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.candidate_word_not_events",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.no_field_content_equivalence_overclaim",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.no_timing_instruction",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.no_finality_claim",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.pipeline_no_history_fabrication",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lexical.delimiters.OccupancySelectionTheory.java",
+      "pass": true,
+      "detail": "not compilation"
+    },
+    {
+      "id": "lexical.no_trailing_whitespace.OccupancySelectionTheory.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lexical.delimiters.S100Results.java",
+      "pass": true,
+      "detail": "not compilation"
+    },
+    {
+      "id": "lexical.no_trailing_whitespace.S100Results.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lexical.delimiters.S100SystemBridge.java",
+      "pass": true,
+      "detail": "not compilation"
+    },
+    {
+      "id": "lexical.no_trailing_whitespace.S100SystemBridge.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lexical.delimiters.EventResults.java",
+      "pass": true,
+      "detail": "not compilation"
+    },
+    {
+      "id": "lexical.no_trailing_whitespace.EventResults.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lexical.delimiters.CompactificationCascadeTheory.java",
+      "pass": true,
+      "detail": "not compilation"
+    },
+    {
+      "id": "lexical.no_trailing_whitespace.CompactificationCascadeTheory.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lexical.delimiters.Session100Pipeline.java",
+      "pass": true,
+      "detail": "not compilation"
+    },
+    {
+      "id": "lexical.no_trailing_whitespace.Session100Pipeline.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lexical.delimiters.Session101SafeguardsTest.java",
+      "pass": true,
+      "detail": "not compilation"
+    },
+    {
+      "id": "lexical.no_trailing_whitespace.Session101SafeguardsTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lexical.delimiters.Session100CriticalDerivationTest.java",
+      "pass": true,
+      "detail": "not compilation"
+    },
+    {
+      "id": "lexical.no_trailing_whitespace.Session100CriticalDerivationTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P18.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P18.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P19.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P19.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P20.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P20.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P21.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P21.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P22.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P22.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P23.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P23.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P24.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P24.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P25.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P25.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P26.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P26.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P27.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P27.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P28.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P28.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P29.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P29.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P30.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P30.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P31.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P31.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P32.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P32.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P113.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P113.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P114.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P114.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P115.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P115.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P116.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P116.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P117.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P117.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P118.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P118.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P119.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P119.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P120.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P120.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P121.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P121.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P122.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P122.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P123.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P123.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P124.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P124.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P125.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P125.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P126.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P126.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P127.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P127.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P128.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P128.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P129.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P129.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P130.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P130.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P131.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P131.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P132.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P132.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P133.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P133.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P134.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P134.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P135.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P135.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P136.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P136.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P137.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P137.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P138.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P138.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P139.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P139.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P140.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P140.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P150.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P150.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P151.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P151.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P153.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P153.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P214.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P214.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P215.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P215.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P216.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P216.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P217.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P217.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P218.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P218.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P219.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P219.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P220.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P220.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P635.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P635.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P636.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P636.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P637.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P637.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P638.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P638.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P653.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P653.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P654.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P654.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P655.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P655.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P656.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P656.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P657.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P657.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P658.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P658.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P659.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P659.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P660.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P660.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P661.xml_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P661.text_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source_bytes.CCDR_v7_10_EN.docx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source_bytes.Synthesis_v3_9_EN.docx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "governance.rules_exact_ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "governance.locks_exact_ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "governance.AD_collisions_preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "governance.no_fabricated_author_answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "math.scope_passed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "math.not_Java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "math.not_P7_matrix_run",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.contiguous_170",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.unique_assertions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8231",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8232",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8233",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8234",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8235",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8236",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8237",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8238",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8239",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8240",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8241",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8242",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8243",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8244",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8245",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8246",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8247",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8248",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8249",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8250",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8251",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8252",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8253",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8254",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8255",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8257",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8258",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8259",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8260",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8261",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8262",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8263",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8264",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8265",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8266",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8267",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8268",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8269",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8270",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8271",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8272",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8273",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8274",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8275",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8276",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8277",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8278",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8279",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8280",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8281",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8282",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8283",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8284",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8285",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8286",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8287",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8288",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8289",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8290",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8291",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8292",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8293",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8294",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8295",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8296",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8297",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8298",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8299",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8300",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8301",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8302",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8303",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8304",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8305",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8306",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8307",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8308",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8309",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8310",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8311",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8312",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8313",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8314",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8315",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8316",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8317",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8318",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8319",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8320",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8321",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8322",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8323",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8324",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8325",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8326",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8327",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8328",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8329",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8330",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8331",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8332",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8333",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8334",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8335",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8336",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8337",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8338",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8339",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8340",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8341",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8342",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8343",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8344",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8345",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8346",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8347",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8348",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8349",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8350",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8351",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8352",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8353",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8354",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8355",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8356",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8357",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8358",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8359",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8360",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8361",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8362",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8363",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8364",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8365",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8366",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8367",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8368",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8369",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8370",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8371",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8372",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8373",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8374",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8375",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8376",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8377",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8378",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8379",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8380",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8381",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8382",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8383",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8384",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8385",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8386",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8387",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8388",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8389",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8390",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8391",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8392",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8393",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8394",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8395",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8396",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8397",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8398",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8399",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.hash.T8400",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.no_full_completion_claim",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "release.partial",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "release.mutations_not_fabricated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.real_production_not_input_cases",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.all_area_gate_not_claimed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.round2_actual_statuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.retests_not_double_counted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.statuses_reconciled",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-001",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-002",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-003",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-004",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-005",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-006",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-007",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-008",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-009",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-010",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-011",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-012",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-013",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-016",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-025",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-026",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-027",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-028",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-029",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-030",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-031",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-032",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-033",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-034",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-035",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-036",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-037",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-038",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-039",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-040",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-041",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-042",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-043",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-044",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-045",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-046",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-047",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-048",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-049",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-050",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-051",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-052",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-053",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-054",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-055",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-056",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-057",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-058",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-059",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-060",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-061",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-062",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-063",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-064",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-065",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-066",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-067",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-068",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-069",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-070",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-071",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-072",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-073",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-074",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-075",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-076",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-077",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-078",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-079",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-080",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-081",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-082",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-083",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-084",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-085",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-086",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-087",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-088",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutation.source_bound.S101-PIT-R1-089",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "release.CI_NOT_RUN",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "maven.focused_actual_exit_zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "maven.focused_41_pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "maven.new_typed_slice_16_pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "maven.input_cases_not_code_mutants",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "maven.regressions_not_misreported_all_green",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "maven.baseline_NPE_reproduced",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "maven.regression_errors_explicit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/DerivationIdentity.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/UpdateLaw.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/LocalTransitionRequest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/TransitionState.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/ResetDifferentialInput.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/ResetDifferentialCertificate.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/algebra/concrete/NativeLocalDynamicsAlgebra.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/algebra/concrete/NativeResetDifferentialAlgebra.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/test/java/mathematics/jordan/NativeTransitionAndResetTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/maven101.sh",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/coverage101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/verify_session101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/check_independent101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/test/java/mathematics/jordan/Session101SafeguardsTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/SpectralFlagRequest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/SpectralFlag.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/SpectralRestrictionRequest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/SpectralRestrictionCertificate.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/test/java/mathematics/jordan/SpatialSpectralFlagTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/check_spectral_wave101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/linear/SymmetricTensorSelection.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/test/java/mathematics/jordan/AlgebraicSpectralFlagTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/check_algebraic_spectral101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/ResetStateRequest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/ResetStateCertificate.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/test/java/mathematics/jordan/ResetStateTransportTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/check_reset_state101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.mathematics-coverage/concepts-00.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.mathematics-coverage/concepts-01.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.mathematics-coverage/concepts-02.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.mathematics-coverage/concepts-03.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.mathematics-coverage/concepts-04.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.mathematics-coverage/concepts-05.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.mathematics-coverage/index.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/test/resources/mathematics/concrete-catalog.tsv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/EventQueuePolicy.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/ContentTransferRequest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/ContentTransferCertificate.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/CascadeStepRequest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/topology/CompactificationCascadeTheory.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/algebra/concrete/CompactificationCascadeAlgebra.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/test/java/mathematics/jordan/LocalQueueEventTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/check_queue_event101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/mutations101.sh",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/check_history_domain101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "registry.native_families_exact_fourteen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "registry.two_new_algebras",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "registry.existing_cascade_exact_fifteen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "registry.scoped_three_families_twenty_nine",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "registry.no_duplicate_runtime_ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "waveB.actual_Maven53",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "waveB.observations_independently_verified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "waveB.historical_frontier_preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "algebraic.historical_actual_Maven64",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "algebraic.independent_actual_certificates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "algebraic.current_rational_and_G7_certificates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "algebraic.implementation_frontier_closed_not_native",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "reset.historical_actual_Maven76",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "reset.independent_actual_parent_and_child",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "reset.historical_current_source.RESET_WAVE_ALGEBRAIC_INDEPENDENT_S101.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "reset.historical_current_source.RESET_WAVE_RATIONAL_G7_INDEPENDENT_S101.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "reset.scoped_historical_wave_not_native",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "queue.current_actual_Maven93",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "queue.independent_actual_certificates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "queue.fresh_current_source.QUEUE_WAVE_RESET_INDEPENDENT_S101.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "queue.fresh_current_source.QUEUE_WAVE_ALGEBRAIC_INDEPENDENT_S101.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "queue.fresh_current_source.QUEUE_WAVE_RATIONAL_G7_INDEPENDENT_S101.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "queue.historical_scoped_wave_not_native",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "queue.current_checks_and_refs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "queue.no_global_source_nonexistence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "history.current_actual_Maven103",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "history.exact_independent_words",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "history.fresh_current_source.HISTORY_WAVE_QUEUE_INDEPENDENT_S101.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "history.fresh_current_source.HISTORY_WAVE_RESET_INDEPENDENT_S101.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "history.fresh_current_source.HISTORY_WAVE_ALGEBRAIC_INDEPENDENT_S101.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "history.fresh_current_source.HISTORY_WAVE_RATIONAL_G7_INDEPENDENT_S101.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "history.current_total_and_refs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "history.scoped_wave_not_native",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "history.no_full_physical_intertwiner_or_finality",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "coverage.complete_snapshot.mathematics-coverage/concepts-00.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "coverage.complete_snapshot.mathematics-coverage/concepts-01.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "coverage.complete_snapshot.mathematics-coverage/concepts-02.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "coverage.complete_snapshot.mathematics-coverage/concepts-03.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "coverage.complete_snapshot.mathematics-coverage/concepts-04.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "coverage.complete_snapshot.mathematics-coverage/concepts-05.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "coverage.complete_snapshot.mathematics-coverage/index.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "coverage.complete_snapshot.groupimp/src/test/resources/mathematics/concrete-catalog.tsv",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "full_acceptance": false,
+  "verifier_executes_java": false,
+  "java_tests_recorded": 103,
+  "historical_focused_profiles": [
+    41,
+    53,
+    64,
+    76,
+    93
+  ],
+  "production_mutants_tested": 87,
+  "production_mutants_required": 80,
+  "all_rule_positive_negative_runtime_tests": false
+}

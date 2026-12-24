@@ -1,6 +1,8 @@
 package mathematics.linear;
 
 import mathematics.numbers.Rational;
+import mathematics.calculus.Polynomial;
+import java.io.Serializable;
 
 import java.math.BigInteger;
 import java.util.*;
@@ -114,6 +116,88 @@ public final class SymmetricTensorSelection {
         return new Spectrum(n, cp, sq, lo, hi, lm, mult, distinct, diag, real, e, in, deg); }
     static BigInteger sqIntegerLead(Rational[] p) { BigInteger l = BigInteger.ONE; for (Rational x : p) l = l.divide(l.gcd(x.denominator())).multiply(x.denominator()); Rational lead = p[p.length - 1].multiply(Rational.of(l)); return lead.numerator().abs().max(BigInteger.ONE); }
     static BigInteger floor(Rational x) { BigInteger[] qr = x.numerator().divideAndRemainder(x.denominator()); return x.signum() < 0 && qr[1].signum() != 0 ? qr[0].subtract(BigInteger.ONE) : qr[0]; }
+
+    /** An actual declared computational-budget boundary, not a mathematical no-go. */
+    public static final class SpectralLimit extends RuntimeException {
+        private static final long serialVersionUID=1L;
+        SpectralLimit(String message){super(message);}
+    }
+    public static final int DEFAULT_ISOLATION_BUDGET=16384;
+    public static final class RootInterval implements Serializable {
+        private static final long serialVersionUID=1L;
+        public final Rational lower,upper;
+        public final int multiplicity;
+        private RootInterval(Rational l,Rational h,int m){lower=l;upper=h;multiplicity=m;}
+        @Override public String toString(){return "("+lower+","+upper+"]:"+multiplicity;}
+    }
+    /** E(alpha)=sum_j coefficients[j]*alpha^j, with alpha the chosen isolated root of squareFree.
+     * Columns of E(alpha) span its entire eigenspace. No basis or preferred line is selected. */
+    public static final class AlgebraicResolution implements Serializable {
+        private static final long serialVersionUID=1L;
+        public final Polynomial characteristic,squareFree;
+        public final int dimension,isolationIntervals;
+        private final List<RootInterval> roots;
+        private final List<RationalMatrix> coefficients;
+        private AlgebraicResolution(Polynomial cp,Polynomial q,int n,int work,List<RootInterval> r,List<RationalMatrix> c){
+            characteristic=cp;squareFree=q;dimension=n;isolationIntervals=work;
+            roots=Collections.unmodifiableList(new ArrayList<>(r));coefficients=Collections.unmodifiableList(new ArrayList<>(c));
+        }
+        public List<RootInterval> roots(){return roots;}
+        public List<RationalMatrix> projectorCoefficients(){return coefficients;}
+        public Polynomial projectorEntry(int row,int column){Rational[] p=new Rational[coefficients.size()];for(int k=0;k<p.length;k++)p[k]=coefficients.get(k).get(row,column);return new Polynomial(p);}
+        public ProjectorSum sum(List<Integer> indices){return new ProjectorSum(this,indices);}
+        public String canonical(){return characteristic+";sf="+squareFree+";roots="+roots+";E="+coefficients;}
+    }
+    /** Exact matrix entry sum_{i in indices} E(alpha_i); distinct indexed root evaluations need no common primitive field. */
+    public static final class ProjectorSum implements Serializable {
+        private static final long serialVersionUID=1L;
+        public final AlgebraicResolution resolution;
+        public final int rank;
+        private final List<Integer> indices;
+        private ProjectorSum(AlgebraicResolution r,List<Integer> ids){
+            resolution=r;List<Integer> copy=new ArrayList<>(ids);int total=0,last=-1;
+            for(Integer i:copy){if(i==null||i<=last||i>=r.roots.size())throw new IllegalArgumentException("ordered distinct root indices required");last=i;total+=r.roots.get(i).multiplicity;}
+            indices=Collections.unmodifiableList(copy);rank=total;
+        }
+        public List<Integer> rootIndices(){return indices;}
+        @Override public String toString(){return "sum E(alpha_i), i="+indices+", rank="+rank;}
+    }
+    private static void spectralBits(Rational x,int max,String stage){if(x==null)throw new IllegalArgumentException("null coefficient");if(x.numerator().bitLength()>max||x.denominator().bitLength()>max)throw new SpectralLimit(stage+" coefficient bit budget "+max+" exceeded");}
+    public static AlgebraicResolution algebraicResolution(Rational[][] g,Rational[][] u){return algebraicResolution(g,u,DEFAULT_ISOLATION_BUDGET);}
+    /** Reuses the established characteristic/Sturm engine. Square-free derivative-chain factors avoid endpoint errors at repeated rational roots. */
+    public static AlgebraicResolution algebraicResolution(Rational[][] g,Rational[][] u,int intervalBudget){
+        if(g==null||u==null||g.length==0||g.length!=u.length||intervalBudget<1)throw new IllegalArgumentException("nonempty compatible tensors and positive budget required");
+        int n=g.length;if(n>32)throw new SpectralLimit("spatial dimension budget32 exceeded");
+        for(Rational[][] a:new Rational[][][]{g,u})for(Rational[] row:a){if(row==null||row.length!=n)throw new IllegalArgumentException("square tensors required");for(Rational x:row)spectralBits(x,4096,"input");}
+        Rational[][] a=sharp(g,u);Rational[] cp=charPoly(a);for(Rational x:cp)spectralBits(x,131072,"characteristic");
+        Rational[] sq=monic(quotient(cp,gcd(cp,der(cp))));int d=sq.length-1;
+        if(!isZero(evalAt(sq,a)))throw new IllegalStateException("self-adjoint square-free annihilator failed");
+        List<Rational[]> st=sturm(sq);Rational bound=cauchy(sq);
+        if(variations(st,bound.negate())-variations(st,bound)!=d)throw new IllegalStateException("self-adjoint spectrum not real");
+        List<Rational[]> chain=new ArrayList<>();Rational[] current=cp;
+        while(current.length>1){chain.add(monic(quotient(current,gcd(current,der(current)))));current=gcd(current,der(current));}
+        Deque<Rational[]> pending=new ArrayDeque<>();pending.push(new Rational[]{bound.negate(),bound});List<RootInterval> roots=new ArrayList<>();int work=0,total=0;
+        while(!pending.isEmpty()){
+            if(++work>intervalBudget)throw new SpectralLimit("isolation interval budget "+intervalBudget+" exceeded after "+(work-1)+" processed intervals");
+            Rational[] box=pending.pop();int count=variations(st,box[0])-variations(st,box[1]);if(count==0)continue;
+            if(count==1){int m=0;for(Rational[] f:chain)if(count(f,box[0],box[1])==1)m++;if(m<1)throw new IllegalStateException("missing root multiplicity");roots.add(new RootInterval(box[0],box[1],m));total+=m;}
+            else{Rational mid=box[0].add(box[1]).divide(Rational.of(2));pending.push(new Rational[]{mid,box[1]});pending.push(new Rational[]{box[0],mid});}
+        }
+        if(total!=n||roots.size()!=d)throw new IllegalStateException("incomplete real spectrum");
+        Polynomial q=new Polynomial(sq),r0=q,r1=q.derivative(),s0=Polynomial.ZERO,s1=Polynomial.ONE;
+        while(r1.degree()>=0){Polynomial quotient=r0.quotient(r1),rem=r0.remainder(r1),next=s0.subtract(quotient.multiply(s1));r0=r1;r1=rem;s0=s1;s1=next;}
+        if(r0.degree()!=0)throw new IllegalStateException("square-free derivative not invertible");
+        Polynomial inverse=s0.scale(O.divide(r0.coefficient(0))).remainder(q);
+        List<Rational[][]> powers=new ArrayList<>();powers.add(identity(n));for(int k=1;k<d;k++)powers.add(mul(powers.get(k-1),a));
+        Rational[][][] divided=new Rational[d][][];for(int j=0;j<d;j++){divided[j]=zero(n,n);for(int k=j+1;k<=d;k++)divided[j]=add(divided[j],powers.get(k-1-j),sq[k]);}
+        Rational[][][] out=new Rational[d][][];for(int k=0;k<d;k++)out[k]=zero(n,n);
+        for(int i=0;i<n;i++)for(int j=0;j<n;j++){
+            Rational[] p=new Rational[d];for(int k=0;k<d;k++)p[k]=divided[k][i][j];Polynomial e=new Polynomial(p).multiply(inverse).remainder(q);
+            for(int k=0;k<d;k++){out[k][i][j]=e.coefficient(k);}
+        }
+        List<RationalMatrix> matrices=new ArrayList<>();for(Rational[][] m:out)matrices.add(new RationalMatrix(m));
+        return new AlgebraicResolution(new Polynomial(cp),q,n,work,roots,matrices);
+    }
 
     // -------------------------------------------------------------------------------------------- frames, Rayleigh, strata
     /** Rows of frame are vectors; checks g(e_a, e_b) = delta_ab exactly. */

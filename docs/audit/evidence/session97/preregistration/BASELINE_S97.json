@@ -1,0 +1,39 @@
+{
+ "task": "T7555",
+ "at": "S97-MERGE",
+ "verify_session96": {
+  "checks": "152/152",
+  "mutants": "74/74",
+  "exit": 0
+ },
+ "check_independent96": {
+  "checks": "25/25",
+  "exit": 0
+ },
+ "maven": [
+  {
+   "chunk": "focused",
+   "exit": 0,
+   "seconds": 514
+  },
+  {
+   "chunk": "s95",
+   "exit": 0,
+   "seconds": 312
+  },
+  {
+   "chunk": "s94",
+   "exit": 0,
+   "seconds": 1097
+  },
+  {
+   "chunk": "s88_93",
+   "exit": 0,
+   "seconds": 446
+  }
+ ],
+ "not_reproduced": [
+  "s80_86 and s70_79 baseline chunks were interrupted by a sandbox mount outage (~21:50-22:18 UTC); the S96 counts 57/0 and 69/0 are INHERITED, and the S97 regression re-runs both chunks"
+ ],
+ "reproduced_vs_inherited": "focused/s95/s94/s88_93 REPRODUCED at S97-MERGE; s80_86/s70_79 INHERITED at baseline (re-run at S97 head, see MAVEN_S97.json)"
+}

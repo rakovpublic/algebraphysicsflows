@@ -88,17 +88,55 @@ public final class OccupancySelectionTheory {
         return new SelectionSubspaceResult(op, DerivationProvenance.CONDITIONAL, st, Arrays.asList(provenanceNote, "spectral statements on the spatial slice (C54)"), OCC_QUOTES, c.map(),
                 CertifiedResult.h().put("multiplicity by exact gcd chain", true).put("diagonalisable (square-free part annihilates U#)", sp.diagonalisable).map()); }
 
-    /** Source-frame selection: frame == null -> SOURCE_FRAME_DATA_ABSENT. */
-    public static SourceFrameSelectionResult sourceFrame(String op, Rational[][] g, Rational[][] u, Rational[][] frame, String frameProvenance) { CertifiedResult.C c = CertifiedResult.c().put("readings", Arrays.asList("FIXED_SOURCE_FRAME", "ALL_UNIT_DIRECTIONS", "EIGENFRAME"));
-        if (frame == null || u == null) return new SourceFrameSelectionResult(op, DerivationProvenance.CONDITIONAL, "SOURCE_FRAME_DATA_ABSENT[the Q99-3.7.1a adapted frame is not supplied as data" + (u == null ? "; U not computable" : "") + "; q_frame NOT_COMPUTABLE]",
-                Collections.singletonList("source frame of Q99-3.7.1a not supplied"), Arrays.asList("Q99-3.7.1a", "Q99-3.7.2s"), c.map(), CertifiedResult.h().na("frame").map());
-        boolean on = SymmetricTensorSelection.gOrthonormal(g, frame), eig = SymmetricTensorSelection.eigenframe(u, frame); Rational[] vals = SymmetricTensorSelection.frameValues(u, frame);
+    /** Pure tensor consistency and type-boundary check;no source law or execution identity is allocated. */
+    static boolean validOccupancyTensor(S100Results.OccupancyTensorResult r) {
+        if (r.i("n") < 1 || !Arrays.asList(KERNELS).contains(r.s("kernel")) || !Arrays.asList("SIGNED","POSITIVE_MEASURE").contains(r.s("measure_branch"))) return false;
+        if (r.status().startsWith("OCCUPANCY_TENSOR_NOT_COMPUTABLE")) return !r.has("U") && "SOURCE_FAITHFUL".equals(r.s("kernel"));
+        if (!r.status().startsWith("OCCUPANCY_TENSOR[") || !(r.certificate().get("U") instanceof Rational[][])) return false;
+        Rational[][] u=(Rational[][])r.certificate().get("U");if (u.length!=r.i("n")) return false;
+        for (Rational[] row:u) if (row==null || row.length!=u.length) return false;
+        Rational tr=SymmetricTensorSelection.trace(u);
+        return SymmetricTensorSelection.symmetric(u) && r.z("symmetric") && r.z("trace_identity") && tr.equals(r.q("trace")) && tr.equals(r.q("S_total"));
+    }
+    /** Recompute actual frame mathematics rather than trust caller-supplied success booleans. */
+    static boolean validSourceFrame(SourceFrameSelectionResult r) {
+        Object go=r.certificate().get("g"),uo=r.certificate().get("U"),fo=r.certificate().get("frame");
+        if (!(go instanceof Rational[][]) || !(uo instanceof Rational[][]) || !(fo instanceof Rational[][])) return false;
+        Rational[][] g=(Rational[][])go,u=(Rational[][])uo,f=(Rational[][])fo;int n=g.length;
+        if (n<1 || u.length!=n || f.length!=n) return false;
+        for (int i=0;i<n;i++) if(g[i]==null||u[i]==null||f[i]==null||g[i].length!=n||u[i].length!=n||f[i].length!=n)return false;
+        if (!SymmetricTensorSelection.positiveDefinite(g) || !SymmetricTensorSelection.symmetric(u) || !SymmetricTensorSelection.gOrthonormal(g,f)) return false;
+        Rational[] vals=SymmetricTensorSelection.frameValues(u,f);Rational min=vals[0];for(Rational x:vals)if(x.compareTo(min)<0)min=x;
+        List<Integer> axes=new ArrayList<>();for(int i=0;i<n;i++)if(vals[i].equals(min))axes.add(i);
+        Spectrum sp=SymmetricTensorSelection.spectrum(g,u);boolean eig=SymmetricTensorSelection.eigenframe(u,f),attains=sp.exact()&&min.equals(sp.lambdaMin),bound=sp.exact()?min.compareTo(sp.lambdaMin)>=0:min.compareTo(sp.lo)>0;
+        return r.z("frame_g_orthonormal") && r.z("rayleigh_bound_holds")==bound && bound && r.z("eigenframe")==eig
+            && r.z("frame_attains_lambda_min")==attains && r.i("q_frame")==axes.size() && r.i("q_sel")==sp.multiplicity
+            && r.q("frame_min").equals(min) && r.s("lambda_min").equals(sp.lambdaMinForm()) && Arrays.equals(r.rats("frame_values"),vals) && r.list("argmin_frame_axes").equals(axes)
+            && r.s("reading").equals(eig?"EIGENFRAME":"FIXED_SOURCE_FRAME") && r.z("q_frame_identified_with_q_sel")== (eig&&attains&&axes.size()==sp.multiplicity);
+    }
+
+    /** S101 C63/C64: absence states are independent; a non-eigenframe may attain lambda_min. */
+    public static SourceFrameSelectionResult sourceFrame(String op, Rational[][] g, Rational[][] u, Rational[][] frame, String frameProvenance) { CertifiedResult.C c = CertifiedResult.c().put("readings", Arrays.asList("FIXED_SOURCE_FRAME", "ALL_UNIT_DIRECTIONS", "EIGENFRAME"))
+                .put("frame_supplied", frame != null).put("tensor_supplied", u != null);
+        if (frame == null || u == null) {
+            String missing = frame == null && u == null ? "FRAME_AND_TENSOR_ABSENT" : frame == null ? "SOURCE_FRAME_DATA_ABSENT" : "OCCUPANCY_TENSOR_ABSENT";
+            return new SourceFrameSelectionResult(op, DerivationProvenance.CONDITIONAL, missing + "[q_frame NOT_COMPUTABLE; no default frame or tensor]",
+                    Collections.singletonList(missing), Arrays.asList("Q99-3.7.1a", "Q99-3.7.2s"), c.map(), CertifiedResult.h().na("frame/tensor selection").map()); }
+        if (g == null || g.length == 0 || frame.length != g.length || u.length != g.length) throw MathFailure.invalid("complete spatial frame, metric and tensor dimensions must agree");
+        for (int a = 0; a < g.length; a++) if (g[a] == null || u[a] == null || frame[a] == null || g[a].length != g.length || u[a].length != g.length || frame[a].length != g.length)
+            throw MathFailure.invalid("square spatial metric/tensor and complete frame required");
+        if (!SymmetricTensorSelection.positiveDefinite(g) || !SymmetricTensorSelection.symmetric(u)) throw MathFailure.invalid("positive-definite spatial metric and symmetric tensor required");
+        boolean on = SymmetricTensorSelection.gOrthonormal(g, frame);
+        if (!on) throw MathFailure.invalid("source frame is not g-orthonormal; Rayleigh comparison requires unit axes");
+        // In a g-orthonormal complete frame,the existing bilinear diagonalization test is exactly U*v=lambda*g*v.
+        boolean eig = SymmetricTensorSelection.eigenframe(u, frame); Rational[] vals = SymmetricTensorSelection.frameValues(u, frame);
+        c.put("g",SymmetricTensorSelection.copy(g)).put("U",SymmetricTensorSelection.copy(u)).put("frame",SymmetricTensorSelection.copy(frame));
         Rational mn = vals[0]; for (Rational x : vals) if (x.compareTo(mn) < 0) mn = x; List<Integer> arg = new ArrayList<>(); for (int a = 0; a < vals.length; a++) if (vals[a].equals(mn)) arg.add(a);
         Spectrum sp = SymmetricTensorSelection.spectrum(g, u); boolean rayleigh = sp.exact() ? mn.compareTo(sp.lambdaMin) >= 0 : mn.compareTo(sp.lo) > 0; boolean attains = sp.exact() && mn.equals(sp.lambdaMin);
         c.put("frame_provenance", frameProvenance).put("frame_g_orthonormal", on).put("frame_values", vals).put("frame_min", mn).put("argmin_frame_axes", arg).put("q_frame", arg.size()).put("q_sel", sp.multiplicity)
                 .put("lambda_min", sp.lambdaMinForm()).put("rayleigh_bound_holds", rayleigh).put("frame_attains_lambda_min", attains).put("eigenframe", eig).put("reading", eig ? "EIGENFRAME" : "FIXED_SOURCE_FRAME")
                 .put("q_frame_identified_with_q_sel", eig && attains && arg.size() == sp.multiplicity);
-        String st = "SOURCE_FRAME_SELECTION[q_frame = " + arg.size() + ", q_sel = " + sp.multiplicity + "; " + (eig ? "eigenframe: frame axes " + (attains ? "span E_min" : "do not attain lambda_min") : "not an eigenframe: frame minimum " + mn + " > lambda_min " + sp.lambdaMinForm() + " (Rayleigh)") + "]";
+        String st = "SOURCE_FRAME_SELECTION[q_frame = " + arg.size() + ", q_sel = " + sp.multiplicity + "; " + (eig ? "eigenframe: frame axes " + (attains ? "span E_min" : "do not attain lambda_min") : "not an eigenframe: frame minimum " + mn + (attains ? " = lambda_min " : " > lambda_min ") + sp.lambdaMinForm() + " (Rayleigh; equality iff an admissible axis lies in E_min)") + "]";
         return new SourceFrameSelectionResult(op, DerivationProvenance.CONDITIONAL, st, Arrays.asList("frame " + frameProvenance, "admissible-frame hypothesis required to identify q_frame with q_sel (C53)"), Arrays.asList("Q99-3.7.1a", "Q99-3.7.2s"), c.map(),
                 CertifiedResult.h().put("g-orthonormal frame", on).put("Rayleigh bound", rayleigh).map()); }
 
@@ -188,7 +226,7 @@ public final class OccupancySelectionTheory {
         rows.add(mapOf("reading", "generic spectral (q_sel = 1)", "verdict", m == 1 ? "CONSISTENT[q_sel = 1 = q_source]" : "NOT_APPLICABLE[q_sel = " + m + "]"));
         rows.add(mapOf("reading", "SINGLE completion", "verdict", m == 1 ? "CONSISTENT" : "NON_UNIQUE_CHOICE[S^" + (m - 1) + "; no source tie-break]"));
         rows.add(mapOf("reading", "PROJECTOR completion", "verdict", m == 1 ? "CONSISTENT" : "HARD_CORE_TENSION[q_metric = " + m + " > q_source = 1]"));
-        rows.add(mapOf("reading", "burst (sequential rank-one events)", "verdict", "HARD_CORE_INDISTINGUISHABLE[burst: q_burst events of rank one; carrier-level indistinguishable from direct T^q]"));
+        rows.add(mapOf("reading", "burst (sequential rank-one events)", "verdict", "FIELD_CONTENT_COMPARISON_ONLY[sequential circle and torus zero-mode field counts may agree; no full reset intertwining/equivalence certificate]"));
         rows.add(mapOf("reading", "full native reset", "verdict", "HARD_CORE_UNTESTABLE[full reset absent (AD-214)]"));
         CertifiedResult.C c = CertifiedResult.c().put("q_source", 1).put("q_source_provenance", "HARD_CORE").put("q_sel", m).put("rows", rows).put("hard_core_derived", false);
         return new HardCoreTestResult(op, DerivationProvenance.HARD_CORE, "HARD_CORE_TEST[q_source = 1 (HARD_CORE, Q99-3.7.1a); q_sel = " + m + (m == 1 ? ": consistent" : ": SINGLE non-unique, PROJECTOR tension") + "]",

@@ -1,0 +1,26 @@
+{
+ "task": "T7554",
+ "merge": {
+  "ref": "S97-MERGE",
+  "sha": "52d928a478d073b9e2e849e409e8f1a34c014b1b",
+  "tree": "6f7b32e112859c52d0aa1a624c796512f5c33e66",
+  "parents": [
+   "388a89f0fd98c96a3d5cbf55e5d64b3bfadae069",
+   "9dfcbf5a8fb8f1ddb8fdd6ca8926a23af9f43a7f"
+  ],
+  "date": "2026-12-20 21:06:13 +0000",
+  "subject": "S97-MERGE: two-parent reconciliation of S96-FINAL 388a89f0 and live public head 9dfcbf5a ('upd'); tree = S96-FINAL tree: restores .gitattributes, SST96 theorem, Session92/93 audit inputs, S93/S94 prom"
+ },
+ "strategy": "git merge -s ours (tree = S96-FINAL tree; second parent = live public head)",
+ "parents_expected": [
+  "388a89f0fd98c96a3d5cbf55e5d64b3bfadae069",
+  "9dfcbf5a8fb8f1ddb8fdd6ca8926a23af9f43a7f"
+ ],
+ "tree_equals_S96_FINAL_tree": true,
+ "restored_paths": [
+  ".gitattributes",
+  "docs/audit/SST96_LAYERED_STRUCTURAL_THEOREM.md"
+ ],
+ "pax_global_header_after_merge": false,
+ "monolith_tracked_after_merge": false
+}

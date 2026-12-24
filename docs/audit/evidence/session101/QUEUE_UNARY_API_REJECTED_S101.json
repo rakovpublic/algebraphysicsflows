@@ -1,0 +1,14 @@
+{
+  "source_commit": "1d89451f17b87dbe0e853109b3bdd1cb6e7b9a34",
+  "phase": "ACTUAL_MAVEN_TESTS",
+  "tests": 93,
+  "failures": 0,
+  "errors": 1,
+  "reason": "Test used transfer entry point for existing same-carrier history-normal-form unary operation",
+  "correction": "Use existing typed flow performOneOperandOperation; no production operation alias or shadow wrapper added.",
+  "independent_observations_passed": 1487,
+  "independent_observations_total": 1487,
+  "actual_queue_records": 30,
+  "unique_actual_producer_references": 143,
+  "stdout_sha256": "81caf1bb8c73d8b8043e5ffc6300313f16cee660fdb96d97e1f9cbfd77bbbc9e"
+}

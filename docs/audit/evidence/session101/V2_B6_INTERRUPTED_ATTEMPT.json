@@ -1,0 +1,36 @@
+{
+  "status": "RUNNING",
+  "full_170_acceptance": false,
+  "all_area_mutation_acceptance": false,
+  "runs": [
+    {
+      "kind": "BASELINE",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-B",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dtest=QueueMutationBoundaryTest,LocalQueueEventTest,NativeTransitionAndResetTest,Session101SafeguardsTest",
+        "test"
+      ]
+    }
+  ],
+  "source_commit": "bd717da0f36dc01ec46fe5cdea0e6436f5ff3834",
+  "production_tree": "13358fe53ac8008d23652289a98373cb1722be60",
+  "test_tree": "f28edc818b041755a6216bfe7ac8fca4427c5ee5",
+  "source_digest": "6eedca4bdab7ae95d513f0f47785b2aed5f989bb038ab4c457dda95a3d4c942c",
+  "compiled_before_sha256": "6c8a9333afa343c43b61205b32742d5881970dd759aed43f98263cae13167d03",
+  "active_child_pid": 25458,
+  "recovery_observation": {
+    "status": "INTERRUPTED_EXIT_UNKNOWN",
+    "prior_status_preserved": "RUNNING",
+    "prior_pid_is_not_current_exit_evidence": true,
+    "scratch_logs_absent": true,
+    "compiled_target_absent": true,
+    "not_a_mathematical_failure": true,
+    "no_tests_counted_as_passed": true
+  }
+}

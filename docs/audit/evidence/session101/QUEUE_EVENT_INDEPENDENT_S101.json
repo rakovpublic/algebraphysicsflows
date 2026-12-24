@@ -1,0 +1,5961 @@
+{
+  "profile": "INDEPENDENT_ACTUAL_DECLARED_QUEUE_EVENT_CERTIFICATES",
+  "passed": 1487,
+  "total": 1487,
+  "actual_Java_observations_verified": 30,
+  "unique_actual_operation_references": 143,
+  "uses_Java_expected_values": false,
+  "production_mutants_tested": 0,
+  "input_cases_are_code_mutants": false,
+  "scope": "Actual single-event boundary/transfer/local-translation/affine-reset/capacity/state-hash and event-history records. No complete physical queue, fairness or native rank; multi-event associativity remains a separate Maven proof/test scope.",
+  "checks": [
+    {
+      "id": "actual_records",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-0.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-1.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.event_history.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.event_history.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.event_history.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.event_history.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.certified_event_rank",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.actual_history_parents",
+      "pass": true
+    },
+    {
+      "id": "boundary-2.hard_core_not_native_aggregate",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.event_history.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.event_history.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.event_history.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.event_history.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.certified_event_rank",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.actual_history_parents",
+      "pass": true
+    },
+    {
+      "id": "boundary-3.hard_core_not_native_aggregate",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.event_history.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.event_history.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.event_history.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.event_history.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.certified_event_rank",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.actual_history_parents",
+      "pass": true
+    },
+    {
+      "id": "boundary-4.hard_core_not_native_aggregate",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.event_history.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.event_history.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.event_history.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.event_history.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.certified_event_rank",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.actual_history_parents",
+      "pass": true
+    },
+    {
+      "id": "boundary-5.hard_core_not_native_aggregate",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-6.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.event_history.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.event_history.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.event_history.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.event_history.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.certified_event_rank",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.actual_history_parents",
+      "pass": true
+    },
+    {
+      "id": "boundary-7.hard_core_not_native_aggregate",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.event_history.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.event_history.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.event_history.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.event_history.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.certified_event_rank",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.actual_history_parents",
+      "pass": true
+    },
+    {
+      "id": "boundary-8.hard_core_not_native_aggregate",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.event_history.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.event_history.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.event_history.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.event_history.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.certified_event_rank",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.actual_history_parents",
+      "pass": true
+    },
+    {
+      "id": "boundary-9.hard_core_not_native_aggregate",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.event_history.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.event_history.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.event_history.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.event_history.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.certified_event_rank",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.actual_history_parents",
+      "pass": true
+    },
+    {
+      "id": "boundary-10.hard_core_not_native_aggregate",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.event_history.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.event_history.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.event_history.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.event_history.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.certified_event_rank",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.actual_history_parents",
+      "pass": true
+    },
+    {
+      "id": "boundary-11.hard_core_not_native_aggregate",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-12.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-13.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-14.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-15.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-16.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transition_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.reset_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "boundary-17.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transition_region",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.reset_region",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.no_default_policy",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "missing-policy.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.reset_region",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "missing-transition.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transition_region",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "missing-reset.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.transition_region",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.reset_region",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "missing-transfer.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transition_region",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.reset_region",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "symbolic-transfer.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transition_region",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.reset_region",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.event_history.input_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.event_history.output_hash",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.event_history.actual_run",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.event_history.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.certified_event_rank",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.actual_history_parents",
+      "pass": true
+    },
+    {
+      "id": "numeric-loss.hard_core_not_native_aggregate",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transition_region",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.reset_region",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.nonproduct_not_flattened",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "nonproduct.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transition_region",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.reset_region",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "rank-mismatch.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transition_region",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.reset_region",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "geometry-mismatch.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "zero-content.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "zero-content.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "zero-content.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "zero-content.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "zero-content.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transition_region",
+      "pass": true
+    },
+    {
+      "id": "zero-content.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "zero-content.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "zero-content.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "zero-content.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "zero-content.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "zero-content.reset_region",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "zero-content.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "zero-content.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "zero-content.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "zero-content.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "zero-content.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "zero-content.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "zero-content.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "zero-content.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "zero-content.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "zero-content.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "zero-content.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "zero-content.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "zero-content.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "zero-content.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "zero-content.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "zero-content.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "zero-content.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "zero-content.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "zero-content.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "zero-content.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "zero-content.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "zero-content.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "zero-content.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "zero-content.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "zero-content.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transition_region",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.reset_region",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "tie-RETURN_TIE_SET.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.queue.input_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.queue.output_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.queue.actual_run",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.queue.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.no_native_or_fairness_promotion",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transition_binding",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transition.input_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transition.output_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transition.actual_run",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transition.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transition_region",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.reset_binding",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.reset.input_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.reset.output_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.reset.actual_run",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.reset.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.reset_region",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transfer_binding",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transfer.input_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transfer.output_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transfer.actual_run",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transfer.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transfer_region",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.policy_definition",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.actual_translation_input",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.translation_recomputed",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.transfer_equation_ratio",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.no_symbol_without_equation",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.product_boundary_identity",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.capacity_ratio_recomputed",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.capacity_actual_constituent_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.actual_post_trigger",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.declared_side_evaluation",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.post_predicate_not_future_execution",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.differential.input_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.differential.output_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.differential.actual_run",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.differential.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.actual_full_spatial_ranks",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.full_kernel",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.spatial_kernel",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.reset_parent_binding",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.actual_reset_value",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.affine_parent_not_trusted_boolean",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.rank_not_source_count",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.actual_state_snapshots",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.exact_policy_outcome",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.no_history_from_disabled_candidate",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.event_history.input_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.event_history.output_hash",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.event_history.actual_run",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.event_history.consistent_reference",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.certified_event_rank",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.actual_history_parents",
+      "pass": true
+    },
+    {
+      "id": "tie-DECLARED_WORD_ORDER.hard_core_not_native_aggregate",
+      "pass": true
+    }
+  ]
+}

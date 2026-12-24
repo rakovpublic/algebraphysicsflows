@@ -1,0 +1,26 @@
+{
+  "status": "EXECUTABLES_VERIFIED_OUTSIDE_PATH",
+  "correction": "The earlier Java/Maven-unavailable conclusion was incorrect; command -v alone did not check provisioned binaries.",
+  "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+  "MAVEN_HOME": "/tmp/ccdr-java-toolchain/maven",
+  "java": "Temurin 17.0.21.1+2",
+  "javac": "17.0.21.1",
+  "maven": "3.9.11",
+  "actual_java_tests_passed": 41,
+  "runner": "tools/session101/maven101.sh",
+  "historical_initial_check": {
+    "checked_utc": "2026-12-21T22:22:53.390437+00:00",
+    "java": null,
+    "javac": null,
+    "mvn": null,
+    "maven": "NOT_RUN_TOOLCHAIN_ABSENT",
+    "java_source_execution": "NOT_RUN",
+    "ci": "CI_NOT_RUN",
+    "manual_javac": false,
+    "system_install_attempted": false,
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "git": "git version 2.53.0",
+    "module_root": "groupimp"
+  },
+  "historical_absence_conclusion_retracted": true
+}

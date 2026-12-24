@@ -1,0 +1,91 @@
+{
+  "session": 101,
+  "source_prompt_sha256": "799daea900716b912ef82d6aaac9a70a0beac10ec306dcbbd82e711ab6cb14f2",
+  "carry_forward": "docs/audit/RULEBOOK_S100.json (unchanged)",
+  "rules": [
+    {
+      "id": "R197",
+      "title": "Native update-law evidence",
+      "requirement": "A native `UpdateLaw` requires an exact source-defined map/generator or an exact derivation from verified source premises, with domain, codomain, regularity, locality and provenance. A class/interface or schedule is not a law.",
+      "enforcement_status": "PARTIAL_IMPLEMENTATION_NOT_FULLY_ACCEPTED",
+      "positive_and_negative_production_tests": "NOT_COMPLETE"
+    },
+    {
+      "id": "R198",
+      "title": "TransitionState provenance",
+      "requirement": "`TransitionState` is `NATIVE` only when an actual native UpdateLaw produces its transition witness; otherwise it is `DERIVED`, `DECLARED`, `PREMISE_SUPPLIED` or absent as justified.",
+      "enforcement_status": "PARTIAL_IMPLEMENTATION_NOT_FULLY_ACCEPTED",
+      "positive_and_negative_production_tests": "NOT_COMPLETE"
+    },
+    {
+      "id": "R199",
+      "title": "Dynamics/queue separation",
+      "requirement": "A local flow/update law, an event relation and an event-queue policy are different mathematical objects. Monotone `dτ>0`, burst recurrence or endpoint ordering cannot substitute for the update generator.",
+      "enforcement_status": "PARTIAL_IMPLEMENTATION_NOT_FULLY_ACCEPTED",
+      "positive_and_negative_production_tests": "NOT_COMPLETE"
+    },
+    {
+      "id": "R200",
+      "title": "Local asynchronous event identity",
+      "requirement": "Every elementary event retains its region and event identity. Distinct regions remain distinct even at equal coordinate time; no global simultaneous collapse or cross-region burst is inferred.",
+      "enforcement_status": "PARTIAL_IMPLEMENTATION_NOT_FULLY_ACCEPTED",
+      "positive_and_negative_production_tests": "NOT_COMPLETE"
+    },
+    {
+      "id": "R201",
+      "title": "Occupancy/frame absence typing",
+      "requirement": "Missing source frame and missing occupancy tensor are distinct states. `q_frame` and `q_sel` remain separate unless an admissible-frame/eigenframe certificate identifies them.",
+      "enforcement_status": "PARTIAL_IMPLEMENTATION_NOT_FULLY_ACCEPTED",
+      "positive_and_negative_production_tests": "NOT_COMPLETE"
+    },
+    {
+      "id": "R202",
+      "title": "Canonical spectral flag",
+      "requirement": "`E_{≤k}(M)` is a canonical rank-k object only when a spectral gap separates the first k eigenvalues. A tied eigenvalue at the cut yields the full cluster and a rank ambiguity/moduli result.",
+      "enforcement_status": "PARTIAL_IMPLEMENTATION_NOT_FULLY_ACCEPTED",
+      "positive_and_negative_production_tests": "NOT_COMPLETE"
+    },
+    {
+      "id": "R203",
+      "title": "Conditional spectral restriction",
+      "requirement": "`U-RESTRICT + S-EIG-1` can establish only the mathematical theorem under its exact hypotheses. AD-93 prevents promotion to a source-native claim without source/author adoption.",
+      "enforcement_status": "PARTIAL_IMPLEMENTATION_NOT_FULLY_ACCEPTED",
+      "positive_and_negative_production_tests": "NOT_COMPLETE"
+    },
+    {
+      "id": "R204",
+      "title": "Full reset prerequisite",
+      "requirement": "A native event reset rank requires a full-state reset map or relation covering every relevant state component. Metric projection alone supplies only `q_metric`.",
+      "enforcement_status": "PARTIAL_IMPLEMENTATION_NOT_FULLY_ACCEPTED",
+      "positive_and_negative_production_tests": "NOT_COMPLETE"
+    },
+    {
+      "id": "R205",
+      "title": "Spatial reset rank",
+      "requirement": "`q_event^native` is the kernel/fibre rank of the reset restricted to the spatial tangent subspace. Full Jacobian nullity is a separate quantity and cannot substitute for it.",
+      "enforcement_status": "PARTIAL_IMPLEMENTATION_NOT_FULLY_ACCEPTED",
+      "positive_and_negative_production_tests": "NOT_COMPLETE"
+    },
+    {
+      "id": "R206",
+      "title": "Nonsmooth reset handling",
+      "requirement": "At non-differentiable/stratified reset points, report `DIFFERENTIAL_NOT_DEFINED` and use stratified/fibre methods if justified. Never force a classical Jacobian or a smooth surrogate.",
+      "enforcement_status": "PARTIAL_IMPLEMENTATION_NOT_FULLY_ACCEPTED",
+      "positive_and_negative_production_tests": "NOT_COMPLETE"
+    },
+    {
+      "id": "R207",
+      "title": "Post-reset constraint transport",
+      "requirement": "Constraint preservation after a reset requires the actual post-reset state or a verified transport map. Missing post-reset data returns `RESET_TRANSPORT_NOT_DERIVED`; pre-reset verification cannot close it.",
+      "enforcement_status": "PARTIAL_IMPLEMENTATION_NOT_FULLY_ACCEPTED",
+      "positive_and_negative_production_tests": "NOT_COMPLETE"
+    },
+    {
+      "id": "R208",
+      "title": "Policy and transporter provenance",
+      "requirement": "Every native cascade history stores an exact compatible queue-policy reference/hash. Orientation/edge transport candidates are independently tested; no silent fallback or preferred transporter is allowed.",
+      "enforcement_status": "PARTIAL_IMPLEMENTATION_NOT_FULLY_ACCEPTED",
+      "positive_and_negative_production_tests": "NOT_COMPLETE"
+    }
+  ]
+}

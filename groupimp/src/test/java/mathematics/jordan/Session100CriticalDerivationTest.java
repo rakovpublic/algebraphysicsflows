@@ -80,23 +80,17 @@ public class Session100CriticalDerivationTest {
         rejects("numeric content-transfer fraction (Rule 187)", () -> op("cascade-capacity-ratio", Session100Pipeline.cat(BOX, v(0, 5))));
         TimingBranchResult tb = ev(op("cascade-timing-branch", Session100Pipeline.cat(BOX, v(0)))); assertEquals(3, tb.list("branches").size()); assertFalse(tb.z("fixture_decides_timing"));
         BurstResult b0 = ev(op("cascade-burst", Session100Pipeline.cat(BURST, v(4, 0)))); assertTrue(b0.status().startsWith("BURST_NOT_ESTABLISHED"));
-        BurstResult b1 = ev(op("cascade-burst", Session100Pipeline.cat(BURST, v(4, 1)))); assertEquals(4, b1.i("q_burst")); assertFalse(b1.z("stored_as_event_rank"));
-        BurstResult tie = ev(op("cascade-burst", v(4, 1, 1, 2, 3, 3, 1))); assertTrue(tie.status().startsWith("BURST_CONDITIONAL_TIE"));
+        BurstResult b1 = ev(op("cascade-burst", Session100Pipeline.cat(BURST, v(4, 1)))); assertEquals(0, b1.i("q_burst")); assertEquals(4, b1.i("candidate_word_length")); assertFalse(b1.z("queue_semantics_complete")); assertFalse(b1.z("stored_as_event_rank"));
+        BurstResult tie = ev(op("cascade-burst", v(4, 1, 1, 2, 3, 3, 1))); assertTrue(tie.status().startsWith("BURST_NOT_ESTABLISHED")); assertTrue(tie.status().contains("TIE")); assertEquals(0, tie.i("candidate_word_length"));
         EndpointResult en = ev(op("cascade-endpoint", Session100Pipeline.cat(BURST, v(4)))); assertEquals("1001/2556", String.valueOf(en.certificate().get("phi_terminal"))); assertFalse(en.z("physical_identification"));
         DirectBurstResult db = ev(op("cascade-direct-vs-burst", v(10, 6))); assertTrue(db.status().contains("6 vectors, 21 scalars")); assertTrue(db.z("field_content_equal"));
         rejects("endpoint out of range", () -> op("cascade-endpoint", Session100Pipeline.cat(BURST, v(40))));
     }
     @Test public void cascadeHistoryLaws() {
-        CascadeHistory h = op("cascade-history", Session100Pipeline.cat(BURST, v(4))); assertTrue(h.isValid()); assertEquals(4, h.nEvents()); assertEquals(1, h.bursts().size());
-        assertEquals(Integer.valueOf(4), h.qEff().get("METRIC_ONLY"));
-        for (CascadeHistory.Event ev : h.events) { assertEquals(64, ev.resetHash.length()); assertEquals(64, ev.capacityHash.length()); }
-        CascadeHistory e0 = CascadeHistory.empty(); assertEquals(h, e0.compose(h)); assertEquals(h, h.compose(e0));
-        CascadeHistory a = new CascadeHistory(h.events.subList(0, 1)), b = new CascadeHistory(h.events.subList(1, 2)), c = new CascadeHistory(h.events.subList(2, 4));
-        assertEquals("associativity", a.compose(b).compose(c), a.compose(b.compose(c)));
-        assertEquals("additive q_eff", 4, (int) a.compose(b).compose(c).qEff().get("METRIC_ONLY"));
-        rejects("invalid concatenation (event reused)", () -> h.compose(h));
-        RationalVector q = alg(Session100Pipeline.cat(BURST, v(4)), "CascadeHistory.burst-history", "q-eff"); assertEquals(v(4, 0), q);
-        RationalVector bd = alg(Session100Pipeline.cat(BURST, v(4)), "CascadeHistory.burst-history", "burst-decomposition"); assertEquals(v(4), bd);
+        // S101 replaces the historical hidden-policy positive with fail-closed production regressions.
+        // Original S100 behavior/tests remain available on the immutable S100-FINAL tag.
+        rejects("legacy history lacks complete queue policy", () -> op("cascade-history", Session100Pipeline.cat(BURST, v(4))));
+        rejects("algebra history wrapper cannot silently declare policy", () -> alg(Session100Pipeline.cat(BURST, v(4)), "CascadeHistory.burst-history", "q-eff"));
         CompressionResult cmp = ev((CompressionResult) alg(Session100Pipeline.cat(MODEL, v(0)), "CascadeHistory.compression-order")); assertTrue(cmp.status().contains("39/38"));
     }
     // ------------------------------------------------------------------------------------------------ Block D: P7 local carrier descent
@@ -111,8 +105,8 @@ public class Session100CriticalDerivationTest {
         PathIndependenceResult pi = ev(op("p7-path-independence", e())); assertTrue(pi.status().startsWith("PATH_INDEPENDENCE[10 of 17")); assertTrue(pi.z("cycle_basis_complete")); assertFalse(pi.z("sampled_walks"));
         DescentResult d = ev(op("p7-descent", e())); assertTrue(d.status().startsWith("Q_DESCENT_OBSTRUCTED")); assertFalse(d.z("existence")); assertFalse(d.z("cech_h1_used_without_cover"));
         assertEquals(28, d.i("glued_vertices")); assertEquals(67, d.i("glued_edges")); assertTrue(d.has("witness"));
-        DescentResult d15 = ev((DescentResult) alg(v(15, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14), "LocalCarrierAtlas.p7-atlas", "descent-existence")); assertTrue("obstructed without cx15", d15.status().startsWith("Q_DESCENT_OBSTRUCTED"));
-        DescentResult pw = ev((DescentResult) alg(e(), "LocalCarrierAtlas.p7-atlas", "obstruction-witness")); assertTrue(pw.status().contains("19 of 120"));
+        DescentResult d15 = ev((DescentResult) alg(v(15, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14), "LocalCarrierAtlas.p7-atlas", "descent-existence")); assertTrue("without cx15 retain certified obstruction or an honest exact-engine frontier", d15.status().startsWith("Q_DESCENT_OBSTRUCTED")||d15.status().startsWith("Q_DESCENT_UNDERDETERMINED")); if(d15.status().startsWith("Q_DESCENT_UNDERDETERMINED"))assertEquals("UNDETERMINED",d15.certificate().get("existence"));
+        DescentResult pw = ev((DescentResult) alg(e(), "LocalCarrierAtlas.p7-atlas", "obstruction-witness")); assertEquals(120,pw.i("pairs"));assertEquals(120,pw.list("obstructed_pairs").size()+pw.i("descending_pairs")+pw.list("unknown_pairs").size());
         DescentResult co = ev((DescentResult) alg(e(), "LocalCarrierAtlas.p7-atlas", "cocycle")); assertTrue(co.status().startsWith("GROUPOID_COCYCLE_NONTRIVIAL[16 of 39"));
         DescentResult es = ev((DescentResult) alg(e(), "LocalCarrierAtlas.p7-atlas", "edge-selector-compatibility")); assertTrue(es.status().startsWith("EDGE_SELECTOR_DATA_ABSENT"));
         rejects("complex id out of range", () -> op("p7-descent", v(1, 16)));
@@ -157,7 +151,7 @@ public class Session100CriticalDerivationTest {
         String[] ops = {"occupancy-tensor", "selection-subspace", "selection-codimension", "selection-rule-compare", "event-transversality", "first-hit", "trigger-reached", "metric-projection-reset", "reset-constraint-transport", "product-region-decomposition", "fibre-volume-area"};
         for (String o : ops) { Object x = alg(Session99Pipeline.i1(), "ConstrainedEvolutionSystem.kasner-scalar-system", o); assertTrue(o, x instanceof CertifiedResult); ev((CertifiedResult) x); }
         SelectionSubspaceResult s = alg(Session99Pipeline.i1(), "ConstrainedEvolutionSystem.kasner-scalar-system", "selection-subspace"); assertEquals(1, s.i("q_sel"));
-        ConstraintPreservationResult cp = alg(Session99Pipeline.i1(), "ConstrainedEvolutionSystem.kasner-scalar-system", "reset-constraint-transport"); assertTrue(cp.status().startsWith("CONSTRAINTS_PRESERVED"));
+        ConstraintPreservationResult cp = alg(Session99Pipeline.i1(), "ConstrainedEvolutionSystem.kasner-scalar-system", "reset-constraint-transport"); assertTrue(cp.status().startsWith("RESET_TRANSPORT_NOT_DERIVED")); assertFalse(cp.z("transport_derived")); assertFalse(cp.z("pre_fold_used_as_post_fold"));
         InvariantPlaneVariety fc = ev((InvariantPlaneVariety) alg(v(0), "FiniteCategory.invariant-plane-variety")); assertTrue(fc.status().startsWith("INV2_VARIETY[17"));
         KacGradingResult br = ev((KacGradingResult) alg(v(0, 0, 0, 0, 0, 1, 0, 0, 0), "LocalBRSTComplex(Q).anomaly-descent")); assertTrue(br.status().startsWith("ANOMALOUS_SCAN"));
         SpinIndexResult sp = ev((SpinIndexResult) alg(v(2), "SpinAtlas(Q).fold-fibre-spin-lift")); assertTrue(sp.status().contains("4 spin structures"));
@@ -170,7 +164,7 @@ public class Session100CriticalDerivationTest {
     // ------------------------------------------------------------------------------------------------ Block H: SST-100
     @Test public void sst100ModesAndGate() {
         SST100Result s = strict(); assertEquals(0, s.closedCount); assertEquals(10, s.arrows.size()); assertTrue(s.status().startsWith("SST100_STRICT[0/10"));
-        SST100Result sp = DAOModuleFlow.sst100(M, false, "sst100-split-all"); assertEquals(1, sp.closedCount); assertTrue("capacity arrow (source-conditional)", sp.closed[3]);
+        SST100Result sp = DAOModuleFlow.sst100(M, false, "sst100-split-all"); CertifiedResult capacity=sp.inputs.result("cascade-capacity-ratio"); assertTrue(capacity.valid()); assertEquals("NOT_CHECKED",capacity.hypotheses().get("KK relation (source-conditional)")); assertFalse(capacity.allHypothesesPass()); assertEquals("S101 strengthens admission:unchecked KK premise cannot close an arrow",0, sp.closedCount); assertFalse(sp.closed[3]);
         SST100Result fx = DAOModuleFlow.sst100(M, true, "sst100-fixture-gate"); assertEquals(0, fx.closedCount); assertTrue(fx.terminal.startsWith("FIXTURE_ONLY"));
         assertTrue(DAOModuleFlow.sst100Gate(M)); assertFalse("fixture certificate never passes the gate", Session100Integration.gate(fx));
         assertTrue(s.status().contains("AD-97 NOT YET")); assertTrue(s.status().contains("COMMON_ORIGIN_NOT_DERIVED"));

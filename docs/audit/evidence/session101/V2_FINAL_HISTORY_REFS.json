@@ -1,0 +1,281 @@
+{
+  "schema": "S101ActualHistoricalRefs-v1",
+  "observed_utc": "2026-12-24T20:52:10Z",
+  "public_commit": "5dcda20d3b899847d6fbc443cb89f34fb8e7eefc",
+  "public_tree": "c868b48eae43ecaadf74b49b3103eaa5bfe9d346",
+  "public_snapshot_ref": "refs/session101/v2/public-snapshot",
+  "public_fetch_exit_code": 0,
+  "public_fetch_output": "From https://github.com/rakovpublic/algebraphysicsflows\n * [new branch]        ccdr-derivation-audit -> refs/session101/v2/public-snapshot\n",
+  "remote_query": [
+    "ls-remote",
+    "origin",
+    "refs/heads/session87",
+    "refs/tags/S87*",
+    "refs/heads/ccdr-derivation-audit"
+  ],
+  "remote_query_stdout": "5dcda20d3b899847d6fbc443cb89f34fb8e7eefc\trefs/heads/ccdr-derivation-audit",
+  "historical_refs": {
+    "refs/heads/session80": "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36",
+    "refs/heads/session81": "05d0594eb74de3a6ddef76128c50015d07ef6973",
+    "refs/heads/session82": "57d5a306d0451f3106f211727ca59bef7a841cef",
+    "refs/heads/session83": "b7a4d694e2704f23bf23e19aeead707e464742a0",
+    "refs/heads/session97-wip": "5196969d442587077121a49a98e583ee652620ac",
+    "refs/tags/S100-FINAL": "de3578e283bfa43198e268b7a18bf1a9b24bbfb2",
+    "refs/tags/S100-FLOW": "0488e1e3a0ef11f0f40bb7303bf54d78c7f01e40",
+    "refs/tags/S100-MERGE": "681c6644a6bbe833482cd5b4f157df688070c05e",
+    "refs/tags/S100-PREREG": "17860a6a6246cf63ebd86d943a25a167af23f594",
+    "refs/tags/S100-RESULTS": "42957f123229921aacf11b85a3424729b7b239bb",
+    "refs/tags/S100-VERIFY": "d35a6a0f37032f02d608e15c1e4fbfe3903ca35e",
+    "refs/tags/S84-FINAL": "1bb59ababb7896f9e135d3e23f7847e622d4259c",
+    "refs/tags/S84-PREREG": "76853866de45fafcc7080f30f8a2368e819e7319",
+    "refs/tags/S84-RESULTS": "42c6a6e9d1aab4300d2414096579d2af4c01b30b",
+    "refs/tags/S84-VERIFY": "e57abb0eed50190f27895950fbbfb9825549c65c",
+    "refs/tags/S85-FINAL": "2989e8b7011fb1f4f3b867ce3724b1331ccbde7e",
+    "refs/tags/S85-PREREG": "f30257f2da19028394084177838f75d4ce596622",
+    "refs/tags/S85-RESULTS": "31a4cfe36e28c6029819f8eaa86e01cff75d36a0",
+    "refs/tags/S85-VERIFY": "faac2c09c1d6ac85c8ff04e07823a4ad9fd21672",
+    "refs/tags/S86-FINAL": "0475028a37d933d0098425b60409448b7daebac0",
+    "refs/tags/S86-PREREG": "3e1360dcfe6cf6eeec5dea69bc02f5d78ffc10f2",
+    "refs/tags/S86-RESULTS": "a75dbfb560409ed67351138610e332d8d8344a60",
+    "refs/tags/S86-VERIFY": "a49525b7ce9662c38371d3b395f8e04a12f57b07",
+    "refs/tags/S88-FINAL": "4d529a4d15decb2daad9dee049542241869731a8",
+    "refs/tags/S88-FLOW": "85a6a8468fd17438984e70bc3e5b8828f8bae3cc",
+    "refs/tags/S88-PREREG": "53411270cd8c8de16c74b0c50f3d0ee5c071aadf",
+    "refs/tags/S88-RESULTS": "c186f8add0567b8b516936a7289a20733d40fe6e",
+    "refs/tags/S88-VERIFY": "5eafe31263840f07b90dd164d743e19c32d51977",
+    "refs/tags/S89-FINAL": "86d1dc098bda4c1dd9dda2419fd2bfdc668f6c5b",
+    "refs/tags/S89-FLOW": "b79de23f1665b86b940f8d76f4d2c11c10144457",
+    "refs/tags/S89-PREREG": "f8a4fd3f9389827eb1bda83605bde049469b33d9",
+    "refs/tags/S89-RESULTS": "2d63dbdd05922e0501b8d88ac7bb9f8bf4c13e25",
+    "refs/tags/S89-VERIFY": "45f4a0753f2afed8490b79a1132d0144796b42b6",
+    "refs/tags/S90-FINAL": "91b04eea1e95bdfb48bb0c0d371396c48c65ed64",
+    "refs/tags/S90-FLOW": "0d2bafcc8160f6731f612185123a7108292c55bd",
+    "refs/tags/S90-G2": "39586669baa8ef8eb802c81f5550cbe465b27cbc",
+    "refs/tags/S90-MERGE": "4b4a297d4eda8ce51fa9d2371e9f95b1fc7f0f96",
+    "refs/tags/S90-RESULTS": "91b04eea1e95bdfb48bb0c0d371396c48c65ed64",
+    "refs/tags/S91-FINAL": "9d6281e8b37f5ade1991ef96e28f6b84e224cfae",
+    "refs/tags/S91-FLOW": "1a17fff9b3f586d092f83ddd0939e6273e38e6ff",
+    "refs/tags/S91-MERGE": "dd46ac1a4322f8edad3664ba2ea1844a0ad284cb",
+    "refs/tags/S91-PREREG": "6f2335f3a46df2ab6fe2ba1d4ae22e075a5d4fe7",
+    "refs/tags/S91-RESULTS": "ffa49bf3a3bbcd73396bfdd2fd6906c89d98441b",
+    "refs/tags/S91-VERIFY": "ead01e6f40f34006d8fdd4024a8d5b29bdfa5d7a",
+    "refs/tags/S92-FINAL": "aed7522f15e813d615ce96c8645a6080b542405d",
+    "refs/tags/S92-FLOW": "edff415255df858647a10aba0b401e15d8599187",
+    "refs/tags/S92-MERGE": "8699e4c15c78f1b0d85fe75766cdaa0a404b2879",
+    "refs/tags/S92-PREREG": "01226776d8c6ba5855522f799419d23ab52ae8ea",
+    "refs/tags/S92-RESULTS": "6a02614574076254d67102b62828becccafda7f0",
+    "refs/tags/S92-VERIFY": "b30712be8d568faafc9c7e987729bb2e53b17c2e",
+    "refs/tags/S93-FINAL": "71334619600519c82f1e19df27262c854705c25b",
+    "refs/tags/S93-FLOW": "74994b5a9b6175035dc2cb12554c2037b8a9e589",
+    "refs/tags/S93-MERGE": "c6f41162d0fd127779bddc78ee09301cd5911a5a",
+    "refs/tags/S93-PREREG": "b792258a2bbe4ebc68393ebec19accaaf64e4fd5",
+    "refs/tags/S93-RESULTS": "d00c3eb83bb8565036fdd23dcd2872adb25f0e3d",
+    "refs/tags/S93-VERIFY": "4ab3e113ed5c660bd2263f1a060ab6459e52d050",
+    "refs/tags/S94-FINAL": "5d8c6426cd19e35a6b11f7d95873b19bdec2db62",
+    "refs/tags/S94-FLOW": "1081cd471c8cca0fe7f052569c50d0c301c9c132",
+    "refs/tags/S94-FLOW2": "4169a34213a61c96bf5a79a0ec40a2e36cd0069b",
+    "refs/tags/S94-MERGE": "c70354e6e32ac63bbc697280d6496a5414a71df0",
+    "refs/tags/S94-PREREG": "a11b47bce3f8a23369f24760899f552f6e58e5cc",
+    "refs/tags/S94-RESULTS": "b77848bfbd604b337aef764e14a76f55d861d051",
+    "refs/tags/S94-VERIFY": "da75dd226d9558da162425075b1f9f8cb633fd36",
+    "refs/tags/S95-ARCH": "1e03b8e134de1514de24c85796414258697f0eac",
+    "refs/tags/S95-FINAL": "0377ebd14eb6eecc3af66cd1bd9fed291b4b6c7d",
+    "refs/tags/S95-FINAL2": "8bc660c5860e951c4042d91070f4a6a26eabc699",
+    "refs/tags/S95-FLOW": "b34322463915a3fce42944ba781a4564246f3375",
+    "refs/tags/S95-FLOW2": "a2ed9a7c55fe6132efa2b932008216f64c6a347b",
+    "refs/tags/S95-MERGE": "e79b5d5bece581d406f03698b86f5eb90dac24e2",
+    "refs/tags/S95-PREREG": "5999b08f1fe090664a89cd8b93023d94af4a8c21",
+    "refs/tags/S95-RESULTS": "cd176bbdcad669de39047dc67e4aabe2b0aa6f49",
+    "refs/tags/S95-VERIFY": "e5b3c022efacc794b0ebda53b2db5246ccd49149",
+    "refs/tags/S96-FINAL": "388a89f0fd98c96a3d5cbf55e5d64b3bfadae069",
+    "refs/tags/S96-FLOW": "d0751ec65ca8f01254fdb9cb261411bec2580e30",
+    "refs/tags/S96-FLOW2": "91cb42bebde4639cf29f109830bb2adb862a335b",
+    "refs/tags/S96-MERGE": "3f4a14254987c62372ff3d47b4e6d7fda68f779d",
+    "refs/tags/S96-PREREG": "60ec6649a875f62179fe10cd59aed4a9416a6b65",
+    "refs/tags/S96-RESULTS": "998119b6303d26c90e618c94b089a0c68452b2af",
+    "refs/tags/S96-VERIFY": "e261c84b7d8100d1f542c88ad2cc33f3c46a6f9a",
+    "refs/tags/S97-FINAL": "2a003d88d878afcaa3355542833d371348d65ab8",
+    "refs/tags/S97-FLOW": "b6ddd2f0901e140a2c7b873eafd56313eb9f4477",
+    "refs/tags/S97-MERGE": "52d928a478d073b9e2e849e409e8f1a34c014b1b",
+    "refs/tags/S97-PREREG": "40df95a49ddd716f551e6b61c979b18fbf84d1f0",
+    "refs/tags/S97-RESULTS": "5ac399699f7c6b842945f9e2cc9b7739b4651521",
+    "refs/tags/S97-VERIFY": "f561d03b9621d5c935b74c54900a1c56352068a1",
+    "refs/tags/S98-FINAL": "f06095c07cc1db13bf6ca99c9a263d531f3fe60f",
+    "refs/tags/S98-FLOW": "7d1542de13c3ce7bf85f9c26f82c4a3237e45052",
+    "refs/tags/S98-MERGE": "546599170b97d92cddf60c1a9c3a52ff20ec48ac",
+    "refs/tags/S98-PREREG": "d773f685e67a5ffff82f7ab408bb17c0546a9e3c",
+    "refs/tags/S98-RESULTS": "e1ae82d50c518e014c29db0a21bb459f04b0330d",
+    "refs/tags/S98-VERIFY": "d1f7edc53e5b53175eccdab90fbd8ad6d4c6618d",
+    "refs/tags/S99-FINAL": "e588deb57e276cfe850f1639a9f737fb593bb84d",
+    "refs/tags/S99-FLOW": "80e597d8884801e85dde18c743fa72bbbe9d8101",
+    "refs/tags/S99-FLOW-FIX": "63e3d4a368c5ee35d8f037d04d4f493a0505d3b0",
+    "refs/tags/S99-MERGE": "fde22ca4a1bc3a226d5ae73460178a85513a7cdb",
+    "refs/tags/S99-PREREG": "ac472477c3b3c3094f9a30ffb233139c5e95ed0e",
+    "refs/tags/S99-RESULTS": "224260f98ce4fc8bb55906a82d164635851d1774",
+    "refs/tags/S99-VERIFY": "8f7dbe662ad627748a6161d4102c78aa538f0fb1"
+  },
+  "sessions80_through100": {
+    "80": {
+      "refs/heads/session80": "49e9db4e0e16e9132a5de35d6d6f3feaa65c6d36"
+    },
+    "81": {
+      "refs/heads/session81": "05d0594eb74de3a6ddef76128c50015d07ef6973"
+    },
+    "82": {
+      "refs/heads/session82": "57d5a306d0451f3106f211727ca59bef7a841cef"
+    },
+    "83": {
+      "refs/heads/session83": "b7a4d694e2704f23bf23e19aeead707e464742a0"
+    },
+    "84": {
+      "refs/tags/S84-FINAL": "1bb59ababb7896f9e135d3e23f7847e622d4259c",
+      "refs/tags/S84-PREREG": "76853866de45fafcc7080f30f8a2368e819e7319",
+      "refs/tags/S84-RESULTS": "42c6a6e9d1aab4300d2414096579d2af4c01b30b",
+      "refs/tags/S84-VERIFY": "e57abb0eed50190f27895950fbbfb9825549c65c"
+    },
+    "85": {
+      "refs/tags/S85-FINAL": "2989e8b7011fb1f4f3b867ce3724b1331ccbde7e",
+      "refs/tags/S85-PREREG": "f30257f2da19028394084177838f75d4ce596622",
+      "refs/tags/S85-RESULTS": "31a4cfe36e28c6029819f8eaa86e01cff75d36a0",
+      "refs/tags/S85-VERIFY": "faac2c09c1d6ac85c8ff04e07823a4ad9fd21672"
+    },
+    "86": {
+      "refs/tags/S86-FINAL": "0475028a37d933d0098425b60409448b7daebac0",
+      "refs/tags/S86-PREREG": "3e1360dcfe6cf6eeec5dea69bc02f5d78ffc10f2",
+      "refs/tags/S86-RESULTS": "a75dbfb560409ed67351138610e332d8d8344a60",
+      "refs/tags/S86-VERIFY": "a49525b7ce9662c38371d3b395f8e04a12f57b07"
+    },
+    "87": {},
+    "88": {
+      "refs/tags/S88-FINAL": "4d529a4d15decb2daad9dee049542241869731a8",
+      "refs/tags/S88-FLOW": "85a6a8468fd17438984e70bc3e5b8828f8bae3cc",
+      "refs/tags/S88-PREREG": "53411270cd8c8de16c74b0c50f3d0ee5c071aadf",
+      "refs/tags/S88-RESULTS": "c186f8add0567b8b516936a7289a20733d40fe6e",
+      "refs/tags/S88-VERIFY": "5eafe31263840f07b90dd164d743e19c32d51977"
+    },
+    "89": {
+      "refs/tags/S89-FINAL": "86d1dc098bda4c1dd9dda2419fd2bfdc668f6c5b",
+      "refs/tags/S89-FLOW": "b79de23f1665b86b940f8d76f4d2c11c10144457",
+      "refs/tags/S89-PREREG": "f8a4fd3f9389827eb1bda83605bde049469b33d9",
+      "refs/tags/S89-RESULTS": "2d63dbdd05922e0501b8d88ac7bb9f8bf4c13e25",
+      "refs/tags/S89-VERIFY": "45f4a0753f2afed8490b79a1132d0144796b42b6"
+    },
+    "90": {
+      "refs/tags/S90-FINAL": "91b04eea1e95bdfb48bb0c0d371396c48c65ed64",
+      "refs/tags/S90-FLOW": "0d2bafcc8160f6731f612185123a7108292c55bd",
+      "refs/tags/S90-G2": "39586669baa8ef8eb802c81f5550cbe465b27cbc",
+      "refs/tags/S90-MERGE": "4b4a297d4eda8ce51fa9d2371e9f95b1fc7f0f96",
+      "refs/tags/S90-RESULTS": "91b04eea1e95bdfb48bb0c0d371396c48c65ed64"
+    },
+    "91": {
+      "refs/tags/S91-FINAL": "9d6281e8b37f5ade1991ef96e28f6b84e224cfae",
+      "refs/tags/S91-FLOW": "1a17fff9b3f586d092f83ddd0939e6273e38e6ff",
+      "refs/tags/S91-MERGE": "dd46ac1a4322f8edad3664ba2ea1844a0ad284cb",
+      "refs/tags/S91-PREREG": "6f2335f3a46df2ab6fe2ba1d4ae22e075a5d4fe7",
+      "refs/tags/S91-RESULTS": "ffa49bf3a3bbcd73396bfdd2fd6906c89d98441b",
+      "refs/tags/S91-VERIFY": "ead01e6f40f34006d8fdd4024a8d5b29bdfa5d7a"
+    },
+    "92": {
+      "refs/tags/S92-FINAL": "aed7522f15e813d615ce96c8645a6080b542405d",
+      "refs/tags/S92-FLOW": "edff415255df858647a10aba0b401e15d8599187",
+      "refs/tags/S92-MERGE": "8699e4c15c78f1b0d85fe75766cdaa0a404b2879",
+      "refs/tags/S92-PREREG": "01226776d8c6ba5855522f799419d23ab52ae8ea",
+      "refs/tags/S92-RESULTS": "6a02614574076254d67102b62828becccafda7f0",
+      "refs/tags/S92-VERIFY": "b30712be8d568faafc9c7e987729bb2e53b17c2e"
+    },
+    "93": {
+      "refs/tags/S93-FINAL": "71334619600519c82f1e19df27262c854705c25b",
+      "refs/tags/S93-FLOW": "74994b5a9b6175035dc2cb12554c2037b8a9e589",
+      "refs/tags/S93-MERGE": "c6f41162d0fd127779bddc78ee09301cd5911a5a",
+      "refs/tags/S93-PREREG": "b792258a2bbe4ebc68393ebec19accaaf64e4fd5",
+      "refs/tags/S93-RESULTS": "d00c3eb83bb8565036fdd23dcd2872adb25f0e3d",
+      "refs/tags/S93-VERIFY": "4ab3e113ed5c660bd2263f1a060ab6459e52d050"
+    },
+    "94": {
+      "refs/tags/S94-FINAL": "5d8c6426cd19e35a6b11f7d95873b19bdec2db62",
+      "refs/tags/S94-FLOW": "1081cd471c8cca0fe7f052569c50d0c301c9c132",
+      "refs/tags/S94-FLOW2": "4169a34213a61c96bf5a79a0ec40a2e36cd0069b",
+      "refs/tags/S94-MERGE": "c70354e6e32ac63bbc697280d6496a5414a71df0",
+      "refs/tags/S94-PREREG": "a11b47bce3f8a23369f24760899f552f6e58e5cc",
+      "refs/tags/S94-RESULTS": "b77848bfbd604b337aef764e14a76f55d861d051",
+      "refs/tags/S94-VERIFY": "da75dd226d9558da162425075b1f9f8cb633fd36"
+    },
+    "95": {
+      "refs/tags/S95-ARCH": "1e03b8e134de1514de24c85796414258697f0eac",
+      "refs/tags/S95-FINAL": "0377ebd14eb6eecc3af66cd1bd9fed291b4b6c7d",
+      "refs/tags/S95-FINAL2": "8bc660c5860e951c4042d91070f4a6a26eabc699",
+      "refs/tags/S95-FLOW": "b34322463915a3fce42944ba781a4564246f3375",
+      "refs/tags/S95-FLOW2": "a2ed9a7c55fe6132efa2b932008216f64c6a347b",
+      "refs/tags/S95-MERGE": "e79b5d5bece581d406f03698b86f5eb90dac24e2",
+      "refs/tags/S95-PREREG": "5999b08f1fe090664a89cd8b93023d94af4a8c21",
+      "refs/tags/S95-RESULTS": "cd176bbdcad669de39047dc67e4aabe2b0aa6f49",
+      "refs/tags/S95-VERIFY": "e5b3c022efacc794b0ebda53b2db5246ccd49149"
+    },
+    "96": {
+      "refs/tags/S96-FINAL": "388a89f0fd98c96a3d5cbf55e5d64b3bfadae069",
+      "refs/tags/S96-FLOW": "d0751ec65ca8f01254fdb9cb261411bec2580e30",
+      "refs/tags/S96-FLOW2": "91cb42bebde4639cf29f109830bb2adb862a335b",
+      "refs/tags/S96-MERGE": "3f4a14254987c62372ff3d47b4e6d7fda68f779d",
+      "refs/tags/S96-PREREG": "60ec6649a875f62179fe10cd59aed4a9416a6b65",
+      "refs/tags/S96-RESULTS": "998119b6303d26c90e618c94b089a0c68452b2af",
+      "refs/tags/S96-VERIFY": "e261c84b7d8100d1f542c88ad2cc33f3c46a6f9a"
+    },
+    "97": {
+      "refs/tags/S97-FINAL": "2a003d88d878afcaa3355542833d371348d65ab8",
+      "refs/tags/S97-FLOW": "b6ddd2f0901e140a2c7b873eafd56313eb9f4477",
+      "refs/tags/S97-MERGE": "52d928a478d073b9e2e849e409e8f1a34c014b1b",
+      "refs/tags/S97-PREREG": "40df95a49ddd716f551e6b61c979b18fbf84d1f0",
+      "refs/tags/S97-RESULTS": "5ac399699f7c6b842945f9e2cc9b7739b4651521",
+      "refs/tags/S97-VERIFY": "f561d03b9621d5c935b74c54900a1c56352068a1"
+    },
+    "98": {
+      "refs/tags/S98-FINAL": "f06095c07cc1db13bf6ca99c9a263d531f3fe60f",
+      "refs/tags/S98-FLOW": "7d1542de13c3ce7bf85f9c26f82c4a3237e45052",
+      "refs/tags/S98-MERGE": "546599170b97d92cddf60c1a9c3a52ff20ec48ac",
+      "refs/tags/S98-PREREG": "d773f685e67a5ffff82f7ab408bb17c0546a9e3c",
+      "refs/tags/S98-RESULTS": "e1ae82d50c518e014c29db0a21bb459f04b0330d",
+      "refs/tags/S98-VERIFY": "d1f7edc53e5b53175eccdab90fbd8ad6d4c6618d"
+    },
+    "99": {
+      "refs/tags/S99-FINAL": "e588deb57e276cfe850f1639a9f737fb593bb84d",
+      "refs/tags/S99-FLOW": "80e597d8884801e85dde18c743fa72bbbe9d8101",
+      "refs/tags/S99-FLOW-FIX": "63e3d4a368c5ee35d8f037d04d4f493a0505d3b0",
+      "refs/tags/S99-MERGE": "fde22ca4a1bc3a226d5ae73460178a85513a7cdb",
+      "refs/tags/S99-PREREG": "ac472477c3b3c3094f9a30ffb233139c5e95ed0e",
+      "refs/tags/S99-RESULTS": "224260f98ce4fc8bb55906a82d164635851d1774",
+      "refs/tags/S99-VERIFY": "8f7dbe662ad627748a6161d4102c78aa538f0fb1"
+    },
+    "100": {
+      "refs/tags/S100-FINAL": "de3578e283bfa43198e268b7a18bf1a9b24bbfb2",
+      "refs/tags/S100-FLOW": "0488e1e3a0ef11f0f40bb7303bf54d78c7f01e40",
+      "refs/tags/S100-MERGE": "681c6644a6bbe833482cd5b4f157df688070c05e",
+      "refs/tags/S100-PREREG": "17860a6a6246cf63ebd86d943a25a167af23f594",
+      "refs/tags/S100-RESULTS": "42957f123229921aacf11b85a3424729b7b239bb",
+      "refs/tags/S100-VERIFY": "d35a6a0f37032f02d608e15c1e4fbfe3903ca35e"
+    }
+  },
+  "S97_wip": {
+    "ref": "refs/heads/session97-wip",
+    "commit": "5196969d442587077121a49a98e583ee652620ac"
+  },
+  "missing_named_historical_refs": [
+    {
+      "session": 87,
+      "status": "SOURCE_INPUT_MISSING",
+      "scope": "No local named S87/session87 ref;public exact S87-tag/session87-head query empty. Workspace search found no *87*.bundle. The folder named Session 87 contains actual Session88 files,not a recoverable Session87 bundle. This is not a claim that no historical Session87 object could exist outside the searched inputs.",
+      "mislabelled_workspace_folder": "co-scientist-outputs/Session 87 Maven Java toolchain check",
+      "actual_folder_entries": [
+        "SESSION88_HANDOFF.md",
+        "SESSION88_REPORT_T6021_PLUS.md",
+        "SHA256SUMS",
+        "algebraphysicsflows_session88_source.zip",
+        "session88.bundle",
+        "session88.patch.txt",
+        "verify_session88_bundle.json"
+      ]
+    }
+  ],
+  "session101_final_ref_status": "PENDING_REAL_FINAL_FREEZE_NOT_INVENTED",
+  "required_historical_refs_complete": false,
+  "no_S88_alias_invented_for_S87": true
+}

@@ -1,0 +1,89 @@
+{
+  "profile": "ACTUAL_MAVEN_B4_BASELINE",
+  "status": "PASS_SCOPED",
+  "started_utc": "2026-12-23T17:23:28Z",
+  "full_170_acceptance": false,
+  "batches": [
+    {
+      "selector": "Session101ResidualBoundaryTest",
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-B",
+        "-Dstyle.color=never",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dmaven.compiler.useIncrementalCompilation=false",
+        "-Dtest=Session101ResidualBoundaryTest",
+        "test"
+      ],
+      "started_utc": "2026-12-23T17:23:46Z",
+      "exit_code": 0,
+      "suites": [
+        {
+          "name": "mathematics.jordan.Session101ResidualBoundaryTest",
+          "tests": "12",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "2.063",
+          "methods": [
+            "absentScalarFunctionalCannotCarryAnyNumericalComponent",
+            "productStepAcceptsZeroIndexAndRejectsOutOfRange",
+            "directionalRankEndpointsAreCheckedAsDeclaredControls",
+            "eachSourceFrameAbsenceRejectsInventedRanksAndFlags",
+            "requestCanonicalAndMalformedStateRemainChecked",
+            "metricMustBeSymmetricEvenWithNoTensorOrFrame",
+            "absentDirectionalDataRejectRankAndExactCertificate",
+            "malformedOccupancyCatchDoesNotBecomeValidity",
+            "codimensionCellsAndHardCoreRowsCannotBeStatusOnly",
+            "rationalTiedMetricChoiceRetainsSphereAndProjectiveDimensions",
+            "actualFirstHitExportsBackwardTransversalityNotJustStatus",
+            "transitionRejectsAnIdentityForDifferentActualInput"
+          ],
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 12,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "80048f0b23cbd8ed9f2303467be74e22c9eefa83377a0cc9edf9684f1be0fb6a",
+      "status": "PASS",
+      "finished_utc": "2026-12-23T17:26:10Z"
+    }
+  ],
+  "Maven_heap": "512MiB",
+  "Surefire_heap": "1GiB",
+  "CI": "CI_NOT_RUN",
+  "before": {
+    "commit": "cae1d66cffb1337794b0bc4734a6b05f483c736d",
+    "production_tree": "13358fe53ac8008d23652289a98373cb1722be60",
+    "test_tree": "03a3e99c6f8efe6d1efc00ee6c385ddfbc7a3a56"
+  },
+  "dependency_resolution": "ONLINE_DECLARED_POM_ARTIFACTS",
+  "Maven_local_repository": "/tmp/ccdr-java-toolchain/m2",
+  "selectors": [
+    "Session101ResidualBoundaryTest"
+  ],
+  "expected_methods": 12,
+  "after": {
+    "commit": "cae1d66cffb1337794b0bc4734a6b05f483c736d",
+    "production_tree": "13358fe53ac8008d23652289a98373cb1722be60",
+    "test_tree": "03a3e99c6f8efe6d1efc00ee6c385ddfbc7a3a56"
+  },
+  "source_inputs_unchanged": true,
+  "totals": {
+    "tests": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "actual_unique_methods": 12,
+  "actual_unique_classes": 1,
+  "finished_utc": "2026-12-23T17:26:22Z"
+}

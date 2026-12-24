@@ -20,6 +20,8 @@ public final class CCDRFinitePathAlgebra extends ConcreteAlgebra<CCDRFinitePath>
     final CCDRFinitePathSession98Operations.Carriers session98;
     final CCDRFinitePathSession99Operations.Carriers session99;
     final CCDRFinitePathSession100Operations.Carriers session100;
+    public algebra.imp.Algebra<mathematics.jordan.Session101CurrentFlow.Request> currentFlowInputs(){return session100.currentInputs;}
+    public algebra.imp.Algebra<mathematics.jordan.Session101CurrentFlow.Result> currentFlowResults(){return session100.currentResults;}
     public CCDRFinitePathAlgebra(ConcreteMathematics math) {
         super(carrier("CCDRFinitePath",CCDRFinitePath.class,"Typed finite spacetime/algebra inputs; continuum and coupling unresolved",x->true),math.unit);
         algebra.imp.Algebra<CCDRFinitePath.Result> result=carrier("CCDRFinitePathResult",CCDRFinitePath.Result.class,"Computed finite ingredients, not an SM derivation",x->x.finiteObservables!=null);

@@ -1,0 +1,37 @@
+{
+  "status": "PASS_SCOPED",
+  "checks": 1634,
+  "failures": 0,
+  "intrinsic_fibres": 28,
+  "intrinsic_rank": 5,
+  "edges": 67,
+  "shared_history_rays": 4,
+  "joint_history_span_rank": 10,
+  "extensions": [
+    {
+      "name": "extension_h",
+      "generators": 28,
+      "dimZ1": 7,
+      "dimB1": 6,
+      "dimExt1": 1,
+      "actual_extension_split": false
+    },
+    {
+      "name": "extension_lc",
+      "generators": 13,
+      "dimZ1": 6,
+      "dimB1": 6,
+      "dimExt1": 0,
+      "actual_extension_split": true
+    }
+  ],
+  "full_170_acceptance": false,
+  "physical_family_count": "NOT_DERIVED",
+  "elapsed_seconds": 3.865,
+  "checker_sha256": "409d8b8b503c50a51b90da3c4a97d46eee49bd03bddfa2c103291f0bb2602a22",
+  "input_sha256": {
+    "intrinsic-carrier.json": "b37ea990758d9e73c2db2002a2484fdc0f6299dddf6af1b7bc1a99f723a4a87b",
+    "frame-family.json": "509fdf0bb18a39fa95328f8b46aad36302e7512f14d9bba8f3b62a9b441006d7",
+    "joint/glued-paths.json": "b8ab048cc400e96dfd855345191c51b83aa0c0d8f1a6dee489137d141f9069ea"
+  }
+}

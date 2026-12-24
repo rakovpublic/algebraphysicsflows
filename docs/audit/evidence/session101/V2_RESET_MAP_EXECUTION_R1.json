@@ -1,0 +1,242 @@
+{
+  "status": "PASS_SCOPED",
+  "profile": "Explicit polynomial reset and previous focus228-method regression, serial separate per-class JVMs to prevent cross-class cache retention, same1GiB cap; Maven timestamp-incremental compile after prior full1056-source build; full clean release acceptance not claimed",
+  "started_utc": "2026-12-23T10:03:41Z",
+  "full_170_acceptance": false,
+  "CI": "CI_NOT_RUN",
+  "before": {
+    "commit": "3d8e36c5ef05f3ff08849028d133a3f3e1fb93a0",
+    "root_tree": "afb298afe2765ff6c19706525f30f52ceae7f4a8",
+    "production_tree": "b5bf2b671a39ecd925da4b47beeb9bb953824cec",
+    "test_tree": "31765e61fb272ad90eabaae525dda88e592f1e1d",
+    "differs_from_commit": [],
+    "aggregate_sha256": "9eb0f1def5e28800b2506f94adfe2a7bacc74bcaa6d59f06abb5fec83e8aebfe"
+  },
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-o",
+    "-B",
+    "-Dstyle.color=never",
+    "-Dmaven.compiler.useIncrementalCompilation=false",
+    "-Dtest=Session101SafeguardsTest,NativeTransitionAndResetTest,PolynomialResetContractTest,SpatialSpectralFlagTest,AlgebraicSpectralFlagTest,ResetStateTransportTest,LocalQueueEventTest,P7ExactMatrixTest,P7PathGroupoidTest,P7OrientationSystemTest,P7TransporterComparisonTest,P7QDescentAuditTest,P7QEqualiserTest,P7A3CarrierTest,P7FrameFamilyTest,FermionicCircleDomainTest,CrossStreamIntegrationTest,SST100StrongContractTest,FermionicResultContractTest,Session95IntertwinerStreamingTest,Session100CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest+registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated",
+    "-DargLine=-Xmx1g",
+    "-DforkCount=1",
+    "-DreuseForks=false",
+    "-Dcross.stream.observations=/tmp/s101v2-reset-map01/cross-stream.json",
+    "-Dp7.qdescent.observations=/tmp/s101v2-reset-map01/observations",
+    "-Dp7.catalog.observations=/tmp/s101v2-reset-map01/catalog.tsv",
+    "-Dp7.q.observations=/tmp/s101v2-reset-map01/q-equalisers.json",
+    "-Dp7.a3.observations=/tmp/s101v2-reset-map01/a3-prerequisites.json",
+    "-Dp7.carrier.observations=/tmp/s101v2-reset-map01/intrinsic-carrier.json",
+    "-Dp7.family.observations=/tmp/s101v2-reset-map01/frame-family.json",
+    "-Dfermionic.observations=/tmp/s101v2-reset-map01/fermionic",
+    "-Dp7.transporter.observations=/tmp/s101v2-reset-map01/transporters.json",
+    "-Dp7.orientation.observations=/tmp/s101v2-reset-map01/orientation.json",
+    "-Dp7.path.observations=/tmp/s101v2-reset-map01/paths.json",
+    "-Dp7.observations=/tmp/s101v2-reset-map01/matrices.json",
+    "test"
+  ],
+  "module_root": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/groupimp",
+  "memory_caps": {
+    "Maven": "1GiB",
+    "Surefire": "1GiB"
+  },
+  "maven_pid": 8261,
+  "maven_exit_code": 0,
+  "suites": [
+    {
+      "name": "mathematics.jordan.Session95IntertwinerStreamingTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.125"
+    },
+    {
+      "name": "mathematics.jordan.PolynomialResetContractTest",
+      "tests": "17",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.835"
+    },
+    {
+      "name": "mathematics.jordan.P7QDescentAuditTest",
+      "tests": "10",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "40.423"
+    },
+    {
+      "name": "mathematics.jordan.P7OrientationSystemTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "12.764"
+    },
+    {
+      "name": "mathematics.jordan.Session100CriticalDerivationTest",
+      "tests": "17",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "68.395"
+    },
+    {
+      "name": "mathematics.ConcreteAlgebrasTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "5.489"
+    },
+    {
+      "name": "mathematics.jordan.NativeTransitionAndResetTest",
+      "tests": "17",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.787"
+    },
+    {
+      "name": "mathematics.jordan.FermionicResultContractTest",
+      "tests": "13",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "28.73"
+    },
+    {
+      "name": "mathematics.jordan.Session101SafeguardsTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.645"
+    },
+    {
+      "name": "mathematics.jordan.FermionicCircleDomainTest",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "28.824"
+    },
+    {
+      "name": "mathematics.jordan.P7QEqualiserTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "24.812"
+    },
+    {
+      "name": "mathematics.jordan.P7ExactMatrixTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "4.771"
+    },
+    {
+      "name": "mathematics.jordan.SST100StrongContractTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "34.534"
+    },
+    {
+      "name": "mathematics.jordan.P7PathGroupoidTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "4.994"
+    },
+    {
+      "name": "mathematics.jordan.P7A3CarrierTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "33.895"
+    },
+    {
+      "name": "mathematics.jordan.SpatialSpectralFlagTest",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.826"
+    },
+    {
+      "name": "mathematics.jordan.CrossStreamIntegrationTest",
+      "tests": "10",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "82.852"
+    },
+    {
+      "name": "mathematics.jordan.AlgebraicSpectralFlagTest",
+      "tests": "13",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.949"
+    },
+    {
+      "name": "mathematics.jordan.P7FrameFamilyTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "16.622"
+    },
+    {
+      "name": "mathematics.jordan.LocalQueueEventTest",
+      "tests": "24",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "3.149"
+    },
+    {
+      "name": "mathematics.jordan.ResetStateTransportTest",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.988"
+    },
+    {
+      "name": "mathematics.jordan.P7TransporterComparisonTest",
+      "tests": "14",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "16.032"
+    }
+  ],
+  "totals": {
+    "tests": 228,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "log_sha256": "83e50e650960a8afec7b5de930443567b351893fd20e409cfea2637c69d57bc5",
+  "after": {
+    "commit": "3d8e36c5ef05f3ff08849028d133a3f3e1fb93a0",
+    "root_tree": "afb298afe2765ff6c19706525f30f52ceae7f4a8",
+    "production_tree": "b5bf2b671a39ecd925da4b47beeb9bb953824cec",
+    "test_tree": "31765e61fb272ad90eabaae525dda88e592f1e1d",
+    "differs_from_commit": [],
+    "aggregate_sha256": "9eb0f1def5e28800b2506f94adfe2a7bacc74bcaa6d59f06abb5fec83e8aebfe"
+  },
+  "source_inputs_unchanged": true,
+  "finished_utc": "2026-12-23T10:15:10Z"
+}

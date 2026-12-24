@@ -1,0 +1,173 @@
+{
+  "status": "FAIL_OR_INCOMPLETE",
+  "full_170_acceptance": false,
+  "scope": "CHANGED_AND_NEW_MUTANT_PREDICATE_BASELINE_NOT_A_NEW_FULL_SUITE",
+  "started_utc": "2026-12-23T11:17:32Z",
+  "unchanged_production_and_other_inputs": {
+    "production_tree": "b5bf2b671a39ecd925da4b47beeb9bb953824cec",
+    "changed_test_files": [
+      "groupimp/src/test/java/mathematics/jordan/LocalQueueEventTest.java",
+      "groupimp/src/test/java/mathematics/jordan/NativeTransitionAndResetTest.java",
+      "groupimp/src/test/java/mathematics/jordan/PolynomialResetContractTest.java",
+      "groupimp/src/test/java/mathematics/jordan/Session101MutationContractTest.java"
+    ],
+    "all_other_inputs_byte_identical": true
+  },
+  "before": {
+    "commit": "860aef1a734c9d6c775111ed7a1e29ce21e796cd",
+    "root_tree": "d5cb7caae3699d3bc634fd84069b751c1ff9ea69",
+    "production_tree": "b5bf2b671a39ecd925da4b47beeb9bb953824cec",
+    "test_tree": "73bcf85fc4e57400b9102f382c13ab7a6a675098",
+    "differs_from_commit": [],
+    "aggregate_sha256": "89256f34b2350313cc475750df419faf01240adf47724d89b35762fd7fd1f9e7"
+  },
+  "expected_methods": {
+    "PolynomialResetContractTest": 19,
+    "NativeTransitionAndResetTest": 18,
+    "LocalQueueEventTest": 26,
+    "Session101MutationContractTest": 5
+  },
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-o",
+    "-B",
+    "-Dstyle.color=never",
+    "-Dmaven.compiler.useIncrementalCompilation=false",
+    "-Dtest=PolynomialResetContractTest,NativeTransitionAndResetTest,LocalQueueEventTest,Session101MutationContractTest",
+    "-DargLine=-Xmx1g",
+    "-DforkCount=1",
+    "-DreuseForks=false",
+    "test"
+  ],
+  "maven_pid": 14913,
+  "exit_code": 1,
+  "suites": [
+    {
+      "name": "mathematics.jordan.PolynomialResetContractTest",
+      "tests": "19",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.857",
+      "methods": [
+        "registeredMapValidationAndRankComparisonActuallyExecute",
+        "fullAndRestrictedConstantRankAreNotConflated",
+        "exportActualPolynomialResetOperations",
+        "nonzeroMaximalMinorJustifiesOnlyTheLocalTheorem",
+        "canonicalInputsDistinguishFieldRolesAddressesAndAffineLeaves",
+        "nontrivialPolynomialCancellationVerifiesGlobalSuppliedIdentity",
+        "pointAgreementAndZeroDerivativeDoNotProveConstraintIdentity",
+        "explicitSpatialLeafRejectsAmbiguousBlocksAndWrongAddress",
+        "polynomialResourceEndpointsAndExactRationalCoefficients",
+        "affineConstantMapHasCertifiedWholeLeafFibre",
+        "constructorAndAccessorMutationCannotChangeTheMapOrLeaf",
+        "wrongPostStatePointAndConstraintDimensionsReject",
+        "affineTranslationConstantIsIncludedInConstraintIdentity",
+        "degeneratePolynomialDoesNotInventFibreDimension",
+        "actualAffineOffsetAndNonlinearValuesAreNotJacobianTimesState",
+        "rehashedFalseStateFlagAndParentCertificatesAreRejected",
+        "pureValidationAllocatesNoExecutionIdentities",
+        "completeAddressedMapsAndResourceLimitsAreValidated",
+        "serializedGraphsRetainExactProducerAliasesAndImmutableMaps"
+      ]
+    },
+    {
+      "name": "mathematics.jordan.NativeTransitionAndResetTest",
+      "tests": "18",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.757",
+      "methods": [
+        "declaredTranslationIsExactAndNotNative",
+        "missingOrderingAndQueueNeverSupplyALaw",
+        "malformedMatricesAndNoninjectiveSpatialDirectionsReject",
+        "missingResetNeverFillsAnyRank",
+        "compositionRejectsDifferentLawStateAndRegion",
+        "invocationIdentityDoesNotDestabilizeMathematicalHash",
+        "arbitrarySpatialInclusionIsActuallyUsed",
+        "explicitSemigroupCompositionAndIdentity",
+        "constraintsUseExactGeneratorAndSeparateResiduals",
+        "localityAndWellPosednessStayInDeclaredDomain",
+        "blockJacobiansKeepFullAndSpatialKernelsSeparate",
+        "nonsmoothAndSingularFibresAreNotJacobianNullities",
+        "exactDomainsRejectEightyMalformedInputCases",
+        "defensiveCopiesProtectConstraintsAndRankWitnesses",
+        "alteredActualTransitionCannotPassItsValidityPredicate",
+        "translationDimensionEndpointsAndPublicLawRepresentation",
+        "registeredAlgebrasAndOperationsAreDiscoverable",
+        "auxiliaryCarrierFlowRetainsMathToolInstanceIsolation"
+      ]
+    },
+    {
+      "name": "mathematics.jordan.Session101MutationContractTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "1",
+      "skipped": "0",
+      "time": "0.165",
+      "methods": [
+        "invalidExistenceTypesDoNotBecomeDescentTruthValues",
+        "determinedQNeedsActualFibreProductEvidenceAndNoLocalChoice",
+        "scopedA3NegativeAuditStillChecksItsRequiredGuards",
+        "zeroRankIntrinsicCarrierIsNotAValidPositiveRankCarrier",
+        "malformedFoldRowsAndMissingComponentConjugacyFailClosed"
+      ]
+    },
+    {
+      "name": "mathematics.jordan.LocalQueueEventTest",
+      "tests": "26",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "3.38",
+      "methods": [
+        "transferSymbolRequiresItsOwnEquation",
+        "actualSpatialRankCannotBeReplacedByPrescribedOne",
+        "positiveElapsedTimeAndZeroTimeSegmentsRemainDistinct",
+        "oneEventPerOrdinalIsNotTheFiniteZeroTimeWordPolicy",
+        "absentPolicyOrProducerCannotMakeAnEvent",
+        "emptyWordsAreBothIdentitiesAndDoNotInventNativeStatus",
+        "warpedInputDoesNotUseTheFlatBoxCapacityFormula",
+        "explicitAxisIsNotAShortestAxisSubstitution",
+        "completeDeclaredPolicyCapIncludesBothEndpoints",
+        "publicProducerPayloadsContainActualMathematicalData",
+        "exportActualPolicyBoundaryAndProducerRecords",
+        "exactBoundaryTrichotomyUnderEveryExplicitBoundaryRule",
+        "realProducersRankAndHardCoreContextRemainSeparate",
+        "serializationPreservesPolicyAndActualParents",
+        "historyCompositionIsAssociativeOnlyOnCompatibleActualWords",
+        "coordinateGeometryNeedsMoreThanRankEquality",
+        "zeroContentDoesNotDefineAZeroOverZeroFraction",
+        "rightLimitCandidateConventionIsExplicitNotDefault",
+        "exportActualMultiEventCompositionTraces",
+        "alteredActualEventCannotPassItsValidityPredicate",
+        "sourcePointsRegionsAndInstanceOwnershipAreChecked",
+        "tiesStayUnresolvedUnlessComparatorWordIsExplicit",
+        "postPredicateIsNeitherFutureExecutionNorFinality",
+        "sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt",
+        "decreasingOrdinalsAndRepeatedIdsFailAtTheActualWordBoundary",
+        "exactDeclaredLossIsComputedNotFitted"
+      ]
+    }
+  ],
+  "actual_tests": {
+    "tests": 68,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0
+  },
+  "after": {
+    "commit": "860aef1a734c9d6c775111ed7a1e29ce21e796cd",
+    "root_tree": "d5cb7caae3699d3bc634fd84069b751c1ff9ea69",
+    "production_tree": "b5bf2b671a39ecd925da4b47beeb9bb953824cec",
+    "test_tree": "73bcf85fc4e57400b9102f382c13ab7a6a675098",
+    "differs_from_commit": [],
+    "aggregate_sha256": "89256f34b2350313cc475750df419faf01240adf47724d89b35762fd7fd1f9e7"
+  },
+  "source_inputs_unchanged": true,
+  "log_sha256": "c5105b5f866174654d03119824593c2ddbf96433f3fa4b247e14f6bdd8b9bc30",
+  "finished_utc": "2026-12-23T11:20:12Z",
+  "observed_failure": "A3 predicate throws MathFailure(INVALID_MEMBER) for missing spatial_spectral_flag_excluded; test incorrectly required only boolean false instead of allowing the established explicit invalid-member rejection. No production mathematics failure or mutant success inferred."
+}

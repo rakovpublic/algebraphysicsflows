@@ -1,0 +1,168 @@
+{
+  "initial_sites": 198,
+  "restored_sites": 198,
+  "matching_site_ids": 198,
+  "old_residual_transitions": [
+    {
+      "id": "0aa6bdc81e4e716d9dcd7ec09433f5bd58b5d6774f6ed472b655a0bb46ee0ef6",
+      "initial": "NO_COVERAGE",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/OccupancySelectionTheory.java",
+      "method": "grid",
+      "line": "156"
+    },
+    {
+      "id": "f326f2126c4017f751fb7a297140600e04b6a411ea6bb5b5aba936dbfd2f1378",
+      "initial": "NO_COVERAGE",
+      "restored": "SURVIVED",
+      "source": "groupimp/src/main/java/mathematics/topology/OccupancySelectionTheory.java",
+      "method": "metricReset",
+      "line": "179"
+    },
+    {
+      "id": "22a682e97598e8f48a70235bdad73250385a8d7508054c88286bc72033d13e81",
+      "initial": "NO_COVERAGE",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/OccupancySelectionTheory.java",
+      "method": "mhat",
+      "line": "51"
+    },
+    {
+      "id": "29488f9e26de12bc4ad0ae5ee980287ea318dc7f914ea8e93ea9bc31a38fa5aa",
+      "initial": "NO_COVERAGE",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/ResetDifferentialCertificate.java",
+      "method": "fibreJustification",
+      "line": "68"
+    },
+    {
+      "id": "56f7abd515f949f978c78ee1eae875d3a0e92d83abaf51bb875bd5cd07dfb75a",
+      "initial": "NO_COVERAGE",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/ResetDifferentialCertificate.java",
+      "method": "regularity",
+      "line": "67"
+    },
+    {
+      "id": "320f9f7111eba2d8ca596f8f89e5ccd4ebac64afa5472f9acd6ef41a3861ccdd",
+      "initial": "SURVIVED",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/CascadeState.java",
+      "method": "isValid",
+      "line": "81"
+    },
+    {
+      "id": "0dd9a974f7e82bdb57065cf028fb8f5dac3db61ff0e501e4add9122fba2d0de0",
+      "initial": "SURVIVED",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/CascadeHistory.java",
+      "method": "invalidReason",
+      "line": "71"
+    },
+    {
+      "id": "330c0acc1e9f5747dc15ef5f0b7d07cf3d030361a1feda5cb91dc521f66b43b8",
+      "initial": "NO_COVERAGE",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/TransporterComparisonResult.java",
+      "method": "foldRowsConsistent",
+      "line": "23"
+    },
+    {
+      "id": "900a15686eb84806a71020e27e9e6ce76ed93f7d03e3500a5050d1012ca4ff28",
+      "initial": "NO_COVERAGE",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/TransporterComparisonResult.java",
+      "method": "foldRowsConsistent",
+      "line": "31"
+    },
+    {
+      "id": "c454d047ac11856b3892a73e136c3160687e39ea65f16abbbcb83afd6c040a51",
+      "initial": "TIMED_OUT",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/TransporterComparisonResult.java",
+      "method": "foldRowsConsistent",
+      "line": "37"
+    },
+    {
+      "id": "4be5ec138fdb0919f90695198497466aa56952738e7a4c5ad6bf66d9ddae6c1d",
+      "initial": "SURVIVED",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/SpatialTangentEmbedding.java",
+      "method": "canonical",
+      "line": "24"
+    },
+    {
+      "id": "54288338b3ad0a5db0e8beaad9bc2ce828a7a63cdf880c58e1dd5099722810a0",
+      "initial": "SURVIVED",
+      "restored": "SURVIVED",
+      "source": "groupimp/src/main/java/mathematics/topology/TransitionState.java",
+      "method": "isValid",
+      "line": "62"
+    },
+    {
+      "id": "6bffd5ea6b08d400029dca293fe319b2193f3eae82ddf8e0186d0507f86175b6",
+      "initial": "SURVIVED",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/ResetMapDefinition.java",
+      "method": "canonical",
+      "line": "15"
+    },
+    {
+      "id": "cd7190b57c1d325f06d7b9c40fec712e6af04031dd1299d5d2f0af712169658f",
+      "initial": "SURVIVED",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "method": "check",
+      "line": "111"
+    },
+    {
+      "id": "54a860883760e416a48e4a1a72a4e3b1bee42560355c290976ce792abffe7fa9",
+      "initial": "MEMORY_ERROR",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "method": "check",
+      "line": "113"
+    },
+    {
+      "id": "d6f0b6e882504f9fe40b5afa7fd7ac75427c1726e20323134ee80f469711d882",
+      "initial": "SURVIVED",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/IntrinsicCarrierResult.java",
+      "method": "check",
+      "line": "10"
+    },
+    {
+      "id": "a8e25d2465325a35897df1c6fa1fff05a43dc0d805ed12ca0b27e5411b6a731d",
+      "initial": "SURVIVED",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "method": "check",
+      "line": "102"
+    },
+    {
+      "id": "7a1a809596dce78738d42aa72e21cad6a6d2a4ed10aae581a675a5666ab1cb57",
+      "initial": "NO_COVERAGE",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "method": "check",
+      "line": "92"
+    },
+    {
+      "id": "408c8c862f75023ab42d741e908279b1e58ce001b1108e6aaff045856ff33709",
+      "initial": "MEMORY_ERROR",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "method": "check",
+      "line": "92"
+    },
+    {
+      "id": "d713da844ddd4626067b649e483678c65764af8aa3b300edbdad39f198749f44",
+      "initial": "NO_COVERAGE",
+      "restored": "KILLED",
+      "source": "groupimp/src/main/java/mathematics/topology/S100Results.java",
+      "method": "check",
+      "line": "127"
+    }
+  ],
+  "not_all_area_acceptance": true
+}

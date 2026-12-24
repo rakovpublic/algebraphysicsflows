@@ -55,6 +55,7 @@ public final class ContinuationNativeTestSupport {
         if(c==ComplexOperator.class)return ComplexOperator.real(RationalMatrix.identity(2));
         if(c==FiniteComplexSpectralTriple.class)return FiniteComplexSpectralTriple.fromReal(FiniteRealSpectralTriple.twoPoint(q(1)));
         if(c==FiniteComplexRealStructure.class)return new FiniteComplexRealStructure(ComplexOperator.real(RationalMatrix.identity(2)),0);
+        if(c==mathematics.topology.FiniteSpectralTripleCertificate.class)return mathematics.topology.FiniteSpectralTripleCertificate.certify(FiniteComplexSpectralTriple.fromReal(FiniteRealSpectralTriple.twoPoint(q(1))),new FiniteComplexRealStructure(ComplexOperator.real(RationalMatrix.identity(2)),0));
         if(c==AlbertJordanElement.class)return AlbertJordanElement.unit();
         if(c==FiniteAssociativeElement.class)return dual();
         if(c==FiniteGroupHopf.class)return cyclic(2);

@@ -22,7 +22,8 @@ public final class CompactificationCascadeTheory {
 
     static Map<String, Object> premises() { Map<String, Object> m = new LinkedHashMap<>(); m.put("product_region", "certified exactly (constant fibre length)"); m.put("kk_relation", KK); m.put("capacity", "C = A / 4G (Q99-1.1a)"); m.put("f", "S^+ = (1 - f) S^- (symbolic)"); return m; }
 
-    public static CapacityRatioResult capacityRatio(String op, Rational[] L, int axis, int fCode) { if (fCode < 0 || fCode > 1) throw MathFailure.invalid("f code 0 SYMBOLIC / 1 NO_TRANSFER (numeric f is rejected, Rule 187)");
+    public static CapacityRatioResult capacityRatio(String op, Rational[] L, int axis, int fCode) { if (L == null || L.length < 2) throw MathFailure.invalid("capacity ratio requires at least two spatial box extents");
+        if (fCode < 0 || fCode > 1) throw MathFailure.invalid("f code 0 SYMBOLIC / 1 NO_TRANSFER (numeric f is rejected, Rule 187)");
         ProductRegionResult pr = OccupancySelectionTheory.productBox("fold-product-region", L, axis); Rational ph = pr.q("phi"), one = O.subtract(ph);
         CertifiedResult.C c = CertifiedResult.c().put("L", L).put("axis", axis).put("D", L.length + 1).put("phi", ph).put("capacity_ratio", one).put("product_region_hash", pr.resultHash()).put("premises", premises())
                 .put("f", fCode == 0 ? "SYMBOLIC f" : "0 (NO_TRANSFER hypothesis)").put("f_numeric_production", false)
@@ -32,49 +33,61 @@ public final class CompactificationCascadeTheory {
         return new CapacityRatioResult(op, DerivationProvenance.SOURCE_CONDITIONAL, st, Arrays.asList("box region: orthogonal product with constant fibre length", KK, fCode == 1 ? "hypothesis f = 0 (no content transfer)" : "f symbolic"), CD_QUOTES, c.map(),
                 CertifiedResult.h().put("product identity", pr.z("area_identity_holds")).nc("KK relation (source-conditional)").map()); }
 
+    /** General declared trigger value; retain the legacy chi_minus=1 API/results unchanged. */
+    public static CapacityRatioResult capacityRatio(String op,Rational[] L,int axis,int fCode,Rational chiMinus) {
+        if(chiMinus==null||chiMinus.signum()<0)throw MathFailure.invalid("nonnegative exact declared pre-trigger required");
+        CapacityRatioResult base=capacityRatio(op,L,axis,fCode);
+        Map<String,Object> c=new LinkedHashMap<>(base.certificate());Rational ratio=base.q("capacity_ratio");
+        c.put("chi_minus",chiMinus);
+        c.put("chi_plus",fCode==0?chiMinus+" * (1 - f) / (1 - phi)":chiMinus.divide(ratio).toString());
+        c.put("chi_plus_minus_one","(chi_minus * (1 - f) - (1 - phi)) / (1 - phi)");
+        if(fCode==1)c.put("chi_plus_value",chiMinus.divide(ratio));
+        List<String> a=new ArrayList<>(base.assumptions());a.add("declared chi_minus = "+chiMinus+"; no source queue or autonomous firing implied");
+        return new CapacityRatioResult(op,base.provenance(),"CAPACITY_RATIO_AT_TRIGGER[chi_minus = "+chiMinus+"; C_post/C_pre = "+ratio+"]",a,base.sourceQuotes(),c,base.hypotheses());
+    }
+
     public static TimingBranchResult timing(String op, Rational[] L, int axis) { Rational ph = OccupancySelectionTheory.productBox("fold-product-region", L, axis).q("phi"); List<Map<String, Object>> b = new ArrayList<>();
-        b.add(OccupancySelectionTheory.mapOf("condition", "f < phi", "chi_plus", "> 1", "verdict", "IMMEDIATE[post-fold state above the next trigger]"));
+        b.add(OccupancySelectionTheory.mapOf("condition", "f < phi", "chi_plus", "> 1", "verdict", "ABOVE_THRESHOLD[not an event-firing instruction; complete queue/reset semantics required]"));
         b.add(OccupancySelectionTheory.mapOf("condition", "f = phi", "chi_plus", "= 1", "verdict", "UNDERDETERMINED[event-queue boundary convention absent]"));
-        b.add(OccupancySelectionTheory.mapOf("condition", "f > phi", "chi_plus", "< 1", "verdict", "DELAYED[no immediate re-trigger; native timing UNDERDETERMINED (no native flow)]"));
+        b.add(OccupancySelectionTheory.mapOf("condition", "f > phi", "chi_plus", "< 1", "verdict", "BELOW_THRESHOLD[no timing or permanent endpoint follows without native flow and queue]"));
         CertifiedResult.C c = CertifiedResult.c().put("phi", ph).put("branches", b).put("sign_rule", "sign(chi+ - 1) = sign(phi - f) since 1 - phi > 0").put("equality_semantics", "ABSENT (not assigned)").put("fixture_decides_timing", false);
-        return new TimingBranchResult(op, DerivationProvenance.SOURCE_CONDITIONAL, "TIMING_TRICHOTOMY[phi = " + ph + ": immediate iff f < phi; f = phi UNDERDETERMINED; f > phi delayed]", Arrays.asList(KK, "f symbolic"), CD_QUOTES, c.map(),
+        return new TimingBranchResult(op, DerivationProvenance.SOURCE_CONDITIONAL, "SCALAR_THRESHOLD_TRICHOTOMY[phi = " + ph + ": above/equal/below threshold only; event firing and timing UNDERDETERMINED]", Arrays.asList(KK, "f symbolic", "1 - phi > 0 required; not a queue policy"), CD_QUOTES, c.map(),
                 CertifiedResult.h().put("1 - phi > 0", O.subtract(ph).signum() > 0).map()); }
 
-    /** One sequential stage under uniform content: shortest axes (ties reported). */
-    static List<Integer> shortest(Rational[] L) { List<Integer> o = new ArrayList<>(); Rational m = null; for (int i = 0; i < L.length; i++) { if (m == null || L[i].compareTo(m) < 0) { m = L[i]; o.clear(); o.add(i); } else if (L[i].equals(m)) o.add(i); } return o; }
+    /** Declared uniform central-moment comparator only; not the general source selector. */
+    static List<Integer> uniformBoxComparatorAxes(Rational[] L) { List<Integer> o = new ArrayList<>(); Rational m = null; for (int i = 0; i < L.length; i++) { if (m == null || L[i].compareTo(m) < 0) { m = L[i]; o.clear(); o.add(i); } else if (L[i].equals(m)) o.add(i); } return o; }
 
-    /** CD3: burst word on a uniform box from D = L.length + 1 down to the endpoint. */
+    /** S101: a uniform-box symbolic candidate word, never an executed queue/history. A boolean is not a complete policy. */
     public static BurstResult burst(String op, Rational[] L0, int endpoint, boolean queueDeclared) { int D0 = L0.length + 1; if (endpoint < 2 || endpoint >= D0) throw MathFailure.invalid("2 <= endpoint < D");
-        List<Map<String, Object>> ev = new ArrayList<>(); List<CascadeHistory.Event> hist = new ArrayList<>(); Rational[] L = L0.clone(); List<Integer> labels = new ArrayList<>(); for (int i = 0; i < L.length; i++) labels.add(i);
-        String tie = null; int ordinal = 0;
-        for (int d = D0; d > endpoint; d--) { List<Integer> sh = shortest(L); if (sh.size() > 1) { tie = "TIE at D = " + d + ": " + sh.size() + " equal shortest axes (q_sel = " + sh.size() + "); SINGLE choice in S^" + (sh.size() - 1) + " not unique"; }
+        for (Rational x : L0) if (x.signum() <= 0) throw MathFailure.invalid("positive box extents required");
+        List<Map<String, Object>> candidates = new ArrayList<>(); Rational[] L = L0.clone(); List<Integer> labels = new ArrayList<>(); for (int i = 0; i < L.length; i++) labels.add(i);
+        String tie = null;
+        for (int d = D0; d > endpoint; d--) { List<Integer> sh = uniformBoxComparatorAxes(L);
+            if (sh.size() > 1) { tie = "TIE at D = " + d + ": admissible comparator axes " + sh + "; no branch selected"; break; }
             int a = sh.get(0); OccupancySelectionTheory.Model m = OccupancySelectionTheory.uniformBox(L); Rational[][] u = OccupancySelectionTheory.tensor(m);
             MetricResetResult r = OccupancySelectionTheory.metricReset("fold-metric-reset", SymmetricTensorSelection.identity(L.length), u, 0); CapacityRatioResult cr = capacityRatio("cascade-capacity-ratio", L, a, 0);
             Map<String, Object> e = new LinkedHashMap<>(); e.put("stage", D0 - d + 1); e.put("from_D", d); e.put("to_D", d - 1); e.put("axis_original", labels.get(a)); e.put("fold_length", L[a]); e.put("phi", cr.q("phi"));
-            e.put("hypothesis", "f_" + d + "->" + (d - 1) + " < phi = " + cr.q("phi") + " (symbolic)"); e.put("q_metric", r.i("q_metric")); e.put("reset_op", r.operation()); e.put("reset_hash", r.resultHash()); e.put("capacity_op", cr.operation()); e.put("capacity_hash", cr.resultHash());
-            ev.add(e); hist.add(new CascadeHistory.Event("R0", ordinal, d, "e" + (labels.get(a) + 1), r.i("q_metric"), "METRIC_ONLY", "SINGLE", r.operation(), r.resultHash(), cr.operation(), cr.resultHash()));
-            L = OccupancySelectionTheory.drop(L, a); labels.remove(a); }
-        Map<String, Object> hyp = new LinkedHashMap<>(); hyp.put("event_queue_zero_time_semantics", queueDeclared ? "DECLARED (right-continuous, zero-time events)" : "ABSENT"); hyp.put("same_region_locality", "BY_CONSTRUCTION (one region id)");
-        hyp.put("product_structure_every_stage", "PASS (boxes)"); hyp.put("kk_premise", KK); hyp.put("f_i_lt_phi_i", "HYPOTHESIS (symbolic, every stage)"); hyp.put("h_hom", "PASS (uniform content restricts to uniform content: compression exact)");
-        hyp.put("ties", tie == null ? "NONE" : tie);
-        CascadeHistory h = new CascadeHistory(hist); CertifiedResult.C c = CertifiedResult.c().put("L", L0).put("endpoint", endpoint).put("events", ev).put("q_burst", ev.size()).put("stored_as_event_rank", false).put("hypotheses", hyp)
-                .put("history_valid", h.isValid()).put("history_key", h.canonicalKey()).put("q_eff_metric_only", h.qEff().getOrDefault("METRIC_ONLY", 0));
-        String st = !queueDeclared ? "BURST_NOT_ESTABLISHED[event-queue semantics absent; conditional word of " + ev.size() + " rank-one events]"
-                : tie != null ? "BURST_CONDITIONAL_TIE[" + tie + "]" : "BURST_CONDITIONAL[q_burst = " + ev.size() + " sequential rank-one events in one region under f_i < phi_i (symbolic); " + KK + "]";
-        return new BurstResult(op, DerivationProvenance.CONDITIONAL, st, Arrays.asList("uniform content", "f_i < phi_i hypotheses", KK, queueDeclared ? "event-queue semantics declared" : "event-queue semantics absent"), CD_QUOTES, c.map(),
-                CertifiedResult.h().put("history valid", h.isValid()).put("every event rank one", true).nc("f_i < phi_i").map()); }
-    /** The CascadeHistory of the burst word (events reference reset / capacity op ids and hashes). */
-    public static CascadeHistory burstHistory(Rational[] L0, int endpoint) { BurstResult b = burst("cascade-burst", L0, endpoint, true); List<CascadeHistory.Event> out = new ArrayList<>(); int D0 = L0.length + 1;
-        for (Map<String, Object> e : b.<Map<String, Object>>list("events")) out.add(new CascadeHistory.Event("R0", 0, (Integer) e.get("from_D"), "e" + ((Integer) e.get("axis_original") + 1), (Integer) e.get("q_metric"), "METRIC_ONLY", "SINGLE",
-                (String) e.get("reset_op"), (String) e.get("reset_hash"), (String) e.get("capacity_op"), (String) e.get("capacity_hash")));
-        return new CascadeHistory(out); }
+            e.put("hypothesis", "f_" + d + "->" + (d - 1) + " < phi = " + cr.q("phi") + " (symbolic; not a firing instruction)"); e.put("q_metric", r.i("q_metric")); e.put("reset_op", r.operation()); e.put("reset_hash", r.resultHash()); e.put("capacity_op", cr.operation()); e.put("capacity_hash", cr.resultHash());
+            candidates.add(e); L = OccupancySelectionTheory.drop(L, a); labels.remove(a); }
+        Map<String, Object> hyp = new LinkedHashMap<>(); hyp.put("event_queue_zero_time_semantics", "ABSENT[legacy boolean cannot specify a full policy]"); hyp.put("kk_premise", KK); hyp.put("ties", tie == null ? "NONE" : tie);
+        CertifiedResult.C c = CertifiedResult.c().put("L", L0).put("endpoint", endpoint).put("events", Collections.emptyList()).put("q_burst", 0).put("stored_as_event_rank", false).put("hypotheses", hyp)
+                .put("candidate_steps", candidates).put("candidate_word_length", candidates.size()).put("selector_kind", "UNIFORM_BOX_COMPARATOR").put("source_axis_derived", false)
+                .put("queue_semantics_complete", false).put("legacy_queue_flag", queueDeclared).put("history_valid", false).put("q_eff_native", "NOT_COMPUTABLE[full reset and queue absent]");
+        return new BurstResult(op, DerivationProvenance.EXTERNAL_COMPARATOR, "BURST_NOT_ESTABLISHED[UNIFORM_BOX_COMPARATOR; " + candidates.size() + " symbolic candidate steps, no executed events; " + (tie == null ? "complete queue policy/reset/transfer absent" : tie) + "]",
+                Arrays.asList("uniform content and uniform central second-moment kernel declared", "symbolic transfer hypotheses", KK, "no queue policy introduced by a wrapper"), CD_QUOTES, c.map(), CertifiedResult.h().na("queue execution").map()); }
+    /** The legacy vector input cannot carry the required policy/version/hash and state producers. */
+    public static CascadeHistory burstHistory(Rational[] L0, int endpoint) {
+        throw MathFailure.invalid("QUEUE_SEMANTICS_ABSENT[legacy cascade-history input has no complete policy, region/state/transfer/reset producers; symbolic candidates are not a history]"); }
 
-    public static EndpointResult endpoint(String op, Rational[] L0, int endpoint) { BurstResult b = burst("cascade-burst", L0, endpoint, true); List<Map<String, Object>> ev = b.list("events"); Map<String, Object> last = ev.get(ev.size() - 1);
+    public static EndpointResult endpoint(String op, Rational[] L0, int endpoint) { BurstResult b = burst("cascade-burst", L0, endpoint, false); List<Map<String, Object>> ev = b.list("candidate_steps");
+        if (ev.size() != L0.length + 1 - endpoint) throw MathFailure.invalid("SELECTION_UNDERDETERMINED[uniform-box candidate word stopped at a tie; no terminal axis selected]");
+        Map<String, Object> last = ev.get(ev.size() - 1);
         Rational ph = (Rational) last.get("phi"); String step = last.get("from_D") + "->" + last.get("to_D");
-        CertifiedResult.C c = CertifiedResult.c().put("endpoint", endpoint).put("terminal_step", step).put("phi_terminal", ph).put("stop_condition", "f_" + step + " >= phi_" + step + " = " + ph)
-                .put("burst_hypothesis_at_terminal", "f_" + step + " < phi_" + step + " would leave chi+ > 1 at D = " + endpoint + " and fire " + endpoint + "->" + (endpoint - 1) + " immediately").put("physical_identification", false)
+        CertifiedResult.C c = CertifiedResult.c().put("endpoint", endpoint).put("terminal_step", step).put("phi_terminal", ph).put("stop_condition", "NO_NATIVE_FINALITY_THEOREM; scalar below-or-equal condition only: f_" + step + " >= phi_" + step + " = " + ph)
+                .put("burst_hypothesis_at_terminal", "f_" + step + " < phi_" + step + " would leave chi+ > 1 at D = " + endpoint + "; another event requires a complete queue/reset policy").put("physical_identification", false)
                 .put("source_endpoint", "Q99-311 (... -> 5 -> 4 (= 3+1)); Q99-1403 names 4 -> 3 as the observable (BH formation) step: no identification is made here (C48)");
-        return new EndpointResult(op, DerivationProvenance.SOURCE_CONDITIONAL, "BURST_ENDPOINT_TENSION[stop requires f_" + step + " >= phi_" + step + " = " + ph + "; a burst through every stage contradicts the endpoint " + endpoint + "]",
+        c.put("selector_kind", "UNIFORM_BOX_COMPARATOR").put("queue_semantics_complete", false).put("native_finality_derived", false);
+        return new EndpointResult(op, DerivationProvenance.EXTERNAL_COMPARATOR, "BURST_ENDPOINT_TENSION[uniform-box scalar comparator; f_" + step + " >= phi_" + step + " = " + ph + " is not a finality theorem; queue and stopping law absent]",
                 Arrays.asList("uniform content", KK), Arrays.asList("Q99-311", "Q99-1403", "Q99-3.7.2c"), c.map(), CertifiedResult.h().put("structural statement only", true).map()); }
 
     /** Compression-order lemma for a content model and fold axis; H-hom checked exactly. */
@@ -101,6 +114,6 @@ public final class CompactificationCascadeTheory {
         boolean eq = Arrays.equals(seq, dir); CertifiedResult.C c = CertifiedResult.c().put("D", D).put("q", q).put("direct", OccupancySelectionTheory.mapOf("metric", dir[0], "vectors", dir[1], "scalars", dir[2]))
                 .put("burst", OccupancySelectionTheory.mapOf("metric", seq[0], "vectors", seq[1], "scalars", seq[2])).put("field_content_equal", eq)
                 .put("recursion", "circle reduction: metric -> metric + vector + scalar, vector -> vector + scalar, scalar -> scalar; torus: metric -> metric + q vectors + q(q+1)/2 scalars");
-        return new DirectBurstResult(op, DerivationProvenance.CONDITIONAL, eq ? "HARD_CORE_INDISTINGUISHABLE[burst: q = " + q + " sequential circles and one T^" + q + " give the same carrier field content (" + dir[1] + " vectors, " + dir[2] + " scalars); carrier level only]" : "DISTINGUISHABLE[field content differs]",
+        return new DirectBurstResult(op, DerivationProvenance.CONDITIONAL, eq ? "FIELD_CONTENT_EQUAL[comparator: q = " + q + " sequential circles and one T^" + q + " give the same carrier field content (" + dir[1] + " vectors, " + dir[2] + " scalars); carrier level only]" : "DISTINGUISHABLE[field content differs]",
                 Arrays.asList(KK, "consistent truncation to zero modes"), Arrays.asList("Q99-3.7.1a", "Q99-3.7.1c"), c.map(), CertifiedResult.h().put("computed recursion", true).map()); }
 }

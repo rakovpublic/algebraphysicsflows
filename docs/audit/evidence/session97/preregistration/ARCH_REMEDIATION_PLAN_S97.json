@@ -1,0 +1,109 @@
+{
+ "task": "T7561",
+ "decision": "AD-185 YES",
+ "plan": [
+  {
+   "s96_op": "fold-occupancy-96",
+   "typed_successor": "fold-occupancy-branch",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "fold-projection-96",
+   "typed_successor": "fold-quotient-rank-q",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "fold-rayleigh-96",
+   "typed_successor": "fold-tidal-operator",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "fold-stability-96",
+   "typed_successor": "fold-instability-eigenspace",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "fold-cascade-96",
+   "typed_successor": "fold-avalanche",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "fold-transition-96",
+   "typed_successor": "fold-direct-vs-sequential",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "q-generator-96",
+   "typed_successor": "q-kato-transport",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "q-gluing-96",
+   "typed_successor": "q-descent-object",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "a3-kempf-96",
+   "typed_successor": "a3-hn-filtration",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "comparator-cc08-96",
+   "typed_successor": "sst97-arrow-certificate",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "comparator-ccm07-96",
+   "typed_successor": "sst97-arrow-certificate",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "comparator-native-96",
+   "typed_successor": "sst97-arrow-certificate",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "fold-chirality-96",
+   "typed_successor": "fold-dynamics-theorem",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "e8-support-enumerate",
+   "typed_successor": "e8-carrier-closure",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "e8-support-independent",
+   "typed_successor": "e8-carrier-closure",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "e8-vinberg-carrier",
+   "typed_successor": "e8-carrier-closure",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "provenance-96",
+   "typed_successor": "sst97-gate",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "gate-96",
+   "typed_successor": "sst97-gate",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "diagram-96",
+   "typed_successor": "sst97-gate",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  },
+  {
+   "s96_op": "export-session96",
+   "typed_successor": "sst97-gate",
+   "adapter": "deprecated, same id, rows byte-identical (SHA-256 vs S96-FINAL)"
+  }
+ ],
+ "predicates": "OccupancyTensor and FoldDirection carriers get real validity predicates (no x -> true)",
+ "typed_graph": "groupimp/src/main/resources/mathematics/session97-typed-graph.tsv",
+ "deviation_disclosed": "adapters call the legacy S96 row builders (identity by construction + hash) instead of re-deriving rows from typed results"
+}

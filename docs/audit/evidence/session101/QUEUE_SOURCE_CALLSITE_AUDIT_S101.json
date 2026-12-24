@@ -1,0 +1,149 @@
+{
+  "source_commit": "8f79a50411b3d66ea965fca9d5f3482ad6c6b48e",
+  "java_source_tree": "03222e375112294f47e08dec7f11617ab8a71f33",
+  "scope": "All main-Java files scanned for listed method names; scoped class list and exact regex retained; reflection/generated external clients and missing Session87 source not exhausted. Code bodies reviewed for CompactificationCascadeTheory and S100SystemBridge.",
+  "regex": "\\b(?:burstHistory|burst|endpoint|productRegion|fibreVolumeArea)\\s*\\(",
+  "callsite_or_definition_hits": [
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession100Operations.java",
+      "line": 113,
+      "text": "a.unary(\"cascade-burst\", vec, c.burst, true, v -> { Rational[] L = box(v, 0); int p = 1 + L.length; need(v.dimension() == p + 2, \"[n, L, endpoint, queue 0/1]\"); return CompactificationCascadeTheory.burst(\"cascade-burst\", L, whole(at(v, p)), range(whole(at(v, p + 1)), 0, 1) == 1); });",
+      "file_sha256": "cdc3a76cf5f5cd0a3619382bb09abf73eca7a6d54f75511cd521c75335b78a58"
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession100Operations.java",
+      "line": 114,
+      "text": "a.unary(\"cascade-endpoint\", vec, c.endpoint, true, v -> { Rational[] L = box(v, 0); int p = 1 + L.length; need(v.dimension() == p + 1, \"[n, L, endpoint]\"); return CompactificationCascadeTheory.endpoint(\"cascade-endpoint\", L, whole(at(v, p))); });",
+      "file_sha256": "cdc3a76cf5f5cd0a3619382bb09abf73eca7a6d54f75511cd521c75335b78a58"
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession100Operations.java",
+      "line": 116,
+      "text": "a.unary(\"cascade-history\", vec, c.history, true, v -> { Rational[] L = box(v, 0); int p = 1 + L.length; need(v.dimension() == p + 1, \"[n, L, endpoint]\"); return CompactificationCascadeTheory.burstHistory(L, whole(at(v, p))); });",
+      "file_sha256": "cdc3a76cf5f5cd0a3619382bb09abf73eca7a6d54f75511cd521c75335b78a58"
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/CompactificationCascadeAlgebra.java",
+      "line": 41,
+      "text": "unary(\"burst-history\", vec, algebra(), true, v -> { Rational[] L = CCDRFinitePathSession100Operations.box(v, 0); int p = 1 + L.length; need(v.dimension() == p + 1, \"[n, L, endpoint]\"); return CompactificationCascadeTheory.burstHistory(L, whole(at(v, p))); });",
+      "file_sha256": "b4ebdc622964e4b7ac439db78aa01ba451b65b8155a277ca2671c7ef742d56fc"
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/CompactificationCascadeAlgebra.java",
+      "line": 48,
+      "text": "unary(\"endpoint-check\", vec, c.endpoint, true, v -> { Rational[] L = CCDRFinitePathSession100Operations.box(v, 0); int p = 1 + L.length; need(v.dimension() == p + 1, \"[n, L, endpoint]\"); return CompactificationCascadeTheory.endpoint(\"endpoint-check\", L, whole(at(v, p))); });",
+      "file_sha256": "b4ebdc622964e4b7ac439db78aa01ba451b65b8155a277ca2671c7ef742d56fc"
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/ConstrainedEvolutionEventAlgebra.java",
+      "line": 43,
+      "text": "unary(\"product-region-decomposition\", algebra(), c100.product, true, s -> mathematics.topology.S100SystemBridge.productRegion(\"product-region-decomposition\", s));",
+      "file_sha256": "4e1a8f0c5d1815b9d5fe3e050870d12b3f36a6579e36a25515fe57a3209605ef"
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/ConstrainedEvolutionEventAlgebra.java",
+      "line": 44,
+      "text": "unary(\"fibre-volume-area\", algebra(), c100.capacity, true, s -> mathematics.topology.S100SystemBridge.fibreVolumeArea(\"fibre-volume-area\", s));",
+      "file_sha256": "4e1a8f0c5d1815b9d5fe3e050870d12b3f36a6579e36a25515fe57a3209605ef"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/topology/CompactificationCascadeTheory.java",
+      "line": 61,
+      "text": "public static BurstResult burst(String op, Rational[] L0, int endpoint, boolean queueDeclared) { int D0 = L0.length + 1; if (endpoint < 2 || endpoint >= D0) throw MathFailure.invalid(\"2 <= endpoint < D\");",
+      "file_sha256": "a335e8340e0e5f18dab82731302ad11a57dd0c6094a1f842d6ce2240e863ae80"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/topology/CompactificationCascadeTheory.java",
+      "line": 79,
+      "text": "public static CascadeHistory burstHistory(Rational[] L0, int endpoint) {",
+      "file_sha256": "a335e8340e0e5f18dab82731302ad11a57dd0c6094a1f842d6ce2240e863ae80"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/topology/CompactificationCascadeTheory.java",
+      "line": 82,
+      "text": "public static EndpointResult endpoint(String op, Rational[] L0, int endpoint) { BurstResult b = burst(\"cascade-burst\", L0, endpoint, false); List<Map<String, Object>> ev = b.list(\"candidate_steps\");",
+      "file_sha256": "a335e8340e0e5f18dab82731302ad11a57dd0c6094a1f842d6ce2240e863ae80"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/topology/S100SystemBridge.java",
+      "line": 33,
+      "text": "public static ProductRegionResult productRegion(String op, ConstrainedEvolutionSystem s) { Rational[] L = lengths(s);",
+      "file_sha256": "616ac4d7bebc78839eb03658f2277099da399c9c686ce17dde2e5c94b76e3f39"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/topology/S100SystemBridge.java",
+      "line": 38,
+      "text": "public static CapacityRatioResult fibreVolumeArea(String op, ConstrainedEvolutionSystem s) { Rational[] L = lengths(s);",
+      "file_sha256": "616ac4d7bebc78839eb03658f2277099da399c9c686ce17dde2e5c94b76e3f39"
+    }
+  ],
+  "conclusions": {
+    "burst": "uniform-box symbolic candidate word only, events empty, no queue from Boolean, no tie winner",
+    "burstHistory": "legacy vector wrapper fails closed without policy and actual state producers",
+    "endpoint": "explicit scalar candidate tension, not native finality; tie gives no candidate endpoint",
+    "productRegion_and_fibreVolumeArea": "explicit uniform-box comparator axis, tied shortest axes rejected; no source selector derived",
+    "new_policy": "actual explicit declared policy, candidate-side boundary and finite compatible words, not source adoption"
+  },
+  "transfer_search": {
+    "status": "NO_TOTAL_TRANSFER_LAW_RECOVERED_IN_REVIEWED_SOURCE_SCOPE_NOT_GLOBAL_NONEXISTENCE",
+    "source_quotes": [
+      {
+        "quote_id": "Q101-CCDR-P21",
+        "source_path": "CCDR_v7_10_EN.docx",
+        "source_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+        "locator": "body-descendant paragraph 21, 1-based, includes table paragraphs",
+        "exact_extracted_quote": "where V is a k-dimensional spatial region at time t, ∂V its (k−1)-dimensional boundary, A_{(k−1)D} the (k−1)-dimensional measure of the boundary, and G_k the Newton constant in the k-dimensional ambient spacetime (with [G_k] = L^{k−2} so that S = A/(4G_k) is dimensionless). When χ_k → 1, the k-dimensional description fails and the state of the region must be re-encoded on its (k−1)-dimensional boundary. Information is not lost, but the manifold on which the state is represented becomes lower-dimensional.",
+        "quote_utf8_sha256": "0efae5f7caa14e628467e2489aaed8cb66f8b70a1db7411a76589272b01a98a9"
+      },
+      {
+        "quote_id": "Q101-CCDR-P22",
+        "source_path": "CCDR_v7_10_EN.docx",
+        "source_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+        "locator": "body-descendant paragraph 22, 1-based, includes table paragraphs",
+        "exact_extracted_quote": "Total-entropy decomposition (new in v7.5). S_total has two contributions, with relative weights that depend on k:",
+        "quote_utf8_sha256": "2873e18c0d980919f2186c6fca78c92997798e6445b074bddc4a8c3e63213503"
+      },
+      {
+        "quote_id": "Q101-CCDR-P23",
+        "source_path": "CCDR_v7_10_EN.docx",
+        "source_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+        "locator": "body-descendant paragraph 23, 1-based, includes table paragraphs",
+        "exact_extracted_quote": "S_total(V, t) = ∫_V [ ρ_matter(x, t) + (c_W / G_k) × W_k(x, t) ] d^{k}x",
+        "quote_utf8_sha256": "ed8aa98bee6214b23db61955d299392eb79f3399073cacdb79063cea0a52bbac"
+      },
+      {
+        "quote_id": "Q101-CCDR-P24",
+        "source_path": "CCDR_v7_10_EN.docx",
+        "source_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+        "locator": "body-descendant paragraph 24, 1-based, includes table paragraphs",
+        "exact_extracted_quote": "where ρ_matter is the local matter-entropy density (in entropic units) and W_k is the contribution from pure-gravity modes — for k = 4 (3+1D), W_4 vanishes by dimensional accident (the trace-free Weyl tensor in 3+1D has the right number of components to be absorbed into matter entropy via the Hawking–Bekenstein form), but for k ≥ 5 the bulk Weyl-squared invariant W_k = C_k^{ABCD} C_{ABCD}^k contributes meaningfully. The coefficient c_W is an O(1) holographic-anomaly factor (c_W ≈ 1/(8π²) in standard AdS/CFT settings, with O(1) theoretical uncertainty from bulk-geometry dependence). This decomposition is structurally important: it explains why the k = 4 case in standard 3+1D physics looks like a pure matter-entropy criterion (the gravity term is absent in our slice), while the k = 5 → 4 transition that produced our Big Bang sees a non-trivial gravitational contribution to the trigger.",
+        "quote_utf8_sha256": "91283adc66b558566835f9c2b145f0cee83dbe57a56037aa02b81fa99ec0a118"
+      },
+      {
+        "quote_id": "Q101-CCDR-P32",
+        "source_path": "CCDR_v7_10_EN.docx",
+        "source_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+        "locator": "body-descendant paragraph 32, 1-based, includes table paragraphs",
+        "exact_extracted_quote": "Thermodynamic time directionality. The RVM cooling curve ρ_vac(H) decreases monotonically in cosmic time (for ν > 0). The cascade flows from higher to lower dimensionality, never the reverse, in normal cosmological evolution. Hawking radiation is a partial, slow reversal at the astrophysical scale — it does not violate the global arrow of time, because the total entropy (black hole + radiation) increases monotonically. CDT has no closed timelike curves, and the framework does not admit any kind of time travel.",
+        "quote_utf8_sha256": "ece6a907caf66879c7cc71753f171ea84c190bbb2655f44fd99cd12a2cd23e99"
+      },
+      {
+        "quote_id": "Q101-CCDR-P116",
+        "source_path": "CCDR_v7_10_EN.docx",
+        "source_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+        "locator": "body-descendant paragraph 116, 1-based, includes table paragraphs",
+        "exact_extracted_quote": "The dimension-general trigger χ_k (§1.1, §3.1) is a scalar criterion: it depends on the count k through G_k, A_{k−1}, and the bulk-Weyl term, but it does not record which physical direction is eliminated at the k → k−1 step. In an isotropic bulk this omission is harmless — all candidate directions are equivalent. In a realistic anisotropic bulk it is not: the induced boundary metric, the Kaluza–Klein spectrum, the surviving isometries, and hence the residual gauge and matter content all depend on the identity of the folded direction. The anisotropy is not a new assumption — §8’s polycrystalline grain picture requires it at cosmic scales, and OP15’s tensor-validated bulk-metric scan already includes an anisotropic-bulk geometry.",
+        "quote_utf8_sha256": "bfb2c1331fab290b800c56b85fa6cc78f67f50271de189009b17fa056c7543c2"
+      }
+    ],
+    "matter_conservation": "not equated to total entropy/content conservation",
+    "Weyl_fibre_averaging": "does not alone give a full total-content or entropy-loss equation",
+    "energy_exchange": "requires a separately specified event map, not a monotone cooling claim",
+    "RVM": "vacuum cooling does not supply S_post=(1-f)S_pre",
+    "remaining": "Full linked source/history review and missing Session87 ref; source-native transfer remains NOT_DERIVED"
+  },
+  "separate_detected_frontier": {
+    "method": "S100SystemBridge.codimension",
+    "finding": "Math.min(2,n),Math.max(2,n) target-shaped default remains; actual spectral multiplicity routing needs a separate task/fix. This audit does not certify it."
+  }
+}

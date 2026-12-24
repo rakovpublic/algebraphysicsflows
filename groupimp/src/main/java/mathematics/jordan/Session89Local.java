@@ -57,7 +57,9 @@ public final class Session89Local {
     static final class Edge { int ci, x, y; boolean reversed; RationalComplex[] px, py; Session88Clifford.PS a, b; int lcDim, derivedDim, zDim; boolean xIn, yIn, xCentral, yCentral, xyBasis;
         Rational[] lamX = new Rational[3], lamY = new Rational[3]; int[][] jointDim = new int[3][3]; int[][] cuts = new int[6][]; boolean candidatesX, candidatesY, endpointCutsDistinct; int[] yPrim; int[] yPrimRev;
         // reversal element
-        boolean tauCompact, tauSwapsL, tauInvolution, spinSquare, adSwapsX, adSwapsHalf, adNormalisesLc, tMapsPx, twistMapsL, twistDiffers, twistAdSwapsX, orderSign, signFlip; Rational h4h5; }
+        boolean tauCompact, tauSwapsL, tauInvolution, spinSquare, adSwapsX, adSwapsHalf, adNormalisesLc, tMapsPx, twistMapsL, twistDiffers, twistAdSwapsX, orderSign, signFlip; Rational h4h5;
+        /** Capture the actual existing reversal computation; callers must retain its orthogonal-representative carrier. */
+        RationalComplex[][] reversalSpin, reversalSpinInverse, reversalVector, centreX, centreY; }
 
     static Rational[] lam(Session88Clifford.PS s) { RationalComplex l2 = s.l2, d = s.delta; RationalComplex l1 = l2.add(d), l0 = l1.add(d); return new Rational[]{re(l2), re(l1), re(l0)}; }
     static RationalComplex[][][] proj(Session88Clifford.PS s) { return new RationalComplex[][][]{s.peirce.p1, s.peirce.pHalf, s.peirce.p0}; }
@@ -99,6 +101,7 @@ public final class Session89Local {
         e.tauCompact = compact(tau); e.tauSwapsL = sameSp(image(tau, Lx), Ly) && sameSp(image(tau, Ly), Lx); e.tauInvolution = Qi.equal(Qi.mul(tau, tau), Qi.identity(10));
         RationalComplex[][] T = even(Qi.mul(gamma32(w4), gamma32(w5))); RationalComplex h4 = Session88Clifford.hq(f4, f4), h5 = Session88Clifford.hq(f5, f5); e.h4h5 = re(h4.multiply(h5));
         e.spinSquare = Qi.equal(Qi.mul(T, T), Qi.scale(Qi.identity(NP), cq(e.h4h5.negate()))); RationalComplex[][] Ti = Qi.scale(T, Qi.ONE.divide(cq(e.h4h5.negate())));
+        e.reversalSpin=T; e.reversalSpinInverse=Ti; e.reversalVector=tau; e.centreX=Xx; e.centreY=Xy;
         e.adSwapsX = Qi.equal(Qi.mul(Qi.mul(T, Xx), Ti), Xy) && Qi.equal(Qi.mul(Qi.mul(T, Xy), Ti), Xx); e.adSwapsHalf = Qi.equal(Qi.mul(Qi.mul(T, e.a.peirce.pHalf), Ti), e.b.peirce.pHalf);
         List<RationalComplex[][]> img = new ArrayList<>(); for (RationalComplex[][] A : lc) img.add(Qi.mul(Qi.mul(T, A), Ti)); List<RationalComplex[][]> u = new ArrayList<>(lc); u.addAll(img); e.adNormalisesLc = realRank(u) == lc.size();
         RationalComplex[] tp = Qi.apply(T, e.a.p16); e.tMapsPx = Qi.rank(Qi.columns(Arrays.asList(tp, e.b.p16), NP)) == 1;

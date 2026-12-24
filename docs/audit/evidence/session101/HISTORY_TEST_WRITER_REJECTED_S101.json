@@ -1,0 +1,12 @@
+{
+  "source_commit": "75653d730f227a72a6091c3e3c35a30813d22d90",
+  "tests": 66,
+  "failures": 1,
+  "errors": 0,
+  "reason": "New test expected literal backslash-n instead of actual newline separators in the existing law representation.",
+  "correction": "Inspect actual public representation and assert actual char10 delimiters; production law unchanged.",
+  "stdout_sha256": "7f05157f67c629ab3205b7fd214394527fab9597beaff28733d188be5f836c05",
+  "independent_actual_history_checks": 380,
+  "independent_constituent_checks": 2751,
+  "actual_composition_attempts": 15
+}

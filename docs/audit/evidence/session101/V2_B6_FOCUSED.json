@@ -1,0 +1,860 @@
+{
+  "status": "PASS_SCOPED",
+  "batches": [
+    {
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-B",
+        "-Dstyle.color=never",
+        "-Dmaven.compiler.useIncrementalCompilation=false",
+        "-Dtest=Session101SafeguardsTest,NativeTransitionAndResetTest,PolynomialResetContractTest,SpatialSpectralFlagTest,AlgebraicSpectralFlagTest,ResetStateTransportTest,LocalQueueEventTest,P7ExactMatrixTest,P7PathGroupoidTest,P7OrientationSystemTest,P7TransporterComparisonTest,P7QDescentAuditTest,P7QEqualiserTest,P7A3CarrierTest,P7FrameFamilyTest,FermionicCircleDomainTest,CrossStreamIntegrationTest,SST100StrongContractTest,FermionicResultContractTest,Session95IntertwinerStreamingTest,Session100CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest+registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated,Session101MutationContractTest,OccupancyFirewallClassificationTest,Session101ResidualBoundaryTest,QueueMutationBoundaryTest",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "-Dcross.stream.observations=/tmp/s101v2-b6-fresh/cross-stream.json",
+        "-Dp7.qdescent.observations=/tmp/s101v2-b6-fresh/observations",
+        "-Dp7.catalog.observations=/tmp/s101v2-b6-fresh/catalog.tsv",
+        "-Dp7.q.observations=/tmp/s101v2-b6-fresh/q-equalisers.json",
+        "-Dp7.a3.observations=/tmp/s101v2-b6-fresh/a3-prerequisites.json",
+        "-Dp7.carrier.observations=/tmp/s101v2-b6-fresh/intrinsic-carrier.json",
+        "-Dp7.family.observations=/tmp/s101v2-b6-fresh/frame-family.json",
+        "-Dfermionic.observations=/tmp/s101v2-b6-fresh/fermionic",
+        "-Dp7.transporter.observations=/tmp/s101v2-b6-fresh/transporters.json",
+        "-Dp7.orientation.observations=/tmp/s101v2-b6-fresh/orientation.json",
+        "-Dp7.path.observations=/tmp/s101v2-b6-fresh/paths.json",
+        "-Dp7.observations=/tmp/s101v2-b6-fresh/matrices.json",
+        "-Ds101.b3.observations=/tmp/s101v2-b6-fresh/b3-observations.json",
+        "test"
+      ],
+      "selector": "Session101SafeguardsTest,NativeTransitionAndResetTest,PolynomialResetContractTest,SpatialSpectralFlagTest,AlgebraicSpectralFlagTest,ResetStateTransportTest,LocalQueueEventTest,P7ExactMatrixTest,P7PathGroupoidTest,P7OrientationSystemTest,P7TransporterComparisonTest,P7QDescentAuditTest,P7QEqualiserTest,P7A3CarrierTest,P7FrameFamilyTest,FermionicCircleDomainTest,CrossStreamIntegrationTest,SST100StrongContractTest,FermionicResultContractTest,Session95IntertwinerStreamingTest,Session100CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest+registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated,Session101MutationContractTest,OccupancyFirewallClassificationTest,Session101ResidualBoundaryTest,QueueMutationBoundaryTest",
+      "exit_code": 0,
+      "log_sha256": "122650159d8bcdcd541a26848c7d45bbbea1deeddddea8406ba14e99481995b1",
+      "suites": [
+        {
+          "name": "mathematics.jordan.P7A3CarrierTest",
+          "methods": [
+            "moduliAndSpatialFlagsDoNotBecomeSelectors",
+            "familyPromotionAndMutableCertificateRejected",
+            "arbitraryInvertibleFrameChangesPreserveNativeCarrier",
+            "mismatchedActualQAtlasRejected",
+            "evenAnActualUniqueQDoesNotInventAStarAction",
+            "intrinsicCarrierExistsWithoutASelectedQ",
+            "nestedActualQFlowPrecedesScopedA3Failure",
+            "forgedSelectedFlagRejected"
+          ],
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.FermionicResultContractTest",
+          "methods": [
+            "inputAndRegionMustMatchActualDeclaredModel",
+            "missingStaleOrWrongExecutionFieldsAreRejected",
+            "actualInvocationsHaveDistinctIdsStablePayloadAndPureValidation",
+            "hashConsistentCircleFrequencyAndSectorForgeriesFail",
+            "fiveRowsAndFreshHashesDoNotConstructANativeModule",
+            "constructorDetachesCallerContainersAndNormalizesArrays",
+            "serializationPreservesStrongContractsAndParentProofs",
+            "legacyReferenceNestedComponentsAndMatricesAreFrozen",
+            "externalSpinModelsRemainExternalAndAllStructuresRetained",
+            "deepCircleListsCannotBeMutated",
+            "hashConsistentOrbifoldIndexDomainAndMatrixForgeriesFail",
+            "cyclesAndExcessiveNestingAreInvalidSerializationInputs",
+            "nativeAuditCarriesActualTypedAndHashBoundParents"
+          ],
+          "tests": 13,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.NativeTransitionAndResetTest",
+          "methods": [
+            "declaredTranslationIsExactAndNotNative",
+            "missingOrderingAndQueueNeverSupplyALaw",
+            "malformedMatricesAndNoninjectiveSpatialDirectionsReject",
+            "missingResetNeverFillsAnyRank",
+            "compositionRejectsDifferentLawStateAndRegion",
+            "invocationIdentityDoesNotDestabilizeMathematicalHash",
+            "arbitrarySpatialInclusionIsActuallyUsed",
+            "explicitSemigroupCompositionAndIdentity",
+            "constraintsUseExactGeneratorAndSeparateResiduals",
+            "localityAndWellPosednessStayInDeclaredDomain",
+            "blockJacobiansKeepFullAndSpatialKernelsSeparate",
+            "nonsmoothAndSingularFibresAreNotJacobianNullities",
+            "exactDomainsRejectEightyMalformedInputCases",
+            "defensiveCopiesProtectConstraintsAndRankWitnesses",
+            "alteredActualTransitionCannotPassItsValidityPredicate",
+            "translationDimensionEndpointsAndPublicLawRepresentation",
+            "rehashedAbsentLawCannotClaimWellPosednessOrConstraintInvariance",
+            "registeredAlgebrasAndOperationsAreDiscoverable",
+            "auxiliaryCarrierFlowRetainsMathToolInstanceIsolation"
+          ],
+          "tests": 19,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.FermionicCircleDomainTest",
+          "methods": [
+            "fourOrbifoldEndpointDomainsHaveTheExactConditionalIndex",
+            "conditionalModelCannotBeRelabelledNativeOrLoseItsDomain",
+            "actualCliffordComparisonExportsMatricesButNotANativeSpinor",
+            "nativeRouteKeepsFiveWayAndTwelveExtensionsSeparate",
+            "orbifoldProjectionIsExplicitAdditionalDataNotOrientation",
+            "JGammaDiracAndLocalFermionDescentDoNotInventInputs",
+            "gaugeTableBosonicDimensionOrientationAndIncompleteAnomaliesCannotCertifyFermions",
+            "badRadiusSpinSignsWindowsAndIncompleteDomainsAreRejected",
+            "equalAndOppositeEndpointCasesDoNotSilentlyShareASpectrum",
+            "periodicCircleRetainsBothDeclaredSectorsEvenAtZeroWindow",
+            "radiusIsExactAndNotANativeMetricChoice",
+            "antiperiodicCircleHasNoZeroModeAndAClosedDisplayedPairSet"
+          ],
+          "tests": 12,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.SST100StrongContractTest",
+          "methods": [
+            "constructorListsAreDetachedAndReboundWrongLabelsAreInvalid",
+            "validationAndGateAllocateNoExecutionIdentities",
+            "countPreservingClosedArrowMoveCannotForgeAValidCertificate"
+          ],
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.CrossStreamIntegrationTest",
+          "methods": [
+            "mutatedFlagsAndThirteenArrowCertificatesAreRejected",
+            "typedGraphSeparatesUnbridgedDomains",
+            "commonOriginRequiresEveryIntermediate",
+            "registeredHistoricalTerminalsRemainConditional",
+            "provenanceVocabularyIsDistinctAndAppendOnly",
+            "actualPipelineRejectsManualStaleMissingAndSwappedInputs",
+            "actualStreamsRunWithoutEachOthersOutputs",
+            "actualHistoricalArrowProducersHaveTypedConsumers",
+            "actualModesRecomputeWithoutDenominatorMerging",
+            "admissionTruthTableRequiresHypothesesAndSourceProof"
+          ],
+          "tests": 10,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.LocalQueueEventTest",
+          "methods": [
+            "transferSymbolRequiresItsOwnEquation",
+            "actualSpatialRankCannotBeReplacedByPrescribedOne",
+            "positiveElapsedTimeAndZeroTimeSegmentsRemainDistinct",
+            "oneEventPerOrdinalIsNotTheFiniteZeroTimeWordPolicy",
+            "absentPolicyOrProducerCannotMakeAnEvent",
+            "emptyWordsAreBothIdentitiesAndDoNotInventNativeStatus",
+            "warpedInputDoesNotUseTheFlatBoxCapacityFormula",
+            "explicitAxisIsNotAShortestAxisSubstitution",
+            "completeDeclaredPolicyCapIncludesBothEndpoints",
+            "publicProducerPayloadsContainActualMathematicalData",
+            "exportActualPolicyBoundaryAndProducerRecords",
+            "exactBoundaryTrichotomyUnderEveryExplicitBoundaryRule",
+            "realProducersRankAndHardCoreContextRemainSeparate",
+            "serializationPreservesPolicyAndActualParents",
+            "historyCompositionIsAssociativeOnlyOnCompatibleActualWords",
+            "coordinateGeometryNeedsMoreThanRankEquality",
+            "zeroContentDoesNotDefineAZeroOverZeroFraction",
+            "rightLimitCandidateConventionIsExplicitNotDefault",
+            "exportActualMultiEventCompositionTraces",
+            "alteredActualEventCannotPassItsValidityPredicate",
+            "sourcePointsRegionsAndInstanceOwnershipAreChecked",
+            "tiesStayUnresolvedUnlessComparatorWordIsExplicit",
+            "postPredicateIsNeitherFutureExecutionNorFinality",
+            "sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt",
+            "decreasingOrdinalsAndRepeatedIdsFailAtTheActualWordBoundary",
+            "exactDeclaredLossIsComputedNotFitted"
+          ],
+          "tests": 26,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.OccupancyFirewallClassificationTest",
+          "methods": [
+            "registeredGeneralizedFramePathIsDiscoverable",
+            "scalarAndDirectionalSaturationStaySeparateOnActualSystems",
+            "oneAttainingAxisDoesNotMakeTheWholeFrameAnEigenframe",
+            "tiedMinimumPreservesAllAxesAndNoChosenLine",
+            "equalCountsDoNotPromoteANonEigenframe",
+            "signedAndZeroTraceAreNotRenormalized",
+            "frameAbsenceAndPresenceBothRejectSaturation",
+            "rehashedFlagsCannotReplaceActualFrameMathematics",
+            "allFourPhysicalObjectTypesAreDistinct",
+            "contradictoryMissingDataFlagsAndBogusTensorsReject",
+            "allFiveClassificationLabelsComeFromActualRegisteredOperations",
+            "serializableRequestAndMathToolKeepNewOperationUsable",
+            "occupancyAndSelectionRejectSaturationInEveryDataBranch",
+            "generalizedEigenframeUsesMetricRaisedTensor",
+            "malformedFrameRejectsEvenWhenTensorIsAbsent",
+            "exportActualFrameAndOccupancyInputsForIndependentCheck",
+            "exactNonuniformWitnessAndCapacityMismatchRemainInProduction"
+          ],
+          "tests": 17,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.P7QDescentAuditTest",
+          "methods": [
+            "contradictoryUnknownAndObstructionLabelsFailClosed",
+            "actualDescentCarriesCertifiedWitnessAndNoSectionUniqueness",
+            "discoversEveryNewTypedFamilyThroughMathTool",
+            "a3RecordsItsActualFirstFailingConditionAndExcludesSpectralBridge",
+            "nonexistentSharedFibreCannotBeInvented",
+            "exportsActualGluedAndEverySharedFibreMatrixAndPath",
+            "addressesAllActualOverlapPairsIndividually",
+            "sharedRequestDefensiveAtlasCopyAndInstanceIsolation",
+            "unknownDecompositionIsNeverAnEmptyVariety",
+            "exportsEveryVertexWithoutChoosingAModuliPoint"
+          ],
+          "tests": 10,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.P7PathGroupoidTest",
+          "methods": [
+            "sourceTargetCoordinatesReconstructActualAmbientEdgeImages",
+            "wrongTargetFibreCannotBeSilentlyProjected",
+            "nonidentityHasAnActualAmbientMovedPlaneNotAnEmptyInv2Shortcut",
+            "actualRegisteredPathPresentation",
+            "originalCapturedRootTransportReallyFollowsEveryNativeForestEdge",
+            "scalarHolonomyAndVectorIdentityAreDifferentTheorems"
+          ],
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.ConcreteAlgebrasTest",
+          "methods": [
+            "registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated",
+            "runtimeRegistrationsMatchTheCoverageManifest"
+          ],
+          "tests": 2,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.Session100CriticalDerivationTest",
+          "methods": [
+            "p7InvariantPlanesAndExtension",
+            "sst100ModesAndGate",
+            "occupancyTensorAndSelection",
+            "metricResetBothCompletions",
+            "firstHitAndTrigger",
+            "typedGraph",
+            "selectionRulesSF1",
+            "cascadeHistoryLaws",
+            "constrainedEvolutionSystemAdditions",
+            "ad205HashPreserved",
+            "capacityTimingBurst",
+            "fermionicRealizationAndChiral",
+            "p7PathIndependenceAndDescent",
+            "a3SelectorTheorem",
+            "sst100Rejections",
+            "e8KacScan",
+            "requiredGraphRejections"
+          ],
+          "tests": 17,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.P7TransporterComparisonTest",
+          "methods": [
+            "registeredComparisonExportsFiveDifferentlyTypedCandidates",
+            "foldWrongTargetIsNotHiddenByAnOrthogonalRepresentative",
+            "pairingIsADualityAndAreaResetChangesActualMap",
+            "sigmaIsNotSilentlyComplexLinearOrGivenAnOrientationSign",
+            "foldAbsentComponentEvidenceRemainsAValidTypedAbsence",
+            "foldWrongCarrierCannotCarryAPositiveVarietyClaim",
+            "polarRetainsTheTwoActualSingularAbsences",
+            "foldPositiveClaimRequiresRootCoordinateEvidence",
+            "actualCompactFoldNaturalityAndEligibleVarietyScopes",
+            "nativeSelfSpacesHaveIdentityAndActualNonzeroSingularStrata",
+            "foldFailedSufficientTestRemainsAValidNonObstructionResult",
+            "foldPositiveClaimCannotDisagreeWithConjugacyCheck",
+            "winnerFallbackOrPhysicalPromotionAndMutableOutputRejected",
+            "existingKernelEngineSeparatesZeroScalarLineAndModuli"
+          ],
+          "tests": 14,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.PolynomialResetContractTest",
+          "methods": [
+            "registeredMapValidationAndRankComparisonActuallyExecute",
+            "fullAndRestrictedConstantRankAreNotConflated",
+            "exportActualPolynomialResetOperations",
+            "nonzeroMaximalMinorJustifiesOnlyTheLocalTheorem",
+            "canonicalInputsDistinguishFieldRolesAddressesAndAffineLeaves",
+            "nontrivialPolynomialCancellationVerifiesGlobalSuppliedIdentity",
+            "pointAgreementAndZeroDerivativeDoNotProveConstraintIdentity",
+            "explicitSpatialLeafRejectsAmbiguousBlocksAndWrongAddress",
+            "polynomialResourceEndpointsAndExactRationalCoefficients",
+            "affineConstantMapHasCertifiedWholeLeafFibre",
+            "constructorAndAccessorMutationCannotChangeTheMapOrLeaf",
+            "wrongPostStatePointAndConstraintDimensionsReject",
+            "affineTranslationConstantIsIncludedInConstraintIdentity",
+            "degeneratePolynomialDoesNotInventFibreDimension",
+            "actualAffineOffsetAndNonlinearValuesAreNotJacobianTimesState",
+            "rehashedFalseStateFlagAndParentCertificatesAreRejected",
+            "pureValidationAllocatesNoExecutionIdentities",
+            "completeAddressedMapsAndResourceLimitsAreValidated",
+            "serializedGraphsRetainExactProducerAliasesAndImmutableMaps"
+          ],
+          "tests": 19,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.SpatialSpectralFlagTest",
+          "methods": [
+            "irrationalSpectrumHasAnExactAlgebraicProjector",
+            "metricCovarianceUsesRaisedTensorNotRawCoordinates",
+            "lowerClusterAndGrassmannDimensionAreExact",
+            "missingDataAreTypedAndNotFilled",
+            "invalidSpatialInputsReject",
+            "restrictionStaysConditionalAndChecksPostTensor",
+            "tiesReturnWholeClusterNotAnAssignedLine",
+            "exportActualTypedOperationIdentitiesForIndependentAudit",
+            "extremeCutsAreWholeOrZeroSubspaces",
+            "signedAndZeroTraceTensorsAreNotNormalized",
+            "nonEigenlineCompressionDoesNotDeleteAnEigenvalue",
+            "actualGapProjectorAndEigenspaces"
+          ],
+          "tests": 12,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.P7ExactMatrixTest",
+          "methods": [
+            "exportedNestedDataCannotMutateTheCachedModelOrHash",
+            "actualRegisteredFullAtlasExport",
+            "actualHolonomyCachedAndFreshCertificatesAgree",
+            "invalidAtlasCannotSelectOrInventAComponent",
+            "nonidentityDoesNotImplyEmptyInvariantVariety",
+            "actualRestrictedAtlasIsANewExecutionNotARelabelledOldRun",
+            "pluckerControlsSeparateActualPlanesFromNondecomposableBivectors",
+            "actualVarietiesHaveNoUnprovedPromotion",
+            "actualIdentityBindsRegisteredInputAndCanonicalPayload"
+          ],
+          "tests": 9,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.Session101MutationContractTest",
+          "methods": [
+            "invalidExistenceTypesDoNotBecomeDescentTruthValues",
+            "determinedQNeedsActualFibreProductEvidenceAndNoLocalChoice",
+            "scopedA3NegativeAuditStillChecksItsRequiredGuards",
+            "explicitInvalidMemberCatchDoesNotValidateMalformedFermionicData",
+            "legacyExactKernelGridAndSymbolicMetricBranchesAreExercised",
+            "zeroRankIntrinsicCarrierIsNotAValidPositiveRankCarrier",
+            "malformedFoldRowsAndMissingComponentConjugacyFailClosed"
+          ],
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.ResetStateTransportTest",
+          "methods": [
+            "certificatesSurviveSerialization",
+            "witnessedModuleIdentityHoldsBeyondOnePoint",
+            "absentMapOrPointNeverUsesThePreStateAsPostState",
+            "constantResidualIsIndependentOfGeneratorCommutation",
+            "dimensionsAreValidatedEvenWhenPointIsAbsent",
+            "nonlinearMapValueIsNotDerivativeTimesState",
+            "exportActualResetAndConstraintOperations",
+            "agreeingFixtureDoesNotProveTransport",
+            "prefoldSatisfactionCannotReplacePostfoldSatisfaction",
+            "offConstraintPointDoesNotInvalidateTheModuleIdentity",
+            "nonlinearPointAgreementDoesNotProveAnUnimplementedModuleMap",
+            "actualPostStateAndProducerAreRetained"
+          ],
+          "tests": 12,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.Session101SafeguardsTest",
+          "methods": [
+            "strictFrameCaseAndMetricSharp",
+            "distinctMissingInputsThroughMathTool",
+            "fieldCountsAreNotFullEquivalence",
+            "comparatorQueueDoesNotFireOrChooseTie",
+            "nonEigenframeCanAttainMinimum",
+            "nonuniformCounterexampleIsExact",
+            "rejectIncompleteAndNonUnitFrames",
+            "registeredResetTransportNeverReportsPreStateAsPostState"
+          ],
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.P7FrameFamilyTest",
+          "methods": [
+            "noFamilyFromHistoryAndNoMutableFrame",
+            "actualHistoricalTypedFlowAndRawExport",
+            "actualReferenceExtensionsNotFamilyCounts"
+          ],
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.Session101ResidualBoundaryTest",
+          "methods": [
+            "absentScalarFunctionalCannotCarryAnyNumericalComponent",
+            "productStepAcceptsZeroIndexAndRejectsOutOfRange",
+            "directionalRankEndpointsAreCheckedAsDeclaredControls",
+            "eachSourceFrameAbsenceRejectsInventedRanksAndFlags",
+            "requestCanonicalAndMalformedStateRemainChecked",
+            "metricMustBeSymmetricEvenWithNoTensorOrFrame",
+            "absentDirectionalDataRejectRankAndExactCertificate",
+            "malformedOccupancyCatchDoesNotBecomeValidity",
+            "codimensionCellsAndHardCoreRowsCannotBeStatusOnly",
+            "rationalTiedMetricChoiceRetainsSphereAndProjectiveDimensions",
+            "actualFirstHitExportsBackwardTransversalityNotJustStatus",
+            "transitionRejectsAnIdentityForDifferentActualInput"
+          ],
+          "tests": 12,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.QueueMutationBoundaryTest",
+          "methods": [
+            "exactOneIsEqualNotBelowAndNullIsUndetermined",
+            "malformedPolicyReconstructionCatchCannotReturnTrue",
+            "actualZeroElapsedTransitionIsPermittedButNegativeIsNot",
+            "exportExplicitSemanticRejectionOperands",
+            "compatibilityNeedsExactPolicyHashNotOnlyRegion",
+            "positiveContentWithZeroTriggerIsNotNormalized",
+            "boxMembershipChecksShapeBothClosedEndpointsAndExterior",
+            "zeroExtentAndNullExtentCannotPassPositiveBoxContract",
+            "addressHasClosedDimensionRangeAndZeroBasedAxis",
+            "policyValidationDoesNotIgnoreForgedDefinitionHash",
+            "eventCapIncludesExactlyFullWordAndRejectsOnlyOverflow",
+            "canonicalWordRetainsExactEventKeyAndExplicitNullMarker"
+          ],
+          "tests": 12,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.Session95IntertwinerStreamingTest",
+          "methods": [
+            "redundantGeneratorTuplesDoNotChangeTheKernel",
+            "radicalCoefficientsAndRectangularSpacesStayExactWithoutInputMutation",
+            "exactZeroFreeRectangularAndScalarBranchesMatchOldEquations"
+          ],
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.AlgebraicSpectralFlagTest",
+          "methods": [
+            "everyAlgebraicCoefficientIsMetricCovariant",
+            "coefficientBudgetReportsAnActualResourceReason",
+            "signedZeroTraceDoesNotGetNormalized",
+            "exactCertificateSurvivesSerialization",
+            "repeatedRationalEndpointInAMixedSpectrumCountsCorrectly",
+            "algebraicExtremeCutsAreZeroAndIdentity",
+            "quadraticUsesExplicitPolynomialProjectorNotADecimal",
+            "immutableCertificateAndAnActuallyExhaustedBudget",
+            "tripleIrrationalTieHasNontrivialGrassmannModuli",
+            "irrationalMultiplicityReturnsClusterAndModuli",
+            "exportActualAlgebraicOperationRecords",
+            "irreducibleCubicHasEveryOrderedEigenspace",
+            "scalarPrimitiveAndInvalidMetricBoundary"
+          ],
+          "tests": 13,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.P7OrientationSystemTest",
+          "methods": [
+            "declaredRoleCoChainsDoNotBecomeNativeCocyclesOnFilledTriangles",
+            "actualCapturedSpinReversalSwapsTheTwoRealCentreGenerators",
+            "orthogonalRepresentativeIsNotSilentlyTheOriginalP7Target",
+            "discreteZeroClassDoesNotSupplyAnEquivariantOrNativeSection",
+            "orientationAndChiralityAssignmentsAreInvalidAndNestedDataImmutable",
+            "actualRegisteredTypedOrientationExport"
+          ],
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        },
+        {
+          "name": "mathematics.jordan.P7QEqualiserTest",
+          "methods": [
+            "everyCrossComplexPairHasAnIndividualResult",
+            "invalidActualComplexAndMutableResultRejected",
+            "restrictedInputGetsItsOwnActualExecutionAndNoFabricatedOverlaps",
+            "knownNativeProjectorsResolveTheFourActualDegreeFiveProfileLimits",
+            "centralProjectorSeedsCannotInjectANonmemberOrNoncentralChoice",
+            "singleFibreAndGluedSubatlasScopesAreSeparate",
+            "nativeRootStatusesDoNotAssignPlanesOnModuli",
+            "globalObstructionRestrictsToActualLocalEmptyModule",
+            "actualRegisteredWholeAtlasExport"
+          ],
+          "tests": 9,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "problems": []
+        }
+      ],
+      "totals": {
+        "tests": 282,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "status": "PASS"
+    }
+  ],
+  "expected_methods": 282,
+  "totals": {
+    "tests": 282,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "actual_unique_methods": 282,
+  "actual_unique_classes": 26,
+  "source_inputs_unchanged": true,
+  "compiled_bytes_unchanged": true,
+  "raw_exports": {
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/a3-prerequisites.json": {
+      "sha256": "816387569bb908b3bf44a8785e1e5b8bb3c7a03ca3565e71918ff06eaf4d2d40",
+      "bytes": 2785068
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/b3-observations.json": {
+      "sha256": "9bef67771baf87482c08bd443793a9a0e1ff95c9df90c9fb4c50895c0f4e3abd",
+      "bytes": 34622
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/catalog.tsv": {
+      "sha256": "f4fba3b6fc6d9142dc4cde512fa0a5ed7c6db62f368d8228361acc7179c1dbe2",
+      "bytes": 706373
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/cross-stream.json": {
+      "sha256": "46b7b0d2e3d21c23d69f299397c352fb028ac2af4575e5f65194f39a2bc80ca4",
+      "bytes": 1286390
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-antiperiodic-0.json": {
+      "sha256": "3c28a31a7b24be04c95279c018f5a010e7f004efbfcad2e2344267c1c00e831b",
+      "bytes": 2471
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-antiperiodic-3.json": {
+      "sha256": "bd93ce73e5ef8162b058cc2e2acf7787d7d397fbc0962725128364bd57ba89bc",
+      "bytes": 3050
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-antiperiodic-64.json": {
+      "sha256": "010561071e755d019bd95be796119dd71a7515a586c65058d8e7f00fcf8090e4",
+      "bytes": 15197
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-periodic-0.json": {
+      "sha256": "d242ac9d32d1f3895c21a62ff559271e64facd779762a5f23264ad9b3ab25a6e",
+      "bytes": 2371
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-periodic-1.json": {
+      "sha256": "b32cdfe7215f639e7fdf283f72d81b8fb8a0e1c0e74d3a9141593bcef8a9cf5c",
+      "bytes": 2564
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-periodic-4.json": {
+      "sha256": "849f9875b307b1de31b47e5938deebdc1d308ceb5b50ab3c0da2a9226cdee8a9",
+      "bytes": 3135
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-periodic-64.json": {
+      "sha256": "1fe16ef732aaef03ce9b28a6b8518f44ec2ded3038638672e72cc16d92f487ad",
+      "bytes": 14917
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/conditional-clifford.json": {
+      "sha256": "7f381301e4ce15453c1b2ceaabb0e61598d0356d41701e6d2926b0e51b9664f4",
+      "bytes": 2777
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/fermionic-descent.json": {
+      "sha256": "bd580b4201ee40dcd980e43bad1497b9bba6abe051e7d2a4da1429ff60c5ba62",
+      "bytes": 579
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/jgd-input.json": {
+      "sha256": "d4bdf157c0e530b51f706e9f1ebdeea4697180a0309a70a95a2b9edd392e75df",
+      "bytes": 1001
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/native-route.json": {
+      "sha256": "fdffa81de2f7b2632ad1b235822955bc07b1e188cd2ec33c3471b1f4e8929a04",
+      "bytes": 3803427
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/orbifold--1--1.json": {
+      "sha256": "d25933340889b0a0868b47d108a9b90a1286869ed9dcadd274387c634ba6c841",
+      "bytes": 3668
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/orbifold--1-1.json": {
+      "sha256": "a3bc8fccaa142f6eb8635d7b51d318acde858b1f47658909e4529cee31b62b4d",
+      "bytes": 3798
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/orbifold-1--1.json": {
+      "sha256": "f13b0cafc2be74f5bdec5d18161d0c296618bd3cfd4fc33e170968c51361b2e2",
+      "bytes": 3798
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/orbifold-1-1.json": {
+      "sha256": "4babc5555c22935475a304a67724ebc6058911a3a691b6b4ae4bbe85e914f8cb",
+      "bytes": 3661
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/frame-family.json": {
+      "sha256": "509fdf0bb18a39fa95328f8b46aad36302e7512f14d9bba8f3b62a9b441006d7",
+      "bytes": 53709
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/intrinsic-carrier.json": {
+      "sha256": "b37ea990758d9e73c2db2002a2484fdc0f6299dddf6af1b7bc1a99f723a4a87b",
+      "bytes": 70054
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/matrices.json": {
+      "sha256": "82759dcd4c8107f2d96823f6aeaa28f6d5f37dfcb83a04b5e98aa9d762356ab8",
+      "bytes": 1496322
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/a3.json": {
+      "sha256": "fbc6e0b86fecd07c355e344cc82f62801b8225ada5c8b3cce4f8929a5e46e0ba",
+      "bytes": 2612
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/descent.json": {
+      "sha256": "bbefa761c7fd7a876502dd49c235ea91327415aa5379042ae926e1c6c939fe59",
+      "bytes": 1820
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/extensions.json": {
+      "sha256": "7169ce67ee52bca6fe56907a5acbf0e7233849c7cf2b29a2efbe403f884ef9f4",
+      "bytes": 192457
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/fibre-products.json": {
+      "sha256": "c2078cb300d0ad276a4288f459da5e7d4a82c697ba216a59095924b992e66837",
+      "bytes": 23737
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/glued-matrices.json": {
+      "sha256": "689e3bce9cdfd1fbb20c9c881be6319d69c117c7c548b52618c22b7bf249890b",
+      "bytes": 2677642
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/glued-paths.json": {
+      "sha256": "b8ab048cc400e96dfd855345191c51b83aa0c0d8f1a6dee489137d141f9069ea",
+      "bytes": 2000908
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/overlaps.json": {
+      "sha256": "de68b217958f8da16058ed3a5b9b766d86343a661a02000341295164aaf75e0a",
+      "bytes": 129425
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-01-matrices.json": {
+      "sha256": "3ec07ea23e6e598ecc4ea5960ac07e362919e7b74af55163b70b896349dd07fd",
+      "bytes": 2678946
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-01-paths.json": {
+      "sha256": "c1719d7aa43fa8ab5c4189fc3ef74cc7041c489cedfaf49b5e8de3e668c42a1e",
+      "bytes": 2001044
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-02-matrices.json": {
+      "sha256": "21df4194a837d421a3688780c33d2f1002855ae21ae3878f028ec13f2c5e465f",
+      "bytes": 2562522
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-02-paths.json": {
+      "sha256": "6b36778c954d5ad5a2aa7a0d30d6752ed94625e505638adfea71a97974ec314e",
+      "bytes": 1823116
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-03-matrices.json": {
+      "sha256": "a4ad186d0da5d3d73fb260855ab0ef2884185133e207e398050b2b7e26b06acd",
+      "bytes": 1249808
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-03-paths.json": {
+      "sha256": "f68c7d4f25273fd587688b2314163bb79799bdc8c7e92f8cdd4eec13c0b2a41c",
+      "bytes": 976124
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-04-matrices.json": {
+      "sha256": "0e52798b0803d69043f72d3e669d25b13f94ee6f7dff5f2241ea15c9a7e7a5e5",
+      "bytes": 448293
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-04-paths.json": {
+      "sha256": "66fdd4583230bd2381f58d58d2a15504770264bcea8bfe02a19b7890ec1d28d1",
+      "bytes": 299275
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-05-matrices.json": {
+      "sha256": "036dc78276067436ad45ad4e1507de5a6788bb38a22463c444fe9ab1ac66be83",
+      "bytes": 359091
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-05-paths.json": {
+      "sha256": "4993ba959bc3c2a53068d94ed1c70b4114344f00f6eb48a7d0a3dc0acc107d40",
+      "bytes": 168623
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-06-matrices.json": {
+      "sha256": "03aec8ab64af4c895b0ee0c6b7bca1b3cf23c6810e6bbe03cdeab5e522e29991",
+      "bytes": 199182
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-06-paths.json": {
+      "sha256": "d857e53746e9232466983e72f00b9577ebcc3062e700165d463077b5383cc2ab",
+      "bytes": 106013
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-07-matrices.json": {
+      "sha256": "4eee70f8eb4e87b15e3e093df56bcb90f4a58b361354c1fdd8daef02e642cb71",
+      "bytes": 157539
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-07-paths.json": {
+      "sha256": "d583382edb63a50cf14afcedc586172b6c2f2caccd92920a21b16eddd4918583",
+      "bytes": 119206
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-08-matrices.json": {
+      "sha256": "ce504371417cae5d8fb6987178ca5dfd045d95d89b5a279b4a26d70888f9c3f2",
+      "bytes": 231156
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-08-paths.json": {
+      "sha256": "eeea1fd208aca2eed6808f62d5b1a9ed1b339eeb81dacfc4e4b816eb9cfdd2cc",
+      "bytes": 208053
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-09-matrices.json": {
+      "sha256": "c201c027f8dfb2bbb9f26f1d0891412766c65c4311bdeac1a0889d2ff55435e4",
+      "bytes": 166800
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-09-paths.json": {
+      "sha256": "0908e7f0b24982310c60e91ad0ec6512eec7e7a094f2f80296bd380656a025d8",
+      "bytes": 76650
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-10-matrices.json": {
+      "sha256": "3bcb84583dc5c217d47ead4185636e658d9f8935cfeef6b18d539ddaa62bec6a",
+      "bytes": 590360
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-10-paths.json": {
+      "sha256": "90b4d2a4a3cf07b991cb57135c1e85cc35de1bbb2f73780777640f8fb231bea7",
+      "bytes": 504514
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-11-matrices.json": {
+      "sha256": "5f86bfb4a0a9df9340f6540e085ee46773640fbf756548058d45f43ef1e61b89",
+      "bytes": 468591
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-11-paths.json": {
+      "sha256": "4c4dc5c69e63d0152ba35f4b83f91da25bd94840a3a918229a3ae5558b9e4fec",
+      "bytes": 345514
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-12-matrices.json": {
+      "sha256": "99e1592080244639639c6dbf754028d4d080fd46cac31f00bdf7f4a94bf0b558",
+      "bytes": 95536
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-12-paths.json": {
+      "sha256": "c85ac9a296c9c4a8b1b02432467027c1ada0f3b10be6dcbf47f74b3b1d1218b6",
+      "bytes": 32142
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-13-matrices.json": {
+      "sha256": "9649118c38a1e1bbbcbc7c4478ae7ff8d0bdd06549399a1ca725a3b40c6b48db",
+      "bytes": 147865
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-13-paths.json": {
+      "sha256": "24bc680e9680ac6817c1387e842d36682ce011ceafd4e1b1256b6361c8514b81",
+      "bytes": 105919
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/orientation.json": {
+      "sha256": "ed3c0b6381f56fe0f7e2e5ac7a567017230ca41978f7129f9356361eb5d6a808",
+      "bytes": 1964824
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/paths.json": {
+      "sha256": "b9551aa5b6f9970059f12799571de559f50104d422faacbc1c31efec3056703a",
+      "bytes": 853934
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/q-equalisers.json": {
+      "sha256": "5d40b9c9137b2694102216c08f837ac0d731fbad25dc7bd99e54368cda2f99d8",
+      "bytes": 2276009
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/transporters.json": {
+      "sha256": "c9ea62a655f26feb1f67d44ab850c84aa15dea7a2a02d0144d9e4d7ab6b93844",
+      "bytes": 1451106
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-spectral-observations.jsonl": {
+      "sha256": "7315bb43ae1daad48026f7822785669748a706d8b88276119d954e5d00536a61",
+      "bytes": 9296
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-algebraic-observations.jsonl": {
+      "sha256": "c8ed76eeccb1f72508a4d2b4412ae8b4b8d2e325e4c6cfd9be5bdc99c161ce5e",
+      "bytes": 16562
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-reset-state-observations.jsonl": {
+      "sha256": "4d365a4924d0aab4253b17d1f83e337ecbfa50b1d535a81230e8ea2df19a2c44",
+      "bytes": 20964
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-queue-observations.jsonl": {
+      "sha256": "fb2ffed5b16db8a656dfcbc7cfd31354d8b881e516bb47b50536d3139469b9f4",
+      "bytes": 215363
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-history-observations.jsonl": {
+      "sha256": "30bae8eed312b25decf751454773c1e55bbe530dd399288f0d278b1ff85b6d91",
+      "bytes": 612864
+    },
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-v2-polynomial-reset.jsonl": {
+      "sha256": "440f27e5caefc5aea5f994612231d2eadbc41f8a2994bd81ed595d2e7d08d245",
+      "bytes": 29042
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "profile": "S101_B5_UNIFIED_EXISTING_EXACT_CHECKERS",
+  "source_record": "docs/audit/evidence/session101/V2_B6_SOURCE_INPUTS.json",
+  "source_record_sha256": "09afb8ecccaf225819b1e4bb8ff661fb5b32a2a54dc31aa807322032e6c07d22",
+  "production_tree": "13358fe53ac8008d23652289a98373cb1722be60",
+  "test_tree": "4c6ee38dc8b7e7bf4afb28795c46fd3f9d2531b6",
+  "input_hashes": {
+    "docs/audit/evidence/session101/V2_B6_RAW/session101-queue-observations.jsonl": "fb2ffed5b16db8a656dfcbc7cfd31354d8b881e516bb47b50536d3139469b9f4",
+    "docs/audit/evidence/session101/V2_B6_RAW/session101-history-observations.jsonl": "30bae8eed312b25decf751454773c1e55bbe530dd399288f0d278b1ff85b6d91",
+    "docs/audit/evidence/session101/V2_B6_RAW/session101-b6-semantic-observations.jsonl": "ee85e846a863acd96b16abddeb53f34224b8df4cbbcc35b7a177957ced68a836",
+    "docs/audit/evidence/session101/V2_B6_RAW/session101-b6-corrupted-state.json": "a4f52458f2ddd921f86d512da91d03de914cd505f7e3b1827eaab37e9b0b0a77",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/a3-prerequisites.json": "816387569bb908b3bf44a8785e1e5b8bb3c7a03ca3565e71918ff06eaf4d2d40",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/b3-observations.json": "9bef67771baf87482c08bd443793a9a0e1ff95c9df90c9fb4c50895c0f4e3abd",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/catalog.tsv": "f4fba3b6fc6d9142dc4cde512fa0a5ed7c6db62f368d8228361acc7179c1dbe2",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/cross-stream.json": "46b7b0d2e3d21c23d69f299397c352fb028ac2af4575e5f65194f39a2bc80ca4",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-antiperiodic-0.json": "3c28a31a7b24be04c95279c018f5a010e7f004efbfcad2e2344267c1c00e831b",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-antiperiodic-3.json": "bd93ce73e5ef8162b058cc2e2acf7787d7d397fbc0962725128364bd57ba89bc",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-antiperiodic-64.json": "010561071e755d019bd95be796119dd71a7515a586c65058d8e7f00fcf8090e4",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-periodic-0.json": "d242ac9d32d1f3895c21a62ff559271e64facd779762a5f23264ad9b3ab25a6e",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-periodic-1.json": "b32cdfe7215f639e7fdf283f72d81b8fb8a0e1c0e74d3a9141593bcef8a9cf5c",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-periodic-4.json": "849f9875b307b1de31b47e5938deebdc1d308ceb5b50ab3c0da2a9226cdee8a9",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/circle-periodic-64.json": "1fe16ef732aaef03ce9b28a6b8518f44ec2ded3038638672e72cc16d92f487ad",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/conditional-clifford.json": "7f381301e4ce15453c1b2ceaabb0e61598d0356d41701e6d2926b0e51b9664f4",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/fermionic-descent.json": "bd580b4201ee40dcd980e43bad1497b9bba6abe051e7d2a4da1429ff60c5ba62",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/jgd-input.json": "d4bdf157c0e530b51f706e9f1ebdeea4697180a0309a70a95a2b9edd392e75df",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/native-route.json": "fdffa81de2f7b2632ad1b235822955bc07b1e188cd2ec33c3471b1f4e8929a04",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/orbifold--1--1.json": "d25933340889b0a0868b47d108a9b90a1286869ed9dcadd274387c634ba6c841",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/orbifold--1-1.json": "a3bc8fccaa142f6eb8635d7b51d318acde858b1f47658909e4529cee31b62b4d",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/orbifold-1--1.json": "f13b0cafc2be74f5bdec5d18161d0c296618bd3cfd4fc33e170968c51361b2e2",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic/orbifold-1-1.json": "4babc5555c22935475a304a67724ebc6058911a3a691b6b4ae4bbe85e914f8cb",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/frame-family.json": "509fdf0bb18a39fa95328f8b46aad36302e7512f14d9bba8f3b62a9b441006d7",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/intrinsic-carrier.json": "b37ea990758d9e73c2db2002a2484fdc0f6299dddf6af1b7bc1a99f723a4a87b",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/matrices.json": "82759dcd4c8107f2d96823f6aeaa28f6d5f37dfcb83a04b5e98aa9d762356ab8",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/a3.json": "fbc6e0b86fecd07c355e344cc82f62801b8225ada5c8b3cce4f8929a5e46e0ba",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/descent.json": "bbefa761c7fd7a876502dd49c235ea91327415aa5379042ae926e1c6c939fe59",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/extensions.json": "7169ce67ee52bca6fe56907a5acbf0e7233849c7cf2b29a2efbe403f884ef9f4",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/fibre-products.json": "c2078cb300d0ad276a4288f459da5e7d4a82c697ba216a59095924b992e66837",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/glued-matrices.json": "689e3bce9cdfd1fbb20c9c881be6319d69c117c7c548b52618c22b7bf249890b",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/glued-paths.json": "b8ab048cc400e96dfd855345191c51b83aa0c0d8f1a6dee489137d141f9069ea",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/overlaps.json": "de68b217958f8da16058ed3a5b9b766d86343a661a02000341295164aaf75e0a",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-01-matrices.json": "3ec07ea23e6e598ecc4ea5960ac07e362919e7b74af55163b70b896349dd07fd",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-01-paths.json": "c1719d7aa43fa8ab5c4189fc3ef74cc7041c489cedfaf49b5e8de3e668c42a1e",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-02-matrices.json": "21df4194a837d421a3688780c33d2f1002855ae21ae3878f028ec13f2c5e465f",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-02-paths.json": "6b36778c954d5ad5a2aa7a0d30d6752ed94625e505638adfea71a97974ec314e",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-03-matrices.json": "a4ad186d0da5d3d73fb260855ab0ef2884185133e207e398050b2b7e26b06acd",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-03-paths.json": "f68c7d4f25273fd587688b2314163bb79799bdc8c7e92f8cdd4eec13c0b2a41c",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-04-matrices.json": "0e52798b0803d69043f72d3e669d25b13f94ee6f7dff5f2241ea15c9a7e7a5e5",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-04-paths.json": "66fdd4583230bd2381f58d58d2a15504770264bcea8bfe02a19b7890ec1d28d1",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-05-matrices.json": "036dc78276067436ad45ad4e1507de5a6788bb38a22463c444fe9ab1ac66be83",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-05-paths.json": "4993ba959bc3c2a53068d94ed1c70b4114344f00f6eb48a7d0a3dc0acc107d40",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-06-matrices.json": "03aec8ab64af4c895b0ee0c6b7bca1b3cf23c6810e6bbe03cdeab5e522e29991",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-06-paths.json": "d857e53746e9232466983e72f00b9577ebcc3062e700165d463077b5383cc2ab",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-07-matrices.json": "4eee70f8eb4e87b15e3e093df56bcb90f4a58b361354c1fdd8daef02e642cb71",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-07-paths.json": "d583382edb63a50cf14afcedc586172b6c2f2caccd92920a21b16eddd4918583",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-08-matrices.json": "ce504371417cae5d8fb6987178ca5dfd045d95d89b5a279b4a26d70888f9c3f2",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-08-paths.json": "eeea1fd208aca2eed6808f62d5b1a9ed1b339eeb81dacfc4e4b816eb9cfdd2cc",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-09-matrices.json": "c201c027f8dfb2bbb9f26f1d0891412766c65c4311bdeac1a0889d2ff55435e4",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-09-paths.json": "0908e7f0b24982310c60e91ad0ec6512eec7e7a094f2f80296bd380656a025d8",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-10-matrices.json": "3bcb84583dc5c217d47ead4185636e658d9f8935cfeef6b18d539ddaa62bec6a",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-10-paths.json": "90b4d2a4a3cf07b991cb57135c1e85cc35de1bbb2f73780777640f8fb231bea7",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-11-matrices.json": "5f86bfb4a0a9df9340f6540e085ee46773640fbf756548058d45f43ef1e61b89",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-11-paths.json": "4c4dc5c69e63d0152ba35f4b83f91da25bd94840a3a918229a3ae5558b9e4fec",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-12-matrices.json": "99e1592080244639639c6dbf754028d4d080fd46cac31f00bdf7f4a94bf0b558",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-12-paths.json": "c85ac9a296c9c4a8b1b02432467027c1ada0f3b10be6dcbf47f74b3b1d1218b6",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-13-matrices.json": "9649118c38a1e1bbbcbc7c4478ae7ff8d0bdd06549399a1ca725a3b40c6b48db",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint/shared-13-paths.json": "24bc680e9680ac6817c1387e842d36682ce011ceafd4e1b1256b6361c8514b81",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/orientation.json": "ed3c0b6381f56fe0f7e2e5ac7a567017230ca41978f7129f9356361eb5d6a808",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/paths.json": "b9551aa5b6f9970059f12799571de559f50104d422faacbc1c31efec3056703a",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/q-equalisers.json": "5d40b9c9137b2694102216c08f837ac0d731fbad25dc7bd99e54368cda2f99d8",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/transporters.json": "c9ea62a655f26feb1f67d44ab850c84aa15dea7a2a02d0144d9e4d7ab6b93844",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-spectral-observations.jsonl": "7315bb43ae1daad48026f7822785669748a706d8b88276119d954e5d00536a61",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-algebraic-observations.jsonl": "c8ed76eeccb1f72508a4d2b4412ae8b4b8d2e325e4c6cfd9be5bdc99c161ce5e",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-reset-state-observations.jsonl": "4d365a4924d0aab4253b17d1f83e337ecbfa50b1d535a81230e8ea2df19a2c44",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-queue-observations.jsonl": "fb2ffed5b16db8a656dfcbc7cfd31354d8b881e516bb47b50536d3139469b9f4",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-history-observations.jsonl": "30bae8eed312b25decf751454773c1e55bbe530dd399288f0d278b1ff85b6d91",
+    "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-v2-polynomial-reset.jsonl": "440f27e5caefc5aea5f994612231d2eadbc41f8a2994bd81ed595d2e7d08d245",
+    "docs/audit/evidence/session101/V2_B6_QUEUE_EXECUTION.json": "a790412fdaa70cc54a160d7527c90990f31ebd42ae25f05b529d942557cc0021",
+    "docs/audit/evidence/session101/V2_B6_COMPILED_INPUTS.json": "c8d37b9cbfc4ab89f17552e5158908b542a066c3944cf3922d1f3d3752e1f4d3",
+    "docs/audit/evidence/session101/V2_B6_FOCUSED.json": "00ff0523597012bc250059d38ab45367d2ad72e34e90d89c6a44846f164ca2b5"
+  },
+  "checker_hashes": {
+    "tools/session101/check_algebraic_spectral101.py": "218d5ecac457945195fb31191c8f42dfb674f8ca1267bed05452b82820722376",
+    "tools/session101/check_b3_firewall101.py": "3487b0d721fdab6f12459aef11094c4e30c8a682c43716788c1f13f59d2683ac",
+    "tools/session101/check_cross_stream101.py": "b8516ae3f3ce67f523cd31a78f15c3789c5450554d53ab63859ce2734ce8a0da",
+    "tools/session101/check_fermionic101.py": "cae9c97157b8d3ee21c29dc7dd3dfb6c8238424308ad79a6fb271bfc180d9816",
+    "tools/session101/check_history_domain101.py": "08c7b2f94ea02300f3c12372919c49e8bb336e5f4d5e536f78dd298c1a85aaba",
+    "tools/session101/check_independent101.py": "c3eb53ff66098a7b24b3ce24ffeabd6247f29b5cee1bdf0ab08cbfbf0841e1d1",
+    "tools/session101/check_p7_carrier101.py": "409d8b8b503c50a51b90da3c4a97d46eee49bd03bddfa2c103291f0bb2602a22",
+    "tools/session101/check_p7_matrices101.py": "ad120653d53fc432f2d0e06a0d33acc0e8109932bc6ac38aeeccc396d0a41281",
+    "tools/session101/check_p7_orientation101.py": "de42b04a3cf533ea6b92edf256b6d0d3b0b948e227572feec81a5ff5260bdb5e",
+    "tools/session101/check_p7_paths101.py": "1743dd4ae2c10151d9e54e618f2604214d40a7ed6659257fae1362cf18eadffb",
+    "tools/session101/check_p7_q101.py": "e445a7264c0b58e760da94d68461437ba586e5ba3376621525a61ae02938143e",
+    "tools/session101/check_p7_qdescent101.py": "8f0352e135c182aa16519f5f76d4dc76dd22c6f69ad837dc286f44efeebd7bd1",
+    "tools/session101/check_p7_transporters101.py": "c9c8c9237b036a477deaca26243ef7fed9dd199239ac9a9e10535ffe0a583d21",
+    "tools/session101/check_polynomial_reset101.py": "f42c241f746f832cd72299dc24b600a9560cc256500afb84493a4c9aad6bc8b3",
+    "tools/session101/check_queue_event101.py": "dc6360fce53f5551c8f363aa3cc174338f7d6425d3cea89c307c628107bc676c",
+    "tools/session101/check_reset_state101.py": "aec402e14b79c5b8d5317a2182f0abc550686f386937165b4677469d6b4c80b5",
+    "tools/session101/check_spectral_wave101.py": "4d253504d8569859f7d0654e37b6f89ffef5e8d649ae314eacc157ea8d0ab117",
+    "tools/session101/unified_verification101.py": "c4f6c61f4d112deae48c9ecf8d32205ed3a361b9d14c9abfb276738d2c756394",
+    "tools/session101/build_b5_manifest101.py": "7da61d7ba394d046510f73136f3b3b9319750ad3b8597f11da99a3e33f2d16b1",
+    "tools/session101/build_b6_manifest101.py": "977296cfa8c020b3e60b71c7c11c21ef9e5d65b5c8dca7026a84e7b28762868a"
+  },
+  "checkers": [
+    {
+      "id": "foundations",
+      "script": "tools/session101/check_independent101.py",
+      "arguments": [
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "frame_occupancy",
+      "script": "tools/session101/check_b3_firewall101.py",
+      "arguments": [
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/b3-observations.json",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "spectral",
+      "script": "tools/session101/check_spectral_wave101.py",
+      "arguments": [
+        "--observations",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-spectral-observations.jsonl",
+        "--algebraic-observations",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-algebraic-observations.jsonl",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "algebraic_spectral",
+      "script": "tools/session101/check_algebraic_spectral101.py",
+      "arguments": [
+        "--observations",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-algebraic-observations.jsonl",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "reset_state",
+      "script": "tools/session101/check_reset_state101.py",
+      "arguments": [
+        "--observations",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-reset-state-observations.jsonl",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "polynomial_identity",
+      "script": "tools/session101/check_polynomial_reset101.py",
+      "arguments": [
+        "--observations",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-v2-polynomial-reset.jsonl",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "queue",
+      "script": "tools/session101/check_queue_event101.py",
+      "arguments": [
+        "--observations",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-queue-observations.jsonl",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "history",
+      "script": "tools/session101/check_history_domain101.py",
+      "arguments": [
+        "--observations",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/session101-history-observations.jsonl",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "p7_matrices",
+      "script": "tools/session101/check_p7_matrices101.py",
+      "arguments": [
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/matrices.json",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "p7_paths",
+      "script": "tools/session101/check_p7_paths101.py",
+      "arguments": [
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/paths.json",
+        "--matrix-observations",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/matrices.json",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "p7_orientation",
+      "script": "tools/session101/check_p7_orientation101.py",
+      "arguments": [
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/orientation.json",
+        "--paths",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/paths.json",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "p7_transporters",
+      "script": "tools/session101/check_p7_transporters101.py",
+      "arguments": [
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/transporters.json",
+        "--paths",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/paths.json",
+        "--orientation",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/orientation.json",
+        "--matrices",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/matrices.json",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "p7_q",
+      "script": "tools/session101/check_p7_q101.py",
+      "arguments": [
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/q-equalisers.json",
+        "--matrix-observations",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/matrices.json",
+        "--path-observations",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/paths.json",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "p7_qdescent",
+      "script": "tools/session101/check_p7_qdescent101.py",
+      "arguments": [
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/joint",
+        "--native-matrices",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/matrices.json",
+        "--native-paths",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/paths.json",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "p7_carrier",
+      "script": "tools/session101/check_p7_carrier101.py",
+      "arguments": [
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "fermionic",
+      "script": "tools/session101/check_fermionic101.py",
+      "arguments": [
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/fermionic",
+        "--q-observations",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/q-equalisers.json",
+        "--output",
+        "{output}"
+      ]
+    },
+    {
+      "id": "cross_stream",
+      "script": "tools/session101/check_cross_stream101.py",
+      "arguments": [
+        "--observations",
+        "docs/audit/evidence/session101/V2_B6_FRESH_RAW/cross-stream.json",
+        "--output",
+        "{output}"
+      ]
+    }
+  ],
+  "p7_reuse_scope": "No historical raw producer results substituted: all observation roles use exports from the actual fresh282-method B6 focused execution. Prior compiled bytes lost in the outage are NOT claimed preserved. The new65-method baseline rebuilt from source; all current checkers actually execute.",
+  "native_physical_arrows_newly_closed": 0,
+  "full_170_acceptance": false,
+  "evidence_epoch": "B6"
+}

@@ -1,0 +1,1021 @@
+{
+  "profile": "INDEPENDENT_FRACTION_B3_OBSERVED_INPUTS_NOT_NATIVE_PHYSICS",
+  "status": "PASS",
+  "input_sha256": "9bef67771baf87482c08bd443793a9a0e1ff95c9df90c9fb4c50895c0f4e3abd",
+  "checker_sha256": "3487b0d721fdab6f12459aef11094c4e30c8a682c43716788c1f13f59d2683ac",
+  "actual_cases": 19,
+  "baseline_assertions": 239,
+  "assertions": 245,
+  "failures": 0,
+  "checks": [
+    {
+      "id": "actual_case_count",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.g_symmetric",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.g_positive",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.frame_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.tensor_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.orthonormal",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.raw_g",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.raw_U",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.raw_frame",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.values",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.minimum",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.lambda_min",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.Rayleigh",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.q_frame",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.axes",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.q_sel",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.eigenframe",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.attainment",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.rank_identification",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.reading",
+      "pass": true
+    },
+    {
+      "id": "frame.eigen.classification",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.g_symmetric",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.g_positive",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.frame_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.tensor_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.orthonormal",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.raw_g",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.raw_U",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.raw_frame",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.values",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.minimum",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.lambda_min",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.Rayleigh",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.q_frame",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.axes",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.q_sel",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.eigenframe",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.attainment",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.rank_identification",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.reading",
+      "pass": true
+    },
+    {
+      "id": "frame.rotated.classification",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.g_symmetric",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.g_positive",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.frame_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.tensor_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.orthonormal",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.raw_g",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.raw_U",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.raw_frame",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.values",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.minimum",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.lambda_min",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.Rayleigh",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.q_frame",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.axes",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.q_sel",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.eigenframe",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.attainment",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.rank_identification",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.reading",
+      "pass": true
+    },
+    {
+      "id": "frame.metric.classification",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.g_symmetric",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.g_positive",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.frame_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.tensor_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.orthonormal",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.raw_g",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.raw_U",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.raw_frame",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.values",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.minimum",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.lambda_min",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.Rayleigh",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.q_frame",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.axes",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.q_sel",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.eigenframe",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.attainment",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.rank_identification",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.reading",
+      "pass": true
+    },
+    {
+      "id": "frame.signed.classification",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.g_symmetric",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.g_positive",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.frame_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.tensor_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.orthonormal",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.raw_g",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.raw_U",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.raw_frame",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.values",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.minimum",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.lambda_min",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.Rayleigh",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.q_frame",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.axes",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.q_sel",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.eigenframe",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.attainment",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.rank_identification",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.reading",
+      "pass": true
+    },
+    {
+      "id": "frame.tie.classification",
+      "pass": true
+    },
+    {
+      "id": "frame.no_frame.g_symmetric",
+      "pass": true
+    },
+    {
+      "id": "frame.no_frame.g_positive",
+      "pass": true
+    },
+    {
+      "id": "frame.no_frame.frame_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.no_frame.tensor_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.no_frame.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "frame.no_frame.missing_no_ranks",
+      "pass": true
+    },
+    {
+      "id": "frame.no_frame.classification",
+      "pass": true
+    },
+    {
+      "id": "frame.no_tensor.g_symmetric",
+      "pass": true
+    },
+    {
+      "id": "frame.no_tensor.g_positive",
+      "pass": true
+    },
+    {
+      "id": "frame.no_tensor.frame_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.no_tensor.tensor_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.no_tensor.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "frame.no_tensor.missing_no_ranks",
+      "pass": true
+    },
+    {
+      "id": "frame.no_tensor.classification",
+      "pass": true
+    },
+    {
+      "id": "frame.both_absent.g_symmetric",
+      "pass": true
+    },
+    {
+      "id": "frame.both_absent.g_positive",
+      "pass": true
+    },
+    {
+      "id": "frame.both_absent.frame_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.both_absent.tensor_presence",
+      "pass": true
+    },
+    {
+      "id": "frame.both_absent.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "frame.both_absent.missing_no_ranks",
+      "pass": true
+    },
+    {
+      "id": "frame.both_absent.classification",
+      "pass": true
+    },
+    {
+      "id": "model.8.total_content",
+      "pass": true
+    },
+    {
+      "id": "model.8.zero_support",
+      "pass": true
+    },
+    {
+      "id": "model.8.branch",
+      "pass": true
+    },
+    {
+      "id": "model.8.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "model.8.support_normalizer.[Fraction(1, 1), Fraction(2, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.8.normalized_kernel.[Fraction(1, 1), Fraction(2, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.8.tensor",
+      "pass": true
+    },
+    {
+      "id": "model.8.trace_identity",
+      "pass": true
+    },
+    {
+      "id": "model.8.selection_q",
+      "pass": true
+    },
+    {
+      "id": "model.8.selection_min",
+      "pass": true
+    },
+    {
+      "id": "model.8.selection_type",
+      "pass": true
+    },
+    {
+      "id": "model.8.selection_no_qsat",
+      "pass": true
+    },
+    {
+      "id": "model.9.total_content",
+      "pass": true
+    },
+    {
+      "id": "model.9.zero_support",
+      "pass": true
+    },
+    {
+      "id": "model.9.branch",
+      "pass": true
+    },
+    {
+      "id": "model.9.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "model.9.support_normalizer.[Fraction(1, 1), Fraction(2, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.9.normalized_kernel.[Fraction(1, 1), Fraction(2, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.9.tensor",
+      "pass": true
+    },
+    {
+      "id": "model.9.trace_identity",
+      "pass": true
+    },
+    {
+      "id": "model.9.selection_q",
+      "pass": true
+    },
+    {
+      "id": "model.9.selection_min",
+      "pass": true
+    },
+    {
+      "id": "model.9.selection_type",
+      "pass": true
+    },
+    {
+      "id": "model.9.selection_no_qsat",
+      "pass": true
+    },
+    {
+      "id": "model.10.total_content",
+      "pass": true
+    },
+    {
+      "id": "model.10.zero_support",
+      "pass": true
+    },
+    {
+      "id": "model.10.branch",
+      "pass": true
+    },
+    {
+      "id": "model.10.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "model.10.support_normalizer.[Fraction(1, 1), Fraction(2, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.10.normalized_kernel.[Fraction(1, 1), Fraction(2, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.10.tensor",
+      "pass": true
+    },
+    {
+      "id": "model.10.trace_identity",
+      "pass": true
+    },
+    {
+      "id": "model.10.selection_q",
+      "pass": true
+    },
+    {
+      "id": "model.10.selection_min",
+      "pass": true
+    },
+    {
+      "id": "model.10.selection_type",
+      "pass": true
+    },
+    {
+      "id": "model.10.selection_no_qsat",
+      "pass": true
+    },
+    {
+      "id": "model.11.total_content",
+      "pass": true
+    },
+    {
+      "id": "model.11.zero_support",
+      "pass": true
+    },
+    {
+      "id": "model.11.branch",
+      "pass": true
+    },
+    {
+      "id": "model.11.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "model.11.unspecified_kernel",
+      "pass": true
+    },
+    {
+      "id": "model.11.no_selection",
+      "pass": true
+    },
+    {
+      "id": "model.12.total_content",
+      "pass": true
+    },
+    {
+      "id": "model.12.zero_support",
+      "pass": true
+    },
+    {
+      "id": "model.12.branch",
+      "pass": true
+    },
+    {
+      "id": "model.12.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "model.12.unspecified_kernel",
+      "pass": true
+    },
+    {
+      "id": "model.12.no_selection",
+      "pass": true
+    },
+    {
+      "id": "model.13.total_content",
+      "pass": true
+    },
+    {
+      "id": "model.13.zero_support",
+      "pass": true
+    },
+    {
+      "id": "model.13.branch",
+      "pass": true
+    },
+    {
+      "id": "model.13.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "model.13.unspecified_kernel",
+      "pass": true
+    },
+    {
+      "id": "model.13.no_selection",
+      "pass": true
+    },
+    {
+      "id": "model.14.total_content",
+      "pass": true
+    },
+    {
+      "id": "model.14.zero_support",
+      "pass": true
+    },
+    {
+      "id": "model.14.branch",
+      "pass": true
+    },
+    {
+      "id": "model.14.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "model.14.support_normalizer.[Fraction(1, 1), Fraction(2, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.14.normalized_kernel.[Fraction(1, 1), Fraction(2, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.14.tensor",
+      "pass": true
+    },
+    {
+      "id": "model.14.trace_identity",
+      "pass": true
+    },
+    {
+      "id": "model.14.selection_q",
+      "pass": true
+    },
+    {
+      "id": "model.14.selection_min",
+      "pass": true
+    },
+    {
+      "id": "model.14.selection_type",
+      "pass": true
+    },
+    {
+      "id": "model.14.selection_no_qsat",
+      "pass": true
+    },
+    {
+      "id": "model.15.total_content",
+      "pass": true
+    },
+    {
+      "id": "model.15.zero_support",
+      "pass": true
+    },
+    {
+      "id": "model.15.branch",
+      "pass": true
+    },
+    {
+      "id": "model.15.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "model.15.support_normalizer.[Fraction(1, 1), Fraction(2, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.15.normalized_kernel.[Fraction(1, 1), Fraction(2, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.15.tensor",
+      "pass": true
+    },
+    {
+      "id": "model.15.trace_identity",
+      "pass": true
+    },
+    {
+      "id": "model.15.selection_q",
+      "pass": true
+    },
+    {
+      "id": "model.15.selection_min",
+      "pass": true
+    },
+    {
+      "id": "model.15.selection_type",
+      "pass": true
+    },
+    {
+      "id": "model.15.selection_no_qsat",
+      "pass": true
+    },
+    {
+      "id": "model.16.total_content",
+      "pass": true
+    },
+    {
+      "id": "model.16.zero_support",
+      "pass": true
+    },
+    {
+      "id": "model.16.branch",
+      "pass": true
+    },
+    {
+      "id": "model.16.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "model.16.support_normalizer.[Fraction(1, 1), Fraction(2, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.16.normalized_kernel.[Fraction(1, 1), Fraction(2, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.16.tensor",
+      "pass": true
+    },
+    {
+      "id": "model.16.trace_identity",
+      "pass": true
+    },
+    {
+      "id": "model.16.selection_q",
+      "pass": true
+    },
+    {
+      "id": "model.16.selection_min",
+      "pass": true
+    },
+    {
+      "id": "model.16.selection_type",
+      "pass": true
+    },
+    {
+      "id": "model.16.selection_no_qsat",
+      "pass": true
+    },
+    {
+      "id": "model.17.total_content",
+      "pass": true
+    },
+    {
+      "id": "model.17.zero_support",
+      "pass": true
+    },
+    {
+      "id": "model.17.branch",
+      "pass": true
+    },
+    {
+      "id": "model.17.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "model.17.tensor",
+      "pass": true
+    },
+    {
+      "id": "model.17.trace_identity",
+      "pass": true
+    },
+    {
+      "id": "model.17.selection_q",
+      "pass": true
+    },
+    {
+      "id": "model.17.selection_min",
+      "pass": true
+    },
+    {
+      "id": "model.17.selection_type",
+      "pass": true
+    },
+    {
+      "id": "model.17.selection_no_qsat",
+      "pass": true
+    },
+    {
+      "id": "model.18.total_content",
+      "pass": true
+    },
+    {
+      "id": "model.18.zero_support",
+      "pass": true
+    },
+    {
+      "id": "model.18.branch",
+      "pass": true
+    },
+    {
+      "id": "model.18.no_saturation",
+      "pass": true
+    },
+    {
+      "id": "model.18.support_normalizer.[Fraction(1, 1), Fraction(1, 10), Fraction(3, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.18.normalized_kernel.[Fraction(1, 1), Fraction(1, 10), Fraction(3, 1)]",
+      "pass": true
+    },
+    {
+      "id": "model.18.tensor",
+      "pass": true
+    },
+    {
+      "id": "model.18.trace_identity",
+      "pass": true
+    },
+    {
+      "id": "model.18.specified_witness",
+      "pass": true
+    },
+    {
+      "id": "model.18.least_axis",
+      "pass": true
+    },
+    {
+      "id": "model.18.area22",
+      "pass": true
+    },
+    {
+      "id": "model.18.capacity_mismatch",
+      "pass": true
+    },
+    {
+      "id": "checker_falsifier.q_frame",
+      "pass": true
+    },
+    {
+      "id": "checker_falsifier.q_sel",
+      "pass": true
+    },
+    {
+      "id": "checker_falsifier.eigenframe",
+      "pass": true
+    },
+    {
+      "id": "checker_falsifier.frame_attains_lambda_min",
+      "pass": true
+    },
+    {
+      "id": "checker_falsifier.classification",
+      "pass": true
+    },
+    {
+      "id": "checker_falsifier.q_sat",
+      "pass": true
+    }
+  ],
+  "checker_falsification_controls": [
+    {
+      "field": "q_frame",
+      "detected": true
+    },
+    {
+      "field": "q_sel",
+      "detected": true
+    },
+    {
+      "field": "eigenframe",
+      "detected": true
+    },
+    {
+      "field": "frame_attains_lambda_min",
+      "detected": true
+    },
+    {
+      "field": "classification",
+      "detected": true
+    },
+    {
+      "field": "q_sat",
+      "detected": true
+    }
+  ],
+  "full_170_acceptance": false,
+  "generic_equation_solver": false,
+  "domain": "Supplied rational matrices of dimension<=3 and declared finite piece-moment/isotropic kernels;no native input/law/adoption inferred"
+}

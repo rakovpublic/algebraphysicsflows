@@ -1,0 +1,104 @@
+{
+  "profile": "LEGACY_SCOPED_EXPECTATION_FAILURES_NOT_CURRENT_RUN_FABRICATION_INFERENCE",
+  "passed": 601,
+  "total": 620,
+  "failures": [
+    {
+      "id": "hygiene.restored_then_regenerated.docs/CROSS_DOMAIN_OPERATION_CATALOG.md",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_then_regenerated.docs/MATHEMATICS_COVERAGE.md",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_then_regenerated.mathematics-coverage/concepts-05.json",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_then_regenerated.mathematics-coverage/index.json",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "release.mutations_not_fabricated",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/coverage101.py",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/verify_session101.py",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.mathematics-coverage/concepts-05.json",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.mathematics-coverage/index.json",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/test/resources/mathematics/concrete-catalog.tsv",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/mathematics/jordan/LocalCarrierDescentTheory.java",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "continuation.source_hash.tools/session101/check_p7_matrices101.py",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "algebraic.implementation_frontier_closed_not_native",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "history.scoped_wave_not_native",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "P7.wave_ids_and_partial_candidate_gate",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "coverage.complete_snapshot.mathematics-coverage/concepts-05.json",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "coverage.complete_snapshot.mathematics-coverage/index.json",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "coverage.complete_snapshot.groupimp/src/test/resources/mathematics/concrete-catalog.tsv",
+      "pass": false,
+      "detail": ""
+    }
+  ],
+  "explanation": "Historical source/coverage snapshots and old87-mutant/112-test/wave schemas are not rewritten to current evidence. In particular release.mutations_not_fabricated compares current150 executed against historical87: its failure is stale expectation, not evidence of fabricated current PIT. The current source/artifact validator passes independently, but is not the missing original full semantic gate. All actual missing tracked preflight audit/input files were hydrated in v2 without changing their bytes.",
+  "full_acceptance": false
+}

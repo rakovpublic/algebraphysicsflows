@@ -1,0 +1,29 @@
+{
+  "profile": "VERIFIER_FALSIFICATION_CONTROLS_NOT_PRODUCTION_MUTANTS",
+  "group": "queue",
+  "tests": 10,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "source_inputs_unchanged": true,
+  "method_ids": [
+    "b5_queue_controls.QueueClaims.test_baseline",
+    "b5_queue_controls.QueueClaims.test_full_nullity",
+    "b5_queue_controls.QueueClaims.test_kernel_basis",
+    "b5_queue_controls.QueueClaims.test_native_promotion",
+    "b5_queue_controls.QueueClaims.test_old_payload_schema",
+    "b5_queue_controls.QueueClaims.test_parent_run_id",
+    "b5_queue_controls.QueueClaims.test_recomputed_module_flag",
+    "b5_queue_controls.QueueClaims.test_reset_verified_field",
+    "b5_queue_controls.QueueClaims.test_spatial_constant_rank_header",
+    "b5_queue_controls.QueueClaims.test_spatial_nullity"
+  ],
+  "source_sha256": {
+    "tools/session101/test_queue_checker101.py": "8bba38f8f9c4ffaa819fc7b0755634abe67da8bfd4a6e4d973d23420cfa6e95f",
+    "tools/session101/check_queue_event101.py": "dc6360fce53f5551c8f363aa3cc174338f7d6425d3cea89c307c628107bc676c"
+  },
+  "log_sha256": "a0a55dc80a9e6936f6c02f5504a60573251e8c52a274c846c94cfdc3e4961913",
+  "problems": [],
+  "full_170_acceptance": false
+}

@@ -1,0 +1,10 @@
+{
+  "source_commit": "188065d7fef6500e4e16297f5c9e7a060b7f922f",
+  "phase": "MAVEN_TEST_COMPILE",
+  "Java_tests_executed": 0,
+  "main_sources_compiled": 1053,
+  "test_compile_errors": 9,
+  "error": "Evidence writer called package-private TypedJson.q from a different package",
+  "correction": "Use existing public nullable s/r writer methods; production JSON API unchanged. Export actual update-law canonical input for independent transition checks.",
+  "stdout_sha256": "867ef2420fb0f34584db21b6f9b528556fa44d99bf42c8dc55742f4aeb7643a4"
+}

@@ -1,0 +1,13 @@
+# B4 prospective verification repair — 23 December 2026
+
+Task window:T8265–T8269 coupled to T8386–T8390. No new science,source premise,solver or mathematical discovery algorithm. Existing functional behavior only.
+
+Recovered HEAD:cfa53f85. Existing production tree13358fe53ac8008d23652289a98373cb1722be60. B3 focused258 PASS and4PIT profiles255sites are preserved. B3 PIT has7surviving and12uncovered sites;neither equivalence nor acceptance is inferred. Five completed regression selectors are recovered from actual records;no old process remains running.
+
+Before adding controls:the next class will exercise absent scalar/directional saturation with forbidden data,positive directional rank endpoints,all source-frame absence contradictions,asymmetric metric rejection and invalid deserialized/reflected request state,request canonical distinctions,malformed occupancy catch handling,rational tied metric choice dimensions,product-step index/endpoints,codimension formula cells,hard-core row distinctions,actual first-hit transversality fields,and invalid transition execution binding. Malformed reflected objects are explicit defensive controls,not realizable native physics. Actual positive producer calls use the registered MathTool route;direct constructors are restricted to malformed/control carriers and request validation.
+
+Expected falsifiers:the19 observed nonkilled sites should be exercised under the expanded targeted test selection. A surviving/uncovered/timed-out site remains a residual,not a waiver. New tests count as kills only after actual mutation reexecution. Prospective test selection may be expanded to include these controls without modifying production bytecode or inventing a different198/255-site identity.
+
+Acceptance sequence:actual Maven new-class baseline;then the original focused cohort plus this class under real Maven;targeted production mutations with exact site/context/source/test binding;resume missing required regressions only after exact retained-input/class-byte checks. One own heavy Maven;test heap <=1GiB,parent heap256MiB where sufficient. Compact execution state is written atomically after each completed batch. Failed/interrupted records are persisted before retry. Private worktree/build only;no edits/builds in original session101 and no peer job interruption.
+
+Checkpoint:current source/test manifests,actual exits/counts,residual sites,canonical170ledger and new partial archive only after evidence reconciliation. Full170/native physical closure/FINAL remain false until their original obligations are independently satisfied. This packet does not authorize general ideal-solving research.

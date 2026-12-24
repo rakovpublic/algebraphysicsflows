@@ -1,0 +1,60 @@
+{
+  "status": "FAIL_OR_INVALIDATED",
+  "profile": "T8341-T8349 reconciled170-method production regression; Maven timestamp-incremental compile after prior full1056-source build; full clean release acceptance not claimed",
+  "started_utc": "2026-12-22T17:18:05Z",
+  "full_170_acceptance": false,
+  "CI": "CI_NOT_RUN",
+  "before": {
+    "commit": "111006c293bb6913e5b822682e3c35239b8b5dee",
+    "root_tree": "ebc135bd9f9c4d6a54c44829069b0972dd36dc45",
+    "production_tree": "f08a449a122f858ad56f22d53902af386765c250",
+    "test_tree": "c894f5ab4cc5392ddd3ce5ff8343bf5a1ad1d2cc",
+    "differs_from_commit": [],
+    "aggregate_sha256": "b3293b3196cfbd643d69432b56c120cfed93f3c1ac9903039c2c74a58b6367aa"
+  },
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-o",
+    "-B",
+    "-Dstyle.color=never",
+    "-Dmaven.compiler.useIncrementalCompilation=false",
+    "-Dtest=Session101SafeguardsTest,NativeTransitionAndResetTest,SpatialSpectralFlagTest,AlgebraicSpectralFlagTest,ResetStateTransportTest,LocalQueueEventTest,P7ExactMatrixTest,P7PathGroupoidTest,P7OrientationSystemTest,P7TransporterComparisonTest,P7QDescentAuditTest,P7QEqualiserTest,P7A3CarrierTest,P7FrameFamilyTest,Session100CriticalDerivationTest,ConcreteAlgebrasTest#runtimeRegistrationsMatchTheCoverageManifest+registersConcreteLegacyAlgebrasAndKeepsInstancesIsolated",
+    "-DargLine=-Xmx1g",
+    "-Dp7.qdescent.observations=/tmp/s101v2-q2/observations",
+    "-Dp7.catalog.observations=/tmp/s101v2-q2/catalog.tsv",
+    "-Dp7.q.observations=/tmp/s101v2-q2/q-equalisers.json",
+    "-Dp7.a3.observations=/tmp/s101v2-q2/a3-prerequisites.json",
+    "-Dp7.carrier.observations=/tmp/s101v2-q2/intrinsic-carrier.json",
+    "-Dp7.family.observations=/tmp/s101v2-q2/frame-family.json",
+    "-Dp7.transporter.observations=/tmp/s101v2-q2/transporters.json",
+    "-Dp7.orientation.observations=/tmp/s101v2-q2/orientation.json",
+    "-Dp7.path.observations=/tmp/s101v2-q2/paths.json",
+    "-Dp7.observations=/tmp/s101v2-q2/matrices.json",
+    "test"
+  ],
+  "module_root": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/groupimp",
+  "memory_caps": {
+    "Maven": "1GiB",
+    "Surefire": "1GiB"
+  },
+  "maven_exit_code": 1,
+  "suites": [],
+  "totals": {
+    "tests": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "log_sha256": "9c25b832b50de358f1e29d55535ecc57c15b83f00e537f93306e765f84012a6e",
+  "after": {
+    "commit": "111006c293bb6913e5b822682e3c35239b8b5dee",
+    "root_tree": "ebc135bd9f9c4d6a54c44829069b0972dd36dc45",
+    "production_tree": "f08a449a122f858ad56f22d53902af386765c250",
+    "test_tree": "c894f5ab4cc5392ddd3ce5ff8343bf5a1ad1d2cc",
+    "differs_from_commit": [],
+    "aggregate_sha256": "b3293b3196cfbd643d69432b56c120cfed93f3c1ac9903039c2c74a58b6367aa"
+  },
+  "source_inputs_unchanged": true,
+  "finished_utc": "2026-12-22T17:21:32Z"
+}

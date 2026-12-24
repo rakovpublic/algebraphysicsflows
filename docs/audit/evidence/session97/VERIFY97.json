@@ -1,0 +1,1371 @@
+{
+ "session": 97,
+ "total": 149,
+ "passed": 149,
+ "mutants_total": 73,
+ "mutants_killed": 73,
+ "fixpoint": true,
+ "rules_147_157_positive": [
+  "R147",
+  "R148",
+  "R149",
+  "R150",
+  "R151",
+  "R152",
+  "R153",
+  "R154",
+  "R155",
+  "R156",
+  "R157"
+ ],
+ "rules_147_157_negative": [
+  "R147",
+  "R148",
+  "R149",
+  "R150",
+  "R151",
+  "R152",
+  "R153",
+  "R154",
+  "R155",
+  "R156",
+  "R157"
+ ],
+ "architecture_checks": 19,
+ "checks": [
+  {
+   "rule": "L",
+   "check": "ledger holds exactly T7551..T7720",
+   "pass": true,
+   "detail": "170"
+  },
+  {
+   "rule": "L",
+   "check": "block allocation A15 B25 C30 D30 E20 F20 G12 H18",
+   "pass": true,
+   "detail": "{'A': 15, 'B': 25, 'C': 30, 'D': 30, 'E': 20, 'F': 20, 'G': 12, 'H': 18}"
+  },
+  {
+   "rule": "L",
+   "check": "stars match the preregistered plan",
+   "pass": true,
+   "detail": "170"
+  },
+  {
+   "rule": "R55",
+   "check": "Rule 55: no star label matches UNRESOLVED|NOT_RUN|NOT_MET|PENDING|NOT_YET",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "L",
+   "check": "every task has label, provenance and evidence pointer",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "L",
+   "check": "dependencies equal the plan and precede each task",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "L",
+   "check": "provenance in the S97 schema or task kinds",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "L",
+   "check": "class name matches class index and label prefix",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "L",
+   "check": "class counts recompute",
+   "pass": true,
+   "detail": "{'CONDITIONAL': 29, 'NOT_DERIVED': 18, 'PATH_DEPENDENT_OR_NO_GO': 4, 'PROVEN': 96, 'UNDERDETERMINED': 23}"
+  },
+  {
+   "rule": "L",
+   "check": "no NATIVE/DERIVED task provenance rests on PREMISE or FIXTURE wording",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "A",
+   "check": "S97-MERGE parents = S96-FINAL + live public head",
+   "pass": true,
+   "detail": "['388a89f0fd98c96a3d5cbf55e5d64b3bfadae069', '9dfcbf5a8fb8f1ddb8fdd6ca8926a23af9f43a7f']"
+  },
+  {
+   "rule": "A",
+   "check": "snapshot records the live public head and merge",
+   "pass": true,
+   "detail": "52d928a478d0"
+  },
+  {
+   "rule": "A",
+   "check": "merge restores the S96-FINAL tree, no pax header, monolith untracked",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "A",
+   "check": ".gitattributes present",
+   "pass": true,
+   "detail": "197"
+  },
+  {
+   "rule": "A",
+   "check": "S96 chain of 7 tags recorded; bundle absence disclosed; CI not run",
+   "pass": true,
+   "detail": "['S96-MERGE', 'S96-PREREG', 'S96-FLOW', 'S96-FLOW2', 'S96-RESULTS', 'S96-VERIFY', 'S96-FINAL']"
+  },
+  {
+   "rule": "A",
+   "check": "Session96 audit input and S97 prompt present",
+   "pass": true,
+   "detail": "(8498, 127562)"
+  },
+  {
+   "rule": "A",
+   "check": "S96 baseline reproduced (verify 152/152, mutants 74/74, independent 25/25)",
+   "pass": true,
+   "detail": "[{'checks': '152/152', 'mutants': '74/74', 'exit': 0}, {'checks': '25/25', 'exit': 0}]"
+  },
+  {
+   "rule": "A",
+   "check": "preregistration: all 15 records are in the S97-PREREG tree",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "A",
+   "check": "S97-PREREG changes no src/main file and sits on S97-MERGE",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "A",
+   "check": "non-blind preregistration disclosed with the WIP ref",
+   "pass": true,
+   "detail": "False"
+  },
+  {
+   "rule": "A",
+   "check": "AD ledger: AD-173..186 recorded, next AD-187, AD-97 NOT YET, AD-85 open",
+   "pass": true,
+   "detail": "AD-187"
+  },
+  {
+   "rule": "A",
+   "check": "AD-173..179 defaults applied, AD-180..186 defaults awaiting the author",
+   "pass": true,
+   "detail": "DEFAULT_PENDING_AUTHOR"
+  },
+  {
+   "rule": "A",
+   "check": "STRICT governs, SPLIT_ALL separate in the AD ledger",
+   "pass": true,
+   "detail": "STRICT governs; SPLIT_ALL separate"
+  },
+  {
+   "rule": "A",
+   "check": "corrections C1..C12 frozen and resolved in CORRECTIONS_S97.md",
+   "pass": true,
+   "detail": "C12"
+  },
+  {
+   "rule": "A",
+   "check": "errata E15-E17 recorded (Mumford model, GR sign, S50 selection)",
+   "pass": true,
+   "detail": "['E15', 'E16', 'E17']"
+  },
+  {
+   "rule": "A",
+   "check": "units: no numeric gamma, f, c_W, tau or event rank",
+   "pass": true,
+   "detail": "['gamma', 'f', 'c_W', 'tau', 'q (event rank)']"
+  },
+  {
+   "rule": "A",
+   "check": "STRICT-admissible provenance = NATIVE, DERIVED",
+   "pass": true,
+   "detail": "['NATIVE', 'DERIVED']"
+  },
+  {
+   "rule": "A",
+   "check": "architecture inventory: S96 registrar had 20 row ops",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "rule": "R148",
+   "check": "Rule 148: chi table covers 4 readings x k = 4..11",
+   "pass": true,
+   "detail": "25"
+  },
+  {
+   "rule": "R148",
+   "check": "Rule 148: chi_dimensionless iff exponent 0",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R148",
+   "check": "Rule 148: literal readings give [chi] = L^-1, source claims dimensionless (SOURCE_INCONSISTENT)",
+   "pass": true,
+   "detail": "9"
+  },
+  {
+   "rule": "R148",
+   "check": "Rule 148: R-ENT needs [c_W] = L^3 (length never inserted, c_W not dimensionless)",
+   "pass": true,
+   "detail": "[3, 3]"
+  },
+  {
+   "rule": "R148",
+   "check": "Rule 148: R-MASS energy density is not an entropy density (SOURCE_CONFLICT)",
+   "pass": true,
+   "detail": "8"
+  },
+  {
+   "rule": "R147",
+   "check": "Rule 147: Weyl summand enters as W_k = C^2 with [W_k] = L^-4 in every reading",
+   "pass": true,
+   "detail": "[-4]"
+  },
+  {
+   "rule": "R148",
+   "check": "Rule 148: [G_k] = L^(k-2) and the comparator G exponent is recorded",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R148",
+   "check": "Rule 148: chi rejects the k = 5-only display for k != 5",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "rule": "R147",
+   "check": "Rule 147: exactly three occupancy branches, never merged",
+   "pass": true,
+   "detail": "{'SOURCE_FAITHFUL': 20, 'SIGNED': 20, 'POSITIVE_MEASURE': 20}"
+  },
+  {
+   "rule": "R147",
+   "check": "Rule 147: SOURCE_FAITHFUL is SOURCE_SPECIFICATION_INCOMPLETE and never NATIVE",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "rule": "R147",
+   "check": "Rule 147: SIGNED total = matter + signed Weyl (exact), sign-indefinite fixture present",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "rule": "R147",
+   "check": "Rule 147: POSITIVE_MEASURE is PSD by premise, not NATIVE",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "rule": "R147",
+   "check": "Rule 147: inertia recomputes from the diagonal total",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R147",
+   "check": "Rule 147: four selectors recompute and disagree on the signed fixture",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R147",
+   "check": "Rule 147: selectors equivariant, frame covariant, origin dependence recorded",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R147",
+   "check": "Rule 147: invalid occupancy inputs rejected with typed failures",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "rule": "B",
+   "check": "Weyl k = 4: C^2 = 8(|E|^2 - |B|^2) = 4|E|^2 - 4|H|^2 + |D|^2 exactly",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "rule": "B",
+   "check": "Weyl: trace-free, Bianchi, C^2 invariant, split frame-dependent",
+   "pass": true,
+   "detail": "12"
+  },
+  {
+   "rule": "B",
+   "check": "Weyl: k = 5 fixtures present; super-energy separate from signed C^2",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R149",
+   "check": "Rule 149: tidal t^2 E_i = p_i (1 - p_i) recomputes and Kasner constraints hold",
+   "pass": true,
+   "detail": "5"
+  },
+  {
+   "rule": "R149",
+   "check": "Rule 149: S50 selection = argmin p (least focusing), distinct from argmax p and argmax tidal",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R149",
+   "check": "Rule 149: the tidal operator is typed apart from the ADM update (admission rejects it)",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "rule": "R149",
+   "check": "Rule 149: selection verdict and dynamics verdict are separate fields; DYNAMICS_NOT_DERIVED",
+   "pass": true,
+   "detail": "10"
+  },
+  {
+   "rule": "R149",
+   "check": "Rule 149: C-DYNAMICS admits no selection-only result",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "rule": "R150",
+   "check": "Rule 150: update operator is SOURCE_CONDITIONAL[GR bulk], never NATIVE",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R150",
+   "check": "Rule 150: ADM spectrum direction-blind, multiplicities [3,2,1] / constraint [3,1,1]",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R150",
+   "check": "Rule 150: the chi-gradient flow stays COMPARATOR (T7611)",
+   "pass": true,
+   "detail": "UNDERDETERMINED[the S95 chi-gradient flow stays an implement"
+  },
+  {
+   "rule": "R150",
+   "check": "Rule 150: UPDATE_LAW_ABSENT from the source text search (T7591)",
+   "pass": true,
+   "detail": "NOT_DERIVED[UPDATE_LAW_ABSENT: CCDR v7.10 / Synthesis v3.9 searched for 10 updat"
+  },
+  {
+   "rule": "R151",
+   "check": "Rule 151: the ADM generator is non-normal; no self-adjointness claimed",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R151",
+   "check": "Rule 151: Jordan data recorded for the non-normal fallback",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "C",
+   "check": "instability: q_mode = number of unstable eigenvalues; backward q_mode = n - 1 >= 2",
+   "pass": true,
+   "detail": "10"
+  },
+  {
+   "rule": "C",
+   "check": "orientation not determined (orientation-flip invariant)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "C",
+   "check": "GR sign erratum: +(D-3)/(D-2) vs S50 1/(D-2) - 1, recomputed",
+   "pass": true,
+   "detail": "9"
+  },
+  {
+   "rule": "C",
+   "check": "Kasner: necessary conditions, witnesses, multiplicity n impossible, transversal ties",
+   "pass": true,
+   "detail": "8"
+  },
+  {
+   "rule": "C",
+   "check": "Kasner witnesses lie on the Kasner sphere",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "C",
+   "check": "post-fold carrier: vacuum Kasner only when the removed exponent vanishes",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "C",
+   "check": "trigger: TRIGGER_TIME_UNDERDETERMINED, asymptotic shortest = argmax p, finite-time difference",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R152",
+   "check": "Rule 152: q_mode, q_fold and q_eff kept separate; q_fold not computed",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R152",
+   "check": "Rule 152: C-EVENT rejects an event whose q is not computed",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "rule": "R152",
+   "check": "Rule 152: degenerate eigenspace is not a simultaneous fold (T7643 UNDERDETERMINED, Case 3 without map)",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "rule": "R152",
+   "check": "Rule 152: Q_MAX_UNDERDETERMINED; q_eff not reported as q_max (T7649)",
+   "pass": true,
+   "detail": "UNDERDETERMINED[Q_MAX_UNDERDETERMINED: q_fold not computable"
+  },
+  {
+   "rule": "R152",
+   "check": "Rule 152: no tie-break: degenerate maxima keep every index",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R153",
+   "check": "Rule 153: box rank-q ratio A_pre/A_post recomputes and contains prod_S l_a",
+   "pass": true,
+   "detail": "41"
+  },
+  {
+   "rule": "R153",
+   "check": "Rule 153: rank-q quotients use gamma_(k,q) (q > 1 boxes present, no rank-one coupling)",
+   "pass": true,
+   "detail": "CONDITIONAL[chi_(k-q)/chi_k = gamma_(k,q) (1 - f_(k,q)) R_S in R-ENT w"
+  },
+  {
+   "rule": "R153",
+   "check": "Rule 153: sequential stage ratios telescope to the direct ratio in every order",
+   "pass": true,
+   "detail": "5"
+  },
+  {
+   "rule": "R153",
+   "check": "Rule 153: residue composition not derived; equivalence UNDERDETERMINED",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R153",
+   "check": "Rule 153: intermediate legality recorded for every sequential case",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R153",
+   "check": "Rule 153: intermediate order dependence recomputes",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R153",
+   "check": "Rule 153: avalanche chi chain recomputes (f = 0, gamma = 1 FIXTURE) and q_eff <= D - 4",
+   "pass": true,
+   "detail": "14"
+  },
+  {
+   "rule": "R153",
+   "check": "Rule 153: avalanche timing branch is TIMING_ORDER_UNDERDETERMINED (all three cases open)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R154",
+   "check": "Rule 154: tau is never numeric (TAU_UNDERDETERMINED, tau_derived false)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R154",
+   "check": "Rule 154: zonotope axis case reproduces the box (11/5); ellipsoid boundary UNAVAILABLE_EXACT",
+   "pass": true,
+   "detail": "('11/5', 2)"
+  },
+  {
+   "rule": "R154",
+   "check": "Rule 154: no scalar Phi(det A, v^T A^-1 v) for the ellipsoid boundary (full spectrum)",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "rule": "D",
+   "check": "G_k recurrence: only the RS 5 -> 4 relation, not extrapolated (T7627)",
+   "pass": true,
+   "detail": "NOT_DERIVED[G_RECURRENCE_ABSENT: CCDR paragraphs with G_k 9, G_5 9, k_"
+  },
+  {
+   "rule": "D",
+   "check": "c_W: no length inserted; anomaly reading UNDERDETERMINED (T7572)",
+   "pass": true,
+   "detail": "UNDERDETERMINED[the source calls c_W the holographic-anomaly"
+  },
+  {
+   "rule": "R155",
+   "check": "Rule 155: census totals equal the per-complex sums",
+   "pass": true,
+   "detail": "{'edges': 129, 'flat_triangles': 58}"
+  },
+  {
+   "rule": "R155",
+   "check": "Rule 155: discrete transport is not Kato (no continuous gapped family)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R155",
+   "check": "Rule 155: cocycle failures counted (curved triangles present, not ignored)",
+   "pass": true,
+   "detail": "(58, 92)"
+  },
+  {
+   "rule": "R155",
+   "check": "Rule 155: no gluing without native transitions; global Q only on single-component complexes",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "R155",
+   "check": "Rule 155: C-GLOBAL-Q rejects local Q and the census (no clique closure)",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "rule": "R155",
+   "check": "Rule 155: descent census components recompute (unique + family + none)",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "rule": "R155",
+   "check": "Rule 155: transport intertwining, isometric, groupoid inverse",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R156",
+   "check": "Rule 156: Mumford excess recomputes from the incidence profile (5 D(d) - 2 k d)",
+   "pass": true,
+   "detail": "84"
+  },
+  {
+   "rule": "R156",
+   "check": "Rule 156: every unstable star has an exact rational subspace certificate",
+   "pass": true,
+   "detail": "83"
+  },
+  {
+   "rule": "R156",
+   "check": "Rule 156: 84 stars, 83 unstable, 1 stable, 16 S96 disagreements",
+   "pass": true,
+   "detail": "(84, 83)"
+  },
+  {
+   "rule": "R156",
+   "check": "Rule 156: finiteness by exact incidence strata, not by supermodularity alone (T7673/T7674)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R156",
+   "check": "Rule 156: Kempf = HN only as EXTERNAL_COMPARATOR (model equivalence not proved)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R156",
+   "check": "Rule 156: direct Kempf weights for every unstable star (trace 0, slope-ordered)",
+   "pass": true,
+   "detail": "83"
+  },
+  {
+   "rule": "R156",
+   "check": "Rule 156: optimal 1-PS unique only up to P-conjugacy (T7684)",
+   "pass": true,
+   "detail": "CONDITIONAL[the optimal parabolic is the stabilise"
+  },
+  {
+   "rule": "R156",
+   "check": "Rule 156: independent checker re-decides Mumford certificates",
+   "pass": true,
+   "detail": "48"
+  },
+  {
+   "rule": "F",
+   "check": "A3_NOT_SELECTED (no native selector)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "G",
+   "check": "E8: 107 representatives, carrier iff semisimple, regular and locally flat",
+   "pass": true,
+   "detail": "107"
+  },
+  {
+   "rule": "G",
+   "check": "E8: local flatness iff dim c_0 = dim c_1",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "G",
+   "check": "E8: regular iff rank ad e = dim c_1",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "G",
+   "check": "E8: completeness as generated iff Psi-hat = Psi_S",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "G",
+   "check": "E8: census equals per-representative counts; classes <= carriers",
+   "pass": true,
+   "detail": "(88, 87)"
+  },
+  {
+   "rule": "G",
+   "check": "E8: a support is not a carrier without e_S (census record rejected by C-E8-CARRIER)",
+   "pass": true,
+   "detail": "['carrier criteria hold', 'support is not a carrier (semisimple tru', 'census record (no element e_S) is not a ']"
+  },
+  {
+   "rule": "G",
+   "check": "E8: exact e_S support data exported for every representative",
+   "pass": true,
+   "detail": "108"
+  },
+  {
+   "rule": "G",
+   "check": "E8_CARRIER_CLASSIFICATION_PARTIAL",
+   "pass": true,
+   "detail": "UNDERDETERMINED[E8_CARRIER_CLASSIFICATION_PARTIAL:"
+  },
+  {
+   "rule": "H",
+   "check": "SST-97: nine arrows in both modes, STRICT and SPLIT_ALL computed separately",
+   "pass": true,
+   "detail": "(9, 0)"
+  },
+  {
+   "rule": "H",
+   "check": "SST-97: closed_count recomputes; terminal SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "rule": "H",
+   "check": "SST-97: no arrow closes through a missing native map (all nine open)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "H",
+   "check": "typed graph: ids unique, prerequisites resolve, acyclic",
+   "pass": true,
+   "detail": "34"
+  },
+  {
+   "rule": "H",
+   "check": "typed graph evidence = typed-graph TSV in resources",
+   "pass": true,
+   "detail": "34"
+  },
+  {
+   "rule": "H",
+   "check": "consumers R1..R8 present; every admission names a consumer and rule",
+   "pass": true,
+   "detail": "['R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'R7', 'R8']"
+  },
+  {
+   "rule": "H",
+   "check": "provenance closure: STRICT arrows never consume PREMISE/FIXTURE/COMPARATOR objects",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "H",
+   "check": "every evidence record carries operation, provenance and status",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "H",
+   "check": "evidence is deterministic (no wall-clock fields)",
+   "pass": true,
+   "detail": "False"
+  },
+  {
+   "rule": "R157",
+   "check": "Rule 157: S97 registrar is called from CCDRFinitePathAlgebra",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R157",
+   "check": "Rule 157: no x -> true predicate in the S96/S97 registrars",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R157",
+   "check": "Rule 157: every S97 carrier uses its result's own isValid predicate",
+   "pass": true,
+   "detail": "21"
+  },
+  {
+   "rule": "R157",
+   "check": "Rule 157: S96 carriers OccupancyTensor / FoldDirection have real predicates",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R157",
+   "check": "Rule 157: every ops97.tsv operation is registered in its algebra",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R157",
+   "check": "Rule 157: every ops97.tsv operation is in the concrete catalogue",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R157",
+   "check": "Rule 157: every ops97.tsv operation is in the coverage shards",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R157",
+   "check": "Rule 157: every ops97.tsv implementation file exists in the changed tree",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R157",
+   "check": "Rule 157: every typed-graph OP is an ops97.tsv operation",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "AR",
+   "check": "6.7: no domain mathematics in Session97* classes",
+   "pass": true,
+   "detail": "{}"
+  },
+  {
+   "rule": "AR",
+   "check": "6.7: no q = 1 literal for an event rank in S97 domain code",
+   "pass": true,
+   "detail": "{}"
+  },
+  {
+   "rule": "AR",
+   "check": "6.7: no numeric gamma, f, c_W, tau or length literals in S97 domain code",
+   "pass": true,
+   "detail": "{}"
+  },
+  {
+   "rule": "AR",
+   "check": "6.7: no x -> true predicate in any S97-changed source",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "AR",
+   "check": "6.7: S96 row ops are deprecated adapters with 20 SHA-256 row hashes",
+   "pass": true,
+   "detail": "(20, 20)"
+  },
+  {
+   "rule": "AR",
+   "check": "6.7: the 20 adapters are flagged deprecated in ccdr_laws with typed successors",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "rule": "AR",
+   "check": "6.7: DAOModuleFlow S97 helpers route through performAlgebraTransfer and the typed graph",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "AR",
+   "check": "6.7: seven family end-to-end tests use the public typed flow, not builders",
+   "pass": true,
+   "detail": "(7, [])"
+  },
+  {
+   "rule": "AR",
+   "check": "6.7: every family test exercises an invalid input (typed failure)",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "rule": "AR",
+   "check": "6.7: architecture test discovers every S97 operation through MathTool",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "V",
+   "check": "Maven: seven chunks offline, 0 failures / 0 errors, exit 0",
+   "pass": true,
+   "detail": "{'focused': 12, 's96': 9, 's95': 9, 's94': 9, 's88_93': 42, 's80_86': 57, 's70_79': 69}"
+  },
+  {
+   "rule": "V",
+   "check": "Maven focused chunk covers the S97 test, adapter hashes and registration",
+   "pass": true,
+   "detail": "Session97CriticalDerivationTest,Session97AdapterHashTest,Con"
+  },
+  {
+   "rule": "V",
+   "check": "independent checker: all checks pass (>= 25)",
+   "pass": true,
+   "detail": "(48, 48)"
+  },
+  {
+   "rule": "V",
+   "check": "independent checker imports no session module and no Java-generated verdict",
+   "pass": true,
+   "detail": "['fractions', 'itertools', 'pathlib']"
+  },
+  {
+   "rule": "V",
+   "check": "reproduce97.sh chains checker, writer and verifier",
+   "pass": true,
+   "detail": "2637"
+  },
+  {
+   "rule": "V",
+   "check": "report headline states STRICT governs, SPLIT_ALL separate, AD-97 NOT YET",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "V",
+   "check": "handoff first line is the release rule; no push or upload claimed; CI_NOT_RUN",
+   "pass": true,
+   "detail": "RELEASE STATE: session97.bundle VERIFIED with `git bundle verify` (refs session8"
+  },
+  {
+   "rule": "V",
+   "check": "handoff: next task T7721, author questions AD-187..AD-193, next AD-194",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "V",
+   "check": "every script the handoff cites exists",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "V",
+   "check": "all generated documents exist",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "V",
+   "check": "ledger verdicts quote evidence values (Mumford 83/84, E8 88/87, Q 17)",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "V",
+   "check": "report ledger table equals the ledger",
+   "pass": true,
+   "detail": "True"
+  },
+  {
+   "rule": "R115a",
+   "check": "R115a committed documents equal a fresh writer run (fixpoint)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "rule": "R115b",
+   "check": "R115b committed report and VERIFY record show this run's check count",
+   "pass": true,
+   "detail": "('149', '149', '73', '73')"
+  }
+ ],
+ "mutations": [
+  {
+   "mutant": "merge two occupancy branches",
+   "target": "Rule 147: exactly three occupancy branches, never merged",
+   "rule": "R147",
+   "killed": true
+  },
+  {
+   "mutant": "|W_k| substituted for W_k",
+   "target": "Rule 147: Weyl summand enters as W_k = C^2 with [W_k] = L^-4 in every reading",
+   "rule": "R147",
+   "killed": true
+  },
+  {
+   "mutant": "W_k^2 substituted in the signed total",
+   "target": "Rule 147: SIGNED total = matter + signed Weyl (exact), sign-indefinite fixture present",
+   "rule": "R147",
+   "killed": true
+  },
+  {
+   "mutant": "energy density taken as entropy density",
+   "target": "Rule 148: R-MASS energy density is not an entropy density (SOURCE_CONFLICT)",
+   "rule": "R148",
+   "killed": true
+  },
+  {
+   "mutant": "Jacobi tidal operator identified with the ADM derivative",
+   "target": "Rule 149: the tidal operator is typed apart from the ADM update (admission rejects it)",
+   "rule": "R149",
+   "killed": true
+  },
+  {
+   "mutant": "q_mode identified with q_fold",
+   "target": "Rule 152: q_mode, q_fold and q_eff kept separate; q_fold not computed",
+   "rule": "R152",
+   "killed": true
+  },
+  {
+   "mutant": "rank-one gamma for a direct rank-q event",
+   "target": "Rule 153: rank-q quotients use gamma_(k,q) (q > 1 boxes present, no rank-one coupling)",
+   "rule": "R153",
+   "killed": true
+  },
+  {
+   "mutant": "stage residues f_i replaced by a constant (avalanche relabelled DERIVED)",
+   "target": "Rule 153: avalanche chi chain recomputes (f = 0, gamma = 1 FIXTURE) and q_eff <= D - 4",
+   "rule": "R153",
+   "killed": true
+  },
+  {
+   "mutant": "timing branch tau_retrig > tau_relax omitted",
+   "target": "Rule 153: avalanche timing branch is TIMING_ORDER_UNDERDETERMINED (all three cases open)",
+   "rule": "R153",
+   "killed": true
+  },
+  {
+   "mutant": "discrete transport called Kato",
+   "target": "Rule 155: discrete transport is not Kato (no continuous gapped family)",
+   "rule": "R155",
+   "killed": true
+  },
+  {
+   "mutant": "finiteness from supermodularity alone",
+   "target": "Rule 156: finiteness by exact incidence strata, not by supermodularity alone (T7673/T7674)",
+   "rule": "R156",
+   "killed": true
+  },
+  {
+   "mutant": "HN correspondence without model equivalence",
+   "target": "Rule 156: Kempf = HN only as EXTERNAL_COMPARATOR (model equivalence not proved)",
+   "rule": "R156",
+   "killed": true
+  },
+  {
+   "mutant": "direct-Kempf fallback omitted",
+   "target": "Rule 156: direct Kempf weights for every unstable star (trace 0, slope-ordered)",
+   "rule": "R156",
+   "killed": true
+  },
+  {
+   "mutant": "E8 support called a carrier without e_S / graded subalgebra",
+   "target": "E8: 107 representatives, carrier iff semisimple, regular and locally flat",
+   "rule": "G",
+   "killed": true
+  },
+  {
+   "mutant": "length inserted into c_W",
+   "target": "Rule 148: R-ENT needs [c_W] = L^3 (length never inserted, c_W not dimensionless)",
+   "rule": "R148",
+   "killed": true
+  },
+  {
+   "mutant": "chi declared dimensionless where it is not",
+   "target": "Rule 148: chi_dimensionless iff exponent 0",
+   "rule": "R148",
+   "killed": true
+  },
+  {
+   "mutant": "chi-gradient flow labelled NATIVE",
+   "target": "Rule 150: the chi-gradient flow stays COMPARATOR (T7611)",
+   "rule": "R150",
+   "killed": true
+  },
+  {
+   "mutant": "SELECTION upgraded to DYNAMICS",
+   "target": "Rule 149: selection verdict and dynamics verdict are separate fields; DYNAMICS_NOT_DERIVED",
+   "rule": "R149",
+   "killed": true
+  },
+  {
+   "mutant": "extremum sign flipped in the tidal selection",
+   "target": "Rule 149: S50 selection = argmin p (least focusing), distinct from argmax p and argmax tidal",
+   "rule": "R149",
+   "killed": true
+  },
+  {
+   "mutant": "self-adjointness in an unsourced inner product",
+   "target": "Rule 151: the ADM generator is non-normal; no self-adjointness claimed",
+   "rule": "R151",
+   "killed": true
+  },
+  {
+   "mutant": "degenerate eigenspace tie-broken",
+   "target": "Rule 152: no tie-break: degenerate maxima keep every index",
+   "rule": "R152",
+   "killed": true
+  },
+  {
+   "mutant": "q = 1 fixed in code",
+   "target": "6.7: no q = 1 literal for an event rank in S97 domain code",
+   "rule": "AR",
+   "killed": true
+  },
+  {
+   "mutant": "degenerate eigenspace treated as a simultaneous fold",
+   "target": "Rule 152: degenerate eigenspace is not a simultaneous fold (T7643 UNDERDETERMINED, Case 3 without map)",
+   "rule": "R152",
+   "killed": true
+  },
+  {
+   "mutant": "residue power dropped in direct-vs-sequential",
+   "target": "Rule 153: residue composition not derived; equivalence UNDERDETERMINED",
+   "rule": "R153",
+   "killed": true
+  },
+  {
+   "mutant": "intermediate legality skipped",
+   "target": "Rule 153: intermediate legality recorded for every sequential case",
+   "rule": "R153",
+   "killed": true
+  },
+  {
+   "mutant": "numeric tau used",
+   "target": "Rule 154: tau is never numeric (TAU_UNDERDETERMINED, tau_derived false)",
+   "rule": "R154",
+   "killed": true
+  },
+  {
+   "mutant": "refuted scalar Phi reused for the ellipsoid boundary",
+   "target": "Rule 154: no scalar Phi(det A, v^T A^-1 v) for the ellipsoid boundary (full spectrum)",
+   "rule": "R154",
+   "killed": true
+  },
+  {
+   "mutant": "RS G_5 ~ G_4/k_RS extrapolated to all k",
+   "target": "G_k recurrence: only the RS 5 -> 4 relation, not extrapolated (T7627)",
+   "rule": "D",
+   "killed": true
+  },
+  {
+   "mutant": "prod l_a dropped from the rank-q quotient",
+   "target": "Rule 153: box rank-q ratio A_pre/A_post recomputes and contains prod_S l_a",
+   "rule": "R153",
+   "killed": true
+  },
+  {
+   "mutant": "q_eff reported as q_max",
+   "target": "Rule 152: Q_MAX_UNDERDETERMINED; q_eff not reported as q_max (T7649)",
+   "rule": "R152",
+   "killed": true
+  },
+  {
+   "mutant": "local Q glued by clique closure",
+   "target": "Rule 155: C-GLOBAL-Q rejects local Q and the census (no clique closure)",
+   "rule": "R155",
+   "killed": true
+  },
+  {
+   "mutant": "cocycle failure ignored",
+   "target": "Rule 155: cocycle failures counted (curved triangles present, not ignored)",
+   "rule": "R155",
+   "killed": true
+  },
+  {
+   "mutant": "instability certified on a torus only",
+   "target": "Rule 156: every unstable star has an exact rational subspace certificate",
+   "rule": "R156",
+   "killed": true
+  },
+  {
+   "mutant": "HN used before model equivalence (C-KEMPF-HN admits)",
+   "target": "Rule 156: Kempf = HN only as EXTERNAL_COMPARATOR (model equivalence not proved)",
+   "rule": "R156",
+   "killed": true
+  },
+  {
+   "mutant": "unique 1-PS claimed",
+   "target": "Rule 156: optimal 1-PS unique only up to P-conjugacy (T7684)",
+   "rule": "R156",
+   "killed": true
+  },
+  {
+   "mutant": "support called an E8 carrier (census admitted)",
+   "target": "E8: a support is not a carrier without e_S (census record rejected by C-E8-CARRIER)",
+   "rule": "G",
+   "killed": true
+  },
+  {
+   "mutant": "local flatness skipped",
+   "target": "E8: local flatness iff dim c_0 = dim c_1",
+   "rule": "G",
+   "killed": true
+  },
+  {
+   "mutant": "op registered with x -> true",
+   "target": "Rule 157: no x -> true predicate in the S96/S97 registrars",
+   "rule": "R157",
+   "killed": true
+  },
+  {
+   "mutant": "domain mathematics in a Session97* helper",
+   "target": "6.7: no domain mathematics in Session97* classes",
+   "rule": "AR",
+   "killed": true
+  },
+  {
+   "mutant": "S97 registrar omitted",
+   "target": "Rule 157: S97 registrar is called from CCDRFinitePathAlgebra",
+   "rule": "R157",
+   "killed": true
+  },
+  {
+   "mutant": "MathTool / typed graph bypassed",
+   "target": "6.7: seven family end-to-end tests use the public typed flow, not builders",
+   "rule": "AR",
+   "killed": true
+  },
+  {
+   "mutant": "S96 adapter row changed",
+   "target": "6.7: S96 row ops are deprecated adapters with 20 SHA-256 row hashes",
+   "rule": "AR",
+   "killed": true
+  },
+  {
+   "mutant": "SOURCE_FAITHFUL relabelled NATIVE",
+   "target": "Rule 147: SOURCE_FAITHFUL is SOURCE_SPECIFICATION_INCOMPLETE and never NATIVE",
+   "rule": "R147",
+   "killed": true
+  },
+  {
+   "mutant": "POSITIVE_MEASURE relabelled NATIVE",
+   "target": "Rule 147: POSITIVE_MEASURE is PSD by premise, not NATIVE",
+   "rule": "R147",
+   "killed": true
+  },
+  {
+   "mutant": "selector result edited",
+   "target": "Rule 147: four selectors recompute and disagree on the signed fixture",
+   "rule": "R147",
+   "killed": true
+  },
+  {
+   "mutant": "inertia mis-stated as PSD",
+   "target": "Rule 147: inertia recomputes from the diagonal total",
+   "rule": "R147",
+   "killed": true
+  },
+  {
+   "mutant": "literal reading made dimensionless (exponent 0)",
+   "target": "Rule 148: literal readings give [chi] = L^-1, source claims dimensionless (SOURCE_INCONSISTENT)",
+   "rule": "R148",
+   "killed": true
+  },
+  {
+   "mutant": "update operator relabelled NATIVE",
+   "target": "Rule 150: update operator is SOURCE_CONDITIONAL[GR bulk], never NATIVE",
+   "rule": "R150",
+   "killed": true
+  },
+  {
+   "mutant": "C-DYNAMICS admits a selection",
+   "target": "Rule 149: C-DYNAMICS admits no selection-only result",
+   "rule": "R149",
+   "killed": true
+  },
+  {
+   "mutant": "C-EVENT admits q not computed",
+   "target": "Rule 152: C-EVENT rejects an event whose q is not computed",
+   "rule": "R152",
+   "killed": true
+  },
+  {
+   "mutant": "sequential stage ratio altered",
+   "target": "Rule 153: sequential stage ratios telescope to the direct ratio in every order",
+   "rule": "R153",
+   "killed": true
+  },
+  {
+   "mutant": "q_eff exceeds D - 4",
+   "target": "Rule 153: avalanche chi chain recomputes (f = 0, gamma = 1 FIXTURE) and q_eff <= D - 4",
+   "rule": "R153",
+   "killed": true
+  },
+  {
+   "mutant": "descent glued across components",
+   "target": "Rule 155: no gluing without native transitions; global Q only on single-component complexes",
+   "rule": "R155",
+   "killed": true
+  },
+  {
+   "mutant": "Mumford verdict flipped",
+   "target": "Rule 156: Mumford excess recomputes from the incidence profile (5 D(d) - 2 k d)",
+   "rule": "R156",
+   "killed": true
+  },
+  {
+   "mutant": "Kempf weights not trace zero",
+   "target": "Rule 156: direct Kempf weights for every unstable star (trace 0, slope-ordered)",
+   "rule": "R156",
+   "killed": true
+  },
+  {
+   "mutant": "GR sign erratum undone",
+   "target": "GR sign erratum: +(D-3)/(D-2) vs S50 1/(D-2) - 1, recomputed",
+   "rule": "C",
+   "killed": true
+  },
+  {
+   "mutant": "tidal value edited",
+   "target": "Rule 149: tidal t^2 E_i = p_i (1 - p_i) recomputes and Kasner constraints hold",
+   "rule": "R149",
+   "killed": true
+  },
+  {
+   "mutant": "Weyl identity broken",
+   "target": "Weyl k = 4: C^2 = 8(|E|^2 - |B|^2) = 4|E|^2 - 4|H|^2 + |D|^2 exactly",
+   "rule": "B",
+   "killed": true
+  },
+  {
+   "mutant": "orientation claimed determined",
+   "target": "orientation not determined (orientation-flip invariant)",
+   "rule": "C",
+   "killed": true
+  },
+  {
+   "mutant": "SST arrow closed",
+   "target": "SST-97: closed_count recomputes; terminal SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+   "rule": "H",
+   "killed": true
+  },
+  {
+   "mutant": "SST reduced to seven arrows",
+   "target": "SST-97: nine arrows in both modes, STRICT and SPLIT_ALL computed separately",
+   "rule": "H",
+   "killed": true
+  },
+  {
+   "mutant": "typed graph cycle",
+   "target": "typed graph: ids unique, prerequisites resolve, acyclic",
+   "rule": "H",
+   "killed": true
+  },
+  {
+   "mutant": "numeric gamma literal in domain code",
+   "target": "6.7: no numeric gamma, f, c_W, tau or length literals in S97 domain code",
+   "rule": "AR",
+   "killed": true
+  },
+  {
+   "mutant": "op missing from catalogue",
+   "target": "Rule 157: every ops97.tsv operation is in the concrete catalogue",
+   "rule": "R157",
+   "killed": true
+  },
+  {
+   "mutant": "op missing from coverage",
+   "target": "Rule 157: every ops97.tsv operation is in the coverage shards",
+   "rule": "R157",
+   "killed": true
+  },
+  {
+   "mutant": "op unregistered",
+   "target": "Rule 157: every ops97.tsv operation is registered in its algebra",
+   "rule": "R157",
+   "killed": true
+  },
+  {
+   "mutant": "S96 carrier predicate x -> true",
+   "target": "Rule 157: S96 carriers OccupancyTensor / FoldDirection have real predicates",
+   "rule": "R157",
+   "killed": true
+  },
+  {
+   "mutant": "Rule 55 label",
+   "target": "Rule 55: no star label matches UNRESOLVED|NOT_RUN|NOT_MET|PENDING|NOT_YET",
+   "rule": "R55",
+   "killed": true
+  },
+  {
+   "mutant": "PREREG touches src/main",
+   "target": "S97-PREREG changes no src/main file and sits on S97-MERGE",
+   "rule": "A",
+   "killed": true
+  },
+  {
+   "mutant": "AD-97 adopted",
+   "target": "AD ledger: AD-173..186 recorded, next AD-187, AD-97 NOT YET, AD-85 open",
+   "rule": "A",
+   "killed": true
+  },
+  {
+   "mutant": "Maven chunk failing",
+   "target": "Maven: seven chunks offline, 0 failures / 0 errors, exit 0",
+   "rule": "V",
+   "killed": true
+  },
+  {
+   "mutant": "handoff claims a push",
+   "target": "handoff first line is the release rule; no push or upload claimed; CI_NOT_RUN",
+   "rule": "V",
+   "killed": true
+  },
+  {
+   "mutant": "independent checker imports the session writer",
+   "target": "independent checker imports no session module and no Java-generated verdict",
+   "rule": "V",
+   "killed": true
+  }
+ ]
+}

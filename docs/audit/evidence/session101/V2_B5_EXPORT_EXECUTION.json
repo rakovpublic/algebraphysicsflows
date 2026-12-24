@@ -1,0 +1,140 @@
+{
+  "status": "PASS_SOURCE_BOUND_EXPORTS",
+  "kind": "REAL_MAVEN_EXISTING_EXPORT_METHODS_SOURCE_AND_CLASS_BOUND",
+  "full_170_acceptance": false,
+  "started_utc": "2026-12-23T20:08:50Z",
+  "source_commit": "2d090aa4b87d816ad0842e06544d82e2f0c32ac6",
+  "production_tree": "13358fe53ac8008d23652289a98373cb1722be60",
+  "test_tree": "03a3e99c6f8efe6d1efc00ee6c385ddfbc7a3a56",
+  "source_files_digest": "941bdb2012706b08de62ab994d32996d1846ac73f122c0b6c07ebbe58b84e87a",
+  "compiled_manifest_sha256": "6c8a9333afa343c43b61205b32742d5881970dd759aed43f98263cae13167d03",
+  "command": [
+    "bash",
+    "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-B",
+    "-Dstyle.color=never",
+    "-DargLine=-Xmx1g",
+    "-DforkCount=1",
+    "-DreuseForks=false",
+    "-Dtest=SpatialSpectralFlagTest#exportActualTypedOperationIdentitiesForIndependentAudit,AlgebraicSpectralFlagTest#exportActualAlgebraicOperationRecords,ResetStateTransportTest#exportActualResetAndConstraintOperations,LocalQueueEventTest#exportActualPolicyBoundaryAndProducerRecords+exportActualMultiEventCompositionTraces,PolynomialResetContractTest#exportActualPolynomialResetOperations,OccupancyFirewallClassificationTest#exportActualFrameAndOccupancyInputsForIndependentCheck",
+    "surefire:test"
+  ],
+  "exit_code": 0,
+  "log_sha256": "4bec80b94efa0ccce0f2082d1347aaf2206fe9d585cae55f767f04f64df5e8df",
+  "suites": [
+    {
+      "class": "mathematics.jordan.SpatialSpectralFlagTest",
+      "methods": [
+        "exportActualTypedOperationIdentitiesForIndependentAudit"
+      ],
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.LocalQueueEventTest",
+      "methods": [
+        "exportActualPolicyBoundaryAndProducerRecords",
+        "exportActualMultiEventCompositionTraces"
+      ],
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.ResetStateTransportTest",
+      "methods": [
+        "exportActualResetAndConstraintOperations"
+      ],
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.PolynomialResetContractTest",
+      "methods": [
+        "exportActualPolynomialResetOperations"
+      ],
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.AlgebraicSpectralFlagTest",
+      "methods": [
+        "exportActualAlgebraicOperationRecords"
+      ],
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.OccupancyFirewallClassificationTest",
+      "methods": [
+        "exportActualFrameAndOccupancyInputsForIndependentCheck"
+      ],
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "totals": {
+    "tests": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "raw_exports": {
+    "docs/audit/evidence/session101/V2_B5_RAW/session101-spectral-observations.jsonl": {
+      "sha256": "556b03ed5631eada25e8a291374641289f2e1aa46031b33bc9975c085976a7b6",
+      "producer_sha256": "556b03ed5631eada25e8a291374641289f2e1aa46031b33bc9975c085976a7b6",
+      "lines": 10,
+      "bytes": 9287
+    },
+    "docs/audit/evidence/session101/V2_B5_RAW/session101-algebraic-observations.jsonl": {
+      "sha256": "c015e0f144b3a6730f03c1c256a44dd02b812f2fd081c97e33d705ece013317d",
+      "producer_sha256": "c015e0f144b3a6730f03c1c256a44dd02b812f2fd081c97e33d705ece013317d",
+      "lines": 10,
+      "bytes": 16553
+    },
+    "docs/audit/evidence/session101/V2_B5_RAW/session101-reset-state-observations.jsonl": {
+      "sha256": "43b1ff36cec6dde85932cd3548cd526dbf86a2728e81686d89b88c2d5080795c",
+      "producer_sha256": "43b1ff36cec6dde85932cd3548cd526dbf86a2728e81686d89b88c2d5080795c",
+      "lines": 12,
+      "bytes": 20950
+    },
+    "docs/audit/evidence/session101/V2_B5_RAW/session101-queue-observations.jsonl": {
+      "sha256": "937bdf5659af5b30db96bab6a786608eb0fcb733707405fe65ef2df8c71ea59c",
+      "producer_sha256": "937bdf5659af5b30db96bab6a786608eb0fcb733707405fe65ef2df8c71ea59c",
+      "lines": 30,
+      "bytes": 215260
+    },
+    "docs/audit/evidence/session101/V2_B5_RAW/session101-history-observations.jsonl": {
+      "sha256": "1933e95d1dd9796a0efd0d05b2d38f11c49062ef6f161c2e777cf510f33ff7ba",
+      "producer_sha256": "1933e95d1dd9796a0efd0d05b2d38f11c49062ef6f161c2e777cf510f33ff7ba",
+      "lines": 15,
+      "bytes": 612864
+    },
+    "docs/audit/evidence/session101/V2_B5_RAW/session101-v2-polynomial-reset.jsonl": {
+      "sha256": "3b32da6416a4c513d796b86be76554bf29e2c46bbf2b6253a65984822efd6b1a",
+      "producer_sha256": "3b32da6416a4c513d796b86be76554bf29e2c46bbf2b6253a65984822efd6b1a",
+      "lines": 13,
+      "bytes": 29031
+    },
+    "docs/audit/evidence/session101/V2_B5_RAW/session101-b3-observations.json": {
+      "sha256": "9bef67771baf87482c08bd443793a9a0e1ff95c9df90c9fb4c50895c0f4e3abd",
+      "producer_sha256": "9bef67771baf87482c08bd443793a9a0e1ff95c9df90c9fb4c50895c0f4e3abd",
+      "lines": 1,
+      "bytes": 34622
+    }
+  },
+  "source_inputs_unchanged": true,
+  "compiled_bytes_unchanged": true
+}

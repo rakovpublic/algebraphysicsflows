@@ -1,0 +1,65 @@
+{
+  "profile": "CURRENT_QUEUE_IDENTITY_SCHEMA_COMPATIBILITY_REPAIR_NOT_MATH_CHANGE",
+  "checker_sha256": "dc6360fce53f5551c8f363aa3cc174338f7d6425d3cea89c307c628107bc676c",
+  "java_production_changed": false,
+  "prior_unified_failure_commit": "5e8af453",
+  "repairs": [
+    "Check explicit spatialConstantRank header before rank and kernel fields",
+    "Bind complete parent run/operation/hash, not obsolete hash-only prefix",
+    "Independently recompute and verify explicit module verified field"
+  ],
+  "intermediate_diagnostic": {
+    "passed": 1487,
+    "total": 1516,
+    "failing_checks": [
+      "boundary-0.reset_parent_binding",
+      "boundary-1.reset_parent_binding",
+      "boundary-2.reset_parent_binding",
+      "boundary-3.reset_parent_binding",
+      "boundary-4.reset_parent_binding",
+      "boundary-5.reset_parent_binding",
+      "boundary-6.reset_parent_binding",
+      "boundary-7.reset_parent_binding",
+      "boundary-8.reset_parent_binding",
+      "boundary-9.reset_parent_binding",
+      "boundary-10.reset_parent_binding",
+      "boundary-11.reset_parent_binding",
+      "boundary-12.reset_parent_binding",
+      "boundary-13.reset_parent_binding",
+      "boundary-14.reset_parent_binding",
+      "boundary-15.reset_parent_binding",
+      "boundary-16.reset_parent_binding",
+      "boundary-17.reset_parent_binding",
+      "missing-policy.reset_parent_binding",
+      "missing-transition.reset_parent_binding",
+      "missing-transfer.reset_parent_binding",
+      "symbolic-transfer.reset_parent_binding",
+      "numeric-loss.reset_parent_binding",
+      "nonproduct.reset_parent_binding",
+      "rank-mismatch.reset_parent_binding",
+      "geometry-mismatch.reset_parent_binding",
+      "zero-content.reset_parent_binding",
+      "tie-RETURN_TIE_SET.reset_parent_binding",
+      "tie-DECLARED_WORD_ORDER.reset_parent_binding"
+    ]
+  },
+  "current_queue": {
+    "passed": 1516,
+    "total": 1516,
+    "actual_observations": 30
+  },
+  "current_history": {
+    "passed": 380,
+    "total": 380,
+    "constituent_exact_checks": 2801
+  },
+  "checker_falsification_controls": {
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "log_sha256": "5fafdaccea0146194c20e6043fc87b6ab775e4e29e79d8679cfe7796ae92cd59",
+    "source_sha256": "8bba38f8f9c4ffaa819fc7b0755634abe67da8bfd4a6e4d973d23420cfa6e95f",
+    "are_production_mutants": false
+  },
+  "full_170_acceptance": false
+}

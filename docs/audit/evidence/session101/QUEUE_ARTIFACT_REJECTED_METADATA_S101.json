@@ -1,0 +1,23 @@
+{
+  "passed": 578,
+  "total": 581,
+  "failed_checks": [
+    {
+      "id": "hygiene.restored_content.mathematics-coverage/concepts-02.json",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_content.mathematics-coverage/concepts-03.json",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.restored_content.mathematics-coverage/concepts-04.json",
+      "pass": false,
+      "detail": ""
+    }
+  ],
+  "cause": "Three legacy cascade shards changed legitimately but were omitted from prior regenerated-path list; now accounted from exact S100 prereg blobs and current actual93-test export.",
+  "production_Maven93_still_passed": true
+}

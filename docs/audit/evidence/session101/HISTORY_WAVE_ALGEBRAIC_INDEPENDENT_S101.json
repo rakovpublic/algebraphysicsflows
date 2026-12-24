@@ -1,0 +1,1000 @@
+{
+  "profile": "INDEPENDENT_EXACT_ALGEBRAIC_SPECTRAL_CERTIFICATES",
+  "total": 247,
+  "passed": 247,
+  "actual_Java_observations_verified": 10,
+  "uses_Java_expected_values": false,
+  "characteristic_algorithm": "Leibniz determinant expansion, not Java trace recurrence",
+  "projector_algorithm": "verify residue idempotence/eigen/adjoint identities and isolated-root ranks, not Java divided-difference construction",
+  "physical_native_claims": 0,
+  "checks": [
+    {
+      "id": "actual_record_count",
+      "pass": true
+    },
+    {
+      "id": "quadratic.input_hash",
+      "pass": true
+    },
+    {
+      "id": "quadratic.output_hash",
+      "pass": true
+    },
+    {
+      "id": "quadratic.operation_identity",
+      "pass": true
+    },
+    {
+      "id": "quadratic.non_native_provenance",
+      "pass": true
+    },
+    {
+      "id": "quadratic.positive_metric_and_symmetric_tensor",
+      "pass": true
+    },
+    {
+      "id": "quadratic.raised_tensor",
+      "pass": true
+    },
+    {
+      "id": "quadratic.characteristic_by_determinant",
+      "pass": true
+    },
+    {
+      "id": "quadratic.square_free",
+      "pass": true
+    },
+    {
+      "id": "quadratic.all_distinct_roots_present",
+      "pass": true
+    },
+    {
+      "id": "quadratic.root0.isolated",
+      "pass": true
+    },
+    {
+      "id": "quadratic.root0.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "quadratic.root1.isolated",
+      "pass": true
+    },
+    {
+      "id": "quadratic.root1.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "quadratic.root1.ordered",
+      "pass": true
+    },
+    {
+      "id": "quadratic.all_multiplicities",
+      "pass": true
+    },
+    {
+      "id": "quadratic.coefficient_degree",
+      "pass": true
+    },
+    {
+      "id": "quadratic.idempotent_mod_squarefree",
+      "pass": true
+    },
+    {
+      "id": "quadratic.exact_eigenspace_equation",
+      "pass": true
+    },
+    {
+      "id": "quadratic.metric_adjoint",
+      "pass": true
+    },
+    {
+      "id": "quadratic.root0.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "quadratic.root1.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "quadratic.canonical_gap_prefix",
+      "pass": true
+    },
+    {
+      "id": "quadratic.actual_budget_record",
+      "pass": true
+    },
+    {
+      "id": "cubic.input_hash",
+      "pass": true
+    },
+    {
+      "id": "cubic.output_hash",
+      "pass": true
+    },
+    {
+      "id": "cubic.operation_identity",
+      "pass": true
+    },
+    {
+      "id": "cubic.non_native_provenance",
+      "pass": true
+    },
+    {
+      "id": "cubic.positive_metric_and_symmetric_tensor",
+      "pass": true
+    },
+    {
+      "id": "cubic.raised_tensor",
+      "pass": true
+    },
+    {
+      "id": "cubic.characteristic_by_determinant",
+      "pass": true
+    },
+    {
+      "id": "cubic.square_free",
+      "pass": true
+    },
+    {
+      "id": "cubic.all_distinct_roots_present",
+      "pass": true
+    },
+    {
+      "id": "cubic.root0.isolated",
+      "pass": true
+    },
+    {
+      "id": "cubic.root0.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "cubic.root1.isolated",
+      "pass": true
+    },
+    {
+      "id": "cubic.root1.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "cubic.root1.ordered",
+      "pass": true
+    },
+    {
+      "id": "cubic.root2.isolated",
+      "pass": true
+    },
+    {
+      "id": "cubic.root2.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "cubic.root2.ordered",
+      "pass": true
+    },
+    {
+      "id": "cubic.all_multiplicities",
+      "pass": true
+    },
+    {
+      "id": "cubic.coefficient_degree",
+      "pass": true
+    },
+    {
+      "id": "cubic.idempotent_mod_squarefree",
+      "pass": true
+    },
+    {
+      "id": "cubic.exact_eigenspace_equation",
+      "pass": true
+    },
+    {
+      "id": "cubic.metric_adjoint",
+      "pass": true
+    },
+    {
+      "id": "cubic.root0.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "cubic.root1.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "cubic.root2.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "cubic.canonical_gap_prefix",
+      "pass": true
+    },
+    {
+      "id": "cubic.actual_budget_record",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.input_hash",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.output_hash",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.operation_identity",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.non_native_provenance",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.positive_metric_and_symmetric_tensor",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.raised_tensor",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.characteristic_by_determinant",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.square_free",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.all_distinct_roots_present",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.root0.isolated",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.root0.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.root1.isolated",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.root1.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.root1.ordered",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.all_multiplicities",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.coefficient_degree",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.idempotent_mod_squarefree",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.exact_eigenspace_equation",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.metric_adjoint",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.root0.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.root1.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.tie_no_selected_subspace",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.whole_cluster_and_prefix",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.Grassmann_dimension",
+      "pass": true
+    },
+    {
+      "id": "repeated_1.actual_budget_record",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.input_hash",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.output_hash",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.operation_identity",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.non_native_provenance",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.positive_metric_and_symmetric_tensor",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.raised_tensor",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.characteristic_by_determinant",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.square_free",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.all_distinct_roots_present",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.root0.isolated",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.root0.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.root1.isolated",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.root1.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.root1.ordered",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.all_multiplicities",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.coefficient_degree",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.idempotent_mod_squarefree",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.exact_eigenspace_equation",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.metric_adjoint",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.root0.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.root1.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.canonical_gap_prefix",
+      "pass": true
+    },
+    {
+      "id": "repeated_2.actual_budget_record",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.input_hash",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.output_hash",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.operation_identity",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.non_native_provenance",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.positive_metric_and_symmetric_tensor",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.raised_tensor",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.characteristic_by_determinant",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.square_free",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.all_distinct_roots_present",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.root0.isolated",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.root0.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.root1.isolated",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.root1.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.root1.ordered",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.all_multiplicities",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.coefficient_degree",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.idempotent_mod_squarefree",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.exact_eigenspace_equation",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.metric_adjoint",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.root0.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.root1.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.tie_no_selected_subspace",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.whole_cluster_and_prefix",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.Grassmann_dimension",
+      "pass": true
+    },
+    {
+      "id": "repeated_3.actual_budget_record",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.input_hash",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.output_hash",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.operation_identity",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.non_native_provenance",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.positive_metric_and_symmetric_tensor",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.raised_tensor",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.characteristic_by_determinant",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.square_free",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.all_distinct_roots_present",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.root0.isolated",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.root0.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.root1.isolated",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.root1.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.root1.ordered",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.root2.isolated",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.root2.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.root2.ordered",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.all_multiplicities",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.coefficient_degree",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.idempotent_mod_squarefree",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.exact_eigenspace_equation",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.metric_adjoint",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.root0.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.root1.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.root2.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.tie_no_selected_subspace",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.whole_cluster_and_prefix",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.Grassmann_dimension",
+      "pass": true
+    },
+    {
+      "id": "mixed_zero.actual_budget_record",
+      "pass": true
+    },
+    {
+      "id": "metric_change.input_hash",
+      "pass": true
+    },
+    {
+      "id": "metric_change.output_hash",
+      "pass": true
+    },
+    {
+      "id": "metric_change.operation_identity",
+      "pass": true
+    },
+    {
+      "id": "metric_change.non_native_provenance",
+      "pass": true
+    },
+    {
+      "id": "metric_change.positive_metric_and_symmetric_tensor",
+      "pass": true
+    },
+    {
+      "id": "metric_change.raised_tensor",
+      "pass": true
+    },
+    {
+      "id": "metric_change.characteristic_by_determinant",
+      "pass": true
+    },
+    {
+      "id": "metric_change.square_free",
+      "pass": true
+    },
+    {
+      "id": "metric_change.all_distinct_roots_present",
+      "pass": true
+    },
+    {
+      "id": "metric_change.root0.isolated",
+      "pass": true
+    },
+    {
+      "id": "metric_change.root0.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "metric_change.root1.isolated",
+      "pass": true
+    },
+    {
+      "id": "metric_change.root1.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "metric_change.root1.ordered",
+      "pass": true
+    },
+    {
+      "id": "metric_change.all_multiplicities",
+      "pass": true
+    },
+    {
+      "id": "metric_change.coefficient_degree",
+      "pass": true
+    },
+    {
+      "id": "metric_change.idempotent_mod_squarefree",
+      "pass": true
+    },
+    {
+      "id": "metric_change.exact_eigenspace_equation",
+      "pass": true
+    },
+    {
+      "id": "metric_change.metric_adjoint",
+      "pass": true
+    },
+    {
+      "id": "metric_change.root0.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "metric_change.root1.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "metric_change.canonical_gap_prefix",
+      "pass": true
+    },
+    {
+      "id": "metric_change.actual_budget_record",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.input_hash",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.output_hash",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.operation_identity",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.non_native_provenance",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.positive_metric_and_symmetric_tensor",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.raised_tensor",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.characteristic_by_determinant",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.square_free",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.all_distinct_roots_present",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.root0.isolated",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.root0.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.root1.isolated",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.root1.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.root1.ordered",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.all_multiplicities",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.coefficient_degree",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.idempotent_mod_squarefree",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.exact_eigenspace_equation",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.metric_adjoint",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.root0.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.root1.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.canonical_gap_prefix",
+      "pass": true
+    },
+    {
+      "id": "signed_zero_trace.actual_budget_record",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.input_hash",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.output_hash",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.operation_identity",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.non_native_provenance",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.positive_metric_and_symmetric_tensor",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.raised_tensor",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.characteristic_by_determinant",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.square_free",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.all_distinct_roots_present",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.root0.isolated",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.root0.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.root1.isolated",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.root1.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.root1.ordered",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.all_multiplicities",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.coefficient_degree",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.idempotent_mod_squarefree",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.exact_eigenspace_equation",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.metric_adjoint",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.root0.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.root1.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.canonical_gap_prefix",
+      "pass": true
+    },
+    {
+      "id": "zero_cut.actual_budget_record",
+      "pass": true
+    },
+    {
+      "id": "full_cut.input_hash",
+      "pass": true
+    },
+    {
+      "id": "full_cut.output_hash",
+      "pass": true
+    },
+    {
+      "id": "full_cut.operation_identity",
+      "pass": true
+    },
+    {
+      "id": "full_cut.non_native_provenance",
+      "pass": true
+    },
+    {
+      "id": "full_cut.positive_metric_and_symmetric_tensor",
+      "pass": true
+    },
+    {
+      "id": "full_cut.raised_tensor",
+      "pass": true
+    },
+    {
+      "id": "full_cut.characteristic_by_determinant",
+      "pass": true
+    },
+    {
+      "id": "full_cut.square_free",
+      "pass": true
+    },
+    {
+      "id": "full_cut.all_distinct_roots_present",
+      "pass": true
+    },
+    {
+      "id": "full_cut.root0.isolated",
+      "pass": true
+    },
+    {
+      "id": "full_cut.root0.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "full_cut.root1.isolated",
+      "pass": true
+    },
+    {
+      "id": "full_cut.root1.multiplicity",
+      "pass": true
+    },
+    {
+      "id": "full_cut.root1.ordered",
+      "pass": true
+    },
+    {
+      "id": "full_cut.all_multiplicities",
+      "pass": true
+    },
+    {
+      "id": "full_cut.coefficient_degree",
+      "pass": true
+    },
+    {
+      "id": "full_cut.idempotent_mod_squarefree",
+      "pass": true
+    },
+    {
+      "id": "full_cut.exact_eigenspace_equation",
+      "pass": true
+    },
+    {
+      "id": "full_cut.metric_adjoint",
+      "pass": true
+    },
+    {
+      "id": "full_cut.root0.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "full_cut.root1.full_projector_rank",
+      "pass": true
+    },
+    {
+      "id": "full_cut.canonical_gap_prefix",
+      "pass": true
+    },
+    {
+      "id": "full_cut.actual_budget_record",
+      "pass": true
+    },
+    {
+      "id": "cross_record.metric_change_inputs",
+      "pass": true
+    },
+    {
+      "id": "cross_record.every_coefficient_covariant",
+      "pass": true
+    }
+  ]
+}

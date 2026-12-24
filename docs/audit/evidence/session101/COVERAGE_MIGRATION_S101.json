@@ -1,0 +1,121 @@
+{
+  "regenerated": {
+    "docs/CROSS_DOMAIN_OPERATION_CATALOG.md": {
+      "restored_prereg_blob": "7884a315bc6d89569bf935aca74f2707240cecca",
+      "current_sha256": "dc077f849116bc76a44672aaf1d6de4d3f0a1c71637d40462e57ffcd863b3bb0",
+      "reason": "RUNTIME_REGISTRY_REGENERATED_AFTER_112_PASS_MAVEN_TESTS",
+      "origin_reason": "RUNTIME_REGISTRY_REGENERATED_AFTER_41_PASS_MAVEN_TESTS",
+      "current_execution_record": "P7_MATRIX_EXECUTION_S101.json"
+    },
+    "docs/MATHEMATICS_COVERAGE.md": {
+      "restored_prereg_blob": "dffcfa78ca2b662f246b91927c01070cbe60d1a9",
+      "current_sha256": "114f079d71230aaf06d7f76f9d6c24c5dbd69136852f44434a68e611c11b20d2",
+      "reason": "RUNTIME_REGISTRY_REGENERATED_AFTER_112_PASS_MAVEN_TESTS",
+      "origin_reason": "RUNTIME_REGISTRY_REGENERATED_AFTER_41_PASS_MAVEN_TESTS",
+      "current_execution_record": "P7_MATRIX_EXECUTION_S101.json"
+    },
+    "mathematics-coverage/concepts-05.json": {
+      "restored_prereg_blob": "501b7093f8ab07e4c602b14b61a7a96b96fb6eb6",
+      "current_sha256": "2320842bc6de1042fdc8375329054b1930dccc0a11414d895f28a0fe00498bce",
+      "reason": "RUNTIME_REGISTRY_REGENERATED_AFTER_112_PASS_MAVEN_TESTS",
+      "origin_reason": "RUNTIME_REGISTRY_REGENERATED_AFTER_41_PASS_MAVEN_TESTS",
+      "current_execution_record": "P7_MATRIX_EXECUTION_S101.json"
+    },
+    "mathematics-coverage/index.json": {
+      "restored_prereg_blob": "0d3f530d43ead2f29577d49a22ae093dc4cee85d",
+      "current_sha256": "f0520d6e0e9952f5ff862b50e1a1ae4850f0b6b59478fa3820267ba4d8f69fde",
+      "reason": "RUNTIME_REGISTRY_REGENERATED_AFTER_112_PASS_MAVEN_TESTS",
+      "origin_reason": "RUNTIME_REGISTRY_REGENERATED_AFTER_41_PASS_MAVEN_TESTS",
+      "current_execution_record": "P7_MATRIX_EXECUTION_S101.json"
+    },
+    "mathematics-coverage/concepts-02.json": {
+      "restored_prereg_blob": "b9ac89c7ccae0f9b202b29fb519384c197659418",
+      "current_sha256": "7052e70e0fdf34113d6687d61558daf737a09c2d265877c4b2fc839ee7c9ec48",
+      "reason": "RUNTIME_REGISTRY_REGENERATED_AFTER_112_PASS_MAVEN_TESTS",
+      "origin_reason": null,
+      "current_execution_record": "P7_MATRIX_EXECUTION_S101.json"
+    },
+    "mathematics-coverage/concepts-03.json": {
+      "restored_prereg_blob": "dd46e92f028d48fe90f6eee3c8465d6203b5fe56",
+      "current_sha256": "39f2533f665a150ac79999e9e100c7c3afcbc12bd78574f877cd48ed4d594116",
+      "reason": "RUNTIME_REGISTRY_REGENERATED_AFTER_112_PASS_MAVEN_TESTS",
+      "origin_reason": null,
+      "current_execution_record": "P7_MATRIX_EXECUTION_S101.json"
+    },
+    "mathematics-coverage/concepts-04.json": {
+      "restored_prereg_blob": "daedb44dbbf5582d6aacce26320e815f9e7f1af3",
+      "current_sha256": "a075e71eed11f65ee2f8fd32c41b7a6a15d05a251bfd6b92b5914b32a91ad580",
+      "reason": "RUNTIME_REGISTRY_REGENERATED_AFTER_112_PASS_MAVEN_TESTS",
+      "origin_reason": null,
+      "current_execution_record": "P7_MATRIX_EXECUTION_S101.json"
+    }
+  },
+  "coverage_scoped_concepts": 5612,
+  "domain_descriptors": 226,
+  "new_algebras": 2,
+  "new_operations": 20,
+  "generator": "tools/session101/coverage101.py + tools/coverage.py",
+  "runtime_catalog_source": "actual compiled ConcreteAlgebrasExample --catalog, matched Java source tree to Maven evidence",
+  "spectral_wave_regeneration": {
+    "execution_record": "WAVE_B_SPECTRAL_EXECUTION_S101.json",
+    "Maven_tests": 53,
+    "actual_runtime_concepts": 5604,
+    "actual_domain_descriptors": 220
+  },
+  "algebraic_followup_regeneration": {
+    "execution_record": "ALGEBRAIC_SPECTRAL_EXECUTION_S101.json",
+    "Maven_tests": 64,
+    "actual_runtime_concepts": 5604,
+    "actual_domain_descriptors": 220
+  },
+  "reset_followup_regeneration": {
+    "execution_record": "RESET_STATE_EXECUTION_S101.json",
+    "Maven_tests": 76,
+    "actual_runtime_concepts": 5606,
+    "actual_domain_descriptors": 222,
+    "new_family_operations": 14
+  },
+  "initial_continuation_counts": {
+    "coverage_scoped_concepts": 5602,
+    "domain_descriptors": 216,
+    "new_operations": 10
+  },
+  "complete_generated_snapshot_sha256": {
+    "mathematics-coverage/concepts-00.json": "518669fcde7cc92cbf45467c5ac379b02d01b101b0a24b3efd0cb17f8b92462e",
+    "mathematics-coverage/concepts-01.json": "b60ffb92cc5df327a132448f8da1836d8d419976ec4e6d26817a03bde457d09f",
+    "mathematics-coverage/concepts-02.json": "7052e70e0fdf34113d6687d61558daf737a09c2d265877c4b2fc839ee7c9ec48",
+    "mathematics-coverage/concepts-03.json": "39f2533f665a150ac79999e9e100c7c3afcbc12bd78574f877cd48ed4d594116",
+    "mathematics-coverage/concepts-04.json": "a075e71eed11f65ee2f8fd32c41b7a6a15d05a251bfd6b92b5914b32a91ad580",
+    "mathematics-coverage/concepts-05.json": "2320842bc6de1042fdc8375329054b1930dccc0a11414d895f28a0fe00498bce",
+    "mathematics-coverage/index.json": "f0520d6e0e9952f5ff862b50e1a1ae4850f0b6b59478fa3820267ba4d8f69fde",
+    "groupimp/src/test/resources/mathematics/concrete-catalog.tsv": "24180b1c8ff02fe4f76504d13c119f3ef00fde880d7e31d3349de2d6bc72c005"
+  },
+  "queue_followup_regeneration": {
+    "execution_record": "QUEUE_EVENT_EXECUTION_S101.json",
+    "Maven_tests": 93,
+    "actual_runtime_concepts": 5611,
+    "actual_domain_descriptors": 226,
+    "operations_in_three_current_scoped_families": 29,
+    "new_operations_since_S100": 19,
+    "duplicate_legacy_cascade_rows_removed": 10,
+    "legacy_rows_had_subfield": "CCDRFinitePathAlgebra"
+  },
+  "operations_in_three_scoped_families": 29,
+  "history_domain_regeneration": {
+    "execution_record": "HISTORY_DOMAIN_EXECUTION_S101.json",
+    "Maven_tests": 103,
+    "actual_runtime_concepts": 5611,
+    "actual_domain_descriptors": 226,
+    "scoped_family_operations": 29,
+    "new_production_engines": 0
+  },
+  "P7_exact_matrix_regeneration": {
+    "execution_record": "P7_MATRIX_EXECUTION_S101.json",
+    "Maven_tests": 112,
+    "actual_runtime_concepts": 5612,
+    "actual_domain_descriptors": 226,
+    "new_registered_operations": 1,
+    "existing_family_operations": 14,
+    "new_production_engines": 0
+  }
+}

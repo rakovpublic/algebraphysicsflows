@@ -1,0 +1,21 @@
+{
+  "profile": "IMPLEMENTATION_WITH_TARGETED_CHECKS_BROAD_ACCEPTANCE_DEFERRED",
+  "production_tree": "c06c617fdae2acdbbb0e2db7d0634cd6b54782fa",
+  "test_tree": "75ecbf04e062b4bee6c598c958366ed55cca925b",
+  "source_inputs_current": true,
+  "class_inputs_current": true,
+  "changed_existing_classes_from_B6": [
+    "classes/mathematics/topology/FermionicRealizationTheory.class"
+  ],
+  "added_classes": [
+    "test-classes/mathematics/jordan/FermionicMissingInputContractTest.class"
+  ],
+  "broad_tests_and_regression": "DEFERRED_TO_SESSION_END_AT_USER_REQUEST",
+  "b6_focused282_is_historical_after_B7_source_change": true,
+  "positive_native_operator_or_module_constructor_implemented": false,
+  "positive_native_verifier_implemented": false,
+  "full_170_acceptance": false,
+  "release_ready": false,
+  "native_physical_arrows_newly_closed": 0,
+  "T8401_advanced": false
+}

@@ -1,0 +1,58 @@
+{
+  "profile": "SPECTRAL_BRIDGE_FUNCTIONAL_CHECKER_CONTROLS_NOT_PRODUCTION_MUTANTS",
+  "status": "PASS",
+  "cases": [
+    {
+      "case": "unaltered_actual_exports",
+      "expected_exit_success": true,
+      "actual_exit_code": 0,
+      "pass": true,
+      "stdout": "spectral independent: 255/255",
+      "stderr_tail": ""
+    },
+    {
+      "case": "missing_algebraic_certificate",
+      "expected_exit_success": false,
+      "actual_exit_code": 1,
+      "pass": true,
+      "stdout": "spectral independent: 254/255",
+      "stderr_tail": ""
+    },
+    {
+      "case": "wrong_selected_multiplicity",
+      "expected_exit_success": false,
+      "actual_exit_code": 1,
+      "pass": true,
+      "stdout": "spectral independent: 254/255",
+      "stderr_tail": ""
+    },
+    {
+      "case": "wrong_cut_with_same_payload",
+      "expected_exit_success": false,
+      "actual_exit_code": 1,
+      "pass": true,
+      "stdout": "spectral independent: 254/255",
+      "stderr_tail": ""
+    },
+    {
+      "case": "altered_payload_with_recomputed_hash",
+      "expected_exit_success": false,
+      "actual_exit_code": 1,
+      "pass": true,
+      "stdout": "spectral independent: 254/255",
+      "stderr_tail": ""
+    },
+    {
+      "case": "invalid_algebraic_projector_certificate",
+      "expected_exit_success": false,
+      "actual_exit_code": 1,
+      "pass": true,
+      "stdout": "",
+      "stderr_tail": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/check_spectral_wave101.py\", line 91, in <module>\n    raise RuntimeError('Independent algebraic certificate verification failed: '+completed.stdout+completed.stderr)\nRuntimeError: Independent algebraic certificate verification failed: algebraic independent: 242/247; actual records 10\nFAIL quadratic.idempotent_mod_squarefree\nFAIL quadratic.exact_eigenspace_equation\nFAIL quadratic.root0.full_projector_rank\nFAIL quadratic.root1.full_projector_rank\nFAIL cross_record.every_coefficient_covariant\n\n"
+    }
+  ],
+  "passed": 6,
+  "total": 6,
+  "production_or_java_tests_modified": false,
+  "checker_sha256": "4d253504d8569859f7d0654e37b6f89ffef5e8d649ae314eacc157ea8d0ab117"
+}

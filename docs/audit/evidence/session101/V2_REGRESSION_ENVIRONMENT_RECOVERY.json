@@ -1,0 +1,183 @@
+{
+  "profile": "CURRENT_SOURCE_REGRESSIONS_AFTER_STRONG_CONTRACT_AND_SAME_EQUATION_STREAMING_REPAIR",
+  "status": "PARTIAL_ENVIRONMENT_INTERRUPTED_COMPLETED_REPORTS_RETAINED",
+  "full_170_acceptance": false,
+  "CI": "CI_NOT_RUN",
+  "batches": [
+    {
+      "label": "S97_ADAPTER",
+      "requested_classes": [
+        "Session97AdapterHashTest"
+      ],
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-Dmaven.compiler.useIncrementalCompilation=false",
+        "-Dtest=Session97AdapterHashTest",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "test"
+      ],
+      "started_utc": "2026-12-22T21:37:08Z",
+      "pid": 21572,
+      "exit_code": 0,
+      "timed_out": false,
+      "suites": [
+        {
+          "name": "algebra.concrete.Session97AdapterHashTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "266.562",
+          "rejections": []
+        }
+      ],
+      "source_inputs_unchanged": true,
+      "log_sha256": "5e7b2d872671d81033c6164452b6ac5a726e76745137fcf7932a6697f8d737aa",
+      "finished_utc": "2026-12-22T21:43:31Z",
+      "totals": {
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "label": "S96_CRITICAL",
+      "requested_classes": [
+        "Session96CriticalDerivationTest"
+      ],
+      "command": [
+        "bash",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2/tools/session101/maven101.sh",
+        "-o",
+        "-B",
+        "-Dstyle.color=never",
+        "-Dmaven.compiler.useIncrementalCompilation=false",
+        "-Dtest=Session96CriticalDerivationTest",
+        "-DargLine=-Xmx1g",
+        "-DforkCount=1",
+        "-DreuseForks=false",
+        "test"
+      ],
+      "started_utc": "2026-12-22T21:43:33Z",
+      "pid": 23609,
+      "exit_code": 1,
+      "timed_out": false,
+      "suites": [],
+      "source_inputs_unchanged": true,
+      "log_sha256": "942f89263932bc6c1f3d3bc029dc2e3445568c966135ebbe706b1c39d3189d36",
+      "finished_utc": "2026-12-22T21:50:38Z",
+      "totals": {
+        "tests": 0,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "status": "FAIL_OR_INCOMPLETE"
+    },
+    {
+      "label": "OTHER_ELEVEN",
+      "status": "ENVIRONMENT_INTERRUPTED_NO_LIVE_PROCESS_NO_DONE_MARKER",
+      "completed_suites_only": true,
+      "suites": [
+        {
+          "name": "algebra.concrete.Session98AdapterHashTest",
+          "tests": "1",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "1.51",
+          "xml_sha256": "675ed6f1801a5434157578046375d9cc7b4420f6f9c2ff1b6586e5f078ba6def"
+        },
+        {
+          "name": "mathematics.jordan.Session95CriticalDerivationTest",
+          "tests": "9",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "117.165",
+          "xml_sha256": "711efbf3522d3a11aeb7a9fc1d2f10c6697d73d763e4b328abfabe5c794618df"
+        },
+        {
+          "name": "mathematics.jordan.Session94CriticalDerivationTest",
+          "tests": "9",
+          "failures": "0",
+          "errors": "0",
+          "skipped": "0",
+          "time": "530.841",
+          "xml_sha256": "003831b270b04f47b954fb11f210d7680938bb45397c47612eb5939c5452cd20"
+        }
+      ],
+      "classification": "After workspace unavailability and recovery,no own Java/Maven/runner process remained; no success or mathematical/resource obstruction inferred for missing reports.",
+      "observed_utc": "2026-12-22T22:20:12Z"
+    }
+  ],
+  "memory_caps": {
+    "Maven": "1GiB",
+    "Surefire": "1GiB"
+  },
+  "timeout_per_batch_seconds": 1800,
+  "counts_policy": "fresh actual per-class reports only; no historical counts credited to changed source",
+  "source": {
+    "commit": "dcc3b9de9376f9c747fa2bcee2a369cac19fe34b",
+    "root_tree": "c66b9cc930ea19ec7c025e7028d7537def878445",
+    "production_tree": "c0e33d2687b2e682f6003a77ace272c148c83c23",
+    "test_tree": "0f21ca19fd8f97a1b7e8f557073018bdfaa8737a",
+    "differs_from_commit": [],
+    "aggregate_sha256": "3123209e86e5a3c2830be0dc36da1ed8f3f6eb96be0b5277087af935e5db8623"
+  },
+  "finished_or_updated_utc": "2026-12-22T21:50:38Z",
+  "suites": [
+    {
+      "name": "algebra.concrete.Session97AdapterHashTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "266.562",
+      "rejections": []
+    },
+    {
+      "name": "algebra.concrete.Session98AdapterHashTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.51",
+      "xml_sha256": "675ed6f1801a5434157578046375d9cc7b4420f6f9c2ff1b6586e5f078ba6def"
+    },
+    {
+      "name": "mathematics.jordan.Session95CriticalDerivationTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "117.165",
+      "xml_sha256": "711efbf3522d3a11aeb7a9fc1d2f10c6697d73d763e4b328abfabe5c794618df"
+    },
+    {
+      "name": "mathematics.jordan.Session94CriticalDerivationTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "530.841",
+      "xml_sha256": "003831b270b04f47b954fb11f210d7680938bb45397c47612eb5939c5452cd20"
+    }
+  ],
+  "complete_reported_classes": 4,
+  "requested_classes": 13,
+  "totals": {
+    "tests": 20,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "status": "PASS_SCOPED",
+  "profile": "INDEPENDENT_EXACT_CONDITIONAL_FOURIER_BOUNDARY_CLIFFORD_AND_NATIVE_CONSTRUCTOR_FIREWALL",
+  "checks": 1093,
+  "failures": 0,
+  "models": [
+    {
+      "model": "circle-antiperiodic-0",
+      "zero_sectors": [
+        0,
+        0
+      ],
+      "asymmetry": 0
+    },
+    {
+      "model": "circle-antiperiodic-3",
+      "zero_sectors": [
+        0,
+        0
+      ],
+      "asymmetry": 0
+    },
+    {
+      "model": "circle-antiperiodic-64",
+      "zero_sectors": [
+        0,
+        0
+      ],
+      "asymmetry": 0
+    },
+    {
+      "model": "circle-periodic-0",
+      "zero_sectors": [
+        1,
+        1
+      ],
+      "asymmetry": 0
+    },
+    {
+      "model": "circle-periodic-1",
+      "zero_sectors": [
+        1,
+        1
+      ],
+      "asymmetry": 0
+    },
+    {
+      "model": "circle-periodic-4",
+      "zero_sectors": [
+        1,
+        1
+      ],
+      "asymmetry": 0
+    },
+    {
+      "model": "circle-periodic-64",
+      "zero_sectors": [
+        1,
+        1
+      ],
+      "asymmetry": 0
+    },
+    {
+      "model": "orbifold--1--1",
+      "zero_sectors": [
+        0,
+        1
+      ],
+      "conditional_index": -1
+    },
+    {
+      "model": "orbifold--1-1",
+      "zero_sectors": [
+        0,
+        0
+      ],
+      "conditional_index": 0
+    },
+    {
+      "model": "orbifold-1--1",
+      "zero_sectors": [
+        0,
+        0
+      ],
+      "conditional_index": 0
+    },
+    {
+      "model": "orbifold-1-1",
+      "zero_sectors": [
+        1,
+        0
+      ],
+      "conditional_index": 1
+    }
+  ],
+  "native_fermionic_terminal": "BLOCKED",
+  "scientific_scope": "actual native constructor route lacks the module/spacetime/operator inputs; conditional declared circle/orbifold results are not native physical fermions or a universal nonexistence theorem",
+  "full_170_acceptance": false,
+  "elapsed_seconds": 0.665,
+  "inputs": {
+    "circle-antiperiodic-0.json": "3c28a31a7b24be04c95279c018f5a010e7f004efbfcad2e2344267c1c00e831b",
+    "circle-antiperiodic-3.json": "bd93ce73e5ef8162b058cc2e2acf7787d7d397fbc0962725128364bd57ba89bc",
+    "circle-antiperiodic-64.json": "010561071e755d019bd95be796119dd71a7515a586c65058d8e7f00fcf8090e4",
+    "circle-periodic-0.json": "d242ac9d32d1f3895c21a62ff559271e64facd779762a5f23264ad9b3ab25a6e",
+    "circle-periodic-1.json": "b32cdfe7215f639e7fdf283f72d81b8fb8a0e1c0e74d3a9141593bcef8a9cf5c",
+    "circle-periodic-4.json": "849f9875b307b1de31b47e5938deebdc1d308ceb5b50ab3c0da2a9226cdee8a9",
+    "circle-periodic-64.json": "1fe16ef732aaef03ce9b28a6b8518f44ec2ded3038638672e72cc16d92f487ad",
+    "conditional-clifford.json": "7f381301e4ce15453c1b2ceaabb0e61598d0356d41701e6d2926b0e51b9664f4",
+    "fermionic-descent.json": "bd580b4201ee40dcd980e43bad1497b9bba6abe051e7d2a4da1429ff60c5ba62",
+    "jgd-input.json": "d4bdf157c0e530b51f706e9f1ebdeea4697180a0309a70a95a2b9edd392e75df",
+    "native-route.json": "fdffa81de2f7b2632ad1b235822955bc07b1e188cd2ec33c3471b1f4e8929a04",
+    "orbifold--1--1.json": "d25933340889b0a0868b47d108a9b90a1286869ed9dcadd274387c634ba6c841",
+    "orbifold--1-1.json": "a3bc8fccaa142f6eb8635d7b51d318acde858b1f47658909e4529cee31b62b4d",
+    "orbifold-1--1.json": "f13b0cafc2be74f5bdec5d18161d0c296618bd3cfd4fc33e170968c51361b2e2",
+    "orbifold-1-1.json": "4babc5555c22935475a304a67724ebc6058911a3a691b6b4ae4bbe85e914f8cb"
+  }
+}

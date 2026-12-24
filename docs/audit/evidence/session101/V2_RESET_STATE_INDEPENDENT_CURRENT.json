@@ -1,0 +1,840 @@
+{
+  "profile": "INDEPENDENT_ACTUAL_RESET_AND_AFFINE_MODULE_CERTIFICATES",
+  "total": 207,
+  "passed": 207,
+  "actual_Java_observations_verified": 12,
+  "parent_and_child_operation_references": 24,
+  "uses_Java_expected_values": false,
+  "algorithm": "Fraction Gauss-Jordan ranks/kernels, direct map evaluation and independently recomputed generator/constant/residual identities",
+  "native_physical_claims": 0,
+  "checks": [
+    {
+      "id": "actual_records",
+      "pass": true
+    },
+    {
+      "id": "linear_map.input_hash",
+      "pass": true
+    },
+    {
+      "id": "linear_map.output_hash",
+      "pass": true
+    },
+    {
+      "id": "linear_map.actual_identity",
+      "pass": true
+    },
+    {
+      "id": "linear_map.parent_input_hash",
+      "pass": true
+    },
+    {
+      "id": "linear_map.parent_output_hash",
+      "pass": true
+    },
+    {
+      "id": "linear_map.parent_actual_identity",
+      "pass": true
+    },
+    {
+      "id": "linear_map.parent_child_binding",
+      "pass": true
+    },
+    {
+      "id": "linear_map.no_native_promotion",
+      "pass": true
+    },
+    {
+      "id": "linear_map.parent_kind_region",
+      "pass": true
+    },
+    {
+      "id": "linear_map.actual_parent_map_input",
+      "pass": true
+    },
+    {
+      "id": "linear_map.separate_spatial_constant_rank",
+      "pass": true
+    },
+    {
+      "id": "linear_map.parent_differential_status",
+      "pass": true
+    },
+    {
+      "id": "linear_map.full_spatial_fibre_separation",
+      "pass": true
+    },
+    {
+      "id": "linear_map.full_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "linear_map.spatial_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "linear_map.actual_map_value",
+      "pass": true
+    },
+    {
+      "id": "linear_map.constraints_not_invented",
+      "pass": true
+    },
+    {
+      "id": "module_verified.input_hash",
+      "pass": true
+    },
+    {
+      "id": "module_verified.output_hash",
+      "pass": true
+    },
+    {
+      "id": "module_verified.actual_identity",
+      "pass": true
+    },
+    {
+      "id": "module_verified.parent_input_hash",
+      "pass": true
+    },
+    {
+      "id": "module_verified.parent_output_hash",
+      "pass": true
+    },
+    {
+      "id": "module_verified.parent_actual_identity",
+      "pass": true
+    },
+    {
+      "id": "module_verified.parent_child_binding",
+      "pass": true
+    },
+    {
+      "id": "module_verified.no_native_promotion",
+      "pass": true
+    },
+    {
+      "id": "module_verified.parent_kind_region",
+      "pass": true
+    },
+    {
+      "id": "module_verified.actual_parent_map_input",
+      "pass": true
+    },
+    {
+      "id": "module_verified.separate_spatial_constant_rank",
+      "pass": true
+    },
+    {
+      "id": "module_verified.parent_differential_status",
+      "pass": true
+    },
+    {
+      "id": "module_verified.full_spatial_fibre_separation",
+      "pass": true
+    },
+    {
+      "id": "module_verified.full_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "module_verified.spatial_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "module_verified.actual_map_value",
+      "pass": true
+    },
+    {
+      "id": "module_verified.actual_pre_post_residuals",
+      "pass": true
+    },
+    {
+      "id": "module_verified.generator_constant_identity",
+      "pass": true
+    },
+    {
+      "id": "module_verified.global_witness_not_point_test",
+      "pass": true
+    },
+    {
+      "id": "module_verified.residual_commutation",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.input_hash",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.output_hash",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.actual_identity",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.parent_input_hash",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.parent_output_hash",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.parent_actual_identity",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.parent_child_binding",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.no_native_promotion",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.parent_kind_region",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.actual_parent_map_input",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.separate_spatial_constant_rank",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.parent_differential_status",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.full_spatial_fibre_separation",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.full_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.spatial_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.actual_map_value",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.actual_pre_post_residuals",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.generator_constant_identity",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.global_witness_not_point_test",
+      "pass": true
+    },
+    {
+      "id": "outside_constraints.residual_commutation",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.input_hash",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.output_hash",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.actual_identity",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.parent_input_hash",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.parent_output_hash",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.parent_actual_identity",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.parent_child_binding",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.no_native_promotion",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.parent_kind_region",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.actual_parent_map_input",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.separate_spatial_constant_rank",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.parent_differential_status",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.full_spatial_fibre_separation",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.full_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.spatial_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.actual_map_value",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.actual_pre_post_residuals",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.generator_constant_identity",
+      "pass": true
+    },
+    {
+      "id": "deceptive_point.global_witness_not_point_test",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.input_hash",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.output_hash",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.actual_identity",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.parent_input_hash",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.parent_output_hash",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.parent_actual_identity",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.parent_child_binding",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.no_native_promotion",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.parent_kind_region",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.actual_parent_map_input",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.separate_spatial_constant_rank",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.parent_differential_status",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.full_spatial_fibre_separation",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.full_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.spatial_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.actual_map_value",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.actual_pre_post_residuals",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.generator_constant_identity",
+      "pass": true
+    },
+    {
+      "id": "constant_failure.global_witness_not_point_test",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.input_hash",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.output_hash",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.actual_identity",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.parent_input_hash",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.parent_output_hash",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.parent_actual_identity",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.parent_child_binding",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.no_native_promotion",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.parent_kind_region",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.actual_parent_map_input",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.separate_spatial_constant_rank",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.parent_differential_status",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.full_spatial_fibre_separation",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.full_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.spatial_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.actual_map_value",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.actual_pre_post_residuals",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.generator_constant_identity",
+      "pass": true
+    },
+    {
+      "id": "prefold_not_postfold.global_witness_not_point_test",
+      "pass": true
+    },
+    {
+      "id": "absent_map.input_hash",
+      "pass": true
+    },
+    {
+      "id": "absent_map.output_hash",
+      "pass": true
+    },
+    {
+      "id": "absent_map.actual_identity",
+      "pass": true
+    },
+    {
+      "id": "absent_map.parent_input_hash",
+      "pass": true
+    },
+    {
+      "id": "absent_map.parent_output_hash",
+      "pass": true
+    },
+    {
+      "id": "absent_map.parent_actual_identity",
+      "pass": true
+    },
+    {
+      "id": "absent_map.parent_child_binding",
+      "pass": true
+    },
+    {
+      "id": "absent_map.no_native_promotion",
+      "pass": true
+    },
+    {
+      "id": "absent_map.parent_kind_region",
+      "pass": true
+    },
+    {
+      "id": "absent_map.separate_spatial_constant_rank",
+      "pass": true
+    },
+    {
+      "id": "absent_map.parent_differential_status",
+      "pass": true
+    },
+    {
+      "id": "absent_map.full_spatial_fibre_separation",
+      "pass": true
+    },
+    {
+      "id": "absent_map.absent_post_not_replaced",
+      "pass": true
+    },
+    {
+      "id": "absent_state.input_hash",
+      "pass": true
+    },
+    {
+      "id": "absent_state.output_hash",
+      "pass": true
+    },
+    {
+      "id": "absent_state.actual_identity",
+      "pass": true
+    },
+    {
+      "id": "absent_state.parent_input_hash",
+      "pass": true
+    },
+    {
+      "id": "absent_state.parent_output_hash",
+      "pass": true
+    },
+    {
+      "id": "absent_state.parent_actual_identity",
+      "pass": true
+    },
+    {
+      "id": "absent_state.parent_child_binding",
+      "pass": true
+    },
+    {
+      "id": "absent_state.no_native_promotion",
+      "pass": true
+    },
+    {
+      "id": "absent_state.parent_kind_region",
+      "pass": true
+    },
+    {
+      "id": "absent_state.actual_parent_map_input",
+      "pass": true
+    },
+    {
+      "id": "absent_state.separate_spatial_constant_rank",
+      "pass": true
+    },
+    {
+      "id": "absent_state.parent_differential_status",
+      "pass": true
+    },
+    {
+      "id": "absent_state.full_spatial_fibre_separation",
+      "pass": true
+    },
+    {
+      "id": "absent_state.full_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "absent_state.spatial_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "absent_state.absent_post_not_replaced",
+      "pass": true
+    },
+    {
+      "id": "square_actual.input_hash",
+      "pass": true
+    },
+    {
+      "id": "square_actual.output_hash",
+      "pass": true
+    },
+    {
+      "id": "square_actual.actual_identity",
+      "pass": true
+    },
+    {
+      "id": "square_actual.parent_input_hash",
+      "pass": true
+    },
+    {
+      "id": "square_actual.parent_output_hash",
+      "pass": true
+    },
+    {
+      "id": "square_actual.parent_actual_identity",
+      "pass": true
+    },
+    {
+      "id": "square_actual.parent_child_binding",
+      "pass": true
+    },
+    {
+      "id": "square_actual.no_native_promotion",
+      "pass": true
+    },
+    {
+      "id": "square_actual.parent_kind_region",
+      "pass": true
+    },
+    {
+      "id": "square_actual.separate_spatial_constant_rank",
+      "pass": true
+    },
+    {
+      "id": "square_actual.parent_differential_status",
+      "pass": true
+    },
+    {
+      "id": "square_actual.full_spatial_fibre_separation",
+      "pass": true
+    },
+    {
+      "id": "square_actual.full_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "square_actual.spatial_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "square_actual.actual_map_value",
+      "pass": true
+    },
+    {
+      "id": "square_actual.constraints_not_invented",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.input_hash",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.output_hash",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.actual_identity",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.parent_input_hash",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.parent_output_hash",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.parent_actual_identity",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.parent_child_binding",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.no_native_promotion",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.parent_kind_region",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.separate_spatial_constant_rank",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.parent_differential_status",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.full_spatial_fibre_separation",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.actual_map_value",
+      "pass": true
+    },
+    {
+      "id": "absolute_zero.constraints_not_invented",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.input_hash",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.output_hash",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.actual_identity",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.parent_input_hash",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.parent_output_hash",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.parent_actual_identity",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.parent_child_binding",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.no_native_promotion",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.parent_kind_region",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.separate_spatial_constant_rank",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.parent_differential_status",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.full_spatial_fibre_separation",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.full_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.spatial_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.actual_map_value",
+      "pass": true
+    },
+    {
+      "id": "absolute_negative.constraints_not_invented",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.input_hash",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.output_hash",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.actual_identity",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.parent_input_hash",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.parent_output_hash",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.parent_actual_identity",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.parent_child_binding",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.no_native_promotion",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.parent_kind_region",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.separate_spatial_constant_rank",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.parent_differential_status",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.full_spatial_fibre_separation",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.full_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.spatial_kernel_basis",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.actual_map_value",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.actual_pre_post_residuals",
+      "pass": true
+    },
+    {
+      "id": "nonlinear_module.nonlinear_fixture_not_global_transport",
+      "pass": true
+    }
+  ]
+}

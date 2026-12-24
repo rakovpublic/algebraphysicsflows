@@ -1,0 +1,137 @@
+{
+  "source_commit": "71829ac8d8d4e2fd9a6744a58d9acc12b986225f",
+  "actual_test_method": "Session100CriticalDerivationTest.metricResetBothCompletions",
+  "test_passed": true,
+  "full_native_reset_derived": false,
+  "status": "ACTUAL_LEGACY_RECORDS_WITH_EXPLICIT_RUN_INPUT_PROVENANCE_GAP",
+  "records": [
+    {
+      "actual_result": {
+        "operation": "fold-metric-reset",
+        "provenance": "SOURCE_CONDITIONAL",
+        "status": "SOURCE_QUOTED_PARTIAL[metric component only: h = g - ...; q_metric = 1; full reset NOT_COMPUTABLE (AD-214)]",
+        "assumptions": [
+          "metric projection quoted (Q99-3.7.1b); completion SINGLE reported, not adopted (AD-220)"
+        ],
+        "source_quotes": [
+          "Q99-3.7.1a",
+          "Q99-3.7.1b"
+        ],
+        "hypotheses": {
+          "exact kernel dimension equals q_metric": "PASS"
+        },
+        "certificate": {
+          "completion": "SINGLE",
+          "q_sel": 3,
+          "q_event_native": "NOT_COMPUTABLE[full-state reset absent (AD-214)]",
+          "q_source": 1,
+          "n_k": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "h": [
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "kernel_dimension": 1,
+          "q_metric": 1,
+          "h_symmetric": true,
+          "choice_space": "S^2 of unit vectors in E_min; RP^2 only under a declared (n, eps) ~ (-n, -eps)",
+          "non_unique_choice": true,
+          "hard_core": "CONSISTENT"
+        }
+      },
+      "result_sha256": "e39c951e509e212934f15cae79af74e331fc6d6f68051833bbdcb40ea9fc2011",
+      "result_hash_definition": "CertifiedResult.resultHash = SHA256(json())",
+      "producer_operation_id": "CCDRFinitePath.fold-metric-reset",
+      "producer_run_id": null,
+      "producer_input_hash": null,
+      "missing_provenance": "Legacy S100 recorder does not export per-operation run IDs/input hashes; do not fabricate them."
+    },
+    {
+      "actual_result": {
+        "operation": "fold-metric-reset",
+        "provenance": "SOURCE_CONDITIONAL",
+        "status": "SOURCE_QUOTED_PARTIAL[metric component only: h = g - ...; q_metric = 3; full reset NOT_COMPUTABLE (AD-214)]",
+        "assumptions": [
+          "metric projection quoted (Q99-3.7.1b); completion PROJECTOR reported, not adopted (AD-220)"
+        ],
+        "source_quotes": [
+          "Q99-3.7.1a",
+          "Q99-3.7.1b"
+        ],
+        "hypotheses": {
+          "exact kernel dimension equals q_metric": "PASS"
+        },
+        "certificate": {
+          "completion": "PROJECTOR",
+          "q_sel": 3,
+          "q_event_native": "NOT_COMPUTABLE[full-state reset absent (AD-214)]",
+          "q_source": 1,
+          "h": [
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ],
+          "kernel_dimension": 3,
+          "q_metric": 3,
+          "h_symmetric": true,
+          "choice_space": "NONE (canonical projector)",
+          "non_unique_choice": false,
+          "hard_core": "HARD_CORE_TENSION[PROJECTOR removes q_sel = 3 > q_source = 1]"
+        }
+      },
+      "result_sha256": "2649cf7883e1617705fa9fe10442608df7e55f008e2bb0aa1e73ed2cb70bef11",
+      "result_hash_definition": "CertifiedResult.resultHash = SHA256(json())",
+      "producer_operation_id": "CCDRFinitePath.fold-metric-reset",
+      "producer_run_id": null,
+      "producer_input_hash": null,
+      "missing_provenance": "Legacy S100 recorder does not export per-operation run IDs/input hashes; do not fabricate them."
+    }
+  ]
+}

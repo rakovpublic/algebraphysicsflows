@@ -1,0 +1,52 @@
+{
+  "source_commit": "db075af47c6755083c0db78afb6ba21da88337f3",
+  "source_tree": "1a4cc4fef74597150f1d73abf64bc95b2f656e1d",
+  "scope": "Q_IMPLEMENTATION_AND_INDEPENDENT_CHECKS; ENTIRE_T8341_T8350_WAVE_NOT_ACCEPTED",
+  "immutable_checkout": "/tmp/s101-final-package-verification",
+  "maven_wrapper": "tools/session101/maven101.sh",
+  "maven_arguments": "-o -B -Dtest=P7QEqualiserTest,P7ExactMatrixTest,P7PathGroupoidTest -Dp7.q.observations=/tmp/s101-p7-q-refined.json -Dp7.observations=/tmp/s101-p7-q-refined-matrices.json -Dp7.path.observations=/tmp/s101-p7-q-refined-paths.json test",
+  "maven_exit": 0,
+  "tests": 24,
+  "classes": [
+    {
+      "name": "mathematics.jordan.P7QEqualiserTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "22.104"
+    },
+    {
+      "name": "mathematics.jordan.P7ExactMatrixTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.499"
+    },
+    {
+      "name": "mathematics.jordan.P7PathGroupoidTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "4.485"
+    }
+  ],
+  "independent_exit": 0,
+  "independent_checker": "tools/session101/check_p7_q101.py",
+  "independent_checker_sha256": "e445a7264c0b58e760da94d68461437ba586e5ba3376621525a61ae02938143e",
+  "independent_Q_checks": 26857,
+  "fresh_prerequisite_checks": {
+    "matrices": 7809,
+    "paths": 3245
+  },
+  "evidence_hashes": {
+    "P7_Q_REFINED_OBSERVATIONS_S101.json": "555bcc3cc00ac4877aa27744ad16f2538c9c9592005f834f4b60c3c09d7eb561",
+    "P7_Q_MATRIX_OBSERVATIONS_S101.json": "c372deba9982ef32b165fad3e2a602201c9d7607763c157cd52bd8fe919d8b3c",
+    "P7_Q_PATH_OBSERVATIONS_S101.json": "f401c3d39d55eee249000c202c5f3b697aaaecf3718c2e2fc844001f61568491",
+    "P7_Q_INDEPENDENT_S101.json": "47e7285957e4ae893bba690c44612c06432ca19305bf2eb4b9e1cacaabd536cd"
+  },
+  "full_170_acceptance": false,
+  "mutation_coverage": "NO_NEW_Q_OR_TRANSPORT_MUTANT_EXECUTIONS"
+}

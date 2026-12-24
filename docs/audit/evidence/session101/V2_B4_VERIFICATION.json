@@ -1,0 +1,129 @@
+{
+  "profile": "B4_FUNCTIONAL_AND_EVIDENCE_INTEGRITY_NOT_FULL_SESSION_SEMANTIC_GATE",
+  "status": "PASS_SCOPED",
+  "checks": 29,
+  "passed": 29,
+  "records": [
+    {
+      "check": "actual12 baseline methods pass",
+      "passed": true
+    },
+    {
+      "check": "actual single270-method focused pass",
+      "passed": true
+    },
+    {
+      "check": "focused25 actual classes",
+      "passed": true
+    },
+    {
+      "check": "source inputs unchanged during baseline and focused",
+      "passed": true
+    },
+    {
+      "check": "current files still exactly focused files",
+      "passed": true
+    },
+    {
+      "check": "current production/test trees exactly tested",
+      "passed": true
+    },
+    {
+      "check": "all original B3 source/test files byte identical",
+      "passed": true
+    },
+    {
+      "check": "only one added Java source",
+      "passed": true
+    },
+    {
+      "check": "all4 actual mutation profiles completed",
+      "passed": true
+    },
+    {
+      "check": "exact previous255 mutation site set",
+      "passed": true
+    },
+    {
+      "check": "all255 actual mutants killed",
+      "passed": true
+    },
+    {
+      "check": "every previous7 survivor and12 coverage hole reexecuted and killed",
+      "passed": true
+    },
+    {
+      "check": "mutation source files unchanged",
+      "passed": true
+    },
+    {
+      "check": "mutation source/test tree binding",
+      "passed": true
+    },
+    {
+      "check": "actual production mutations not input-control relabelling",
+      "passed": true
+    },
+    {
+      "check": "mutation source bytes still match",
+      "passed": true
+    },
+    {
+      "check": "nine fresh established independent profiles pass",
+      "passed": true
+    },
+    {
+      "check": "90651 independent assertion executions",
+      "passed": true
+    },
+    {
+      "check": "independent data bound to270-method source tree",
+      "passed": true
+    },
+    {
+      "check": "raw exports unchanged and producer-copy hashes agree",
+      "passed": true
+    },
+    {
+      "check": "checker source identities unchanged",
+      "passed": true
+    },
+    {
+      "check": "all116 actual regression methods in13 classes",
+      "passed": true
+    },
+    {
+      "check": "regression class bytes and source inputs frozen",
+      "passed": true
+    },
+    {
+      "check": "regression current production/test tree binding",
+      "passed": true
+    },
+    {
+      "check": "every recorded Maven batch really passed",
+      "passed": true
+    },
+    {
+      "check": "canonical original170 task identities",
+      "passed": true
+    },
+    {
+      "check": "unfinished tasks remain explicit",
+      "passed": true
+    },
+    {
+      "check": "all evidence explicitly refuses full170 acceptance",
+      "passed": true
+    },
+    {
+      "check": "all-area mutation acceptance not inferred",
+      "passed": true
+    }
+  ],
+  "full_170_acceptance": false,
+  "session_complete": false,
+  "release_ready": false,
+  "native_physical_arrows_newly_closed": 0,
+  "T8401_advanced": false
+}

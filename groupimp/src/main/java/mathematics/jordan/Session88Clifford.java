@@ -147,7 +147,7 @@ public final class Session88Clifford {
         List<RationalComplex[][]> w3 = new ArrayList<>(kerOps); w3.addAll(gpp); r.gppEqualsKer = kerOps.size() == gpp.size() && BiCayleyStandardModelChain.realRank(w3) == gpp.size(); return r; }
 
     // ================================================================== Block E: graded pieces and Ext (T6110-T6114)
-    static final class Graded { int lx, n, qd, commN, commQ, homNQ, z1, b1, ext1, z1c, b1c, ext1c; boolean splitH, splitLc, hermComplementLcInvariant, hermComplementHInvariant; int idealOnN = -1, idealOnQ = -1; int y6N, y6Q; boolean chargesDefined; int[] idealDims; }
+    static final class Graded { List<RationalComplex[][]> hActions,hAmbient,lcActions,lcAmbient;List<RationalComplex[]> adaptedBasis;int lx, n, qd, commN, commQ, homNQ, z1, b1, ext1, z1c, b1c, ext1c; boolean splitH, splitLc, hermComplementLcInvariant, hermComplementHInvariant; int idealOnN = -1, idealOnQ = -1; int y6N, y6Q; boolean chargesDefined; int[] idealDims; }
     static List<RationalComplex[][]> actL(List<RationalComplex[]> zs, Sp L) { List<RationalComplex[][]> o = new ArrayList<>(); for (RationalComplex[] z : zs) o.add(Session86Gauge.restrict(Session86Gauge.vec(z), L)); return o; }
     /** dim Z^1, dim B^1 for Hom(Q, N)-valued cocycles of the Lie algebra with basis ops (structure constants from the given modules on L_x: block form [[A_N, c],[0, A_Q]]). */
     static int[] ext1(List<RationalComplex[][]> full, int nN, List<RationalComplex[]> coordsBracket, int dimAlg, RationalComplex[][][] sc) {
@@ -172,11 +172,13 @@ public final class Session88Clifford {
         Sp h = Session86Gauge.stab(px, pyo); List<RationalComplex[][]> full = new ArrayList<>(); for (RationalComplex[] z : h.b) full.add(inLBasis(Session86Gauge.vec(z), B));
         int m = h.dim(); RationalComplex[][][] sc = new RationalComplex[m][m][]; List<RationalComplex[][]> X = new ArrayList<>(); for (RationalComplex[] z : h.b) X.add(Session86Gauge.vec(z));
         for (int i = 0; i < m; i++) for (int j = i + 1; j < m; j++) sc[i][j] = coordsIn(h, zOf(Qi.commutator(X.get(i), X.get(j))));
+        g.hActions=full;g.hAmbient=X;g.adaptedBasis=basis;
         int[] e = ext1(full, g.n, null, m, sc); g.z1 = e[0]; g.b1 = e[1]; g.ext1 = e[0] - e[1]; g.splitH = e[2] == 1;
         g.hermComplementHInvariant = true; for (RationalComplex[][] A : full) for (int r = 0; r < g.n; r++) for (int s = 0; s < g.qd; s++) if (!Qi.isZero(A[r][g.n + s])) g.hermComplementHInvariant = false;
         // compact Levi l_c (complexified span) acting on L_x
         Levi lv = null; List<RationalComplex[]> lcZ = compactPart(h); int mc = lcZ.size(); List<RationalComplex[][]> fullC = new ArrayList<>(); List<RationalComplex[][]> Xc = new ArrayList<>(); for (RationalComplex[] z : lcZ) { RationalComplex[][] V = Session86Gauge.vec(z); Xc.add(V); fullC.add(inLBasis(V, B)); }
         Sp lcSp = span(45, lcZ); RationalComplex[][][] scc = new RationalComplex[mc][mc][]; for (int i = 0; i < mc; i++) for (int j = i + 1; j < mc; j++) scc[i][j] = coordsInList(lcZ, zOf(Qi.commutator(Xc.get(i), Xc.get(j))));
+        g.lcActions=fullC;g.lcAmbient=Xc;
         int[] ec = ext1(fullC, g.n, null, mc, scc); g.z1c = ec[0]; g.b1c = ec[1]; g.ext1c = ec[0] - ec[1]; g.splitLc = ec[2] == 1;
         g.hermComplementLcInvariant = true; for (RationalComplex[][] A : fullC) for (int r = 0; r < g.n; r++) for (int s = 0; s < g.qd; s++) if (!Qi.isZero(A[r][g.n + s])) g.hermComplementLcInvariant = false;
         // irreducibility of N and Q under l_c, Hom(N, Q)

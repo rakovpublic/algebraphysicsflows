@@ -1,0 +1,72 @@
+{
+  "profile": "S101_CONTINUATION_MAVEN_EXECUTION_NOT_FULL_SESSION_ACCEPTANCE",
+  "exit_code": 0,
+  "java_version": "Temurin 17.0.21.1+2",
+  "javac_version": "17.0.21.1",
+  "maven_version": "3.9.11",
+  "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+  "MAVEN_HOME": "/tmp/ccdr-java-toolchain/maven",
+  "module_root": "immutable verification checkout / groupimp",
+  "commit": "ad17eb4f9038f0f9c9e0ae7c18004c0880df5797",
+  "tree": "849ded3c7f26d70de499cfe58d0919decd337187",
+  "java_source_tree": "d1ff443f0cc6e8677127713323baac5fdedc1d54",
+  "command": "mvn -o -B -Dtest=NativeTransitionAndResetTest,Session101SafeguardsTest,Session100CriticalDerivationTest test",
+  "classes": {
+    "mathematics.jordan.Session100CriticalDerivationTest": {
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time": 42.519
+    },
+    "mathematics.jordan.NativeTransitionAndResetTest": {
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time": 0.202
+    },
+    "mathematics.jordan.Session101SafeguardsTest": {
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time": 0.071
+    }
+  },
+  "new_slice_tests": {
+    "tests": 16,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "time": 0.202
+  },
+  "tests": 41,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "main_sources_compiled": 1042,
+  "test_sources_compiled": 350,
+  "maven_total_time": "01:32 min",
+  "finished_at": "2026-12-22T09:29:08Z",
+  "stdout_sha256": "99fb0b8603281583d3029fc64debdcacc4ba2c2aa8c6c360afd133981cf0cce5",
+  "initial_workspace_run": {
+    "command": "mvn -B -Dtest=Session101SafeguardsTest,Session100CriticalDerivationTest test",
+    "tests": 25,
+    "failures": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "source_baseline": "S101-PARTIAL c89b9eee1ca442be7e08e159710dc0efa18dee58 Java source; unregistered new classes not exercised"
+  },
+  "earlier_compiler_failure": {
+    "commit": "a1442ff250b31c245bc924037759da37cdef6817",
+    "exit_code": 1,
+    "reason": "update-law accessor laws() collided with final ConcreteAlgebra.laws(); renamed updateLaws() in ad17eb4f before successful run"
+  },
+  "workspace_incremental_attempt": "Stopped deliberately during slow workspace filesystem scanning; verification moved to a clean immutable Git checkout, not a second development project.",
+  "input_domain_cases": 80,
+  "input_cases_are_production_code_mutants": false,
+  "production_code_mutants": 0,
+  "CI": "CI_NOT_RUN",
+  "full_session_accepted": false
+}

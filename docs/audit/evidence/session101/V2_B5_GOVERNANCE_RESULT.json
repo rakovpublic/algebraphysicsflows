@@ -1,0 +1,2487 @@
+{
+  "profile": "CURRENT_LITERAL_GOVERNANCE_RUNTIME_EXAMPLES_QUOTES_LEDGER_AND_GATE_BINDINGS",
+  "status": "PASS_SCOPED_BINDINGS",
+  "checks": [
+    {
+      "id": "binding.prompt_sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rules.exact_ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "locks.exact_ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "binding.author_master",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "binding.literal_tables_complete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.R197",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.R198",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.R199",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.R200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.R201",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.R202",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.R203",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.R204",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.R205",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.R206",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.R207",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.R208",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.C61",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.C62",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.C63",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.C64",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.C65",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.C66",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.C67",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.C68",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.C69",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.C70",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.C71",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "literal.C72",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "runtime.record_hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "runtime.source_record_hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "runtime.actual270",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "runtime.coverage_all24",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R197.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R197.positive_contract_methods.declaredTranslationIsExactAndNotNative",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "runtime.current_file.groupimp/src/test/java/mathematics/jordan/NativeTransitionAndResetTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R197.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R197.negative_contract_methods.missingOrderingAndQueueNeverSupplyALaw",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R197.negative_contract_methods.rehashedAbsentLawCannotClaimWellPosednessOrConstraintInvariance",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R198.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R198.positive_contract_methods.declaredTranslationIsExactAndNotNative",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R198.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R198.negative_contract_methods.alteredActualTransitionCannotPassItsValidityPredicate",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R199.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R199.positive_contract_methods.explicitSemigroupCompositionAndIdentity",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R199.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R199.negative_contract_methods.missingOrderingAndQueueNeverSupplyALaw",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R200.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R200.positive_contract_methods.realProducersRankAndHardCoreContextRemainSeparate",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "runtime.current_file.groupimp/src/test/java/mathematics/jordan/LocalQueueEventTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R200.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R200.negative_contract_methods.sourcePointsRegionsAndInstanceOwnershipAreChecked",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R200.negative_contract_methods.compositionRejectsDifferentLawStateAndRegion",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R201.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R201.positive_contract_methods.allFiveClassificationLabelsComeFromActualRegisteredOperations",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "runtime.current_file.groupimp/src/test/java/mathematics/jordan/OccupancyFirewallClassificationTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R201.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R201.negative_contract_methods.contradictoryMissingDataFlagsAndBogusTensorsReject",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R201.negative_contract_methods.equalCountsDoNotPromoteANonEigenframe",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R202.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R202.positive_contract_methods.actualGapProjectorAndEigenspaces",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "runtime.current_file.groupimp/src/test/java/mathematics/jordan/SpatialSpectralFlagTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R202.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R202.negative_contract_methods.tiesReturnWholeClusterNotAnAssignedLine",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R203.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R203.positive_contract_methods.restrictionStaysConditionalAndChecksPostTensor",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R203.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R203.negative_contract_methods.nonEigenlineCompressionDoesNotDeleteAnEigenvalue",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R204.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R204.positive_contract_methods.blockJacobiansKeepFullAndSpatialKernelsSeparate",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R204.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R204.negative_contract_methods.missingResetNeverFillsAnyRank",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R205.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R205.positive_contract_methods.arbitrarySpatialInclusionIsActuallyUsed",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R205.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R205.negative_contract_methods.actualSpatialRankCannotBeReplacedByPrescribedOne",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R206.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R206.positive_contract_methods.nonsmoothAndSingularFibresAreNotJacobianNullities",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R206.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R206.negative_contract_methods.nonsmoothAndSingularFibresAreNotJacobianNullities",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R207.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R207.positive_contract_methods.actualPostStateAndProducerAreRetained",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "runtime.current_file.groupimp/src/test/java/mathematics/jordan/ResetStateTransportTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R207.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R207.negative_contract_methods.absentMapOrPointNeverUsesThePreStateAsPostState",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R207.negative_contract_methods.prefoldSatisfactionCannotReplacePostfoldSatisfaction",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R208.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R208.positive_contract_methods.serializationPreservesPolicyAndActualParents",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R208.positive_contract_methods.registeredComparisonExportsFiveDifferentlyTypedCandidates",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "runtime.current_file.groupimp/src/test/java/mathematics/jordan/P7TransporterComparisonTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R208.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R208.negative_contract_methods.historyCompositionIsAssociativeOnlyOnCompatibleActualWords",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "R208.negative_contract_methods.winnerFallbackOrPhysicalPromotionAndMutableOutputRejected",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C61.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C61.positive_contract_methods.explicitSemigroupCompositionAndIdentity",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C61.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C61.negative_contract_methods.missingOrderingAndQueueNeverSupplyALaw",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C62.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C62.positive_contract_methods.declaredTranslationIsExactAndNotNative",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C62.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C62.negative_contract_methods.alteredActualTransitionCannotPassItsValidityPredicate",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C63.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C63.positive_contract_methods.allFiveClassificationLabelsComeFromActualRegisteredOperations",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C63.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C63.negative_contract_methods.contradictoryMissingDataFlagsAndBogusTensorsReject",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C63.negative_contract_methods.equalCountsDoNotPromoteANonEigenframe",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C64.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C64.positive_contract_methods.strictFrameCaseAndMetricSharp",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "runtime.current_file.groupimp/src/test/java/mathematics/jordan/Session101SafeguardsTest.java",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C64.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C64.negative_contract_methods.nonEigenframeCanAttainMinimum",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C65.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C65.positive_contract_methods.actualGapProjectorAndEigenspaces",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C65.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C65.negative_contract_methods.tiesReturnWholeClusterNotAnAssignedLine",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C66.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C66.positive_contract_methods.restrictionStaysConditionalAndChecksPostTensor",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C66.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C66.negative_contract_methods.nonEigenlineCompressionDoesNotDeleteAnEigenvalue",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C67.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C67.positive_contract_methods.arbitrarySpatialInclusionIsActuallyUsed",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C67.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C67.negative_contract_methods.actualSpatialRankCannotBeReplacedByPrescribedOne",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C68.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C68.positive_contract_methods.nonsmoothAndSingularFibresAreNotJacobianNullities",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C68.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C68.negative_contract_methods.nonsmoothAndSingularFibresAreNotJacobianNullities",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C69.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C69.positive_contract_methods.blockJacobiansKeepFullAndSpatialKernelsSeparate",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C69.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C69.negative_contract_methods.blockJacobiansKeepFullAndSpatialKernelsSeparate",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C69.negative_contract_methods.actualSpatialRankCannotBeReplacedByPrescribedOne",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C70.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C70.positive_contract_methods.serializationPreservesPolicyAndActualParents",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C70.positive_contract_methods.registeredComparisonExportsFiveDifferentlyTypedCandidates",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C70.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C70.negative_contract_methods.historyCompositionIsAssociativeOnlyOnCompatibleActualWords",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C70.negative_contract_methods.winnerFallbackOrPhysicalPromotionAndMutableOutputRejected",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C71.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C71.positive_contract_methods.actualPostStateAndProducerAreRetained",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C71.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C71.negative_contract_methods.absentMapOrPointNeverUsesThePreStateAsPostState",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C71.negative_contract_methods.prefoldSatisfactionCannotReplacePostfoldSatisfaction",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C72.positive_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C72.positive_contract_methods.serializationPreservesPolicyAndActualParents",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C72.positive_contract_methods.registeredComparisonExportsFiveDifferentlyTypedCandidates",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C72.negative_contract_methods.nonempty",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "C72.negative_contract_methods.historyCompositionIsAssociativeOnlyOnCompatibleActualWords",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "C72.negative_contract_methods.winnerFallbackOrPhysicalPromotionAndMutableOutputRejected",
+      "pass": true,
+      "detail": "Actual existing Maven method, not a fabricated execution"
+    },
+    {
+      "id": "runtime.no_native_fixture_adopted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "runtime.no_full_semantic_inflation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "migration.original_s100_hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "migration.no_rule_reuse",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "migration.legacy_namespace_distinct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.contiguous170",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.unique_assertions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8231",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8232",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8233",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8234",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8235",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8236",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8237",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8238",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8239",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8240",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8241",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8242",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8243",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8244",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8245",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8246",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8247",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8248",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8249",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8250",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8251",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8252",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8253",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8254",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8255",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8257",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8258",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8259",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8260",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8261",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8262",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8263",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8264",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8265",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8266",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8267",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8268",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8269",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8270",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8271",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8272",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8273",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8274",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8275",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8276",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8277",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8278",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8279",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8280",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8281",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8282",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8283",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8284",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8285",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8286",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8287",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8288",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8289",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8290",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8291",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8292",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8293",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8294",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8295",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8296",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8297",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8298",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8299",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8300",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8301",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8302",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8303",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8304",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8305",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8306",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8307",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8308",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8309",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8310",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8311",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8312",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8313",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8314",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8315",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8316",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8317",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8318",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8319",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8320",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8321",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8322",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8323",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8324",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8325",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8326",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8327",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8328",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8329",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8330",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8331",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8332",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8333",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8334",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8335",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8336",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8337",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8338",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8339",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8340",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8341",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8342",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8343",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8344",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8345",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8346",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8347",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8348",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8349",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8350",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8351",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8352",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8353",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8354",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8355",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8356",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8357",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8358",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8359",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8360",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8361",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8362",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8363",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8364",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8365",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8366",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8367",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8368",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8369",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8370",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8371",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8372",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8373",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8374",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8375",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8376",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8377",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8378",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8379",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8380",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8381",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8382",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8383",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8384",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8385",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8386",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8387",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8388",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8389",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8390",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8391",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8392",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8393",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8394",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8395",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8396",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8397",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8398",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8399",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.record_digest.T8400",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.no_completion_inflation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P18.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P18.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P19.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P19.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P20.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P20.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P21.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P21.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P22.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P22.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P23.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P23.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P24.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P24.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P25.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P25.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P26.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P26.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P27.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P27.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P28.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P28.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P29.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P29.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P30.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P30.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P31.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P31.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P32.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P32.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P113.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P113.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P114.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P114.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P115.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P115.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P116.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P116.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P117.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P117.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P118.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P118.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P119.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P119.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P120.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P120.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P121.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P121.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P122.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P122.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P123.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P123.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P124.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P124.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P125.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P125.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P126.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P126.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P127.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P127.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P128.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P128.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P129.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P129.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P130.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P130.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P131.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P131.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P132.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P132.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P133.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P133.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P134.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P134.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P135.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P135.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P136.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P136.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P137.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P137.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P138.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P138.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P139.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P139.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P140.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P140.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P150.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P150.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P151.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P151.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P153.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P153.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P214.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P214.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P215.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P215.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P216.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P216.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P217.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P217.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P218.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P218.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P219.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P219.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P220.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P220.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P635.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P635.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P636.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P636.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P637.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P637.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P638.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P638.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P653.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P653.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P654.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P654.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P655.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P655.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P656.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P656.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P657.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P657.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P658.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P658.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P659.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P659.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P660.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P660.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P661.xml_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P661.quoted_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "quoted_source.CCDR_v7_10_EN.docx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "quoted_source.Synthesis_v3_9_EN.docx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.all17_executed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.no_full_promotion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.current_manifest_hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.current_bindings",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.foundations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.frame_occupancy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.spectral",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.algebraic_spectral",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.reset_state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.polynomial_identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.queue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.p7_matrices",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.p7_paths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.p7_orientation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.p7_transporters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.p7_q",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.p7_qdescent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.p7_carrier",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.fermionic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.report.cross_stream",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "graph.separate_modes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "graph.historical_denominator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "graph.source_label_is_not_proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "graph.no_physical_promotion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "controls.executed43",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "controls.source.tools/session101/test_unified_verification101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "controls.source.tools/session101/unified_verification101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.no_root_monolith",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.no_pax",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 492,
+  "total": 492,
+  "literal_rules": 12,
+  "literal_locks": 12,
+  "runtime_contract_methods": 29,
+  "work_state_counts": {
+    "VERIFIED": 86,
+    "IN_PROGRESS": 84,
+    "NOT_STARTED": 0
+  },
+  "unified_assertion_executions_reported": 93960,
+  "unresolved_acceptance": [
+    "Original conflicting assistant-draft texts are not recovered; no legacy definition invented",
+    "Mapped positive/negative contract examples are not a proof of all repository-wide rule/lock semantics",
+    "Native positive law, physical reset and bridge inputs are not supplied",
+    "All-area production mutation, bundle/public and fixpoint release profiles remain separate unfinished acceptance obligations"
+  ],
+  "full_original_semantic_gate": false,
+  "full_170_acceptance": false,
+  "verifier_executes_java": false,
+  "runtime_evidence_reuse": "Actual B4 method results, current matching test-file bytes, same production source; not new execution of those270 methods"
+}

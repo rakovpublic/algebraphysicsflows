@@ -38,7 +38,8 @@ import java.util.List;
 public final class CCDRFinitePathSession99Operations {
     private CCDRFinitePathSession99Operations() {}
 
-    static final class Carriers {
+    static final class Carriers implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
         final Algebra<ConstrainedEvolutionSystem> system;
         final Algebra<ConstraintManifoldResult> manifold; final Algebra<ConstraintPreservationResult> preservation; final Algebra<KineticMetricResult> kinetic; final Algebra<ConstrainedHessianResult> hessian;
         final Algebra<FlowResult> flow; final Algebra<SaturationResult> saturation; final Algebra<TriggerSurfaceResult> trigger; final Algebra<SpatialFibrationResult> fibration; final Algebra<DirectionalSaturationResult> directional;

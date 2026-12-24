@@ -1,0 +1,29 @@
+package mathematics.jordan;
+
+import algebra.concrete.ConcreteMathematics;
+import mathematics.topology.*;
+import mathematics.topology.S100Results.*;
+import mathematics.numbers.RationalComplex;
+import java.util.*;
+import java.nio.file.*;
+import java.nio.charset.StandardCharsets;
+import org.junit.Test;
+import static org.junit.Assert.*;
+
+/** Native scoped Q obstruction is not replaced by a chosen star, group or family count. */
+public class P7A3CarrierTest {
+    private static final ConcreteMathematics M=new ConcreteMathematics();private static A3SelectorTheoremResult a3;private static IntrinsicCarrierResult carrier;
+    private static A3SelectorTheoremResult audit(LocalCarrierAtlas a){return(A3SelectorTheoremResult)M.flow(M.localCarrierDescent,Collections.singletonList(a)).performAlgebraTransfer("p7-a3-prerequisite-audit").collectAlgebraItems().get(0).getResult();}
+    private static synchronized A3SelectorTheoremResult full(){if(a3==null)a3=audit(LocalCarrierDescentTheory.atlas());return a3;}
+    private static synchronized IntrinsicCarrierResult carrier(){if(carrier==null)carrier=(IntrinsicCarrierResult)M.flow(M.localCarrierDescent,Collections.singletonList(LocalCarrierDescentTheory.atlas())).performAlgebraTransfer("p7-intrinsic-carrier").collectAlgebraItems().get(0).getResult();return carrier;}
+    private static void export(String property,CertifiedResult r)throws Exception{String p=System.getProperty(property);if(p!=null)Files.write(Paths.get(p),r.json().getBytes(StandardCharsets.UTF_8));}
+    @Test public void nestedActualQFlowPrecedesScopedA3Failure()throws Exception{A3SelectorTheoremResult r=full();assertTrue(r.valid());assertEquals("DESCENDED_Q_OBJECT_OBSTRUCTED",r.s("first_failing_condition"));assertFalse(r.z("selected_native"));assertEquals(Boolean.FALSE,r.certificate().get("q_global_existence"));assertEquals(CertifiedResult.sha256(r.s("q_parent_payload")),r.s("q_parent_hash"));assertEquals(277,r.i("overlap_count"));export("p7.a3.observations",r);}
+    @Test public void evenAnActualUniqueQDoesNotInventAStarAction(){A3SelectorTheoremResult r=audit(LocalCarrierDescentTheory.atlas(new int[]{7}));assertTrue(r.valid());assertEquals(Boolean.TRUE,r.certificate().get("q_global_existence"));assertEquals("TARGET_STAR_GROUP_ACTION_INPUT_MISSING",r.s("first_failing_condition"));assertNull(r.certificate().get("target_group"));assertNull(r.certificate().get("selector_map"));assertFalse(r.status().startsWith("A3_SELECTED"));}
+    @Test public void moduliAndSpatialFlagsDoNotBecomeSelectors(){A3SelectorTheoremResult r=audit(LocalCarrierDescentTheory.atlas(new int[]{0}));assertTrue(r.valid());assertEquals(Boolean.TRUE,r.certificate().get("q_global_existence"));assertTrue(r.s("q_global_status").contains("MODULI"));assertTrue(r.z("spatial_spectral_flag_excluded"));assertNull(r.certificate().get("target_action"));}
+    @Test public void mismatchedActualQAtlasRejected(){QExtensionResult q=(QExtensionResult)M.flow(M.localCarrierDescent,Collections.singletonList(LocalCarrierDescentTheory.atlas(new int[]{0}))).performAlgebraTransfer("p7-q-descent-presentation").collectAlgebraItems().get(0).getResult();try{LocalCarrierDescentTheory.a3PrerequisiteAudit("LocalCarrierAtlas.p7-a3-prerequisite-audit",LocalCarrierDescentTheory.atlas(),q);fail("cross-input parent accepted");}catch(RuntimeException expected){}}
+    @Test public void forgedSelectedFlagRejected(){A3SelectorTheoremResult r=full();Map<String,Object> c=new LinkedHashMap<>(r.certificate());c.put("selected_native",true);A3SelectorTheoremResult bad=new A3SelectorTheoremResult(r.operation(),r.provenance(),"A3_SELECTED_NATIVE",r.assumptions(),r.sourceQuotes(),c,r.hypotheses());assertFalse(bad.valid());}
+    @Test public void intrinsicCarrierExistsWithoutASelectedQ()throws Exception{IntrinsicCarrierResult r=carrier();assertTrue(r.valid());assertEquals(5,r.i("rank"));assertFalse(r.z("source_frame_assigned"));assertFalse(r.z("Q_selected"));assertFalse(r.z("physical_family_derived"));assertEquals("NOT_DERIVED",r.s("family_count_status"));assertEquals(28,r.list("fibres").size());assertEquals(2,r.list("components").size());assertEquals(r.i("raw_edges"),r.i("defined_edges")+r.i("singular_edges"));export("p7.carrier.observations",r);}
+    @Test public void arbitraryInvertibleFrameChangesPreserveNativeCarrier(){Session94Kato.Result r=LocalCarrierDescentTheory.glued(LocalCarrierDescentTheory.atlas(),null);Session94Field K=r.K;List<RationalComplex[][][]> B=new ArrayList<>(),G=new ArrayList<>();for(int v=0;v<r.g.L.size();v++){RationalComplex[][][] b=K.idM(5);b[0][0]=K.of(Qi.of(2,0));b[1][1]=K.of(Qi.of(-3,0));b[0][1]=K.of(Qi.of(v+1,0));b[2][3]=K.of(Qi.of(0,v+2));B.add(b);RationalComplex[][][] C=K.lift(Qi.columns(r.g.L.get(v).vecs(),10)),D=K.mulM(C,b),g=K.mulM(K.adj(D),D);G.add(g);RationalComplex[][][] P=K.mulM(D,K.mulM(Session95Wedderburn.inv(K,g),K.adj(D)));assertTrue(K.eqM(P,K.lift(Session94Kato.P(r.g.L.get(v)))));}
+        for(Session94Kato.Edge e:r.edges)if(!e.singular){RationalComplex[][][] U=Session94Kato.restrict(K,Session94Kato.U(K,e),r.g.L.get(e.x),r.g.L.get(e.y)),V=K.mulM(Session95Wedderburn.inv(K,B.get(e.y)),K.mulM(U,B.get(e.x)));assertTrue(K.eqM(K.mulM(K.adj(V),K.mulM(G.get(e.y),V)),G.get(e.x)));assertTrue(K.eqM(K.mulM(Session95Wedderburn.inv(K,V),V),K.idM(5)));}}
+    @Test public void familyPromotionAndMutableCertificateRejected(){IntrinsicCarrierResult r=carrier();Map<String,Object> c=new LinkedHashMap<>(r.certificate());c.put("physical_family_derived",true);IntrinsicCarrierResult bad=new IntrinsicCarrierResult(r.operation(),r.provenance(),r.status(),r.assumptions(),r.sourceQuotes(),c,r.hypotheses());assertFalse(bad.valid());try{r.<Map<String,Object>>list("fibres").get(0).put("rank",3);fail("mutable intrinsic data");}catch(UnsupportedOperationException expected){}}
+}

@@ -1,0 +1,3352 @@
+{
+  "generated_resource_policy": "Only the exact catalog descriptor regenerated from the actual compiled registry may differ from pre-generation Maven snapshots;whole test tree is not claimed unchanged. Java,pom and all other input bytes must match.",
+  "profile": "S101_CURRENT_24_RULE_LOCK_RUNTIME_EXACT_CHECKER_TASK_AND_RELEASE_CONTRACTS",
+  "status": "PASS_SCOPED_FINAL_CONTRACTS",
+  "checks": [
+    {
+      "id": "execution.focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "execution.no_full_promotion.focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "current_executable_source.focused",
+      "pass": true,
+      "detail": "{'groupimp/src/test/resources/mathematics/concrete-catalog.tsv': {'executed_snapshot_sha256': 'f1803c57b8f79ad8a4c44cbab1a59dd85699d15054b2e0cadc6e4c3ca04519fd', 'regenerated_sha256': '4efd5ec7cf7f3a56e50b888da70e6ca41895a87e2f73893a692864797d9f9d59', 'scope': 'generated registry descriptor only;all Java,pom and other source bytes unchanged;whole test tree NOT claimed identical'}}"
+    },
+    {
+      "id": "execution.regressions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "execution.no_full_promotion.regressions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "current_executable_source.regressions",
+      "pass": true,
+      "detail": "{'groupimp/src/test/resources/mathematics/concrete-catalog.tsv': {'executed_snapshot_sha256': 'f1803c57b8f79ad8a4c44cbab1a59dd85699d15054b2e0cadc6e4c3ca04519fd', 'regenerated_sha256': '4efd5ec7cf7f3a56e50b888da70e6ca41895a87e2f73893a692864797d9f9d59', 'scope': 'generated registry descriptor only;all Java,pom and other source bytes unchanged;whole test tree NOT claimed identical'}}"
+    },
+    {
+      "id": "execution.independent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "execution.no_full_promotion.independent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "current_executable_source.independent",
+      "pass": true,
+      "detail": "all recorded source bytes unchanged"
+    },
+    {
+      "id": "execution.controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "execution.no_full_promotion.controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "current_executable_source.controls",
+      "pass": true,
+      "detail": "all recorded source bytes unchanged"
+    },
+    {
+      "id": "execution.mutations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "execution.no_full_promotion.mutations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "current_executable_source.mutations",
+      "pass": true,
+      "detail": "{'groupimp/src/test/resources/mathematics/concrete-catalog.tsv': {'executed_snapshot_sha256': 'f1803c57b8f79ad8a4c44cbab1a59dd85699d15054b2e0cadc6e4c3ca04519fd', 'regenerated_sha256': '4efd5ec7cf7f3a56e50b888da70e6ca41895a87e2f73893a692864797d9f9d59', 'scope': 'generated registry descriptor only;all Java,pom and other source bytes unchanged;whole test tree NOT claimed identical'}}"
+    },
+    {
+      "id": "maven.complete_selection.focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "maven.actual_totals.focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "maven.complete_selection.regressions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "maven.actual_totals.regressions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "maven.all_established13",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "catalog.actual_post_generation_method",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "catalog.actual_post_generation_trees",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "governance.actual_prompt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "governance.exact24_ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rule.literal.R197",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rule.literal.R198",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rule.literal.R199",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rule.literal.R200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rule.literal.R201",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rule.literal.R202",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rule.literal.R203",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rule.literal.R204",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rule.literal.R205",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rule.literal.R206",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rule.literal.R207",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "rule.literal.R208",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lock.literal.C61",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lock.literal.C62",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lock.literal.C63",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lock.literal.C64",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lock.literal.C65",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lock.literal.C66",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lock.literal.C67",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lock.literal.C68",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lock.literal.C69",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lock.literal.C70",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lock.literal.C71",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lock.literal.C72",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "governance.all24_runtime_contracts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "R197.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R197.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R198.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R198.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R199.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R199.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R200.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R200.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R201.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R201.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R202.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R202.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R203.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R203.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R204.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R204.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R205.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R205.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R206.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R206.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R207.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R207.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R208.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "R208.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C61.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C61.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C62.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C62.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C63.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C63.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C64.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C64.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C65.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C65.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C66.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C66.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C67.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C67.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C68.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C68.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C69.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C69.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C70.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C70.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C71.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C71.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C72.positive_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "C72.negative_contract_methods",
+      "pass": true,
+      "detail": "actual methods in current-source Maven suites;native absence is not a fabricated native positive"
+    },
+    {
+      "id": "ledger.exact170",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.unique_assertions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8231",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8232",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8233",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8234",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8235",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8236",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8237",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8238",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8239",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8240",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8241",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8242",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8243",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8244",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8245",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8246",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8247",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8248",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8249",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8250",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8251",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8252",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8253",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8254",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8255",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8257",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8258",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8259",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8260",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8261",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8262",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8263",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8264",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8265",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8266",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8267",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8268",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8269",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8270",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8271",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8272",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8273",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8274",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8275",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8276",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8277",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8278",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8279",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8280",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8281",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8282",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8283",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8284",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8285",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8286",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8287",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8288",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8289",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8290",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8291",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8292",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8293",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8294",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8295",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8296",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8297",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8298",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8299",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8300",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8301",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8302",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8303",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8304",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8305",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8306",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8307",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8308",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8309",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8310",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8311",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8312",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8313",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8314",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8315",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8316",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8317",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8318",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8319",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8320",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8321",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8322",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8323",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8324",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8325",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8326",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8327",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8328",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8329",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8330",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8331",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8332",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8333",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8334",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8335",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8336",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8337",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8338",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8339",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8340",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8341",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8342",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8343",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8344",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8345",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8346",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8347",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8348",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8349",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8350",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8351",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8352",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8353",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8354",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8355",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8356",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8357",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8358",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8359",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8360",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8361",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8362",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8363",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8364",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8365",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8366",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8367",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8368",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8369",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8370",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8371",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8372",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8373",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8374",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8375",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8376",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8377",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8378",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8379",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8380",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8381",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8382",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8383",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8384",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8385",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8386",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8387",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8388",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8389",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8390",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8391",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8392",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8393",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8394",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8395",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8396",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8397",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8398",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8399",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger.digest.T8400",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.required24",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.foundations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.frame_occupancy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.spectral",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.algebraic_spectral",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.reset_state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.polynomial_identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.queue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.p7_matrices",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.p7_paths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.p7_orientation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.p7_transporters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.p7_q",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.p7_qdescent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.p7_carrier",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.fermionic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.cross_stream",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.fermionic-input-absence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.supplied-finite-spectral",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.reset-component-records",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.polynomial-constraint-modules",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.reset-rank-admission",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.current-flow-structure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "independent.p7-addressed-intertwiners",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/audit_b3_sources101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/build_b5_manifest101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/build_b6_manifest101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/capture_b5_exports101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_algebraic_spectral101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_b3_firewall101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_cross_stream101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_current_flow101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_fermionic101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_fermionic_input_absence101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_history_domain101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_independent101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_p7_carrier101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_p7_intertwiner101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_p7_matrices101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_p7_orientation101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_p7_paths101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_p7_q101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_p7_qdescent101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_p7_transporters101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_polynomial_constraint_modules101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_polynomial_reset101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_queue_event101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_reset_component_records101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_reset_rank_admission101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_reset_state101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_spectral_wave101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/check_supplied_spectral101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/checkpoint_b7_implementation101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/coverage101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/finalize_b4_partial101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/finalize_b5_checkpoint101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/finalize_task_records101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/governance_verification101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/normalize_git_zip_modes101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/p7_family_equations101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/p7_unit_incidence101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/reconcile_b3_ledger101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/refresh_b5_governance101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/review_b5_acceptance101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_b4_independent101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_b4_maven101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_b4_mutations101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_b5_python_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_b5_queue_mutations101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_b6_fresh_maven101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_b6_python_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_b6_queue101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_b7_input_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_b7_target101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_final_gate101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_targeted_packet101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/run_targeted_python_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_b6_governance101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_b6_inventory101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_b7_input_absence101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_b8_spectral_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_current_flow_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_final_contract101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_governance_verification101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_maven_launcher101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_p7_family_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_p7_geometry_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_p7_holonomy_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_p7_intertwiner_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_polynomial_module_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_queue_checker101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_reset_component_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_reset_rank_admission_controls101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_spectral_bridge101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/test_unified_verification101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/unified_verification101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/verify_b3_current_v2.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/verify_b4_current_v2.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/verify_b6_semantic_inventory101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/verify_current_v2.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/verify_final_contract101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/verify_isolated_v2.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "checker.current.tools/session101/verify_session101.py",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.independent_binding",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.a3-prerequisites.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/declared_bijection-0-0-0-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-0-0-0-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-1-0-1-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-10-0-10-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-10-1-10-1.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-11-0-11-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-12-0-12-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-13-0-13-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-14-0-14-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-15-0-15-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-2-0-2-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-3-0-3-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-4-0-4-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-5-0-5-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-6-0-6-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-7-0-7-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-8-0-8-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/native_self-9-0-9-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.addressed-intertwiner-raw/not_supplied-0-0-15-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.b3-observations.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.catalog.tsv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.cross-stream.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.current-flow-raw/both-fixture-e2ded69e-fdc8-45d8-9d35-aec2444cc327.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.current-flow-raw/both-split_all-361016f8-c661-4e2a-9143-0fad248ae6d4.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.current-flow-raw/both-strict-a6493ab2-bfcf-4403-8205-fb10e3f51998.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.current-flow-raw/compactification-fixture-11f72c8f-0a82-4a08-b5e7-0df2edb6a73c.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.current-flow-raw/compactification-split_all-278d265e-1aad-43f7-a486-4400779594c6.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.current-flow-raw/compactification-strict-2a4b0fba-0775-4a34-8eb3-9a4664fb20ac.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.current-flow-raw/compactification-strict-8997b347-00b9-471a-aa72-2bee4ce4a9f3.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.current-flow-raw/compactification-strict-e6bbe61a-6445-4e07-b33e-895a9d190b07.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.current-flow-raw/compactification.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.current-flow-raw/p7-strict-136aa1c0-b2d7-4305-9b71-9fb757d99d01.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.current-flow-raw/p7.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/circle-antiperiodic-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/circle-antiperiodic-3.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/circle-antiperiodic-64.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/circle-periodic-0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/circle-periodic-1.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/circle-periodic-4.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/circle-periodic-64.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/conditional-clifford.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/fermionic-descent.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/jgd-input.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/native-route.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/orbifold--1--1.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/orbifold--1-1.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/orbifold-1--1.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.fermionic/orbifold-1-1.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.frame-family.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.intrinsic-carrier.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/a3.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/descent.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/extensions.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/fibre-products.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/glued-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/glued-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/overlaps.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-01-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-01-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-02-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-02-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-03-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-03-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-04-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-04-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-05-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-05-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-06-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-06-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-07-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-07-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-08-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-08-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-09-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-09-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-10-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-10-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-11-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-11-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-12-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-12-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-13-matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.joint/shared-13-paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.matrices.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.orientation.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.paths.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.q-equalisers.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-algebraic-observations.jsonl",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b11-polynomial-modules/module-no-generators.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b11-polynomial-modules/module-no-map.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b11-polynomial-modules/module-no-post.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b11-polynomial-modules/module-nonconstant.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b11-polynomial-modules/module-off-constraint.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b11-polynomial-modules/module-point-only.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b6-corrupted-state.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b6-semantic-observations.jsonl",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b7-fermionic/jgd-input.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b7-fermionic/native-route.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/_actual-operations.tsv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/adjoint-negative.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/dimension8.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/first-order-negative.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/ko0.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/ko1.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/ko2.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/ko3.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/ko4.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/ko5.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/ko6.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/ko7.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/noncommutative-positive.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/order-zero-negative.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/phase-transport-twice.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/phase-transport.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b8-spectral/transport-negative.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/field-absent.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/field-geometry-only.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/field-identity.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/field-matter-changed.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/field-no-post.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/field-point-coincidence.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/field-relabelled.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/field-unaddressed-linear.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/rank-absent.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/rank-absolute-interface.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/rank-block.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/rank-polynomial.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-b9-reset-records/rank-square-interface.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-history-observations.jsonl",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-queue-observations.jsonl",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-rank-admission/cases.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-reset-state-observations.jsonl",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-spectral-observations.jsonl",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.session101-v2-polynomial-reset.jsonl",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "raw.transporters.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "gate.distinct_mode.STRICT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "gate.distinct_mode.SPLIT_ALL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "gate.distinct_mode.FIXTURE",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "gate.actual_current_necessity_audit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.actual_at_least80",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.actual_xml_hash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.xml_generated_count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.xml_executed_count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.xml_statuses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.all_isolated_profiles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.profile_xml.spectral",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.profile_xml.queue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.profile_xml.reset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.profile_xml.p7",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.profile_xml.fermion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.profile_xml.legacy",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.profile_xml.current",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.profile_xml.gate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "controls.not_mislabeled_mutants",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "mutations.actual_release_source_guards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P18.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P18.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P19.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P19.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P20.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P20.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P21.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P21.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P22.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P22.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P23.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P23.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P24.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P24.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P25.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P25.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P26.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P26.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P27.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P27.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P28.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P28.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P29.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P29.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P30.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P30.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P31.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P31.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P32.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P32.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P113.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P113.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P114.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P114.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P115.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P115.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P116.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P116.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P117.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P117.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P118.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P118.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P119.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P119.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P120.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P120.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P121.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P121.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P122.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P122.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P123.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P123.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P124.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P124.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P125.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P125.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P126.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P126.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P127.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P127.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P128.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P128.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P129.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P129.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P130.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P130.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P131.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P131.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P132.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P132.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P133.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P133.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P134.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P134.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P135.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P135.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P136.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P136.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P137.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P137.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P138.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P138.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P139.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P139.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P140.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P140.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P150.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P150.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P151.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P151.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P153.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-CCDR-P153.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P214.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P214.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P215.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P215.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P216.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P216.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P217.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P217.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P218.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P218.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P219.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P219.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P220.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P220.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P635.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P635.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P636.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P636.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P637.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P637.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P638.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P638.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P653.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P653.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P654.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P654.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P655.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P655.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P656.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P656.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P657.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P657.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P658.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P658.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P659.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P659.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P660.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P660.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P661.xml",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "Q101-SYNTHESIS-P661.text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.original.CCDR_v7_10_EN.docx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "source.original.Synthesis_v3_9_EN.docx",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.no_root_monolith",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.no_pax",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "hygiene.tracked_blob_cap",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "passed": 667,
+  "total": 667,
+  "rules": 12,
+  "locks": 12,
+  "actual_current_methods": 503,
+  "release_checked": false,
+  "full_170_acceptance": false,
+  "native_physical_derivation_claimed": false,
+  "CI": "CI_NOT_RUN",
+  "scope": "current-source scoped software/exact-mathematics/absence contracts;not a universal program proof or native physical common-origin theorem"
+}
