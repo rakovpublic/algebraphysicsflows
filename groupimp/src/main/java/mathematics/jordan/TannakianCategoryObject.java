@@ -2,6 +2,7 @@ package mathematics.jordan;
 
 import mathematics.core.MathFailure;
 import mathematics.linear.RationalMatrix;
+import mathematics.linear.RationalVector;
 import mathematics.numbers.Rational;
 import mathematics.numbers.RationalComplex;
 
@@ -165,6 +166,90 @@ public final class TannakianCategoryObject implements java.io.Serializable {
         public static ActualAction gaussian(String parent,String algebra,String basis,List<String> labels,List<RationalComplex[][]> actions,int dim){
             Session94Field K=new Session94Field(Collections.emptyList());List<RationalComplex[][][]> out=new ArrayList<>();for(RationalComplex[][] X:actions)out.add(K.lift(X));return new ActualAction(parent,algebra,basis,Collections.emptyList(),labels,out,dim);
         }
+    }
+    /** A non-forgeable produced fundamental with its actual division-algebra axis,
+     * normalized complex eigenspace and exact field. This is a conditional internal
+     * module, not a fold map, physical axis selector or a spacetime Weyl spectrum. */
+    public static final class DivisionModule implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
+        public enum Kind { OCTONION_STABILIZER, QUATERNION_LEFT }
+        public final Kind kind;
+        public final mathematics.topology.DerivationProvenance provenance=mathematics.topology.DerivationProvenance.CONDITIONAL;
+        public final String premiseOrigin="NEW_CANDIDATE_PREMISE",logicalResult="CONDITIONAL_THEOREM",physicalIdentification="CORE_RELATIVE_MODEL",verification="IMPLEMENTED_UNVERIFIED";
+        public final mathematics.numbers.RationalOctonion octonionAxis;
+        public final mathematics.numbers.RationalQuaternion quaternionAxis;
+        public final Rational normSquared;
+        public final ActualAction ambient, action;
+        private final RationalComplex[][][] embedding, gram;
+        private DivisionModule(Kind k,mathematics.numbers.RationalOctonion o,mathematics.numbers.RationalQuaternion q,Rational n,ActualAction a,RationalComplex[][][] b){
+            kind=k;octonionAxis=o;quaternionAxis=q;normSquared=n;ambient=a;
+            Session94Field K=Session94Field.fromRadicands(a.radicands());embedding=deep(b);gram=K.mulM(K.adj(b),b);action=a.restrictTo(b);
+        }
+        public boolean valid(){return action!=null&&action.valid()&&normSquared.signum()>0&&((kind==Kind.OCTONION_STABILIZER&&octonionAxis!=null&&quaternionAxis==null)||(kind==Kind.QUATERNION_LEFT&&quaternionAxis!=null&&octonionAxis==null));}
+        public RationalComplex[][][] embedding(){return deep(embedding);}
+        public RationalComplex[][][] hermitianGram(){return deep(gram);}
+        private static RationalComplex[][][] deep(RationalComplex[][][] b){RationalComplex[][][] c=new RationalComplex[b.length][][];for(int i=0;i<b.length;i++){c[i]=new RationalComplex[b[i].length][];for(int j=0;j<b[i].length;j++)c[i][j]=b[i][j].clone();}return c;}
+    }
+    static RationalComplex[][] gaussianMatrix(RationalMatrix m){RationalComplex[][] z=Qi.zero(m.rows(),m.columns());for(int i=0;i<m.rows();i++)for(int j=0;j<m.columns();j++)z[i][j]=Qi.of(m.get(i,j));return z;}
+    private static void boundedAxisNorm(Rational n){if(n.signum()<=0||n.numerator().bitLength()>24||n.denominator().bitLength()>24)throw MathFailure.invalid("nonzero axis with norm numerator/denominator at most24 bits required; exact normalization field recorded");}
+    /** Restrict to the +i eigenspace of the normalized complex structure. For
+     * octonions the REAL complement to span{1,u} is imposed explicitly: L_u also
+     * rotates span{1,u}, so a nonzero eigenvalue alone would incorrectly retain
+     * an additional complex singlet. Quaternion modules use the full real H. */
+    private static DivisionModule divisionModule(DivisionModule.Kind kind,mathematics.numbers.RationalOctonion u,mathematics.numbers.RationalQuaternion q,RationalMatrix J,List<RationalMatrix> generators){
+        Rational n=u!=null?u.normSquared():q.normSquared();boundedAxisNorm(n);List<Rational> rs=Collections.singletonList(n);Session94Field K=Session94Field.fromRadicands(rs);
+        List<String> labels=new ArrayList<>();List<RationalComplex[][][]> gs=new ArrayList<>();for(int i=0;i<generators.size();i++){labels.add((u!=null?"D":"L")+i);gs.add(K.lift(gaussianMatrix(generators.get(i))));}
+        String parent=(u!=null?"actual-octonion-axis:"+u:"actual-right-quaternion-axis:"+q);
+        ActualAction a=new ActualAction(parent,parent,"division-algebra real coefficient basis, extended to K",rs,labels,gs,J.rows());
+        RationalComplex[][][] equation=K.subM(K.lift(gaussianMatrix(J)),K.scaleM(K.idM(J.rows()),K.scale(K.sqrt(n),Qi.I)));
+        if(u!=null){RationalComplex[][][] constrained=K.zeroM(J.rows()+2,J.rows());for(int i=0;i<J.rows();i++)for(int j=0;j<J.rows();j++)constrained[i][j]=equation[i][j];constrained[J.rows()][0]=K.one();for(int j=0;j<J.rows();j++)constrained[J.rows()+1][j]=K.of(Qi.of(u.coordinate(j)));equation=constrained;}
+        List<RationalComplex[][]> ker=K.kernel(equation,J.rows());if(ker.isEmpty())throw MathFailure.invalid("empty complex eigenspace");RationalComplex[][][] B=K.zeroM(J.rows(),ker.size());
+        for(int j=0;j<ker.size();j++)for(int i=0;i<J.rows();i++)B[i][j]=ker.get(j)[i];
+        return new DivisionModule(kind,u,q,n,a,B);
+    }
+    public static DivisionModule octonionFundamental(mathematics.numbers.RationalOctonion u){
+        if(u==null||u.realPart().signum()!=0)throw MathFailure.invalid("nonzero imaginary octonion required");boundedAxisNorm(u.normSquared());
+        return divisionModule(DivisionModule.Kind.OCTONION_STABILIZER,u,null,u.leftMultiplicationMatrix(),mathematics.numbers.RationalOctonionDerivations.stabilizerOf(u));
+    }
+    public static DivisionModule quaternionFundamental(mathematics.numbers.RationalQuaternion r){
+        if(r==null||r.real.signum()!=0)throw MathFailure.invalid("nonzero imaginary right quaternion structure required");boundedAxisNorm(r.normSquared());
+        List<RationalMatrix> left=Arrays.asList(mathematics.numbers.RationalQuaternion.I.leftMultiplicationMatrix(),mathematics.numbers.RationalQuaternion.J.leftMultiplicationMatrix(),mathematics.numbers.RationalQuaternion.K.leftMultiplicationMatrix());
+        return divisionModule(DivisionModule.Kind.QUATERNION_LEFT,null,r,r.rightMultiplicationMatrix(),left);
+    }
+    public static final class OctonionOverlapRequest implements java.io.Serializable {
+        private static final long serialVersionUID=1L;public final DivisionModule source,target;private final RationalMatrix automorphism;
+        public OctonionOverlapRequest(DivisionModule a,DivisionModule b,RationalMatrix g){source=a;target=b;automorphism=g;}
+        public boolean valid(){return source!=null&&target!=null&&source.valid()&&target.valid()&&source.kind==DivisionModule.Kind.OCTONION_STABILIZER&&target.kind==source.kind&&automorphism!=null&&automorphism.rows()==8&&automorphism.columns()==8;}
+    }
+    public static final class OctonionOverlap implements java.io.Serializable {
+        private static final long serialVersionUID=1L;public final OctonionOverlapRequest parents;public final List<Rational> radicands;private final RationalComplex[][][] transport,ambient;
+        private OctonionOverlap(OctonionOverlapRequest q,List<Rational> r,RationalComplex[][][] t,RationalComplex[][][] g){parents=q;radicands=Collections.unmodifiableList(r);transport=t;ambient=g;}
+        public boolean valid(){return parents.valid();}public RationalComplex[][][] transport(){return DivisionModule.deep(transport);}public RationalComplex[][][] ambient(){return DivisionModule.deep(ambient);}
+    }
+    public static OctonionOverlap octonionOverlap(OctonionOverlapRequest q){
+        if(q==null||!q.valid())throw MathFailure.invalid("actual produced colour modules and eight-dimensional overlap required");RationalMatrix G=q.automorphism;
+        List<mathematics.numbers.RationalOctonion> basis=new ArrayList<>();for(int i=0;i<8;i++){Rational[] x=new Rational[8];Arrays.fill(x,Rational.ZERO);x[i]=Rational.ONE;basis.add(new mathematics.numbers.RationalOctonion(x));}
+        java.util.function.Function<mathematics.numbers.RationalOctonion,mathematics.numbers.RationalOctonion> apply=x->{RationalVector v=G.multiply(new RationalVector(x.components().toArray(new Rational[0])));List<Rational> a=new ArrayList<>();for(int i=0;i<8;i++)a.add(v.get(i));return new mathematics.numbers.RationalOctonion(a.toArray(new Rational[0]));};
+        if(!apply.apply(mathematics.numbers.RationalOctonion.ONE).equals(mathematics.numbers.RationalOctonion.ONE)||!apply.apply(q.source.octonionAxis).equals(q.target.octonionAxis))throw MathFailure.invalid("overlap must preserve the algebra unit and carry the ACTUAL source axis to target");
+        for(mathematics.numbers.RationalOctonion x:basis)for(mathematics.numbers.RationalOctonion y:basis)if(!apply.apply(x.multiply(y)).equals(apply.apply(x).multiply(apply.apply(y))))throw MathFailure.invalid("overlap does not preserve octonion multiplication");
+        List<Rational> rs=new ArrayList<>(q.source.action.radicands());rs.addAll(q.target.action.radicands());Session94Field K=Session94Field.fromRadicands(rs),S=Session94Field.fromRadicands(q.source.action.radicands()),T=Session94Field.fromRadicands(q.target.action.radicands());RationalComplex[][][] g=K.lift(gaussianMatrix(G));if(!K.eqM(K.mulM(K.adj(g),g),K.idM(8)))throw MathFailure.invalid("compact product automorphism must preserve the actual norm");
+        RationalComplex[][][] a=ExteriorModuleFamily.extendField(S,K,q.source.embedding()),b=ExteriorModuleFamily.extendField(T,K,q.target.embedding()),ga=K.mulM(g,a),left=K.mulM(Session95Wedderburn.inv(K,K.mulM(K.adj(b),b)),K.adj(b)),t=K.mulM(left,ga);
+        if(!K.eqM(K.mulM(b,t),ga)||K.isZero(K.det(t)))throw MathFailure.invalid("actual complex orbit-module overlap does not intertwine");RationalComplex[][][] hs=ExteriorModuleFamily.extendField(S,K,q.source.hermitianGram()),ht=ExteriorModuleFamily.extendField(T,K,q.target.hermitianGram());if(!K.eqM(K.mulM(K.adj(t),K.mulM(ht,t)),hs))throw MathFailure.invalid("actual overlap metric square failed");return new OctonionOverlap(q,rs,t,g);
+    }
+    public static final class OrbitReductionRequest implements java.io.Serializable {
+        private static final long serialVersionUID=1L;public final List<OctonionOverlap> overlaps;
+        public OrbitReductionRequest(List<OctonionOverlap> x){overlaps=x==null?Collections.emptyList():Collections.unmodifiableList(new ArrayList<>(x));}
+        public boolean valid(){if(overlaps.isEmpty())return false;for(OctonionOverlap x:overlaps)if(x==null||!x.valid())return false;return true;}
+    }
+    public static final class OrbitReduction implements java.io.Serializable {
+        private static final long serialVersionUID=1L;public final OrbitReductionRequest parents;public final int vertices,overlaps,checkedTriangles;public final String scope="supplied nonzero orbit sections and multiplication-preserving overlaps only; no physical fold selector";
+        private OrbitReduction(OrbitReductionRequest q,int n,int t){parents=q;vertices=n;overlaps=q.overlaps.size();checkedTriangles=t;}public boolean valid(){return parents.valid()&&vertices>0;}
+    }
+    public static OrbitReduction orbitReduction(OrbitReductionRequest q){
+        if(q==null||!q.valid())throw MathFailure.invalid("actual nonempty supplied overlap diagram required");Set<DivisionModule> vertices=Collections.newSetFromMap(new IdentityHashMap<DivisionModule,Boolean>());List<Rational> rs=new ArrayList<>();for(OctonionOverlap a:q.overlaps){vertices.add(a.parents.source);vertices.add(a.parents.target);rs.addAll(a.radicands);}Session94Field K=Session94Field.fromRadicands(rs);int triangles=0;
+        for(OctonionOverlap a:q.overlaps)for(OctonionOverlap b:q.overlaps)if(a.parents.target==b.parents.source)for(OctonionOverlap c:q.overlaps)if(c.parents.source==a.parents.source&&c.parents.target==b.parents.target){
+            RationalComplex[][][] x=ExteriorModuleFamily.extendField(Session94Field.fromRadicands(a.radicands),K,a.transport),y=ExteriorModuleFamily.extendField(Session94Field.fromRadicands(b.radicands),K,b.transport),z=ExteriorModuleFamily.extendField(Session94Field.fromRadicands(c.radicands),K,c.transport);if(!K.eqM(K.mulM(y,x),z))throw MathFailure.invalid("supplied overlap triangle violates the actual module cocycle");triangles++;}
+        return new OrbitReduction(q,vertices.size(),triangles);
     }
     public static final class BranchingRequest implements java.io.Serializable {
         private static final long serialVersionUID=1L;public final ActualAction source;public final List<ActualAction> simples;

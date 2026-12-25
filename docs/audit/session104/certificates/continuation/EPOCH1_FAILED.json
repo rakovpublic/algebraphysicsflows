@@ -1,0 +1,35 @@
+{
+  "epoch": "CONTINUATION_MAVEN1",
+  "status": "FAILED",
+  "tested_commit": "ddc61bb8b0fec668fd92e9b32661c675c878deaa",
+  "tests": 36,
+  "failures": 0,
+  "errors": 1,
+  "skipped": 0,
+  "classes": [
+    {
+      "name": "mathematics.jordan.Session103ActualActionTest",
+      "tests": "11",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "mathematics.jordan.Session104ConstructiveTest",
+      "tests": "24",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "mathematics.jordan.Session104ContinuationTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "1",
+      "skipped": "0"
+    }
+  ],
+  "failure": "New comparison passed a sixteen-component even spinor to the native thirty-two-component annihilator constructor; original35 controls pass. Correct by the canonical zero-odd embedding before Lof, retaining both actual oriented parent spinors.",
+  "independent": "UNRUN",
+  "log_sha256": "9c7789f6b734e2bbff94c54942866d88531b598729d598c21b6797ecbef7ec9f"
+}

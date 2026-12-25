@@ -113,6 +113,111 @@ public final class Session89Local {
         RationalComplex[][] Trev = even(Qi.mul(gamma32(w5), gamma32(w4))), Tneg = even(Qi.mul(gamma32(Qi.scale(w4, Qi.ONE.negate())), gamma32(w5)));
         e.orderSign = Qi.equal(Trev, Qi.scale(T, Qi.ONE.negate())); e.signFlip = Qi.equal(Tneg, Qi.scale(T, Qi.ONE.negate())); }
 
+    /** Immutable current reconstruction of ONE actual native edge. No global A1/P7
+     * identification is inferred, and no orientation is selected by this producer. */
+    public static final class LocalAction implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
+        public final int complex,x,y,orientation,intersectionDimension,leviDimension,centreDimension;
+        public final mathematics.topology.DerivationProvenance provenance=mathematics.topology.DerivationProvenance.CONDITIONAL;
+        public final String premiseOrigin="SOURCE_STATED + retained imported/formal B89 premises",logicalResult="CONDITIONAL_THEOREM",physicalIdentification="NOT_IDENTIFIED",verification="IMPLEMENTED_UNVERIFIED";
+        public final String context="B89_scoped: X10;X22[I86];X23b[I86];X23a[AD76 definition Variant A];X_TENSOR_alg[I88,AD90];HC_P7[AD54]";
+        public final String scope="CONDITIONAL_THEOREM; recovered oriented A1 local module; NOT_IDENTIFIED with physical P7 or spacetime Weyl spectrum";
+        public final TannakianCategoryObject.ActualAction action;
+        public final List<Integer> idealDimensions,rootCounts;
+        public final List<List<Integer>> cartanMatrices;
+        public final Rational gravityTrace,cubicTrace;
+        private final int[][] sectors;
+        private final RationalComplex[] source,target;
+        private final RationalComplex[][] charge;
+        private LocalAction(Edge e,BiCayleyStandardModelChain c,List<Integer> ds,List<Integer> roots,List<List<Integer>> cartans,RationalComplex[][] Y){
+            complex=e.ci;x=e.x;y=e.y;orientation=e.reversed?1:0;intersectionDimension=cap(Session88Clifford.Lof(e.px),Session88Clifford.Lof(e.py)).dim();leviDimension=e.lcDim;centreDimension=e.zDim;
+            source=e.a.p16.clone();target=e.b.p16.clone();charge=copyMatrix(Y);idealDimensions=Collections.unmodifiableList(ds);rootCounts=Collections.unmodifiableList(roots);cartanMatrices=Collections.unmodifiableList(cartans);
+            List<RationalComplex[][]> gs=new ArrayList<>(c.gDoublePrime);List<String> names=new ArrayList<>();for(int i=0;i<gs.size();i++)names.add("cut-generator:"+i);gs.add(Qi.scale(Y,Qi.I));names.add("primitive-central-character");
+            action=TannakianCategoryObject.ActualAction.gaussian("native-S88-edge:"+e.ci+":"+e.x+":"+e.y+":orientation:"+orientation+":"+context,"recovered-oriented-A1-cut:"+e.ci+":"+e.x+":"+e.y+":"+orientation,"S+ even-subset Clifford basis; recovered native parents",names,gs,NP);
+            List<int[]> ss=new ArrayList<>();for(int i=0;i<3;i++)for(int j=0;j<3;j++)if(e.jointDim[i][j]>0)ss.add(new int[]{i,j,e.jointDim[i][j],e.yPrim[3*i+j]});sectors=ss.toArray(new int[0][]);gravityTrace=re(Qi.trace(Y));cubicTrace=re(Qi.trace(Qi.mul(Qi.mul(Y,Y),Y)));
+        }
+        public boolean valid(){return action.valid()&&intersectionDimension==3&&source.length==NP&&target.length==NP;}
+        public int[][] sectors(){int[][] a=new int[sectors.length][];for(int i=0;i<a.length;i++)a[i]=sectors[i].clone();return a;}
+        public RationalComplex[][] chargeOperator(){return copyMatrix(charge);}
+        public RationalComplex[] sourceSpinor(){return source.clone();} public RationalComplex[] targetSpinor(){return target.clone();}
+        private static RationalComplex[][] copyMatrix(RationalComplex[][] a){RationalComplex[][] b=new RationalComplex[a.length][];for(int i=0;i<a.length;i++)b[i]=a[i].clone();return b;}
+    }
+    /** Existing source addresses, NOT a new selector. Each row is [complex,x,y]. */
+    public static int[][] nativeEdgeAddresses(){List<int[]> edges=Session88Clifford.edges();int[][] a=new int[edges.size()][];for(int i=0;i<a.length;i++)a[i]=edges.get(i).clone();return a;}
+    public static LocalAction reconstructAction(RationalVector v){
+        int[] a=ints(v,"a1-edge-action takes [complex,x,y,orientation0/1]");need(a.length==4&&(a[3]==0||a[3]==1),"actual A1 edge address and explicit orientation0/1 required");
+        boolean found=false;for(int[] e:Session88Clifford.edges())if(e[0]==a[0]&&e[1]==a[1]&&e[2]==a[2])found=true;need(found,"address must be an actual native S88 A1 edge, not a dimension match");
+        Edge e=edge(a[0],a[1],a[2],a[3]==1);BiCayleyStandardModelChain c=BiCayleyStandardModelChain.ofModel(Session88Clifford.kS(),e.a.p16,e.b.p16,e.a.peirce,e.b.peirce,Qi.identity(NP));
+        List<Integer> ds=new ArrayList<>(),counts=new ArrayList<>();List<List<Integer>> cartans=new ArrayList<>();
+        for(List<RationalComplex[][]> I:Session88Flow.ideals(c)){
+            Roots r=null;for(int[] s:c.sectors()){if(s[2]*s[2]-1!=realRank(I))continue;Roots z=roots(I,c.sectorBasis(s[0],s[1]));if(z.fullSu&&z.negDef&&z.simple){r=z;break;}}
+            need(r!=null,"root/compactness certificate on the actual local ideal");ds.add(realRank(I));counts.add(r.nRoots);List<Integer> cc=new ArrayList<>();for(int[] row:r.cartan)for(int z:row)cc.add(z);cartans.add(Collections.unmodifiableList(cc));
+        }
+        RationalComplex[][] Y=Qi.zero(NP,NP);RationalComplex[][][] px=proj(e.a),py=proj(e.b);
+        for(int i=0;i<3;i++)for(int j=0;j<3;j++)Y=Qi.add(Y,Qi.scale(Qi.mul(px[i],py[j]),cq(e.yPrim[3*i+j])));
+        need(inRealSpan(c.gDoublePrime,Qi.scale(Y,Qi.I)),"primitive charge must belong to the SAME computed cut action");need(c.sectorsInvariant(),"actual joint sectors must be invariant");
+        return new LocalAction(e,c,ds,counts,cartans,Y);
+    }
+    /** An explicit, choice-dependent comparison, not a source-selected physical map.
+     * The native pure-spinor vacuum and its intersection-adapted Witt frame define
+     * a Fock isomorphism. Actual metric Gram-Schmidt identifies the produced colour
+     * and quaternion fundamentals with that frame; every transported generator
+     * must then belong to the recovered native cut algebra. */
+    public static final class ComparisonRequest implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
+        public final LocalAction edge; public final ExteriorModuleFamily family;
+        public ComparisonRequest(LocalAction e,ExteriorModuleFamily f){edge=e;family=f;}
+        public boolean valid(){return edge!=null&&edge.valid()&&family!=null&&family.valid()&&family.characterLatticeParent!=null&&family.parents.characters.vacuum==ExteriorModuleFamily.Vacuum.ORDINARY_UNIT&&family.parents.characters.a().size()==1;}
+    }
+    public static final class ModuleComparison implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
+        public final ComparisonRequest parents;
+        public final TannakianCategoryObject.ActualAction source,alignedNative;
+        public final List<Integer> nativeBasisIndices;
+        public final int imageDimension,characterSign;
+        public final String scope="EXPLICIT_CHOICE_DEPENDENT_MODULE_ISOMORPHISM; adapted Witt/metric frames; not a native fold-to-module functor or a physical identification";
+        private final RationalComplex[][][] intertwiner,coefficients,fock,frame;
+        private ModuleComparison(ComparisonRequest p,TannakianCategoryObject.ActualAction a,TannakianCategoryObject.ActualAction b,List<Integer> ids,RationalComplex[][][] t,RationalComplex[][][] co,RationalComplex[][][] s,RationalComplex[][][] g,int sign){parents=p;source=a;alignedNative=b;nativeBasisIndices=Collections.unmodifiableList(ids);imageDimension=ids.size();intertwiner=t;coefficients=co;fock=s;frame=g;characterSign=sign;}
+        public boolean valid(){return parents.valid()&&source.valid()&&alignedNative.valid()&&imageDimension>0;}
+        private RationalComplex[][][] copy(RationalComplex[][][] a){RationalComplex[][][] b=new RationalComplex[a.length][][];for(int i=0;i<a.length;i++){b[i]=new RationalComplex[a[i].length][];for(int j=0;j<a[i].length;j++)b[i][j]=a[i][j].clone();}return b;}
+        public RationalComplex[][][] intertwiner(){return copy(intertwiner);} public RationalComplex[][][] nativeCoefficients(){return copy(coefficients);}
+        public RationalComplex[][][] nativeFockMap(){return copy(fock);} public RationalComplex[][][] fundamentalFrame(){return copy(frame);}
+    }
+    private static final class MetricFrame {RationalComplex[][][] basis;List<Rational> norms=new ArrayList<>();}
+    private static MetricFrame metricFrame(Session94Field K,RationalComplex[][][] h){
+        int n=h.length;MetricFrame f=new MetricFrame();f.basis=K.zeroM(n,n);
+        for(int j=0;j<n;j++){RationalComplex[][][] v=K.zeroM(n,1);v[j][0]=K.one();
+            for(int k=0;k<j;k++){RationalComplex[][][] u=K.zeroM(n,1);for(int i=0;i<n;i++)u[i][0]=f.basis[i][k];RationalComplex[] z=K.mulM(K.adj(u),K.mulM(h,v))[0][0];v=K.subM(v,K.scaleM(u,K.div(z,K.of(Qi.of(f.norms.get(k))))));}
+            RationalComplex[] z=K.mulM(K.adj(v),K.mulM(h,v))[0][0];need(K.inQi(z)&&z[0].imaginary.signum()==0&&z[0].real.signum()>0,"positive rational Gram-Schmidt norm required in this exact comparison domain");f.norms.add(z[0].real);for(int i=0;i<n;i++)f.basis[i][j]=v[i][0];
+        }return f;
+    }
+    public static ModuleComparison compareModules(ComparisonRequest q){
+        need(q!=null&&q.valid(),"actual recovered A1 and lattice-derived ordinary exterior parents required");
+        LocalAction a=q.edge;ExteriorModuleFamily f=q.family;RationalComplex[] vacuum=Qi.zeros(32),second=Qi.zeros(32);RationalComplex[] sp=a.sourceSpinor(),tp=a.targetSpinor();for(int i=0;i<NP;i++){vacuum[Session84Base.EVEN[i]]=sp[i];second[Session84Base.EVEN[i]]=tp[i];}Sp L=Session88Clifford.Lof(vacuum),N=cap(L,Session88Clifford.Lof(second));
+        List<RationalComplex[]> fs=new ArrayList<>(Session88Clifford.gs(N.vecs()));for(RationalComplex[] v:L.b)fs.add(v);fs=Session88Clifford.gs(fs);int n=fs.size(),nc=N.dim();
+        need(n==f.fundamental.dimension&&nc==f.parents.colour.action.dimension&&n-nc==f.parents.weak.action.dimension,"actual intersection/factor dimensions must agree before comparison");
+        Rational vacuumNorm=re(herm(vacuum,vacuum));
+        List<RationalComplex[][]> creators=new ArrayList<>();List<Rational> d=new ArrayList<>();for(RationalComplex[] v:fs){RationalComplex[][] C=gamma32(sigma(v));creators.add(C);RationalComplex[] w=Qi.apply(C,vacuum);d.add(re(herm(w,w)).divide(vacuumNorm));}
+        List<RationalComplex[]> columns=new ArrayList<>();for(int k=0;k<=n;k+=2)for(int[] subset:Session95Holonomy.subsets(n,k)){RationalComplex[] w=vacuum.clone();for(int j=subset.length-1;j>=0;j--)w=Qi.apply(creators.get(subset[j]),w);RationalComplex[] ev=Qi.zeros(NP);for(int i=0;i<NP;i++)ev[i]=w[Session84Base.EVEN[i]];columns.add(ev);}
+        RationalComplex[][] raw=Qi.columns(columns,NP);need(Qi.rank(raw)==NP,"native adapted Fock columns must give a full isomorphism");
+        List<Rational> rs=new ArrayList<>(f.even.radicands());Session94Field old=Session94Field.fromRadicands(rs);
+        TannakianCategoryObject.DivisionModule[] factors={f.parents.colour,f.parents.weak};List<MetricFrame> frames=new ArrayList<>();int off=0;
+        for(TannakianCategoryObject.DivisionModule p:factors){Session94Field pk=Session94Field.fromRadicands(p.action.radicands());MetricFrame mf=metricFrame(old,ExteriorModuleFamily.extendField(pk,old,p.hermitianGram()));frames.add(mf);for(int j=0;j<mf.norms.size();j++)rs.add(mf.norms.get(j).divide(d.get(off+j)));off+=mf.norms.size();}
+        Session94Field K=Session94Field.fromRadicands(rs);need(K.k<=6,"comparison coefficient extension bound six independent radicals");List<Rational> field=new ArrayList<>();for(java.math.BigInteger p:K.p)field.add(Rational.of(p));RationalComplex[][][] P=K.zeroM(n,n),H=K.zeroM(n,n);off=0;
+        for(int z=0;z<factors.length;z++){MetricFrame mf=frames.get(z);RationalComplex[][][] inv=Session95Wedderburn.inv(K,ExteriorModuleFamily.extendField(old,K,mf.basis));TannakianCategoryObject.DivisionModule dm=factors[z];Session94Field pk=Session94Field.fromRadicands(dm.action.radicands());RationalComplex[][][] h=ExteriorModuleFamily.extendField(pk,K,dm.hermitianGram());
+            for(int i=0;i<mf.norms.size();i++)for(int j=0;j<mf.norms.size();j++){P[off+i][off+j]=K.mul(K.sqrt(mf.norms.get(i).divide(d.get(off+i))),inv[i][j]);H[off+i][off+j]=h[i][j];}off+=mf.norms.size();}
+        List<RationalComplex[][][]> wedges=new ArrayList<>(),metrics=new ArrayList<>();for(int k=0;k<=n;k+=2){wedges.add(Session95Holonomy.wedge(K,P,k));metrics.add(Session95Holonomy.wedge(K,H,k));}
+        RationalComplex[][][] S=K.lift(raw),T=K.mulM(S,Session95Holonomy.blockDiag(K,wedges)),Ti=Session95Wedderburn.inv(K,T),hEven=Session95Holonomy.blockDiag(K,metrics);
+        need(K.eqM(K.mulM(K.adj(T),T),K.scaleM(hEven,K.of(Qi.of(vacuumNorm)))),"native Fock comparison must preserve the actual Hermitian structure up to vacuum norm");
+        List<RationalComplex[][][]> nativeAll=ExteriorModuleFamily.rebase(a.action,K),basis=new ArrayList<>();List<Integer> ids=new ArrayList<>();
+        for(int i=0;i<nativeAll.size();i++){List<RationalComplex[][]> rows=new ArrayList<>();for(RationalComplex[][][] X:basis)rows.add(K.flat(X));rows.add(K.flat(nativeAll.get(i)));if(K.rank(rows)>basis.size()){basis.add(nativeAll.get(i));ids.add(i);}}
+        RationalComplex[][][] B=K.zeroM(NP*NP,basis.size());for(int j=0;j<basis.size();j++){RationalComplex[][] v=K.flat(basis.get(j));for(int i=0;i<v.length;i++)B[i][j]=v[i];}
+        RationalComplex[][][] left=K.mulM(Session95Wedderburn.inv(K,K.mulM(K.adj(B),B)),K.adj(B));List<RationalComplex[][][]> src=ExteriorModuleFamily.rebase(f.even,K),dst=new ArrayList<>();RationalComplex[][][] coeff=K.zeroM(basis.size(),src.size());
+        List<RationalComplex[][]> independent=new ArrayList<>();for(int g=0;g<src.size();g++){RationalComplex[][][] Y=K.mulM(T,K.mulM(src.get(g),Ti)),v=K.zeroM(NP*NP,1);RationalComplex[][] flat=K.flat(Y);for(int i=0;i<flat.length;i++)v[i][0]=flat[i];RationalComplex[][][] co=K.mulM(left,v);need(K.eqM(K.mulM(B,co),v),"transported division generator must be in the ACTUAL recovered native cut action");for(int i=0;i<co.length;i++){need(K.eq(co[i][0],K.conj(co[i][0])),"native compact Lie coordinates must be real");coeff[i][g]=co[i][0];}dst.add(Y);independent.add(K.flat(Y));}
+        need(K.rank(independent)==basis.size(),"comparison must exhaust the whole recovered native cut algebra, not only embed a dimension-matched subspace");RationalComplex[][][] charge=K.lift(Qi.scale(a.chargeOperator(),Qi.I)),central=dst.get(dst.size()-1);int sign=K.eqM(central,charge)?1:K.eqM(central,K.scaleM(charge,K.of(Qi.ONE.negate())))?-1:0;need(sign!=0,"actual primitive central character must agree up to overall sign");
+        TannakianCategoryObject.ActualAction source=new TannakianCategoryObject.ActualAction(f.even.identity,f.even.algebraId,"actual exterior module extended to comparison field",field,f.even.labels(),src,NP),target=new TannakianCategoryObject.ActualAction(a.action.identity,f.even.algebraId,"native A1 cut, explicitly relabelled by computed real Lie isomorphism",field,f.even.labels(),dst,NP);
+        return new ModuleComparison(q,source,target,ids,T,coeff,S,P,sign);
+    }
     private static List<Edge> EDGES;
     /** Both orientations of all 129 S88 A1 edges (T6214). */
     static synchronized List<Edge> edges() { if (EDGES != null) return EDGES; List<Edge> o = new ArrayList<>(); for (int[] e : Session88Clifford.edges()) { o.add(edge(e[0], e[1], e[2], false)); o.add(edge(e[0], e[1], e[2], true)); } EDGES = o; return o; }

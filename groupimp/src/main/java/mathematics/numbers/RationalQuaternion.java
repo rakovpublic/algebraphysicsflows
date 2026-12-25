@@ -32,6 +32,16 @@ public final class RationalQuaternion implements Serializable {
                 real.multiply(b.j).subtract(i.multiply(b.k)).add(j.multiply(b.real)).add(k.multiply(b.i)),
                 real.multiply(b.k).add(i.multiply(b.j)).subtract(j.multiply(b.i)).add(k.multiply(b.real)));
     }
+    /** Exact regular module operators; right multiplication is an anti-representation:
+     * R_a R_b=R_(ba), whereas L_a L_b=L_(ab). */
+    public RationalMatrix leftMultiplicationMatrix(){return multiplicationMatrix(true);}
+    public RationalMatrix rightMultiplicationMatrix(){return multiplicationMatrix(false);}
+    private RationalMatrix multiplicationMatrix(boolean left){
+        RationalQuaternion[] b={ONE,I,J,K};Rational[][] m=new Rational[4][4];
+        for(int j=0;j<4;j++){RationalQuaternion y=left?multiply(b[j]):b[j].multiply(this);
+            List<Rational> c=y.components();for(int i=0;i<4;i++)m[i][j]=c.get(i);}
+        return new RationalMatrix(m);
+    }
     public RationalQuaternion inverse() {
         Rational norm=normSquared(); if(norm.signum()==0) throw MathFailure.undefined("Quaternion zero has no inverse");
         return conjugate().scale(Rational.ONE.divide(norm));

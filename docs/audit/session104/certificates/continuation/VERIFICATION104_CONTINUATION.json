@@ -1,0 +1,66 @@
+{
+  "session": 104,
+  "epoch": "CONTINUATION_FINAL",
+  "status": "PASS",
+  "tested_commit": "81fdd33056c3c74f32ec4de8e0a211f6896c711a",
+  "production_java_tree": "b4ab41371ff3a6b6fe4ebe909bec99199726983f",
+  "test_java_tree": "b971f54aac4bcbe5897c91cb3781ea0bae9d5c06",
+  "maven": {
+    "tests": 63,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "classes": [
+      {
+        "name": "mathematics.jordan.Session103ActualActionTest",
+        "tests": "11",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      },
+      {
+        "name": "mathematics.jordan.Session104ConstructiveTest",
+        "tests": "24",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      },
+      {
+        "name": "mathematics.jordan.Session104ContinuationTest",
+        "tests": "28",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0"
+      }
+    ],
+    "selectors": [
+      "Session104ContinuationTest",
+      "Session104ConstructiveTest",
+      "Session103ActualActionTest"
+    ],
+    "log_sha256": "ba0d72f738d9b02b5e76de6beff8296c09981f62c7ca49ba48a4a4edeed91170"
+  },
+  "independent": {
+    "status": "PASS",
+    "check_attempts": 4293,
+    "receipt_sha256": "b4925edc11c5451fbe0f37b7203accda2b163e1ab954f372099c0a75272db34a"
+  },
+  "frozen_inputs_unchanged": true,
+  "peer_heads_unchanged": {
+    "session101": "36f25545803054f5606b344cca172b41d6883ff2",
+    "session101_v2": "a3c56d876d97cd6858869eede98dccc8f8bc13b5",
+    "session102": "1d0f3c4b738b326892a96597f17278a11a87027d",
+    "session103": "d314334fa363c62067216cbaab17ebeb9ac444e0"
+  },
+  "failed_epochs_preserved": [
+    "EPOCH1_FAILED.json",
+    "EPOCH2_FAILED.json",
+    "EPOCH3_FAILED.json"
+  ],
+  "process_deviation": "Three continuation corrections/four focused Maven epochs rather than the original one-correction budget; this is disclosed, not counted as adherence. One consolidated independent continuation invocation passed.",
+  "no_full_suite": true,
+  "ci": "NOT_RUN",
+  "push": "NOT_RUN",
+  "physical_native_arrows_new": 0,
+  "historical_denominator": 10
+}

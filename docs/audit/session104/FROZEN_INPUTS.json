@@ -1,0 +1,75 @@
+{
+  "session": 104,
+  "epoch": "PRE_H_FREEZE",
+  "base": "acd2224525406c174dcb61fac4bbed02ff345c51",
+  "files": [
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/RationalOctonionAlgebra.java",
+      "sha256": "2d047ca027f0d6523483b89b960f6cc7ca561e0a407d71b48a095731adf037ff"
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/RationalQuaternionAlgebra.java",
+      "sha256": "43c82d7e2b590c190913cd14974abd08f14fd95fd26dd82db014f2c4dcc08475"
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/TannakianReconstructionAlgebra.java",
+      "sha256": "3d5537e01c7b0aed022cb85b0d16cc056d6b2a70ccf62ca99ce85953a9767773"
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java",
+      "sha256": "2c774a3d7c5817fa455fcdf9fefe6de159516829d52a4e867f42751820509bc8"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/numbers/RationalOctonionDerivations.java",
+      "sha256": "9b6d9c2273f22d08cc3d1adf0a74e39f1bc2c2950d38c5dd9493f9236ccf4284"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/numbers/RationalQuaternion.java",
+      "sha256": "5977204f266c76199d897bada1bccfe79c79cff8abeb5fbdf128ff26c02a77b4"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/TannakianCategoryObject.java",
+      "sha256": "639e24e3184f6e3c9f2e95eb0bbf5141d6032e7430bba6b062c1d259f31e2e94"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/LocalCarrierDescentTheory.java",
+      "sha256": "2a8cefcc61b1c8284189a328538a0f8750c449763a0ba15fb15a836edceb184d"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/Session89Local.java",
+      "sha256": "192affb72c1515abaea2b942b901e0dbe0f27d05e066a1bf27c093c60e6f0314"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/ExteriorModuleFamily.java",
+      "sha256": "42824e0428dab2d7c94879076ef15bd8865e60c4bf6252c3e1b4261e57e2e74d"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/LocalModuleLaws.java",
+      "sha256": "0e63575acef41c0d28f137a19aa942147def6f3f7c51f8277e7a85d9b0fde149"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/Session104TypedGraph.java",
+      "sha256": "55498522639ec0304b4893161c9a93d00ee277ca30efc5c444f11005e8f4955d"
+    },
+    {
+      "path": "groupimp/src/test/java/mathematics/jordan/Session104ConstructiveTest.java",
+      "sha256": "bcba13da39c29aa969700fda85bd55866ec08637c884f3624ed0dc5cc259e525"
+    },
+    {
+      "path": "tools/session104/independent104.py",
+      "sha256": "750d5d1ce11bc3090a0ba11705a0716810b1198e56a1b274a2ce20a5c7babc1d"
+    },
+    {
+      "path": "tools/session104/maven104.sh",
+      "sha256": "3992068256aea8add106373d1f4ccd38c9764ec19ea1cee44b232e73204f59e0"
+    }
+  ],
+  "selectors": [
+    "Session104ConstructiveTest",
+    "Session103ActualActionTest"
+  ],
+  "independent": "tools/session104/independent104.py",
+  "intermediate_gates_run": false,
+  "verification": "IMPLEMENTED_UNVERIFIED",
+  "note": "Runtime result objects do not self-attest a later source-tree gate; external exact-tree receipts bind verified scope."
+}

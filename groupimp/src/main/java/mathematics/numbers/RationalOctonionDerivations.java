@@ -29,7 +29,28 @@ public final class RationalOctonionDerivations {
         if(a<1||a>7||b<1||b>7)throw new IllegalArgumentException("Imaginary octonion basis indices must be 1..7");
         return derivation(basis(a),basis(b));
     }
-    /** Returns eight linearly independent G2 derivations that annihilate l=e4. */
+    /** Complete exact independent inner-derivation span, with no selected axis. */
+    public static List<RationalMatrix> g2Derivations(){
+        List<RationalMatrix> out=new ArrayList<>();
+        for(int a=1;a<=7;a++)for(int b=a+1;b<=7;b++){
+            RationalMatrix d=innerDerivation(a,b);List<RationalMatrix> trial=new ArrayList<>(out);trial.add(d);
+            if(flatten(trial).rank()>out.size())out.add(d);
+        }return Collections.unmodifiableList(out);
+    }
+    /** Actual argument-dependent kernel D(u)=0; zero has the full G2 stabilizer.
+     * Rational points are exact coordinates for the compact-real orbit theorem, not a claim
+     * that G2(Q) is transitive on all real points. Norm is NOT silently set to one. */
+    public static List<RationalMatrix> stabilizerOf(RationalOctonion u){
+        if(u==null||u.realPart().signum()!=0)throw mathematics.core.MathFailure.invalid("imaginary octonion axis required");
+        List<RationalMatrix> ds=g2Derivations();Rational[][] equations=new Rational[8][ds.size()];
+        Rational[] coordinates=new Rational[8];for(int i=0;i<8;i++)coordinates[i]=u.coordinate(i);
+        RationalVector v=new RationalVector(coordinates);
+        for(int j=0;j<ds.size();j++){RationalVector w=ds.get(j).multiply(v);for(int i=0;i<8;i++)equations[i][j]=w.get(i);}
+        List<RationalMatrix> out=new ArrayList<>();
+        for(Rational[] c:nullspace(equations))out.add(linearCombination(ds,c));
+        return Collections.unmodifiableList(out);
+    }
+    /** Returns eight linearly independent G2 derivations that annihilate l=e4. Legacy selected-axis semantics. */
     public static List<RationalMatrix> su3StabilizerCandidates(){
         List<RationalMatrix> basis=new ArrayList<>();for(int a=1;a<=7;a++)for(int b=a+1;b<=7;b++)basis.add(innerDerivation(a,b));
         Rational[][] action=new Rational[8][basis.size()];RationalVector l=new RationalVector(Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.ONE,Rational.ZERO,Rational.ZERO,Rational.ZERO);

@@ -1,0 +1,182 @@
+{
+  "session": 104,
+  "overall_contract": "PARTIAL",
+  "finite_focused_gate": "VERIFIED_IN_RECORDED_SCOPE",
+  "tested_commit": "03a311310d9ab6e205fae410606fc807724f314c",
+  "tested_trees": {
+    "groupimp/src/main/java": "e60c7d61f90d5be8c8177d1743816bd017ce081e",
+    "groupimp/src/test/java": "cc2e62c443efeddf9bafe2d17482217eb9d4e531"
+  },
+  "maven": {
+    "epoch": 2,
+    "exit": 0,
+    "selectors": [
+      "Session104ConstructiveTest",
+      "Session103ActualActionTest"
+    ],
+    "tests": 35,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "classes": [
+      {
+        "name": "mathematics.jordan.Session103ActualActionTest",
+        "tests": "11",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.696"
+      },
+      {
+        "name": "mathematics.jordan.Session104ConstructiveTest",
+        "tests": "24",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "3.547"
+      }
+    ],
+    "log_sha256": "ced0258ee18d496bc14992e060ff832b979478ce1140eb7d2e32739174683d4a",
+    "build_directory": "/tmp/ccdr-s104/build",
+    "warning": "Nonfatal Log4j fallback and existing Java8/UTF8 compiler configuration warnings."
+  },
+  "preceding_failed_epoch": "certificates/EPOCH1_FAILED.json",
+  "grouped_corrections_used": 1,
+  "independent": {
+    "session": 104,
+    "status": "PASS",
+    "check_attempts": 2631,
+    "seconds": 6.129451036453247,
+    "input_matrix_sha256": "867d144ddcb47ad9ab0b0f0e294966174a6cd106f0359e509da2207482f4f240",
+    "independently_checked_scope": [
+      "Exact division products, actual-u kernels/eigenspaces, a nontrivial overlap automorphism and quaternion/S103-half-spin compatibility",
+      "All actual exterior matrices; full a,b,c anomaly polynomial and lattice; mixed abelian polarizations; ordinary Z6 kernel; Spin-cover character ambiguity",
+      "One actual native A1 edge: pure-spinor annihilators, intersection3, compact Levi13, trace cut12, derived11 and same-action primitive character; not an all258-edge rerun or physical chirality proof",
+      "Law covariance, joint fixed-form strata and bounded literal units/raw tensor-algebra correction"
+    ],
+    "failure": null,
+    "unproved_or_unrun": [
+      "global physical A1-to-P7 intertwiner",
+      "all258 A1 edges replay",
+      "physical G2 section and actual complete fold overlaps",
+      "39 old Spin lifts new compatibility squares",
+      "physical Weyl/Dirac/index/family theorem",
+      "full suite/CI/broad mutation campaign"
+    ],
+    "native_physical_arrows_new": 0,
+    "historical_denominator": 10
+  },
+  "frozen_input_binding": [
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/RationalOctonionAlgebra.java",
+      "frozen_sha256": "2d047ca027f0d6523483b89b960f6cc7ca561e0a407d71b48a095731adf037ff",
+      "delivered_sha256": "2d047ca027f0d6523483b89b960f6cc7ca561e0a407d71b48a095731adf037ff",
+      "unchanged": true
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/RationalQuaternionAlgebra.java",
+      "frozen_sha256": "43c82d7e2b590c190913cd14974abd08f14fd95fd26dd82db014f2c4dcc08475",
+      "delivered_sha256": "43c82d7e2b590c190913cd14974abd08f14fd95fd26dd82db014f2c4dcc08475",
+      "unchanged": true
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/TannakianReconstructionAlgebra.java",
+      "frozen_sha256": "3d5537e01c7b0aed022cb85b0d16cc056d6b2a70ccf62ca99ce85953a9767773",
+      "delivered_sha256": "3d5537e01c7b0aed022cb85b0d16cc056d6b2a70ccf62ca99ce85953a9767773",
+      "unchanged": true
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java",
+      "frozen_sha256": "2c774a3d7c5817fa455fcdf9fefe6de159516829d52a4e867f42751820509bc8",
+      "delivered_sha256": "2c774a3d7c5817fa455fcdf9fefe6de159516829d52a4e867f42751820509bc8",
+      "unchanged": true
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/numbers/RationalOctonionDerivations.java",
+      "frozen_sha256": "9b6d9c2273f22d08cc3d1adf0a74e39f1bc2c2950d38c5dd9493f9236ccf4284",
+      "delivered_sha256": "9b6d9c2273f22d08cc3d1adf0a74e39f1bc2c2950d38c5dd9493f9236ccf4284",
+      "unchanged": true
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/numbers/RationalQuaternion.java",
+      "frozen_sha256": "5977204f266c76199d897bada1bccfe79c79cff8abeb5fbdf128ff26c02a77b4",
+      "delivered_sha256": "5977204f266c76199d897bada1bccfe79c79cff8abeb5fbdf128ff26c02a77b4",
+      "unchanged": true
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/TannakianCategoryObject.java",
+      "frozen_sha256": "10d431e3bdfe936e2f67b6da38f772a026924408021723ccc64f532f13c5bc68",
+      "delivered_sha256": "10d431e3bdfe936e2f67b6da38f772a026924408021723ccc64f532f13c5bc68",
+      "unchanged": true
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/LocalCarrierDescentTheory.java",
+      "frozen_sha256": "2a8cefcc61b1c8284189a328538a0f8750c449763a0ba15fb15a836edceb184d",
+      "delivered_sha256": "2a8cefcc61b1c8284189a328538a0f8750c449763a0ba15fb15a836edceb184d",
+      "unchanged": true
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/Session89Local.java",
+      "frozen_sha256": "192affb72c1515abaea2b942b901e0dbe0f27d05e066a1bf27c093c60e6f0314",
+      "delivered_sha256": "192affb72c1515abaea2b942b901e0dbe0f27d05e066a1bf27c093c60e6f0314",
+      "unchanged": true
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/ExteriorModuleFamily.java",
+      "frozen_sha256": "42824e0428dab2d7c94879076ef15bd8865e60c4bf6252c3e1b4261e57e2e74d",
+      "delivered_sha256": "42824e0428dab2d7c94879076ef15bd8865e60c4bf6252c3e1b4261e57e2e74d",
+      "unchanged": true
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/LocalModuleLaws.java",
+      "frozen_sha256": "0e63575acef41c0d28f137a19aa942147def6f3f7c51f8277e7a85d9b0fde149",
+      "delivered_sha256": "0e63575acef41c0d28f137a19aa942147def6f3f7c51f8277e7a85d9b0fde149",
+      "unchanged": true
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/Session104TypedGraph.java",
+      "frozen_sha256": "55498522639ec0304b4893161c9a93d00ee277ca30efc5c444f11005e8f4955d",
+      "delivered_sha256": "55498522639ec0304b4893161c9a93d00ee277ca30efc5c444f11005e8f4955d",
+      "unchanged": true
+    },
+    {
+      "path": "groupimp/src/test/java/mathematics/jordan/Session104ConstructiveTest.java",
+      "frozen_sha256": "bcba13da39c29aa969700fda85bd55866ec08637c884f3624ed0dc5cc259e525",
+      "delivered_sha256": "bcba13da39c29aa969700fda85bd55866ec08637c884f3624ed0dc5cc259e525",
+      "unchanged": true
+    },
+    {
+      "path": "tools/session104/independent104.py",
+      "frozen_sha256": "750d5d1ce11bc3090a0ba11705a0716810b1198e56a1b274a2ce20a5c7babc1d",
+      "delivered_sha256": "750d5d1ce11bc3090a0ba11705a0716810b1198e56a1b274a2ce20a5c7babc1d",
+      "unchanged": true
+    },
+    {
+      "path": "tools/session104/maven104.sh",
+      "frozen_sha256": "3992068256aea8add106373d1f4ccd38c9764ec19ea1cee44b232e73204f59e0",
+      "delivered_sha256": "3992068256aea8add106373d1f4ccd38c9764ec19ea1cee44b232e73204f59e0",
+      "unchanged": true
+    }
+  ],
+  "peer_heads_after": {
+    "session101": "36f25545803054f5606b344cca172b41d6883ff2",
+    "session101_v2": "a3c56d876d97cd6858869eede98dccc8f8bc13b5",
+    "session102": "1d0f3c4b738b326892a96597f17278a11a87027d",
+    "session103": "d314334fa363c62067216cbaab17ebeb9ac444e0"
+  },
+  "preserved_worktree_records": "worktree /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows\nHEAD 36f25545803054f5606b344cca172b41d6883ff2\nbranch refs/heads/session101\n\nworktree /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2\nHEAD a3c56d876d97cd6858869eede98dccc8f8bc13b5\nbranch refs/heads/session101_v2\n\nworktree /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session102\nHEAD 1d0f3c4b738b326892a96597f17278a11a87027d\nbranch refs/heads/session102\nlocked initializing\n\nworktree /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session103\nHEAD d314334fa363c62067216cbaab17ebeb9ac444e0\nbranch refs/heads/session103\n\nworktree /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session104\nHEAD 03a311310d9ab6e205fae410606fc807724f314c\nbranch refs/heads/session104-sol61\nlocked initializing\n\nworktree /tmp/s101v2-public-profile\nHEAD 5dcda20d3b899847d6fbc443cb89f34fb8e7eefc\ndetached\n\n",
+  "all_physical_premises_newly_adopted": [],
+  "physical_identification": "NOT_IDENTIFIED",
+  "native_physical_arrows_new": 0,
+  "historical_denominator": 10,
+  "unrun": [
+    "full suite",
+    "CI",
+    "historical regression ladder",
+    "broad mutation campaign",
+    "all39-loop new weak compatibility squares",
+    "complete native-negative post-fold vertical slice",
+    "independent replay of every actual-parent/core semantic case"
+  ],
+  "scope_note": "Independent2631 is a mathematical/data-variance gate, not evidence that every requested semantic/native-flow control was implemented. Actual-parent and invalid-input controls are included in the focused Java cohort. No build/Surefire output is committed."
+}

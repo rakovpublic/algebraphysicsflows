@@ -1,0 +1,57 @@
+{
+  "record_type": "PRESERVED_SOURCE_QUOTATIONS_FROM_SUPPLIED_AUDIT",
+  "audit_sha256": "cfe3fbd9546ba95270702b8adf5aef85b8b67d68c79e876e352e98153c15fb51",
+  "documents": [
+    {
+      "file": "CCDR_v7_10_EN.docx",
+      "sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+      "document_xml_sha256": "4510a1c3691495cdd5860ac3ee6c155f11b59d144d83fd16f606d90a6599052c",
+      "verified_git_paths": [
+        "CCDR_v7_10_EN.docx"
+      ],
+      "paragraph_index_convention": "1-indexed direct w:body/w:p sequence; joins w:t and m:t; not a Word page or line number",
+      "quoted_paragraphs": [
+        {
+          "paragraph": 20,
+          "text": "χ_k(V, t) ≡ S_total(V, t) / [A_{(k−1)D}(∂V, t) / (4G_k)]"
+        },
+        {
+          "paragraph": 21,
+          "text": "where V is a k-dimensional spatial region at time t, ∂V its (k−1)-dimensional boundary, A_{(k−1)D} the (k−1)-dimensional measure of the boundary, and G_k the Newton constant in the k-dimensional ambient spacetime (with [G_k] = L^{k−2} so that S = A/(4G_k) is dimensionless). When χ_k → 1, the k-dimensional description fails and the state of the region must be re-encoded on its (k−1)-dimensional boundary. Information is not lost, but the manifold on which the state is represented becomes lower-dimensional."
+        },
+        {
+          "paragraph": 22,
+          "text": "Total-entropy decomposition (new in v7.5). S_total has two contributions, with relative weights that depend on k:"
+        },
+        {
+          "paragraph": 23,
+          "text": "S_total(V, t) = ∫_V [ ρ_matter(x, t) + (c_W / G_k) × W_k(x, t) ] d^{k}x"
+        },
+        {
+          "paragraph": 24,
+          "text": "where ρ_matter is the local matter-entropy density (in entropic units) and W_k is the contribution from pure-gravity modes — for k = 4 (3+1D), W_4 vanishes by dimensional accident (the trace-free Weyl tensor in 3+1D has the right number of components to be absorbed into matter entropy via the Hawking–Bekenstein form), but for k ≥ 5 the bulk Weyl-squared invariant W_k = C_k^{ABCD} C_{ABCD}^k contributes meaningfully. The coefficient c_W is an O(1) holographic-anomaly factor (c_W ≈ 1/(8π²) in standard AdS/CFT settings, with O(1) theoretical uncertainty from bulk-geometry dependence). This decomposition is structurally important: it explains why the k = 4 case in standard 3+1D physics looks like a pure matter-entropy criterion (the gravity term is absent in our slice), while the k = 5 → 4 transition that produced our Big Bang sees a non-trivial gravitational contribution to the trigger."
+        }
+      ]
+    },
+    {
+      "file": "Synthesis_v3_9_EN.docx",
+      "sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+      "document_xml_sha256": "1aa993e6a8916378825ed9366cf3901e7fa087f900ec28192fc0f330248c2be3",
+      "verified_git_paths": [
+        "Synthesis_v3_9_EN.docx"
+      ],
+      "paragraph_index_convention": "1-indexed direct w:body/w:p sequence; joins w:t and m:t; not a Word page or line number",
+      "quoted_paragraphs": [
+        {
+          "paragraph": 580,
+          "text": "Cross-check (DA/O programme, P24): independently, the algebra C ⊗ H ⊗ O has automorphism group SU(3) × SU(2) × U(1) up to discrete quotients (Furey 2012/2018). The chain CDT simplex → S₅ → representation theory → C ⊗ H ⊗ O → A = C ⊕ H ⊕ M₃(C) → Connes’ finite space F is the algebraic cross-check on the geometric derivation."
+        },
+        {
+          "paragraph": 637,
+          "text": "What is not derived by the chain even in principle: (i) the choice of finite space F = C ⊕ H ⊕ M₃(C); this is taken as an input from the DA/O programme, with the cross-check provided by C ⊗ H ⊗ O, but the deeper origin of why this specific algebra rather than another remains an open question. (ii) The specific hexagonal C-phase geometry; this is observed in CDT simulations but the derivation of why the C-phase is hexagonal-close-packed rather than another lattice structure is not yet given. (iii) The exact AS fixed-point values G, α; these are computed in continuum AS work but the joint AS-on-CDT calculation has not been completed."
+        }
+      ]
+    }
+  ],
+  "original_bytes_not_modified": true
+}

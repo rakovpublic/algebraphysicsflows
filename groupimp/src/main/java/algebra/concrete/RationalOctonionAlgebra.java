@@ -4,6 +4,16 @@ import mathematics.numbers.*;
 
 /** The rational Cayley division algebra, with its nonassociative product and exact subalgebras. */
 public final class RationalOctonionAlgebra extends ConcreteAlgebra<RationalOctonion> {
+    private final algebra.imp.Algebra<mathematics.jordan.TannakianCategoryObject.OctonionOverlapRequest> overlapInputs;
+    private final algebra.imp.Algebra<mathematics.jordan.TannakianCategoryObject.OctonionOverlap> overlaps;
+    private final algebra.imp.Algebra<mathematics.jordan.TannakianCategoryObject.OrbitReductionRequest> reductionInputs;
+    private final algebra.imp.Algebra<mathematics.jordan.TannakianCategoryObject.OrbitReduction> reductions;
+    public algebra.imp.Algebra<mathematics.jordan.TannakianCategoryObject.OctonionOverlapRequest> overlapInputs(){return overlapInputs;}
+    public algebra.imp.Algebra<mathematics.jordan.TannakianCategoryObject.OctonionOverlap> overlaps(){return overlaps;}
+    public algebra.imp.Algebra<mathematics.jordan.TannakianCategoryObject.OrbitReductionRequest> reductionInputs(){return reductionInputs;}
+    public algebra.imp.Algebra<mathematics.jordan.TannakianCategoryObject.OrbitReduction> reductions(){return reductions;}
+    private final algebra.imp.Algebra<mathematics.jordan.TannakianCategoryObject.DivisionModule> colourModules;
+    public algebra.imp.Algebra<mathematics.jordan.TannakianCategoryObject.DivisionModule> colourModules(){return colourModules;}
     public RationalOctonionAlgebra(RationalField rationals,RationalComplexField complex,
                                    RationalImaginaryAlgebra imaginaries,RationalQuaternionAlgebra quaternions,
                                    RationalVectorFamily vectors,RationalMatrixFamily matrices,BooleanAlgebra truth) {
@@ -34,6 +44,15 @@ public final class RationalOctonionAlgebra extends ConcreteAlgebra<RationalOcton
         unary("embed-quaternion",quaternions.algebra(),algebra(),false,RationalOctonion::fromQuaternion);
         unary("to-quaternion",algebra(),quaternions.algebra(),true,RationalOctonion::toQuaternion);
         unary("left-multiplication-matrix",algebra(),matrices.algebra(),false,RationalOctonion::leftMultiplicationMatrix);
+        colourModules=carrier("OctonionOrbitModule",mathematics.jordan.TannakianCategoryObject.DivisionModule.class,"Actual nonzero imaginary axis, explicit normalization field and stabilizer fundamental; conditional internal module, no fold map",x->x!=null&&x.valid()&&x.kind==mathematics.jordan.TannakianCategoryObject.DivisionModule.Kind.OCTONION_STABILIZER);
+        unary("octonion-orbit-module",algebra(),colourModules,true,mathematics.jordan.TannakianCategoryObject::octonionFundamental);
+        overlapInputs=carrier("ActualOctonionOverlapInput",mathematics.jordan.TannakianCategoryObject.OctonionOverlapRequest.class,"Actual produced source/target colour modules and proposed multiplication-preserving overlap",x->x!=null&&x.valid());
+        overlaps=carrier("ActualOctonionOverlap",mathematics.jordan.TannakianCategoryObject.OctonionOverlap.class,"Verified multiplication, actual-axis, complex-module and Hermitian overlap squares",x->x!=null&&x.valid());
+        unary("octonion-orbit-overlap",overlapInputs,overlaps,true,mathematics.jordan.TannakianCategoryObject::octonionOverlap);
+        reductionInputs=carrier("SuppliedOctonionReductionInput",mathematics.jordan.TannakianCategoryObject.OrbitReductionRequest.class,"Explicit supplied orbit-section overlap diagram; no identity filling",x->x!=null&&x.valid());
+        reductions=carrier("SuppliedOctonionReduction",mathematics.jordan.TannakianCategoryObject.OrbitReduction.class,"Every supplied triangle checked by actual module composition; not a source-selected physical section",x->x!=null&&x.valid());
+        unary("octonion-orbit-reduction",reductionInputs,reductions,true,mathematics.jordan.TannakianCategoryObject::orbitReduction);
+        unaryFlat("actual-axis-stabilizer-derivations",algebra(),matrices.algebra(),true,RationalOctonionDerivations::stabilizerOf);
         unaryFlat("su3-stabilizer-derivations",algebra(),matrices.algebra(),false,
                 ignored -> mathematics.numbers.RationalOctonionDerivations.su3StabilizerCandidates());
         unaryFlat("octonion-clifford-generators",rationals.unit(),matrices.algebra(),false,
@@ -68,6 +87,7 @@ public final class RationalOctonionAlgebra extends ConcreteAlgebra<RationalOcton
         constant("i",RationalOctonion.I); constant("j",RationalOctonion.J); constant("k",RationalOctonion.K);
         constant("l",RationalOctonion.L); constant("il",RationalOctonion.IL);
         constant("jl",RationalOctonion.JL); constant("kl",RationalOctonion.KL);
+        law("Legacy su3-stabilizer-derivations ignores its argument and always fixes the selected e4/l. Only actual-axis-stabilizer-derivations and octonion-orbit-module consume u. Compact real G2 orbits are indexed by norm, not by rational transitivity. Normalization uses the explicitly recorded positive square-root extension. No physical fold map or nonzero vacuum is inferred.");
         law("The Cayley-Dickson basis is 1,i,j,k,l,il,jl,kl with (a,b)(c,d)=(ac-conj(d)b, da+b conj(c)); multiplication is noncommutative and nonassociative but alternative.");
         law("Squared norm is the sum of the eight rational coordinate squares and is multiplicative; every nonzero rational octonion has inverse conjugate(x)/norm-squared(x).");
         law("Left and right quotients use the octonion inverse property. Products of three factors must retain parentheses because multiplication is nonassociative.");

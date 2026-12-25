@@ -20,6 +20,30 @@ import java.util.Collections;
  * obstruction witness, and the typed absences of edge-selector and fermionic-carrier data.
  */
 public final class EquivariantLocalCarrierDescentAlgebra extends ConcreteAlgebra<LocalCarrierAtlas> {
+    private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.IndexCandidate> indexCandidates;
+    private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.CandidateRequest> candidateBridgeInputs;
+    private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.CandidateBoundary> candidateBoundaries;
+    public Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.IndexCandidate> indexCandidates(){return indexCandidates;}
+    public Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.CandidateRequest> candidateBridgeInputs(){return candidateBridgeInputs;}
+    public Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.CandidateBoundary> candidateBoundaries(){return candidateBoundaries;}
+    private final Algebra<mathematics.jordan.Session89Local.ComparisonRequest> a1ComparisonInputs;
+    private final Algebra<mathematics.jordan.Session89Local.ModuleComparison> a1Comparisons;
+    private final Algebra<mathematics.jordan.LocalCarrierDescentTheory.WeakLoopRequest> weakLoopInputs;
+    private final Algebra<mathematics.jordan.LocalCarrierDescentTheory.WeakLoopFamily> weakLoops;
+    public Algebra<mathematics.jordan.Session89Local.ComparisonRequest> a1ComparisonInputs(){return a1ComparisonInputs;}
+    public Algebra<mathematics.jordan.Session89Local.ModuleComparison> a1Comparisons(){return a1Comparisons;}
+    public Algebra<mathematics.jordan.LocalCarrierDescentTheory.WeakLoopRequest> weakLoopInputs(){return weakLoopInputs;}
+    public Algebra<mathematics.jordan.LocalCarrierDescentTheory.WeakLoopFamily> weakLoops(){return weakLoops;}
+    private final Algebra<mathematics.jordan.LocalCarrierDescentTheory.QuaternionHalfSpin> quaternionHalfSpins;
+    public Algebra<mathematics.jordan.LocalCarrierDescentTheory.QuaternionHalfSpin> quaternionHalfSpins(){return quaternionHalfSpins;}
+    private final Algebra<mathematics.jordan.LocalModuleLaws.Request> lawRequests;
+    private final Algebra<mathematics.jordan.LocalModuleLaws.Family> lawFamilies;
+    private final Algebra<mathematics.jordan.LocalModuleLaws.JointStabilizer> jointStabilizers;
+    private final Algebra<mathematics.jordan.Session89Local.LocalAction> a1Actions;
+    public Algebra<mathematics.jordan.LocalModuleLaws.Request> lawRequests(){return lawRequests;}
+    public Algebra<mathematics.jordan.LocalModuleLaws.Family> lawFamilies(){return lawFamilies;}
+    public Algebra<mathematics.jordan.LocalModuleLaws.JointStabilizer> jointStabilizers(){return jointStabilizers;}
+    public Algebra<mathematics.jordan.Session89Local.LocalAction> a1Actions(){return a1Actions;}
     private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.Request> bridgeInputs;
     private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate> bridges;
     public Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.Request> bridgeInputs(){return bridgeInputs;}
@@ -62,6 +86,28 @@ public final class EquivariantLocalCarrierDescentAlgebra extends ConcreteAlgebra
     public Algebra<OrientationLocalSystem> orientations(){return orientations;}
     public EquivariantLocalCarrierDescentAlgebra(ConcreteMathematics m) {
         super(m.ccdrFinitePaths.session100.atlas, m.unit);
+        quaternionHalfSpins=carrier("QuaternionS103HalfSpinCompatibility",mathematics.jordan.LocalCarrierDescentTheory.QuaternionHalfSpin.class,"Actual quaternion vector generators lifted using S103 gamma matrices, both half actions and solved coefficient-aware Hom; no physical factor selection",x->x!=null&&x.valid());
+        unary("quaternion-half-spin-compatibility",m.quaternions.weakModules(),quaternionHalfSpins,true,mathematics.jordan.LocalCarrierDescentTheory::quaternionHalfSpin);
+        lawRequests=carrier("ActualEndModuleLawInput",mathematics.jordan.LocalModuleLaws.Request.class,"Actual module spaces, source/target frames, retained optional links and explicitly fixed/transforming tensors; conditional End(M) model",x->x!=null&&x.valid());
+        lawFamilies=carrier("ActualEndModuleLawFamily",mathematics.jordan.LocalModuleLaws.Family.class,"Calculated conjugate algebra/module action, link, tensor variance and retained singular/absent arrows; not gauge dynamics",x->x!=null&&x.valid());
+        unary("covariant-module-law-family",lawRequests,lawFamilies,true,mathematics.jordan.LocalModuleLaws::construct);
+        jointStabilizers=carrier("FixedQuadraticProjectorStabilizer",mathematics.jordan.LocalModuleLaws.JointStabilizer.class,"Exact joint stabilizer basis for h=beta=I4 and actual complex line, scoped to that equipped four-space",x->x!=null&&x.valid());
+        unary("fixed-quadratic-projector-stabilizer",m.finiteVectors.algebra(),jointStabilizers,true,v->{if(v.dimension()!=8)throw mathematics.core.MathFailure.invalid("eight rational real/imaginary coordinates of a nonzero line required");mathematics.numbers.RationalComplex[] z=new mathematics.numbers.RationalComplex[4];for(int i=0;i<4;i++)z[i]=new mathematics.numbers.RationalComplex(v.get(2*i),v.get(2*i+1));return mathematics.jordan.LocalModuleLaws.fixedQuadraticProjector(z);});
+        a1Actions=carrier("RecoveredNativeA1Action",mathematics.jordan.Session89Local.LocalAction.class,"Recomputed one native S88 edge and explicit orientation, B89-scoped same-generator local action and primitive character; not global P7 or physical chirality",x->x!=null&&x.valid());
+        unary("a1-edge-action",m.finiteVectors.algebra(),a1Actions,true,mathematics.jordan.Session89Local::reconstructAction);
+        unary("a1-edge-module-action",a1Actions,m.tannakianReconstruction.actualActions(),true,x->x.action);
+        a1ComparisonInputs=carrier("A1DivisionComparisonInput",mathematics.jordan.Session89Local.ComparisonRequest.class,"Actual native edge and actual lattice-derived ordinary exterior module; no dimension-only equivalence",x->x!=null&&x.valid());
+        a1Comparisons=carrier("A1DivisionModuleIsomorphism",mathematics.jordan.Session89Local.ModuleComparison.class,"Native adapted Fock frame, actual metric isometry, computed compact Lie-basis identification and primitive character comparison; explicit choices, not physical selection",x->x!=null&&x.valid());
+        unary("a1-division-module-comparison",a1ComparisonInputs,a1Comparisons,true,mathematics.jordan.Session89Local::compareModules);
+        indexCandidates=carrier("UnadoptedTypedIndexingCandidate",mathematics.topology.PhysicalCarrierBridgeCertificate.IndexCandidate.class,"Source literal units and distinct spacetime/spatial/boundary candidate dimensions; no entropy functional or author adoption",x->x!=null&&x.valid());
+        unary("source-indexing-candidate",m.finiteVectors.algebra(),indexCandidates,true,mathematics.topology.PhysicalCarrierBridgeCertificate::indexingCandidate);
+        candidateBridgeInputs=carrier("ActualSourceCandidateBridgeInput",mathematics.topology.PhysicalCarrierBridgeCertificate.CandidateRequest.class,"Actual state-bound source admission and computed A1/division module isomorphism, with typed candidate dimensions",x->x!=null&&x.valid());
+        candidateBoundaries=carrier("ActualSourceCandidateBridgeBoundary",mathematics.topology.PhysicalCarrierBridgeCertificate.CandidateBoundary.class,"Complete native-negative continuation from actual blocked source parents; positive finite comparison retained, no invented post-fold state",x->x!=null&&x.valid());
+        unary("source-candidate-module-bridge",candidateBridgeInputs,candidateBoundaries,true,mathematics.topology.PhysicalCarrierBridgeCertificate::consumeCandidates);
+        weakLoopInputs=carrier("QuaternionLoopCompatibilityInput",mathematics.jordan.LocalCarrierDescentTheory.WeakLoopRequest.class,"Actual privately bound S103 completion and quaternion half-spin result",x->x!=null&&x.valid());
+        weakLoops=carrier("QuaternionLoopCompatibilityFamily",mathematics.jordan.LocalCarrierDescentTheory.WeakLoopFamily.class,"Actual moving right-axis, quaternion/spin and half-spin squares for every supplied algebraic loop lift; no fixed physical weak selector",x->x!=null&&x.valid());
+        unary("quaternion-all-spin-lift-compatibility",weakLoopInputs,weakLoops,true,mathematics.jordan.LocalCarrierDescentTheory::weakLoopCompatibility);
+        law("S104 End(M) frame covariance is a separately declared kinematic model, not an inferred P7 product. Actual A1 edges retain B89_scoped and orientation; a common action/intertwiner with P7 or division modules is not inferred. Fixed h=beta=I4 stabilizers have their own carrier and cannot obstruct unrelated A1/G2 modules.");
         completionRequests=carrier("P7IntrinsicCompletionInput",mathematics.topology.IntrinsicCompletionResult.Request.class,"Both actual complete carrier and symmetry parents,not a completion Boolean",x->x!=null&&x.valid());
         completions=carrier("P7IntrinsicCompletionResult",mathematics.topology.IntrinsicCompletionResult.class,"All-occurrence simple/Fock descent,actual Lie/action/weight certificates and explicit exact algebraic Spin lifts;no physical functor claim",x->x!=null&&x.valid());
         unary("p7-qfree-complete-finite",completionRequests,completions,true,x->LocalCarrierDescentTheory.intrinsicCompletion("LocalCarrierAtlas.p7-qfree-complete-finite",x));
@@ -135,7 +181,7 @@ public final class EquivariantLocalCarrierDescentAlgebra extends ConcreteAlgebra
         unary("obstruction-witness", algebra(), c.descent, true, a -> LocalCarrierDescentTheory.pairwise("obstruction-witness", a));
         unary("edge-selector-compatibility", algebra(), c.descent, true, a -> LocalCarrierDescentTheory.absentData("edge-selector-compatibility", "EDGE_SELECTOR_DATA_ABSENT", "no native A1 edge selector on " + a.id));
         unary("fermionic-carrier-descent", algebra(), c.descent, true, a -> LocalCarrierDescentTheory.absentData("fermionic-carrier-descent", "FERMIONIC_CARRIER_ABSENT", "no fermionic state carrier on the P7 fibres (BOSONIC_DIMENSION_MATCH_ONLY)"));
-        law("AD-227 retains every component including15:0. Nonempty chart-copy pullbacks preserve the entire native groupoid,all transitions and overlaps;identity copy arrows prove equivalence of descent categories. Unknown geometric refinements are COVER_UNDERDETERMINED,not a workaround. AD-232 transporter adoption remains unanswered.");
+        law("AD-227 retains every component including15:0. Nonempty chart-copy pullbacks preserve the entire native groupoid,all transitions and overlaps;identity copy arrows prove equivalence of descent categories. Unknown geometric refinements are COVER_UNDERDETERMINED,not a workaround. AD-232 is answered: no universal transporter adopted; historical pending wording is superseded, without changing old operation semantics.");
         law("A local Q datum is DETERMINED only when Inv_2 of its component is a point; MODULI and OBSTRUCTED are typed statuses and never filled by a choice (AD-215).");
         law("Path independence is certified on the complete path groupoid: the fundamental cycles of a spanning forest (|cycles| = E - V + 1) generate it; sampled walks are never used.");
         law("Global descent exists iff every component of the glued atlas has nonempty Inv_2; the obstruction is a groupoid holonomy obstruction with a witness; no Cech H^1 without a cover.");
