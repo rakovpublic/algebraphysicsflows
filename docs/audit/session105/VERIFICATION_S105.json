@@ -1,0 +1,61 @@
+{
+  "session": 105,
+  "status": "PASS_FOCUSED_SCOPE_ONLY",
+  "frozen_commit": "0c0f6bdb6f703634a2b14ed188c3d2a68aac4996",
+  "production_java_tree": "8bd7bd89760c3ee3ebad5a906d73aac42f1f2960",
+  "test_java_tree": "546b1876807912d9ee3f0ec4c6b77a1bdbc8f41d",
+  "maven": {
+    "invocations": 1,
+    "selector": "Session105ComposedTest",
+    "tests": 18,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "test_seconds": "4.796",
+    "exit_code": 0,
+    "build_seconds_approximately": 291,
+    "compiled_production_sources": 1090,
+    "compiled_test_sources": 399,
+    "execution_scope": "only the 18 S105 tests; compilation of old test sources is NOT execution/replay",
+    "command": "bash tools/session105/maven105.sh",
+    "runtime": "Temurin 17.0.21.1+2; Maven 3.9.11; offline cached repo; isolated /tmp/ccdr-s105/build",
+    "nonfatal_warnings": [
+      "Java8 source/target bootstrap class path",
+      "inherited platform encoding/unchecked/deprecation warnings",
+      "Log4j StatusLogger fallback to SimpleLogger"
+    ]
+  },
+  "independent": {
+    "invocations": 1,
+    "attempts": 220,
+    "passed": 220,
+    "failed": 0,
+    "exit_code": 0,
+    "receipt": "docs/audit/session105/INDEPENDENT_RECEIPT.json",
+    "command": "python3 tools/session105/independent105.py /tmp/ccdr-s105/exports --receipt /tmp/ccdr-s105/epoch1/independent.json"
+  },
+  "correction_groups": 0,
+  "failed_epochs": [],
+  "unrun": [
+    "full Maven suite",
+    "historical 39-loop/258-edge/4293-check replay",
+    "all previous cohorts",
+    "full physical manifold/Spin^c/defect/family-overlap/global-Yukawa extensions",
+    "CI or publication push"
+  ],
+  "exports": {
+    "CONTEXT.json": {
+      "sha256": "6b1fcaef7242d2648cbb501bb624bcd95233fc16e423d7300e804bf899f68712",
+      "bytes": 386
+    },
+    "CHANNELS.tsv": {
+      "sha256": "043e89a895c2a113a070100810c830c28b27b816cf3920256f4031d48209d9e3",
+      "bytes": 1060
+    },
+    "MATRICES.tsv": {
+      "sha256": "b1ff5ef83a30b8b974d3c4e9fdf300933b8b99dc0f60375aa66c8f4bf9defbf8",
+      "bytes": 22624
+    }
+  },
+  "verification_distinction": "Producer arithmetic, independent serialized semantics and actual-object Java controls have different scopes; none establishes native physical source selection."
+}

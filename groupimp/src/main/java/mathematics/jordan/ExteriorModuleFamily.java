@@ -126,6 +126,94 @@ public final class ExteriorModuleFamily implements java.io.Serializable {
    for(int g=0;g<ng;g++){RationalComplex[][][] cl=K.zeroM(dim,dim),al=K.zeroM(dim,dim);for(int i=0;i<n;i++){cl=K.addM(cl,K.scaleM(C.get(i),wm.get(g)[i][j]));al=K.subM(al,K.scaleM(A.get(i),wm.get(g)[j][i]));}if(!K.eqM(K.subM(K.mulM(fm.get(g),C.get(j)),K.mulM(C.get(j),fm.get(g))),cl)||!K.eqM(K.subM(K.mulM(fm.get(g),A.get(j)),K.mulM(A.get(j),fm.get(g))),al))throw MathFailure.invalid("actual Fock Lie Clifford covariance failed");lie+=2;}}
   return new FockImplementer(q,full,U,Ui,G,Session95Holonomy.blockDiag(K,evenGs),n,lie);
  }
+ /** S105 complete symmetric singlet channels, calculated from the actual tuple. */
+ private static RationalComplex[][][] s105Copy(RationalComplex[][][] a){RationalComplex[][][] b=new RationalComplex[a.length][][];for(int i=0;i<a.length;i++){b[i]=new RationalComplex[a[i].length][];for(int j=0;j<a[i].length;j++)b[i][j]=a[i][j].clone();}return b;}
+ private static RationalComplex[][] s105Flat(RationalComplex[][][] a){int rows=a.length,cols=rows==0?0:a[0].length;RationalComplex[][] v=new RationalComplex[rows*cols][];for(int i=0;i<rows;i++)for(int j=0;j<cols;j++)v[i*cols+j]=a[i][j];return v;}
+ public static final class SingletForms implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
+  public final ExteriorModuleFamily parent;public final ActualAction singlets;
+  public final List<Block> blocks;public final List<Integer> neutralIndices;
+  public final boolean rankOneExists;private final List<RationalComplex[][][]> symmetric;
+  private SingletForms(ExteriorModuleFamily f,ActualAction a,List<Block> bs,List<Integer> ns,List<RationalComplex[][][]> b){parent=f;singlets=a;blocks=Collections.unmodifiableList(bs);neutralIndices=Collections.unmodifiableList(ns);rankOneExists=!ns.isEmpty();symmetric=b;}
+  public boolean valid(){return parent!=null&&parent.valid()&&singlets.valid();}
+  public List<RationalComplex[][][]> basis(){Session94Field K=Session94Field.fromRadicands(singlets.radicands());List<RationalComplex[][][]> out=new ArrayList<>();for(RationalComplex[][][] a:symmetric)out.add(s105Copy(a));return out;}
+ }
+ public static SingletForms singletForms(ExteriorModuleFamily f){
+  if(f==null||!f.valid())throw MathFailure.invalid("actual exterior family required");Session94Field K=Session94Field.fromRadicands(f.even.radicands());int ss=f.even.labels().size()-f.gravity.size();List<Block> bs=new ArrayList<>();List<ActualAction> as=new ArrayList<>();List<Integer> ns=new ArrayList<>();
+  for(Block b:f.blocks){boolean z=true;for(int g=0;g<ss;g++)z&=K.isZeroM(b.action.matrices().get(g));if(z){if(b.dimension!=1)throw MathFailure.invalid("supported singlet blocks must be lines");boolean neutral=true;for(Rational x:b.weights)neutral&=x.signum()==0;if(neutral)ns.add(bs.size());bs.add(b);as.add(b.action);}}
+  if(as.isEmpty())throw MathFailure.invalid("no nonabelian singlet lines in actual family");ActualAction a=sum(as,f.even.identity);HomResult hom=a.hom(a.dual());List<RationalComplex[][][]> sym=new ArrayList<>();List<RationalComplex[][]> flat=new ArrayList<>();
+  for(RationalComplex[][][] B:hom.basis()){RationalComplex[][][] S=K.zeroM(a.dimension,a.dimension);for(int i=0;i<a.dimension;i++)for(int j=0;j<a.dimension;j++)S[i][j]=K.scale(K.add(B[i][j],B[j][i]),Qi.of(Rational.of(1,2)));List<RationalComplex[][]> test=new ArrayList<>(flat);test.add(K.flat(S));if(K.rank(test)>flat.size()){sym.add(S);flat.add(K.flat(S));}}
+  return new SingletForms(f,a,bs,ns,sym);
+ }
+ /** Both rank-one-channel branches of the canonical free (a,b,c) torus. No
+  * channel is imposed upstream, and an off-diagonal rank-two form is not rank one. */
+ public static final class NeutralBranches implements java.io.Serializable {
+  private static final long serialVersionUID=1L;public final SingletForms parent;
+  public final List<ExteriorModuleFamily> families;public final List<mathematics.linear.IntegerVector> cocharacters;
+  private NeutralBranches(SingletForms p,List<ExteriorModuleFamily> fs,List<mathematics.linear.IntegerVector> vs){parent=p;families=Collections.unmodifiableList(fs);cocharacters=Collections.unmodifiableList(vs);}
+  public boolean valid(){return parent.valid()&&families.size()==cocharacters.size();}
+ }
+ public static NeutralBranches neutralBranches(SingletForms p){
+  if(p==null||!p.valid())throw MathFailure.invalid("actual singlet form parent required");ExteriorModuleFamily f=p.parent;Characters ch=f.parents.characters;
+  if(ch.vacuum!=Vacuum.CHARGED_LINE||!ch.a.equals(Arrays.asList(BigInteger.ONE,BigInteger.ZERO,BigInteger.ZERO))||!ch.b.equals(Arrays.asList(BigInteger.ZERO,BigInteger.ONE,BigInteger.ZERO))||!ch.c.equals(Arrays.asList(BigInteger.ZERO,BigInteger.ZERO,BigInteger.ONE)))throw MathFailure.invalid("canonical free vacuum-character torus required; no preselected line");
+  AnomalyLattice lattice=anomalyLattice(f);List<ExteriorModuleFamily> fs=new ArrayList<>();List<mathematics.linear.IntegerVector> vs=new ArrayList<>();
+  for(Block b:p.blocks){BigInteger[][] rows=new BigInteger[4][3];List<List<Rational>> eq=Arrays.asList(f.mixedColour,f.mixedWeak,f.gravity,b.weights);for(int i=0;i<4;i++){BigInteger den=BigInteger.ONE;for(Rational x:eq.get(i))den=den.multiply(x.denominator()).divide(den.gcd(x.denominator()));for(int j=0;j<3;j++)rows[i][j]=eq.get(i).get(j).multiply(Rational.of(den)).numerator();}
+   List<mathematics.linear.IntegerVector> ker=new IntegerMatrix(rows).kernelBasis();if(ker.size()!=1||!lattice.allCubicPolarizationsVanish)throw MathFailure.invalid("neutral branch must be a cubic-free primitive line");mathematics.linear.IntegerVector v=ker.get(0);BigInteger sign=v.get(1).signum()<0?BigInteger.valueOf(-1):BigInteger.ONE;BigInteger a=v.get(0).multiply(sign),w=v.get(1).multiply(sign),c=v.get(2).multiply(sign);v=new mathematics.linear.IntegerVector(a,w,c);vs.add(v);fs.add(construct(new Request(f.parents.colour,f.parents.weak,new Characters(Vacuum.CHARGED_LINE,Collections.singletonList(a),Collections.singletonList(w),Collections.singletonList(c)))));
+  }return new NeutralBranches(p,fs,vs);
+ }
+ /** Full Clifford-vector candidate, NOT selected physical Higgs content. Each
+  * small pair is solved with the existing exact Hom engine; zero channels remain. */
+ public static final class YukawaChannel implements java.io.Serializable {
+  private static final long serialVersionUID=1L;public final Block first,second;public final ActualAction scalar,product;public final HomResult tensors;
+  public final int symmetricGaugeDimension,alternatingGaugeDimension;
+  public final String familyFactor;
+  private YukawaChannel(Block a,Block b,ActualAction s,ActualAction p,HomResult h,int sy,int an){first=a;second=b;scalar=s;product=p;tensors=h;symmetricGaugeDimension=sy;alternatingGaugeDimension=an;familyFactor=a==b?"symmetric gauge tensors x Sym^2 K*; alternating gauge tensors x Lambda^2 K*":"general K_first* tensor K_second*; no coefficient prediction";}
+ }
+ public static final class ScalarYukawa implements java.io.Serializable {
+  private static final long serialVersionUID=1L;public final ExteriorModuleFamily parent;public final List<ActualAction> scalarPieces;public final List<YukawaChannel> channels;
+  public final ActualAction vector;private final RationalComplex[][][] reality;
+  public final int candidateComplexDimension;public final int fixedRealDimension;public final String selection="FULL_VECTOR_CANDIDATE_NOT_SELECTED; W plus W* has conjugate reality, five complex scalar coordinates, including colour triplet; no exotic removal";
+  public final boolean faithfulMatterKernelAlsoActsTrivially;
+  private ScalarYukawa(ExteriorModuleFamily p,List<ActualAction> ss,List<YukawaChannel> cs,boolean kernel,ActualAction v,RationalComplex[][][] J){parent=p;scalarPieces=Collections.unmodifiableList(ss);channels=Collections.unmodifiableList(cs);int d=0;for(ActualAction a:ss)d+=a.dimension;candidateComplexDimension=d;fixedRealDimension=d;faithfulMatterKernelAlsoActsTrivially=kernel;vector=v;reality=s105Copy(J);}
+  public RationalComplex[][][] reality(){return s105Copy(reality);}
+  public boolean valid(){return parent!=null&&parent.valid()&&candidateComplexDimension>0;}
+ }
+ private static int s105SymmetryRank(Session94Field K,HomResult h,int n,int sign){List<RationalComplex[][]> rows=new ArrayList<>();for(RationalComplex[][][] t:h.basis()){RationalComplex[][][] a=K.zeroM(t.length,n*n);for(int r=0;r<t.length;r++)for(int i=0;i<n;i++)for(int j=0;j<n;j++)a[r][i*n+j]=K.scale(K.add(t[r][i*n+j],K.scale(t[r][j*n+i],Qi.of(sign,0))),Qi.of(Rational.of(1,2)));rows.add(s105Flat(a));}return rows.isEmpty()?0:K.rank(rows);}
+ public static ScalarYukawa scalarYukawa(ExteriorModuleFamily f){
+  if(f==null||!f.valid())throw MathFailure.invalid("actual family required");ActualAction W=f.fundamental;Session94Field K=Session94Field.fromRadicands(W.radicands());int nc=f.parents.colour.action.dimension,nw=f.parents.weak.action.dimension;List<ActualAction> scalars=new ArrayList<>();
+  for(int k=0;k<2;k++){int n=k==0?nc:nw,off=k==0?0:nc;RationalComplex[][][] B=K.zeroM(W.dimension,n);for(int i=0;i<n;i++)B[off+i][i]=K.one();ActualAction s=W.restrictTo(B);scalars.add(s);scalars.add(s.dual());}
+  List<YukawaChannel> cs=new ArrayList<>();for(int i=0;i<f.blocks.size();i++)for(int j=i;j<f.blocks.size();j++)for(ActualAction scalar:scalars){Block a=f.blocks.get(i),b=f.blocks.get(j);ActualAction product=a.action.tensor(b.action);HomResult h=product.hom(scalar.dual());int sy=0,an=0;if(i==j){sy=s105SymmetryRank(K,h,a.dimension,1);an=s105SymmetryRank(K,h,a.dimension,-1);if(sy+an!=h.dimension)throw MathFailure.invalid("flip eigenspaces must exhaust actual invariant tensors");}cs.add(new YukawaChannel(a,b,scalar,product,h,sy,an));}
+  // On W, common kernel is alpha I_C plus beta I_H. The actual (2,0),
+  // (1,1), (0,2), (0,0) blocks force alpha^2=alpha beta=beta^2=1
+  // on ordinary vacuum; odd (3,1) forces no further sign. Primitive ordinary
+  // anomaly line has 3a+2b=0, and the faithful kernel of the even module
+  // has alpha=beta=1 (alpha^3 beta^2=1 kills the common -1).
+  boolean kernel=f.parents.characters.vacuum==Vacuum.ORDINARY_UNIT&&f.parents.characters.a.size()==1&&f.parents.characters.a.get(0).multiply(BigInteger.valueOf(nc)).add(f.parents.characters.b.get(0).multiply(BigInteger.valueOf(nw))).signum()==0&&nc==3&&nw==2;
+  ActualAction vector=sum(Arrays.asList(W,W.dual()),f.even.identity);List<RationalComplex[][][]> grams=new ArrayList<>();for(DivisionModule dm:Arrays.asList(f.parents.colour,f.parents.weak))grams.add(extendField(Session94Field.fromRadicands(dm.action.radicands()),K,dm.hermitianGram()));RationalComplex[][][] h=Session95Holonomy.blockDiag(K,grams),hi=Session95Wedderburn.inv(K,h),J=K.zeroM(2*W.dimension,2*W.dimension);for(int i=0;i<W.dimension;i++)for(int j=0;j<W.dimension;j++){J[i][W.dimension+j]=hi[i][j];J[W.dimension+i][j]=h[j][i];}
+  RationalComplex[][][] barJ=K.zeroM(J.length,J.length);for(int i=0;i<J.length;i++)for(int j=0;j<J.length;j++)barJ[i][j]=K.conj(J[i][j]);if(!K.eqM(K.mulM(J,barJ),K.idM(J.length)))throw MathFailure.invalid("scalar reality must square to identity");for(RationalComplex[][][] X:vector.matrices()){RationalComplex[][][] barX=K.zeroM(X.length,X.length);for(int i=0;i<X.length;i++)for(int j=0;j<X.length;j++)barX[i][j]=K.conj(X[i][j]);if(!K.eqM(K.mulM(J,barX),K.mulM(X,J)))throw MathFailure.invalid("actual scalar reality must intertwine all gauge generators");}
+  return new ScalarYukawa(f,scalars,cs,kernel,vector,J);
+ }
+ /** Sectorwise isotypic evaluation. Identification of Hom spaces with one K is
+  * SUPPLIED as actual invertible matrices, never inferred from equal integers. */
+ public static final class CommonFamilyRequest implements java.io.Serializable {
+  private static final long serialVersionUID=1L;public final ExteriorModuleFamily family;public final List<ActualAction> ambient;
+  private final List<RationalComplex[][][]> identifications;
+  public CommonFamilyRequest(ExteriorModuleFamily f,List<ActualAction> a,List<RationalComplex[][][]> maps){if(f==null||!f.valid()||a==null||maps==null||a.size()!=f.blocks.size()||maps.size()!=a.size())throw MathFailure.invalid("all actual sector ambients and common-Hom identification maps required");family=f;for(ActualAction x:a)if(x==null||!x.valid()||!x.radicands().equals(f.even.radicands()))throw MathFailure.invalid("actual ambient in the SAME coefficient field required");ambient=Collections.unmodifiableList(new ArrayList<>(a));Session94Field K=Session94Field.fromRadicands(f.even.radicands());List<RationalComplex[][][]> ms=new ArrayList<>();for(RationalComplex[][][] m:maps){if(m==null||m.length<1||m.length>64)throw MathFailure.invalid("bounded nonempty common K identification required");for(RationalComplex[][] row:m){if(row==null||row.length!=m.length)throw MathFailure.invalid("square common K identification required");for(RationalComplex[] entry:row){if(entry==null||entry.length!=K.n)throw MathFailure.invalid("actual coefficient masks required");for(RationalComplex x:entry)if(x==null)throw MathFailure.invalid("non-null coefficient required");}}ms.add(s105Copy(m));}identifications=Collections.unmodifiableList(ms);}
+  public boolean valid(){return family.valid()&&ambient.size()==family.blocks.size();}
+ }
+ public static final class CommonFamily implements java.io.Serializable {
+  private static final long serialVersionUID=1L;public final CommonFamilyRequest parents;public final List<HomResult> multiplicities;public final int dimension;
+  public final String origin="SUPPLIED_AMBIENTS_AND_ALIGNMENT; multiplicity computed by Hom, no native selector or inserted integer credited";
+  private final List<RationalComplex[][][]> evaluations;
+  private CommonFamily(CommonFamilyRequest q,List<HomResult> h,int n,List<RationalComplex[][][]> ev){parents=q;multiplicities=Collections.unmodifiableList(h);dimension=n;evaluations=ev;}
+  public boolean valid(){return parents.valid()&&dimension>0;}
+  public List<RationalComplex[][][]> evaluations(){Session94Field K=Session94Field.fromRadicands(parents.family.even.radicands());List<RationalComplex[][][]> out=new ArrayList<>();for(RationalComplex[][][] x:evaluations)out.add(s105Copy(x));return out;}
+ }
+ public static CommonFamily commonFamily(CommonFamilyRequest q){
+  if(q==null||!q.valid())throw MathFailure.invalid("complete common-family request required");Session94Field K=Session94Field.fromRadicands(q.family.even.radicands());List<HomResult> hs=new ArrayList<>();List<RationalComplex[][][]> ev=new ArrayList<>();int n=-1;
+  for(int s=0;s<q.ambient.size();s++){ActualAction simple=q.family.blocks.get(s).action,ambient=q.ambient.get(s);BranchingResult b=ambient.branch(Collections.singletonList(simple));HomResult h=b.embeddings.get(0);if(n<0)n=h.dimension;if(n<1||h.dimension!=n)throw MathFailure.invalid("sectorwise multiplicities do not admit a common K");RationalComplex[][][] id=q.identifications.get(s);if(id.length!=n||id[0].length!=n||K.rank(id)!=n)throw MathFailure.invalid("actual invertible Hom/K alignment required");List<RationalComplex[][][]> bases=h.basis();RationalComplex[][][] E=K.zeroM(ambient.dimension,simple.dimension*n);for(int j=0;j<n;j++)for(int k=0;k<n;k++)for(int r=0;r<ambient.dimension;r++)for(int c=0;c<simple.dimension;c++)E[r][c*n+j]=K.add(E[r][c*n+j],K.mul(bases.get(k)[r][c],id[k][j]));if(K.rank(E)!=ambient.dimension||ambient.dimension!=simple.dimension*n)throw MathFailure.invalid("evaluation must be full-rank and complete");hs.add(h);ev.add(E);}
+  return new CommonFamily(q,hs,n,ev);
+ }
  private static Rational rr(BigInteger n){return Rational.of(n);}
  static RationalComplex[][][] extendField(Session94Field old,Session94Field K,RationalComplex[][][] X){
   RationalComplex[][][] Y=K.zeroM(X.length,X[0].length);for(int i=0;i<X.length;i++)for(int j=0;j<X[0].length;j++)for(int m=0;m<old.n;m++)if(!Qi.isZero(X[i][j][m]))Y[i][j]=K.add(Y[i][j],K.scale(K.sqrt(old.radProd(m)),X[i][j][m]));return Y;

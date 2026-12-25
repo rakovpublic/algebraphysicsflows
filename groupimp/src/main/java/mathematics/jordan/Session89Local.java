@@ -142,6 +142,42 @@ public final class Session89Local {
         public RationalComplex[] sourceSpinor(){return source.clone();} public RationalComplex[] targetSpinor(){return target.clone();}
         private static RationalComplex[][] copyMatrix(RationalComplex[][] a){RationalComplex[][] b=new RationalComplex[a.length][];for(int i=0;i<a.length;i++)b[i]=a[i].clone();return b;}
     }
+    /** Chevalley top-wedge pairing, with the existing binary exterior masks.
+     * This is complex bilinear S+ x S-, not a same-chirality Hermitian pairing. */
+    static int s105PairSign(int a){int degree=Integer.bitCount(a),inversions=degree*(degree-1)/2;int b=31^a;for(int i=0;i<5;i++)if((a&(1<<i))!=0)inversions+=Integer.bitCount(b&((1<<i)-1));return (inversions&1)==0?1:-1;}
+    static RationalComplex s105Pair(RationalComplex[] a,RationalComplex[] b){RationalComplex z=Qi.ZERO;for(int i=0;i<32;i++)z=z.add(a[i].multiply(b[31^i]).multiply(cq(s105PairSign(i))));return z;}
+    static RationalComplex[] s105Reality(RationalComplex[] a){RationalComplex[] b=Qi.zeros(32);for(int i=0;i<32;i++)b[31^i]=a[i].conjugate().multiply(cq(s105PairSign(31^i)));return b;}
+    static RationalComplex[] s105Full(RationalComplex[] p){RationalComplex[] a=Qi.zeros(32);for(int i=0;i<NP;i++)a[Session84Base.EVEN[i]]=p[i];return a;}
+    /** Authenticated actual A1/division comparison parent. The integrated-group
+     * conclusion uses the adapted Fock isometry plus Krasnov Theorem A, not
+     * matching a 12-dimensional Lie algebra to a label. */
+    public static final class KrasnovPair implements java.io.Serializable {
+        private static final long serialVersionUID=1L;public final ModuleComparison parent;
+        public final int firstAnnihilatorDimension,secondAnnihilatorDimension,commonAnnihilatorDimension,orderedStabilizerDimension;
+        public final RationalComplex orthogonality;public final boolean pencilPure,cutEqualsOrderedStabilizer,reversalExchangesVectorCut;
+        public final String integratedGroup="S(U(3) x U(2)) = (SU(3) x SU(2) x U(1))/Z6; embedded via vector-fixed vacuum and projective decomposable 2-form; Krasnov Theorem A";
+        public final String scope="REALIZATION_OF_EXISTING_KRASNOV_CHARACTERIZATION_OVER_B89_SCOPED_AND_SUPPLIED_ORIENTED_A1; vector-fixed subgroup is an explicit restriction, not phase selection by a source ray";
+        private final List<RationalComplex[][]> ordered;private final RationalComplex[][] pencilCoefficients;
+        private KrasnovPair(ModuleComparison p,int d1,int d2,int dc,RationalComplex h,List<RationalComplex[][]> b,RationalComplex[][] coefficients,boolean rev){parent=p;firstAnnihilatorDimension=d1;secondAnnihilatorDimension=d2;commonAnnihilatorDimension=dc;orthogonality=h;orderedStabilizerDimension=b.size();ordered=b;pencilCoefficients=coefficients;pencilPure=true;cutEqualsOrderedStabilizer=true;reversalExchangesVectorCut=rev;}
+        public boolean valid(){return parent!=null&&parent.valid()&&pencilPure&&Qi.isZero(orthogonality)&&orderedStabilizerDimension==12;}
+        public List<RationalComplex[][]> orderedStabilizer(){List<RationalComplex[][]> o=new ArrayList<>();for(RationalComplex[][] a:ordered)o.add(LocalAction.copyMatrix(a));return o;}
+        public RationalComplex[][] pencilCoefficients(){return LocalAction.copyMatrix(pencilCoefficients);}
+    }
+    public static KrasnovPair krasnovPair(ModuleComparison p){
+        need(p!=null&&p.valid(),"actual completed A1/division comparison required");LocalAction a=p.parents.edge;RationalComplex[] x=s105Full(a.sourceSpinor()),y=s105Full(a.targetSpinor());Sp lx=Session88Clifford.Lof(x),ly=Session88Clifford.Lof(y);int dc=cap(lx,ly).dim();need(lx.dim()==5&&ly.dim()==5&&dc==3,"actual pure A1 endpoint annihilators required");
+        RationalComplex h=s105Pair(s105Reality(x),y);need(h.equals(herm(x,y))&&Qi.isZero(h),"Krasnov B0(Rx,y) equals the exact compact Hermitian pairing");
+        RationalComplex[][] coeff=Qi.zero(10,3);for(int v=0;v<10;v++){RationalComplex[] e=Qi.unit(10,v);RationalComplex[] gx=Qi.apply(gamma32(e),x),gy=Qi.apply(gamma32(e),y);coeff[v][0]=s105Pair(x,gx);coeff[v][1]=s105Pair(x,gy).add(s105Pair(y,gx));coeff[v][2]=s105Pair(y,gy);for(RationalComplex z:coeff[v])need(Qi.isZero(z),"Cartan B1 pencil coefficient must vanish identically, not at a finite sample");}
+        List<RationalComplex[][]> levi=lcOf(a.sourceSpinor(),a.targetSpinor());List<Rational[]> rows=new ArrayList<>();for(int j=0;j<NP;j++){Rational[] r=new Rational[levi.size()],s=new Rational[levi.size()];for(int k=0;k<levi.size();k++){RationalComplex z=Qi.apply(levi.get(k),a.sourceSpinor())[j];r[k]=z.real;s[k]=z.imaginary;}rows.add(r);rows.add(s);}
+        List<RationalComplex[][]> ordered=new ArrayList<>();for(Rational[] t:RationalEchelon.nullspace(rows,levi.size())){RationalComplex[][] z=Qi.zero(NP,NP);for(int k=0;k<t.length;k++)z=Qi.add(z,Qi.scale(levi.get(k),t[k]));ordered.add(z);}
+        List<RationalComplex[][]> actual=new ArrayList<>();Session94Field K=Session94Field.fromRadicands(a.action.radicands());for(RationalComplex[][][] m:a.action.matrices()){RationalComplex[][] z=Qi.zero(NP,NP);for(int i=0;i<NP;i++)for(int j=0;j<NP;j++){need(K.inQi(m[i][j]),"native spin action is in Q(i)");z[i][j]=m[i][j][0];}actual.add(z);}
+        List<RationalComplex[][]> both=new ArrayList<>(ordered);both.addAll(actual);need(realRank(ordered)==12&&realRank(actual)==12&&realRank(both)==12,"actual endpoint vector/line stabilizer must EQUAL the produced cut; not just its dimension");
+        // Completed parent supplies actual Spin(10) Fock matrices. Relative to
+        // its adapted five-space, x is vacuum and y is the weak-plane wedge.
+        Session94Field F=Session94Field.fromRadicands(p.source.radicands());RationalComplex[][][] T=p.intertwiner();RationalComplex[][][] Ti=Session95Wedderburn.inv(F,T);RationalComplex[][][] xx=F.zeroM(NP,1),yy=F.zeroM(NP,1);for(int i=0;i<NP;i++){xx[i][0]=F.of(a.sourceSpinor()[i]);yy[i][0]=F.of(a.targetSpinor()[i]);}xx=F.mulM(Ti,xx);yy=F.mulM(Ti,yy);
+        int weakIndex=-1,index=0;for(int degree=0;degree<=5;degree+=2)for(int[] set:Session95Holonomy.subsets(5,degree)){if(Arrays.equals(set,new int[]{3,4}))weakIndex=index;index++;}need(weakIndex>=0,"adapted weak wedge index");for(int i=0;i<NP;i++){if(i!=0)need(F.isZero(xx[i][0]),"first endpoint is the actual Fock vacuum line");if(i!=weakIndex)need(F.isZero(yy[i][0]),"second endpoint is the actual decomposable weak-plane line");}need(!F.isZero(xx[0][0])&&!F.isZero(yy[weakIndex][0]),"nonzero endpoint vectors");
+        Edge e=edge(a.complex,a.x,a.y,a.orientation==1);need(e.adSwapsX&&e.tMapsPx&&e.orderSign&&e.spinSquare,"actual reversal swaps endpoint functionals with retained Spin sign");
+        return new KrasnovPair(p,lx.dim(),ly.dim(),dc,h,ordered,coeff,true);
+    }
     /** Existing source addresses, NOT a new selector. Each row is [complex,x,y]. */
     public static int[][] nativeEdgeAddresses(){List<int[]> edges=Session88Clifford.edges();int[][] a=new int[edges.size()][];for(int i=0;i<a.length;i++)a[i]=edges.get(i).clone();return a;}
     public static LocalAction reconstructAction(RationalVector v){

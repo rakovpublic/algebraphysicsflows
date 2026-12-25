@@ -11,6 +11,45 @@ import static mathematics.jordan.TannakianCategoryObject.*;
  * invertible frames act on both the algebra and module. No physical gauge force inferred. */
 public final class LocalModuleLaws {
  private LocalModuleLaws(){}
+ /** Finite presented overlap skeleton with independently supplied left Weyl
+  * lifts. NOT a reconstructed tangent bundle or proof of Spin on a manifold. */
+ public static final class FieldArrow implements java.io.Serializable {
+  private static final long serialVersionUID=1L;public final int source,target;public final ExteriorModuleFamily.FockRequest transition,connection;
+  private final RationalComplex[][] weyl;
+  public FieldArrow(int s,int t,ExteriorModuleFamily.FockRequest g,RationalComplex[][] l,ExteriorModuleFamily.FockRequest a){source=s;target=t;transition=g;weyl=shape(l,2,"independent SL(2,C) Weyl lift");connection=a;}
+  public RationalComplex[][] weyl(){return cp(weyl);}
+ }
+ public static final class FieldSkeletonRequest implements java.io.Serializable {
+  private static final long serialVersionUID=1L;public final ExteriorModuleFamily family;public final int vertices;public final List<FieldArrow> arrows;private final List<int[]> cells;
+  public final String basePremise="PRESENTED_FINITE_OVERLAP_TWO_SKELETON; supplied independent SL(2,C) lifts; conventional LEFT_WEYL domain, no native mirror projection; no tangent/manifold identification";
+  public FieldSkeletonRequest(ExteriorModuleFamily f,int v,List<FieldArrow> as,List<int[]> relators){if(f==null||!f.valid()||v<1||v>16||as==null||as.size()>32||relators==null||relators.size()>32)throw MathFailure.invalid("bounded actual overlap skeleton required");family=f;vertices=v;arrows=Collections.unmodifiableList(new ArrayList<>(as));List<int[]> c=new ArrayList<>();for(int[] x:relators){if(x==null||x.length<1||x.length>32)throw MathFailure.invalid("explicit nonempty cell boundary required");c.add(x.clone());}cells=Collections.unmodifiableList(c);}
+  public boolean valid(){return family.valid()&&vertices>0;}
+  public List<int[]> cells(){List<int[]> out=new ArrayList<>();for(int[] c:cells)out.add(c.clone());return out;}
+ }
+ public static final class FieldSkeleton implements java.io.Serializable {
+  private static final long serialVersionUID=1L;public final FieldSkeletonRequest parents;public final List<ExteriorModuleFamily.FockImplementer> transitions,connections;public final int checkedCells,lorentzCommutationSquares;
+  public final String scope="CONDITIONAL_ASSOCIATED_LEFT_WEYL_REPRESENTATION_ON_DECLARED_TWO_SKELETON_ONLY; Spin lifts and internal transitions satisfy every declared cell; connection links may have holonomy; no full-manifold/global-anomaly/native-handedness claim";
+  private final List<RationalMatrix> lorentz;
+  private FieldSkeleton(FieldSkeletonRequest q,List<ExteriorModuleFamily.FockImplementer> ts,List<ExteriorModuleFamily.FockImplementer> cs,List<RationalMatrix> ls,int squares){parents=q;transitions=Collections.unmodifiableList(ts);connections=Collections.unmodifiableList(cs);lorentz=ls;checkedCells=q.cells.size();lorentzCommutationSquares=squares;}
+  public boolean valid(){return parents.valid()&&checkedCells==parents.cells.size();}
+  public List<RationalMatrix> lorentzVectorMaps(){return Collections.unmodifiableList(lorentz);}
+ }
+ /** X -> L X L^dagger on Hermitian 2x2 matrices, in (1,sigma1,sigma2,sigma3).
+  * det L=1 implies the real Minkowski determinant t^2-x^2-y^2-z^2. */
+ private static RationalMatrix s105Lorentz(RationalComplex[][] L){RationalComplex det=L[0][0].multiply(L[1][1]).subtract(L[0][1].multiply(L[1][0]));if(!det.equals(Qi.ONE))throw MathFailure.invalid("SL(2,C), not orientability or internal spin parity, is required");RationalComplex[][][] P={Qi.identity(2),{{Qi.ZERO,Qi.ONE},{Qi.ONE,Qi.ZERO}},{{Qi.ZERO,Qi.I.negate()},{Qi.I,Qi.ZERO}},{{Qi.ONE,Qi.ZERO},{Qi.ZERO,Qi.ONE.negate()}}};Rational[][] M=new Rational[4][4];for(int j=0;j<4;j++){RationalComplex[][] X=Qi.mul(Qi.mul(L,P[j]),Qi.adjoint(L));RationalComplex[] v={X[0][0].add(X[1][1]),X[0][1].add(X[1][0]),X[1][0].subtract(X[0][1]).divide(Qi.I),X[0][0].subtract(X[1][1])};for(int i=0;i<4;i++){if(v[i].imaginary.signum()!=0)throw MathFailure.invalid("real Lorentz image required");M[i][j]=v[i].real.divide(Rational.of(2));}}RationalMatrix g=new RationalMatrix(new Rational[][]{{Rational.ONE,Rational.ZERO,Rational.ZERO,Rational.ZERO},{Rational.ZERO,Rational.of(-1),Rational.ZERO,Rational.ZERO},{Rational.ZERO,Rational.ZERO,Rational.of(-1),Rational.ZERO},{Rational.ZERO,Rational.ZERO,Rational.ZERO,Rational.of(-1)}}),R=new RationalMatrix(M);if(!R.transpose().multiply(g).multiply(R).equals(g))throw MathFailure.invalid("actual Lorentz quadratic law failed");return R;}
+ public static FieldSkeleton fieldSkeleton(FieldSkeletonRequest q){
+  if(q==null||!q.valid())throw MathFailure.invalid("actual skeleton and independent Weyl lifts required");Session94Field K=Session94Field.fromRadicands(q.family.even.radicands());List<ExteriorModuleFamily.FockImplementer> ts=new ArrayList<>(),cs=new ArrayList<>();List<RationalMatrix> ls=new ArrayList<>();int squares=0;
+  for(FieldArrow a:q.arrows){if(a==null||a.source<0||a.target<0||a.source>=q.vertices||a.target>=q.vertices||a.transition==null||a.transition.family!=q.family||(a.connection!=null&&a.connection.family!=q.family))throw MathFailure.invalid("same ACTUAL family and actual endpoints required; missing transitions are not identities");ts.add(ExteriorModuleFamily.fockImplementer(a.transition));cs.add(a.connection==null?null:ExteriorModuleFamily.fockImplementer(a.connection));ls.add(s105Lorentz(a.weyl));
+   for(ExteriorModuleFamily.Block b:q.family.blocks)for(RationalComplex[][][] X:b.action.matrices())for(int u=0;u<2;u++)for(int v=0;v<2;v++){int n=2*b.dimension;RationalComplex[][][] I=K.zeroM(n,n),L=K.zeroM(n,n);for(int i=0;i<b.dimension;i++)for(int j=0;j<b.dimension;j++)for(int k=0;k<2;k++)I[2*i+k][2*j+k]=X[i][j];for(int i=0;i<b.dimension;i++)L[2*i+u][2*i+v]=K.one();if(!K.eqM(K.mulM(I,L),K.mulM(L,I)))throw MathFailure.invalid("independent Weyl/internal actions must commute sectorwise");squares++;}}
+  for(int[] cell:q.cells){int start=-1,last=-1;RationalComplex[][] W=Qi.identity(2);RationalComplex[][][] M=K.idM(q.family.even.dimension),D=K.idM(q.family.fundamental.dimension);for(int signed:cell){int i=Math.abs(signed)-1;if(signed==0||i<0||i>=q.arrows.size())throw MathFailure.invalid("missing signed edge in actual cell boundary");FieldArrow a=q.arrows.get(i);int s=signed>0?a.source:a.target,t=signed>0?a.target:a.source;if(start<0){start=s;last=s;}if(s!=last)throw MathFailure.invalid("noncomposable cell boundary");last=t;RationalComplex[][] l=signed>0?a.weyl:inv(a.weyl);W=Qi.mul(l,W);RationalComplex[][][] m=ts.get(i).evenGroup(),d=ts.get(i).fundamentalGroup();if(signed<0){m=Session95Wedderburn.inv(K,m);d=Session95Wedderburn.inv(K,d);}M=K.mulM(m,M);D=K.mulM(d,D);}if(last!=start||!Qi.equal(W,Qi.identity(2))||!K.eqM(M,K.idM(M.length))||!K.eqM(D,K.idM(D.length)))throw MathFailure.invalid("actual matter/scalar/Spin two-cell relator failed; SO identity cannot erase a minus Spin sign");}
+  return new FieldSkeleton(q,ts,cs,ls,squares);
+ }
+ /** Euler obstruction is independent of Spin. This is a theorem applied to a
+  * supplied Euler characteristic of a closed oriented 4-manifold, not a
+  * computation of that characteristic or a manifold-recognition algorithm. */
+ public enum FoldSection { GLOBAL_SECTION_ADMISSIBLE_NOT_SUPPLIED, LOCAL_SECTIONS_WITH_DEFECTS_REQUIRED }
+ public static FoldSection closedOrientedFourFoldSection(java.math.BigInteger euler){if(euler==null)throw MathFailure.invalid("actual Euler characteristic premise required");return euler.signum()==0?FoldSection.GLOBAL_SECTION_ADMISSIBLE_NOT_SUPPLIED:FoldSection.LOCAL_SECTIONS_WITH_DEFECTS_REQUIRED;}
+
  public enum TensorRole { FIXED_VALUE, TRANSFORMING_FIELD }
  private static RationalComplex[][] cp(RationalComplex[][] a){if(a==null)return null;RationalComplex[][] b=new RationalComplex[a.length][];for(int i=0;i<a.length;i++)b[i]=a[i].clone();return b;}
  private static RationalComplex[][] shape(RationalComplex[][] a,int n,String name){if(a==null||a.length!=n)throw MathFailure.invalid(name+" shape");for(RationalComplex[] r:a){if(r==null||r.length!=n)throw MathFailure.invalid(name+" shape");for(RationalComplex z:r)if(z==null)throw MathFailure.invalid(name+" null scalar");}return cp(a);}

@@ -20,6 +20,7 @@ import java.util.Collections;
  * obstruction witness, and the typed absences of edge-selector and fermionic-carrier data.
  */
 public final class EquivariantLocalCarrierDescentAlgebra extends ConcreteAlgebra<LocalCarrierAtlas> {
+    public final CCDRSession105Operations.Carriers session105;
     private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.IndexCandidate> indexCandidates;
     private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.CandidateRequest> candidateBridgeInputs;
     private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.CandidateBoundary> candidateBoundaries;
@@ -195,5 +196,6 @@ public final class EquivariantLocalCarrierDescentAlgebra extends ConcreteAlgebra
         law("Self-intertwiner family equations use the existing native field/exterior-square engine and exact polarization; conjoin the matching native cycle ideal, require nonzero projective p and det X(t)!=0. A 4096-active-invariance-term or 4096-bit frontier retains labelled partial accumulators,never completed generators or an obstruction. Saturation,decomposition and cross-fibre transporter selection are not supplied by expansion.");
         law("Complete factored minor generators remain separate from capped expansion. On the certified split native source,matched unit Hom is a torsor under the source commutant units and its relative plane graph has component dimension dim Hom plus the source Grassmann-base dimension;fixed eligible graphs have only the base dimension. This is not fixed-plane stabilizer incidence or affine singular-map classification.");
         law("Every captured Q occurrence carries its whole root invariant-plane scheme by the exact inverse exterior substitution. Shared identical canonical-fibre products are ideal sums after explicit positive-root coefficient base change,not full glued-subatlas constraints. Projective nonzero,actual pair enumeration,resource incompleteness and no physical-Q promotion remain explicit.");
+        session105=CCDRSession105Operations.register(this,m);
     }
 }

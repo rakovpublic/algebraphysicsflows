@@ -1,0 +1,226 @@
+{
+  "field": "Q",
+  "admission": {
+    "scope": "Declared CCDR_I3 fixture c/A, supplied tensor and explicit comparator policy;not a native source law",
+    "extents": [2, 3, 4], "content": 100, "boundary_content": 52, "boundary_after": 36,
+    "unique_tensor_diagonal": [5, 1, 3], "tied_tensor_diagonal": [1, 1, 3],
+    "selected_axis": 1,
+    "coordinate_polynomials": [[[1, 0, 0, "1"]], [[0, 0, 1, "1"]]],
+    "nonlinear_polynomials": [[[2, 0, 0, "1"], [0, 0, 0, "1/4"]], [[0, 0, 1, "1"]]]
+  },
+  "affine": [
+    {
+      "id": "identified",
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "b": [
+        3,
+        6
+      ],
+      "c": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "nonidentified",
+      "A": [
+        [
+          1,
+          0
+        ]
+      ],
+      "b": [
+        2
+      ],
+      "c": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "inconsistent",
+      "A": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b": [
+        0,
+        1
+      ],
+      "c": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "chi-energy",
+      "A": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "b": [
+        0
+      ],
+      "c": [
+        4,
+        4,
+        -4,
+        0,
+        0
+      ]
+    }
+  ],
+  "composites": [
+    {
+      "id": "nonadditive",
+      "L": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "K": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "additive",
+      "L": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "K": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "ordinary_moment_comparator": {
+    "extents": [
+      1,
+      1,
+      1,
+      3
+    ],
+    "rho": 1,
+    "kernel": "ordinary uniform central second moment;not source-native"
+  },
+  "source_occupancy_kernel": "WINDOW_CENTERING_NORMALISATION_NOT_SPECIFIED",
+  "capacity": [
+    {
+      "chi_minus": "1/2",
+      "f": "1/3",
+      "phi": "1/3"
+    },
+    {
+      "chi_minus": "1",
+      "f": "1/3",
+      "phi": "1/3"
+    },
+    {
+      "chi_minus": "1/2",
+      "f": "0",
+      "phi": "1/3"
+    }
+  ],
+  "p7": {
+    "complexes": 16,
+    "components": 17,
+    "occurrences": 81,
+    "copies_left": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "copies_right": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "target_rank": 2,
+    "obstructed_component": "15:0",
+    "split_type": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ]
+  },
+  "hypotheses": {
+    "H1_excluded_from_composite_evaluator": true,
+    "native_physical_projection_provided": false
+  }
+}

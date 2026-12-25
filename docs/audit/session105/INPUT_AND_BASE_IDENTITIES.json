@@ -1,0 +1,63 @@
+{
+  "session": 105,
+  "recorded_utc": "2026-12-25T23:02:49.419840+00:00",
+  "public_commit": "e7186f18a14c647cf4893af5d7e33ca70747cee9",
+  "public_root": "985479f3d230384bb15963de315d78ddd1d031d0",
+  "public_refresh_count": 1,
+  "later_public_delta": "NONE_ON_SINGLE_REFRESH",
+  "S104_final_local": "e844bb18f7e505bbc2a821f0bb91c487a564f148",
+  "S104_historical_tested_input": "81fdd33056c3c74f32ec4de8e0a211f6896c711a",
+  "owned_worktree": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session105",
+  "branch": "session105-sol61",
+  "inputs": [
+    {
+      "path": "uploads/DERIVATION_PLAN(1).md",
+      "availability": "AVAILABLE",
+      "sha256": "6f461c7d2d6a4ded1131b847bae7017864ab0ad1f7ba20c800aee47bbefaf621",
+      "read_scope": "READ_ENTIRE_TEXT"
+    },
+    {
+      "path": "uploads/RECOVERY_REPORT(1).md",
+      "availability": "AVAILABLE",
+      "sha256": "fd82801ad689803e92bb4463ba5a1d89aa62cbf7d1bd6b8c4f4f933caac64920",
+      "read_scope": "READ_ENTIRE_TEXT"
+    },
+    {
+      "path": "co-scientist-outputs/CCDR Standard Model derivation audit/LATEST_AUDIT_FOR_SESSION105.md",
+      "availability": "AVAILABLE",
+      "sha256": "5bd957954c0af35c1210b6be05a9b5e2839fd8067dde1ba38c33d1520507c5cb",
+      "read_scope": "READ_ENTIRE_TEXT"
+    },
+    {
+      "path": "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION105_AUDIT_EVIDENCE.json",
+      "availability": "AVAILABLE",
+      "sha256": "3b20e5d88cf560ec18fadc943df5b550f0db5ff19f0224b8af7b27b4640b13c1",
+      "read_scope": "READ_LINES_1_300; whole JSON structurally ingested for preservation/search, not all evidence manually audited"
+    },
+    {
+      "path": "co-scientist-outputs/CCDR Standard Model derivation audit/AUTHOR_DECISIONS_S105.json",
+      "availability": "AVAILABLE",
+      "sha256": "4e0a8c93e9a5702da8f289f2d3b3bd277db018369fa53e6a12688b28c0b1bc56",
+      "read_scope": "READ_LINES_1_240; entire parsed prior context retained"
+    },
+    {
+      "path": "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION105_PROMPT_T8633-T8722_SOL61.md",
+      "availability": "AVAILABLE",
+      "sha256": "e8441316a071eb7f605c077acc522ecbfd4ab6e9592d7c198306d8cd74cfcb4d",
+      "read_scope": "TASK_TITLES_PARSED; user message is governing prompt"
+    }
+  ],
+  "peer_worktrees_before_final_gate": "worktree /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows\nHEAD 36f25545803054f5606b344cca172b41d6883ff2\nbranch refs/heads/session101\n\nworktree /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session101_v2\nHEAD a3c56d876d97cd6858869eede98dccc8f8bc13b5\nbranch refs/heads/session101_v2\n\nworktree /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session102\nHEAD 1d0f3c4b738b326892a96597f17278a11a87027d\nbranch refs/heads/session102\nlocked initializing\n\nworktree /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session103\nHEAD d314334fa363c62067216cbaab17ebeb9ac444e0\nbranch refs/heads/session103\n\nworktree /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session104\nHEAD e844bb18f7e505bbc2a821f0bb91c487a564f148\nbranch refs/heads/session104-sol61\nlocked initializing\n\nworktree /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session105\nHEAD e7186f18a14c647cf4893af5d7e33ca70747cee9\nbranch refs/heads/session105-sol61\nlocked added with --lock\n\nworktree /tmp/s101v2-public-profile\nHEAD 5dcda20d3b899847d6fbc443cb89f34fb8e7eefc\ndetached\n\n",
+  "toolchain": {
+    "java": "Temurin 17.0.21.1+2",
+    "maven": "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "java_home": "/tmp/ccdr-java-toolchain/jdk"
+  },
+  "unrun_at_freeze": [
+    "all compilation",
+    "all Maven",
+    "all tests",
+    "all mathematical/semantic drivers"
+  ],
+  "prior_receipts_counted_as_S105": 0
+}

@@ -36,6 +36,40 @@ import java.util.*;
  */
 public final class LocalCarrierDescentTheory {
     private LocalCarrierDescentTheory() {}
+    /** S105 consuming composition. No native-success switch and no status-map
+     * argument can replace actual privately constructed mathematical parents. */
+    public static final class InternalTheoremRequest implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
+        public final Session89Local.ModuleComparison comparison;public final Session89Local.KrasnovPair krasnov;
+        public final ExteriorModuleFamily.SingletForms forms;public final ExteriorModuleFamily.ScalarYukawa scalars;
+        public final QuaternionHalfSpin weakSpin;public final mathematics.topology.FiniteAlgebraFieldAction.FoldPairResult geometry;
+        public final LocalModuleLaws.FieldSkeleton global;public final ExteriorModuleFamily.CommonFamily families;
+        public InternalTheoremRequest(Session89Local.ModuleComparison c,Session89Local.KrasnovPair k,ExteriorModuleFamily.SingletForms f,ExteriorModuleFamily.ScalarYukawa s,QuaternionHalfSpin w,mathematics.topology.FiniteAlgebraFieldAction.FoldPairResult g,LocalModuleLaws.FieldSkeleton b,ExteriorModuleFamily.CommonFamily m){comparison=c;krasnov=k;forms=f;scalars=s;weakSpin=w;geometry=g;global=b;families=m;}
+        public boolean valid(){return comparison!=null&&comparison.valid()&&krasnov!=null&&krasnov.valid()&&forms!=null&&forms.valid()&&scalars!=null&&scalars.valid()&&weakSpin!=null&&weakSpin.valid();}
+    }
+    public static final class InternalTheorem implements java.io.Serializable {
+        private static final long serialVersionUID=1L;public final InternalTheoremRequest parents;
+        public final String T1="CONDITIONAL_INTERNAL_16_STATE_NEUTRAL_SINGLET_AND_FULL_CLIFFORD_VECTOR_SCALAR_EXTENSION";
+        public final String T2="NOT_CLOSED: no generated aligned family selector for three; colour triplet is not removed; no full spacetime Spin base supplied";
+        public final String T3="NOT_CLOSED: no source-selected edge, compared second history normal, weak-slot/gauge-forgetting law, or native chirality/scalar/family selector";
+        public final String group="(SU(3) x SU(2) x U(1))/Z6; periods 2pi on primitive cover; faithful on retained matter and full vector scalar";
+        public final String assumptions="B89_scoped + oriented A1; explicit S104 adapted division/Witt comparison; ordinary unit/vacuum-vector restriction and primitive anomaly lattice; independent product/direct-sum module category and gauge-forgetting premise; full W+W* scalar candidate; conventional LEFT_WEYL only if supplied skeleton";
+        public final String verification="PRODUCER_CHECKED_EXACT_PARENT_AND_EQUATION_INVARIANTS; external final receipt separate";
+        public final int internalDimension,scalarComplexDimension;public final Integer suppliedCommonMultiplicity;
+        private InternalTheorem(InternalTheoremRequest q){parents=q;internalDimension=q.comparison.parents.family.even.dimension;scalarComplexDimension=q.scalars.candidateComplexDimension;suppliedCommonMultiplicity=q.families==null?null:q.families.dimension;}
+        public boolean valid(){return parents.valid()&&internalDimension==16&&scalarComplexDimension==10;}
+    }
+    public static InternalTheorem composeInternalTheorem(InternalTheoremRequest q){
+        if(q==null||!q.valid())throw MathFailure.invalid("all actual comparison/purity/forms/scalar/weak-Spin parents required");ExteriorModuleFamily f=q.comparison.parents.family;
+        if(q.krasnov.parent!=q.comparison||q.forms.parent!=f||q.scalars.parent!=f||q.weakSpin.parent!=f.parents.weak)throw MathFailure.invalid("changed actual theorem parent; equal hashes or dimensions do not authenticate it");
+        if(f.characterLatticeParent==null||!f.characterLatticeParent.allCubicPolarizationsVanish||f.parents.characters.vacuum!=ExteriorModuleFamily.Vacuum.ORDINARY_UNIT||!q.forms.rankOneExists||f.even.dimension!=16||q.scalars.candidateComplexDimension!=10)throw MathFailure.invalid("supported T1 requires actual ordinary primitive anomaly branch, neutral channel and full retained vector");
+        if(!f.kernelInvariantFactors.equals(Collections.singletonList(java.math.BigInteger.valueOf(6)))||f.kernelCircleRank!=0||!q.scalars.faithfulMatterKernelAlsoActsTrivially)throw MathFailure.invalid("actual full faithful quotient on retained matter/scalars is not the supported finite Z6 kernel");
+        if(q.global!=null&&(!q.global.valid()||q.global.parents.family!=f))throw MathFailure.invalid("global skeleton must retain the SAME actual internal family");
+        if(q.families!=null&&(!q.families.valid()||q.families.parents.family!=f))throw MathFailure.invalid("common K must retain the SAME actual sector family");
+        if(q.geometry!=null&&(!q.geometry.valid()||!q.geometry.foldAxis.equals(f.parents.colour.octonionAxis)||!q.geometry.externalRightAxis.equals(f.parents.weak.quaternionAxis)))throw MathFailure.invalid("geometry/module factor identification changed; quaternion and colour axes must be actual produced parents");
+        return new InternalTheorem(q);
+    }
+
     static final List<String> P7Q = Collections.singletonList("P7 native data: OG+(5,10) fibres and polar transport (Session 94 Kato analysis)");
     public static final String PROV = "S99 P7 complexes (Session91Base.cxs), OG+(5,10) fibres, native polar transport (Session94Kato)";
 

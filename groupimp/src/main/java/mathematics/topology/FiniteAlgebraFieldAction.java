@@ -5693,6 +5693,78 @@ public final class FiniteAlgebraFieldAction implements Serializable {
             for(int k=0;k<n;k++) { Rational x=mu[b][c][k]; if(x.signum()==0) continue; for(int l=0;l<n;l++) if(mu[a][k][l].signum()!=0) v[l]=v[l].subtract(x.multiply(mu[a][k][l])); }
             for(Rational x:v) s=s.add(x.multiply(x)); }
         return s; }
+    /** S105: a supported ordered pair in one oriented Euclidean Q^4. The first
+     * normal is unit; the second need not be. This is supplied same-fibre data,
+     * NOT evidence that a reset/history supplied a comparison across dimensions. */
+    public static final class FoldPairInput implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
+        public final RationalVector first,second;
+        public final int epsilon;
+        public FoldPairInput(RationalVector n,RationalVector m,int e){
+            if(n==null||m==null||n.dimension()!=4||m.dimension()!=4||(e!=1&&e!=-1))throw MathFailure.invalid("ordered normals in the SAME oriented Euclidean four-space required");
+            first=n;second=m;epsilon=e;
+            if(!n.dot(n).equals(Rational.ONE))throw MathFailure.invalid("supported comparison domain requires a unit first normal");
+        }
+        public boolean valid(){return first!=null&&second!=null;}
+    }
+    public static final class FoldPairResult implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
+        public final FoldPairInput parents;
+        public final RationalVector plus,minus;
+        public final Rational normSquared;
+        public final RationalMatrix embeddedFactorToExternal,oppositeFactorToExternal,vectorToExternal;
+        public final RationalMatrix solderedToOctonion;
+        public final RationalOctonion foldAxis;
+        public final RationalQuaternion externalRightAxis;
+        public final int markedSingleNormalLieDimension,markedPairLieDimension;
+        public final String scope="CONDITIONAL_SAME_FIBRE_PAIR; normalized axes r/sqrt(normSquared); opposite factor supplies R_r through displayed isometry; external slot is a declared separate copy, not source-selected gauge symmetry";
+        private FoldPairResult(FoldPairInput q,RationalVector p,RationalVector m,Rational nn,RationalMatrix ep,RationalMatrix op,RationalMatrix f,RationalMatrix iso,RationalOctonion u,RationalQuaternion r,int d1,int d2){parents=q;plus=p;minus=m;normSquared=nn;embeddedFactorToExternal=ep;oppositeFactorToExternal=op;vectorToExternal=f;solderedToOctonion=iso;foldAxis=u;externalRightAxis=r;markedSingleNormalLieDimension=d1;markedPairLieDimension=d2;}
+        public boolean valid(){return parents.valid()&&normSquared.signum()>0&&foldAxis!=null&&externalRightAxis!=null;}
+    }
+    private static RationalVector s105Projection(RationalVector n,RationalVector m,int e){
+        Rational[] b=new Rational[6];int[][] ij={{0,1},{0,2},{0,3},{1,2},{1,3},{2,3}};
+        for(int k=0;k<6;k++)b[k]=n.get(ij[k][0]).multiply(m.get(ij[k][1])).subtract(n.get(ij[k][1]).multiply(m.get(ij[k][0])));
+        return new RationalVector(b[0].add(b[5].multiply(Rational.of(e))).divide(Rational.of(2)),b[1].subtract(b[4].multiply(Rational.of(e))).divide(Rational.of(2)),b[2].add(b[3].multiply(Rational.of(e))).divide(Rational.of(2)));
+    }
+    private static RationalMatrix s105FactorMap(int e){Rational[][] a=s30Id(4);a[3][3]=Rational.of(e);return new RationalMatrix(a);}
+    private static RationalQuaternion s105Quaternion(RationalVector v){return new RationalQuaternion(v.get(0),v.get(1),v.get(2),v.get(3));}
+    private static int s105MarkedDimension(Rational[][][] mu,Rational[] n,Rational[] m){
+        List<RationalMatrix> ds=s30Derivations(mu),out=new ArrayList<>();List<Rational[]> rows=new ArrayList<>();
+        for(int i=4;i<8;i++)for(int j=0;j<4;j++){Rational[] r=new Rational[ds.size()];for(int k=0;k<r.length;k++)r[k]=ds.get(k).get(i,j);rows.add(r);}
+        for(Rational[] v:m==null?new Rational[][]{n}:new Rational[][]{n,m})for(int i=0;i<8;i++){Rational[] r=new Rational[ds.size()];for(int k=0;k<r.length;k++)r[k]=s30Apply(ds.get(k),v)[i];rows.add(r);}
+        return new RationalMatrix(rows.toArray(new Rational[0][])).nullspace().size();
+    }
+    public static FoldPairResult foldPair(FoldPairInput q){
+        if(q==null||!q.valid())throw MathFailure.invalid("actual same-fibre ordered pair required");
+        int e=q.epsilon;RationalVector p=s105Projection(q.first,q.second,e),m=s105Projection(q.first,q.second,-e);
+        Rational nn=p.dot(p),gram=q.second.dot(q.second).subtract(q.first.dot(q.second).multiply(q.first.dot(q.second)));
+        if(nn.signum()==0)throw MathFailure.invalid("parallel/tied pair has no unit axis; no preferred fallback");
+        if(!nn.equals(m.dot(m))||!nn.multiply(Rational.of(4)).equals(gram))throw MathFailure.invalid("simple bivector projection norm identity");
+        RationalMatrix ep=s105FactorMap(e),op=s105FactorMap(-e);Rational[][][] om=s30Omega(-e);Rational[][] A=s30Z(4,4);
+        for(int i=0;i<4;i++){A[i][0]=q.first.get(i);for(int a=0;a<3;a++)for(int j=0;j<4;j++)A[i][a+1]=A[i][a+1].add(om[a][i][j].multiply(q.first.get(j)));}
+        RationalMatrix F=op.multiply(new RationalMatrix(A).transpose());
+        if(!F.transpose().multiply(F).equals(RationalMatrix.identity(4)))throw MathFailure.invalid("actual vector/quaternion comparison must be isometric");
+        RationalQuaternion[] hb={RationalQuaternion.ONE,RationalQuaternion.I,RationalQuaternion.J,RationalQuaternion.K};
+        for(int sign:new int[]{e,-e}){
+            Rational[][][] mu=s30SolderedProduct(sign,-1);RationalMatrix phi=s105FactorMap(sign);
+            for(int a=0;a<4;a++)for(int b=0;b<4;b++){
+                RationalVector v=new RationalVector(Arrays.copyOf(mu[a][b],4));
+                if(!s105Quaternion(phi.multiply(v)).equals(s105Quaternion(phi.multiply(unitVector(4,a))).multiply(s105Quaternion(phi.multiply(unitVector(4,b))))))throw MathFailure.invalid("factor product map failed");
+            }
+        }
+        for(int a=0;a<3;a++){
+            RationalQuaternion r=s105Quaternion(op.multiply(unitVector(4,a+1)));
+            if(!F.multiply(new RationalMatrix(om[a])).equals(r.rightMultiplicationMatrix().multiply(F)))throw MathFailure.invalid("opposite-factor RIGHT action comparison failed");
+        }
+        RationalVector raw=new RationalVector(Rational.ZERO,m.get(0),m.get(1),m.get(2));RationalQuaternion r=s105Quaternion(op.multiply(raw));
+        if(!r.multiply(r).equals(RationalQuaternion.ONE.scale(nn.negate())))throw MathFailure.invalid("quaternion unit equation before exact normalization");
+        Rational[][][] mu=s30SolderedProduct(e,-1);int[] signed=s30IsoToOctonion(s30SignedTable(mu));if(signed==null)throw MathFailure.invalid("reused S30 signed product isomorphism absent");
+        Rational[][] iso=s30Z(8,8);for(int a=0;a<8;a++)iso[Math.abs(signed[a])-1][a]=Rational.of(Integer.signum(signed[a]));RationalMatrix G=new RationalMatrix(iso);
+        Rational[] n=s30E(8,0),v=s30E(8,0);Arrays.fill(n,Rational.ZERO);Arrays.fill(v,Rational.ZERO);for(int i=0;i<4;i++){n[4+i]=q.first.get(i);v[4+i]=q.second.get(i);}
+        RationalVector u=G.multiply(new RationalVector(n));Rational[] uc=new Rational[8];for(int i=0;i<8;i++)uc[i]=u.get(i);
+        return new FoldPairResult(q,p,m,nn,ep,op,F,G,new RationalOctonion(uc),r,s105MarkedDimension(mu,n,null),s105MarkedDimension(mu,n,v));
+    }
+
     // ===================== Session 30 (T861-T867, T874: S_sol derived from (V, g, or); T863 all graded Dixon lifts) =====================
     private static Rational[][] s30Z(int r,int c) { Rational[][] m=new Rational[r][c]; for(Rational[] x:m) Arrays.fill(x,Rational.ZERO); return m; }
     private static Rational[][] s30MM(Rational[][] a,Rational[][] b) { int n=a.length,m=b[0].length,k=b.length; Rational[][] r=s30Z(n,m);
