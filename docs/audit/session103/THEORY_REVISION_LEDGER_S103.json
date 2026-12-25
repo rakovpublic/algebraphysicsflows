@@ -1,0 +1,393 @@
+{
+  "session": 103,
+  "protocol": "Freeze exact statements,derive scoped obstruction,locate cause,smallest independent revision,rederive dependencies,compare,preserve provenance.",
+  "revisions": [
+    {
+      "revision_id": "S103-R1",
+      "title": "Finite simplex symmetry is not a continuum gauge derivation",
+      "old_theory_versions": [
+        "CCDR v7.10",
+        "Synthesis v3.9"
+      ],
+      "new_theory_version": "S103_REVISED_CANDIDATE_v1",
+      "old_source_records": [
+        {
+          "id": "S103-SRC-SYNTHESIS-579",
+          "source": "uploads/Synthesis_v3_9_EN.docx",
+          "source_version": "Synthesis v3.9",
+          "document_sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+          "section": "21.2.1 Stage 1 — Gauge group from 4-simplex symmetry",
+          "paragraph": 579,
+          "paragraph_address_convention": "1-based direct w:body/w:p, including empty paragraphs",
+          "paragraph_xml_sha256": "c6246c28599771d299508e7ea29672adfe22909939edadac39af9ee828e9183e",
+          "exact_source_statement": "A 4-simplex σ⁴ has 5 vertices, 10 edges, 10 triangular faces, 5 tetrahedral faces. Its symmetry group is the symmetric group S₅ (order 120), with subgroup chain S₅ ⊃ A₅ ⊃ A₄ ⊃ V₄ ⊃ Z₃ × Z₂ × U(1)_phase. The decomposition into the SM gauge group proceeds in three steps. (a) SU(3) from Z₃: the three-element cyclic subgroup acts on the three internal face orientations of the simplex; in the continuum N₄ → ∞ limit the discrete Z₃ extends to the continuous SU(3). The three colours correspond to the three cyclic orientations; colour confinement is the lattice Bloch theorem (only Z₃-singlet combinations propagate beyond one lattice spacing). (b) SU(2)_L from Z₂ with causal constraint: Z₂ exchanges the two simplex face classes (type-(4,1) future-pointing vs type-(1,4) past-pointing); the CDT global time foliation breaks Z₂ to the identity on one chirality, giving SU(2)_L only — the microscopic origin of parity violation. (c) U(1)_Y from the simplex phase: each simplex carries a Lorentzian-CDT path-integral weight exp(−S_Regge[σ]) whose imaginary part defines hypercharge Y = Im(S_Regge[σ])/(2π) mod 1. Compactness of U(1) on the lattice quantises Y to rational values.",
+          "classification": "asserted mechanism",
+          "status": "CONTRADICTED",
+          "actual_supplied_inputs": "Exact source paragraph; existing finite P7 parents are separate mathematical data, not a physical implementation of this assertion.",
+          "mathematical_object_claimed": "21.2.1 Stage 1 — Gauge group from 4-simplex symmetry",
+          "proof_obligations": [
+            "Final V4 inclusion impossible; no supplied sequence/action/convergence derives SU3 or SU2; phase is not a hypercharge representation."
+          ],
+          "dependent_claims_and_predictions": [
+            "SM-D1",
+            "SM-D2",
+            "SM-D3",
+            "SM-D9"
+          ],
+          "proposed_revision_id": "S103-R1",
+          "historical_source_modified": false
+        }
+      ],
+      "new_statement": "Retain S5>A5>A4>V4 as finite symmetries. A continuum gauge action is an independent unresolved construction requiring resolution data, compatible actions and a convergence theorem.",
+      "mathematical_derivation": "Enumerate120 permutations; even permutations60; stabilizer of fifth vertex12; identity plus three double transpositions is V4 of order4. Lagrange excludes Z3 and cardinality excludes U1. A fixed finite permutation group cannot contain a positive-dimensional Lie group. Merely taking more simplices does not specify a limiting group or action.",
+      "status": "PROVISIONAL_REVISED_CANDIDATE; mathematical correction/support only, not physical adoption",
+      "change_kind": "mechanism/interpretation correction",
+      "implementation": [
+        "LocalCarrierDescentTheory.sourceMechanismAudit",
+        "TannakianCategoryObject.ActualAction"
+      ],
+      "affected_predictions": [
+        "SM-D1",
+        "SM-D2",
+        "SM-D3",
+        "SM-D9"
+      ],
+      "falsification_or_completion_conditions": "A proposed new continuum mechanism must actually supply the missing limiting objects and actions; disagreement of its derived gauge algebra/modules with observations rejects that mechanism.",
+      "hard_core_changed": false,
+      "historical_sources_modified": false
+    },
+    {
+      "revision_id": "S103-R2",
+      "title": "Chirality is a conditional boundary-spectrum theorem, not dimension order alone",
+      "old_theory_versions": [
+        "CCDR v7.10",
+        "Synthesis v3.9"
+      ],
+      "new_theory_version": "S103_REVISED_CANDIDATE_v1",
+      "old_source_records": [
+        {
+          "id": "S103-SRC-CCDR-135",
+          "source": "uploads/CCDR_v7_10_EN.docx",
+          "source_version": "CCDR v7.10",
+          "document_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+          "section": "3.7.3 Chirality from the oriented terminal fold",
+          "paragraph": 135,
+          "paragraph_address_convention": "1-based direct w:body/w:p, including empty paragraphs",
+          "paragraph_xml_sha256": "84614889c75a3260eacd8a11d1b96edda8f1f259b8185c36828f7d0f7c0a103b",
+          "exact_source_statement": "Step 1 — 4+1D is non-chiral. In odd spacetime dimension d = 5 the Clifford algebra admits a single irreducible Dirac representation and no independent chirality operator: the product γ⁰γ¹γ²γ³γ⁴ is proportional to the identity, so there is no γ⁵-analogue anticommuting with the 5D Dirac operator. A 4+1D bulk fermion is therefore vector-like — it carries both 4D chiralities on an equal footing. The pre-reduction bulk has no preferred handedness, exactly as required: chirality cannot be an input to the cascade, it must be produced by the fold.",
+          "classification": "asserted mechanism",
+          "status": "SOURCE_ASSERTED_UNPROVEN",
+          "actual_supplied_inputs": "Exact source paragraph; existing finite P7 parents are separate mathematical data, not a physical implementation of this assertion.",
+          "mathematical_object_claimed": "3.7.3 Chirality from the oriented terminal fold",
+          "proof_obligations": [
+            "Specify 4D induced GammaStar, no 5D chirality; spatial sign selection/transport remains OP20; quaternionic gauge identification is not supplied by monotonic cooling."
+          ],
+          "dependent_claims_and_predictions": [
+            "P-A30",
+            "SM-D11",
+            "CL9"
+          ],
+          "proposed_revision_id": "S103-R2",
+          "historical_source_modified": false
+        },
+        {
+          "id": "S103-SRC-CCDR-136",
+          "source": "uploads/CCDR_v7_10_EN.docx",
+          "source_version": "CCDR v7.10",
+          "document_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+          "section": "3.7.3 Chirality from the oriented terminal fold",
+          "paragraph": 136,
+          "paragraph_address_convention": "1-based direct w:body/w:p, including empty paragraphs",
+          "paragraph_xml_sha256": "988c2a0b841bf0c987c5555effea4d776c39b5f910cb283bbcf7aa237d9d1b9e",
+          "exact_source_statement": "Step 2 — The oriented fold produces a 4D Weyl zero mode. Compactifying the terminal direction n_5 as a closed or orbifolded fiber — the slightly-closed hyperspherical geometry of §3.6 specialised to k = 5, an S¹/Z₂ interval — splits the 5D Dirac field into 4D KK modes. The orbifold parity assignment P : ψ(y) → ε_5 γ⁵ ψ(−y) keeps exactly one 4D chirality as the massless zero mode and lifts the other into the massive tower. Which chirality survives is the sign of the parity, i.e. the cascade orientation ε_5. This is the standard domain-wall / orbifold-fermion outcome (Kaplan domain-wall fermions; the Ginsparg–Wilson / Neuberger overlap chirality already invoked in OP5, SM-D10, and Resolution Path 4) — read here as a consequence of the oriented compactification of the exact 5th direction rather than as an externally imposed boundary condition.",
+          "classification": "asserted mechanism",
+          "status": "CONDITIONAL",
+          "actual_supplied_inputs": "Exact source paragraph; existing finite P7 parents are separate mathematical data, not a physical implementation of this assertion.",
+          "mathematical_object_claimed": "3.7.3 Chirality from the oriented terminal fold",
+          "proof_obligations": [
+            "Distinguish circle from orbifold; actual 5D spin bundle, Dirac operator and both boundary parities; derive parity from the physical fold rather than inserting it."
+          ],
+          "dependent_claims_and_predictions": [
+            "P-A30",
+            "SM-D11",
+            "CL9"
+          ],
+          "proposed_revision_id": "S103-R2",
+          "historical_source_modified": false
+        },
+        {
+          "id": "S103-SRC-CCDR-137",
+          "source": "uploads/CCDR_v7_10_EN.docx",
+          "source_version": "CCDR v7.10",
+          "document_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+          "section": "3.7.3 Chirality from the oriented terminal fold",
+          "paragraph": 137,
+          "paragraph_address_convention": "1-based direct w:body/w:p, including empty paragraphs",
+          "paragraph_xml_sha256": "6617a9f41aa7d2fadfe57d63032c64a304d9d733b459e0de95c195a0f68239f4",
+          "exact_source_statement": "Step 3 — The orientation is fixed, not random. The arrow ε_5 along n_5 is not a free coin-flip: it is inherited from the same monotone cascade ordering that orients everything else in the framework. The reduction flows strictly from higher to lower dimensionality (RVM monotonic cooling, §1.3; the dτ > 0 ordering of the companion Synthesis §9.3), and the CDT time foliation supplies the future-pointing temporal arrow e_0. The surviving 4D chirality is fixed by the product of the two arrows,",
+          "classification": "asserted mechanism",
+          "status": "SOURCE_ASSERTED_UNPROVEN",
+          "actual_supplied_inputs": "Exact source paragraph; existing finite P7 parents are separate mathematical data, not a physical implementation of this assertion.",
+          "mathematical_object_claimed": "3.7.3 Chirality from the oriented terminal fold",
+          "proof_obligations": [
+            "Specify 4D induced GammaStar, no 5D chirality; spatial sign selection/transport remains OP20; quaternionic gauge identification is not supplied by monotonic cooling."
+          ],
+          "dependent_claims_and_predictions": [
+            "P-A30",
+            "SM-D11",
+            "CL9"
+          ],
+          "proposed_revision_id": "S103-R2",
+          "historical_source_modified": false
+        },
+        {
+          "id": "S103-SRC-CCDR-151",
+          "source": "uploads/CCDR_v7_10_EN.docx",
+          "source_version": "CCDR v7.10",
+          "document_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+          "section": "3.7.3 Chirality from the oriented terminal fold",
+          "paragraph": 151,
+          "paragraph_address_convention": "1-based direct w:body/w:p, including empty paragraphs",
+          "paragraph_xml_sha256": "9b8f54fb7c4f4f46c20cb7e64dba925855eadd3bb4e58895c4c035bab87f7650",
+          "exact_source_statement": "OP20 — Uniqueness of the terminal orientation ε_5. Determine whether the cascade-flow arrow fixes ε_5 — and hence the handedness sign — uniquely from first principles, or whether ε_5 is a spontaneously selected sign, in which case our left-handedness is one of two a-priori-equal outcomes and the prediction content of §3.7.3 is the correlation CL9, not the absolute sign. Resolution path: overlap-Dirac on CDT (Resolution Path 4) with full anti-Hermitian structure; ties to OP5 closure.",
+          "classification": "asserted mechanism",
+          "status": "SOURCE_ASSERTED_UNPROVEN",
+          "actual_supplied_inputs": "Exact source paragraph; existing finite P7 parents are separate mathematical data, not a physical implementation of this assertion.",
+          "mathematical_object_claimed": "3.7.3 Chirality from the oriented terminal fold",
+          "proof_obligations": [
+            "Specify 4D induced GammaStar, no 5D chirality; spatial sign selection/transport remains OP20; quaternionic gauge identification is not supplied by monotonic cooling."
+          ],
+          "dependent_claims_and_predictions": [
+            "P-A30",
+            "SM-D11",
+            "CL9"
+          ],
+          "proposed_revision_id": "S103-R2",
+          "historical_source_modified": false
+        },
+        {
+          "id": "S103-SRC-SYNTHESIS-659",
+          "source": "uploads/Synthesis_v3_9_EN.docx",
+          "source_version": "Synthesis v3.9",
+          "document_sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+          "section": "21.9.3 The oriented fold completes Stage 1(b)",
+          "paragraph": 659,
+          "paragraph_address_convention": "1-based direct w:body/w:p, including empty paragraphs",
+          "paragraph_xml_sha256": "2c6c2b77e2ce0b3d56a5efb0e5943171cb198348ca4600cd108c500236da8740",
+          "exact_source_statement": "Step 2 — The oriented fold makes one Weyl zero mode. Compactifying the terminal direction n_5 on the orbifold interval S¹/Z₂ splits the 5D Dirac field into 4D KK modes; the orbifold parity P : ψ(y) → ε_5 γ⁵ ψ(−y) keeps exactly one 4D chirality as the massless zero mode and lifts the other into the tower. Which chirality survives is the sign of ε_5. This is the domain-wall / overlap mechanism (Kaplan; Ginsparg–Wilson / Neuberger, already invoked in SM-D10 and Resolution Path 4), read as a consequence of the oriented compactification of the exact 5th direction.",
+          "classification": "asserted mechanism",
+          "status": "CONDITIONAL",
+          "actual_supplied_inputs": "Exact source paragraph; existing finite P7 parents are separate mathematical data, not a physical implementation of this assertion.",
+          "mathematical_object_claimed": "21.9.3 The oriented fold completes Stage 1(b)",
+          "proof_obligations": [
+            "Distinguish circle from orbifold; actual 5D spin bundle, Dirac operator and both boundary parities; derive parity from the physical fold rather than inserting it."
+          ],
+          "dependent_claims_and_predictions": [
+            "P-A30",
+            "SM-D11",
+            "CL9"
+          ],
+          "proposed_revision_id": "S103-R2",
+          "historical_source_modified": false
+        }
+      ],
+      "new_statement": "Use an explicit bulk spin module and both orbifold boundary projectors. GammaStar is 4D induced chirality. Keep spatial orientation/parity selection unresolved unless independently derived.",
+      "mathematical_derivation": "For signature(+----), Gamma4=i GammaStar supplies 5D Clifford relations. The 5D complex Clifford algebra has two inequivalent irreducible algebra modules; its even/Spin action has the usual irreducible Dirac module. No independent 5D chirality anticommutes with all generators. Flat massless zero modes solve d_y psi=0. Equal eta0,etaPi select the same GammaStar eigenspace of dimension2; opposite signs select zero. A periodic circle without projection keeps both. Both boundary choices respect time/dimension order, so that scalar order cannot select eta.",
+      "status": "PROVISIONAL_REVISED_CANDIDATE; mathematical correction/support only, not physical adoption",
+      "change_kind": "mechanism/interpretation correction",
+      "implementation": [
+        "LocalCarrierDescentTheory.sourceMechanismAudit",
+        "TannakianCategoryObject.ActualAction"
+      ],
+      "affected_predictions": [
+        "P-A30",
+        "SM-D11",
+        "CL9"
+      ],
+      "falsification_or_completion_conditions": "Derive the actual boundary spectrum and orientation transport. Additional light opposite-chirality modes, an incompatible parity assignment, or failure of a separately defined signed correlation rejects the physical application.",
+      "hard_core_changed": false,
+      "historical_sources_modified": false
+    },
+    {
+      "revision_id": "S103-R3",
+      "title": "Replace directional family counting with a spectral multiplicity obligation",
+      "old_theory_versions": [
+        "CCDR v7.10",
+        "Synthesis v3.9"
+      ],
+      "new_theory_version": "S103_REVISED_CANDIDATE_v1",
+      "old_source_records": [
+        {
+          "id": "S103-SRC-SYNTHESIS-582",
+          "source": "uploads/Synthesis_v3_9_EN.docx",
+          "source_version": "Synthesis v3.9",
+          "document_sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+          "section": "21.2.2 Stage 2 — Three generations from the hexagonal Brillouin zone",
+          "paragraph": 582,
+          "paragraph_address_convention": "1-based direct w:body/w:p, including empty paragraphs",
+          "paragraph_xml_sha256": "812ee8d39364052ded41fe04346bb69deb9ec681498de4b05f8253488b5ee952",
+          "exact_source_statement": "The CDT C-phase has a spatial geometry consistent with hexagonal-close-packed structure (from triple-junction topology and 6-fold simplex packing coordination). The hexagonal Brillouin zone has high-symmetry points Γ (zone centre), K and K’ (inequivalent zone corners), M (zone edge midpoints), A (zone top/bottom). The three inequivalent high-symmetry directions Γ–K, Γ–M, Γ–A correspond to the three fermion generations (light, intermediate, heavy). Fermions propagating along each direction experience different effective lattice potentials, giving identical gauge quantum numbers but different masses — standard crystal physics. The exact count of three generations follows from the count of three inequivalent high-symmetry directions on the hexagonal BZ.",
+          "classification": "asserted mechanism",
+          "status": "SOURCE_ASSERTED_UNPROVEN",
+          "actual_supplied_inputs": "Exact source paragraph; existing finite P7 parents are separate mathematical data, not a physical implementation of this assertion.",
+          "mathematical_object_claimed": "21.2.2 Stage 2 — Three generations from the hexagonal Brillouin zone",
+          "proof_obligations": [
+            "Three direction labels do not determine gauge-equivariant chiral eigenspace multiplicities. H(k)=f(k)I_r has arbitrary r on the same BZ. Equal positive mass matrix has Koide1/3, not forced2/3, while preserving every point-group representation."
+          ],
+          "dependent_claims_and_predictions": [
+            "SM-D4",
+            "SM-D5",
+            "SM-D7"
+          ],
+          "proposed_revision_id": "S103-R3",
+          "historical_source_modified": false
+        },
+        {
+          "id": "S103-SRC-SYNTHESIS-583",
+          "source": "uploads/Synthesis_v3_9_EN.docx",
+          "source_version": "Synthesis v3.9",
+          "document_sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+          "section": "21.2.2 Stage 2 — Three generations from the hexagonal Brillouin zone",
+          "paragraph": 583,
+          "paragraph_address_convention": "1-based direct w:body/w:p, including empty paragraphs",
+          "paragraph_xml_sha256": "95395f17747edf4862c90bd4edc66c384de330cbe07db173bf5b1b9a428aac61",
+          "exact_source_statement": "The Koide ratio Q = (m_e + m_μ + m_τ)/(√m_e + √m_μ + √m_τ)² = 2/3 is then a theorem of hexagonal symmetry on a 3×3 Hermitian mass matrix with C₆ᵥ point-group symmetry, not a numerological coincidence. Quark Koide-like relations should hold with one-loop QCD self-energy corrections at the BZ boundary: Q_quarks = 2/3 + O(α_s/π). The CKM mixing matrix V_CKM = U†_uL · U_dL is the rotation between Γ-point gauge eigenstates and BZ-direction mass eigenstates; the CKM angles θ₁₂, θ₂₃, θ₁₃ are crystallographic misorientation angles between up-quark and down-quark BZ directions; the CP phase δ is the same phase that appears in the EPRL chiral amplitude (δ_CP ~ 10⁻³ from CDT simplicial chirality).",
+          "classification": "asserted mechanism",
+          "status": "CONTRADICTED",
+          "actual_supplied_inputs": "Exact source paragraph; existing finite P7 parents are separate mathematical data, not a physical implementation of this assertion.",
+          "mathematical_object_claimed": "21.2.2 Stage 2 — Three generations from the hexagonal Brillouin zone",
+          "proof_obligations": [
+            "Three direction labels do not determine gauge-equivariant chiral eigenspace multiplicities. H(k)=f(k)I_r has arbitrary r on the same BZ. Equal positive mass matrix has Koide1/3, not forced2/3, while preserving every point-group representation."
+          ],
+          "dependent_claims_and_predictions": [
+            "SM-D4",
+            "SM-D5",
+            "SM-D7"
+          ],
+          "proposed_revision_id": "S103-R3",
+          "historical_source_modified": false
+        }
+      ],
+      "new_statement": "Family count is the multiplicity of an actual common physical chiral gauge representation in a specified spectral problem; geometric direction labels are not a count. Do not assign a new numeric family prediction.",
+      "mathematical_derivation": "The same hexagonal BZ supports H(k)=f(k)I_r for any orbital rank r. Direction labels stay unchanged while multiplicities vary. For any unitary C6v action, mI3 commutes with it; equal positive masses give KoideQ=1/3, contradicting a universal implication Q=2/3 from that symmetry alone. Additional mass/operator structure is indispensable.",
+      "status": "PROVISIONAL_REVISED_CANDIDATE; mathematical correction/support only, not physical adoption",
+      "change_kind": "mechanism/interpretation correction",
+      "implementation": [
+        "LocalCarrierDescentTheory.sourceMechanismAudit",
+        "TannakianCategoryObject.ActualAction"
+      ],
+      "affected_predictions": [
+        "SM-D4",
+        "SM-D5",
+        "SM-D7"
+      ],
+      "falsification_or_completion_conditions": "Any proposed operator must derive exactly the observed same-charge chiral copies and masses, rather than assume them. A wrong calculated spectral multiplicity or Koide value rejects that specific operator/mechanism.",
+      "hard_core_changed": false,
+      "historical_sources_modified": false
+    },
+    {
+      "revision_id": "S103-R4",
+      "title": "Separate invariant quadratic-line mathematics from physical normalization",
+      "old_theory_versions": [
+        "CCDR v7.10",
+        "Synthesis v3.9"
+      ],
+      "new_theory_version": "S103_REVISED_CANDIDATE_v1",
+      "old_source_records": [
+        {
+          "id": "S103-SRC-CCDR-118",
+          "source": "uploads/CCDR_v7_10_EN.docx",
+          "source_version": "CCDR v7.10",
+          "document_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+          "section": "3.7.1 The reduction co-vector: physics depends on which direction is folded, not only on k",
+          "paragraph": 118,
+          "paragraph_address_convention": "1-based direct w:body/w:p, including empty paragraphs",
+          "paragraph_xml_sha256": "648fa2fe34ab5710df4d237324b555054ad373577fbd57f37ac91a52070c8bbc",
+          "exact_source_statement": "Boundary (holographic) side. The induced metric on ∂V is h_{ab} = g_{ab} − (g·n_k)_a (g·n_k)_b / |n_k|² — the bulk metric with the n_k direction projected out. For an anisotropic bulk g, distinct choices of n_k give inequivalent h, hence inequivalent boundary CFT data, a distinct warp factor K(y) (§3.4), and distinct cascade-residue surface densities ρ_residue (the α_R term of the §3.6 functional). The holographically encoded theory therefore carries the index n_k: the boundary on which the reduced state is written is not merely (k−1)-dimensional, it is the specific (k−1)-dimensional quotient transverse to n_k.",
+          "classification": "asserted mechanism",
+          "status": "SOURCE_ASSERTED_UNPROVEN",
+          "actual_supplied_inputs": "Exact source paragraph; existing finite P7 parents are separate mathematical data, not a physical implementation of this assertion.",
+          "mathematical_object_claimed": "3.7.1 The reduction co-vector: physics depends on which direction is folded, not only on k",
+          "proof_obligations": [
+            "Actual state/domain, source maps and hypotheses needed for the physical assertion; quotation alone is not a derivation."
+          ],
+          "dependent_claims_and_predictions": [],
+          "proposed_revision_id": null,
+          "historical_source_modified": false
+        },
+        {
+          "id": "S103-SRC-CCDR-119",
+          "source": "uploads/CCDR_v7_10_EN.docx",
+          "source_version": "CCDR v7.10",
+          "document_sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+          "section": "3.7.1 The reduction co-vector: physics depends on which direction is folded, not only on k",
+          "paragraph": 119,
+          "paragraph_address_convention": "1-based direct w:body/w:p, including empty paragraphs",
+          "paragraph_xml_sha256": "aa761e8a4db2db2287cba505b30adff1d34f7f57cd86bd071383d8d02e25a68e",
+          "exact_source_statement": "Interior side. The Kaluza–Klein tower built on the folded direction has masses m_n ~ n / r(n_k) set by the compactification radius of that specific direction; the isometry spent by the fold is the one along n_k; and the surviving automorphism content of the C ⊗ H ⊗ O structure (§1.10, DA/O) — which factors remain as unbroken gauge symmetry — depends on which direction was used. Different folds leave different residual gauge structure on the 3+1D slice. The exact dimensions that have been compactified therefore enter both the interior effective theory and the boundary encoding directly, as the framework’s guiding assumption now requires.",
+          "classification": "asserted mechanism",
+          "status": "SOURCE_ASSERTED_UNPROVEN",
+          "actual_supplied_inputs": "Exact source paragraph; existing finite P7 parents are separate mathematical data, not a physical implementation of this assertion.",
+          "mathematical_object_claimed": "3.7.1 The reduction co-vector: physics depends on which direction is folded, not only on k",
+          "proof_obligations": [
+            "Actual state/domain, source maps and hypotheses needed for the physical assertion; quotation alone is not a derivation."
+          ],
+          "dependent_claims_and_predictions": [],
+          "proposed_revision_id": null,
+          "historical_source_modified": false
+        },
+        {
+          "id": "S103-SRC-SYNTHESIS-637",
+          "source": "uploads/Synthesis_v3_9_EN.docx",
+          "source_version": "Synthesis v3.9",
+          "document_sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+          "section": "21.5 Honest scope statement and what is *not* derived",
+          "paragraph": 637,
+          "paragraph_address_convention": "1-based direct w:body/w:p, including empty paragraphs",
+          "paragraph_xml_sha256": "7b93af43a7ed488dc0fedaf2388cc3f0b15a944d9f7b51a7e29d1ebbca40e46f",
+          "exact_source_statement": "What is not derived by the chain even in principle: (i) the choice of finite space F = C ⊕ H ⊕ M₃(C); this is taken as an input from the DA/O programme, with the cross-check provided by C ⊗ H ⊗ O, but the deeper origin of why this specific algebra rather than another remains an open question. (ii) The specific hexagonal C-phase geometry; this is observed in CDT simulations but the derivation of why the C-phase is hexagonal-close-packed rather than another lattice structure is not yet given. (iii) The exact AS fixed-point values G, α; these are computed in continuum AS work but the joint AS-on-CDT calculation has not been completed.",
+          "classification": "explicitly acknowledged input/open problem",
+          "status": "SOURCE_QUOTED",
+          "actual_supplied_inputs": "Exact source paragraph; existing finite P7 parents are separate mathematical data, not a physical implementation of this assertion.",
+          "mathematical_object_claimed": "21.5 Honest scope statement and what is *not* derived",
+          "proof_obligations": [
+            "The source explicitly concedes that the finite algebra F is an input, not derived by the chain."
+          ],
+          "dependent_claims_and_predictions": [],
+          "proposed_revision_id": null,
+          "historical_source_modified": false
+        }
+      ],
+      "new_statement": "Retain unadorned P7 path-image modules and add a separately parameterized quadratic-object Clifford branch. Never equate coordinate I5, Hermitian h, vanishing isotropic q and a selected bilinear tensor.",
+      "mathematical_derivation": "Actual cycles give an absolutely irreducible rank4 sector with an invariant symmetric nondegenerate witness. Schur makes its invariant bilinear space a line. Scalar automorphisms lambda I preserve the unadorned representation but act on bilinear forms by lambda^2; no nonzero invariant normalized form is selected by that object alone. Choosing a nonzero form and orientation gives a legitimate separate Clifford functor and an unordered pair of half-spin module classes.",
+      "status": "PROVISIONAL_REVISED_CANDIDATE; mathematical correction/support only, not physical adoption",
+      "change_kind": "separate parameterized mathematical category",
+      "implementation": [
+        "LocalCarrierDescentTheory.intrinsicSymmetry",
+        "TannakianCategoryObject.ActualAction",
+        "LocalCarrierDescentTheory.intrinsicCompletion"
+      ],
+      "affected_predictions": [
+        "physical gauge/chirality identification remains unresolved"
+      ],
+      "falsification_or_completion_conditions": "A physically selected form/lift must be derived upstream and preserve all actual overlaps. Failure of those equations rejects that application, not the original fixed-atlas obstruction.",
+      "hard_core_changed": false,
+      "historical_sources_modified": false,
+      "continuation_consequences": [
+        "all actual free-loop Spin lifts explicitly computed over displayed ordered algebraic extensions",
+        "full Fock/H_F and tensor descent audited",
+        "form,orientation,lift sign and physical selection remain unadopted"
+      ]
+    }
+  ],
+  "native_physical_arrows_new": 0,
+  "continuation_implementation": {
+    "tested_commit": "90d1390893f9cac848b2e8322ca8d423803d0c28",
+    "finite_software_verified": true,
+    "source_physical_adoption_changed": false,
+    "native_physical_arrows_closed": 0,
+    "certificate": "docs/audit/session103/continuation/certificates/intrinsic-completion.json",
+    "exact_lifts": "explicit U/t,t>0,t²=s;no minimal-field or preferred-source-sign claim",
+    "all_original_source_bytes_preserved": true
+  }
+}

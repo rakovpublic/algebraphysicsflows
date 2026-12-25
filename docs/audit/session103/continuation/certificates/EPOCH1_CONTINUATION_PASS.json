@@ -1,0 +1,58 @@
+{
+  "epoch": 1,
+  "tested_commit": "e3b71fc146ac74ba9df6cbc5e06ba9125bbe5385",
+  "maven_exit": 0,
+  "classes": [
+    {
+      "name": "mathematics.jordan.Session103IntrinsicSymmetryTest",
+      "tests": "14",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "7.191"
+    },
+    {
+      "name": "mathematics.jordan.Session103CompletionTest",
+      "tests": "28",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "59.516"
+    },
+    {
+      "name": "mathematics.jordan.Session103ActualActionTest",
+      "tests": "11",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.537"
+    }
+  ],
+  "maven_summary": [
+    "[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.191 s -- in mathematics.jordan.Session103IntrinsicSymmetryTest",
+    "[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.537 s -- in mathematics.jordan.Session103ActualActionTest",
+    "[INFO] Tests run: 28, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 59.52 s -- in mathematics.jordan.Session103CompletionTest",
+    "[INFO] Tests run: 53, Failures: 0, Errors: 0, Skipped: 0",
+    "[INFO] BUILD SUCCESS"
+  ],
+  "maven_log_sha256": "074eceac9b88dc7670685973a25e698b233968bb97ddebd0cdfccd6f8981d3a4",
+  "independent": {
+    "status": "PASS",
+    "assertion_count": 4711,
+    "seconds": 4.6244096755981445,
+    "scope": "original raw gate plus all-occurrence module squares,actual exact-algebraic Spin matrices,all Lie brackets/Jacobi and all exterior Fock matrices;no physical closure"
+  },
+  "export_hashes": {
+    "CONTINUATION_INDEPENDENT_S103.json": "dd2eaabe2d18b34432635c89393992e50653c88645ee2a8d567e89b4dab1fd30",
+    "actual-root-hom.txt": "490e40a4deb525b33cfff97b40b10308cd7590d86793df8b20ed1113c5997c1b",
+    "intrinsic-carrier.json": "e6ba57cec71113d1d11c796793f615de73262348df99558fda54469b6843c60b",
+    "intrinsic-completion.json": "645df11c66624e42f5f5f9b4920b663a4bd1e76d53e8b11216552d6bd5a988d9",
+    "intrinsic-symmetry.json": "5aa45f9e734d712d858c2eae47f3efebef7e60363495e61f56898d9b9db0161e",
+    "qfree-physical-bridge.json": "2a8fc43e20652e1ca38cea90b7c81ff1755b2fdf1d1d51dc8dd969ddaa266c05",
+    "source-audit--1--1.json": "570edd2c002469cafbb1bf1204eb0f0d47649fc4eda8d7cd0c6651bed6486a66",
+    "source-audit--1-1.json": "c60f8797282759f0f342169011b3fb801c7b972ae4b54ce719eae658dcab3936",
+    "source-audit-1--1.json": "41b0584bd3bded0ea2969b790ce5341d02e40da2ae7ef07071419ee764d6ecee",
+    "source-audit-1-1.json": "def4b927ee336898a85a198f2f700ae1b66a65a6c06d0a566cf5b5069ac5fdf5"
+  },
+  "next_group_reason": "Both gates passed. Static final review identified a public output-constructor provenance weakness; close it with a private owner-recomputed payload binding and rehashed-output mutation controls. Also bind torus weights to actual native periodic projectors and run the existing Lie engine on the quadratic Spin4 action. No failure is fabricated."
+}

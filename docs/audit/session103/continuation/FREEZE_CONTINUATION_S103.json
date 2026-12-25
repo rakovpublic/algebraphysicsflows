@@ -1,0 +1,22 @@
+{
+  "base": "b1280f0b3f9bbf918a60f78aa4fb1e7e89f39fab",
+  "state": "IMPLEMENTED_UNVERIFIED",
+  "files": {
+    "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": "d72d9b696fdfd6dae3f38fd74f168ec81eff16513d72f0beba54b2440e8fbffb",
+    "groupimp/src/main/java/algebra/concrete/TannakianReconstructionAlgebra.java": "71814f8ccd827f53540e9723b1fd9c0d8c55653addcad6dcd664ccc276973e7f",
+    "groupimp/src/main/java/mathematics/jordan/LocalCarrierDescentTheory.java": "47febc791294695882d2bb94b0d84bea2e77215a0e6258d64d94ab5457906cfd",
+    "groupimp/src/main/java/mathematics/jordan/TannakianCategoryObject.java": "3589ae3c5beb301ed1187fdd91f0e3fa44ea5e7046cb5f5fa22bca3fb51d9481",
+    "tools/session103/maven103.sh": "3c5b4b710d30aeb77971dc79ab2fa1983dca8348bff64115941041319e965578",
+    "groupimp/src/main/java/mathematics/topology/IntrinsicCompletionResult.java": "6cb03908c70c42f4dd93cbde33f0b0389a284ce67bf7a09164b25459063b2850",
+    "groupimp/src/test/java/mathematics/jordan/Session103CompletionTest.java": "41322311e1fc6e146c47e0da5a4caa3552de660779bc5cf7ea3cae0b8f7e6b67",
+    "tools/session103/independent103_completion.py": "b077062e98f2687484e7d7d5ded43ec2af70c80d496eb266f6c172236780ddba"
+  },
+  "selectors": [
+    "Session103IntrinsicSymmetryTest",
+    "Session103ActualActionTest",
+    "Session103CompletionTest"
+  ],
+  "driver": "tools/session103/independent103_completion.py",
+  "no_intermediate_validation": true,
+  "physical_native_arrows": 0
+}

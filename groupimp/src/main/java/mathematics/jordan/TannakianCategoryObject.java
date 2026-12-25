@@ -59,7 +59,132 @@ public final class TannakianCategoryObject implements java.io.Serializable {
         List<RationalComplex[]> rows = new ArrayList<>(); for (RationalComplex[][] X : gens) { RationalComplex[][] V = A.rep(X), W = B.rep(X); for (int i = 0; i < dw; i++) for (int j = 0; j < dv; j++) { RationalComplex[] r = Qi.zeros(dw * dv); boolean nz = false;
             for (int k = 0; k < dv; k++) if (!Qi.isZero(V[k][j])) { r[i * dv + k] = r[i * dv + k].add(V[k][j]); nz = true; } for (int k = 0; k < dw; k++) if (!Qi.isZero(W[i][k])) { r[k * dv + j] = r[k * dv + j].subtract(W[i][k]); nz = true; } if (nz) rows.add(r); } }
         return dw * dv - (rows.isEmpty() ? 0 : Qi.rank(rows.toArray(new RationalComplex[0][]))); }
+    /** Compatibility API: ONLY the original S95 sl5 tensor-word action, never a P7 action. */
     public BigInteger hom(TannakianCategoryObject b) { return BigInteger.valueOf(homLinear(this, b, chevalley())); }
+
+    /** Explicit coefficient-aware generator action. A tuple is an action of the free associative
+     * algebra on its labelled generators; a Lie/group interpretation requires its own parent proof.
+     * Coefficients are dense masks in the existing Session94Field, never silently projected to Q(i).
+     */
+    public static final class ActualAction implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
+        public final String parentId,algebraId,basisConvention,identity;
+        public final int dimension;
+        private final List<Rational> radicands;
+        private final List<String> generators;
+        private final List<RationalComplex[][][]> matrices;
+        public ActualAction(String parent,String algebra,String basis,List<Rational> fieldRadicands,List<String> labels,List<RationalComplex[][][]> actions,int dim){
+            if(parent==null||parent.trim().isEmpty()||algebra==null||algebra.trim().isEmpty()||basis==null||basis.trim().isEmpty()||dim<1||dim>64||fieldRadicands==null||labels==null||actions==null||labels.size()!=actions.size()||labels.size()>256)
+                throw MathFailure.invalid("explicit parent, algebra, field, dimensions, generator labels and basis required");
+            if(fieldRadicands.size()>6)throw MathFailure.undefined("actual-action at most six field generators");
+            for(Rational q:fieldRadicands)if(q==null||q.signum()<=0||q.numerator().bitLength()>32||q.denominator().bitLength()>32)throw MathFailure.invalid("positive bounded actual field radicands required");
+            Session94Field K=Session94Field.fromRadicands(fieldRadicands);if(K.n>64)throw MathFailure.undefined("actual-action exact field mask bound64");
+            if(new HashSet<>(labels).size()!=labels.size())throw MathFailure.invalid("duplicate generator labels");
+            radicands=Collections.unmodifiableList(new ArrayList<>(fieldRadicands));generators=Collections.unmodifiableList(new ArrayList<>(labels));matrices=new ArrayList<>();dimension=dim;parentId=parent;algebraId=algebra;basisConvention=basis;
+            StringBuilder s=new StringBuilder(parent).append('|').append(algebra).append('|').append(basis).append('|').append(dim).append('|').append(radicands).append('|').append(labels);
+            for(String label:labels)if(label==null||label.trim().isEmpty())throw MathFailure.invalid("empty generator label");
+            for(RationalComplex[][][] X:actions){if(X==null||X.length!=dim)throw MathFailure.invalid("actual action row dimension");RationalComplex[][][] Y=new RationalComplex[dim][dim][];
+                for(int i=0;i<dim;i++){if(X[i]==null||X[i].length!=dim)throw MathFailure.invalid("actual action column dimension");for(int j=0;j<dim;j++){
+                    if(X[i][j]==null||X[i][j].length!=K.n)throw MathFailure.invalid("actual field coefficient masks; no scalar truncation permitted");Y[i][j]=X[i][j].clone();for(RationalComplex z:Y[i][j]){if(z==null)throw MathFailure.invalid("null exact scalar");s.append(':').append(z.real).append(',').append(z.imaginary);}}}matrices.add(Y);}
+            identity=mathematics.topology.CertifiedResult.sha256(s.toString());
+        }
+        public boolean valid(){return dimension>0&&identity!=null&&!parentId.isEmpty()&&matrices.size()==generators.size();}
+        private Session94Field field(){return Session94Field.fromRadicands(radicands);}
+        public HomResult hom(ActualAction target){
+            if(target==null||!target.valid()||!algebraId.equals(target.algebraId)||!generators.equals(target.generators)||!radicands.equals(target.radicands))throw MathFailure.invalid("Hom requires the same actual algebra, generator tuple and coefficient field");
+            Session94Field K=field();int v=dimension,w=target.dimension,variables=v*w;
+            if(variables>LINEAR_BOUND||(long)variables*matrices.size()>32768)throw MathFailure.undefined("actual-action Hom exact resource bound");
+            Session94Kato.Ech equations=new Session94Kato.Ech(K);
+            for(int g=0;g<matrices.size();g++){RationalComplex[][][] V=matrices.get(g),W=target.matrices.get(g);
+                for(int i=0;i<w;i++)for(int j=0;j<v;j++){RationalComplex[][] row=new RationalComplex[variables][];for(int c=0;c<variables;c++)row[c]=K.zero();
+                    for(int k=0;k<v;k++)row[i*v+k]=K.add(row[i*v+k],V[k][j]);
+                    for(int k=0;k<w;k++)row[k*v+j]=K.sub(row[k*v+j],W[i][k]);equations.add(row);}}
+            List<RationalComplex[][]> ker=K.kernel(equations.rows.toArray(new RationalComplex[0][][]),variables);List<RationalComplex[][][]> basis=new ArrayList<>();
+            for(RationalComplex[][] t:ker){RationalComplex[][][] T=new RationalComplex[w][v][];for(int i=0;i<w;i++)for(int j=0;j<v;j++)T[i][j]=t[i*v+j];
+                for(int g=0;g<matrices.size();g++)if(!K.eqM(K.mulM(T,matrices.get(g)),K.mulM(target.matrices.get(g),T)))throw MathFailure.invalid("computed Hom basis fails actual intertwiner equations");basis.add(T);}
+            return new HomResult(this,target,basis,equations.dim());
+        }
+        public ActualAction dual(){Session94Field K=field();List<RationalComplex[][][]> out=new ArrayList<>();for(RationalComplex[][][] X:matrices){RationalComplex[][][] Y=K.zeroM(dimension,dimension);for(int i=0;i<dimension;i++)for(int j=0;j<dimension;j++)Y[j][i]=K.neg(X[i][j]);out.add(Y);}return new ActualAction(identity,algebraId,"dual("+basisConvention+")",radicands,generators,out,dimension);}
+        public ActualAction tensor(ActualAction b){
+            if(b==null||!algebraId.equals(b.algebraId)||!radicands.equals(b.radicands)||!generators.equals(b.generators))throw MathFailure.invalid("tensor Lie-generator sum requires same explicit tuple and field");
+            int d=dimension*b.dimension;if(d>64)throw MathFailure.undefined("actual action tensor dimension bound64");Session94Field K=field();List<RationalComplex[][][]> out=new ArrayList<>();
+            for(int g=0;g<matrices.size();g++){RationalComplex[][][] Z=K.zeroM(d,d),X=matrices.get(g),Y=b.matrices.get(g);
+                for(int i=0;i<dimension;i++)for(int j=0;j<dimension;j++)for(int k=0;k<b.dimension;k++)Z[i*b.dimension+k][j*b.dimension+k]=K.add(Z[i*b.dimension+k][j*b.dimension+k],X[i][j]);
+                for(int i=0;i<dimension;i++)for(int k=0;k<b.dimension;k++)for(int l=0;l<b.dimension;l++)Z[i*b.dimension+k][i*b.dimension+l]=K.add(Z[i*b.dimension+k][i*b.dimension+l],Y[k][l]);out.add(Z);}
+            return new ActualAction(identity+":"+b.identity,algebraId,"ordered tensor Lie sum; ("+basisConvention+") x ("+b.basisConvention+")",radicands,generators,out,d);
+        }
+        /** Lie exterior derivative on the increasing-subset basis, for the supplied tuple only. */
+        public ActualAction exterior(BigInteger degree){
+            if(degree==null||degree.signum()<0||degree.compareTo(BigInteger.valueOf(dimension))>0)throw MathFailure.invalid("exterior degree outside 0..dimension");
+            int k=degree.intValue();BigInteger size=BigInteger.ONE;for(int j=1;j<=Math.min(k,dimension-k);j++)size=size.multiply(BigInteger.valueOf(dimension-j+1)).divide(BigInteger.valueOf(j));
+            if(size.compareTo(BigInteger.valueOf(64))>0)throw MathFailure.undefined("exterior output exceeds exact matrix bound64");
+            List<int[]> sets=Session95Holonomy.subsets(dimension,k);Map<String,Integer> index=new HashMap<>();for(int i=0;i<sets.size();i++)index.put(Arrays.toString(sets.get(i)),i);
+            Session94Field K=field();List<RationalComplex[][][]> out=new ArrayList<>();
+            for(RationalComplex[][][] X:matrices){RationalComplex[][][] Y=K.zeroM(sets.size(),sets.size());
+                for(int col=0;col<sets.size();col++)for(int p=0;p<k;p++)for(int a=0;a<dimension;a++)if(!K.isZero(X[a][sets.get(col)[p]])){
+                    int[] v=sets.get(col).clone();v[p]=a;boolean duplicate=false;int sign=1;for(int i=0;i<k;i++)for(int j=i+1;j<k;j++){if(v[i]==v[j])duplicate=true;if(v[i]>v[j])sign=-sign;}if(duplicate)continue;
+                    Arrays.sort(v);int row=index.get(Arrays.toString(v));Y[row][col]=K.add(Y[row][col],K.scale(X[a][sets.get(col)[p]],Qi.of(sign,0)));}out.add(Y);}
+            return new ActualAction(identity,algebraId,"Lambda^"+k+" Lie derivative, increasing subsets of ("+basisConvention+")",radicands,generators,out,sets.size());
+        }
+        /** Restriction needs an actual full-rank invariant embedding, not a proposed dimension. */
+        public ActualAction restrictTo(RationalComplex[][][] embedding){
+            Session94Field K=field();if(embedding==null||embedding.length!=dimension||embedding[0].length<1)throw MathFailure.invalid("restriction embedding shape");int n=embedding[0].length;
+            for(RationalComplex[][] row:embedding){if(row.length!=n)throw MathFailure.invalid("restriction shape");for(RationalComplex[] z:row)if(z.length!=K.n)throw MathFailure.invalid("restriction coefficient masks");}
+            RationalComplex[][][] B=K.copy(embedding);if(K.rank(B)!=n)throw MathFailure.invalid("restriction embedding rank");
+            RationalComplex[][][] left=K.mulM(Session95Wedderburn.inv(K,K.mulM(K.adj(B),B)),K.adj(B));List<RationalComplex[][][]> out=new ArrayList<>();
+            for(RationalComplex[][][] X:matrices){RationalComplex[][][] Y=K.mulM(left,K.mulM(X,B));if(!K.eqM(K.mulM(B,Y),K.mulM(X,B)))throw MathFailure.invalid("subspace is not invariant for the actual tuple");out.add(Y);}
+            return new ActualAction(identity,algebraId,"restriction in supplied embedding columns",radicands,generators,out,n);
+        }
+        /** Exact semisimple branching certificate: Burnside certifies each proposed simple,
+         * Hom supplies embeddings, and their evaluation must be a full-rank square isomorphism.
+         * An incomplete, duplicate or nonsimple list is rejected, never reported exhaustive. */
+        public BranchingResult branch(List<ActualAction> simples){
+            if(simples==null||simples.isEmpty())throw MathFailure.invalid("nonempty actual simple actions required");Session94Field K=field();List<HomResult> homs=new ArrayList<>();List<Integer> mult=new ArrayList<>();List<RationalComplex[][]> columns=new ArrayList<>();int sum=0;
+            for(int s=0;s<simples.size();s++){ActualAction V=simples.get(s);if(V.dimension>16)throw MathFailure.undefined("simple branching model bound16");V.hom(this);
+                Session95Wedderburn.Cert cert=Session95Wedderburn.certify(K,V.matrices,K.idM(V.dimension));if(cert.dimA!=V.dimension*V.dimension)throw MathFailure.invalid("proposed simple is not absolutely irreducible by its ordinary image");
+                for(int t=0;t<s;t++)if(V.hom(simples.get(t)).dimension!=0)throw MathFailure.invalid("duplicate isomorphic simple in branching list");
+                HomResult h=V.hom(this);homs.add(h);mult.add(h.dimension);sum+=h.dimension*V.dimension;
+                for(RationalComplex[][][] B:h.basis())for(int j=0;j<V.dimension;j++){RationalComplex[][] col=new RationalComplex[dimension][];for(int i=0;i<dimension;i++)col[i]=B[i][j];columns.add(col);}}
+            if(sum!=dimension||K.rank(columns)!=dimension)throw MathFailure.invalid("candidate simple list does not exhaust this actual action");
+            return new BranchingResult(identity,simples,homs,mult,dimension);
+        }
+        public List<RationalComplex[][][]> matrices(){List<RationalComplex[][][]> out=new ArrayList<>();Session94Field K=field();for(RationalComplex[][][] X:matrices){RationalComplex[][][] Y=K.zeroM(dimension,dimension);for(int i=0;i<dimension;i++)for(int j=0;j<dimension;j++)Y[i][j]=X[i][j].clone();out.add(Y);}return out;}
+        public List<Rational> radicands(){return radicands;}
+        public List<String> labels(){return generators;}
+        /** Algebra/module covariance for a supplied generator X_M, actual algebra images rho(a),
+         * and supplied images rho(D_A a). Not replaced by a centralizer when D_A is nonzero.
+         * This checks covariance only; a parent must separately certify multiplication/derivation laws.
+         */
+        public boolean covariance(int generator,List<RationalComplex[][][]> rho,List<RationalComplex[][][]> rhoD){
+            if(generator<0||generator>=matrices.size()||rho==null||rhoD==null||rho.size()!=rhoD.size())throw MathFailure.invalid("covariance inputs");Session94Field K=field();
+            // Reuse the validating constructor, retaining every coefficient mask.
+            List<String> names=new ArrayList<>();for(int i=0;i<rho.size();i++)names.add("a"+i);
+            ActualAction A=new ActualAction(identity,algebraId,"rho(a)",radicands,names,rho,dimension),D=new ActualAction(identity,algebraId,"rho(Da)",radicands,names,rhoD,dimension);
+            for(int i=0;i<rho.size();i++)if(!K.eqM(K.subM(K.mulM(matrices.get(generator),A.matrices.get(i)),K.mulM(A.matrices.get(i),matrices.get(generator))),D.matrices.get(i)))return false;return true;
+        }
+        public static ActualAction gaussian(String parent,String algebra,String basis,List<String> labels,List<RationalComplex[][]> actions,int dim){
+            Session94Field K=new Session94Field(Collections.emptyList());List<RationalComplex[][][]> out=new ArrayList<>();for(RationalComplex[][] X:actions)out.add(K.lift(X));return new ActualAction(parent,algebra,basis,Collections.emptyList(),labels,out,dim);
+        }
+    }
+    public static final class BranchingRequest implements java.io.Serializable {
+        private static final long serialVersionUID=1L;public final ActualAction source;public final List<ActualAction> simples;
+        public BranchingRequest(ActualAction a,List<ActualAction> s){source=a;simples=s==null?Collections.emptyList():Collections.unmodifiableList(new ArrayList<>(s));}
+        public boolean valid(){if(source==null||!source.valid()||simples.isEmpty())return false;for(ActualAction a:simples)if(a==null||!a.valid())return false;return true;}
+    }
+    public static final class BranchingResult implements java.io.Serializable {
+        private static final long serialVersionUID=1L;public final String parentIdentity;public final List<String> simpleIdentities;public final List<Integer> multiplicities;public final List<HomResult> embeddings;public final int dimension;
+        private BranchingResult(String p,List<ActualAction> s,List<HomResult> h,List<Integer> m,int d){parentIdentity=p;List<String> ids=new ArrayList<>();for(ActualAction a:s)ids.add(a.identity);simpleIdentities=Collections.unmodifiableList(ids);embeddings=Collections.unmodifiableList(h);multiplicities=Collections.unmodifiableList(m);dimension=d;}
+        public boolean valid(){return parentIdentity!=null&&dimension>0&&simpleIdentities.size()==multiplicities.size()&&embeddings.size()==multiplicities.size();}
+    }
+    public static final class HomResult implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
+        public final String sourceIdentity,targetIdentity,coefficientField,scope;
+        public final int dimension,equationRank,sourceDimension,targetDimension;
+        private final List<RationalComplex[][][]> basis;
+        private HomResult(ActualAction a,ActualAction b,List<RationalComplex[][][]> out,int rank){sourceIdentity=a.identity;targetIdentity=b.identity;coefficientField="Q(i), positive multiquadratic radicands="+a.radicands;scope="T rho_source(g)=rho_target(g) T for every supplied actual generator; no sl5 substitution; not a physical representation proof";dimension=out.size();equationRank=rank;sourceDimension=a.dimension;targetDimension=b.dimension;basis=out;}
+        public boolean valid(){return dimension+equationRank==sourceDimension*targetDimension&&sourceIdentity!=null&&targetIdentity!=null;}
+        public List<RationalComplex[][][]> basis(){List<RationalComplex[][][]> out=new ArrayList<>();for(RationalComplex[][][] X:basis){RationalComplex[][][] Y=new RationalComplex[X.length][][];for(int i=0;i<X.length;i++){Y[i]=new RationalComplex[X[i].length][];for(int j=0;j<X[i].length;j++)Y[i][j]=X[i][j].clone();}out.add(Y);}return out;}
+    }
     /** dim Hom from the characters (semisimplicity): sum_i m_i(A) m_i(B). */
     public BigInteger homCharacter(TannakianCategoryObject b) { Map<String, Long> x = irreps(), y = b.irreps(); long s = 0; for (Map.Entry<String, Long> e : x.entrySet()) s += e.getValue() * y.getOrDefault(e.getKey(), 0L); return BigInteger.valueOf(s); }
     public BigInteger end() { return hom(this); }

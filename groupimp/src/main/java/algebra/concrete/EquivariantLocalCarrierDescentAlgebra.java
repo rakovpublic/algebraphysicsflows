@@ -44,10 +44,36 @@ public final class EquivariantLocalCarrierDescentAlgebra extends ConcreteAlgebra
     public Algebra<FamilyCarrierAuditResult> familyAudits(){return familyAudits;}
     private final Algebra<IntrinsicCarrierResult> intrinsicCarriers;
     public Algebra<IntrinsicCarrierResult> intrinsicCarriers(){return intrinsicCarriers;}
+    private final Algebra<mathematics.topology.TheoryRevisionAuditResult.Request> theoryAuditInputs;
+    private final Algebra<mathematics.topology.TheoryRevisionAuditResult> theoryAudits;
+    public Algebra<mathematics.topology.TheoryRevisionAuditResult.Request> theoryAuditInputs(){return theoryAuditInputs;}
+    public Algebra<mathematics.topology.TheoryRevisionAuditResult> theoryAudits(){return theoryAudits;}
+    private final Algebra<mathematics.topology.QFreePhysicalBridgeResult> qfreeBridges;
+    public Algebra<mathematics.topology.QFreePhysicalBridgeResult> qfreeBridges(){return qfreeBridges;}
+    private final Algebra<mathematics.topology.IntrinsicSymmetryResult.Request> symmetryRequests;
+    private final Algebra<mathematics.topology.IntrinsicSymmetryResult> symmetryResults;
+    public Algebra<mathematics.topology.IntrinsicSymmetryResult.Request> symmetryRequests(){return symmetryRequests;}
+    public Algebra<mathematics.topology.IntrinsicSymmetryResult> symmetryResults(){return symmetryResults;}
+    private final Algebra<mathematics.topology.IntrinsicCompletionResult.Request> completionRequests;
+    private final Algebra<mathematics.topology.IntrinsicCompletionResult> completions;
+    public Algebra<mathematics.topology.IntrinsicCompletionResult.Request> completionRequests(){return completionRequests;}
+    public Algebra<mathematics.topology.IntrinsicCompletionResult> completions(){return completions;}
     private final Algebra<OrientationLocalSystem> orientations;
     public Algebra<OrientationLocalSystem> orientations(){return orientations;}
     public EquivariantLocalCarrierDescentAlgebra(ConcreteMathematics m) {
         super(m.ccdrFinitePaths.session100.atlas, m.unit);
+        completionRequests=carrier("P7IntrinsicCompletionInput",mathematics.topology.IntrinsicCompletionResult.Request.class,"Both actual complete carrier and symmetry parents,not a completion Boolean",x->x!=null&&x.valid());
+        completions=carrier("P7IntrinsicCompletionResult",mathematics.topology.IntrinsicCompletionResult.class,"All-occurrence simple/Fock descent,actual Lie/action/weight certificates and explicit exact algebraic Spin lifts;no physical functor claim",x->x!=null&&x.valid());
+        unary("p7-qfree-complete-finite",completionRequests,completions,true,x->LocalCarrierDescentTheory.intrinsicCompletion("LocalCarrierAtlas.p7-qfree-complete-finite",x));
+        symmetryRequests=carrier("P7IntrinsicSymmetryInput",mathematics.topology.IntrinsicSymmetryResult.Request.class,"Actual complete atlas and supplied intrinsic carrier parent; no Q or chosen tensor",x->x!=null&&x.valid());
+        symmetryResults=carrier("P7IntrinsicSymmetryResult",mathematics.topology.IntrinsicSymmetryResult.class,"Recomputed finite path-image, commutant, bilinear-line and fixed ambient stabilizer certificates; not physical gauge",x->x!=null&&x.valid());
+        unary("p7-qfree-intrinsic-symmetry",symmetryRequests,symmetryResults,true,x->LocalCarrierDescentTheory.intrinsicSymmetry("LocalCarrierAtlas.p7-qfree-intrinsic-symmetry",x));
+        unary("p7-qfree-root-action",symmetryRequests,m.tannakianReconstruction.actualActions(),true,LocalCarrierDescentTheory::intrinsicRootAction);
+        theoryAuditInputs=carrier("S103SourceMechanismInput",mathematics.topology.TheoryRevisionAuditResult.Request.class,"Preserved original source identity plus explicit conditional boundary parities",x->x!=null&&x.valid());
+        theoryAudits=carrier("S103TheoryRevisionAudit",mathematics.topology.TheoryRevisionAuditResult.class,"Exact finite simplex contradiction and conditional orbifold/domain correction; separately versioned candidate",x->x!=null&&x.valid());
+        unary("s103-source-mechanism-audit",theoryAuditInputs,theoryAudits,true,LocalCarrierDescentTheory::sourceMechanismAudit);
+        qfreeBridges=carrier("QFreePhysicalBridgeResult",mathematics.topology.QFreePhysicalBridgeResult.class,"Finite actual parent consumed; missing source-selected physical functor remains explicit; no universal Q requirement",x->x!=null&&x.valid());
+        unary("p7-qfree-physical-bridge",symmetryResults,qfreeBridges,true,mathematics.topology.QFreePhysicalBridgeResult::consume);
         bridgeInputs=carrier("PhysicalCarrierBridgeInput",mathematics.topology.PhysicalCarrierBridgeCertificate.Request.class,"Actual full-atlas refinement and complete-reset audit parents;no selected Q substitute",x->x!=null&&x.isValid());
         bridges=carrier("PhysicalCarrierBridgeCertificate",mathematics.topology.PhysicalCarrierBridgeCertificate.class,"Missing source physical bridge with independent fixed-atlas obstruction result",x->x!=null&&x.valid());
         unary("p7-physical-carrier-bridge-audit",bridgeInputs,bridges,true,mathematics.topology.PhysicalCarrierBridgeCertificate::compute);

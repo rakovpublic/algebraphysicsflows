@@ -1,0 +1,70 @@
+{
+  "tested_commit": "90d1390893f9cac848b2e8322ca8d423803d0c28",
+  "tested_trees": {
+    "groupimp/src/main/java": "ebbc7c14377f0081dcd595554f4f63328c1bc76e",
+    "groupimp/src/test/java": "b5747dd6cfc471782ffe1967c44b03f7d98c639d",
+    "groupimp/src/main": "686a07bdda6c52c4f48d8564d66e09d191337db8",
+    "groupimp/src/test": "d6e72cfaab8384d477e950e76010d1f708a8ef4a"
+  },
+  "maven": {
+    "exit": 0,
+    "tests": 56,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "classes": [
+      {
+        "name": "mathematics.jordan.Session103IntrinsicSymmetryTest",
+        "tests": "14",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "7.499"
+      },
+      {
+        "name": "mathematics.jordan.Session103CompletionTest",
+        "tests": "31",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "154.93"
+      },
+      {
+        "name": "mathematics.jordan.Session103ActualActionTest",
+        "tests": "11",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.607"
+      }
+    ],
+    "selectors": [
+      "Session103IntrinsicSymmetryTest",
+      "Session103ActualActionTest",
+      "Session103CompletionTest"
+    ],
+    "log_sha256": "c5109efad75fd1c9a2d8438e53305dadb7ad767bf69753fd787dc0ef34cfe732",
+    "summary": [
+      "[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.499 s -- in mathematics.jordan.Session103IntrinsicSymmetryTest",
+      "[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.607 s -- in mathematics.jordan.Session103ActualActionTest",
+      "[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 154.9 s -- in mathematics.jordan.Session103CompletionTest",
+      "[INFO] Tests run: 56, Failures: 0, Errors: 0, Skipped: 0",
+      "[INFO] BUILD SUCCESS"
+    ]
+  },
+  "independent": {
+    "status": "PASS",
+    "assertion_count": 4791,
+    "seconds": 4.7869954109191895,
+    "scope": "original raw gate plus all-occurrence module squares,actual exact-algebraic Spin matrices,all Lie brackets/Jacobi and all exterior Fock matrices;no physical closure"
+  },
+  "prior_passing_epoch": "EPOCH1_CONTINUATION_PASS.json",
+  "grouped_refinement": "Private native-owner output binding plus rehashed output controls,actual torus projectors and quadratic Spin4 Lie certificate. Prior continuation53-test gate passed; no failed run was fabricated.",
+  "scope": "Fresh finite mathematics and actual-parent integration only;not native physical closure",
+  "unrun": [
+    "full suite",
+    "CI",
+    "historical replay",
+    "general mutation campaign"
+  ]
+}

@@ -9,6 +9,8 @@ import mathematics.topology.TransporterComparisonResult;
 import mathematics.topology.P7IntertwinerRequest;
 import mathematics.topology.IntertwinerFamilyResult;
 import mathematics.topology.IntrinsicCarrierResult;
+import mathematics.topology.IntrinsicSymmetryResult;
+import mathematics.topology.IntrinsicCompletionResult;
 import mathematics.topology.FamilyCarrierAuditResult;
 import mathematics.linear.RationalMatrix;
 import mathematics.topology.CertifiedResult;
@@ -303,6 +305,326 @@ public final class LocalCarrierDescentTheory {
         Map<String,String> h=CertifiedResult.h().put("equal ambient fibres use identity",true).put("only native nonsingular transports admitted",true).put("free path groupoid with inverse cancellation",true).map();String status="INTRINSIC_FINITE_PATH_CARRIER[rank "+rank+", "+fibres.size()+" fibres; no physical family count]";
         IntrinsicCarrierResult result=new IntrinsicCarrierResult(op,DerivationProvenance.NATIVE,status,Collections.emptyList(),P7Q,freezeMap(cert),h);cert.put("execution",boundExecution(op,a,result));return new IntrinsicCarrierResult(op,DerivationProvenance.NATIVE,status,Collections.emptyList(),P7Q,freezeMap(cert),h);
     }
+
+    /** S103: actual-parent finite intrinsic symmetry, compressed image and invariant-form line.
+     * No additional tensor, Q, physical state or singular-edge fallback is accepted.
+     */
+    public static IntrinsicSymmetryResult intrinsicSymmetry(String op,IntrinsicSymmetryResult.Request request) {
+        if(request==null||!request.valid())throw MathFailure.invalid("actual addressed intrinsic carrier parent required");
+        LocalCarrierAtlas a=request.atlas; valid(a);
+        if(a.complexes.length!=a.totalComplexes)throw MathFailure.invalid("S103 requires the complete original atlas, including15:0");
+        IntrinsicCarrierResult fresh=intrinsicCarrier("S103.parent-reconstruction",a);
+        for(String key:Arrays.asList("fibres","edges","components","field_generators_squared"))
+            if(!freeze(request.carrier.certificate().get(key)).equals(freeze(fresh.certificate().get(key))))
+                throw MathFailure.invalid("supplied carrier differs from actual atlas at "+key);
+        Session94Kato.Result r=glued(a,null);Session94Field K=r.K;
+        List<Object> components=new ArrayList<>(),simples=new ArrayList<>();int parallel=0,rootDer=0,imageDim=0,total=0,centre=0,cycles=0;
+        List<Integer> unitaryFactors=new ArrayList<>(),rootUnitaryFactors=new ArrayList<>();
+        for(Session94Kato.Comp c:r.comps){
+            Session95Wedderburn.Cert w=Session95Holonomy.cert(r,c);
+            if(!certifiedDecomposition(r,c,w)||c.dimA!=w.dimAstar)throw MathFailure.undefined("S103 split ordinary image not certified");
+            int N=c.verts.size(),d=r.g.L.get(c.root).dim();total+=N*d;cycles+=c.hol.size();
+            boolean real=true,orthogonal=true,fixedLine=true,oriented=true;
+            for(RationalComplex[][][] H:c.hol){
+                for(RationalComplex[][] row:H)for(RationalComplex[] z:row)for(RationalComplex q:z)if(q.imaginary.signum()!=0)real=false;
+                orthogonal&=K.eqM(K.mulM(transpose103(H),H),K.idM(d));
+                for(int i=0;i<d;i++)fixedLine&=K.eq(H[i][0],K.of(i==0?Qi.ONE:Qi.ZERO));
+                oriented&=K.eq(K.det(H),K.one());
+            }
+            // Check the actual covariance square on every defined edge, including nonforest edges.
+            int edgeSquares=0;
+            for(Session94Kato.Edge e:r.edges)if(!e.singular&&c.verts.contains(e.x)&&c.verts.contains(e.y)){
+                RationalComplex[][][] F=Session94Kato.restrict(K,c.fromRoot.get(e.x),r.g.L.get(c.root),r.g.L.get(e.x));
+                RationalComplex[][][] G=Session94Kato.restrict(K,c.fromRoot.get(e.y),r.g.L.get(c.root),r.g.L.get(e.y));
+                RationalComplex[][][] T=Session94Kato.restrict(K,Session94Kato.U(K,e),r.g.L.get(e.x),r.g.L.get(e.y));
+                RationalComplex[][][] loop=K.mulM(Session95Wedderburn.inv(K,G),K.mulM(T,F));
+                for(RationalComplex[][][] X:w.comm)if(!K.eqM(K.mulM(X,loop),K.mulM(loop,X)))throw MathFailure.invalid("root commutant fails actual edge square");
+                edgeSquares++;
+            }
+            List<Object> blocks=new ArrayList<>();
+            List<Session95Wedderburn.Block> orderedBlocks=new ArrayList<>(w.blocks);orderedBlocks.sort((x,y)->x.n!=y.n?Integer.compare(x.n,y.n):Integer.compare(x.m,y.m));
+            for(Session95Wedderburn.Block b:orderedBlocks){
+                if(b.quadratic||!b.unitsOK||b.e0==null)throw MathFailure.undefined("S103 nonsplit block is not supported by compressed module route");
+                parallel+=b.m*b.m;rootDer+=b.n*b.n-1;centre++;unitaryFactors.add(b.m);rootUnitaryFactors.add(b.n);
+                int n=N*b.n;imageDim+=n*n;
+                Map<String,Object> block=CertifiedResult.c().put("root_simple_dimension",b.n).put("multiplicity",b.m).put("image_simple_dimension",n)
+                    .put("vertex_dimension",b.n).put("regular_multiplicity",n).put("tautological_multiplicity",b.m).put("central_projector",exactMatrix(b.e0))
+                    .put("matrix_units_checked",b.unitsOK).put("root",c.root).put("vertices",c.verts).map();
+                // A symmetric invariant witness on a split absolutely irreducible rank-four block gives one invariant bilinear line by Schur.
+                if(b.n==4&&b.m==1){
+                    boolean symmetric=K.eqM(transpose103(b.e0),b.e0),invariant=true;
+                    for(RationalComplex[][][] H:c.hol)invariant&=K.eqM(K.mulM(transpose103(H),K.mulM(b.e0,H)),b.e0);
+                    int rank=K.rank(b.e0);boolean descended=symmetric&&invariant&&rank==b.rank;
+                    List<Object> forms=new ArrayList<>();
+                    for(int v:c.verts){RationalComplex[][][] F=Session94Kato.restrict(K,c.fromRoot.get(v),r.g.L.get(c.root),r.g.L.get(v)),Fi=Session95Wedderburn.inv(K,F);
+                        RationalComplex[][][] S=K.mulM(transpose103(Fi),K.mulM(b.e0,Fi));forms.add(CertifiedResult.c().put("vertex",v).put("bilinear_form",exactMatrix(S)).map());}
+                    for(Session94Kato.Edge e:r.edges)if(!e.singular&&c.verts.contains(e.x)&&c.verts.contains(e.y)){
+                        RationalComplex[][][] Fx=Session94Kato.restrict(K,c.fromRoot.get(e.x),r.g.L.get(c.root),r.g.L.get(e.x)),Fy=Session94Kato.restrict(K,c.fromRoot.get(e.y),r.g.L.get(c.root),r.g.L.get(e.y));
+                        RationalComplex[][][] Ix=Session95Wedderburn.inv(K,Fx),Iy=Session95Wedderburn.inv(K,Fy),T=Session94Kato.restrict(K,Session94Kato.U(K,e),r.g.L.get(e.x),r.g.L.get(e.y));
+                        RationalComplex[][][] Sx=K.mulM(transpose103(Ix),K.mulM(b.e0,Ix)),Sy=K.mulM(transpose103(Iy),K.mulM(b.e0,Iy));
+                        descended&=K.eqM(K.mulM(transpose103(T),K.mulM(Sy,T)),Sx);
+                    }
+                    if(!descended)throw MathFailure.invalid("rank-four bilinear witness did not descend");
+                    block.put("invariant_bilinear_line_dimension",1);block.put("bilinear_witness_rank",rank);block.put("descended_bilinear_witnesses",forms);
+                    block.put("form_provenance","coordinate-derived invariant witness; invariant line intrinsic by Schur, normalized tensor and real structure not source-selected");
+                    block.put("form_variance","S_v=F_v^-T S_root F_v^-1; basis change S'=B^T S B, not B^dagger S B");
+                    RationalComplex[][][] coordinateFour=K.zeroM(d,d);for(int j=1;j<d;j++)coordinateFour[j][j]=K.one();
+                    if(d==5&&K.eqM(b.e0,coordinateFour))block.putAll(cliffordFour103());
+                    else block.put("clifford_status","CONDITIONAL_COMPLEX_CLASSIFICATION_ONLY; explicit normalization/splitting matrices not constructed");
+                    block.put("half_spin_dimensions_over_C",Arrays.asList(2,2));block.put("orientation_status","UNSELECTED; unordered half-spin pair");
+                    block.put("spin_lift_status","COMPLEX_FREE_PATH_EXISTENCE_ONLY; no explicit or exact-field lifts computed, no preferred signs");
+                    block.put("free_graph_lift_sign_torsor_exponent",c.cyc.size());
+                    block.put("lift_theorem_scope","After choosing the quadratic form and orientations, each free generator in SO4(C) has two Spin4(C) lifts; no graph 2-cell relations. Lifts modulo vertex central gauge form H1(graph,Z2)=(Z2)^b1. This is not an exact-field or physical spacetime spin structure.");
+                }
+                blocks.add(block);simples.add(block);
+            }
+            components.add(CertifiedResult.c().put("root",c.root).put("vertices",c.verts).put("cycles",c.hol.size()).put("edge_covariance_squares",edgeSquares)
+                .put("root_gram",exactMatrix(w.G)).put("root_gram_is_coordinate_identity",K.eqM(w.G,K.idM(d))).put("real_cycles",real)
+                .put("orthogonal_cycles_in_coordinate_gram",orthogonal).put("cycles_fix_first_coordinate",fixedLine).put("cycle_determinants_one",oriented)
+                .put("holonomy_bound",real&&orthogonal&&fixedLine&&oriented?"1+SO("+(d-1)+"); containment only":"NO_ORTHOGONAL_BOUND_CLAIM")
+                .put("identity_lie_dimension_upper_bound",real&&orthogonal&&fixedLine&&oriented?(d-1)*(d-2)/2:-1)
+                .put("commutant_dimension",w.dimC).put("root_algebra_dimension",w.dimAstar).put("blocks",blocks).map());
+        }
+        Map<String,Object> ambient=ambientStabilizer103(r);
+        Map<String,Object> out=CertifiedResult.c().put("atlas",a.id).put("parent_hash",request.carrier.resultHash()).put("parent_operation",request.carrier.operation())
+            .put("components",components).put("finite_image_simple_modules",simples).put("unitary_parallel_factors_U",unitaryFactors)
+            .put("root_unit_factors_U",rootUnitaryFactors).put("parallel_lie_real_dimension",parallel).put("parallel_centre_dimension",centre)
+            .put("root_star_derivation_real_dimension",rootDer).put("path_image_algebra_dimension",imageDim).put("tautological_dimension",total)
+            .put("fundamental_cycles",cycles).put("raw_edges",fresh.i("raw_edges")).put("defined_edges",fresh.i("defined_edges")).put("singular_edges",fresh.i("singular_edges"))
+            .put("root_evaluation_theorem","X_v=F_v X_root F_v^-1; all actual edge squares reduce to cycle commutation; inverse root evaluation; a forest change conjugates the entire certificate")
+            .put("matrix_unit_theorem","E_vw(a)=F_v a F_w^-1 between vertex corners; E_vw(a)E_st(b)=delta_ws E_vt(ab); actual arrows yield generators and forest paths yield all matrix units")
+            .put("category_scope","finite represented path-image modules only; not all free-groupoid representations; no coproduct/Hopf quotient claimed")
+            .put("refinement_scope","chart duplication changes M_N(A), not root algebra or parallel group; Der(M_N(A)) is not Morita invariant")
+            .put("unit_action_kernel","tautological root-unit action faithful on every simple block; conjugation on algebra alone has scalar U(1) kernel per block; module commutant is a different action")
+            .put("torus_scope","standard block scalar circles have integer character lattice Z per block; no chosen hypercharge combination or SM quotient")
+            .putAll(ambient).put("physical_gauge_derived",false).put("Q_selected",false).put("native_arrows_closed",0).put("historical_native_arrow_denominator",10).map();
+        Map<String,String> hyp=CertifiedResult.h().put("actual carrier matches reconstructed full atlas",true).put("all split matrix-unit certificates",true).put("all defined edge covariance squares",true).nc("source physical gauge identification").map();
+        IntrinsicSymmetryResult payload=new IntrinsicSymmetryResult(op,out,hyp);
+        return new IntrinsicSymmetryResult(op,CertifiedResult.executionCertificate(payload,request.carrier.resultHash(),"S103 finite full-atlas intrinsic mathematics"),hyp);
+    }
+    /** S103 continuation: finite completion from both supplied, revalidated parents.
+     * Reconstruction is explicitly a byte-semantic ancestry check, not a replacement parent.
+     * All mathematical work stays in the existing descent/tensor owners. */
+    public static IntrinsicCompletionResult intrinsicCompletion(String op,IntrinsicCompletionResult.Request input){return IntrinsicCompletionResult.compute(op,input);}
+    public static Map<String,Object> intrinsicCompletionData(IntrinsicCompletionResult.Request input){
+        if(input==null||!input.valid())throw MathFailure.invalid("actual complete carrier and symmetry parents required");
+        LocalCarrierAtlas a=input.source.atlas;if(!atlasCanonical(a).equals(atlasCanonical(atlas())))throw MathFailure.invalid("original full native atlas identity required");
+        IntrinsicCarrierResult raw=intrinsicCarrier("S103C.revalidate.carrier",a);samePayload103(input.source.carrier,raw);
+        IntrinsicSymmetryResult sym=intrinsicSymmetry("S103C.revalidate.symmetry",input.source);samePayload103(input.symmetry,sym);
+        Session94Kato.Result r=glued(a,null);Session94Field K=r.K;Map<String,Integer> vertex=new LinkedHashMap<>();for(int v=0;v<r.g.L.size();v++)vertex.put(r.g.L.get(v).key,v);
+        List<Object> occurrences=new ArrayList<>(),overlaps=new ArrayList<>(),localEdges=new ArrayList<>(),modules=new ArrayList<>(),lifts=new ArrayList<>(),fock=new ArrayList<>(),cycleActions=new ArrayList<>();
+        Map<Integer,List<Map<String,Object>>> at=new LinkedHashMap<>();
+        for(int ci:a.complexes){Session94Kato.Result cr=Session95Holonomy.cx(ci);for(int ki=0;ki<cr.comps.size();ki++)for(int x:cr.comps.get(ki).verts){int v=vertex.get(cr.g.L.get(x).key);Map<String,Object> row=CertifiedResult.c().put("address",new int[]{ci,ki,x}).put("global_vertex",v).put("fibre_sha256",CertifiedResult.sha256(cr.g.L.get(x).key)).put("basis",gaussianBasis(cr.g.L.get(x))).map();occurrences.add(row);at.computeIfAbsent(v,z->new ArrayList<>()).add(row);}
+            for(Session94Kato.Edge e:cr.edges){int x=vertex.get(cr.g.L.get(e.x).key),y=vertex.get(cr.g.L.get(e.y).key);Session94Kato.Edge global=r.byKey.get(Session94Kato.key(x,y));if(global==null||global.singular!=e.singular)throw MathFailure.invalid("local/global edge mismatch");localEdges.add(CertifiedResult.c().put("complex",ci).put("local_edge",new int[]{e.x,e.y}).put("global_edge",new int[]{x,y}).put("defined",!e.singular).put("no_fallback",true).map());}}
+        for(Map.Entry<Integer,List<Map<String,Object>>> en:at.entrySet())for(int i=0;i<en.getValue().size();i++)for(int j=i+1;j<en.getValue().size();j++)overlaps.add(CertifiedResult.c().put("first",en.getValue().get(i).get("address")).put("second",en.getValue().get(j).get("address")).put("global_vertex",en.getKey()).put("coordinate_map",exactMatrix(K.idM(r.g.L.get(en.getKey()).dim()))).put("scope","identity of the same actual RREF fibre,not a singular-edge replacement").map());
+        int rootDimension=0;for(Session94Kato.Comp c:r.comps)rootDimension+=r.g.L.get(c.root).dim();
+        List<RationalComplex[][][]> unitBasis=new ArrayList<>(),parallelBasis=new ArrayList<>(),derBasis=new ArrayList<>();List<Object> roots=new ArrayList<>();int offset=0,blockId=0;
+        for(Session94Kato.Comp c:r.comps){Session95Wedderburn.Cert w=Session95Holonomy.cert(r,c);List<Session95Wedderburn.Block> blocks=new ArrayList<>(w.blocks);blocks.sort((x,y)->x.n!=y.n?x.n-y.n:x.m-y.m);int d=w.d;
+            for(Session95Wedderburn.Block b:blocks){int id=blockId++;List<RationalComplex[][]> range=Session95Holonomy.range(K,b.e0);RationalComplex[][][] B=columns103(K,range.subList(0,b.n)),L=left103(K,B,w.G);List<Object> vertices=new ArrayList<>(),arrows=new ArrayList<>(),actions=new ArrayList<>(),weights=new ArrayList<>();
+                for(RationalComplex[][][] X:c.algebra)actions.add(exactMatrix(K.mulM(L,K.mulM(X,B))));
+                for(int v:c.verts){RationalComplex[][][] F=Session94Kato.restrict(K,c.fromRoot.get(v),r.g.L.get(c.root),r.g.L.get(v)),Fi=Session95Wedderburn.inv(K,F);vertices.add(CertifiedResult.c().put("vertex",v).put("occurrence_addresses",addresses103(at.get(v))).put("isotypic_projector",exactMatrix(K.mulM(F,K.mulM(b.e0,Fi)))).put("simple_embedding",exactMatrix(K.mulM(F,B))).put("simple_left_inverse",exactMatrix(K.mulM(L,Fi))).map());}
+                for(Session94Kato.Edge e:r.edges)if(!e.singular&&c.verts.contains(e.x)&&c.verts.contains(e.y)){RationalComplex[][][] Fx=Session94Kato.restrict(K,c.fromRoot.get(e.x),r.g.L.get(c.root),r.g.L.get(e.x)),Fy=Session94Kato.restrict(K,c.fromRoot.get(e.y),r.g.L.get(c.root),r.g.L.get(e.y));RationalComplex[][][] T=Session94Kato.restrict(K,Session94Kato.U(K,e),r.g.L.get(e.x),r.g.L.get(e.y)),loop=K.mulM(Session95Wedderburn.inv(K,Fy),K.mulM(T,Fx)),A=K.mulM(L,K.mulM(loop,B));
+                    if(!K.eqM(K.mulM(loop,B),K.mulM(B,A)))throw MathFailure.invalid("canonical simple module edge covariance");arrows.add(CertifiedResult.c().put("edge",new int[]{e.x,e.y}).put("simple_action",exactMatrix(A)).put("inverse",exactMatrix(Session95Wedderburn.inv(K,A))).map());}
+                for(int j=0;j<c.hol.size();j++){RationalComplex[][][] H=c.hol.get(j),Hi=Session95Wedderburn.inv(K,H);List<Object> conjugation=new ArrayList<>();for(RationalComplex[][][] X:c.algebra)conjugation.add(sparseMatrix(K,K.mulM(H,K.mulM(X,Hi))));cycleActions.add(CertifiedResult.c().put("block",id).put("cycle_index",j).put("cycle_edge",c.cyc.get(j)).put("simple_action",exactMatrix(K.mulM(L,K.mulM(H,B)))).put("algebra_conjugation_images",conjugation).map());}
+                for(int j=0;j<b.n;j++)weights.add(CertifiedResult.c().put("torus_coordinate",j).put("weight",1).put("dual_weight",-1).map());
+                List<RationalComplex[][][]> torus=torusProjectors103(K,range,w.G,b.e0);List<Object> unitTorus=new ArrayList<>(),parallelTorus=new ArrayList<>();if(b.n>1)for(RationalComplex[][][] P:torus)unitTorus.add(exactMatrix(P));else unitTorus.add(exactMatrix(b.e0));if(b.m>1)for(RationalComplex[][][] P:torus){for(RationalComplex[][][] X:c.algebra)if(!K.eqM(K.mulM(P,X),K.mulM(X,P)))throw MathFailure.invalid("parallel torus projector does not commute with actual algebra");parallelTorus.add(exactMatrix(P));}else parallelTorus.add(exactMatrix(b.e0));
+                modules.add(CertifiedResult.c().put("root_unit_torus_projectors",unitTorus).put("parallel_torus_projectors",parallelTorus).put("torus_integration","exp(i theta P)=I+(exp(i theta)-1)P for each displayed Hermitian idempotent;actual period2pi and integral weight1,no inferred hypercharge").put("id",id).put("root",c.root).put("n",b.n).put("m",b.m).put("vertices",vertices).put("arrows",arrows).put("algebra_images",actions).put("weights",weights).put("centre_character",new int[]{id,1}).put("dual_centre_character",new int[]{id,-1}).put("regular_multiplicity",c.verts.size()*b.n).put("tautological_multiplicity",b.m).put("image_matrix_size",c.verts.size()*b.n).put("image_derivation_dimension",(c.verts.size()*b.n)*(c.verts.size()*b.n)-1).put("image_derivation_basis","ad(E_ab),a!=b; ad(E_aa-E_(a+1)(a+1)),a=0..size-2,with explicit size above").put("image_derivation_bracket","[ad(E_ab),ad(E_cd)]=delta_bc ad(E_ad)-delta_da ad(E_cb); forest matrix units give actual realization; Jacobi follows by cancellation of associative matrix-unit products").put("image_roots","e_a-e_b,a!=b; type A_(size-1),compact su(size); chart-copy dependent,not gauge").put("coordinate_choice","first independent central-range columns; canonical class,not physically preferred primitive state").map());
+                // The native profile has either multiplicity one or scalar algebra. Never invent a tensor factorisation.
+                RationalComplex[][][] full=columns103(K,range),fullLeft=left103(K,full,w.G),gram=K.mulM(K.adj(full),K.mulM(w.G,full));
+                if(b.m!=1&&b.n!=1)throw MathFailure.undefined("explicit bimodule factorisation required outside actual scalar-or-multiplicity-one profile");
+                List<RationalComplex[][][]> compact=compactGram103(K,gram);for(RationalComplex[][][] X:compact){RationalComplex[][][] image=K.mulM(full,K.mulM(X,fullLeft));if(b.n==1)parallelBasis.add(embed103(K,image,rootDimension,offset));if(b.m==1)unitBasis.add(embed103(K,image,rootDimension,offset));}
+                if(b.n==1&&b.m>1)unitBasis.add(embed103(K,K.scaleM(b.e0,K.of(Qi.I)),rootDimension,offset));
+                if(b.m==1&&b.n>1)parallelBasis.add(embed103(K,K.scaleM(b.e0,K.of(Qi.I)),rootDimension,offset));
+                int n=b.n>1?b.n:b.m;if(n>1){mathematics.structures.RootSystem rs=new mathematics.structures.RootSystem("A",n-1);roots.add(CertifiedResult.c().put("block",id).put("matrix_factor_dimension",n).put("action",b.n>1?"root-units":"parallel multiplicity").put("cartan",rs.cartanMatrix()).put("positive_roots",rs.positive()).put("simple_lie_dimension",rs.dimensionOfLieAlgebra()).map());}
+                if(b.n==4){List<Object> spin=spinLifts103(r,c,B,L);lifts.addAll(spin);}
+            }offset+=d;
+        }
+        // Derivations are inner modulo the scalar centre; derive an independent commutator basis.
+        Session94Kato.Ech ds=new Session94Kato.Ech(K);for(RationalComplex[][][] X:unitBasis)for(RationalComplex[][][] Y:unitBasis){RationalComplex[][][] Z=K.subM(K.mulM(X,Y),K.mulM(Y,X));if(ds.add(realFlat103(K,Z)))derBasis.add(Z);}
+        Map<String,Object> unitLie=lie103(K,unitBasis,"native root unit Lie algebra"),parallelLie=lie103(K,parallelBasis,"native parallel unit Lie algebra"),derLie=lie103(K,derBasis,"root star derivations by inner action");
+        // Product derivation/covariance on every actual root algebra basis, without a giant image tensor.
+        TannakianCategoryObject.ActualAction root=intrinsicRootAction(input.source);List<RationalComplex[][][]> rho=root.matrices();List<Object> derivations=new ArrayList<>();
+        for(RationalComplex[][][] X:derBasis){List<Object> images=new ArrayList<>();for(RationalComplex[][][] A:rho){RationalComplex[][][] DA=K.subM(K.mulM(X,A),K.mulM(A,X));images.add(sparseMatrix(K,DA));for(RationalComplex[][][] B:rho){RationalComplex[][][] DB=K.subM(K.mulM(X,B),K.mulM(B,X)),AB=K.mulM(A,B),lhs=K.subM(K.mulM(X,AB),K.mulM(AB,X));if(!K.eqM(lhs,K.addM(K.mulM(DA,B),K.mulM(A,DB))))throw MathFailure.invalid("native product derivation identity");}}derivations.add(CertifiedResult.c().put("implementer",exactMatrix(X)).put("rho_D_images",images).map());}
+        Map<String,Object> fockAudit=fockDescent103(r,fock);
+        List<mathematics.numbers.Rational> rad=new ArrayList<>();for(java.math.BigInteger p:K.p)rad.add(Rational.of(p));List<TannakianCategoryObject.ActualAction> simpleActions=new ArrayList<>();offset=0;
+        for(Session94Kato.Comp c:r.comps){Session95Wedderburn.Cert w=Session95Holonomy.cert(r,c);List<Session95Wedderburn.Block> blocks=new ArrayList<>(w.blocks);blocks.sort((x,y)->x.n!=y.n?x.n-y.n:x.m-y.m);for(Session95Wedderburn.Block b:blocks){RationalComplex[][][] B=columns103(K,Session95Holonomy.range(K,b.e0).subList(0,b.n)),E=K.zeroM(rootDimension,b.n);for(int i=0;i<B.length;i++)for(int j=0;j<b.n;j++)E[offset+i][j]=B[i][j];simpleActions.add(root.restrictTo(E));}offset+=w.d;}
+        TannakianCategoryObject.BranchingResult branch=root.branch(simpleActions);
+        Map<String,Object> out=CertifiedResult.c().put("carrier_parent_hash",input.source.carrier.resultHash()).put("symmetry_parent_hash",input.symmetry.resultHash()).put("atlas",a.id).put("ancestry_reconstructed_and_compared",true).put("occurrences",occurrences).put("occurrence_count",occurrences.size()).put("identity_overlaps",overlaps).put("local_edges",localEdges).put("module_classes",modules).put("cycle_actions",cycleActions).put("spin_lifts",lifts).put("root_unit_lie",unitLie).put("parallel_lie",parallelLie).put("root_derivation_lie",derLie).put("quadratic_spin_lie",spinLie103(K)).put("product_derivation_actions",derivations).put("root_data",roots).put("root_branching_multiplicities",branch.multiplicities).put("fock_edges",fock).put("tensor_descent",fockAudit).put("real_structure_moduli",realStructures103(r)).put("strict_chart_copy_refinement",refinement103(modules,(Integer)parallelLie.get("dimension"))).put("group_kernel_table",kernels103(modules)).put("premise_identifiability",premiseCut103()).put("all_edge_module_squares",true).put("all_fock_covariance_squares",true).put("physical_gauge_derived",false).put("native_arrows_closed",0).put("historical_denominator",10).map();
+        return out;
+    }
+    private static void samePayload103(CertifiedResult supplied,CertifiedResult actual){Map<String,Object> x=new LinkedHashMap<>(supplied.certificate()),y=new LinkedHashMap<>(actual.certificate());x.remove("execution");y.remove("execution");if(!freeze(x).equals(freeze(y)))throw MathFailure.invalid("actual supplied parent payload mismatch,including extra claims or target-shaped tensors");}
+    private static List<Object> addresses103(List<Map<String,Object>> at){List<Object> out=new ArrayList<>();for(Map<String,Object> x:at)out.add(x.get("address"));return out;}
+    private static RationalComplex[][][] columns103(Session94Field K,List<RationalComplex[][]> cols){int d=cols.get(0).length;RationalComplex[][][] B=K.zeroM(d,cols.size());for(int j=0;j<cols.size();j++)for(int i=0;i<d;i++)B[i][j]=cols.get(j)[i];return B;}
+    private static RationalComplex[][][] left103(Session94Field K,RationalComplex[][][] B,RationalComplex[][][] G){RationalComplex[][][] BG=K.mulM(K.adj(B),G);return K.mulM(Session95Wedderburn.inv(K,K.mulM(BG,B)),BG);}
+    private static RationalComplex[][][] embed103(Session94Field K,RationalComplex[][][] X,int d,int off){RationalComplex[][][] Y=K.zeroM(d,d);for(int i=0;i<X.length;i++)for(int j=0;j<X.length;j++)Y[off+i][off+j]=X[i][j];return Y;}
+    private static List<RationalComplex[][][]> compactGram103(Session94Field K,RationalComplex[][][] G){int n=G.length;RationalComplex[][][] Gi=Session95Wedderburn.inv(K,G);List<RationalComplex[][][]> out=new ArrayList<>();for(int i=0;i<n;i++){RationalComplex[][][] X=K.zeroM(n,n);X[i][i]=K.of(Qi.I);out.add(K.mulM(Gi,X));}for(int i=0;i<n;i++)for(int j=i+1;j<n;j++)for(int t=0;t<2;t++){RationalComplex[][][] X=K.zeroM(n,n);RationalComplex z=t==0?Qi.ONE:Qi.I;X[i][j]=K.of(z);X[j][i]=K.of(z.conjugate().negate());out.add(K.mulM(Gi,X));}return out;}
+    private static RationalComplex[][] realFlat103(Session94Field K,RationalComplex[][][] X){int d=X.length;RationalComplex[][] out=new RationalComplex[2*d*d][];for(int i=0;i<d;i++)for(int j=0;j<d;j++){RationalComplex[] re=K.zero(),im=K.zero();for(int m=0;m<K.n;m++){re[m]=Qi.of(X[i][j][m].real);im[m]=Qi.of(X[i][j][m].imaginary);}out[i*d+j]=re;out[d*d+i*d+j]=im;}return out;}
+    private static List<RationalComplex[][][]> torusProjectors103(Session94Field K,List<RationalComplex[][]> source,RationalComplex[][][] G,RationalComplex[][][] central){List<RationalComplex[][]> orth=new ArrayList<>();List<RationalComplex[][][]> out=new ArrayList<>();for(RationalComplex[][] original:source){RationalComplex[][][] v=columns103(K,Collections.singletonList(original));for(RationalComplex[][] u0:orth){RationalComplex[][][] u=columns103(K,Collections.singletonList(u0));RationalComplex[] inner=K.mulM(K.adj(u),K.mulM(G,v))[0][0],norm=K.mulM(K.adj(u),K.mulM(G,u))[0][0];v=K.subM(v,K.scaleM(u,K.div(inner,norm)));}RationalComplex[] norm=K.mulM(K.adj(v),K.mulM(G,v))[0][0];if(K.isZero(norm))throw MathFailure.invalid("positive native torus frame lost rank");RationalComplex[][] vector=new RationalComplex[v.length][];for(int i=0;i<v.length;i++)vector[i]=v[i][0];orth.add(vector);RationalComplex[][][] P=K.scaleM(K.mulM(v,K.mulM(K.adj(v),G)),K.inv(norm));if(!K.eqM(K.mulM(P,P),P)||!K.eqM(K.mulM(K.adj(P),G),K.mulM(G,P)))throw MathFailure.invalid("torus Hermitian projector");for(RationalComplex[][][] Q:out)if(!K.isZeroM(K.mulM(P,Q)))throw MathFailure.invalid("torus orthogonal projectors");out.add(P);}RationalComplex[][][] sum=K.zeroM(G.length,G.length);for(RationalComplex[][][] P:out)sum=K.addM(sum,P);if(!K.eqM(sum,central))throw MathFailure.invalid("torus projectors do not sum to actual central block");return out;}
+    private static Map<String,Object> spinLie103(Session94Field K){List<RationalComplex[][]> gamma=gammaFour103();List<RationalComplex[][][]> basis=new ArrayList<>();for(int i=0;i<4;i++)for(int j=i+1;j<4;j++)basis.add(K.lift(Qi.scale(Qi.mul(gamma.get(i),gamma.get(j)),Rational.of(1,2))));Map<String,Object> out=lie103(K,basis,"equipped quadratic-space Spin4,not generated holonomy or parallel symmetry");mathematics.structures.RootSystem A1=new mathematics.structures.RootSystem("A",1);out.put("simple_factor_cartans",Arrays.asList(A1.cartanMatrix(),A1.cartanMatrix()));out.put("scope","Clifford bivector action on the equipped actual rank4 quadratic witness,not an equality claim for actual holonomy");return out;}
+    private static List<RationalComplex[][]> gammaFour103(){RationalComplex[][] a={{Qi.ZERO,Qi.ONE},{Qi.ONE,Qi.ZERO}},b={{Qi.ZERO,Qi.I.negate()},{Qi.I,Qi.ZERO}},c={{Qi.ONE,Qi.ZERO},{Qi.ZERO,Qi.ONE.negate()}};return Arrays.asList(kron103(a,Qi.identity(2)),kron103(b,Qi.identity(2)),kron103(c,a),kron103(c,b));}
+    private static RationalComplex[][] qi103(Session94Field K,RationalComplex[][][] X){RationalComplex[][] Y=Qi.zero(X.length,X[0].length);for(int i=0;i<X.length;i++)for(int j=0;j<X[i].length;j++){if(!K.inQi(X[i][j]))throw MathFailure.invalid("Q(i) restriction would lose an actual coefficient");Y[i][j]=X[i][j][0];}return Y;}
+    private static Map<String,Object> lie103(Session94Field K,List<RationalComplex[][][]> basis,String name){
+        int n=basis.size(),d=basis.get(0).length;List<RationalComplex[][]> qi=new ArrayList<>();List<RationalComplex[]> cols=new ArrayList<>();List<Object> matrices=new ArrayList<>();for(RationalComplex[][][] X:basis){RationalComplex[][] A=qi103(K,X);qi.add(A);cols.add(Session95Tannakian.realVec(A));matrices.add(exactMatrix(X));}
+        RationalComplex[][] B=Qi.columns(cols,2*d*d),Bt=Qi.transpose(B);Session94Field Q=new Session94Field(Collections.emptyList());RationalComplex[][] left=Qi.mul(qi103(Q,Session95Wedderburn.inv(Q,Q.lift(Qi.mul(Bt,B)))),Bt);
+        Rational[][][] structure=new Rational[n][n][n];List<Object> sparse=new ArrayList<>();for(int i=0;i<n;i++)for(int j=0;j<n;j++){RationalComplex[] v=Session95Tannakian.realVec(Qi.commutator(qi.get(i),qi.get(j))),co=Qi.apply(left,v);if(!Arrays.equals(Qi.apply(B,co),v))throw MathFailure.invalid("bracket leaves actual Lie basis");for(int k=0;k<n;k++){if(co[k].imaginary.signum()!=0)throw MathFailure.invalid("nonreal compact structure constant");structure[i][j][k]=co[k].real;if(co[k].real.signum()!=0)sparse.add(Arrays.asList(i,j,k,co[k].real.toString()));}}
+        ExactLieAlgebra g=new ExactLieAlgebra(name,n,structure);long[] jacobi=g.jacobi();if(jacobi[1]!=0)throw MathFailure.invalid("actual Lie Jacobi");
+        Rational[][] metric=new Rational[n][n];for(int i=0;i<n;i++)for(int j=0;j<n;j++){RationalComplex z=Qi.trace(Qi.mul(qi.get(i),qi.get(j))).negate();if(z.imaginary.signum()!=0)throw MathFailure.invalid("nonreal trace form");metric[i][j]=z.real;}
+        int[] signature=Session95Tannakian.signature(metric);int centre=g.centre().size(),derived=g.derived().rank(),killing=g.killingRank();if(signature[0]!=n||killing+centre!=n||derived!=killing)throw MathFailure.invalid("compact reductive certificate");
+        return CertifiedResult.c().put("name",name).put("basis",matrices).put("structure_constants",sparse).put("dimension",n).put("jacobi_triples",jacobi[0]).put("jacobi_failures",jacobi[1]).put("centre_dimension",centre).put("centre_basis",g.centre()).put("derived_dimension",derived).put("killing_rank",killing).put("negative_trace_metric_signature",signature).put("radical_dimension",centre).put("radical_proof","positive invariant -tr(XY) makes the actual real algebra compact; Killing kernel and solvable radical equal the computed centre").map();
+    }
+    /** Explicit normalized even Clifford lifts. Coefficients lie in the EXISTING K;
+     * the only extension is a displayed positive algebraic root t with t^2=s.
+     * U/t is an exact matrix, not a floating approximation or an uncomputed existence label.
+     * No assertion that the extension is minimal or has degree two is made. */
+    private static List<Object> spinLifts103(Session94Kato.Result r,Session94Kato.Comp c,RationalComplex[][][] B,RationalComplex[][][] L){
+        Session94Field K=r.K;int n=B[0].length;if(n!=4)throw MathFailure.invalid("rank4 quadratic source required");
+        RationalComplex[][][] S=K.mulM(transpose103(B),B);if(!K.eqM(S,K.idM(n)))throw MathFailure.invalid("actual checked coordinate quadratic frame required; no metric substitution");
+        List<RationalComplex[][]> gamma=gammaFour103();List<Integer> masks=new ArrayList<>();List<RationalComplex[][][]> blades=new ArrayList<>();
+        for(int mask=0;mask<16;mask++)if(Integer.bitCount(mask)%2==0){RationalComplex[][] X=Qi.identity(4);for(int j=0;j<4;j++)if((mask&(1<<j))!=0)X=Qi.mul(X,gamma.get(j));masks.add(mask);blades.add(K.lift(X));}
+        List<Object> out=new ArrayList<>();for(int h=0;h<c.hol.size();h++){RationalComplex[][][] H=K.mulM(L,K.mulM(c.hol.get(h),B));if(!K.eqM(K.mulM(transpose103(H),H),K.idM(4))||!K.eq(K.det(H),K.one()))throw MathFailure.invalid("Spin lift requires actual oriented orthogonal action");Session94Kato.Ech eq=new Session94Kato.Ech(K);
+            List<RationalComplex[][][]> targets=new ArrayList<>();for(int j=0;j<4;j++){RationalComplex[][][] Y=K.zeroM(4,4);for(int i=0;i<4;i++)Y=K.addM(Y,K.scaleM(K.lift(gamma.get(i)),H[i][j]));targets.add(Y);}
+            for(int j=0;j<4;j++){List<RationalComplex[][][]> constraints=new ArrayList<>();for(RationalComplex[][][] blade:blades)constraints.add(K.subM(K.mulM(blade,K.lift(gamma.get(j))),K.mulM(targets.get(j),blade)));
+                for(int i=0;i<4;i++)for(int k=0;k<4;k++)for(int part=0;part<2;part++){RationalComplex[][] row=new RationalComplex[blades.size()][];for(int a=0;a<blades.size();a++){row[a]=K.zero();for(int m=0;m<K.n;m++)row[a][m]=Qi.of(part==0?constraints.get(a)[i][k][m].real:constraints.get(a)[i][k][m].imaginary);}eq.add(row);}}
+            List<RationalComplex[][]> kernel=K.kernel(eq.rows.toArray(new RationalComplex[0][][]),blades.size());if(kernel.size()!=1)throw MathFailure.invalid("even real spin intertwiner line not one-dimensional");RationalComplex[][] co=kernel.get(0);RationalComplex[][][] U=K.zeroM(4,4),rev=K.zeroM(4,4);RationalComplex[] s=K.zero();
+            for(int a=0;a<blades.size();a++){for(RationalComplex z:co[a])if(z.imaginary.signum()!=0)throw MathFailure.invalid("spin lift coefficients are not in the real subfield");int degree=Integer.bitCount(masks.get(a));U=K.addM(U,K.scaleM(blades.get(a),co[a]));rev=K.addM(rev,K.scaleM(blades.get(a),degree==2?K.neg(co[a]):co[a]));s=K.add(s,K.mul(co[a],co[a]));}
+            if(K.isZero(s)||!K.eqM(K.mulM(U,rev),K.scaleM(K.idM(4),s))||!K.eqM(K.adj(U),rev))throw MathFailure.invalid("Spin reversion norm certificate");
+            for(int j=0;j<4;j++)if(!K.eqM(K.mulM(U,K.lift(gamma.get(j))),K.mulM(targets.get(j),U)))throw MathFailure.invalid("actual spin-vector covariance");
+            out.add(CertifiedResult.c().put("cycle_index",h).put("cycle_edge",c.cyc.get(h)).put("root",c.root).put("vector_action",exactMatrix(H)).put("even_blade_masks",masks).put("real_clifford_coefficients",exactVector(co)).put("unnormalized_spinor_matrix",exactMatrix(U)).put("reversion_matrix",exactMatrix(rev)).put("norm_squared",exactScalar(s)).put("field_extension","K(t_"+c.root+"_"+h+"); t>0, t^2=displayed norm_squared; positive embedding selected for this coordinate witness only").put("normalized_lift","displayed U/t").put("inverse_lift","displayed reversion(U)/t").put("reverse_product_exact_identity",true).put("sign_partner","-U/t").put("coefficient_field_scope","exact ordered real algebraic extension,degree <=2 over K per displayed root; no minimal-degree claim").put("graph_cocycle_scope","tree edges identity in transported quadratic frames; this nonforest generator has displayed lift; reverse edge its displayed inverse; no 2-cell relations; all words extend uniquely").put("source_preferred_sign",false).map());}
+        return out;
+    }
+    private static int[] gradeMasks103(int d,int k){List<int[]> sets=Session95Holonomy.subsets(d,k);int[] out=new int[sets.size()];for(int j=0;j<out.length;j++)for(int x:sets.get(j))out[j]|=1<<x;return out;}
+    private static RationalComplex[][][] sub103(Session94Field K,RationalComplex[][] X,int[] rows,int[] cols){RationalComplex[][][] Y=K.zeroM(rows.length,cols.length);for(int i=0;i<rows.length;i++)for(int j=0;j<cols.length;j++)Y[i][j]=K.of(X[rows[i]][cols[j]]);return Y;}
+    private static Map<String,Object> fockDescent103(Session94Kato.Result r,List<Object> output){
+        Session94Field K=r.K;List<List<RationalComplex[][][]>> cre=new ArrayList<>(),ann=new ArrayList<>();for(int k=0;k<5;k++){List<RationalComplex[][][]> C=new ArrayList<>(),A=new ArrayList<>();for(int j=0;j<5;j++){C.add(sub103(K,Session95Tannakian.cre(j),gradeMasks103(5,k+1),gradeMasks103(5,k)));A.add(sub103(K,Session95Tannakian.ann(j),gradeMasks103(5,k),gradeMasks103(5,k+1)));}cre.add(C);ann.add(A);}
+        Map<Integer,RationalComplex[][][]> evenGram=new HashMap<>(),evenRiesz=new HashMap<>();for(int v=0;v<r.g.L.size();v++){RationalComplex[][][] G=Session95Holonomy.functor(K,2,Session95Holonomy.gram(K,r.g.L.get(v))),Gi=Session95Wedderburn.inv(K,G);if(!K.eqM(G,K.adj(G))||!K.eqM(K.mulM(Gi,Session95Holonomy.conjM(K,transpose103(G))),K.idM(G.length)))throw MathFailure.invalid("H_F charge real structure involution");evenGram.put(v,G);evenRiesz.put(v,Gi);}
+        int covariance=0,unitarity=0,rieszSquares=0;List<Object> volumeFrames=new ArrayList<>();for(Session94Kato.Comp c:r.comps){for(RationalComplex[][][] H:c.hol)if(!K.eq(K.det(H),K.one()))throw MathFailure.invalid("parallel volume obstruction must be reported");for(int v:c.verts){RationalComplex[][][] F=Session94Kato.restrict(K,c.fromRoot.get(v),r.g.L.get(c.root),r.g.L.get(v));volumeFrames.add(CertifiedResult.c().put("root",c.root).put("vertex",v).put("volume_transport",exactScalar(K.det(F))).put("root_volume_choice","explicit coordinate witness; phase/sign not source-selected").map());}}
+        for(Session86Base.Sp fibre:r.g.L)for(RationalComplex[] u:fibre.vecs())for(RationalComplex[] v:fibre.vecs())if(!Qi.isZero(Session88Clifford.q(u,v)))throw MathFailure.invalid("native q|L not zero");
+        for(Session94Kato.Edge e:r.edges){if(e.singular){output.add(CertifiedResult.c().put("edge",new int[]{e.x,e.y}).put("defined",false).put("Fock_arrow",null).put("status","POLAR_ABSENT_NO_IDENTITY").map());continue;}
+            RationalComplex[][][] T=Session94Kato.restrict(K,Session94Kato.U(K,e),r.g.L.get(e.x),r.g.L.get(e.y)),Ti=Session95Wedderburn.inv(K,T);List<RationalComplex[][][]> W=new ArrayList<>();List<Object> grades=new ArrayList<>();boolean coordinateVolume=K.eq(K.det(T),K.one());
+            for(int k=0;k<=5;k++){RationalComplex[][][] X=Session95Holonomy.wedge(K,T,k),Xi=Session95Holonomy.wedge(K,Ti,k),Gx=Session95Holonomy.wedge(K,Session95Holonomy.gram(K,r.g.L.get(e.x)),k),Gy=Session95Holonomy.wedge(K,Session95Holonomy.gram(K,r.g.L.get(e.y)),k);
+                if(!K.eqM(K.mulM(X,Xi),K.idM(X.length))||!K.eqM(K.mulM(K.adj(X),K.mulM(Gy,X)),Gx))throw MathFailure.invalid("actual Fock inverse or Hermitian descent");unitarity++;W.add(X);grades.add(CertifiedResult.c().put("degree",k).put("matrix",sparseMatrix(K,X)).put("inverse",sparseMatrix(K,Xi)).put("dimension",X.length).map());}
+            for(int k=0;k<5;k++)for(int j=0;j<5;j++){
+                RationalComplex[][][] C=K.zeroM(W.get(k+1).length,W.get(k).length),A=K.zeroM(W.get(k).length,W.get(k+1).length);
+                for(int i=0;i<5;i++){C=K.addM(C,K.scaleM(cre.get(k).get(i),T[i][j]));A=K.addM(A,K.scaleM(ann.get(k).get(i),Ti[j][i]));}
+                if(!K.eqM(K.mulM(W.get(k+1),cre.get(k).get(j)),K.mulM(C,W.get(k)))||!K.eqM(K.mulM(W.get(k),ann.get(k).get(j)),K.mulM(A,W.get(k+1))))throw MathFailure.invalid("Clifford creation/contraction covariance over actual edge");covariance+=2;}
+            RationalComplex[][][] E=Session95Holonomy.blockDiag(K,Arrays.asList(W.get(0),W.get(2),W.get(4))),dual=transpose103(Session95Holonomy.functor(K,2,Ti));
+            if(!K.eqM(K.mulM(evenRiesz.get(e.y),Session95Holonomy.conjM(K,dual)),K.mulM(E,evenRiesz.get(e.x)))||!K.eqM(K.mulM(transpose103(evenGram.get(e.y)),Session95Holonomy.conjM(K,E)),K.mulM(dual,transpose103(evenGram.get(e.x)))))throw MathFailure.invalid("H_F charge real structure naturality");rieszSquares+=2;
+            output.add(CertifiedResult.c().put("H_F_even_action",sparseMatrix(K,E)).put("H_F_dual_action",sparseMatrix(K,dual)).put("edge",new int[]{e.x,e.y}).put("defined",true).put("exterior_grades",grades).put("even_degrees",new int[]{0,2,4}).put("odd_degrees",new int[]{1,3,5}).put("even_dimension",16).put("odd_dimension",16).put("coordinate_volume_fixed",coordinateVolume).put("parity_preserved",true).put("H_F_transition","blockdiag(Lambda_even(T),transpose(Lambda_even(T)^-1)); its metric identifies the second factor with the conjugate of the first").map());}
+        List<Object> inventory=new ArrayList<>();for(String tensor:Session95Tannakian.TENSORS){String verdict=tensor.equals("eps_L")?"parallel determinant-line witnesses exported; fixed coordinate volume tested per edge,phase not canonically selected":tensor.equals("J_ch")?"on E+E*: J(v,phi)=(G_E^-1 conjugate(phi),G_E^T conjugate(v)); involutive/natural by checked Hermitian descent":tensor.equals("Kato U_e (single fibre)")?"connection diagram has actual nontrivial holonomy; not a fixed single-fibre tensor or flat trivialisation":tensor.equals("sigma(L) cap L")?"zero by positive h and maximal q-isotropy":tensor.equals("P_x")?"identity on each fibre,natural under its actual arrows; fixed ambient family stabilizer remains separate":tensor.equals("q|L")?"zero on every actual fibre":tensor.equals("I_L")?"complex scalar structure commutes with every complex-linear arrow":"covariant using actual tensor variance and the checked exterior/dual functor,not pointwise gamma fixing";inventory.add(CertifiedResult.c().put("tensor",tensor).put("descent_verdict",verdict).map());}
+        return CertifiedResult.c().put("frozen_S95_tensor_inventory",inventory).put("clifford_covariance_squares",covariance).put("grade_inverse_and_h_squares",unitarity).put("H_F_real_structure_squares",rieszSquares).put("volume_frames",volumeFrames).put("tensor_scope","full free nonsingular path diagram; all equal-fibre overlaps are identity,all singular arrows absent; Fock32 and S95 H_F32 are different functors").put("ambient_clifford_relation","L+L* is canonically hyperbolic with evaluation pairing; Fock actions lift T+T^-T on this object. Native polar U is only a partial ambient isometry,not automatically an invertible SO10 matrix or physical Spin connection").put("physical_fermions",false).map();
+    }
+    private static Map<String,Object> realStructures103(Session94Kato.Result r){boolean found=false;for(Session94Kato.Comp c:r.comps){Session95Wedderburn.Cert w=Session95Holonomy.cert(r,c);for(Session95Wedderburn.Block b:w.blocks)if(b.n==4&&b.m==1){found=true;RationalComplex[][][] B=columns103(r.K,Session95Holonomy.range(r.K,b.e0)),L=left103(r.K,B,w.G);Session94Kato.Ech end=new Session94Kato.Ech(r.K);for(RationalComplex[][][] X:w.comm)end.add(r.K.flat(r.K.mulM(L,r.K.mulM(X,B))));if(end.dim()!=1)throw MathFailure.invalid("real structure classification requires actual Schur scalar commutant");for(RationalComplex[][][] H:c.hol)for(RationalComplex[][] row:r.K.mulM(L,r.K.mulM(H,B)))for(RationalComplex[] z:row)for(RationalComplex v:z)if(v.imaginary.signum()!=0)throw MathFailure.invalid("coordinate real structure not certified");}}if(!found)throw MathFailure.invalid("actual rank4 source absent");return CertifiedResult.c().put("object","actual absolutely irreducible rank4 path representation with displayed real loop matrices").put("proof","C0=coordinate conjugation commutes with every actual real loop; any other antilinear intertwiner is c*C0 by End_H(V)=C,as certified by ordinary full M4 image").put("all_involutions","J=c*C0, c*conjugate(c)=1").put("rational_parameterization","c=((1-t^2)+2*i*t)/(1+t^2), t real,plus c=-1").put("quaternionic_structures","NONE: J^2=|c|^2 cannot equal -1").put("fixed_real_bilinear_witness_compatible_involutions",Arrays.asList("+C0 (positive real form)","-C0 (negative real form)")).put("gauge_equivalence_without_fixed_form","c -> (z/conjugate(z))*c; one GL1(C)-orbit,noncanonical representative").put("source_selection",false).map();}
+    private static Map<String,Object> refinement103(List<Object> modules,int parallel){List<Object> rows=new ArrayList<>();int before=0,after=0;for(Object raw:modules){@SuppressWarnings("unchecked") Map<String,Object> m=(Map<String,Object>)raw;int size=(Integer)m.get("image_matrix_size");before+=size*size-1;after+=4*size*size-1;rows.add(CertifiedResult.c().put("original_simple_dimension",size).put("two_copy_simple_dimension",2*size).put("root_n_unchanged",m.get("n")).put("multiplicity_m_unchanged",m.get("m")).map());}return CertifiedResult.c().put("construction","strict full diagram pullback: vertices(v,copy0/1),Hom((v,i),(w,j))=original Hom(v,w),identity bridges only between equal copies;native graph itself unchanged").put("blocks",rows).put("original_image_derivation_dimension",before).put("refined_image_derivation_dimension",after).put("parallel_dimension_before",parallel).put("parallel_dimension_after",parallel).put("proof","identity copy arrows force natural endomorphisms equal on both copies;root evaluation has the same cycle equations;corner matrix size doubles but Morita equivalence and canonical simple classes remain").put("chart_count_is_physical_gauge",false).map();}
+    private static Map<String,Object> kernels103(List<Object> modules){List<Object> rows=new ArrayList<>();int rootRank=0,parallelRank=0,id=0;for(Object raw:modules){@SuppressWarnings("unchecked") Map<String,Object> m=(Map<String,Object>)raw;int n=(Integer)m.get("n"),multy=(Integer)m.get("m");rootRank+=n;parallelRank+=multy;rows.add(CertifiedResult.c().put("module",id).put("root_defining_torus_weights",m.get("weights")).put("centre_weight",new int[]{id,1}).put("dual_centre_weight",new int[]{id,-1}).put("tautological_multiplicity",multy).put("regular_multiplicity",m.get("regular_multiplicity")).put("central_kernel_condition","z_"+id+"=1 on this nonzero block").map());id++;}
+        List<Object> fockWeights=new ArrayList<>();for(int mask=0;mask<32;mask++){int[] weight=new int[5],dual=new int[5];for(int i=0;i<5;i++)if((mask&(1<<i))!=0){weight[i]=1;dual[i]=-1;}fockWeights.add(CertifiedResult.c().put("mask",mask).put("degree",Integer.bitCount(mask)).put("weight",weight).put("dual_weight",dual).put("parity",Integer.bitCount(mask)%2).map());}
+        return CertifiedResult.c().put("finite_module_weights",rows).put("root_torus_rank",rootRank).put("parallel_torus_rank",parallelRank).put("character_lattice","Z^rank for the displayed actual block matrix group torus").put("cocharacter_lattice","dual Z^rank,period2pi per coordinate").put("paired_algebra_module_group","product over blocks of (U(n)xU(m))/U1_antidiagonal on W_n tensor M_m; connected component preserving actual central idempotents").put("paired_action_kernel_before_quotient","per block (z I_n,z^-1 I_m); proved by the faithful full matrix-factor action").put("paired_lie_dimension",rootPairDimension103(modules)).put("paired_projection_to_algebra_kernel","the actual module commutant U(m) per block; not a centralizer equation for nonzero algebra derivations").put("unit_tautological_kernel","identity; all defining block weights occur").put("unit_algebra_conjugation_kernel","one scalar U1 per block").put("parallel_tautological_kernel","identity on all multiplicity factors").put("Fock_weights_per_rank5_fibre",fockWeights).put("full_Fock_unit_kernel","identity: degree1 is the defining faithful action").put("even_Fock_unit_kernel","{+I,-I} within the represented U5 subgroup: all pairwise eigenvalue products=1,dimension5>=3").put("half_spin_modules",Arrays.asList(Arrays.asList(new int[]{1,0},new int[]{-1,0}),Arrays.asList(new int[]{0,1},new int[]{0,-1}))).put("half_spin_duals","each self-dual,pseudoreal; orientation exchanges the two").put("half_spin_kernels","each kills opposite SU2; pair faithful; (-1,-1) acts -I,so no honest SO4 descent").put("hypercharge_or_Z6_selected",false).put("physical_Weyl_table",false).map();}
+    private static int rootPairDimension103(List<Object> modules){int sum=0;for(Object raw:modules){@SuppressWarnings("unchecked") Map<String,Object> m=(Map<String,Object>)raw;int n=(Integer)m.get("n"),p=(Integer)m.get("m");sum+=n*n+p*p-1;}return sum;}
+    /** Identifiability theorem, not an invented universal premise cut. */
+    private static Map<String,Object> premiseCut103(){
+        List<String> obligations=Arrays.asList("physical state/functor","signature+Spin action","physical gauge/module selection","operator+domain","spectral multiplicity");List<Object> deletions=new ArrayList<>();for(int i=0;i<obligations.size();i++){List<String> other=new ArrayList<>(obligations);other.remove(i);deletions.add(CertifiedResult.c().put("omitted",obligations.get(i)).put("other_assumptions",other).put("formal_countervaluation","all other independent obligation variables true,this one false; declared conjunction false").map());}
+        return CertifiedResult.c().put("formal_problem","declared closure contract C=AND of the listed independent input-obligation variables; not a source-derived physical equivalence").put("variables",obligations).put("relative_irredundancy_witnesses",deletions).put("global_identifiability_theorem","A unique globally irreducible physical cut is not identifiable from finite P7 data without a defined physical closure predicate. Two extensions with the same finite facts and C=x0 versus C=x1 have different minimal premise sets; neither is excluded by those facts. Hence finite data do not entail which cut is physically minimal.").put("positive_global_minimal_cut_claimed",false).put("software_status","complete explicit contract and nonidentifiability witness,not an unimplemented search for an undefined predicate").map();
+    }
+    /** Actual root-corner representation on the direct sum of one root fibre per component.
+     * All algebra basis matrices participate; this is not the S95 sl5 action or a physical gauge action.
+     */
+    public static TannakianCategoryObject.ActualAction intrinsicRootAction(IntrinsicSymmetryResult.Request request){
+        if(request==null||!request.valid())throw MathFailure.invalid("actual intrinsic carrier required");
+        LocalCarrierAtlas a=request.atlas;valid(a);if(a.complexes.length!=a.totalComplexes)throw MathFailure.invalid("full atlas required");
+        IntrinsicCarrierResult fresh=intrinsicCarrier("S103.root-action-reconstruction",a);
+        for(String key:Arrays.asList("fibres","edges","components","field_generators_squared"))if(!freeze(request.carrier.certificate().get(key)).equals(freeze(fresh.certificate().get(key))))throw MathFailure.invalid("root action parent mismatch "+key);
+        Session94Kato.Result r=glued(a,null);Session94Field K=r.K;int dim=0;for(Session94Kato.Comp c:r.comps)dim+=r.g.L.get(c.root).dim();
+        List<RationalComplex[][][]> actions=new ArrayList<>();List<String> labels=new ArrayList<>();int offset=0;
+        for(Session94Kato.Comp c:r.comps){int d=r.g.L.get(c.root).dim(),j=0;for(RationalComplex[][][] X:c.algebra){RationalComplex[][][] Y=K.zeroM(dim,dim);for(int i=0;i<d;i++)for(int k=0;k<d;k++)Y[offset+i][offset+k]=X[i][k];actions.add(Y);labels.add("root"+c.root+".actual-image-basis."+(j++));}offset+=d;}
+        List<Rational> rad=new ArrayList<>();for(java.math.BigInteger p:K.p)rad.add(new Rational(p,java.math.BigInteger.ONE));
+        return new TannakianCategoryObject.ActualAction(request.carrier.resultHash(),"P7-root-image:"+CertifiedResult.sha256(atlasCanonical(a)),"ordered actual native root fibre bases; direct-sum root corners",rad,labels,actions,dim);
+    }
+    private static RationalComplex[][][] transpose103(RationalComplex[][][] X){RationalComplex[][][] Y=new RationalComplex[X[0].length][X.length][];for(int i=0;i<X.length;i++)for(int j=0;j<X[0].length;j++)Y[j][i]=X[i][j];return Y;}
+    private static Map<String,Object> ambientStabilizer103(Session94Kato.Result r){
+        int n=r.g.L.get(0).n/2; // native ambient Witt coordinates
+        List<RationalComplex[][]> basis=new ArrayList<>();
+        for(int i=0;i<n;i++){RationalComplex[][] X=Qi.zero(2*n,2*n);X[i][i]=Qi.I;X[n+i][n+i]=Qi.I.negate();basis.add(X);}
+        for(int i=0;i<n;i++)for(int j=i+1;j<n;j++)for(int t=0;t<4;t++){
+            RationalComplex[][] X=Qi.zero(2*n,2*n);RationalComplex z=(t%2==0?Qi.ONE:Qi.I);
+            if(t<2){X[i][j]=z;X[j][i]=z.conjugate().negate();X[n+i][n+j]=z.conjugate();X[n+j][n+i]=z.negate();}
+            else{X[i][n+j]=z;X[j][n+i]=z.negate();X[n+i][j]=z.conjugate();X[n+j][i]=z.conjugate().negate();}basis.add(X);
+        }
+        Session94Field Q=new Session94Field(Collections.emptyList());Session94Kato.Ech rank=new Session94Kato.Ech(Q);List<Object> witness=new ArrayList<>(),addresses=new ArrayList<>();
+        int equationCount=0;
+        for(int v=0;v<r.g.L.size();v++){
+            RationalComplex[][] P=Session94Kato.P(r.g.L.get(v));List<RationalComplex[][]> comm=new ArrayList<>();for(RationalComplex[][] X:basis)comm.add(Qi.commutator(X,P));
+            for(int i=0;i<2*n;i++)for(int j=0;j<2*n;j++)for(int part=0;part<2;part++){
+                RationalComplex[][] row=new RationalComplex[basis.size()][];RationalComplex[] raw=Qi.zeros(basis.size());boolean nz=false;
+                for(int b=0;b<basis.size();b++){raw[b]=Qi.of(part==0?comm.get(b)[i][j].real:comm.get(b)[i][j].imaginary);row[b]=Q.of(raw[b]);nz|=!Qi.isZero(raw[b]);}
+                if(nz){equationCount++;if(rank.add(row)){witness.add(gaussianVector(raw));addresses.add(Arrays.asList(v,i,j,part));}}
+            }
+        }
+        return CertifiedResult.c().put("ambient_basis_dimension",basis.size()).put("ambient_constraint_rank",rank.dim()).put("ambient_stabilizer_nullity",basis.size()-rank.dim())
+            .put("ambient_rank_witness_rows",witness).put("ambient_rank_witness_addresses",addresses).put("ambient_nonzero_real_equations",equationCount)
+            .put("ambient_scope","connected compact SO(10) stabilizer of every fixed Hermitian fibre projector; not covariant configuration-family gauge symmetry").map();
+    }
+
+    /** A concrete model of the complex Clifford functor for the checked rank-four coordinate
+     * form witness. Reuses RationalClifford blade multiplication; neither projector lies in V4.
+     */
+    private static Map<String,Object> cliffordFour103(){
+        List<RationalComplex[][]> gamma=gammaFour103();
+        mathematics.linear.RationalVector q=new mathematics.linear.RationalVector(Rational.ONE,Rational.ONE,Rational.ONE,Rational.ONE);
+        List<RationalComplex[][]> images=new ArrayList<>();for(int mask=0;mask<16;mask++){RationalComplex[][] X=Qi.identity(4);for(int j=0;j<4;j++)if((mask&(1<<j))!=0)X=Qi.mul(X,gamma.get(j));images.add(X);}
+        for(int x=0;x<16;x++)for(int y=0;y<16;y++){
+            mathematics.linear.RationalClifford z=mathematics.linear.RationalClifford.basis(q,x).multiply(mathematics.linear.RationalClifford.basis(q,y));RationalComplex[][] expected=Qi.zero(4,4);
+            for(Map.Entry<Integer,Rational> e:z.coordinates().coefficients().entrySet())expected=Qi.add(expected,Qi.scale(images.get(e.getKey()),e.getValue()));
+            if(!Qi.equal(expected,Qi.mul(images.get(x),images.get(y))))throw MathFailure.invalid("Cl4 model disagrees with existing Clifford product");
+        }
+        RationalComplex[][] volume=images.get(15),plus=Qi.scale(Qi.add(Qi.identity(4),volume),Rational.of(1,2)),minus=Qi.scale(Qi.sub(Qi.identity(4),volume),Rational.of(1,2));
+        List<RationalComplex[]> full=new ArrayList<>(),evenPlus=new ArrayList<>(),evenMinus=new ArrayList<>();for(int mask=0;mask<16;mask++){full.add(flatQi103(images.get(mask)));if(Integer.bitCount(mask)%2==0){evenPlus.add(flatQi103(Qi.mul(plus,images.get(mask))));evenMinus.add(flatQi103(Qi.mul(minus,images.get(mask))));}}
+        int fullRank=Qi.rank(full.toArray(new RationalComplex[0][])),rp=Qi.rank(evenPlus.toArray(new RationalComplex[0][])),rm=Qi.rank(evenMinus.toArray(new RationalComplex[0][]));
+        if(fullRank!=16||rp!=4||rm!=4||Qi.rank(plus)!=2||Qi.rank(minus)!=2)throw MathFailure.invalid("complex Clifford splitting failed");
+        Session94Field Q=new Session94Field(Collections.emptyList());List<Object> out=new ArrayList<>(),spinActions=new ArrayList<>();for(RationalComplex[][] X:gamma)out.add(exactMatrix(Q.lift(X)));
+        List<RationalComplex[]> plusLie=new ArrayList<>(),minusLie=new ArrayList<>();
+        for(int i=0;i<4;i++)for(int j=i+1;j<4;j++){
+            RationalComplex[][] X=Qi.scale(Qi.mul(gamma.get(i),gamma.get(j)),Rational.of(1,2));
+            if(!Qi.isZero(Qi.add(X,Qi.adjoint(X))))throw MathFailure.invalid("compact spin bivector not anti-Hermitian");
+            for(int k=0;k<4;k++){RationalComplex[][] rhs=Qi.zero(4,4);if(k==j)rhs=Qi.add(rhs,gamma.get(i));if(k==i)rhs=Qi.sub(rhs,gamma.get(j));if(!Qi.equal(Qi.commutator(X,gamma.get(k)),rhs))throw MathFailure.invalid("Clifford algebra/module covariance fails");}
+            plusLie.add(flatQi103(Qi.mul(plus,X)));minusLie.add(flatQi103(Qi.mul(minus,X)));spinActions.add(exactMatrix(Q.lift(X)));
+        }
+        int plusLieDim=Qi.rank(plusLie.toArray(new RationalComplex[0][])),minusLieDim=Qi.rank(minusLie.toArray(new RationalComplex[0][]));
+        return CertifiedResult.c().put("clifford_status","PARAMETERIZED_FORM_WITNESS_EXACT_QI_MODEL; 256 blade products checked with existing RationalClifford; no Spin lifts or physical identification")
+            .put("clifford_generator_images",out).put("spinor_volume",exactMatrix(Q.lift(volume))).put("spinor_plus_projector",exactMatrix(Q.lift(plus))).put("spinor_minus_projector",exactMatrix(Q.lift(minus)))
+            .put("complex_clifford_image_dimension",fullRank).put("even_simple_block_dimensions",Arrays.asList(rp,rm)).put("spin_bivector_actions",spinActions).put("half_spin_lie_image_dimensions",Arrays.asList(plusLieDim,minusLieDim))
+            .put("spin_group_kernel_scope","Spin4 acts honestly on both half-spin classes; central -1 acts as -I, so these do not descend to honest SO4 spinor modules. Each half-spin kills the opposite Spin4 factor; the pair is faithful. No lifts of actual loops selected.").put("spinor_projector_scope","rank2 in constructed four-dimensional spinor module, NOT a selected rank2 plane in the original P7 vector carrier").map();
+    }
+    private static RationalComplex[] flatQi103(RationalComplex[][] X){RationalComplex[] out=new RationalComplex[X.length*X[0].length];int at=0;for(RationalComplex[] row:X)for(RationalComplex z:row)out[at++]=z;return out;}
+    private static RationalComplex[][] kron103(RationalComplex[][] X,RationalComplex[][] Y){RationalComplex[][] Z=Qi.zero(X.length*Y.length,X[0].length*Y[0].length);for(int i=0;i<X.length;i++)for(int j=0;j<X[0].length;j++)for(int k=0;k<Y.length;k++)for(int l=0;l<Y[0].length;l++)Z[i*Y.length+k][j*Y[0].length+l]=X[i][j].multiply(Y[k][l]);return Z;}
+
+    /** Concrete S103 source-mechanism audit: exact simplex permutations and conditional interval spectrum.
+     * This replaces no historical source bytes and introduces no target gauge group.
+     */
+    public static mathematics.topology.TheoryRevisionAuditResult sourceMechanismAudit(mathematics.topology.TheoryRevisionAuditResult.Request request){
+        if(request==null||!request.valid())throw MathFailure.invalid("preserved source request required");
+        List<int[]> S=new ArrayList<>();simplexPermutations103(new int[5],new boolean[5],0,S);
+        List<int[]> A5=new ArrayList<>(),A4=new ArrayList<>(),V4=new ArrayList<>();
+        for(int[] p:S){int inversions=0;for(int i=0;i<p.length;i++)for(int j=i+1;j<p.length;j++)if(p[i]>p[j])inversions++;
+            if(inversions%2==0){A5.add(p);if(p[4]==4){A4.add(p);boolean involution=true;for(int i=0;i<5;i++)involution&=p[p[i]]==i;if(involution)V4.add(p);}}}
+        boolean closed=true;for(int[] p:V4)for(int[] q:V4){int[] pq=new int[5];for(int i=0;i<5;i++)pq[i]=p[q[i]];boolean found=false;for(int[] v:V4)found|=Arrays.equals(pq,v);closed&=found;}
+        if(!closed)throw MathFailure.invalid("actual Klein set not closed");
+        int zero=request.parityAtZero==request.parityAtPi?2:0;
+        Map<String,Object> c=CertifiedResult.c().put("revision_version","S103_REVISED_CANDIDATE_v1").put("source_document_sha256",request.documentHash).put("source_paragraph_xml_sha256",request.paragraphHash)
+            .put("original_statement",request.originalStatement).put("original_statement_utf8_sha256",CertifiedResult.sha256(request.originalStatement)).put("original_retroactively_modified",false)
+            .put("S5_order",S.size()).put("A5_order",A5.size()).put("A4_order",A4.size()).put("V4_order",V4.size()).put("V4_elements",V4).put("V4_closed",closed)
+            .put("displayed_final_inclusion_possible",V4.size()%3==0).put("correct_finite_chain","S5 > A5 > A4 > V4; STOP. No continuum gauge inclusion follows")
+            .put("continuum_missing_inputs",Arrays.asList("resolution-dependent groups and representations","maps between resolutions and compatible actions","topology and convergence theorem","physical selection of the limiting action"))
+            .put("hypercharge_correction","U(1) characters have integer weights once its period is fixed; a phase in R/Z is arbitrary, not necessarily rational, and does not define a fermion charge representation")
+            .put("conditional_boundary_parities",Arrays.asList(request.parityAtZero,request.parityAtPi)).put("conditional_flat_interval_zero_spinor_dimension",zero)
+            .put("conditional_zero_chirality",zero==0?"NONE":request.parityAtZero==1?"GammaStar=+1":"GammaStar=-1")
+            .put("orbifold_scope","D_y zero modes are constant; impose (1-eta0 GammaStar)psi(0)=0 and (1-etaPi GammaStar)psi(piR)=0. Equal parities leave one Weyl class, opposite parities leave none. A periodic circle without projection retains both.")
+            .put("bulk_boundary_convention","signature(+----): Gamma^mu=gamma^mu, Gamma^4=i GammaStar, GammaStar=i gamma0 gamma1 gamma2 gamma3; GammaStar is 4D chirality, not 5D chirality")
+            .put("orientation_selection","monotone dimension/time order does not select the independent spatial reflection sign; preserve OP20")
+            .put("family_counterexample","H(k)=f(k)I_r on any chosen hexagonal BZ has arbitrary orbital multiplicity r and the same direction labels; directions alone cannot fix a chiral family multiplicity")
+            .put("physical_family_count_derived",false).put("new_native_physical_arrows",0).map();
+        mathematics.topology.TheoryRevisionAuditResult p=new mathematics.topology.TheoryRevisionAuditResult(c);
+        return new mathematics.topology.TheoryRevisionAuditResult(CertifiedResult.executionCertificate(p,request.canonical(),"S103 separately versioned source correction"));
+    }
+    private static void simplexPermutations103(int[] p,boolean[] used,int at,List<int[]> out){if(at==p.length){out.add(p.clone());return;}for(int j=0;j<p.length;j++)if(!used[j]){p[at]=j;used[j]=true;simplexPermutations103(p,used,at+1,out);used[j]=false;}}
 
     /** Recompute the actual historical frame counterexample, without confusing labels and their linear span. */
     public static FamilyCarrierAuditResult frameFamilyAudit(String op,LocalCarrierAtlas a,RationalMatrix history,RationalMatrix ext,RationalMatrix family) {

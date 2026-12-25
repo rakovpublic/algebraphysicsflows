@@ -1,0 +1,63 @@
+{
+  "tested_commit": "7d7905b25a447477913b74fe285d080098a6d4ad",
+  "tested_trees": {
+    "groupimp/src/main/java": "45c5652b3de74cd007a42e9fa7591f934661ddac",
+    "groupimp/src/test/java": "cc1c64d24cd0a4fc86cd4a6ee65e1419b9677856",
+    "groupimp/src/main": "671e4b785cfa8b559996c70c955f275083db16f9",
+    "groupimp/src/test": "3517aa44e9bb898eb441796cf40a9873fdd30e0d"
+  },
+  "maven": {
+    "epoch": 2,
+    "exit": 0,
+    "status": "PASS",
+    "toolchain": "Temurin17.0.21.1/Maven3.9.11",
+    "selectors": [
+      "Session103IntrinsicSymmetryTest",
+      "Session103ActualActionTest"
+    ],
+    "classes": [
+      {
+        "name": "mathematics.jordan.Session103IntrinsicSymmetryTest",
+        "tests": "14",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "7.977"
+      },
+      {
+        "name": "mathematics.jordan.Session103ActualActionTest",
+        "tests": "11",
+        "failures": "0",
+        "errors": "0",
+        "skipped": "0",
+        "time": "0.695"
+      }
+    ],
+    "tests": 25,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "log_sha256": "926089c8ff257079791a61da858746cb9b77c4ea5b673e2d862df378d079640f",
+    "summary_lines": [
+      "[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.977 s -- in mathematics.jordan.Session103IntrinsicSymmetryTest",
+      "[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.695 s -- in mathematics.jordan.Session103ActualActionTest",
+      "[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0",
+      "[INFO] BUILD SUCCESS"
+    ],
+    "warnings": [
+      "platform encoding/bootstrap-source8 warnings",
+      "existing Log4j fallback warning; no production logging repair attempted"
+    ]
+  },
+  "independent": {
+    "status": "PASS",
+    "assertion_count": 2101,
+    "seconds": 1.587364912033081,
+    "scope": "exact raw graph/algebra/form/ambient and fresh-parent/source semantics; not physical SM closure"
+  },
+  "epochs_preserved": [
+    "MAVEN_EPOCH1_FAILED.json",
+    "INDEPENDENT_EPOCH1_FAILED.json"
+  ],
+  "scope": "Selected finite mathematics, actual-parent routes and source semantics only. No CI, full suite, historical replay or physical SM closure."
+}
