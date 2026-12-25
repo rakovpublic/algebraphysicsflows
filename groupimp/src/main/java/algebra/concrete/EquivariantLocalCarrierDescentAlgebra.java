@@ -20,6 +20,14 @@ import java.util.Collections;
  * obstruction witness, and the typed absences of edge-selector and fermionic-carrier data.
  */
 public final class EquivariantLocalCarrierDescentAlgebra extends ConcreteAlgebra<LocalCarrierAtlas> {
+    private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.Request> bridgeInputs;
+    private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate> bridges;
+    public Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.Request> bridgeInputs(){return bridgeInputs;}
+    public Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate> bridges(){return bridges;}
+    private final Algebra<mathematics.jordan.P7CoverRefinement.Request> refinementRequests;
+    private final Algebra<mathematics.jordan.P7CoverRefinement.Result> refinementResults;
+    public Algebra<mathematics.jordan.P7CoverRefinement.Request> refinementRequests(){return refinementRequests;}
+    public Algebra<mathematics.jordan.P7CoverRefinement.Result> refinementResults(){return refinementResults;}
     private final Algebra<mathematics.topology.P7AuditInputs.Descent> descentAuditInputs;
     private final Algebra<mathematics.topology.P7AuditInputs.Fermion> fermionAuditInputs;
     public Algebra<mathematics.topology.P7AuditInputs.Descent> descentAuditInputs(){return descentAuditInputs;}
@@ -40,6 +48,15 @@ public final class EquivariantLocalCarrierDescentAlgebra extends ConcreteAlgebra
     public Algebra<OrientationLocalSystem> orientations(){return orientations;}
     public EquivariantLocalCarrierDescentAlgebra(ConcreteMathematics m) {
         super(m.ccdrFinitePaths.session100.atlas, m.unit);
+        bridgeInputs=carrier("PhysicalCarrierBridgeInput",mathematics.topology.PhysicalCarrierBridgeCertificate.Request.class,"Actual full-atlas refinement and complete-reset audit parents;no selected Q substitute",x->x!=null&&x.isValid());
+        bridges=carrier("PhysicalCarrierBridgeCertificate",mathematics.topology.PhysicalCarrierBridgeCertificate.class,"Missing source physical bridge with independent fixed-atlas obstruction result",x->x!=null&&x.valid());
+        unary("p7-physical-carrier-bridge-audit",bridgeInputs,bridges,true,mathematics.topology.PhysicalCarrierBridgeCertificate::compute);
+        refinementRequests=carrier("P7CoverRefinementInput",mathematics.jordan.P7CoverRefinement.Request.class,"AD-227 full-cover strict pullbacks,or explicit unspecified refinement;never chart deletion",x->x!=null&&x.isValid());
+        refinementResults=carrier("P7CoverRefinementResult",mathematics.jordan.P7CoverRefinement.Result.class,"Exact full-atlas common-refinement/descent certificate,not positive Q or A3",x->x!=null&&x.valid());
+        unary("p7-cover-refinement",refinementRequests,refinementResults,true,q->{
+            mathematics.topology.S100Results.InvariantPlaneVariety parent=(mathematics.topology.S100Results.InvariantPlaneVariety)m.flow(this,Collections.singletonList(q.atlas())).performAlgebraTransfer("p7-matrix-presentation").collectAlgebraItems().get(0).getResult();
+            return mathematics.jordan.P7CoverRefinement.compute(q,parent);
+        });
         comparisons=carrier("TransporterComparisonResult",TransporterComparisonResult.class,"Five separately typed actual candidate maps/forms/families, without winner or fallback",x->x!=null&&x.valid());
         unary("p7-transporter-comparison",algebra(),comparisons,true,a->LocalCarrierDescentTheory.transporterComparison("LocalCarrierAtlas.p7-transporter-comparison",a));
         intertwinerRequests=carrier("P7IntertwinerRequest",mathematics.topology.P7IntertwinerRequest.class,"Actual fixed native component addresses with native self,declared complete generator bijection,or explicit absence",x->x!=null&&x.isValid());
@@ -92,12 +109,14 @@ public final class EquivariantLocalCarrierDescentAlgebra extends ConcreteAlgebra
         unary("obstruction-witness", algebra(), c.descent, true, a -> LocalCarrierDescentTheory.pairwise("obstruction-witness", a));
         unary("edge-selector-compatibility", algebra(), c.descent, true, a -> LocalCarrierDescentTheory.absentData("edge-selector-compatibility", "EDGE_SELECTOR_DATA_ABSENT", "no native A1 edge selector on " + a.id));
         unary("fermionic-carrier-descent", algebra(), c.descent, true, a -> LocalCarrierDescentTheory.absentData("fermionic-carrier-descent", "FERMIONIC_CARRIER_ABSENT", "no fermionic state carrier on the P7 fibres (BOSONIC_DIMENSION_MATCH_ONLY)"));
+        law("AD-227 retains every component including15:0. Nonempty chart-copy pullbacks preserve the entire native groupoid,all transitions and overlaps;identity copy arrows prove equivalence of descent categories. Unknown geometric refinements are COVER_UNDERDETERMINED,not a workaround. AD-232 transporter adoption remains unanswered.");
         law("A local Q datum is DETERMINED only when Inv_2 of its component is a point; MODULI and OBSTRUCTED are typed statuses and never filled by a choice (AD-215).");
         law("Path independence is certified on the complete path groupoid: the fundamental cycles of a spanning forest (|cycles| = E - V + 1) generate it; sampled walks are never used.");
         law("Global descent exists iff every component of the glued atlas has nonempty Inv_2; the obstruction is a groupoid holonomy obstruction with a witness; no Cech H^1 without a cover.");
         law("Edge-selector and fermionic-carrier descent return typed absences without native data.");
         law("Glued and per-shared-fibre audit presentations reuse the native Kato and exact Wedderburn exporters; a shared-fibre query never assigns a plane.");
         law("An unknown exact decomposition is UNDERDETERMINED, not an empty invariant variety or a no-go theorem.");
+        law("S102-PHYSICAL-BRIDGE: the complete finite atlas and a type-compatible reset are not a physical identification. Full-atlas strict refinement preserves the empty local15:0 locus;positive Q/A3 remains closed on this carrier. Canonical physical traces use p7-a3-consume-descent and p7-fermionic-consume-a3;atlas-only convenience calls are legacy reconstruction,not supplied-parent consumption.");
         law("Current consuming Q-to-A3 and A3-to-fermion operations retain the supplied actual typed parents. Legacy atlas-only convenience operations still rebuild their own parents;neither path chooses missing native physics.");
         law("Certified split semisimple unit self-intertwiner fixed-plane incidence has one smooth irreducible associated-parabolic-bundle component per admissible native rank vector,dimension equal to the complete commutant. This open/projective theorem is not a full affine decomposition or saturation-basis calculation. Fixed eligible FOLD/POLAR maps use distinct source/target Plucker coordinates and a nonzero scale.");
         law("Addressed intertwiner queries accept only fixed native data. Native self labels are canonical;any cross-component generator bijection is DECLARED,not adopted. Reuse exact native common-field/kernel/exterior engines. Exact determinant witnesses prove existence;only a full degree-five six-value Cartesian grid proves absence. Ten-thousand-probe or 4096-bit exhaustion is resource incompleteness. K-rational and Kbar singular claims remain distinct;no preferred transport follows.");

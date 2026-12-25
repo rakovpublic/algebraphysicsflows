@@ -75,12 +75,21 @@ public final class FoldEventTheory {
 
     // ================================================================================================ cascade dynamics (Block C)
     public enum Timing { RETRIGGER_BEFORE_RELAX, EQUAL, RETRIGGER_AFTER_RELAX }
+    /** AD-224 source route consumes its actual state-bound selection certificate.
+     * null means NOT COMPUTABLE, not an empty minimizing set and not a geometric fallback.
+     * Comparator shortest-extent choices in select() remain explicitly declared legacy controls.
+     */
+    public static List<Integer> sourceLeastOccupancy(ConstrainedEvolutionSystem state,SourceMechanismCertificate parent){
+        if(parent==null||!parent.valid()||!SourceMechanismCertificate.OP.equals(parent.operation())||!parent.forState(state))throw new IllegalArgumentException("actual matching source-selection parent required");
+        if(!parent.nativeSelection())return null;
+        throw new IllegalStateException("no native occupancy functional producer exists in the recovered source constructor family");
+    }
     /** Axis choice per declared rule (exhaustive; no fall-through). */
     public static Object[] select(CascadeRecurrence.Selection sel, ConstrainedEvolutionSystem s, int[] branchAxes, int stage) {
         switch (sel) {
             case SHORTEST_EXTENT: case SHORTEST_AT_TRIGGER: { ConstrainedEvolutionTheory.Trigger t = ConstrainedEvolutionTheory.trigger(s); if (t == null) return new Object[]{-1, "SELECTION_RULE_NOT_IMPLEMENTED[" + sel + ": needs the trigger surface and the flow]"};
                 List<Integer> sh = ConstrainedEvolutionTheory.shortestAtTrigger(s, t, null); return new Object[]{sh.get(0), sh.size() > 1 ? "tie " + sh : "unique"}; }
-            case LEAST_OCCUPANCY: return new Object[]{-1, "SELECTION_RULE_NOT_IMPLEMENTED[LEAST_OCCUPANCY: functional undefined on " + s.label() + " (omega_a domain/normalisation underdetermined)]"};
+            case LEAST_OCCUPANCY: return new Object[]{-1, "OCCUPANCY_FUNCTIONAL_NOT_COMPUTABLE[LEAST_OCCUPANCY retained under AD-224; functional undefined on " + s.label() + " (source window,centering,measure and normalisation underdetermined); no shortest-axis substitution]"};
             case BRANCH_SELECTED: return branchAxes != null && stage < branchAxes.length && branchAxes[stage] >= 0 && branchAxes[stage] < s.n() ? new Object[]{branchAxes[stage], "declared branch"} : new Object[]{-1, "SELECTION_RULE_NOT_DEFINED[BRANCH_SELECTED: no axis for stage " + (stage + 1) + "]"};
             case NOT_DEFINED: return new Object[]{-1, "SELECTION_RULE_NOT_DEFINED[NOT_DEFINED]"};
         }

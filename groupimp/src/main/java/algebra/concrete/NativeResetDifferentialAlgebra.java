@@ -5,6 +5,14 @@ import mathematics.topology.*;
 
 /** Exact reset differential/fibre comparison. Uses the existing rational matrix engine, not a second rank implementation. */
 public final class NativeResetDifferentialAlgebra extends ConcreteAlgebra<ResetDifferentialCertificate> {
+    private final Algebra<MetricCompletionComparison.Request> metricComparisonInputs;
+    private final Algebra<MetricCompletionComparison.Result> metricComparisons;
+    public Algebra<MetricCompletionComparison.Request> metricComparisonInputs(){return metricComparisonInputs;}
+    public Algebra<MetricCompletionComparison.Result> metricComparisons(){return metricComparisons;}
+    private final Algebra<CompositeSpatialRankCertificate.Request> compositeInputs;
+    private final Algebra<CompositeSpatialRankCertificate> composites;
+    public Algebra<CompositeSpatialRankCertificate.Request> compositeInputs(){return compositeInputs;}
+    public Algebra<CompositeSpatialRankCertificate> composites(){return composites;}
     private final Algebra<ResetDifferentialInput> inputs;
     private final Algebra<ResetStateRequest> stateInputs;
     private final Algebra<ResetStateCertificate> states;
@@ -14,6 +22,13 @@ public final class NativeResetDifferentialAlgebra extends ConcreteAlgebra<ResetD
     private final Algebra<ResetRankAdmission> rankAdmissions;
     public NativeResetDifferentialAlgebra(ConcreteMathematics math) {
         super(carrier("NativeResetDifferential",ResetDifferentialCertificate.class,"Distinct full/spatial reset ranks and nonlinear fibre dimensions",x->x!=null&&x.isValid()),math.unit);
+        compositeInputs=carrier("CompositeSpatialRankInput",CompositeSpatialRankCertificate.Request.class,"Two actual linear reset parents and exact post-spatial-leaf compatibility;no target rank",x->x!=null&&x.isValid());
+        composites=carrier("CompositeSpatialRankCertificate",CompositeSpatialRankCertificate.class,"Exact image intersection and q_eff versus q_net;not physical event admission",x->x!=null&&x.valid());
+        unary("composite-spatial-rank",compositeInputs,composites,true,CompositeSpatialRankCertificate::compute);
+        unary("source-reset-h1-audit",math.nativeLocalDynamics.mechanismInputs(),math.nativeLocalDynamics.mechanismResults(),true,SourceMechanismCertificate::reset);
+        metricComparisonInputs=carrier("MetricCompletionComparisonInput",MetricCompletionComparison.Request.class,"AD-228 explicit metric,tensor,spatial leaf and optional actual supplied reset differential",x->x!=null&&x.isValid());
+        metricComparisons=carrier("MetricCompletionComparisonResult",MetricCompletionComparison.Result.class,"Both exact metric candidates;no adoption or complete native reset inferred",x->x!=null&&x.valid());
+        unary("metric-completion-comparison",metricComparisonInputs,metricComparisons,true,MetricCompletionComparison::compute);
         inputs=carrier("FullResetDifferentialInput",ResetDifferentialInput.class,"Explicit linear/nonlinear comparator map and spatial inclusion, or native-map absence",x->x!=null&&x.isValid());
         stateInputs=carrier("ResetStateInput",ResetStateRequest.class,"Actual reset producer, point and optional affine constraint module",x->x!=null&&x.isValid());
         states=carrier("ResetStateCertificate",ResetStateCertificate.class,"Declared-map post-state and separately certified constraint transport",x->x!=null&&x.isValid());
@@ -35,6 +50,9 @@ public final class NativeResetDifferentialAlgebra extends ConcreteAlgebra<ResetD
         unary("spatial-kernel",inputs,algebra(),true,x->ResetDifferentialCertificate.compute("NativeResetDifferential.spatial-kernel",x));
         unary("full-nullity",inputs,algebra(),true,x->ResetDifferentialCertificate.compute("NativeResetDifferential.full-nullity",x));
         unary("fibre-analysis",inputs,algebra(),true,x->ResetDifferentialCertificate.compute("NativeResetDifferential.fibre-analysis",x));
+        law("S102-BLOCK-SPATIAL: for J=[[P,A_aux],[B,C]],J(v,0)=(Pv,Bv),so the spatial kernel is kerP intersect kerB independently of A_aux. The full kernel has no such independence claim.");
+        law("S102-COMPOSITE: nullity(KL)=nullity(L)+dim(kerK intersect imL);q_eff is a sum,not q_net unless the exact intersection proves additivity. Post-spatial-leaf compatibility is checked before composition. No target q or hard-core rank enters this evaluator.");
+        law("AD-228 reports SINGLE and PROJECTOR metrics,kernels,ranks and explicit spatial restrictions side by side. Equality on one supplied input is not a general equivalence theorem;supplied differential kernel equality is not native complete-reset compatibility. Neither completion is adopted.");
         law("For an explicitly declared full linear reset J and injective spatial inclusion I, spatial nullity is dim(domain(I))-rank(JI), separately from full nullity dim(domain(J))-rank(J).");
         law("A linear map has constant rank and affine fibres; full and spatial-restricted fibre dimensions equal their corresponding nullities.");
         law("For x^2 at zero, differential nullity is one but the nonlinear fibre is zero-dimensional; constant rank near zero is false.");

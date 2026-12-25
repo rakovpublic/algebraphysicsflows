@@ -33,6 +33,10 @@ public final class EventQueuePolicy implements Serializable {
     }
     public String canonical(){return id+";"+version+";region="+region+";order=NONDECREASING_ORDINAL;boundary="+boundary+";ties="+tie+";continuity="+continuity+";zero="+zeroTime+";missing="+missing+";fairness="+fairness+";termination="+termination+";reentrancy=REJECT_DUPLICATE_EVENT_IDS;cap="+maxEvents+";provenance=DECLARED_COMPARATOR_QUEUE";}
     public boolean enables(Rational chi){if(chi==null)throw new IllegalArgumentException("actual trigger value required");return boundary==Boundary.STRICT_ABOVE?chi.compareTo(Rational.ONE)>0:boundary==Boundary.AT_OR_ABOVE&&chi.compareTo(Rational.ONE)>=0;}
+    /** AD-226: comparator eligibility, including AT_OR_ABOVE, never supplies a native trigger. */
+    public String nativeTriggerStatus(Rational chi){if(chi==null)throw new IllegalArgumentException("actual trigger value required");return chi.equals(Rational.ONE)?"BOUNDARY_NATIVE_TRIGGER_UNRESOLVED":"NATIVE_TRIGGER_UPDATE_LAW_ABSENT";}
+    public boolean nativeFiringEnabled(Rational chi){nativeTriggerStatus(chi);return false;}
+    public boolean nativeOrderingAdopted(){return false;}
     public boolean nativePolicy(){return false;}
     public boolean isValid(){try{return definitionHash.equals(new EventQueuePolicy(id,version,region,boundary,tie,continuity,zeroTime,missing,fairness,termination,maxEvents).definitionHash);}catch(RuntimeException e){return false;}}
     public boolean compatible(EventQueuePolicy p){return p!=null&&region.equals(p.region)&&definitionHash.equals(p.definitionHash);}

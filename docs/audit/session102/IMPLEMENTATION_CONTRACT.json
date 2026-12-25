@@ -1,0 +1,22 @@
+{
+  "session":102,
+  "phase":"PROSPECTIVE_BEFORE_S102_IMPLEMENTATION_AND_EXECUTION",
+  "base":"b544a636852cde86fc2a1968de6ab894b432370b",
+  "base_tree":"95103b527a04414bf1a83abcaa8bc2e3de32fa8d",
+  "owned_branch":"session102",
+  "candidate_import":"72a86e1de3a24084f5405fdd87519c8a488b4f29: twelve groupimp source/test files, no reports or old test receipts",
+  "peers_untouched":["session101@a2d63fb410ea1258fab02ea8659e822d9884a4a5","session101_v2@72a86e1de3a24084f5405fdd87519c8a488b4f29"],
+  "theorems":["nonempty affine observable row-space iff, multiplier or kernel witness, inconsistency annihilator","chi quotient derivative and moving-boundary obligations","conditional first-hit bound","general block spatial intersection independent of auxiliary top-right block","composite kernel exact sequence and image intersection","full chart-copy descent equivalence preserves empty 15:0"],
+  "owners":{"balances_observable_trigger_selection":"NativeLocalDynamicsAlgebra","state":"ConstrainedEvolutionEventAlgebra","reset_composite":"NativeResetDifferentialAlgebra","capacity_history":"CompactificationCascadeAlgebra","refinement_bridge":"EquivariantLocalCarrierDescentAlgebra","registrar":"CCDRFinitePathAlgebra","finite_reference_only":"ComplexOperatorAlgebra"},
+  "field":"Q only for new finite exact calculations; no extension-field completeness claim",
+  "limits":{"matrix_dimension":8,"input_rational_bits":256,"source_finite_reduction":"conditional, not a native state projection","first_hit":"conditional theorem, no supplied existence flag becomes native","refinement":"full strict chart-copy groupoid pullbacks only","maven_timeout_seconds":1200,"independent_timeout_seconds":300,"no_elimination_expansion":true},
+  "maven_selector":"mathematics.jordan.Session102MechanismTest,mathematics.jordan.NativeTransitionAndResetTest#registeredAlgebrasAndOperationsAreDiscoverable+blockJacobiansKeepFullAndSpatialKernelsSeparate+missingResetNeverFillsAnyRank+localityAndWellPosednessStayInDeclaredDomain,mathematics.jordan.P7QDescentAuditTest#unknownDecompositionIsNeverAnEmptyVariety+actualDescentCarriesCertifiedWitnessAndNoSectionUniqueness",
+  "maven_command":"bash tools/session102/maven102.sh -o -B --show-version '-Dtest=mathematics.jordan.Session102MechanismTest,mathematics.jordan.NativeTransitionAndResetTest#registeredAlgebrasAndOperationsAreDiscoverable+blockJacobiansKeepFullAndSpatialKernelsSeparate+missingResetNeverFillsAnyRank+localityAndWellPosednessStayInDeclaredDomain,mathematics.jordan.P7QDescentAuditTest#unknownDecompositionIsNeverAnEmptyVariety+actualDescentCarriesCertifiedWitnessAndNoSectionUniqueness' -Ds102.output=/tmp/ccdr-s102/gate1/observations test",
+  "independent_command":"python3 -B tools/session102/independent102.py --observations /tmp/ccdr-s102/gate1/observations --output /tmp/ccdr-s102/gate1/independent.json",
+  "independent_inputs":["tools/session102/raw_inputs.json","docs/audit/session102/SOURCE_PACK.json","actual emitted certificates and full P7 parent matrix payload"],
+  "gate_order":"write all controls, static review, commit frozen source, one Maven and one independent invocation; at most one grouped affected retry",
+  "controls":["consistent,rank-deficient,inconsistent,row-space and kernel witnesses","rehashed forgery and actual parent substitution","inequality/nonlinear unsupported scope","quotient derivative,moving boundary,first-hit assumptions","occupancy absent,ties,geometric disagreement and substitution rejection","q>1 comparator without H1 target","general auxiliary block coupling and nonadditive composition","arbitrary pre-chi and equality without firing","full P7 atlas,15:0,strict-refinement persistence,unspecified cover","absent physical bridge and no KK/E8/SCAN promotion"],
+  "ci":"CI_NOT_RUN",
+  "native_gate_denominator":10,
+  "ad230_232":"UNANSWERED"
+}

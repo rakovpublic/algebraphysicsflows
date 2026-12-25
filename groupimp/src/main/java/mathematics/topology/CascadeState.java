@@ -26,6 +26,22 @@ public final class CascadeState implements Serializable {
     private static Comparison compare(Rational q){return q==null?Comparison.UNDETERMINED:q.compareTo(Rational.ONE)<0?Comparison.BELOW:q.equals(Rational.ONE)?Comparison.EQUAL:Comparison.ABOVE;}
     private static RationalMatrix deletion(int n,int axis){Rational[][] a=new Rational[n-1][n];for(Rational[] row:a)Arrays.fill(row,Rational.ZERO);for(int i=0,j=0;i<n;i++)if(i!=axis)a[j++][i]=Rational.ONE;return new RationalMatrix(a);}
     private static boolean inside(RationalVector p,Rational[] l){if(p==null||p.dimension()!=l.length)return false;for(int i=0;i<l.length;i++)if(p.get(i).signum()<0||p.get(i).compareTo(l[i])>0)return false;return true;}
+    /** Global coordinate/field intertwining, not equality of one Jacobian or one value. */
+    private static boolean coordinateDeletion(ResetDifferentialCertificate d,int n,int axis){
+        RationalMatrix projection=deletion(n,axis);
+        if(d.input.kind==ResetDifferentialInput.Kind.DECLARED_LINEAR_MAP)return projection.equals(new RationalMatrix(d.input.jacobian()));
+        if(d.input.kind!=ResetDifferentialInput.Kind.DECLARED_POLYNOMIAL_MAP)return false;
+        ResetMapDefinition m=d.input.mapDefinition;
+        if(m.domainDimension()!=n||m.codomainDimension()!=n-1)return false;
+        for(ResetMapDefinition.Component c:m.domain())if(c.field!=ResetMapDefinition.Field.GEOMETRY)return false;
+        for(int i=0,j=0;i<n;i++)if(i!=axis){
+            if(m.codomain().get(j).field!=ResetMapDefinition.Field.GEOMETRY||!m.codomain().get(j).address.equals(m.domain().get(i).address))return false;
+            Rational[] row=new Rational[n];Arrays.fill(row,Rational.ZERO);row[i]=Rational.ONE;
+            if(!m.outputs().get(j).add(ResetMapDefinition.Polynomial.affine(row,Rational.ZERO).scale(Rational.of(-1))).isZero())return false;
+            j++;
+        }
+        return true;
+    }
     private CascadeState(String op,CascadeStepRequest r){
         input=r;int n=r.extents().length;boolean product=r.geometry==CascadeStepRequest.Geometry.DECLARED_ORTHOGONAL_CONSTANT_PRODUCT;
         capacity=product?CompactificationCascadeTheory.capacityRatio(op,r.extents(),r.axis,0,r.chiBefore):null;
@@ -41,9 +57,9 @@ public final class CascadeState implements Serializable {
         ResetDifferentialCertificate d=r.reset==null?null:r.reset.input.reset;
         spatialRank=d==null?null:d.spatialNullity;
         geometricDimensionDrop=r.reset==null||r.reset.input.preState==null||r.reset.postState==null?null:r.reset.input.preState.dimension()-r.reset.postState.dimension();
-        boolean shape=d!=null&&d.input.kind==ResetDifferentialInput.Kind.DECLARED_LINEAR_MAP&&r.reset.input.preState!=null&&r.reset.postState!=null&&r.reset.input.preState.dimension()==n&&r.reset.postState.dimension()==n-1;
+        boolean shape=d!=null&&(d.input.kind==ResetDifferentialInput.Kind.DECLARED_LINEAR_MAP||d.input.kind==ResetDifferentialInput.Kind.DECLARED_POLYNOMIAL_MAP)&&r.reset.input.preState!=null&&r.reset.postState!=null&&r.reset.input.preState.dimension()==n&&r.reset.postState.dimension()==n-1;
         boolean rankMatches=shape&&spatialRank!=null&&spatialRank.equals(geometricDimensionDrop)&&new RationalMatrix(d.input.spatialInclusion()).equals(RationalMatrix.identity(n));
-        boolean intertwines=rankMatches&&new RationalMatrix(d.input.jacobian()).equals(deletion(n,r.axis));
+        boolean intertwines=rankMatches&&coordinateDeletion(d,n,r.axis);
         boolean pointsInside=intertwines&&r.transition!=null&&inside(r.transition.request.preState,r.extents())&&inside(r.reset.input.preState,r.extents());
         preStateHash=r.transition==null||r.transition.postState==null||!contentKnown?null:snapshot(r.transition.request.preState,r.extents(),c.before,r.chiBefore);
         Rational[] postExtents=new Rational[n-1];for(int i=0,j=0;i<n;i++)if(i!=r.axis)postExtents[j++]=r.extents()[i];

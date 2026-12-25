@@ -93,7 +93,19 @@ public final class E8KacGradings {
         m.put("dim_g1", g.g1.size()); m.put("constituents", g.constituents.size()); m.put("sum_constituent_dims", g.sumDims); m.put("ss_self_conjugate", g.ssSelfConjugate); m.put("full_torus_self_conjugate", g.fullTorusSelfConjugate);
         m.put("factor_cubic_zero", g.factorCubicZero); m.put("mixed_factor2_center_zero", g.mixedZero); m.put("center_cubic_zero", g.centerCubicZero); m.put("grav_zero", g.gravZero); m.put("label", "SCAN"); return m; }
     static boolean consistent(Grading g) { return g.type.equals(g.typeAffine) && g.sumDims == g.g1.size() && g.dimG0 == 8 + 2 * g.d0.size() && g.center + g.pi0.size() == 8; }
-    static CertifiedResult.C base() { return CertifiedResult.c().put("label", "SCAN").put("native_induced", 0).put("multiplicity_read_as_family_number", false).put("e8_to_sm_recompute", "NOT_APPLICABLE[no native-induced grading]"); }
+    static CertifiedResult.C base() { return CertifiedResult.c().put("author_decision","AD-229").put("label", "SCAN").put("native_induced", 0).put("multiplicity_read_as_family_number", false).put("e8_to_sm_recompute", "NOT_APPLICABLE[no native-induced grading]")
+            .put("native_induction_proved",false).put("native_induction_obligations",mapOf("base_case","MISSING","successor_construction","MISSING","closure","MISSING","CCDR_flow_compatibility","MISSING")).put("general_induction_from_scan",false).put("scan_exhaustive",false); }
+    /** Independent weighted-partition count: DP,not the recursive tuple enumerator. */
+    public static int coordinateCount(int m){if(m<1||m>40)throw MathFailure.invalid("1<=m<=40");int[] dp=new int[m+1];dp[0]=1;int[] weights={1,2,3,4,6,5,4,3,2};for(int w:weights)for(int t=w;t<=m;t++)dp[t]+=dp[t-w];return dp[m];}
+    public static boolean validScanScope(KacGradingResult r){try{
+        if(r.provenance()!=DerivationProvenance.CONDITIONAL||!"AD-229".equals(r.s("author_decision"))||!"SCAN".equals(r.s("label"))||r.i("native_induced")!=0||r.z("native_induction_proved")||r.z("general_induction_from_scan")||r.z("multiplicity_read_as_family_number"))return false;
+        Map<?,?> proof=(Map<?,?>)r.certificate().get("native_induction_obligations");for(String k:Arrays.asList("base_case","successor_construction","closure","CCDR_flow_compatibility"))if(!"MISSING".equals(proof.get(k)))return false;
+        if(!r.has("m_range"))return !r.z("scan_exhaustive");
+        int[] range=r.ints("m_range");if(range.length!=2||range[0]<2||range[1]<range[0]||range[1]>24)return false;int raw=0;for(int m=range[0];m<=range[1];m++)raw+=coordinateCount(m);
+        boolean exhaustive=!r.z("cap_hit")&&r.i("analysed_raw")==raw&&r.i("inconsistent")==0&&r.z("highest_root_marks");
+        return raw==r.i("raw")&&raw==r.i("raw_count_independent_dp")&&r.z("cap_hit")== (raw>r.i("cap"))&&r.i("analysed_raw")==Math.min(raw,r.i("cap"))&&r.z("scan_exhaustive")==exhaustive&&"EXACT_WEIGHTED_COMPOSITIONS_IN_FINITE_ORDER_RANGE_ONLY".equals(r.s("exhaustiveness_scope"));
+    }catch(RuntimeException malformed){return false;}}
+
     static final List<String> Q = Collections.singletonList("Q100-OP19");
 
     /** T8174-T8175: complete scan over orders mMin..mMax with a raw-count cap. */
@@ -103,7 +115,8 @@ public final class E8KacGradings {
             outer: for (int m = mMin; m <= mMax; m++) { int cm = 0, pm = 0, sm = 0, am = 0, em = 0; for (int[] s : coordinates(m)) { if (done >= cap) break outer; done++; cm++; if (!primitive(s)) continue; pm++; prim++; Grading g = analyse(s); if (!consistent(g)) inconsistent++; types.merge(g.type + (g.center > 0 ? "+u" + g.center : ""), 1, Integer::sum); if (g.g1.isEmpty()) { em++; empty++; continue; }
                     if (g.ssSelfConjugate) { sm++; ssSelf++; } boolean cub = g.factorCubicZero && g.mixedZero && g.centerCubicZero; if (cub) cubicFree++; if (cub && g.gravZero) { am++; anomalyFree++; if (m > 2 && afExamples.size() < 12) afExamples.add(record(g)); } }
                 per.add(mapOf("m", m, "kac_coordinates", cm, "primitive", pm, "g1_empty", em, "ss_self_conjugate_g1", sm, "anomaly_free_scan", am)); }
-            CertifiedResult.C c = base().put("m_range", new int[]{mMin, mMax}).put("cap", cap).put("raw", raw).put("analysed_raw", done).put("primitive", prim).put("cap_hit", hit).put("per_order", per).put("inconsistent", inconsistent)
+            int dpCount=0;for(int m=mMin;m<=mMax;m++)dpCount+=coordinateCount(m);
+            CertifiedResult.C c = base().put("raw_count_independent_dp",dpCount).put("scan_exhaustive",!hit&&done==dpCount&&inconsistent==0&&highestRootCheck()).put("exhaustiveness_scope","EXACT_WEIGHTED_COMPOSITIONS_IN_FINITE_ORDER_RANGE_ONLY").put("m_range", new int[]{mMin, mMax}).put("cap", cap).put("raw", raw).put("analysed_raw", done).put("primitive", prim).put("cap_hit", hit).put("per_order", per).put("inconsistent", inconsistent)
                     .put("g1_empty", empty).put("ss_self_conjugate", ssSelf).put("cubic_anomaly_free", cubicFree).put("anomaly_free", anomalyFree).put("anomaly_free_examples_m_gt_2", afExamples).put("distinct_g0_types", types.size()).put("highest_root_marks", highestRootCheck())
                     .put("note", "anomaly tensors treat g_1 weights as one set of Weyl fermions: a SCAN diagnostic, not a matter assignment");
             String st = (hit ? "SEARCH_INCOMPLETE[cap " + cap + " < raw " + raw + "; " : "KAC_SCAN_COMPLETE[") + "orders " + mMin + ".." + mMax + ": " + raw + " Kac coordinates, " + prim + " primitive classes analysed; " + types.size() + " g0 types; "

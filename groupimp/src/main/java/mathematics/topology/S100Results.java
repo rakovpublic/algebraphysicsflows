@@ -49,7 +49,7 @@ public final class S100Results {
     /** OT4 / SF1: least occupancy vs capacity vs residual isoperimetric rules. */
     public static final class SelectionRuleComparison extends R { private static final long serialVersionUID = 1L;
         public SelectionRuleComparison(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { return has("argmin_U") && has("isoperimetric") && (st(this, "SELECTION_RULES_DISTINCT") == !z("all_rules_agree")) && !z("bridge_silently_resolved"); } }
+        protected boolean check() { try{return has("argmin_U") && has("isoperimetric") && (st(this, "SELECTION_RULES_DISTINCT") == !z("all_rules_agree")) && !z("bridge_silently_resolved") && provenance()==DerivationProvenance.CONDITIONAL && "AD-224".equals(s("author_decision")) && "LEAST_OCCUPANCY".equals(s("primary_axis_criterion")) && Objects.equals(certificate().get("selected_axes"),certificate().get("argmin_U")) && !z("geometric_override_adopted");}catch(RuntimeException x){return false;} } }
     /** CD1 product-region certificate. */
     public static final class ProductRegionResult extends R { private static final long serialVersionUID = 1L;
         public ProductRegionResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
@@ -57,11 +57,11 @@ public final class S100Results {
     /** CD1 capacity ratio C_post / C_pre = 1 - phi and chi+. */
     public static final class CapacityRatioResult extends R { private static final long serialVersionUID = 1L;
         public CapacityRatioResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { return has("phi") && has("capacity_ratio") && q("capacity_ratio").add(q("phi")).equals(mathematics.numbers.Rational.ONE) && has("f") && !z("f_numeric_production") && has("premises"); } }
+        protected boolean check() { try{return has("phi") && has("capacity_ratio") && q("capacity_ratio").add(q("phi")).equals(mathematics.numbers.Rational.ONE) && has("f") && !z("f_numeric_production") && has("premises") && provenance()==DerivationProvenance.SOURCE_CONDITIONAL && "AD-225".equals(s("author_decision")) && !z("native_kk_derived") && !z("kk_closes_missing_compactification") && "NOT_CHECKED".equals(hypotheses().get("KK relation (source-conditional)"));}catch(RuntimeException x){return false;} } }
     /** CD2 timing trichotomy by sign(phi - f). */
     public static final class TimingBranchResult extends R { private static final long serialVersionUID = 1L;
         public TimingBranchResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { return list("branches").size() == 3 && !z("fixture_decides_timing") && has("equality_semantics"); } }
+        protected boolean check() { try{return list("branches").size() == 3 && !z("fixture_decides_timing") && has("equality_semantics") && provenance()==DerivationProvenance.SOURCE_CONDITIONAL && "AD-226".equals(s("author_decision")) && z("serialization_required") && !z("ordering_policy_adopted") && !z("equality_fires_native_event") && !z("simultaneous_collapse_adopted");}catch(RuntimeException x){return false;} } }
     /** CD3 / CD4 burst as a word of rank-one events. */
     public static final class BurstResult extends R { private static final long serialVersionUID = 1L;
         public BurstResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
@@ -69,7 +69,7 @@ public final class S100Results {
     /** NR1 metric projection completion (SINGLE / PROJECTOR). */
     public static final class MetricResetResult extends R { private static final long serialVersionUID = 1L;
         public MetricResetResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { return has("completion") && has("q_metric") && s("q_event_native").startsWith("NOT_COMPUTABLE") && i("q_metric") == i("kernel_dimension") && has("choice_space"); } }
+        protected boolean check() { try{return has("completion") && has("q_metric") && s("q_event_native").startsWith("NOT_COMPUTABLE") && i("q_metric") == i("kernel_dimension") && has("choice_space") && provenance()==DerivationProvenance.SOURCE_CONDITIONAL && "AD-228".equals(s("author_decision")) && !z("completion_adopted");}catch(RuntimeException x){return false;} } }
     /** First hit of Sigma from an initial datum. */
     public static final class FirstHitResult extends R { private static final long serialVersionUID = 1L;
         public FirstHitResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
@@ -172,7 +172,7 @@ public final class S100Results {
     /** E8 Kac-coordinate grading scan (Rule 190, C49, C51). */
     public static final class KacGradingResult extends R { private static final long serialVersionUID = 1L;
         public KacGradingResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { return has("label") && (s("label").equals("SCAN") || s("label").equals("NATIVE-INDUCED")) && z("cap_hit") == st(this, "SEARCH_INCOMPLETE") && !z("multiplicity_read_as_family_number"); } }
+        protected boolean check() { try{return has("label") && z("cap_hit") == st(this, "SEARCH_INCOMPLETE") && mathematics.jordan.E8KacGradings.validScanScope(this);}catch(RuntimeException x){return false;} } }
     /** Quote-criterion evaluation (KA1); never changes adoption (Rule 193). */
     public static final class QuoteCriterionResult extends R { private static final long serialVersionUID = 1L;
         public QuoteCriterionResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }

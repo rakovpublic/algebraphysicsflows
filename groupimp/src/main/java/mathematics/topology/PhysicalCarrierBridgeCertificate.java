@@ -1,0 +1,25 @@
+package mathematics.topology;
+
+import mathematics.jordan.P7CoverRefinement;
+import java.io.Serializable;
+import java.util.*;
+
+/** An exact missing-bridge cut that CONSUMES a separately traced full-atlas refinement.
+ * No constructor accepts a native flag,an alternative atlas,or an invented physical map.
+ */
+public final class PhysicalCarrierBridgeCertificate extends CertifiedResult {
+    private static final long serialVersionUID=1L;public static final String OP="LocalCarrierAtlas.p7-physical-carrier-bridge-audit";
+    public static final class Request implements Serializable {
+        private static final long serialVersionUID=1L;public final P7CoverRefinement.Result refinement;public final SourceMechanismCertificate reset;
+        public Request(P7CoverRefinement.Result refinement,SourceMechanismCertificate reset){if(refinement==null||!refinement.valid()||!P7CoverRefinement.OP.equals(refinement.operation())||refinement.i("original_complexes")!=16||refinement.i("original_components")!=17||!refinement.z("all_components_retained")||reset==null||!reset.valid()||!SourceMechanismCertificate.RESET.equals(reset.operation()))throw new IllegalArgumentException("actual complete refinement and reset audit parents required");this.refinement=refinement;this.reset=reset;}
+        public boolean isValid(){try{new Request(refinement,reset);return true;}catch(RuntimeException e){return false;}}
+        public String canonical(){return refinement.json()+";post_fold_reset_audit="+reset.json();}
+    }
+    private final Request request;
+    private PhysicalCarrierBridgeCertificate(Request r,Map<String,Object>d){super(OP,DerivationProvenance.SOURCE_CONDITIONAL,"PHYSICAL_CARRIER_BRIDGE_NOT_DERIVED",Arrays.asList("Existing finite P7 atlas is an algebraic input,not a source-derived post-fold physical carrier","Only certified full chart-copy refinement class investigated"),Arrays.asList("AD-227","Synthesis section21.2 CDT -> algebra chain asserts no addressed post-fold-state -> finite P7 module map"),immutableCertificate(d),h().put("complete atlas parent",true).nc("physical bridge").map());request=r;}
+    public static PhysicalCarrierBridgeCertificate compute(Request r){if(r==null||!r.isValid())throw new IllegalArgumentException("actual parent chain required");PhysicalCarrierBridgeCertificate p=new PhysicalCarrierBridgeCertificate(r,data(r));return new PhysicalCarrierBridgeCertificate(r,executionCertificate(p,r.canonical(),r.refinement.s("atlas")));}
+    protected boolean check(){try{return request.isValid()&&executionValid()&&request.canonical().equals(((Map<?,?>)certificate().get("execution")).get("input_canonical"))&&jsonWithoutCertificateField("execution").equals(new PhysicalCarrierBridgeCertificate(request,data(request)).json());}catch(RuntimeException e){return false;}}
+    public PhysicalCarrierBridgeCertificate withCertificate(Map<String,Object> c){Map<String,Object>d=new LinkedHashMap<>(c);d.remove("execution");PhysicalCarrierBridgeCertificate p=new PhysicalCarrierBridgeCertificate(request,d);return new PhysicalCarrierBridgeCertificate(request,executionCertificate(p,request.canonical(),request.refinement.s("atlas")));}
+    private static Map<String,Object> data(Request r){boolean established=r.refinement.z("refinement_established"),persists=r.refinement.z("obstruction_persists");String outcome=established&&persists?"OBSTRUCTION_PERSISTS_UNDER_ADMISSIBLE_REFINEMENT":"COVER_UNDERDETERMINED";
+        return c().put("atlas",r.refinement.s("atlas")).put("refinement_outcome",outcome).put("refinement_class","Full strict chart-copy pullbacks of the entire native representation groupoid only").put("refinement_parent_hash",r.refinement.resultHash()).put("refinement_parent_payload",r.refinement.json()).put("reset_parent_hash",r.reset.resultHash()).put("reset_parent_payload",r.reset.json()).put("represented_object","Full finite P7 rank5 carrier with all16 complexes,17 components and81 addressed vertex occurrences").put("missing_bridge_data",Arrays.asList("actual post-fold state and spatial leaf","map to every addressed local P7 representation/module","transition and overlap/action/field compatibility","physical component coverage and source provenance")).put("first_missing_producer","SOURCE_DERIVED_POST_FOLD_STATE_TO_ADDRESSED_P7_CARRIER").put("positive_Q_A3_admitted",false).put("Q_branch",persists?"DESCENDED_Q_OBJECT_OBSTRUCTED":"COVER_UNDERDETERMINED").put("native_physical_carrier",false).put("native_sm_derived",false).put("type_compatibility_is_physical_bridge",false).put("finite_model_obstruction_is_universal_no_go",false).put("fermionic_missing",Arrays.asList("native Lorentz/Spin module and lift","physical fermion representation","Dirac operator and analytic domain","connection and transport","chirality,full index and anomaly data")).put("finite_real_triple_is_spacetime_constructor",false).put("family_number_from_extension_dimension",false).put("native_E8_induction",false).put("SCAN_is_general_proof",false).put("transporter_choice_adopted",false).put("AD230_232","UNANSWERED").map();}
+}

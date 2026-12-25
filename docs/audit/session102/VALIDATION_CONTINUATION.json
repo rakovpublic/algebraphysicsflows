@@ -1,0 +1,418 @@
+{
+  "session": 102,
+  "epoch": "continuation",
+  "software_status": "IMPLEMENTED_AND_VALIDATED",
+  "scope": "All remaining concrete S102 software gaps;conditional comparator and source-negative contracts. Native physical derivation is separate.",
+  "maven": {
+    "epoch": "continuation-gate1",
+    "command": [
+      "bash",
+      "tools/session102/maven102.sh",
+      "-o",
+      "-B",
+      "--show-version",
+      "-Dtest=mathematics.jordan.Session102MechanismTest,mathematics.jordan.NativeTransitionAndResetTest#registeredAlgebrasAndOperationsAreDiscoverable+blockJacobiansKeepFullAndSpatialKernelsSeparate+missingResetNeverFillsAnyRank+localityAndWellPosednessStayInDeclaredDomain,mathematics.jordan.P7QDescentAuditTest#unknownDecompositionIsNeverAnEmptyVariety+actualDescentCarriesCertifiedWitnessAndNoSectionUniqueness,mathematics.jordan.Session102AdmissionTest,mathematics.jordan.LocalQueueEventTest#realProducersRankAndHardCoreContextRemainSeparate+absentPolicyOrProducerCannotMakeAnEvent+actualResetCertificateWithoutPostStateCannotMakeACascadeEvent+actualSpatialRankCannotBeReplacedByPrescribedOne+coordinateGeometryNeedsMoreThanRankEquality+historyCompositionIsAssociativeOnlyOnCompatibleActualWords+serializationPreservesPolicyAndActualParents+oneEventPerOrdinalIsNotTheFiniteZeroTimeWordPolicy+sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt+positiveElapsedTimeAndZeroTimeSegmentsRemainDistinct+sourcePointsRegionsAndInstanceOwnershipAreChecked+alteredActualEventCannotPassItsValidityPredicate",
+      "-Ds102.output=/tmp/ccdr-s102/continuation/gate1/observations",
+      "test"
+    ],
+    "selector": "mathematics.jordan.Session102MechanismTest,mathematics.jordan.NativeTransitionAndResetTest#registeredAlgebrasAndOperationsAreDiscoverable+blockJacobiansKeepFullAndSpatialKernelsSeparate+missingResetNeverFillsAnyRank+localityAndWellPosednessStayInDeclaredDomain,mathematics.jordan.P7QDescentAuditTest#unknownDecompositionIsNeverAnEmptyVariety+actualDescentCarriesCertifiedWitnessAndNoSectionUniqueness,mathematics.jordan.Session102AdmissionTest,mathematics.jordan.LocalQueueEventTest#realProducersRankAndHardCoreContextRemainSeparate+absentPolicyOrProducerCannotMakeAnEvent+actualResetCertificateWithoutPostStateCannotMakeACascadeEvent+actualSpatialRankCannotBeReplacedByPrescribedOne+coordinateGeometryNeedsMoreThanRankEquality+historyCompositionIsAssociativeOnlyOnCompatibleActualWords+serializationPreservesPolicyAndActualParents+oneEventPerOrdinalIsNotTheFiniteZeroTimeWordPolicy+sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt+positiveElapsedTimeAndZeroTimeSegmentsRemainDistinct+sourcePointsRegionsAndInstanceOwnershipAreChecked+alteredActualEventCannotPassItsValidityPredicate",
+    "commit": "d8dd60db60b9c9934c46cfa12df6b3d0aa8e852e",
+    "root_tree": "03a3ecf928c22794b859870f21efc6f40c46c006",
+    "production_tree": "9a11b0101ed0fdbabf40fa3bf155b6491a6ec1ad",
+    "test_tree": "6f27fb5c2a0103bcab9513cc6b6d27a5d4254408",
+    "started_epoch": 1798208031.0781357,
+    "status": "PASS",
+    "CI": "CI_NOT_RUN",
+    "exit_status": 0,
+    "elapsed_seconds": 608.86,
+    "counts": {
+      "tests": 67,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0
+    },
+    "toolchain": {
+      "maven": "3.9.11",
+      "java": "17.0.21.1",
+      "vendor": "Eclipse Adoptium"
+    }
+  },
+  "independent": {
+    "session": 102,
+    "status": "PASS",
+    "checks": 1781,
+    "profiles": [
+      {
+        "profile": "native_status_schema_controls",
+        "status": "PASS",
+        "checks": 31,
+        "seconds": 0.193
+      },
+      {
+        "profile": "trigger_cascade_admission",
+        "status": "PASS",
+        "checks": 446,
+        "seconds": 0.332
+      },
+      {
+        "profile": "affine_observability",
+        "status": "PASS",
+        "checks": 28,
+        "seconds": 0.002
+      },
+      {
+        "profile": "reset_composite_H1",
+        "status": "PASS",
+        "checks": 37,
+        "seconds": 0.07
+      },
+      {
+        "profile": "occupancy_metric",
+        "status": "PASS",
+        "checks": 9,
+        "seconds": 0.001
+      },
+      {
+        "profile": "firsthit_capacity_queue",
+        "status": "PASS",
+        "checks": 13,
+        "seconds": 0.001
+      },
+      {
+        "profile": "full_atlas_refinement_15_0",
+        "status": "PASS",
+        "checks": 165,
+        "seconds": 0.266
+      },
+      {
+        "profile": "actual_parent_provenance_semantics",
+        "status": "PASS",
+        "checks": 1002,
+        "seconds": 5.701
+      },
+      {
+        "profile": "source_decision_freeze",
+        "status": "PASS",
+        "checks": 50,
+        "seconds": 3.915
+      }
+    ],
+    "native_physical_arrows_newly_closed": 0,
+    "CI": "CI_NOT_RUN",
+    "scope": "independent exact finite conditional mathematics;only15:0 actual matrix profile,all-atlas inventory/refinement semantics;not full historical replay"
+  },
+  "historical_failed_epochs": "VALIDATION_S102.json is unchanged and remains in Git;initial Maven36/1F/1E and independent369FAIL,affected Maven30PASS and independent522FAIL are not overwritten or pooled.",
+  "continuation_repair_retry_required": false,
+  "observations": [
+    {
+      "file": "additive.json",
+      "bytes": 2910,
+      "sha256": "08cd7dd38e40346c9d8352f75b0839351d589768722f9554adae7cafae9b2ced",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/additive.json",
+      "note": null
+    },
+    {
+      "file": "admission-axis-mismatch-trace.json",
+      "bytes": 72402,
+      "sha256": "4ea5d8a3366381d3d8f2943ffaf72c18e80d534abf530fae8c75d841d172e90f",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-axis-mismatch-trace.json",
+      "note": null
+    },
+    {
+      "file": "admission-boundary-at_or_above.json",
+      "bytes": 75096,
+      "sha256": "a40a2ce0af81d24753e906dec480364f59ce18b39b7e703174e75534bc59c76b",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-boundary-at_or_above.json",
+      "note": null
+    },
+    {
+      "file": "admission-boundary-external_event_required.json",
+      "bytes": 72516,
+      "sha256": "c88e16f489c3790bbb5fd5347ff26011f28718d52d8dea951e4e4a57037aa34b",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-boundary-external_event_required.json",
+      "note": null
+    },
+    {
+      "file": "admission-boundary-strict_above.json",
+      "bytes": 72439,
+      "sha256": "fbab834e8bb883cc704b3b42e8be8f566c9556e78403889359a279ea6fc62939",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-boundary-strict_above.json",
+      "note": null
+    },
+    {
+      "file": "admission-declared-trace.json",
+      "bytes": 75166,
+      "sha256": "2339c7eeb2d2a3481d416d425317c07dd83f94b3a57fefd80d953daa091177e8",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-declared-trace.json",
+      "note": null
+    },
+    {
+      "file": "admission-declared.json",
+      "bytes": 29668,
+      "sha256": "77ab7a743148cad347b7e3935cbe302d1644c9084e3d6aaccaec3785692d0d47",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-declared.json",
+      "note": null
+    },
+    {
+      "file": "admission-frame.json",
+      "bytes": 29193,
+      "sha256": "64901bbca05fd23335d0c9a57ee81dbdd0e3bd9f48257792418321d5513caef1",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-frame.json",
+      "note": null
+    },
+    {
+      "file": "admission-missing-occupancy.json",
+      "bytes": 25082,
+      "sha256": "d1a31d2acc1c033dd416e754883b26e16c06b27dbbe3a0895f94181a958a5567",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-missing-occupancy.json",
+      "note": null
+    },
+    {
+      "file": "admission-nonlinear-trace.json",
+      "bytes": 73244,
+      "sha256": "f89307096c8b1183f97896708b7b4bde7008954380f9f8c5c429183c816f09ca",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-nonlinear-trace.json",
+      "note": null
+    },
+    {
+      "file": "admission-nonproduct-trace.json",
+      "bytes": 70903,
+      "sha256": "0c85f77ead5264cb8f19943683ddca855c00ea7337005f073cb22a1d51b1e3d6",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-nonproduct-trace.json",
+      "note": null
+    },
+    {
+      "file": "admission-policy-absent-trace.json",
+      "bytes": 70376,
+      "sha256": "12c073aafd5644d90ae2e314c86584f2ee54b6c2f5a8ebedf48da659934a101c",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-policy-absent-trace.json",
+      "note": null
+    },
+    {
+      "file": "admission-polynomial-trace.json",
+      "bytes": 75980,
+      "sha256": "ab50f77f37f00fb8fee76f6e6f26339806d5290adcfe2b141f52b7eb9b6e802c",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-polynomial-trace.json",
+      "note": null
+    },
+    {
+      "file": "admission-source-minimal.json",
+      "bytes": 23489,
+      "sha256": "e0389df644a4c36ae9742e3901a537cccda422f2a7bf6a30936a6ad472d393cd",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-source-minimal.json",
+      "note": null
+    },
+    {
+      "file": "admission-source-trace.json",
+      "bytes": 65046,
+      "sha256": "ec20e3a2ab4bf1684478dc76adbc05578e77571a638091b599ae63b0cf9e345d",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-source-trace.json",
+      "note": null
+    },
+    {
+      "file": "admission-source.json",
+      "bytes": 29184,
+      "sha256": "13af1a4f107f4966224029bd6f02835749ecbf25fe46ce4064727e51622b1fe1",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-source.json",
+      "note": null
+    },
+    {
+      "file": "admission-tie.json",
+      "bytes": 29186,
+      "sha256": "aa46a55e20049c7c65547fd4b47f068a610fd211c3f0fc07023b79d2cb7d1cf4",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/admission-tie.json",
+      "note": null
+    },
+    {
+      "file": "block-raw.json",
+      "bytes": 669,
+      "sha256": "8b297e773321bf625147e5808ff0796908c5309582aea2e48d5dce865c7261f7",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/block-raw.json",
+      "note": null
+    },
+    {
+      "file": "canonical-a3.json",
+      "bytes": 4243672,
+      "sha256": "16c58c982d44eab8630f663b33e6ee47e172af82bbde64e58fe72412c88aa3f5",
+      "preserved_full": false,
+      "path": null,
+      "note": "Large duplicate nested P7 payload;exact hash preserved,not a clipped certificate. The predeclared Maven invocation reproduces all complete observations."
+    },
+    {
+      "file": "canonical-fermion.json",
+      "bytes": 5873613,
+      "sha256": "102a406e2f6b3ee33798d5b42bdf694d6a7b324dccc4827647e507ed85d3d5e9",
+      "preserved_full": false,
+      "path": null,
+      "note": "Large duplicate nested P7 payload;exact hash preserved,not a clipped certificate. The predeclared Maven invocation reproduces all complete observations."
+    },
+    {
+      "file": "capacity-arbitrary.json",
+      "bytes": 1847,
+      "sha256": "5b42607a212a459ea69d89ec431a2fb831d60b11a1519bd3764906b70ef8746e",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/capacity-arbitrary.json",
+      "note": null
+    },
+    {
+      "file": "capacity-below.json",
+      "bytes": 1846,
+      "sha256": "8ef0c1ad74bcb0b3f5e8d739289d3841f7389ec6d3018d8c453621261c17e690",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/capacity-below.json",
+      "note": null
+    },
+    {
+      "file": "capacity-equality.json",
+      "bytes": 1843,
+      "sha256": "2e1aad7cafadc9ddf783848ef5418bc009385970a065566b2c7d35a5b754a6ab",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/capacity-equality.json",
+      "note": null
+    },
+    {
+      "file": "chi-energy.json",
+      "bytes": 6592,
+      "sha256": "3cb66e1c9702da63aab08e913aec9832fed6bf78e22d83e2f713a84be984a0d3",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/chi-energy.json",
+      "note": null
+    },
+    {
+      "file": "first-hit-conditional.json",
+      "bytes": 16181,
+      "sha256": "f2cc83fd05a40c8719ca828787548aa6988c81c2a58b3204d2e33b916ec4e81c",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/first-hit-conditional.json",
+      "note": null
+    },
+    {
+      "file": "h1-reset.json",
+      "bytes": 20106,
+      "sha256": "ec905927af23ca69e7733ba80f3acc1d9bf076295262978e01379c9ac54f467e",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/h1-reset.json",
+      "note": null
+    },
+    {
+      "file": "identified.json",
+      "bytes": 4811,
+      "sha256": "880b7f18e4999f27135cb15fd054fb783ef17228f84af6ee5b61b64ccd12fe74",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/identified.json",
+      "note": null
+    },
+    {
+      "file": "inconsistent.json",
+      "bytes": 4781,
+      "sha256": "e61c2ecab64943706fb7baaa0fff50a2fdacfced3f95585f07432e79dccfd040",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/inconsistent.json",
+      "note": null
+    },
+    {
+      "file": "metric-comparison.json",
+      "bytes": 4943,
+      "sha256": "af80bda955cdcee6efc9165a9c1a91c6fc53d167807b922768d4f99a6354bc21",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/metric-comparison.json",
+      "note": null
+    },
+    {
+      "file": "nonadditive.json",
+      "bytes": 2903,
+      "sha256": "78d5011b0523b61ba426ee2de7a9c2a184532a6b03247c04dc4a885cdfd24944",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/nonadditive.json",
+      "note": null
+    },
+    {
+      "file": "nonidentified.json",
+      "bytes": 4722,
+      "sha256": "5e2811dfbd86f3847a8c62ca89cb1e21f52030a9e9fe73940c2c13fea2613be4",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/nonidentified.json",
+      "note": null
+    },
+    {
+      "file": "nonlinear-frontier.json",
+      "bytes": 4479,
+      "sha256": "fd3383f170626d1ba674703edb5b41271a3652e499293cf3ef456f2ff5e02db6",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/nonlinear-frontier.json",
+      "note": null
+    },
+    {
+      "file": "ordinary-moment-comparator.json",
+      "bytes": 1135,
+      "sha256": "659ec4d9e8cd6c03578a2014d224f154e511d464cf1f90cfcc4efdec7f73e52f",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/ordinary-moment-comparator.json",
+      "note": null
+    },
+    {
+      "file": "p7-refinement.json",
+      "bytes": 2073255,
+      "sha256": "7655de9856eceddbaa57fd01c5a37b380dc6152ce3fa03614ed51d0c95a12890",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/p7-refinement.json",
+      "note": null
+    },
+    {
+      "file": "p7-unspecified.json",
+      "bytes": 2063919,
+      "sha256": "1bca982de19f5d928294e9815a7a99f5422d705f6bd707042a5090986bf36145",
+      "preserved_full": false,
+      "path": null,
+      "note": "Large duplicate nested P7 payload;exact hash preserved,not a clipped certificate. The predeclared Maven invocation reproduces all complete observations."
+    },
+    {
+      "file": "physical-bridge.json",
+      "bytes": 6318275,
+      "sha256": "33a03e424ca9e1116b48bb7c9c330176e04f4a44dc8f1ff8c19eba4035e619b2",
+      "preserved_full": false,
+      "path": null,
+      "note": "Large duplicate nested P7 payload;exact hash preserved,not a clipped certificate. The predeclared Maven invocation reproduces all complete observations."
+    },
+    {
+      "file": "source-reset-absent.json",
+      "bytes": 20055,
+      "sha256": "f075919c3644bfd4325cdae8a69463a7b3f558206165c2dc44a4e986c3fb4f64",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/source-reset-absent.json",
+      "note": null
+    },
+    {
+      "file": "source-trigger-selection.json",
+      "bytes": 19589,
+      "sha256": "08d59780a771537755f3b5b670485434e1a1cad5bf542f091a8326464898c6e3",
+      "preserved_full": true,
+      "path": "docs/audit/session102/certificates/continuation/source-trigger-selection.json",
+      "note": null
+    }
+  ],
+  "foreign_modified_path_not_staged": "docs/audit/evidence/session101/V2_RESET_CURRENT_RAW/joint/shared-06-matrices.json",
+  "foreign_bytes_before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "foreign_bytes_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "native_physical_arrows_newly_closed": 0,
+  "historical_native_arrow_denominator": 10,
+  "CI": "CI_NOT_RUN"
+}

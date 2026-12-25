@@ -1,0 +1,353 @@
+{
+  "session": 102,
+  "status": "PARTIAL",
+  "maven_epoch1": {
+    "command": [
+      "bash",
+      "tools/session102/maven102.sh",
+      "-o",
+      "-B",
+      "--show-version",
+      "-Dtest=mathematics.jordan.Session102MechanismTest,mathematics.jordan.NativeTransitionAndResetTest#registeredAlgebrasAndOperationsAreDiscoverable+blockJacobiansKeepFullAndSpatialKernelsSeparate+missingResetNeverFillsAnyRank+localityAndWellPosednessStayInDeclaredDomain,mathematics.jordan.P7QDescentAuditTest#unknownDecompositionIsNeverAnEmptyVariety+actualDescentCarriesCertifiedWitnessAndNoSectionUniqueness",
+      "-Ds102.output=/tmp/ccdr-s102/gate1/observations",
+      "test"
+    ],
+    "selector": "mathematics.jordan.Session102MechanismTest,mathematics.jordan.NativeTransitionAndResetTest#registeredAlgebrasAndOperationsAreDiscoverable+blockJacobiansKeepFullAndSpatialKernelsSeparate+missingResetNeverFillsAnyRank+localityAndWellPosednessStayInDeclaredDomain,mathematics.jordan.P7QDescentAuditTest#unknownDecompositionIsNeverAnEmptyVariety+actualDescentCarriesCertifiedWitnessAndNoSectionUniqueness",
+    "commit": "c81cafc5ab9d68d9e9c1cf99b23c55ee9e0e90ef",
+    "root_tree": "8185beaeb7b7769dd5ef7f0be9242c974dfcff0d",
+    "production_tree": "88466754042b8b649cd79022850756542a678f8c",
+    "test_tree": "514ee0605cb25dcade8287007b5cc42163706d72",
+    "status": "FAIL",
+    "start_epoch": 1798157939.2511415,
+    "CI": "CI_NOT_RUN",
+    "exit_status": 1,
+    "elapsed_seconds": 308.321,
+    "counts": {
+      "tests": 36,
+      "failures": 1,
+      "errors": 1,
+      "skips": 0
+    }
+  },
+  "independent_epoch1": {
+    "session": 102,
+    "status": "FAIL",
+    "checks": 369,
+    "profiles": [
+      {
+        "profile": "affine_observability",
+        "status": "PASS",
+        "checks": 28,
+        "seconds": 0.001
+      },
+      {
+        "profile": "reset_composite_H1",
+        "status": "PASS",
+        "checks": 37,
+        "seconds": 0.198
+      },
+      {
+        "profile": "occupancy_metric",
+        "status": "PASS",
+        "checks": 9,
+        "seconds": 0.001
+      },
+      {
+        "profile": "firsthit_capacity_queue",
+        "status": "PASS",
+        "checks": 13,
+        "seconds": 0.001
+      },
+      {
+        "profile": "full_atlas_refinement_15_0",
+        "status": "PASS",
+        "checks": 165,
+        "seconds": 0.28
+      },
+      {
+        "profile": "actual_parent_provenance_semantics",
+        "status": "FAIL",
+        "checks": 76,
+        "error": "actual execution binding exists",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session102/tools/session102/independent102.py\", line 52, in profile\n    try:fn();results.append({'profile':name,'status':'PASS','checks':count-before,'seconds':round(time.monotonic()-t,3)})\n        ~~^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session102/tools/session102/independent102.py\", line 196, in binding_and_semantics\n    if isinstance(doc,dict) and 'certificate' in doc:bind(doc)\n                                                     ~~~~^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session102/tools/session102/independent102.py\", line 186, in bind\n    c=doc['certificate'];e=c.get('execution');check(isinstance(e,dict),'actual execution binding exists')\n                                              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session102/tools/session102/independent102.py\", line 47, in check\n    if not ok:raise AssertionError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: actual execution binding exists\n",
+        "seconds": 0.014
+      },
+      {
+        "profile": "source_decision_freeze",
+        "status": "PASS",
+        "checks": 41,
+        "seconds": 2.644
+      }
+    ],
+    "native_physical_arrows_newly_closed": 0,
+    "CI": "CI_NOT_RUN",
+    "scope": "independent exact finite conditional mathematics;only15:0 actual matrix profile,all-atlas inventory/refinement semantics;not full historical replay"
+  },
+  "maven_epoch2_affected_class": {
+    "command": [
+      "bash",
+      "tools/session102/maven102.sh",
+      "-o",
+      "-B",
+      "--show-version",
+      "-Dtest=mathematics.jordan.Session102MechanismTest",
+      "-Ds102.output=/tmp/ccdr-s102/gate2/observations",
+      "test"
+    ],
+    "selector": "mathematics.jordan.Session102MechanismTest",
+    "commit": "c95cf1442e18cc4093d947337b64f51edae33549",
+    "root_tree": "87b519c4b0440256afa11f2ac8c7a85f149f099e",
+    "production_tree": "88466754042b8b649cd79022850756542a678f8c",
+    "test_tree": "49ddac80b35f5edf8794892f265e00d4e46dc88a",
+    "status": "PASS",
+    "start_epoch": 1798158418.6406462,
+    "CI": "CI_NOT_RUN",
+    "failed_epoch_preserved": "c81cafc5ab9d68d9e9c1cf99b23c55ee9e0e90ef",
+    "exit_status": 0,
+    "elapsed_seconds": 198.299,
+    "counts": {
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0
+    }
+  },
+  "independent_epoch2": {
+    "session": 102,
+    "status": "FAIL",
+    "checks": 522,
+    "profiles": [
+      {
+        "profile": "affine_observability",
+        "status": "PASS",
+        "checks": 28,
+        "seconds": 0.002
+      },
+      {
+        "profile": "reset_composite_H1",
+        "status": "PASS",
+        "checks": 37,
+        "seconds": 0.22
+      },
+      {
+        "profile": "occupancy_metric",
+        "status": "PASS",
+        "checks": 9,
+        "seconds": 0.001
+      },
+      {
+        "profile": "firsthit_capacity_queue",
+        "status": "PASS",
+        "checks": 13,
+        "seconds": 0.0
+      },
+      {
+        "profile": "full_atlas_refinement_15_0",
+        "status": "PASS",
+        "checks": 165,
+        "seconds": 0.27
+      },
+      {
+        "profile": "actual_parent_provenance_semantics",
+        "status": "FAIL",
+        "checks": 225,
+        "error": "no false native promotion:native_first_hit",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session102/tools/session102/independent102.py\", line 52, in profile\n    try:fn();results.append({'profile':name,'status':'PASS','checks':count-before,'seconds':round(time.monotonic()-t,3)})\n        ~~^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session102/tools/session102/independent102.py\", line 206, in binding_and_semantics\n    if flag in c:check(c[flag] is False,'no false native promotion:'+flag)\n                 ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session102/tools/session102/independent102.py\", line 47, in check\n    if not ok:raise AssertionError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: no false native promotion:native_first_hit\n",
+        "seconds": 5.832
+      },
+      {
+        "profile": "source_decision_freeze",
+        "status": "PASS",
+        "checks": 45,
+        "seconds": 2.385
+      }
+    ],
+    "native_physical_arrows_newly_closed": 0,
+    "CI": "CI_NOT_RUN",
+    "scope": "independent exact finite conditional mathematics;only15:0 actual matrix profile,all-atlas inventory/refinement semantics;not full historical replay"
+  },
+  "six_owner_smoke_methods": "PASS in epoch1 on identical production bytes;not rerun in epoch2;not added to epoch2 count",
+  "production_mathematics_unchanged_in_repair": true,
+  "remaining_failure": "Independent semantic Boolean-only guard applied to textual SourceMechanismCertificate.native_first_hit=\"NOT_DERIVED: ...\". No second repair or third execution performed. Downstream assertions in that profile remain UNEXECUTED.",
+  "physical_arrows_newly_closed": 0,
+  "native_gate_denominator": 10,
+  "CI": "CI_NOT_RUN",
+  "observations": [
+    {
+      "file": "additive.json",
+      "sha256": "a6b29d64156d20d71ee32ccf05d7257ab84781aa587c72e4b665cf5b83d86d81",
+      "bytes": 2905,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/additive.json",
+      "omission_reason": null
+    },
+    {
+      "file": "block-raw.json",
+      "sha256": "8b297e773321bf625147e5808ff0796908c5309582aea2e48d5dce865c7261f7",
+      "bytes": 669,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/block-raw.json",
+      "omission_reason": null
+    },
+    {
+      "file": "canonical-a3.json",
+      "sha256": "2496cc3f00bdefd6e87a65b6b52b74557764e30bef658a3ba446a0025806683e",
+      "bytes": 4243666,
+      "preserved_full_certificate": false,
+      "durable_path": null,
+      "omission_reason": "Large nested duplicate payload;actual hashes retained here,rerun Maven to reproduce full trace. No clipped file is represented as a valid full certificate."
+    },
+    {
+      "file": "canonical-fermion.json",
+      "sha256": "efbf862905fc854d5c19b80f496f791a9753de89f8cc3cb56a0dc739853a09a7",
+      "bytes": 5873605,
+      "preserved_full_certificate": false,
+      "durable_path": null,
+      "omission_reason": "Large nested duplicate payload;actual hashes retained here,rerun Maven to reproduce full trace. No clipped file is represented as a valid full certificate."
+    },
+    {
+      "file": "capacity-arbitrary.json",
+      "sha256": "545992c4e3465ff1fb2e86d77059994ea5d906c7a59c59a5f6c38c4459d65d7b",
+      "bytes": 1844,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/capacity-arbitrary.json",
+      "omission_reason": null
+    },
+    {
+      "file": "capacity-below.json",
+      "sha256": "8300f5bfa44d058bc06025323b920fc0ba2281e55a0566c77584f5e8bdc0801d",
+      "bytes": 1843,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/capacity-below.json",
+      "omission_reason": null
+    },
+    {
+      "file": "capacity-equality.json",
+      "sha256": "ee6fc880767a9e8832019829c6f08a8df6b9895ed130737260358e5f0c5357ea",
+      "bytes": 1840,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/capacity-equality.json",
+      "omission_reason": null
+    },
+    {
+      "file": "chi-energy.json",
+      "sha256": "21915fd85b101df458cef02495ef414e53a3d4fe74783f8548b938289987903f",
+      "bytes": 6586,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/chi-energy.json",
+      "omission_reason": null
+    },
+    {
+      "file": "first-hit-conditional.json",
+      "sha256": "c00ba19d91821d9190d38c86b1513fb43dcf7e3d1d08ed35ef6f2a1120d8816b",
+      "bytes": 16174,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/first-hit-conditional.json",
+      "omission_reason": null
+    },
+    {
+      "file": "h1-reset.json",
+      "sha256": "177cebecd455bf0284c969e4a4071ba5c0afc9792a45a10b87b151ebfc2aa962",
+      "bytes": 20097,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/h1-reset.json",
+      "omission_reason": null
+    },
+    {
+      "file": "identified.json",
+      "sha256": "80f1056be3d6871c74c5ded336c8d227b60e3c8a7e661ca8bf156ef24746de25",
+      "bytes": 4808,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/identified.json",
+      "omission_reason": null
+    },
+    {
+      "file": "inconsistent.json",
+      "sha256": "d59d1562557617ba050cf4d150f556db0abb5b5ef1d781909c592fd967b653fd",
+      "bytes": 4778,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/inconsistent.json",
+      "omission_reason": null
+    },
+    {
+      "file": "metric-comparison.json",
+      "sha256": "f1fd82996d444b412b8cb0d05a3555dce17e207a3e439ba8f69941c18713bcc0",
+      "bytes": 4942,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/metric-comparison.json",
+      "omission_reason": null
+    },
+    {
+      "file": "nonadditive.json",
+      "sha256": "c9887fd4ec5b04c932b55c6a5dd89031a1df5232c5130712331b891191609973",
+      "bytes": 2898,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/nonadditive.json",
+      "omission_reason": null
+    },
+    {
+      "file": "nonidentified.json",
+      "sha256": "6ddbd22f914b41dea8fd1493ea8ea59f83caac5fccbf4c775919453928476d9d",
+      "bytes": 4719,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/nonidentified.json",
+      "omission_reason": null
+    },
+    {
+      "file": "nonlinear-frontier.json",
+      "sha256": "2773507b4cdeb47a551403ed500bf76fafae038868b13ea61f89fc70ab849764",
+      "bytes": 4476,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/nonlinear-frontier.json",
+      "omission_reason": null
+    },
+    {
+      "file": "ordinary-moment-comparator.json",
+      "sha256": "659ec4d9e8cd6c03578a2014d224f154e511d464cf1f90cfcc4efdec7f73e52f",
+      "bytes": 1135,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/ordinary-moment-comparator.json",
+      "omission_reason": null
+    },
+    {
+      "file": "p7-refinement.json",
+      "sha256": "34e4f375ee531f1c94a9d470e7d5a2710e1661a578110ab6dcd4351ae4eb4575",
+      "bytes": 2073253,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/p7-refinement.json",
+      "omission_reason": null
+    },
+    {
+      "file": "p7-unspecified.json",
+      "sha256": "9ca9aa07e76b63de91b2db6562d84c0b13e3a74184b22180f46e7b99d6139962",
+      "bytes": 2063917,
+      "preserved_full_certificate": false,
+      "durable_path": null,
+      "omission_reason": "Large nested duplicate payload;actual hashes retained here,rerun Maven to reproduce full trace. No clipped file is represented as a valid full certificate."
+    },
+    {
+      "file": "physical-bridge.json",
+      "sha256": "dbce7b52777d3c1dbfabfdfdadc7993d18e57fb48237fef2185dbf1700536019",
+      "bytes": 6318252,
+      "preserved_full_certificate": false,
+      "durable_path": null,
+      "omission_reason": "Large nested duplicate payload;actual hashes retained here,rerun Maven to reproduce full trace. No clipped file is represented as a valid full certificate."
+    },
+    {
+      "file": "source-reset-absent.json",
+      "sha256": "b7f41a27c9032b969dd5d119b793d08aceb876b51c4c6d2fb8311a5a8d15b13f",
+      "bytes": 20046,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/source-reset-absent.json",
+      "omission_reason": null
+    },
+    {
+      "file": "source-trigger-selection.json",
+      "sha256": "c12fefcb482fae5376a6f8b17b415b1e05ea32ad7aaf80f55dc5b6c2b50f3607",
+      "bytes": 19571,
+      "preserved_full_certificate": true,
+      "durable_path": "docs/audit/session102/certificates/source-trigger-selection.json",
+      "omission_reason": null
+    }
+  ]
+}

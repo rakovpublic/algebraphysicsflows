@@ -26,6 +26,7 @@ public final class CompactificationCascadeTheory {
         if (fCode < 0 || fCode > 1) throw MathFailure.invalid("f code 0 SYMBOLIC / 1 NO_TRANSFER (numeric f is rejected, Rule 187)");
         ProductRegionResult pr = OccupancySelectionTheory.productBox("fold-product-region", L, axis); Rational ph = pr.q("phi"), one = O.subtract(ph);
         CertifiedResult.C c = CertifiedResult.c().put("L", L).put("axis", axis).put("D", L.length + 1).put("phi", ph).put("capacity_ratio", one).put("product_region_hash", pr.resultHash()).put("premises", premises())
+                .put("author_decision","AD-225").put("native_kk_derived",false).put("kk_closes_missing_compactification",false)
                 .put("f", fCode == 0 ? "SYMBOLIC f" : "0 (NO_TRANSFER hypothesis)").put("f_numeric_production", false)
                 .put("chi_plus", fCode == 0 ? "(1 - f) / (1 - phi) = (1 - f) * " + O.divide(one) : O.divide(one).toString()).put("chi_plus_minus_one", "(phi - f) / (1 - phi)");
         if (fCode == 1) c.put("chi_plus_value", O.divide(one));
@@ -50,7 +51,8 @@ public final class CompactificationCascadeTheory {
         b.add(OccupancySelectionTheory.mapOf("condition", "f < phi", "chi_plus", "> 1", "verdict", "ABOVE_THRESHOLD[not an event-firing instruction; complete queue/reset semantics required]"));
         b.add(OccupancySelectionTheory.mapOf("condition", "f = phi", "chi_plus", "= 1", "verdict", "UNDERDETERMINED[event-queue boundary convention absent]"));
         b.add(OccupancySelectionTheory.mapOf("condition", "f > phi", "chi_plus", "< 1", "verdict", "BELOW_THRESHOLD[no timing or permanent endpoint follows without native flow and queue]"));
-        CertifiedResult.C c = CertifiedResult.c().put("phi", ph).put("branches", b).put("sign_rule", "sign(chi+ - 1) = sign(phi - f) since 1 - phi > 0").put("equality_semantics", "ABSENT (not assigned)").put("fixture_decides_timing", false);
+        CertifiedResult.C c = CertifiedResult.c().put("phi", ph).put("branches", b).put("sign_rule", "sign(chi+ - 1) = sign(phi - f) since 1 - phi > 0").put("equality_semantics", "UNDERDETERMINED_NATIVE_TRIGGER_REQUIRED (AD-226)").put("fixture_decides_timing", false)
+                .put("author_decision","AD-226").put("serialization_required",true).put("ordering_policy_adopted",false).put("equality_fires_native_event",false).put("simultaneous_collapse_adopted",false);
         return new TimingBranchResult(op, DerivationProvenance.SOURCE_CONDITIONAL, "SCALAR_THRESHOLD_TRICHOTOMY[phi = " + ph + ": above/equal/below threshold only; event firing and timing UNDERDETERMINED]", Arrays.asList(KK, "f symbolic", "1 - phi > 0 required; not a queue policy"), CD_QUOTES, c.map(),
                 CertifiedResult.h().put("1 - phi > 0", O.subtract(ph).signum() > 0).map()); }
 

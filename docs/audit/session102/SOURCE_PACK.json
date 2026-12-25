@@ -1,0 +1,763 @@
+{
+  "recovery": "Fresh supplied bytes;section and Word XML paragraph identities,not page estimates",
+  "documents": [
+    {
+      "file": "uploads/CCDR_v7_10_EN.docx",
+      "sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+      "word_document_xml_sha256": "4510a1c3691495cdd5860ac3ee6c155f11b59d144d83fd16f606d90a6599052c",
+      "excerpts": [
+        {
+          "section": "1.1",
+          "paragraph_index_convention": "1-based word/document.xml body descendant w:p;no invented page numbers",
+          "start_paragraph": 18,
+          "end_paragraph": 25,
+          "paragraphs": [
+            {
+              "paragraph": 18,
+              "quote": "1.1 The Single Rule (dimension-general statement)"
+            },
+            {
+              "paragraph": 19,
+              "quote": "The framework rests on one idea: dimensional reduction is a local, scale-dependent phase transition that fires whenever the information content of a region saturates the holographic bound for its current dimensionality. The dimension-general order parameter of CCDR is"
+            },
+            {
+              "paragraph": 20,
+              "quote": "χ_k(V, t) ≡ S_total(V, t) / [A_{(k−1)D}(∂V, t) / (4G_k)]"
+            },
+            {
+              "paragraph": 21,
+              "quote": "where V is a k-dimensional spatial region at time t, ∂V its (k−1)-dimensional boundary, A_{(k−1)D} the (k−1)-dimensional measure of the boundary, and G_k the Newton constant in the k-dimensional ambient spacetime (with [G_k] = L^{k−2} so that S = A/(4G_k) is dimensionless). When χ_k → 1, the k-dimensional description fails and the state of the region must be re-encoded on its (k−1)-dimensional boundary. Information is not lost, but the manifold on which the state is represented becomes lower-dimensional."
+            },
+            {
+              "paragraph": 22,
+              "quote": "Total-entropy decomposition (new in v7.5). S_total has two contributions, with relative weights that depend on k:"
+            },
+            {
+              "paragraph": 23,
+              "quote": "S_total(V, t) = ∫_V [ ρ_matter(x, t) + (c_W / G_k) × W_k(x, t) ] d^{k}x"
+            },
+            {
+              "paragraph": 24,
+              "quote": "where ρ_matter is the local matter-entropy density (in entropic units) and W_k is the contribution from pure-gravity modes — for k = 4 (3+1D), W_4 vanishes by dimensional accident (the trace-free Weyl tensor in 3+1D has the right number of components to be absorbed into matter entropy via the Hawking–Bekenstein form), but for k ≥ 5 the bulk Weyl-squared invariant W_k = C_k^{ABCD} C_{ABCD}^k contributes meaningfully. The coefficient c_W is an O(1) holographic-anomaly factor (c_W ≈ 1/(8π²) in standard AdS/CFT settings, with O(1) theoretical uncertainty from bulk-geometry dependence). This decomposition is structurally important: it explains why the k = 4 case in standard 3+1D physics looks like a pure matter-entropy criterion (the gravity term is absent in our slice), while the k = 5 → 4 transition that produced our Big Bang sees a non-trivial gravitational contribution to the trigger."
+            },
+            {
+              "paragraph": 25,
+              "quote": "This rule applies on every scale and at any time. Three immediate consequences follow: (1) Black holes are regions where χ_4 → 1 locally in 3+1D; the event horizon is the phase boundary; Hawking radiation is a slow partial reversal. (2) De Sitter radiation is the cosmological analogue: the universe approaches the threshold of reduction from N-volume. (3) The dark sector consists of matter that failed to compactify during prior reductions."
+            }
+          ]
+        },
+        {
+          "section": "2.",
+          "paragraph_index_convention": "1-based word/document.xml body descendant w:p;no invented page numbers",
+          "start_paragraph": 36,
+          "end_paragraph": 49,
+          "paragraphs": [
+            {
+              "paragraph": 36,
+              "quote": "2. The Running Vacuum Model"
+            },
+            {
+              "paragraph": 37,
+              "quote": "2.1 RVM Equation of State"
+            },
+            {
+              "paragraph": 38,
+              "quote": "ρ_vac(H) = C₀(t) + ν m² H²/M²_pl + α H⁴/H²_I, where C₀(t) is the projected bulk vacuum density (slowly drifting on the bulk’s clock — see §6), ν is the one-loop running coefficient, α is an inflation-scale coupling, H_I is the inflationary Hubble parameter. The continuity equation dρ_vac/dt = −dρ_matter/dt expresses the two-way energy exchange between vacuum and matter."
+            },
+            {
+              "paragraph": 39,
+              "quote": "v7.5 reshape on C₀. In v7.4 and earlier, C₀ was treated as a fundamental constant. In v7.5, C₀ is the projection of the (N+1)-dimensional bulk vacuum density onto our 3+1D slice via the warp factor: C₀(t) ~ ρ_bulk(t) × K(y_brane), where ρ_bulk evolves under the bulk’s own RVM dynamics with coefficient ν_bulk on a much slower clock than ν. The fractional drift of C₀ over the observable cosmic timescale (~10¹⁰ yr) is ~10⁻¹⁵⁷, so C₀ is empirically constant for all present-day cosmological measurements, but the structural commitment that C₀ is eventually zero (after the bulk completes its own thermodynamic cycle) is what makes full evaporation possible. The observable signature of the C₀(t) drift is in w(z) at high z, formalised as P39."
+            },
+            {
+              "paragraph": 40,
+              "quote": "2.2 Supersaturation and Nucleation (dimension-general)"
+            },
+            {
+              "paragraph": 41,
+              "quote": "During inflation: S_cosmo(k) = ρ_vac(H_I)/ρ_vac(H_∞) ~ (H_I/H_∞)^k / α, where k is the spacetime dimension at the point in the cascade. Higher-k bulks are more nucleation-prone — the supersaturation factor is steeper in higher dimensions. The Kibble mechanism governs crystal formation with Zurek–Kibble spacing ξ ~ (Ht)^{1/2}, identified with r* ≈ 147 Mpc in our 3+1D slice."
+            },
+            {
+              "paragraph": 42,
+              "quote": "2.3 Empirical Status of ν"
+            },
+            {
+              "paragraph": 43,
+              "quote": "After seven rounds, ν is bounded but ambiguous. Simplified P01-style fit: ν = 0.00116 ± 0.00098. Unified pipeline (full DESI DR2 covariance, Planck PR3 chain prior, Pantheon+ no intercept marginalisation): ν saturates the prior upper bound at 0.030, 1.9σ against ν = 0. Leave-one-out and tomographic splits show that the signal is carried by low-z SNe and vanishes at high z. Round 5 introduced the CL1/CL2/CL3 ν-extractor triangle; Round 8 (T4) re-runs the public ν drive on refreshed Pantheon+/DESI DR2 products and continues to set sn_lowz_systematic_reinforced = true, with the Round-8 triangle’s max pairwise factor at 5.1× (down from Round 5’s 30×) — the smaller Round-8 triangle spread is itself informative because it reflects tighter convergence between SN and MOND extractors when both are computed on harmonised Round-8 inputs, while the Q-leg remains the outlier."
+            },
+            {
+              "paragraph": 44,
+              "quote": "The most likely interpretation remains unchanged: low-z Pantheon+ systematic. The framework carries ν in the range 10⁻³ ≤ ν ≤ 10⁻² pending DESI DR3 reports. The Euclid Q1 density-κ test independently points to the lower edge (ν ≈ 10⁻³) based on observed κ amplitude. Round 8 (T7) provides a second methodological caveat: a standalone three-point ν_MOND extractor (without the SPARC mapping shared with T3) returns ν_MOND ≈ 10⁻⁵, four orders of magnitude below the joint extractor — flagging methodological dependence on the extractor anchoring (Open Problem 11)."
+            },
+            {
+              "paragraph": 45,
+              "quote": "v7.9 update — OP11 RESOLVED_JOINT. The v14 resolver (audit-revision git:4c23fdd, data sha256-pinned) tests joint extractor ν = 5.08 × 10⁻³ ± 1.2 × 10⁻³ vs standalone ν ≈ 10⁻⁵ across four datasets at 95% acceptance. Joint extractor is accepted by all four: pantheon_plus_sn (χ² = 0.494, dof = 9, p = 1.000), desi_dr2_bao (χ² = 0.024, dof = 1, p = 0.876), planck_growth (χ² = 1.035, dof = 5, p = 0.960), nanograv_15yr (χ² = 4.4 × 10⁻⁵, dof = 1, p = 0.995). Standalone branch is rejected by desi_dr2_bao at χ² = 7.08, dof = 1, p = 7.8 × 10⁻³ — the only dataset that discriminates between the two. The standalone-vs-joint discrepancy is therefore reclassified as a single-dataset BAO normalisation systematic, not a methodology-vs-methodology ambiguity. The committed working value across all v7.9 predictions is ν = 5.08 × 10⁻³ ± 1.2 × 10⁻³; OP11 status migrates from OPEN to RESOLVED_JOINT."
+            },
+            {
+              "paragraph": 46,
+              "quote": "2.4 RVM as the Cascade Cooling Curve"
+            },
+            {
+              "paragraph": 47,
+              "quote": "ν governs H(t), and hence R_k ~ c/H_k at each reduction epoch. The ordered mass tower: m_k ~ ℏ/R_k ~ ℏH_k/c. For ν = 10⁻³ successive ratios m_{k+1}/m_k ∈ [10, 100]; for ν = 10⁻² the ratios ∈ [3, 30]."
+            },
+            {
+              "paragraph": 48,
+              "quote": "2.5 ν_bulk as a New Free Parameter (introduced in v7.5)"
+            },
+            {
+              "paragraph": 49,
+              "quote": "Under the evaporation-default endpoint, the bulk has its own RVM coefficient ν_bulk that controls the rate of C₀(t) drift. ν_bulk is currently a free parameter, with the cleanest theoretical path to fixing it being Resolution Path 6 (Bahr–Steinhaus stage-by-stage RG) applied to the bulk’s TGFT description and Resolution Path 9 (Diósi–Penrose × reducing-volume). If ν_bulk can be derived from first principles, the secular w(z) drift predicted by P39 and the universe’s evaporation timescale become joint predictions of a single coefficient — turning an apparent free parameter into a measurable consistency check."
+            }
+          ]
+        },
+        {
+          "section": "3.1",
+          "paragraph_index_convention": "1-based word/document.xml body descendant w:p;no invented page numbers",
+          "start_paragraph": 51,
+          "end_paragraph": 54,
+          "paragraphs": [
+            {
+              "paragraph": 51,
+              "quote": "3.1 The Trigger in Dimension-General Form"
+            },
+            {
+              "paragraph": 52,
+              "quote": "Specialising §1.1 to the cascade’s most relevant transitions: for the k → k−1 reduction at time t in a region V_k of k-dimensional volume,"
+            },
+            {
+              "paragraph": 53,
+              "quote": "χ_k(V_k, t) = (4G_k / A_{(k−1)D}(∂V_k, t)) × ∫_{V_k} [ ρ_matter(x, t) + (c_W / G_k) C_k^{ABCD} C_{ABCD}^k(x, t) ] d^{k−1}x dt → 1"
+            },
+            {
+              "paragraph": 54,
+              "quote": "The trigger fires when this fractional saturation reaches unity locally."
+            }
+          ]
+        },
+        {
+          "section": "3.6",
+          "paragraph_index_convention": "1-based word/document.xml body descendant w:p;no invented page numbers",
+          "start_paragraph": 67,
+          "end_paragraph": 112,
+          "paragraphs": [
+            {
+              "paragraph": 67,
+              "quote": "3.6 Compactification Principle: Isoperimetric–Holographic Selection (NEW core addition)"
+            },
+            {
+              "paragraph": 68,
+              "quote": "Statement. Given a local region approaching χ_k → 1, the reduction selects a boundary geometry that extremises holographic encoding efficiency: it minimises interface/boundary area A_{k−1} while maximising the stabilised interior volume V_k, subject to fixed entropy, flux, curvature, topology, and causal constraints. The leading-order variational object is the isoperimetric ratio"
+            },
+            {
+              "paragraph": 69,
+              "quote": "I_k(V) = A_{k−1}(∂V) / V_k^{(k−1)/k},"
+            },
+            {
+              "paragraph": 70,
+              "quote": "corrected by Weyl curvature, extrinsic-curvature smoothing, surface tension, tidal, and cascade-residue terms. The ideal compactified boundary is the (k−1)-sphere (a slightly closed hyperspherical surface in the pre-reduction frame), because the standard Euclidean isoperimetric inequality saturates uniquely at the round ball."
+            },
+            {
+              "paragraph": 71,
+              "quote": "Full variational functional:"
+            },
+            {
+              "paragraph": 72,
+              "quote": "F[∂V] = σ A_{k−1} − λ V_k + α_W ∫V W_k d^k x + α_K ∫{∂V} K_{ab} K^{ab} dA + α_T ∫{∂V} T^{tidal}{ab} n^a n^b dA + α_R ∫_{∂V} ρ_residue dA,"
+            },
+            {
+              "paragraph": 73,
+              "quote": "with the preferred compactification given by δF = 0, δ²F > 0. Term-by-term:"
+            },
+            {
+              "paragraph": 74,
+              "quote": "σ A_{k−1} — interface tension; favours minimum boundary area."
+            },
+            {
+              "paragraph": 75,
+              "quote": "−λ V_k — stabilised-volume term; favours maximum encoded interior."
+            },
+            {
+              "paragraph": 76,
+              "quote": "α_W W_k — bulk Weyl-squared curvature contribution (already present in v7.5/v7.6 §1.1, §3.1 of the entropy decomposition)."
+            },
+            {
+              "paragraph": 77,
+              "quote": "α_K K_{ab} K^{ab} — extrinsic-curvature smoothing penalty."
+            },
+            {
+              "paragraph": 78,
+              "quote": "α_T — external tidal-field deformation of the boundary."
+            },
+            {
+              "paragraph": 79,
+              "quote": "α_R — CCDR dark-sector / interface-defect residue."
+            },
+            {
+              "paragraph": 80,
+              "quote": "Why “minimise area / maximise volume” is the right framing. Unconstrained volume maximisation is ill-defined; the principle is operationally well-posed only when an isoperimetric ratio is extremised at fixed entropy, flux sector, topology, and energy. Phrased as a constrained isoperimetric optimisation, the assumption is supported by five independent literature pillars:"
+            },
+            {
+              "paragraph": 81,
+              "quote": "Isoperimetric geometry. In Euclidean n-space the ball is the unique extremiser of A / V^{(n−1)/n}; equality holds only for the round sphere (Osserman, classic isoperimetric review). The preferred compactification shape is therefore not arbitrary — it is the natural low-boundary-cost geometry."
+            },
+            {
+              "paragraph": 82,
+              "quote": "Holographic efficiency. The CCDR trigger χ_k = S_total / [A_{k−1}/4G_k] already places boundary area in the denominator (cf. Bousso’s holographic-principle review: area limits information content of adjacent spacetime regions). Compactification thus prefers geometries that encode the largest stable interior state using the smallest sufficient boundary capacity — exactly “maximise stabilised volume per boundary area”."
+            },
+            {
+              "paragraph": 83,
+              "quote": "Surface/interface tension. Brane, bubble, soap-film, and domain-wall actions all pay an energy cost E_interface ~ σ A. Minimising area is the standard physics of phase boundaries; the CCDR boundary at χ_k → 1 is treated identically."
+            },
+            {
+              "paragraph": 84,
+              "quote": "Flux compactification / moduli stabilisation. String compactifications already select compact dimensions through effective potentials of fluxes, curvature, branes, and moduli (Graña review). CCDR adds an isoperimetric–holographic selection rule on top of that machinery rather than replacing it; “stabilised volume” is therefore a standard compactification problem, not a new one."
+            },
+            {
+              "paragraph": 85,
+              "quote": "CDT semiclassical de Sitter profile. CDT simulations of fixed-four-volume quantum-gravity ensembles produce smooth, extended, de Sitter-like volume profiles in the C-phase. A compactification rule favouring low-boundary-cost stabilised volume is aligned with this established CDT semiclassical tendency."
+            },
+            {
+              "paragraph": 86,
+              "quote": "Slightly-closed (hyperspherical) pre-reduction geometry. Because the isoperimetric extremiser in positive-curvature backgrounds is the (k−1)-sphere, the principle predicts that the preferred reducing-volume patch carries a small positive intrinsic curvature — i.e. is slightly closed — even when the projected 3+1D slice appears asymptotically flat. This is consistent with current observational bounds on Ω_K (mildly closed within ~1σ in several Planck combinations), and supplies a structural explanation for the CDT C-phase de-Sitter-like geometry without invoking a fundamental Λ. The slightly-closed property is a feature of the pre-reduction boundary; the post-projection 3+1D geometry need not be globally closed because warp-factor and projection effects (§3.4) decouple the bulk and brane curvature scales."
+            },
+            {
+              "paragraph": 87,
+              "quote": "Real compactification is never perfectly ideal: boundary-deformation spectrum. Around the isoperimetric minimiser we expand the boundary radius:"
+            },
+            {
+              "paragraph": 88,
+              "quote": "R(Ω) = R_0 [1 + Σ_{ℓ ≥ 2, m} ε_{ℓm} Y_{ℓm}(Ω)],"
+            },
+            {
+              "paragraph": 89,
+              "quote": "and define the isoperimetric deformation score"
+            },
+            {
+              "paragraph": 90,
+              "quote": "D_k = A_{k−1}(∂V) / A_{k−1}^{sphere}(V_k) − 1 ≥ 0,"
+            },
+            {
+              "paragraph": 91,
+              "quote": "with D_k = 0 only for the ideal hypersphere and D_k > 0 for every real boundary. The observable deformation decomposes as"
+            },
+            {
+              "paragraph": 92,
+              "quote": "D_k = D_spin + D_tidal + D_Weyl + D_matter + D_{CCDR residue},"
+            },
+            {
+              "paragraph": 93,
+              "quote": "where only the last term is a CCDR-specific handle. The principle is not “all real black holes are visibly non-spherical”; it is “after spin J_k, tidal field T^{tidal}_k, accretion environment, and Weyl curvature W_k are subtracted, a small residual deformation spectrum may remain, scale-dependent and density/χ-correlated, and that residual is the CCDR signature”."
+            },
+            {
+              "paragraph": 94,
+              "quote": "New numbered prediction — P42 (Boundary-deformation residuals). After known astrophysical effects (spin J_k, tidal field T{tidal}k, accretion environment, Weyl curvature W_k) are subtracted, the residual boundary-deformation spectrum |ε{ℓm}{(k)}| should:"
+            },
+            {
+              "paragraph": 95,
+              "quote": "vanish to current sensitivity in clean isolated Schwarzschild-like systems (D_{BH}^{CCDR} ≈ 0 in present GR/Kerr ringdown tests, e.g. GW250114, which finds excellent agreement with no-hair predictions);"
+            },
+            {
+              "paragraph": 96,
+              "quote": "scale predictably with J_k, ρ_residue, and (χ_k − 1) in merger remnants, high-spin holes, and dense environments;"
+            },
+            {
+              "paragraph": 97,
+              "quote": "correlate across scales: the BH ringdown/shadow deformation spectrum (local χ_4 test), the CMB B-mode deformation spectrum from P40 (primordial χ_5 test), and the cosmic-web/void-wall deformation spectrum (P3 / P38 cosmological tracers) are three projections of the same underlying boundary-deformation principle."
+            },
+            {
+              "paragraph": 98,
+              "quote": "Observable channels for P42."
+            },
+            {
+              "paragraph": 99,
+              "quote": "Event-Horizon-Telescope shadow morphology (circularity, axis ratio, persistent non-Kerr distortion of Sgr A and M87)."
+            },
+            {
+              "paragraph": 100,
+              "quote": "Gravitational-wave ringdown spectroscopy (QNM frequency/damping deviations from Kerr; multi-tone no-hair consistency at LIGO-VK O5, LISA)."
+            },
+            {
+              "paragraph": 101,
+              "quote": "Inspiral tidal corrections (effective Love-number-like terms on the boundary’s rigidity / deformability)."
+            },
+            {
+              "paragraph": 102,
+              "quote": "Merger-remnant relaxation time (how fast the deformation decays after merger; informs the boundary surface tension σ)."
+            },
+            {
+              "paragraph": 103,
+              "quote": "Residual deformation as a function of spin a∗ after Kerr subtraction (anisotropic compactification stress)."
+            },
+            {
+              "paragraph": 104,
+              "quote": "Residual as a function of accretion/plasma/tidal environment (separates ordinary deformation from CCDR deformation)."
+            },
+            {
+              "paragraph": 105,
+              "quote": "Falsification of P42. Large random deformations with no relation to spin, tides, Weyl curvature, density, or χ-boundary conditions would weaken the compactification principle. A confirmed flat D_k = 0 in all regimes is consistent with the conservative reading of the principle; a coherent, scale-dependent, environment-correlated D_k > 0 spectrum is the positive CCDR reading."
+            },
+            {
+              "paragraph": 106,
+              "quote": "New cross-link — CL7 (P39 + P40 + P41 + P42 joint consistency). The boundary-deformation principle ties together four previously distinct channels:"
+            },
+            {
+              "paragraph": 107,
+              "quote": "P39 (secular Λ-drift from bulk cooling) measures the bulk RVM coefficient ν_bulk."
+            },
+            {
+              "paragraph": 108,
+              "quote": "P40 (bulk-Weyl CMB B-mode) measures the primordial 5→4 boundary-deformation imprint."
+            },
+            {
+              "paragraph": 109,
+              "quote": "P41 (b→sμμ angular tension) measures a TeV-scale lattice/grain-boundary correction."
+            },
+            {
+              "paragraph": 110,
+              "quote": "P42 (local boundary-deformation residuals) measures the local χ_4 → 1 deformation spectrum."
+            },
+            {
+              "paragraph": 111,
+              "quote": "CL7 registers their joint consistency: all four are linked to the same underlying isoperimetric–holographic selection plus bulk-Weyl curvature contribution. CL7 extends CL5 (the (ν_bulk, c_W) joint constraint from P39 + P40 introduced in v7.5) to a four-way prediction-coherence check."
+            },
+            {
+              "paragraph": 112,
+              "quote": "Framing: a controlled geometric completion layer, not a hard-core axiom. The compactification principle is presented as a geometric completion of CCDR v7.6 rather than as a new hard-core commitment. It is supportable from five literature pillars (isoperimetry, holography, surface tension, flux compactification, CDT), generates one new prediction (P42) and one new cross-link (CL7), without modifying any prior v7.6 commitment. If P42 is decisively falsified, the principle returns to the status of a useful but non-mandatory geometric heuristic; the v7.6 core architecture is unaffected."
+            }
+          ]
+        },
+        {
+          "section": "3.7",
+          "paragraph_index_convention": "1-based word/document.xml body descendant w:p;no invented page numbers",
+          "start_paragraph": 113,
+          "end_paragraph": 153,
+          "paragraphs": [
+            {
+              "paragraph": 113,
+              "quote": "3.7 Dimension-Identity Selection and the Origin of Chirality (NEW core addition)"
+            },
+            {
+              "paragraph": 114,
+              "quote": "Scope and relation to §3.6. §3.6 fixes the shape of the reducing boundary — the round (k−1)-sphere — under the implicit assumption that the surviving directions are isotropic. §3.7 supplies the two questions §3.6 leaves open: (i) which of the candidate spatial directions the reduction removes when the bulk region is anisotropic, and (ii) how the identity and orientation of that removed direction propagate into the physics on both sides of the reduction — in particular into the chirality of the 3+1D effective theory. The two sections compose: §3.7 selects the axis to fold and orients it; once the least-occupied axis is removed, the residual directions relax to the isotropic configuration whose extremal boundary is the (k−1)-sphere of §3.6. §3.7 modifies no prior commitment of §§1–3; it makes explicit a direction label that the scalar χ_k criterion suppresses."
+            },
+            {
+              "paragraph": 115,
+              "quote": "3.7.1 The reduction co-vector: physics depends on which direction is folded, not only on k"
+            },
+            {
+              "paragraph": 116,
+              "quote": "The dimension-general trigger χ_k (§1.1, §3.1) is a scalar criterion: it depends on the count k through G_k, A_{k−1}, and the bulk-Weyl term, but it does not record which physical direction is eliminated at the k → k−1 step. In an isotropic bulk this omission is harmless — all candidate directions are equivalent. In a realistic anisotropic bulk it is not: the induced boundary metric, the Kaluza–Klein spectrum, the surviving isometries, and hence the residual gauge and matter content all depend on the identity of the folded direction. The anisotropy is not a new assumption — §8’s polycrystalline grain picture requires it at cosmic scales, and OP15’s tensor-validated bulk-metric scan already includes an anisotropic-bulk geometry."
+            },
+            {
+              "paragraph": 117,
+              "quote": "We promote the folded direction to a primary datum of each reduction. Let the pre-reduction region V_k carry, at the trigger, an orthonormal frame {e_0 (time), e_1, …, e_{k−1}} (unit vectors; hats suppressed) adapted to the local cascade geometry. The k → k−1 reduction removes one spatial direction; label the unit vector along it the reduction co-vector n_k ∈ {e_1, …, e_{k−1}}, together with a cascade orientation ε_k = ±1 fixing the arrow along n_k (defined in §3.7.3). The pair (n_k, ε_k) is the fold address of the step. The post-reduction physics is a functional of the fold address, not only of k:"
+            },
+            {
+              "paragraph": 118,
+              "quote": "Boundary (holographic) side. The induced metric on ∂V is h_{ab} = g_{ab} − (g·n_k)_a (g·n_k)_b / |n_k|² — the bulk metric with the n_k direction projected out. For an anisotropic bulk g, distinct choices of n_k give inequivalent h, hence inequivalent boundary CFT data, a distinct warp factor K(y) (§3.4), and distinct cascade-residue surface densities ρ_residue (the α_R term of the §3.6 functional). The holographically encoded theory therefore carries the index n_k: the boundary on which the reduced state is written is not merely (k−1)-dimensional, it is the specific (k−1)-dimensional quotient transverse to n_k."
+            },
+            {
+              "paragraph": 119,
+              "quote": "Interior side. The Kaluza–Klein tower built on the folded direction has masses m_n ~ n / r(n_k) set by the compactification radius of that specific direction; the isometry spent by the fold is the one along n_k; and the surviving automorphism content of the C ⊗ H ⊗ O structure (§1.10, DA/O) — which factors remain as unbroken gauge symmetry — depends on which direction was used. Different folds leave different residual gauge structure on the 3+1D slice. The exact dimensions that have been compactified therefore enter both the interior effective theory and the boundary encoding directly, as the framework’s guiding assumption now requires."
+            },
+            {
+              "paragraph": 120,
+              "quote": "3.7.2 The least-matter-occupancy selection rule (equivalence to lowest area-to-volume)"
+            },
+            {
+              "paragraph": 121,
+              "quote": "Selection statement. Among the (k−1) candidate spatial directions, the k → k−1 reduction folds the direction of least matter occupancy — the direction along which the region’s substance, particles, and content are most sparsely distributed. Equivalently, and provably so under the bridging proposition below, it folds the direction whose removal yields the lowest area-to-volume ratio of the resulting (k−1)-configuration, i.e. the smallest isoperimetric deformation from the round ball. This is the directional companion of §3.6: §3.6 chose the shape, §3.7.2 chooses the axis, by the same holographic-efficiency logic."
+            },
+            {
+              "paragraph": 122,
+              "quote": "Directional occupancy. Resolve the entropic content of §1.1 along each candidate direction. The occupancy of direction e_a in V_k is"
+            },
+            {
+              "paragraph": 123,
+              "quote": "U_a = ∫_{V_k} [ ρ_matter(x) + (c_W / G_k) W_k(x) ] · ω_a(x) d^k x ,"
+            },
+            {
+              "paragraph": 124,
+              "quote": "where ω_a(x) is the directional extent weight — the fraction of the local content spread along e_a, operationally the a-a component of the normalised content-extent (second-moment) tensor M_{ab}(x) = ⟨ (Δx_a)(Δx_b) ⟩_content. U_a is large for a direction richly filled and extended by matter, small for a direction along which the region is thin and matter-poor. The reduction selects"
+            },
+            {
+              "paragraph": 125,
+              "quote": "n_k = e_{a*} ,   a* = argmin_a U_a ."
+            },
+            {
+              "paragraph": 126,
+              "quote": "Why “least-occupied” is “lowest area-to-volume”: the bridging proposition. In a self-gravitating, crystallising medium the matter content of a direction and the geometric extent of the region along that direction are positively correlated: content sources curvature and swells the region along the directions it occupies, while a matter-poor direction stays geometrically thin. Write this as ℓ_a ≈ ℓ_0 (1 + c_g U_a / U_0) with c_g > 0 (the self-extent correlation, registered as OP19). Folding the thinnest direction — smallest ℓ_a, hence smallest U_a — is exactly the operation that minimises the isoperimetric ratio of the residual configuration,"
+            },
+            {
+              "paragraph": 127,
+              "quote": "I_{k−1}(fold a) = A_{k−2}(∂V′) / V_{k−1}^{(k−2)/(k−1)} ,"
+            },
+            {
+              "paragraph": 128,
+              "quote": "because removing the shortest extent collapses the largest contribution to the boundary-to-bulk surplus. The plain area-to-volume intuition is the slab limit: a region of extents L^{k−2} × ε with ε ≪ L has its lower-dimensional area-to-volume ratio drop from O(1/ε) to O(1/L) when the thin ε-direction is folded — so the fold of the least-occupied direction is the fold that most reduces A/V. Hence"
+            },
+            {
+              "paragraph": 129,
+              "quote": "argmin_a U_a = argmin_a I_{k−1}(fold a) ,"
+            },
+            {
+              "paragraph": 130,
+              "quote": "the least-matter-occupancy rule and the lowest-area-to-volume rule are the same rule under the self-extent correlation; the proof that c_g > 0 holds generically rather than as a modelling assumption is OP19."
+            },
+            {
+              "paragraph": 131,
+              "quote": "Consistency with the holographic trigger. The rule introduces no tension with §1.1. The trigger χ_k = S_total / [A_{k−1}/4G_k] saturates first along the configuration that packs the most stabilised content behind the least boundary capacity; folding the least-occupied direction is precisely the move that does so. §3.7.2 therefore identifies the direction in which the χ_k → 1 saturation is geometrically cheapest, and §3.6 then fixes the residual boundary as the round (k−1)-sphere."
+            },
+            {
+              "paragraph": 132,
+              "quote": "Consequence for the cascade history. Applied at every stage, the rule orders the folds from least- to most-occupied among the original extra directions. The extra direction folded last — at the terminal 5 → 4 step that produced our slice — is therefore the most-occupied (largest-extent, largest-radius) of the original extra directions. This single geometric fact does double duty: it is the direction whose KK and bulk-graviton modes are lightest (largest r, hence P-A31), and it is the direction whose orientation sets 3+1D chirality (§3.7.3)."
+            },
+            {
+              "paragraph": 133,
+              "quote": "3.7.3 Chirality from the oriented terminal fold"
+            },
+            {
+              "paragraph": 134,
+              "quote": "The fact to be explained. The weak interaction is maximally parity-violating: SU(2)_L acts on left-handed doublets only. The companion Synthesis §21.2(b) already roots this in a Z₂ broken by the CDT global time foliation. §3.7.3 supplies the missing spatial half of that mechanism and shows that handedness is born at the 5 → 4 reduction, fixed by the fold address (n_5, ε_5) — i.e. chirality in 3+1D derives directly from which exact dimension has been compactified, and how it was oriented."
+            },
+            {
+              "paragraph": 135,
+              "quote": "Step 1 — 4+1D is non-chiral. In odd spacetime dimension d = 5 the Clifford algebra admits a single irreducible Dirac representation and no independent chirality operator: the product γ⁰γ¹γ²γ³γ⁴ is proportional to the identity, so there is no γ⁵-analogue anticommuting with the 5D Dirac operator. A 4+1D bulk fermion is therefore vector-like — it carries both 4D chiralities on an equal footing. The pre-reduction bulk has no preferred handedness, exactly as required: chirality cannot be an input to the cascade, it must be produced by the fold."
+            },
+            {
+              "paragraph": 136,
+              "quote": "Step 2 — The oriented fold produces a 4D Weyl zero mode. Compactifying the terminal direction n_5 as a closed or orbifolded fiber — the slightly-closed hyperspherical geometry of §3.6 specialised to k = 5, an S¹/Z₂ interval — splits the 5D Dirac field into 4D KK modes. The orbifold parity assignment P : ψ(y) → ε_5 γ⁵ ψ(−y) keeps exactly one 4D chirality as the massless zero mode and lifts the other into the massive tower. Which chirality survives is the sign of the parity, i.e. the cascade orientation ε_5. This is the standard domain-wall / orbifold-fermion outcome (Kaplan domain-wall fermions; the Ginsparg–Wilson / Neuberger overlap chirality already invoked in OP5, SM-D10, and Resolution Path 4) — read here as a consequence of the oriented compactification of the exact 5th direction rather than as an externally imposed boundary condition."
+            },
+            {
+              "paragraph": 137,
+              "quote": "Step 3 — The orientation is fixed, not random. The arrow ε_5 along n_5 is not a free coin-flip: it is inherited from the same monotone cascade ordering that orients everything else in the framework. The reduction flows strictly from higher to lower dimensionality (RVM monotonic cooling, §1.3; the dτ > 0 ordering of the companion Synthesis §9.3), and the CDT time foliation supplies the future-pointing temporal arrow e_0. The surviving 4D chirality is fixed by the product of the two arrows,"
+            },
+            {
+              "paragraph": 138,
+              "quote": "handedness = sign( ε_5 · (e_0-foliation orientation) ) ,"
+            },
+            {
+              "paragraph": 139,
+              "quote": "so the temporal arrow of §21.2(b) and the spatial arrow of the terminal fold combine into a single definite handedness. §3.7.3 does not replace §21.2(b); it completes it — the Z₂ that §21.2(b) breaks by the time foliation is precisely the orbifold parity of the folded direction, and the two orientations multiply to one sign."
+            },
+            {
+              "paragraph": 140,
+              "quote": "Step 4 — Identity, not only orientation, selects which factor is chiral. Because the surviving automorphism content depends on which direction was spent (§3.7.1), the identity of n_5 selects which SU(2) factor of the residual C ⊗ H ⊗ O structure is the gauged, left-acting one. In the Furey / Baez decomposition (§1.10) the quaternionic factor H carries the SU(2); the terminal fold is the operation that uses up the bulk isometry dual to H’s right action, leaving its left action as SU(2)_L. The handedness of the weak force and the very assignment of SU(2)_L — rather than SU(2)_R — to the gauged factor are therefore both consequences of the terminal fold address. This closes §3.7.1’s claim in the chiral sector: the boundary physics depends on the exact direction compactified."
+            },
+            {
+              "paragraph": 141,
+              "quote": "Magnitude link. The small residual CP-odd amplitude δ_CP ~ 10⁻³ (the EPRL chiral amplitude; SM-D8) is, in this reading, the small geometric misalignment between the terminal fold orientation ε_5 n_5 and the lattice / foliation orientation — a tilt angle θ_fold with δ_CP ~ sin θ_fold ~ ν ~ 10⁻³ — tying the CP phase to the same coefficient that controls the cascade throughout. This is a relation, not a new free parameter, and is consistent with the existing δ_CP ~ ν scaling that drives the η ~ ν × δ_CP × f_geo baryogenesis estimate (§3.5, equation chain)."
+            },
+            {
+              "paragraph": 142,
+              "quote": "New numbered predictions"
+            },
+            {
+              "paragraph": 143,
+              "quote": "P-A30 — Shared sign of cosmic and weak parity violation (oriented-fold cross-domain lock). Because the primordial 5 → 4 boundary imprint (P40) and 3+1D weak chirality are fixed by the same orientation ε_5, the parity-odd sector of the CMB — the bulk-Weyl B-mode of P40 together with any cosmological-birefringence-like parity-odd TB/EB correlation — must carry a handedness whose sign matches that of the weak interaction. Pre-registered claim: the cosmological parity-odd signal and the Standard-Model weak handedness share one sign; an opposite sign relation established at 3σ falsifies the oriented-fold mechanism. Decisive test: LiteBIRD / CMB-S4 parity-odd (TB/EB) bandpowers and the bulk-Weyl B-mode component (P40), compared in sign with the known left-handedness of SU(2)_L. Layer 0. Data not used in formulation; cosmic-birefringence reports are not inputs to the derivation."
+            },
+            {
+              "paragraph": 144,
+              "quote": "P-A31 — The chirality-defining fold is the largest-radius extra direction (lightest-KK lock). Under the least-occupancy rule the terminal, chirality-defining direction is the most-occupied and hence largest-radius of the original extra directions, so its Kaluza–Klein and bulk-graviton modes are the lightest of the extra-dimensional spectrum: r_5 = max_a r_a. Pre-registered ordering: the lightest bulk-mode / fifth-force scale is associated specifically with the chirality-defining sector, not with a generic heavy extra direction. Decisive test: any ordering constraint relating sub-millimetre fifth-force / KK-graviton searches to the cascade-residue mass tower (P-A02). Layer 2/4."
+            },
+            {
+              "paragraph": 145,
+              "quote": "P-A32 — Residual statistical-anisotropy axis aligned with the parity axis. The anisotropy projected out by the terminal fold leaves a weak preferred direction in the 3+1D metric perturbations (a quadrupolar statistical anisotropy of the primordial spectrum, suppressed by the same warp / projection factors as P40). Pre-registered claim: if a robust preferred axis is detected in CMB statistical-isotropy estimators or the large-scale-structure dipole, its direction must coincide — within errors — with the parity axis inferred from P-A30. Decisive test: cross-correlation of the low-ℓ alignment / statistical-anisotropy axis with the parity-odd (TB/EB) axis at LiteBIRD / CMB-S4, and with the LSS dipole at LSST / Euclid. Falsified if a robust preferred axis exists but is uncorrelated with the parity axis at 3σ, or if statistical isotropy is exact to a precision excluding the predicted amplitude band. Layer 0/4."
+            },
+            {
+              "paragraph": 146,
+              "quote": "SM-D11 — Signed simplex-orientation ↔ weak-handedness lock (BSM6 sharpened). Extends BSM6 from a magnitude statement — left-versus-right simplex asymmetry of order δ_CP — to a signed one: the sign of the CDT simplex orientation asymmetry must equal the sign that yields left-handed SU(2) under the foliation product of Step 3. Decisive test: CDT C-phase simulations measuring the signed orientation asymmetry of (4,1)- versus (1,4)-simplices against the SM handedness convention — testable in CDT simulations now. Layer 0, SM-derivation arm."
+            },
+            {
+              "paragraph": 147,
+              "quote": "New cross-link"
+            },
+            {
+              "paragraph": 148,
+              "quote": "CL9 — Three-way orientation consistency (P-A30 ⊕ weak handedness ⊕ SM-D11 / BSM6). Registers that the cosmological parity-odd CMB sign (P-A30), the Standard-Model weak handedness, and the signed CDT simplex-orientation asymmetry (SM-D11 / BSM6) are three projections of the single terminal-fold orientation ε_5 and must therefore agree in sign. Joint disagreement of any two at 3σ breaks the oriented-fold reading. CL9 extends CL7’s prediction-coherence — which already ties P40’s primordial boundary-deformation imprint to P42’s local boundary-deformation residuals — into the parity / orientation sector, raising the cross-bridge count from eight (CL8) to nine."
+            },
+            {
+              "paragraph": 149,
+              "quote": "New open problems"
+            },
+            {
+              "paragraph": 150,
+              "quote": "OP19 — Equivalence of least-occupancy and lowest-area-to-volume selection. Prove that the self-extent correlation c_g > 0 — matter occupancy implies geometric extent — holds generically for χ_k → 1 regions, so that argmin_a U_a = argmin_a I_{k−1}(fold a) is a theorem rather than a modelling assumption. Resolution path: the isoperimetric machinery of §3.6 (Osserman) combined with a self-gravitating-extent lemma; conformal-bootstrap and CDT-IR tools (Resolution Path 7) for the strong-coupling regime."
+            },
+            {
+              "paragraph": 151,
+              "quote": "OP20 — Uniqueness of the terminal orientation ε_5. Determine whether the cascade-flow arrow fixes ε_5 — and hence the handedness sign — uniquely from first principles, or whether ε_5 is a spontaneously selected sign, in which case our left-handedness is one of two a-priori-equal outcomes and the prediction content of §3.7.3 is the correlation CL9, not the absolute sign. Resolution path: overlap-Dirac on CDT (Resolution Path 4) with full anti-Hermitian structure; ties to OP5 closure."
+            },
+            {
+              "paragraph": 152,
+              "quote": "Framing: a geometric completion layer, not a hard-core axiom"
+            },
+            {
+              "paragraph": 153,
+              "quote": "Like §3.6, §3.7 is presented as a geometric completion of the cascade core rather than a new hard-core commitment. It is supported by standard physics — anisotropic flux-compactification moduli selection, isoperimetric geometry, and the orbifold / domain-wall origin of 4D chirality from a non-chiral odd-dimensional bulk — and it generates falsifiable content (P-A30, P-A31, P-A32, SM-D11, CL9) plus two sharp open problems (OP19, OP20) without modifying any prior commitment of §§1–3, §8, or the SM-derivation chain of §21. If P-A30 or SM-D11 is decisively falsified — cosmic and weak parity signs anti-correlated, or the signed simplex asymmetry opposite to the SM convention — §3.7 reverts to the status of a useful but non-mandatory heuristic and the §21.2(b) time-foliation reading of chirality stands alone; the cascade core is unaffected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "uploads/Synthesis_v3_9_EN.docx",
+      "sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+      "word_document_xml_sha256": "1aa993e6a8916378825ed9366cf3901e7fa087f900ec28192fc0f330248c2be3",
+      "excerpts": [
+        {
+          "section": "9.3",
+          "paragraph_index_convention": "1-based word/document.xml body descendant w:p;no invented page numbers",
+          "start_paragraph": 214,
+          "end_paragraph": 217,
+          "paragraphs": [
+            {
+              "paragraph": 214,
+              "quote": "9.3 Causality Preservation — Cascade-Time Ordering"
+            },
+            {
+              "paragraph": 215,
+              "quote": "A wider causal cone alone in a Lorentz-invariant theory generates closed timelike curves. To avoid this, the branch promotes the fundamental ordering parameter from baryonic coordinate time to cascade time τ — the foliation parameter inherited from CDT, RVM cooling, and bulk crystallisation. The rule is:"
+            },
+            {
+              "paragraph": 216,
+              "quote": "For all physical propagation: dτ > 0 always."
+            },
+            {
+              "paragraph": 217,
+              "quote": "Even if the spatial separation Δx and the baryonic-coordinate time difference Δt_baryon satisfy Δx / Δt_baryon > c, the cascade-time ordering Δτ > 0 must be preserved. In CCDR language: the speed of light is the acoustic-sector limit, not the universal bulk-sector limit. The universal causality rule is not v ≤ c, but dτ > 0 along the cascade-time ordering. This connects directly to v7.5’s local / asynchronous reduction architecture (§ 1.2 of CCDR) and to the RVM’s monotonic cooling direction."
+            }
+          ]
+        },
+        {
+          "section": "21.2",
+          "paragraph_index_convention": "1-based word/document.xml body descendant w:p;no invented page numbers",
+          "start_paragraph": 576,
+          "end_paragraph": 604,
+          "paragraphs": [
+            {
+              "paragraph": 576,
+              "quote": "21.2 The seven-stage derivation chain"
+            },
+            {
+              "paragraph": 577,
+              "quote": "The subprogramme defines an explicit, executable chain from the CDT 4-simplex to the low-energy Standard Model parameters. Each stage is a concrete computation; the chain is logically complete (every step has a defined input and output); the numerical execution is feasible with existing software adapted to simplicial geometry. The stages below summarise the architectural commitment; full derivations are kept out of the main synthesis body and live in a companion technical document."
+            },
+            {
+              "paragraph": 578,
+              "quote": "21.2.1 Stage 1 — Gauge group from 4-simplex symmetry"
+            },
+            {
+              "paragraph": 579,
+              "quote": "A 4-simplex σ⁴ has 5 vertices, 10 edges, 10 triangular faces, 5 tetrahedral faces. Its symmetry group is the symmetric group S₅ (order 120), with subgroup chain S₅ ⊃ A₅ ⊃ A₄ ⊃ V₄ ⊃ Z₃ × Z₂ × U(1)_phase. The decomposition into the SM gauge group proceeds in three steps. (a) SU(3) from Z₃: the three-element cyclic subgroup acts on the three internal face orientations of the simplex; in the continuum N₄ → ∞ limit the discrete Z₃ extends to the continuous SU(3). The three colours correspond to the three cyclic orientations; colour confinement is the lattice Bloch theorem (only Z₃-singlet combinations propagate beyond one lattice spacing). (b) SU(2)_L from Z₂ with causal constraint: Z₂ exchanges the two simplex face classes (type-(4,1) future-pointing vs type-(1,4) past-pointing); the CDT global time foliation breaks Z₂ to the identity on one chirality, giving SU(2)_L only — the microscopic origin of parity violation. (c) U(1)_Y from the simplex phase: each simplex carries a Lorentzian-CDT path-integral weight exp(−S_Regge[σ]) whose imaginary part defines hypercharge Y = Im(S_Regge[σ])/(2π) mod 1. Compactness of U(1) on the lattice quantises Y to rational values."
+            },
+            {
+              "paragraph": 580,
+              "quote": "Cross-check (DA/O programme, P24): independently, the algebra C ⊗ H ⊗ O has automorphism group SU(3) × SU(2) × U(1) up to discrete quotients (Furey 2012/2018). The chain CDT simplex → S₅ → representation theory → C ⊗ H ⊗ O → A = C ⊕ H ⊕ M₃(C) → Connes’ finite space F is the algebraic cross-check on the geometric derivation."
+            },
+            {
+              "paragraph": 581,
+              "quote": "21.2.2 Stage 2 — Three generations from the hexagonal Brillouin zone"
+            },
+            {
+              "paragraph": 582,
+              "quote": "The CDT C-phase has a spatial geometry consistent with hexagonal-close-packed structure (from triple-junction topology and 6-fold simplex packing coordination). The hexagonal Brillouin zone has high-symmetry points Γ (zone centre), K and K’ (inequivalent zone corners), M (zone edge midpoints), A (zone top/bottom). The three inequivalent high-symmetry directions Γ–K, Γ–M, Γ–A correspond to the three fermion generations (light, intermediate, heavy). Fermions propagating along each direction experience different effective lattice potentials, giving identical gauge quantum numbers but different masses — standard crystal physics. The exact count of three generations follows from the count of three inequivalent high-symmetry directions on the hexagonal BZ."
+            },
+            {
+              "paragraph": 583,
+              "quote": "The Koide ratio Q = (m_e + m_μ + m_τ)/(√m_e + √m_μ + √m_τ)² = 2/3 is then a theorem of hexagonal symmetry on a 3×3 Hermitian mass matrix with C₆ᵥ point-group symmetry, not a numerological coincidence. Quark Koide-like relations should hold with one-loop QCD self-energy corrections at the BZ boundary: Q_quarks = 2/3 + O(α_s/π). The CKM mixing matrix V_CKM = U†_uL · U_dL is the rotation between Γ-point gauge eigenstates and BZ-direction mass eigenstates; the CKM angles θ₁₂, θ₂₃, θ₁₃ are crystallographic misorientation angles between up-quark and down-quark BZ directions; the CP phase δ is the same phase that appears in the EPRL chiral amplitude (δ_CP ~ 10⁻³ from CDT simplicial chirality)."
+            },
+            {
+              "paragraph": 584,
+              "quote": "21.2.3 Stage 3 — Higgs as amplitude mode of the EW crystal"
+            },
+            {
+              "paragraph": 585,
+              "quote": "The electroweak phase transition at T ~ 160 GeV is a crystallisation event. Above T_EW the gauge group SU(2)_L × U(1)*Y is unbroken (disordered phase); below it the Higgs field φ acquires a non-zero expectation value ⟨φ⟩ = v = 246 GeV. The Higgs field decomposes as φ = (v + h)e^{iθ} with phase modes θ (the three Goldstone bosons absorbed by W^±, Z) and an amplitude mode h — the Higgs boson at m_H = 125 GeV. The amplitude-mode mass formula m_H² = d²V/dφ²|*{φ=v} = 2λv² gives m_H/v ≈ 0.508, the crystal’s elastic anharmonicity. In the spectral-action framework (Stage 4), λ is a spectral invariant of D_CDT, so 125 GeV is an output of the computation rather than an input. The gauge boson masses m_W = gv/2 = 80.4 GeV, m_Z = m_W/cos θ_W = 91.2 GeV close the Anderson–Higgs sector."
+            },
+            {
+              "paragraph": 586,
+              "quote": "21.2.4 Stage 4 — Full Lagrangian from the spectral action on D_CDT"
+            },
+            {
+              "paragraph": 587,
+              "quote": "Chamseddine and Connes (2007) showed that for the almost-commutative geometry M₄ × F with Dirac operator D, the physical action is"
+            },
+            {
+              "paragraph": 588,
+              "quote": "S = Tr(f(D/Λ)) + ⟨Jψ, Dψ⟩"
+            },
+            {
+              "paragraph": 589,
+              "quote": "where f is a smooth cutoff function, Λ is the energy scale, J is charge conjugation, and ψ is the fermion multiplet. The trace expansion Tr(f(D/Λ)) = f₄Λ⁴ a₀ + f₂Λ² a₂ + f₀ a₄ + O(Λ⁻²) yields, via the Seeley–DeWitt coefficients: a₀ → cosmological constant term (the C₀ in the RVM equation), a₂ → Einstein–Hilbert action plus the Higgs mass term, a₄ → Yang–Mills action for SU(3) × SU(2) × U(1) + Higgs quartic + all Yukawa couplings + neutrino Majorana masses. The spectral action on M₄ × F gives exactly the SM Lagrangian + gravity + the Higgs potential + all Yukawa couplings, with nothing more and nothing less. The substitution M₄ → CDT-T (the C-phase triangulation), D → D_CDT (the lattice Dirac/overlap operator on T) makes the Seeley–DeWitt coefficients computable from the eigenvalue spectrum of D_CDT. The coupling constants α, α_s, G_F, λ, and all Yukawa couplings are determined by a₄."
+            },
+            {
+              "paragraph": 590,
+              "quote": "21.2.5 Stage 5 — Coupling constants from asymptotic safety"
+            },
+            {
+              "paragraph": 591,
+              "quote": "The AS UV fixed point (Reuter 1998) provides the boundary conditions G(μ → ∞) ≈ 0.707/μ², Λ(μ → ∞) ≈ 0.193 × μ² for the gravitational sector, and analogous fixed points for the gauge couplings. The fixed-point values α of the dimensionless gauge couplings are spectral invariants of D_CDT (from Stage 4). Running the standard one-loop RG beta functions from μ = M_Pl down to μ = m_Z gives α⁻¹(μ) = α⁻¹ + b/(2π) × ln(μ/M_Pl) with b = −41/6 for U(1), b = 19/6 for SU(2), b = 7 for SU(3). The output α(m_Z) ≈ 1/127.9, α_s(m_Z) ≈ 0.118, sin²θ_W(m_Z) ≈ 0.231 are all determined by the CDT geometry and the AS fixed point. The low-energy α(0) ≈ 1/137.036 follows from running α(m_Z) to zero momentum."
+            },
+            {
+              "paragraph": 592,
+              "quote": "21.2.6 Stage 6 — Fermion masses from the lattice Dirac operator"
+            },
+            {
+              "paragraph": 593,
+              "quote": "The fermion propagator on the CDT C-phase triangulation is S_F(p) = ⟨ψ(p) ψ̄(0)⟩ = [D_CDT(p) + m_bare]⁻¹; the physical fermion masses are the poles. Equivalently, the effective mass at each BZ symmetry point is set by the dispersion curvature m_X = ℏ²/(d²E/dk²)|_X with X ∈ {K, M, A} for generations 1, 2, 3. The mass hierarchy m₁ ≪ m₂ ≪ m₃ follows from the lattice potential anisotropy: Γ–K is flattest (lightest fermions), Γ–A is steepest (heaviest). The CDT lattice spacing a_CDT = ℓ_Pl × (G/g*)^{1/2} fixes the absolute mass scale in physical units. The Koide relation Q = 2/3 is a necessary consistency check: the three lepton masses computed from the dispersion curvatures must satisfy Q = 2/3 automatically; if they do not, the CDT geometry is wrong."
+            },
+            {
+              "paragraph": 594,
+              "quote": "21.2.7 Stage 7 — Computational pipeline"
+            },
+            {
+              "paragraph": 595,
+              "quote": "The seven steps are executable with existing software, adapted to simplicial geometry:"
+            },
+            {
+              "paragraph": 596,
+              "quote": "Generate CDT C-phase triangulation with N₄ ~ 10⁴–10⁶ simplices (CDT-plusplus is the established open-source code)."
+            },
+            {
+              "paragraph": 597,
+              "quote": "Construct the lattice Dirac operator D_CDT on T using the overlap operator (Neuberger 1998) adapted to simplicial geometry (Becher–Joos 1982)."
+            },
+            {
+              "paragraph": 598,
+              "quote": "Compute the eigenvalue spectrum of D_CDT (Lanczos or Chebyshev iterative eigensolvers; QUDA / Grid lattice-Dirac libraries)."
+            },
+            {
+              "paragraph": 599,
+              "quote": "Evaluate the Seeley–DeWitt coefficients a₀, a₂, a₄ from the heat-kernel expansion of the spectrum; output coupling constants at scale Λ."
+            },
+            {
+              "paragraph": 600,
+              "quote": "Identify the AS fixed point by extrapolating Steps 1–4 to the continuum limit (N₄ = 10⁴ → 10⁶); the fixed-point couplings G, α, α_s* are the N₄ → ∞ limits."
+            },
+            {
+              "paragraph": 601,
+              "quote": "Run the RG beta functions from the fixed point to low energy; output α(m_Z), α_s(m_Z), sin²θ_W(m_Z), λ, all Yukawa couplings."
+            },
+            {
+              "paragraph": 602,
+              "quote": "Compute the fermion propagator on T at each BZ symmetry point; extract pole masses; output m_e, m_μ, m_τ, m_u, m_d, m_s, m_c, m_b, m_t."
+            },
+            {
+              "paragraph": 603,
+              "quote": "Verification step 8: check Q(leptons) = 2/3, m_H = 125 ± 1 GeV, sin²θ_W = 0.231 ± 0.001, α(0) = 1/(137 ± 1)."
+            },
+            {
+              "paragraph": 604,
+              "quote": "Feasibility. Steps 1–3 require adapting existing software (CDT-plusplus + QUDA/Grid lattice Dirac solvers) — a PhD-scale project, 1–2 years. Steps 4–8 use existing mathematics. The full pipeline at N₄ ~ 10⁴ is weeks on a workstation; at N₄ ~ 10⁶, months on a cluster. This is the same order-of-magnitude effort as a standard lattice-QCD calculation."
+            }
+          ]
+        },
+        {
+          "section": "21.9",
+          "paragraph_index_convention": "1-based word/document.xml body descendant w:p;no invented page numbers",
+          "start_paragraph": 651,
+          "end_paragraph": 674,
+          "paragraphs": [
+            {
+              "paragraph": 651,
+              "quote": "21.9 Dimension-Identity Selection and the Oriented-Fold Completion of Chirality (NEW in v3.9)"
+            },
+            {
+              "paragraph": 652,
+              "quote": "Scope. Stage 1(b) of the seven-stage chain (§21.2.1) derives SU(2)_L from a Z₂ that the CDT global time foliation breaks to the identity on one chirality — the microscopic origin of parity violation. That account fixes the temporal half of the mechanism. §21.9 supplies the spatial half: the oriented compactification of the exact extra dimension at the terminal 5 → 4 reduction, which produces a single 4D chirality and fixes its sign. The geometric machinery — which direction is folded, and why — is developed in the companion CCDR §3.7; §21.9 imports it and shows it completes, rather than replaces, the §21.2.1(b) reading, adds a signed sharpening of BSM6 (SM-D11), and registers a second main-body ↔ SM-derivation joint observable (CL9). It modifies no prior commitment of §21."
+            },
+            {
+              "paragraph": 653,
+              "quote": "21.9.1 Dimension-identity dependence of the boundary and interior"
+            },
+            {
+              "paragraph": 654,
+              "quote": "The χ_k → 1 trigger is dimension-general but scalar: it records the count k, not which spatial direction is removed at the k → k−1 step (CCDR §3.7.1). In an anisotropic bulk the identity of the folded direction is physical — it fixes the induced boundary metric, the KK spectrum, and which automorphisms of the C ⊗ H ⊗ O structure survive as unbroken gauge symmetry. The folded direction is promoted to a primary datum, the fold address (n_k, ε_k): a reduction co-vector n_k (the unit vector along the removed direction) and a cascade orientation ε_k = ±1. For the SM-derivation chain the consequence is that which gauge factor is chiral, and with which handedness, is a function of the terminal fold address — not merely of the simplex combinatorics of Stage 1."
+            },
+            {
+              "paragraph": 655,
+              "quote": "21.9.2 Least-matter-occupancy selects the folded direction"
+            },
+            {
+              "paragraph": 656,
+              "quote": "Among the (k−1) candidate spatial directions the reduction folds the one of least matter occupancy U_a = ∫ (ρ_matter + (c_W/G_k) W_k) · ω_a (CCDR §3.7.2). Under the self-extent correlation — matter content swells geometric extent, registered as OP19 — this coincides with the direction whose removal yields the lowest area-to-volume ratio of the residual configuration, so the same holographic-efficiency logic that §3.6 uses to fix the boundary shape now fixes the axis. Applied across the cascade, the direction folded last — at the terminal 5 → 4 step that produced our slice — is the most-occupied, hence largest-radius, surviving extra direction; its orientation sets 3+1D chirality (§21.9.3) and its KK modes are the lightest (P-A31)."
+            },
+            {
+              "paragraph": 657,
+              "quote": "21.9.3 The oriented fold completes Stage 1(b)"
+            },
+            {
+              "paragraph": 658,
+              "quote": "Step 1 — 4+1D is non-chiral. In odd spacetime dimension d = 5 there is no independent chirality operator (the product γ⁰γ¹γ²γ³γ⁴ ∝ 1), so a 4+1D bulk fermion is vector-like, carrying both 4D chiralities equally. Chirality cannot be an input to the cascade; it must be produced by the fold."
+            },
+            {
+              "paragraph": 659,
+              "quote": "Step 2 — The oriented fold makes one Weyl zero mode. Compactifying the terminal direction n_5 on the orbifold interval S¹/Z₂ splits the 5D Dirac field into 4D KK modes; the orbifold parity P : ψ(y) → ε_5 γ⁵ ψ(−y) keeps exactly one 4D chirality as the massless zero mode and lifts the other into the tower. Which chirality survives is the sign of ε_5. This is the domain-wall / overlap mechanism (Kaplan; Ginsparg–Wilson / Neuberger, already invoked in SM-D10 and Resolution Path 4), read as a consequence of the oriented compactification of the exact 5th direction."
+            },
+            {
+              "paragraph": 660,
+              "quote": "Step 3 — The Z₂ of §21.2.1(b) is the orbifold parity. The arrow ε_5 is inherited from the same monotone cascade ordering (RVM cooling; dτ > 0, §9.3) that orients the rest of the framework, and the CDT time foliation supplies the temporal arrow e_0. The surviving handedness is the product of the two arrows. The Z₂ that Stage 1(b) breaks by the time foliation is precisely the orbifold parity of the folded direction: the temporal arrow of §21.2.1(b) and the spatial arrow of the terminal fold multiply to one definite sign. §21.9 therefore completes Stage 1(b); it does not replace it."
+            },
+            {
+              "paragraph": 661,
+              "quote": "handedness = sign( ε_5 · (e_0-foliation orientation) )"
+            },
+            {
+              "paragraph": 662,
+              "quote": "Step 4 — Identity selects which factor is chiral. Because the surviving automorphisms depend on which direction was spent (§21.9.1), the identity of n_5 selects which SU(2) of the C ⊗ H ⊗ O / DA/O structure is gauged and left-acting: the quaternionic factor H carries the SU(2), and the terminal fold spends the isometry dual to H's right action, leaving its left action as SU(2)_L rather than SU(2)_R. The assignment of SU(2)_L that Stage 1(b) obtains combinatorially is here given a geometric origin in the fold address."
+            },
+            {
+              "paragraph": 663,
+              "quote": "Magnitude. The CP-odd amplitude δ_CP ~ 10⁻³ (SM-D8, the EPRL chiral amplitude) is read as the small misalignment angle θ_fold between ε_5 n_5 and the lattice / foliation orientation, with δ_CP ~ sin θ_fold ~ ν — tying the CKM CP phase to the same coefficient ν that drives the cascade, with no new free parameter, consistent with the existing SM-D8 ↔ baryogenesis link (§21.8)."
+            },
+            {
+              "paragraph": 664,
+              "quote": "21.9.4 New predictions, sharpening, cross-bridge, and open problems"
+            },
+            {
+              "paragraph": 665,
+              "quote": "P-A30 (Layer 0). Cosmic and weak parity violation share one sign. The primordial 5 → 4 boundary imprint (P40) and 3+1D weak chirality are fixed by the same ε_5, so the parity-odd CMB sector — the bulk-Weyl B-mode (P40) and any cosmological-birefringence-like TB/EB correlation — carries a handedness whose sign matches the weak interaction. An opposite sign relation at 3σ (LiteBIRD / CMB-S4 TB/EB versus the known left-handedness of SU(2)_L) falsifies the oriented-fold mechanism. Data not used in formulation."
+            },
+            {
+              "paragraph": 666,
+              "quote": "P-A31 (Layer 2/4). The chirality-defining terminal direction is the largest-radius extra direction, so its KK and bulk-graviton modes are the lightest of the extra-dimensional spectrum (r_5 = max_a r_a); the lightest fifth-force / KK scale is tied to the chirality sector, testable through sub-millimetre fifth-force / KK-graviton ordering against the cascade-residue mass tower (P-A02)."
+            },
+            {
+              "paragraph": 667,
+              "quote": "P-A32 (Layer 0/4). The anisotropy projected out by the terminal fold leaves a weak quadrupolar statistical-anisotropy axis in the 3+1D perturbations that must coincide — within errors — with the parity axis of P-A30; cross-correlation of the low-ℓ statistical-anisotropy axis with the TB/EB parity axis and the LSS dipole is decisive. Falsified by a robust preferred axis uncorrelated with the parity axis at 3σ."
+            },
+            {
+              "paragraph": 668,
+              "quote": "SM-D11. Signed simplex-orientation ↔ weak-handedness lock — extends BSM6 from a magnitude statement (left-versus-right (4,1)/(1,4)-simplex asymmetry ~ δ_CP) to a signed one: the sign of the CDT orientation asymmetry must equal the sign that yields left-handed SU(2) under the Step-3 foliation product. Testable in CDT C-phase simulations now. Also registered as a bullet in §21.3."
+            },
+            {
+              "paragraph": 669,
+              "quote": "CL9. Three-way orientation consistency — the cosmological parity-odd CMB sign (P-A30), the SM weak handedness, and the signed CDT simplex-orientation asymmetry (SM-D11 / BSM6) are three projections of the single ε_5 and must agree in sign; joint disagreement of any two at 3σ breaks the reading. CL9 is §11.8, raising the bridge count from eight (CL8) to nine."
+            },
+            {
+              "paragraph": 670,
+              "quote": "OP19 / OP20. OP19 — prove the self-extent correlation c_g > 0 so that argmin_a U_a = argmin_a I_{k−1}(fold a) is a theorem rather than a modelling assumption (Resolution Path 7 plus isoperimetric geometry). OP20 — determine whether the cascade-flow arrow fixes ε_5 uniquely, or whether ε_5 is spontaneously selected, in which case the prediction content of §21.9.3 is the correlation CL9 rather than the absolute sign (Resolution Path 4, overlap-Dirac on CDT; ties to OP5)."
+            },
+            {
+              "paragraph": 671,
+              "quote": "21.9.5 A second main-body ↔ SM-derivation anchor"
+            },
+            {
+              "paragraph": 672,
+              "quote": "§21.8 records a single joint observable linking this subprogramme to the cosmological main body: the identification of the EPRL chiral amplitude with the CKM CP phase (SM-D8). The oriented-fold mechanism adds a second. The orientation ε_5 that fixes weak handedness is the same arrow that orients the primordial 5 → 4 boundary deformation (P40); CL9 promotes this shared orientation to a testable joint constraint relating the cosmological parity-odd sector (P40 / P-A30) to the SM weak chirality (SM-D11 / BSM6). The contact between the subprogrammes is therefore no longer a single phase (SM-D8) but a phase and a sign (SM-D8 ⊕ CL9); §21.8's single-anchor-point statement is updated accordingly to two anchors."
+            },
+            {
+              "paragraph": 673,
+              "quote": "Framing"
+            },
+            {
+              "paragraph": 674,
+              "quote": "Like CCDR §3.6 / §3.7, §21.9 is a geometric completion layer, not a hard-core axiom. It is supported by standard physics (anisotropic flux-compactification selection, isoperimetric geometry, and the orbifold / domain-wall origin of 4D chirality from a non-chiral odd-dimensional bulk) and generates falsifiable content (P-A30, P-A31, P-A32, SM-D11, CL9) plus two open problems (OP19, OP20) without modifying the seven-stage chain. If P-A30 or SM-D11 is decisively falsified — cosmic and weak parity signs anti-correlated, or the signed simplex asymmetry opposite to the SM convention — §21.9 reverts to a heuristic and the §21.2.1(b) time-foliation reading of chirality stands alone."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

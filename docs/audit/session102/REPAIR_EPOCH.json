@@ -1,0 +1,17 @@
+{
+  "session":102,
+  "grouped_repair":1,
+  "failed_commit":"c81cafc5ab9d68d9e9c1cf99b23c55ee9e0e90ef",
+  "failed_root_tree":"8185beaeb7b7769dd5ef7f0be9242c974dfcff0d",
+  "production_tree_unchanged":"88466754042b8b649cd79022850756542a678f8c",
+  "failed_test_tree":"514ee0605cb25dcade8287007b5cc42163706d72",
+  "maven_epoch1":{"tests":36,"failures":1,"errors":1,"skips":0,"exit":1,"elapsed_seconds":308.321,"maven":"3.9.11","java":"17.0.21.1 Eclipse Adoptium","log":"/tmp/ccdr-s102/gate1/maven.log"},
+  "independent_epoch1":{"status":"FAIL","checks":369,"profiles_passed":["affine_observability","reset_composite_H1","occupancy_metric","firsthit_capacity_queue","full_atlas_refinement_15_0","source_decision_freeze"],"failed_profile":"actual_parent_provenance_semantics","reason":"Unexecuted standalone conditional ordinary-moment comparator incorrectly required to have an execution binding"},
+  "repairs":["Use established concrete-owner public P7 flow and short operation lookup for q-descent;the separately supplied actual-parent consumers are unchanged","Add mandatory explicit weak-provenance assumption to unexecuted E8 comparator fixture;no E8 scan is executed","Independent checker permits only the exactly named,independently recomputed ordinary-moment comparator to lack an execution binding;all actual parent producers still require full bindings"],
+  "retry_selector":"mathematics.jordan.Session102MechanismTest",
+  "retry_scope":"Only the affected new focused class and its own production dependencies;the six unchanged existing smoke methods already passed on the identical production tree. All fresh observations come from the new class retry,not copied from epoch1.",
+  "maven_retry_command":"bash tools/session102/maven102.sh -o -B --show-version -Dtest=mathematics.jordan.Session102MechanismTest -Ds102.output=/tmp/ccdr-s102/gate2/observations test",
+  "independent_retry_command":"python3 -B tools/session102/independent102.py --observations /tmp/ccdr-s102/gate2/observations --output /tmp/ccdr-s102/gate2/independent.json",
+  "no_production_mathematics_changed":true,
+  "CI":"CI_NOT_RUN"
+}

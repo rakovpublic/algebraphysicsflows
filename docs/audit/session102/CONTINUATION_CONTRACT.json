@@ -1,0 +1,79 @@
+{
+  "session": 102,
+  "epoch": "continuation-authorized-2026-12-25",
+  "selected_base": "4b299287e31b3ef46b5f71dbc524c7a1257f0a61",
+  "owned_branch": "session102",
+  "no_new_public_refresh_or_peer_import": "Continue the exact owned project;do not merge active peers",
+  "foreign_modified_path_preserved": "docs/audit/evidence/session101/V2_RESET_CURRENT_RAW/joint/shared-06-matrices.json",
+  "foreign_modified_bytes_sha256_before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "theorem_and_implementation_targets": [
+    "Strict versioned absent-status checker with adversarial type/promotion controls",
+    "Recursively validate all reachable certified parent payloads,not initial roots only",
+    "Actual source-cut/occupancy-to-CascadeStepRequest adapter in existing cascade owner,with full minimizer set",
+    "Public existing queue/history execution and exact actual-parent trace,including blocked source results",
+    "Polynomial global coordinate-deletion identity,not pointwise/Jacobian-only event admission"
+  ],
+  "operations": [
+    "CascadeHistory.source-event-admission",
+    "CascadeHistory.declared-event-admission",
+    "CascadeHistory.admission-step",
+    "CascadeHistory.trace-admitted-event"
+  ],
+  "maven_selector": "mathematics.jordan.Session102MechanismTest,mathematics.jordan.NativeTransitionAndResetTest#registeredAlgebrasAndOperationsAreDiscoverable+blockJacobiansKeepFullAndSpatialKernelsSeparate+missingResetNeverFillsAnyRank+localityAndWellPosednessStayInDeclaredDomain,mathematics.jordan.P7QDescentAuditTest#unknownDecompositionIsNeverAnEmptyVariety+actualDescentCarriesCertifiedWitnessAndNoSectionUniqueness,mathematics.jordan.Session102AdmissionTest,mathematics.jordan.LocalQueueEventTest#realProducersRankAndHardCoreContextRemainSeparate+absentPolicyOrProducerCannotMakeAnEvent+actualResetCertificateWithoutPostStateCannotMakeACascadeEvent+actualSpatialRankCannotBeReplacedByPrescribedOne+coordinateGeometryNeedsMoreThanRankEquality+historyCompositionIsAssociativeOnlyOnCompatibleActualWords+serializationPreservesPolicyAndActualParents+oneEventPerOrdinalIsNotTheFiniteZeroTimeWordPolicy+sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt+positiveElapsedTimeAndZeroTimeSegmentsRemainDistinct+sourcePointsRegionsAndInstanceOwnershipAreChecked+alteredActualEventCannotPassItsValidityPredicate",
+  "expected_tests": {
+    "Session102MechanismTest": 30,
+    "Session102AdmissionTest": 19,
+    "NativeTransitionAndResetTest_selected": 4,
+    "P7QDescentAuditTest_selected": 2,
+    "LocalQueueEventTest_selected": 12,
+    "total": 67
+  },
+  "maven_command": [
+    "bash",
+    "tools/session102/maven102.sh",
+    "-o",
+    "-B",
+    "--show-version",
+    "-Dtest=mathematics.jordan.Session102MechanismTest,mathematics.jordan.NativeTransitionAndResetTest#registeredAlgebrasAndOperationsAreDiscoverable+blockJacobiansKeepFullAndSpatialKernelsSeparate+missingResetNeverFillsAnyRank+localityAndWellPosednessStayInDeclaredDomain,mathematics.jordan.P7QDescentAuditTest#unknownDecompositionIsNeverAnEmptyVariety+actualDescentCarriesCertifiedWitnessAndNoSectionUniqueness,mathematics.jordan.Session102AdmissionTest,mathematics.jordan.LocalQueueEventTest#realProducersRankAndHardCoreContextRemainSeparate+absentPolicyOrProducerCannotMakeAnEvent+actualResetCertificateWithoutPostStateCannotMakeACascadeEvent+actualSpatialRankCannotBeReplacedByPrescribedOne+coordinateGeometryNeedsMoreThanRankEquality+historyCompositionIsAssociativeOnlyOnCompatibleActualWords+serializationPreservesPolicyAndActualParents+oneEventPerOrdinalIsNotTheFiniteZeroTimeWordPolicy+sameOrdinalTieWordGuardRejectsReverseOrderRatherThanMerelyExportingIt+positiveElapsedTimeAndZeroTimeSegmentsRemainDistinct+sourcePointsRegionsAndInstanceOwnershipAreChecked+alteredActualEventCannotPassItsValidityPredicate",
+    "-Ds102.output=/tmp/ccdr-s102/continuation/gate1/observations",
+    "test"
+  ],
+  "independent_command": [
+    "python3",
+    "-B",
+    "tools/session102/independent102.py",
+    "--observations",
+    "/tmp/ccdr-s102/continuation/gate1/observations",
+    "--output",
+    "/tmp/ccdr-s102/continuation/gate1/independent.json",
+    "--freeze",
+    "docs/audit/session102/FREEZE_CONTINUATION.json"
+  ],
+  "independent_profiles": [
+    "native_status_schema_controls",
+    "trigger_cascade_admission",
+    "affine_observability",
+    "reset_composite_H1",
+    "occupancy_metric",
+    "firsthit_capacity_queue",
+    "full_atlas_refinement_15_0",
+    "actual_parent_provenance_semantics",
+    "source_decision_freeze"
+  ],
+  "budget": "No controls during implementation. One new focused Maven and combined independent gate after source freeze;one grouped affected repair/retry if needed. Old two failed epochs remain evidence,not relabelled.",
+  "limits": {
+    "spatial_dimension": 12,
+    "polynomial_degree": 8,
+    "polynomial_terms_per_component": 256,
+    "certified_parent_graph_nodes": 128,
+    "maven_timeout_seconds": 1200,
+    "independent_timeout_seconds": 300
+  },
+  "physical_success_not_implied": true,
+  "pending_author_questions": [
+    "AD-230",
+    "AD-231",
+    "AD-232"
+  ],
+  "CI": "CI_NOT_RUN"
+}

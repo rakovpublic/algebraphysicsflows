@@ -27,7 +27,10 @@ public class NativeTransitionAndResetTest {
     @Test public void registeredAlgebrasAndOperationsAreDiscoverable() {
         assertSame(M.nativeLocalDynamics.algebra(),M.mathTool.getAlgebra("NativeLocalDynamics"));
         assertSame(M.nativeResetDifferentials.algebra(),M.mathTool.getAlgebra("NativeResetDifferential"));
-        assertEquals(9,M.nativeLocalDynamics.operations().size());assertEquals(14,M.nativeResetDifferentials.operations().size());
+        assertNotNull(M.nativeLocalDynamics.operations().get("balance-system"));
+        assertNotNull(M.nativeLocalDynamics.operations().get("observable-identifiability"));
+        assertNotNull(M.nativeResetDifferentials.operations().get("composite-spatial-rank"));
+        assertTrue(M.operations().containsKey("NativeResetDifferential.metric-completion-comparison"));
         assertTrue(M.operations().containsKey("NativeResetDifferential.validate-map"));assertTrue(M.operations().containsKey("NativeResetDifferential.rank-comparison"));
         assertTrue(M.operations().containsKey("NativeLocalDynamics.transition-compose"));
     }

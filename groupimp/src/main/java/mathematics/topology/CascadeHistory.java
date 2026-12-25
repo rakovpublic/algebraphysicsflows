@@ -87,6 +87,10 @@ public final class CascadeHistory implements Serializable {
     public List<List<Event>> bursts() { if(!isValid())throw mathematics.core.MathFailure.invalid(invalidReason());LinkedHashMap<String, List<Event>> m = new LinkedHashMap<>(); for (Event e : events) m.computeIfAbsent(e.region + "#" + e.ordinal, k -> new ArrayList<>()).add(e); return new ArrayList<>(m.values()); }
     public CascadeHistory normalForm() { if(!isValid())throw mathematics.core.MathFailure.invalid(invalidReason());return new CascadeHistory(policy,events,"CascadeHistory.history-normal-form"); }
     public String canonicalKey() { StringBuilder b = new StringBuilder(policy==null?"EMPTY_OR_LEGACY":policy.definitionHash); for (Event e : events) b.append(e==null?"NULL":e.key()).append(';'); return b.toString(); }
+    /** AD-226 serialization is a hard-core condition,not an adopted ordering or trigger law.
+     * Declared higher-rank comparators remain inspectable but cannot satisfy the sequential core. */
+    public boolean sequentialCoreCompatible(){if(!isValid())return false;for(Event e:events)if(e.rank!=1)return false;return true;}
+    public boolean simultaneousCollapseAdopted(){return false;}
     public Integer nativeQEff(){return null;}
     public boolean nativeHistory(){return false;}
     public boolean fairnessProven(){return false;}
