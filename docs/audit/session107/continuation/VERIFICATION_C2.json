@@ -1,0 +1,22 @@
+{
+  "epoch": "C2",
+  "status": "PASS",
+  "source_commit": "54e5b012536b63dcdf01d8711f2cb2b0a9b7ee9d",
+  "maven": {
+    "tests": 30,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "independent": {
+    "status": "PASS",
+    "counts": {
+      "equations": 620,
+      "entry_comparisons": 103800,
+      "semantic": 5
+    },
+    "input_sha256": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0",
+    "scope": "new continuation equations, matrix entries, complete bounded FO kernels and source semantics only; no historical theorem replay"
+  },
+  "later_change": "C3 adds selected-Dirac transport and actual-neutrino-line regression guards; C2 is preserved, not silently reused for changed bytes."
+}

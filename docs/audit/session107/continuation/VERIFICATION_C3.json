@@ -1,0 +1,52 @@
+{
+  "epoch": "C3",
+  "status": "PASS",
+  "freeze": {
+    "epoch": "C3",
+    "source_commit": "5f17d9f218dd62cd627c898b013ade3f9724b57e",
+    "production_tree": "1cc4afba3b89a6fb6681f82498ed5aea5b902791",
+    "test_tree": "b1a24c795519a8519e058226d352fe15c9ffc4d6",
+    "tools_tree": "96382676fae6e8ebfcfa5fa6b2ee2fc8b03e8d46",
+    "status": "FROZEN_UNVERIFIED",
+    "utc": "2026-12-26T16:40:38.890993+00:00"
+  },
+  "maven": {
+    "selector": [
+      "Session107ConstructionTest",
+      "Session107ContinuationTest"
+    ],
+    "tests": 30,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "classes": [
+      {
+        "class": "mathematics.jordan.Session107ConstructionTest",
+        "tests": 14,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "class": "mathematics.jordan.Session107ContinuationTest",
+        "tests": 16,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ],
+    "production_source_files_compiled": 1121,
+    "test_source_files_compiled": 403,
+    "full_repository_suite_run": false
+  },
+  "independent": {
+    "status": "PASS",
+    "counts": {
+      "equations": 620,
+      "entry_comparisons": 103800,
+      "semantic": 5
+    },
+    "input_sha256": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0",
+    "scope": "new continuation equations, matrix entries, complete bounded FO kernels and source semantics only; no historical theorem replay"
+  }
+}

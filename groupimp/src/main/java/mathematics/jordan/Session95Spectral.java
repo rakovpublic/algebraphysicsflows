@@ -18,6 +18,20 @@ import static mathematics.jordan.Session85Base.*;
  */
 public final class Session95Spectral {
     private Session95Spectral() {}
+    /** Exact actual-parent adapter. No comparator construction, modular rank or census. */
+    public static final class ExactFluctuations implements java.io.Serializable {
+        private final List<RationalComplex[][]> omega,physical;
+        ExactFluctuations(List<RationalComplex[][]> o,List<RationalComplex[][]> p){omega=Session107Operator.copy(o);physical=Session107Operator.copy(p);}
+        public List<RationalComplex[][]> oneForms(){return Session107Operator.copy(omega);} public List<RationalComplex[][]> physical(){return Session107Operator.copy(physical);}
+    }
+    public static ExactFluctuations exactFluctuations(List<RationalComplex[][]> pi,RationalComplex[][] D,RationalComplex[][] J,RationalComplex[][] metric){
+        int n=D.length;if(n>64)throw mathematics.core.MathFailure.invalid("factor the family before spectral computation");
+        mathematics.representation.Echelon om=new mathematics.representation.Echelon(2*n*n),ph=new mathematics.representation.Echelon(2*n*n);
+        List<RationalComplex[][]> forms=new ArrayList<>(),physical=new ArrayList<>();RationalComplex[][] gi=Session107Effective.inverse(metric);
+        for(RationalComplex[][] b:pi){RationalComplex[][] c=Qi.commutator(D,b);for(RationalComplex[][] a:pi){RationalComplex[][] x=Qi.mul(a,c);if(om.add(Qi.flattenRealified(x)))forms.add(x);}}
+        for(RationalComplex[][] x:forms){RationalComplex[][] h=Qi.add(x,Qi.mul(gi,Qi.mul(Qi.adjoint(x),metric))),f=Qi.add(h,Session107Operator.realConjugate(J,h));if(ph.add(Qi.flattenRealified(f)))physical.add(f);}
+        return new ExactFluctuations(forms,physical);
+    }
     static final long P = 2147483647L;
     static long md(long a) { a %= P; return a < 0 ? a + P : a; }
     static long inv(long a) { return pw(md(a), P - 2); }

@@ -26,7 +26,7 @@ public final class Session106Parabolic {
   public final List<BracketEntry> brackets;public final List<Integer> derived,quotient,weylWord,leviSimple,matchingDeletedNodes;
   public final int deletedNode,leviDimension;public final String leviType;
   public final String origin="EXTERNAL_COMPLEX_PARABOLIC_AND_INDECOMPOSABLE_GENERATOR_FUNCTOR; AD229 NOT ADOPTED";
-  public final String comparison="ACTUAL_D5_A2_ACTION_AND_FACTORIZATION; S89/S104_INTERTWINER_NOT_IMPLEMENTED";
+  public final String comparison="ACTUAL_D5_A2_ACTION_AND_FACTORIZATION; S89/S104_INTERTWINER_CONSUMED_BY_Session106Generated";
   private final int[] grades,dominant;private final int[][] factorEvaluation;
   private final List<int[][]> spinorMatrices,familyMatrices;
   public final int spinorDimension,familyDimension;public final long jacobiTriples,leviJacobiPairs;

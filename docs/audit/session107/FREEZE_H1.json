@@ -1,0 +1,35 @@
+{
+  "epoch": "S107-H1",
+  "state": "ONE_GROUPED_CORRECTION_FROZEN_UNVERIFIED",
+  "utc": "2026-12-26T13:36:38.115263+00:00",
+  "base": "c34df57b4807b6c87ca11ea6498a61146a1fed31",
+  "previous_local": "d8cf6ad7cd826444d3be794374cf7bdae45d7817",
+  "same_base_root": "75b865bfbb8419f219514fae583a010db115eeeb",
+  "maven_selector": "Session107ConstructionTest",
+  "independent_driver": "tools/session107/independent107.py",
+  "files": {
+    "docs/audit/session107/CONTRACT.md": "61369d21f5fc5894937ac6fe60ce6f60796eaa5c429a50bf953c9e9647deb345",
+    "docs/audit/session107/PROOFS.md": "d3e1101b67fa80d404f5e181becdf99b6fed6b133b52a036d92c365d8e935c0d",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession107Operations.java": "1a9ec696877cffeb28b786fd299a38a639ce6f639d0b4c844710470a27b5aabd",
+    "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": "a6356ed360caf572ec565dd6fa29092f8e1728dfb15d5a1472224bf9c875f51d",
+    "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": "c00873c4e13b9912473169b48a703617ef208f779634da953b4417a4b9ab4e53",
+    "groupimp/src/main/java/mathematics/jordan/Session106Parabolic.java": "dbd52acd37ea39d1e45df06c58accf9294de8b3934e59c6be57758221f7bf228",
+    "groupimp/src/main/java/mathematics/jordan/Session107Characters.java": "a0adb14e0c030ac403cf16ab20feca88215aefe87a745058e4a1a8103f1652bb",
+    "groupimp/src/main/java/mathematics/jordan/Session107Effective.java": "b584d5ddda77963620f3840a509639ad2195e6702e14cdbba818598fbe3498d1",
+    "groupimp/src/main/java/mathematics/jordan/Session107IntrinsicParabolic.java": "de763b05daf67b05e310251411d41fb16545c85c994ca36718f3efc318b799b5",
+    "groupimp/src/main/java/mathematics/jordan/Session107Operator.java": "c9f27aea21ff9af97bc178d83c8e5a5bdb49c832683257f58b0bdf0db86ca985",
+    "groupimp/src/main/java/mathematics/jordan/Session107TensorLaws.java": "80d857e37d889e8457641652536fbf166dcb0ae8c9b7c7fd4e6fc5ffa037ee4f",
+    "groupimp/src/main/java/mathematics/jordan/Session107Theorem.java": "6b3047ca2f5fa8f9560ec5137b7ea4fa44f48ceceae8553c93d2956daf32b73a",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "e498e8e1f528ea28bcd241506f2b53dbacb0c553bc5b345f843a543b36d7c846",
+    "groupimp/src/main/java/mathematics/topology/Session107SourceGeometry.java": "f7d8f232a688ba7aa83a182369aa1ac7f9030d5e69cac344eb70a8362ce16fd9",
+    "groupimp/src/test/java/mathematics/jordan/Session107ConstructionTest.java": "21c019a8780913d959a9578e572ac07dc5de5b04d1c89cb7f505727d579a8f4e",
+    "groupimp/src/test/java/mathematics/numbers/Task107OctonionSpinSevenExactTest.jav": "34f495e86e8c12dd20ea577a52ba35d178720ce98fa269d264548944ba3b8b30",
+    "groupimp/src/test/java/mathematics/numbers/Task107OctonionSpinSevenExactTest.java": "34f495e86e8c12dd20ea577a52ba35d178720ce98fa269d264548944ba3b8b30",
+    "tools/session107/independent107.py": "c95d070468937f7936522de02d91936f2c16baeab416a92facaf668a734f4ae6",
+    "tools/session107/maven107.sh": "21895a35b7d21915e3f5e988afa3c84e4a312f79e8d60406d13d92723870ebe3"
+  },
+  "repairs": [
+    "Rename conflicting operator local raw to fundamentalGenerator",
+    "Replace negative test assumption of distinct identity under no-op field extension by an actual nontrivial reidentification"
+  ]
+}

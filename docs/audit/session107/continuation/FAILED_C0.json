@@ -1,0 +1,20 @@
+{
+  "epoch": "C0",
+  "status": "FAILED",
+  "maven": {
+    "phase": "production compile",
+    "source_files": 1121,
+    "tests_run": 0,
+    "error": "Session107ParabolicTransport: duplicate local old in construct"
+  },
+  "independent": {
+    "status": "FAILED",
+    "counts": {
+      "equations": 0,
+      "entry_comparisons": 0,
+      "semantic": 0
+    },
+    "exception": "FileNotFoundError(2, 'No such file or directory')"
+  },
+  "correction": "One grouped C1: rename integer evaluation local; normalize Weyl sl2 step from actual cocycle bracket; add opposite cross-pairing assertion/export. No early checker or extra epoch."
+}

@@ -23,6 +23,7 @@ public final class EquivariantLocalCarrierDescentAlgebra extends ConcreteAlgebra
     public final CCDRSession105Operations.Carriers session105;
     /** Initialized exactly once by the post-E8 registrar, never in this constructor. */
     public CCDRSession106Operations.Carriers session106;
+    public CCDRSession107Operations.Carriers session107;
     private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.IndexCandidate> indexCandidates;
     private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.CandidateRequest> candidateBridgeInputs;
     private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.CandidateBoundary> candidateBoundaries;

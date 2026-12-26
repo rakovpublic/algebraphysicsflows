@@ -1,0 +1,1612 @@
+{
+  "session": 107,
+  "range": "T8811-T8896",
+  "next_task": "T8897",
+  "overall": "VERIFIED_DECLARED_FINITE_CONTINUATION;NATIVE_SOURCE_BOUNDARIES_RETAINED",
+  "task_states_scope": "Current C3 continuation reconciliation; baseline_status preserves the prior accepted834081 state. CLOSED_SCOPED is not native physical derivation.",
+  "continuation": {
+    "status": "PASS",
+    "accepted_source_commit": "5f17d9f218dd62cd627c898b013ade3f9724b57e",
+    "maven": {
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "independent": {
+      "status": "PASS",
+      "counts": {
+        "equations": 620,
+        "entry_comparisons": 103800,
+        "semantic": 5
+      },
+      "input_sha256": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0",
+      "scope": "new continuation equations, matrix entries, complete bounded FO kernels and source semantics only; no historical theorem replay"
+    },
+    "no_authorization_pending": true,
+    "no_partial_or_not_implemented_in_declared_finite_domains": true,
+    "no_unrestricted_lift_or_irreducible_stratum_component_claim": true
+  },
+  "status_counts": {
+    "CLOSED_SCOPED": 82,
+    "REUSED": 2,
+    "SOURCE_BOUNDARY": 2
+  },
+  "gate_summary": {
+    "session": 107,
+    "continuation_status": "PASS_DECLARED_FINITE_DOMAINS",
+    "finished_delivery": true,
+    "accepted_source_commit": "5f17d9f218dd62cd627c898b013ade3f9724b57e",
+    "source_tree": "2d1ced92e6bf1a7ce884030a4d701b6fa6ad2518",
+    "production_tree": "1cc4afba3b89a6fb6681f82498ed5aea5b902791",
+    "test_tree": "b1a24c795519a8519e058226d352fe15c9ffc4d6",
+    "tools_tree": "96382676fae6e8ebfcfa5fa6b2ee2fc8b03e8d46",
+    "maven": {
+      "selector": [
+        "Session107ConstructionTest",
+        "Session107ContinuationTest"
+      ],
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "classes": [
+        {
+          "class": "mathematics.jordan.Session107ConstructionTest",
+          "tests": 14,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session107ContinuationTest",
+          "tests": 16,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      ],
+      "production_source_files_compiled": 1121,
+      "test_source_files_compiled": 403,
+      "full_repository_suite_run": false
+    },
+    "independent": {
+      "status": "PASS",
+      "counts": {
+        "equations": 620,
+        "entry_comparisons": 103800,
+        "semantic": 5
+      },
+      "input_sha256": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0",
+      "scope": "new continuation equations, matrix entries, complete bounded FO kernels and source semantics only; no historical theorem replay"
+    },
+    "epochs": [
+      {
+        "epoch": "C0",
+        "status": "FAILED",
+        "receipt": "docs/audit/session107/continuation/FAILED_C0.json"
+      },
+      {
+        "epoch": "C1",
+        "status": "FAILED",
+        "receipt": "docs/audit/session107/continuation/FAILED_C1.json"
+      },
+      {
+        "epoch": "C2",
+        "status": "PASS_SUPERSEDED_BY_STRONGER_C3_CONTROLS",
+        "source_commit": "54e5b012536b63dcdf01d8711f2cb2b0a9b7ee9d",
+        "maven": {
+          "tests": 30,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "independent": {
+          "status": "PASS",
+          "counts": {
+            "equations": 620,
+            "entry_comparisons": 103800,
+            "semantic": 5
+          },
+          "input_sha256": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0",
+          "scope": "new continuation equations, matrix entries, complete bounded FO kernels and source semantics only; no historical theorem replay"
+        }
+      },
+      {
+        "epoch": "C3",
+        "status": "PASS",
+        "source_commit": "5f17d9f218dd62cd627c898b013ade3f9724b57e",
+        "maven": {
+          "tests": 30,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "independent": {
+          "status": "PASS",
+          "counts": {
+            "equations": 620,
+            "entry_comparisons": 103800,
+            "semantic": 5
+          },
+          "input_sha256": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0",
+          "scope": "new continuation equations, matrix entries, complete bounded FO kernels and source semantics only; no historical theorem replay"
+        }
+      }
+    ],
+    "authorization": "26 December: continue repairing and verifying until both gates pass; supersedes exhausted earlier correction cap",
+    "repairs": [
+      "C2: rebase restricted scalar electromagnetic actions to the joined exact field before Gaussian conversion",
+      "C2: idempotent shared fixture prevents class-order duplicate charts",
+      "C3: normalized operator transports the selected full Dirac point rather than original bounded point",
+      "C3: effective normalization enforces actual neutrino tensor-line identity and full-heavy domain, with exact coefficient regression"
+    ],
+    "old_acceptance": "Earlier H0/H1 and C0/C1 failures retained; no previous receipt borrowed for changed bytes",
+    "no_new_author_adoption": true,
+    "native_T3": false,
+    "AD150_joint": false,
+    "frozen_domains": [
+      "frozen actual algebra/J/Gamma lift, all odd D in that lift; not classification of all lifts",
+      "pointwise and determinantal rank strata; not irreducible-component classification",
+      "ordinary4D Spin and connected physical Z6 quotient; no Spin-Z4, non-Spin, disconnected or gauged-family extension",
+      "supplied nonzero scalar and supported heavy split; no selected vacuum or mass fit",
+      "fixed E8; supplied Chevalley word and actual opposite; no source-to-E8 selection",
+      "actual9 eligible source facets with supplied internal data; local Spin sign, not global Spin structure"
+    ],
+    "archive_metadata": "SESSION107_SOURCE_MANIFEST.json records the final archive commit, SHA256 and exclusions separately to avoid a self-referential archive hash."
+  },
+  "evidence_path_rule": "Named Java files are under groupimp/src/main/java/mathematics/jordan except registrar (algebra/concrete), source geometry (mathematics/topology), and test (src/test/java/mathematics/jordan); documents under docs/audit/session107. File headings provide proof sections.",
+  "tasks": [
+    {
+      "task_id": "T8811",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Public c34df57 and local d8cf6ad resolve to identical 75b865 tree; freeze/repair objects resolve; owned sparse worktree preserves peers.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "DOCUMENTED_NOT_A_TEST",
+      "evidence": [
+        "CONTRACT.md"
+      ],
+      "verification_scope": "metadata",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8812",
+      "status": "REUSED",
+      "assertion": "Actual S106 generated/scalar/coupling/descent/line/action parents and v3 are consumed; no old cohort replay.",
+      "proof_state": "PRIOR_RESULT_CONSUMED",
+      "software_state": "REUSED_ACTUAL_PARENTS",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PARENT_INTEGRATION_ONLY",
+      "evidence": [
+        "PROOFS.md#6"
+      ],
+      "verification_scope": "actualV4AndPriorPremisesRetained",
+      "baseline_status": "REUSED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8813",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Scoped core and complete effective author epochs preserved without adoption or allocated question.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "DOCUMENTED_NOT_A_TEST",
+      "evidence": [
+        "AUTHOR_DECISIONS_S107.json"
+      ],
+      "verification_scope": "metadata",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8814",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Fixed-law, spurion, operator/support, parabolic and flavour-chart categories frozen before output computation.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "DOCUMENTED_NOT_A_TEST",
+      "evidence": [
+        "CONTRACT.md"
+      ],
+      "verification_scope": "metadata",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8815",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Seventeen operations and actual-parent v5 dependency graph are implemented; native source selectors remain explicit premises/boundaries.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107TypedGraph.java",
+        "Session107Completion.java"
+      ],
+      "verification_scope": "allProductionOperationsAndOmittedRegistrarRejected",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8816",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual retained kinetic data and mixed-isotypic metrics are transported; positive Hermitian inputs<=6 have exact Gram-Schmidt orthonormalizers over bounded square-root extensions.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107LawFrames.java"
+      ],
+      "verification_scope": "declaredKineticMetricsAreActuallyOrthonormalized",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8817",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Small actual Hom calculations merge U/D and N/E and derive multiplicities3,3,6,6 and compact dimension91.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107TensorLaws.java"
+      ],
+      "verification_scope": "actualFullIsotypicCommutantAndTensorSlots",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8818",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Four actual evaluated gauge tensors and declared Majorana support retained with reconstruction provenance.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107TensorLaws.java"
+      ],
+      "verification_scope": "actualFullIsotypicCommutantAndTensorSlots",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8819",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Canonical tensor-adapted coefficient equations retain mixed U6 variables and explicit basis/realification order on91 real variables.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107TensorLaws.java"
+      ],
+      "verification_scope": "exactMinorAndUniversalPhaseStrata",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8820",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Universal q,l,h phase solution derived by restricting calculated equations, then choosing Q,L,H coordinate values.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "PROOFS.md#1"
+      ],
+      "verification_scope": "exactMinorAndUniversalPhaseStrata",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8821",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Exact integer minor certificates plus universal phase bound prove rank88/89 on declared nonempty real-Zariski-open strata.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "CERTIFICATES.json"
+      ],
+      "verification_scope": "exactMinorAndUniversalPhaseStrata",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8822",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Exact systems classify each supplied coefficient point, including singular/misaligned data; all determinantal rank strata are specified. No irreducible-component census is claimed.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107TensorLaws.java",
+        "Session107Effective.java"
+      ],
+      "verification_scope": "effectiveFixedLawSystemAndEveryTensorAblation;determinantStrataDoNotAdvertiseGenericParameterCounts",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8823",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Any nonzero supported symmetric M imposes l+h=0 on generic Dirac kernel; rank1 is explicitly verified.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "PROOFS.md#1"
+      ],
+      "verification_scope": "supportedMajoranaRankOneTwoThreeAndEnhancedBranches",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8824",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Integrated primitive weights calculated as1,-4,2,-3,6,0,3; conventional six-Y comparison is subsequent and sign convention explicit.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Characters.java"
+      ],
+      "verification_scope": "actualTraceAnomaliesLatticeAndGlobalQualification",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8825",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual dimensions/quadratic traces and all27 cubic polarizations yield colour/gravity zero and weak3q+l restriction.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Characters.java"
+      ],
+      "verification_scope": "actualTraceAnomaliesLatticeAndGlobalQualification",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8826",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual Z6 quotient representation extends to anomaly-free1+10+bar5 of SU5; cubic polarizations and the Spin AHSS differential prove no residual representation anomaly for all ordinary-Spin quotient bundles.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107GlobalAnomaly.java"
+      ],
+      "verification_scope": "actualGlobalQuotientExtensionNotCoverOnly",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8827",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Perturbative/Witten outputs are retained and the separate ordinary-Spin connected-quotient extension proof is available. No compelled gauging or non-Spin/disconnected/family claim.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107GlobalAnomaly.java"
+      ],
+      "verification_scope": "actualGlobalQuotientExtensionNotCoverOnly",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8828",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Background spurion, kinetic metric and fixed-law systems transform together under mixed GL frames; coordinate equivalence is not an enlarged fixed-background gauge symmetry.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107LawFrames.java",
+        "Session107Normalization.java"
+      ],
+      "verification_scope": "genericSystemsNaturalUnderMixedNonunitaryFrames",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8829",
+      "status": "CLOSED_SCOPED",
+      "assertion": "All four individual Yukawa deletions and Majorana deletion are calculated (ranks78,78,86,80,88); old-neutral-support reconstruction provenance and misaligned/singular ablations remain explicit.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107ContinuationTest.java"
+      ],
+      "verification_scope": "effectiveFixedLawSystemAndEveryTensorAblation",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8830",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Mixed-frame fixed-law naturality, joined exact fields, conjugate scalar/fermion maps and semilinear whole-diagram/effective/mass squares are implemented in the declared categories.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107LawFrames.java",
+        "Session107Normalization.java"
+      ],
+      "verification_scope": "genericSystemsNaturalUnderMixedNonunitaryFrames;heterogeneousExactFieldAndFactoredFamilyTransport;semilinearWholeDiagramAndCurvedComposition",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8831",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Tensor-law and character operations discoverable through existing MathTool/unary graph with invalid and enhanced inputs.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "CCDRSession107Operations.java"
+      ],
+      "verification_scope": "registrationIdentityOrderDuplicateAndUnreachable",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8832",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Candidate direct-sum algebra represented from actual quaternion and colour parents; its functor rule remains external.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Operator.java"
+      ],
+      "verification_scope": "boundedRealOperatorAndActualLiftSquares",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8833",
+      "status": "CLOSED_SCOPED",
+      "assertion": "One-family32 real-paired operator construction factors generated K3; six actual slot intertwiners retain produced action parents.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Operator.java"
+      ],
+      "verification_scope": "boundedRealOperatorAndActualLiftSquares",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8834",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Frozen actual algebra/J/Gamma lift remains an explicit candidate rule. Within it all odd first-order D are solved without an aligned-support or Higgs-output filter; no classification of all other lifts/gradings is asserted.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107OperatorFamily.java"
+      ],
+      "verification_scope": "completeOperatorKernelAndCentralLift;fullOperatorAdmitsExoticAndZeroParametersWithoutHiggsFilter",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8835",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual central traces(4,-12) yield primitive unimodular lift(3,1); calculated six fermion weights match the reconstructed line after calculation.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107OperatorFamily.java"
+      ],
+      "verification_scope": "completeOperatorKernelAndCentralLift",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8836",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Constructed maps distinguished from extra J/Gamma/support laws and absent source D; no comparator-as-native promotion.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "PROOFS.md#2"
+      ],
+      "verification_scope": "boundedRealOperatorAndActualLiftSquares",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8837",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual image central ranks give simple sizes1,1,2,3 and multiplicities8,4,4,4; K3 multiplies them, without selecting3.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Operator.java"
+      ],
+      "verification_scope": "boundedRealOperatorAndActualLiftSquares",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8838",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Proper real-family-line projector obstructs A,J irreducibility and stronger required stage; no AD150 relaxation.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "PROOFS.md#2"
+      ],
+      "verification_scope": "boundedRealOperatorAndActualLiftSquares",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8839",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Existing S94 kernels solve every one of21 odd star/J block orbits, giving32 one-family real parameters and282 factored K3 real parameters with general/symmetric/alternating coefficient factors.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107OperatorFamily.java"
+      ],
+      "verification_scope": "completeOperatorKernelAndCentralLift;independent complete FO kernels",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8840",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Complete frozen-lift odd-D, order-one, metric/J and primitive central constraints are calculated. The required(A,J) irreducibility stage remains obstructed; joint AD150 admission is NO, not relaxed.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107OperatorFamily.java"
+      ],
+      "verification_scope": "completeOperatorKernelAndCentralLift",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8841",
+      "status": "CLOSED_SCOPED",
+      "assertion": "An additive exact adapter in the existing S95 spectral owner computes one-forms, metric-Hermitian and J-real physical images from actual matrices; no parallel spectral engine.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session95Spectral.java"
+      ],
+      "verification_scope": "fullOperatorAdmitsExoticAndZeroParametersWithoutHiggsFilter",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8842",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Old aligned nonzero-Y branch remains physical real4; full-support allowed D sample is real22 and all actual irreducibles/central charges are calculated, including additional scalars.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107OperatorFamily.java"
+      ],
+      "verification_scope": "fullOperatorAdmitsExoticAndZeroParametersWithoutHiggsFilter",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8843",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Bounded nonzero-Y physical4 proof and admitted zero/Majorana degeneration remain; the complete odd-D domain is not filtered to that branch.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107OperatorFamily.java"
+      ],
+      "verification_scope": "fullOperatorAdmitsExoticAndZeroParametersWithoutHiggsFilter",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8844",
+      "status": "CLOSED_SCOPED",
+      "assertion": "The actual bounded scalar real comparison includes the pseudoreal map h->(bar(h1),-bar(h0)) and full central square, not only nonabelian intertwining.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107OperatorFamily.java"
+      ],
+      "verification_scope": "completeOperatorKernelAndCentralLift",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8845",
+      "status": "REUSED",
+      "assertion": "Existing all-grade comparison retained, including degree-2 opposite completion24 real and alternating bracket distinction.",
+      "proof_state": "PRIOR_RESULT_CONSUMED",
+      "software_state": "REUSED_ACTUAL_PARENTS",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PARENT_INTEGRATION_ONLY",
+      "evidence": [
+        "PROOFS.md#2"
+      ],
+      "verification_scope": "actualV4AndPriorPremisesRetained",
+      "baseline_status": "REUSED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8846",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Scalar-origin verdict is explicit: the complete frozen-lift family admits extra scalars, so one Higgs still requires bounded support/alignment; neither native X_scalar elimination nor AD150 admission follows.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Completion.java",
+        "Session107OperatorFamily.java"
+      ],
+      "verification_scope": "fullOperatorAdmitsExoticAndZeroParametersWithoutHiggsFilter",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8847",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Public bounded and complete-operator operations admit positive, zero and unrestricted-support samples and retain stage obstructions.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "CCDRSession107Operations.java"
+      ],
+      "verification_scope": "fullOperatorAdmitsExoticAndZeroParametersWithoutHiggsFilter",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8848",
+      "status": "CLOSED_SCOPED",
+      "assertion": "All eight actual Bourbaki deletions and root-coefficient depths calculated with existing root/Dynkin owners.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107IntrinsicParabolic.java"
+      ],
+      "verification_scope": "intrinsicCompleteEightDeletionDomainNotSourceSelection",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8849",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Exactly node6 has D5 as simple Levi factor in the finite maximal-parabolic domain.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107IntrinsicParabolic.java"
+      ],
+      "verification_scope": "intrinsicCompleteEightDeletionDomainNotSourceSelection",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8850",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Supplied Chevalley words<=64 factors and calculated longest-Weyl opposite are executable, with sl2 normalization measured from the existing cocycle bracket; no canonical conjugator is invented.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107ParabolicTransport.java"
+      ],
+      "verification_scope": "actualConjugacyAndOppositeUseExistingRoots",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8851",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Depth4 calculated; stale active S106 unimplemented-comparison string corrected; historical contact wording qualified without rewriting receipt.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "PROOFS.md#3"
+      ],
+      "verification_scope": "intrinsicCompleteEightDeletionDomainNotSourceSelection",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8852",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Sparse actual image bases transport nilradical, derived ideal and quotient and preserve all retained nilradical brackets under supplied conjugacy.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107ParabolicTransport.java"
+      ],
+      "verification_scope": "actualConjugacyAndOppositeUseExistingRoots",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8853",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual transported quotient evaluation and spinor/family actions retain rank3; no representative or three-family multiplicity is promoted to native source selection.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107ParabolicTransport.java"
+      ],
+      "verification_scope": "actualConjugacyAndOppositeUseExistingRoots",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8854",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Opposite root vectors, actual Killing cross-pairing and B^-1 E^-T evaluation verify all retained Levi contragredient squares; complex chirality/family duality is retained, not mirror removal.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107ParabolicTransport.java"
+      ],
+      "verification_scope": "actualConjugacyAndOppositeUseExistingRoots;independent opposite pairing",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8855",
+      "status": "CLOSED_SCOPED",
+      "assertion": "All256 standard E8 Levi subsets, nilradical and degree-one root counts are executable counterdomains; Borel(8,120) and full Levi(0,0) delimit maximal-parabolic uniqueness. Other ambient algebras are outside the frozen E8 admission domain.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107IntrinsicParabolic.java"
+      ],
+      "verification_scope": "allStandardParabolicCounterdomainsAreCalculated",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8856",
+      "status": "SOURCE_BOUNDARY",
+      "assertion": "No authenticated native source-to-E8/intrinsic-admission arrow is supplied; suitable class criterion is not that arrow.",
+      "proof_state": "SOURCE_IMPLICATION_NOT_PROVED",
+      "software_state": "BOUNDARY_PRESERVED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "SOURCE_NOT_SUPPLIED",
+      "evidence": [
+        "PROOFS.md#3"
+      ],
+      "verification_scope": "metadata",
+      "baseline_status": "SOURCE_BOUNDARY",
+      "requirements_closed": false
+    },
+    {
+      "task_id": "T8857",
+      "status": "SOURCE_BOUNDARY",
+      "assertion": "Native E8 base/successor/closure induction absent; AD229 remains effective and no adoption is requested.",
+      "proof_state": "SOURCE_IMPLICATION_NOT_PROVED",
+      "software_state": "BOUNDARY_PRESERVED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "SOURCE_NOT_SUPPLIED",
+      "evidence": [
+        "AUTHOR_DECISIONS_S107.json"
+      ],
+      "verification_scope": "metadata",
+      "baseline_status": "SOURCE_BOUNDARY",
+      "requirements_closed": false
+    },
+    {
+      "task_id": "T8858",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Coordinate grading reduced to unique intrinsic maximal-parabolic class criterion inside assumed E8, not to a native source point.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "PROOFS.md#3"
+      ],
+      "verification_scope": "intrinsicCompleteEightDeletionDomainNotSourceSelection",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8859",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Intrinsic admission output retains actual root and generated quotient parents through public registration/flow.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "CCDRSession107Operations.java"
+      ],
+      "verification_scope": "intrinsicCompleteEightDeletionDomainNotSourceSelection",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8860",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual neutrino/neutral parents and transpose quadratic action specify heavy block with fixed Schur sign; Weyl factor remains independent.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Effective.java"
+      ],
+      "verification_scope": "heavySchurMapAndActualGlobalLines",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8861",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Invertible supported heavy block gives symmetric kappa and actual gauge/family effective evaluator.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Effective.java"
+      ],
+      "verification_scope": "actualEffectiveGaugeEvaluator",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8862",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Full-heavy, supported-split and supplied-scalar mass covariance are checked on actual linear and semilinear edges with measured neutral/tensor-line factors.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Effective.java",
+        "Session107ScalarOrbit.java"
+      ],
+      "verification_scope": "semilinearWholeDiagramAndCurvedComposition;supportedHeavyLightRanksZeroThroughThree",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8863",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Supplied splitting frame is checked for invertible heavy block, zero cross/light Majorana blocks; ranks0..3 retain light Yukawas and avoid pseudoinverses.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Effective.java"
+      ],
+      "verification_scope": "supportedHeavyLightRanksZeroThroughThree",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8864",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Post-elimination full fixed-law system U3_Q x U3_L x U6_UD x U3_E x U1_H has64 variables and witness rank62; Weinberg2h phase is included, distinct from flavour-chart orbit counting.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Effective.java"
+      ],
+      "verification_scope": "effectiveFixedLawSystemAndEveryTensorAblation;independent effective rank",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8865",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Full chart84, U3^6 group54, stabilizer1 and quotient31 calculated; including scalar phase gives55/2 and31.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Effective.java"
+      ],
+      "verification_scope": "flavourChartsNotAmbientCommutant",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8866",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Effective66-45+1=22 and charged54-45+4=13 established on explicit generic strata, not all degeneracies.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Effective.java"
+      ],
+      "verification_scope": "flavourChartsNotAmbientCommutant",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8867",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Public supplied-scalar producer computes degree2/4 invariant kernels; transitivity/even-axis proof establishes all-degree R[Hdagger G H], with free potential coefficients/signs.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107ScalarOrbit.java"
+      ],
+      "verification_scope": "actualScalarRingIsotropyMassesAndCovariance",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8868",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual nonzero-vector stabilizer, integer electric characters, singlet period bound and colour trialities produce the integrated electromagnetic diagonal Z3 quotient.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107ScalarOrbit.java"
+      ],
+      "verification_scope": "actualScalarRingIsotropyMassesAndCovariance;independent EM kernel",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8869",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual scalar-evaluated four mass tensors and effective neutrino form are exported, with ranks9,9,3,3 and effective rank3 at the supplied point; ordered tuples plus family/kinetic frame actions represent mixing equivalence, not fitted angles or unique degenerate diagonalizations.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107ScalarOrbit.java"
+      ],
+      "verification_scope": "actualScalarRingIsotropyMassesAndCovariance",
+      "baseline_status": "NOT_IMPLEMENTED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8870",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual scalar sections, tensor-line coefficients and ambient mass matrices obey all four linear/antilinear overlap squares; effective tensor covariance is retained.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107ScalarOrbit.java",
+        "Session107Normalization.java"
+      ],
+      "verification_scope": "semilinearWholeDiagramAndCurvedComposition;actualScalarRingIsotropyMassesAndCovariance",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8871",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Public effective, supported split, scalar invariant/isotropy/mass and flavour-chart producers traverse normal existing transfer flows.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "CCDRSession107Operations.java"
+      ],
+      "verification_scope": "allProductionOperationsAndOmittedRegistrarRejected",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8872",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Whole-diagram determinant reduction rebuilds fundamental/exterior/scalar/family and actual quotient frames from authenticated S106 line/interaction parents.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Normalization.java"
+      ],
+      "verification_scope": "actualWholeDiagramNotMatrixOnly",
+      "baseline_status": "NOT_IMPLEMENTED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8873",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Metrics, Lie actions, conjugate reality, common/spin/quotient evaluations, all retained tensors, line frames and coefficients are rebuilt under coordinate equivalence, without inventing metric-compatible GL overlaps.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Normalization.java"
+      ],
+      "verification_scope": "actualWholeDiagramNotMatrixOnly;genericSystemsNaturalUnderMixedNonunitaryFrames",
+      "baseline_status": "NOT_IMPLEMENTED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8874",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Coefficient squares and declared cells on seven functors are checked, including semilinear cells; nonflat connection holonomy is preserved, not forced flat.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Normalization.java"
+      ],
+      "verification_scope": "semilinearWholeDiagramAndCurvedComposition",
+      "baseline_status": "NOT_IMPLEMENTED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8875",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Existing actual S46 adjacency and soldered Lorentz/Wick/normal geometry exported as retained typed parents.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107SourceGeometry.java"
+      ],
+      "verification_scope": "actualAvailableGeometryIsNotAbsentAndNoBoostReplacement",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8876",
+      "status": "CLOSED_SCOPED",
+      "assertion": "45 actual interior facets have matching shared metrics and original Regge isometries; exact radical data retained.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107SourceGeometry.java"
+      ],
+      "verification_scope": "actualAvailableGeometryIsNotAbsentAndNoBoostReplacement",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8877",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Original Regge normal/Wick compatibility computed:9 eligible,36 withheld; no boost or polar substitution exported.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107SourceGeometry.java"
+      ],
+      "verification_scope": "actualAvailableGeometryIsNotAbsentAndNoBoostReplacement",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8878",
+      "status": "CLOSED_SCOPED",
+      "assertion": "All9 eligible original facets have exact oriented Wick charts, actual SO4/Spin4/Weyl covering squares and S106 descent adapters with supplied internal comparisons;36 ineligible facets remain rejected.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107GeometryAdapter.java"
+      ],
+      "verification_scope": "allEligibleOriginalFacetsReachActualSpinDescent",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8879",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Normalized operator/pi/J/metric/one-form/physical fields and factored family entries, plus full-heavy effective coefficients, are rebuilt over joined fields. C3 binds the actual selected D and neutrino tensor line; source adapter retains actual internal data rather than fabricating physical selectors.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Normalization.java",
+        "Session107GeometryAdapter.java"
+      ],
+      "verification_scope": "actualWholeDiagramNotMatrixOnly;fullOperatorAdmitsExoticAndZeroParametersWithoutHiggsFilter;heterogeneousExactFieldAndFactoredFamilyTransport",
+      "baseline_status": "NOT_IMPLEMENTED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8880",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual-parent v5 composes v4 and all nine finite continuation families, retaining conditional T2 and explicit native source/AD150 boundaries.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Completion.java"
+      ],
+      "verification_scope": "allProductionOperationsAndOmittedRegistrarRejected",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8881",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Whole-diagram reduction, actual source/Spin adapter and effective/scalar naturality exports are exposed through the same seventeen-operation graph.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107TypedGraph.java"
+      ],
+      "verification_scope": "allProductionOperationsAndOmittedRegistrarRejected",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8882",
+      "status": "CLOSED_SCOPED",
+      "assertion": "New implemented theorem slices compose only over same actual S106 generated/scalar/coupling vertex and coefficient parents.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "IMPLEMENTED_SCOPED",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Theorem.java"
+      ],
+      "verification_scope": "actualV4AndPriorPremisesRetained",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8883",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Typed v5 retains positive conditional structural T2 and adds the verified ordinary-Spin quotient anomaly result, without native common-origin or unrestricted one-Higgs promotion.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107Completion.java"
+      ],
+      "verification_scope": "allProductionOperationsAndOmittedRegistrarRejected",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8884",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Reconstruction, bounded positive scalar theorem, AD150 obstruction, intrinsic criterion and native boundary separated with no percent-SM metric.",
+      "proof_state": "SCOPED_PROVED_OR_ADMINISTRATIVE_RECORD",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "DOCUMENTED_NOT_A_TEST",
+      "evidence": [
+        "PROOFS.md#6"
+      ],
+      "verification_scope": "metadata",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8885",
+      "status": "CLOSED_SCOPED",
+      "assertion": "All17 operations are discoverable and exercised through normal transfer flows with retained actual parents.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107TypedGraph.java"
+      ],
+      "verification_scope": "allProductionOperationsAndOmittedRegistrarRejected",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8886",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Fourteen affected original controls plus sixteen continuation controls pass; full/zero D, mixed/kinetic/field/semilinear, heavy/light, scalar, opposite and original-facet branches are covered.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107ConstructionTest.java",
+        "Session107ContinuationTest.java"
+      ],
+      "verification_scope": "30 focused tests,0 failures/errors/skips",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8887",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Original owner/order/duplicate/wrong-parent/native controls are retained; new registrar-unavailable guard, zero/nonpositive/unsupported/source-ineligible and wrong-neutrino-line controls pass. No separate compiled source-mutation census is claimed.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "IMPLEMENTED_DECLARED_FINITE_DOMAIN",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "Session107ContinuationTest.java"
+      ],
+      "verification_scope": "allProductionOperationsAndOmittedRegistrarRejected;actualWholeDiagramNotMatrixOnly",
+      "baseline_status": "PARTIAL",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8888",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Combined independent continuation verifier reconstructs complete bounded FO kernels, matrix equations, quotient anomaly polynomial/differential, kinetic/source/opposite/EM/effective and source-registration checks without production imports.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "PASS_C3_FOCUSED_SCOPE",
+      "evidence": [
+        "tools/session107/continuation107.py"
+      ],
+      "verification_scope": "C3:620 equations;103800 entries;5 semantics, separate categories",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8889",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Static implementation preceded original final freezes; all actual failed and passing epochs are preserved, including author-authorized C2/C3 repairs. No broad historical replay is claimed.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "DOCUMENTED_ACTUAL_C3_EVIDENCE",
+      "evidence": [
+        "continuation/FAILED_C0.json",
+        "continuation/FAILED_C1.json",
+        "continuation/VERIFICATION_C3.json"
+      ],
+      "verification_scope": "audit metadata",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8890",
+      "status": "CLOSED_SCOPED",
+      "assertion": "C0,C1,C2,C3 source/test/tool freezes are recorded, with C3 accepted bytes and prior failed receipts retained.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "DOCUMENTED_ACTUAL_C3_EVIDENCE",
+      "evidence": [
+        "continuation/FREEZE_C3.json"
+      ],
+      "verification_scope": "accepted source freeze",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8891",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Final C3 focused Maven passes30 tests,0 failures/errors/skips after recorded C0/C1 failures and C2 pass;1121 main/403 test sources compile but full repository suite is not run.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "DOCUMENTED_ACTUAL_C3_EVIDENCE",
+      "evidence": [
+        "continuation/VERIFICATION_C3.json"
+      ],
+      "verification_scope": "Maven-C3",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8892",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Final combined independent C3 invocation passes620 equations,103800 entries and5 semantics with exact export hash; absent-export C0/C1 failures remain.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "DOCUMENTED_ACTUAL_C3_EVIDENCE",
+      "evidence": [
+        "continuation/INDEPENDENT_C3.json"
+      ],
+      "verification_scope": "independent-C3",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8893",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Earlier one-correction cap was explicitly superseded by author instruction to repair until both gates pass; C2 and stronger C3 regressions are separately frozen and genuinely verified.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "DOCUMENTED_ACTUAL_C3_EVIDENCE",
+      "evidence": [
+        "continuation/VERIFICATION_C3.json"
+      ],
+      "verification_scope": "authorized repair history",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8894",
+      "status": "CLOSED_SCOPED",
+      "assertion": "All86 obligations are individually reconciled with bounded proof/software/test/premise/physical states; no native source implication is relabelled a completed positive theorem.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "DOCUMENTED_ACTUAL_C3_EVIDENCE",
+      "evidence": [
+        "TASK_LEDGER_S107.json"
+      ],
+      "verification_scope": "ledger reconciliation",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8895",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Verified source, proofs, exports and compact failed/passing receipts are committed; requested ZIP is generated from that committed tree with separate manifest/hash.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "DOCUMENTED_ACTUAL_C3_EVIDENCE",
+      "evidence": [
+        "SESSION107_HANDOFF.md"
+      ],
+      "verification_scope": "delivery metadata",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    },
+    {
+      "task_id": "T8896",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Terminal records both passing gates, bounded positive consequences and remaining native/source boundaries, with next pointerT8897 and no new adoption question.",
+      "proof_state": "CONDITIONAL_BOUNDED_PROOF_OR_RECORDED_EVIDENCE",
+      "software_state": "EVIDENCE_OR_DOCUMENTATION",
+      "premise_state": "DECLARED_WORKING_AXIOMS_AND_FROZEN_DOMAINS_RETAINED;NO_NEW_ADOPTION",
+      "physical_state": "CORE_RELATIVE_CONDITIONAL_T2;NO_NATIVE_T3_OR_DYNAMICAL_SELECTION_CLAIM",
+      "test_state": "DOCUMENTED_ACTUAL_C3_EVIDENCE",
+      "evidence": [
+        "SESSION107_REPORT_T8811-T8896.md"
+      ],
+      "verification_scope": "delivery summary",
+      "baseline_status": "CLOSED_SCOPED",
+      "requirements_closed": true
+    }
+  ],
+  "historical_gate_summary": {
+    "session": 107,
+    "overall": "SCOPED_GATES_PASS_SESSION_PARTIAL",
+    "verified_commit": "c34a1a9b02cea0018351b34947eb567c178a966a",
+    "trees": {
+      "verified_entire_tree": "8c07ed26da820ae26e535c63c4ba3c9a03e88756",
+      "production_java": "da9b13c24b47bdab526bb856c94b4904d79a8342",
+      "test_java": "5937dd78b3ed7992f1c19342c68a7573f95af583",
+      "driver_tools": "2d6b9acbcb1e99de5fb9f34d3118bdd690e3ba04"
+    },
+    "initial_epoch": {
+      "epoch": "H0",
+      "source_commit": "abb0ef14",
+      "maven": "FAILED_COMPILATION",
+      "tests_executed": 0,
+      "error": "Session107Operator.construct: local variable raw redeclared",
+      "maven_log_sha256": "64cffb847342cfefbf24a6c9aa25862d4eb75127a0c8dfe8776faf4fc93fab0c",
+      "independent": {
+        "status": "FAILED",
+        "counts": {
+          "equations": 0,
+          "entries": 0,
+          "semantic": 0,
+          "arithmetic": 0
+        },
+        "exception": "FileNotFoundError(2, 'No such file or directory')"
+      },
+      "not_retroactively_accepted": true
+    },
+    "accepted_epoch": {
+      "name": "H1",
+      "maven": {
+        "status": "PASS",
+        "tests": 14,
+        "failures": 0,
+        "errors": 0,
+        "skips": 0,
+        "selector": "Session107ConstructionTest",
+        "maven_version": "3.9.11",
+        "java_version": "17.0.21.1",
+        "build_output": "/tmp/ccdr-s107/build; not delivered",
+        "log_sha256": "b6bd5ec685e4412735dccb7857eb3cc4b8ce98bbea74e868d4ff8e1b2ed38389"
+      },
+      "independent": {
+        "status": "PASS",
+        "counts": {
+          "equations": 1549,
+          "entries": 117936,
+          "semantic": 11,
+          "arithmetic": 1269312
+        },
+        "input_sha256": "afafd6687e168f8573a265ca357f30998e0cd39c39ebdb20bf19ccd23bf991b2",
+        "scope": "changed finite equations/entries/semantics only; actual-object and public-flow acceptance is Java",
+        "geometry_eligible": 9
+      }
+    },
+    "one_grouped_correction_used": true,
+    "ci": "NOT_RUN",
+    "full_suite": "NOT_RUN",
+    "historical_S106_receipts_used_for_S107_acceptance": false,
+    "extra_quotient_torsion_anomalies": "NOT_COMPUTED",
+    "whole_diagram_normalization": "NOT_IMPLEMENTED",
+    "source_zip_requested_separately": true
+  }
+}

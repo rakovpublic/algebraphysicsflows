@@ -1,0 +1,47 @@
+{
+  "epoch": "C1",
+  "status": "FAILED",
+  "source_commit": "b0dc6454d9c99e73875fed542d35dcddd9558f7d",
+  "maven_exit": 1,
+  "class_receipts": [
+    {
+      "name": "mathematics.jordan.Session107ConstructionTest",
+      "tests": 1,
+      "errors": 1,
+      "failures": 0,
+      "skipped": 0,
+      "errors_detail": [
+        {
+          "message": "S107 tensor laws: all three explicitly distinct coefficient charts",
+          "type": "mathematics.core.MathFailure",
+          "trace": "mathematics.core.MathFailure: S107 tensor laws: all three explicitly distinct coefficient charts\n\tat mathematics.core.MathFailure.invalid(MathFailure.java:12)\n\tat mathematics.jordan.Session107TensorLaws.need(Session107TensorLaws.java:13)\n\tat mathematics.jordan.Session107Theorem$Request.<init>(Session107Theorem.java:10)\n\tat mathematics.jordan.Session107ConstructionTest.parents(Session107ConstructionTest.java:19)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:569)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.RunBefores.invokeMethod(RunBefores.java:33)\n\tat org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:24)\n\tat org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:413)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)\n\tat org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)\n\tat org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)\n\tat org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)\n\tat org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)\n"
+        }
+      ]
+    },
+    {
+      "name": "mathematics.jordan.Session107ContinuationTest",
+      "tests": 1,
+      "errors": 1,
+      "failures": 0,
+      "skipped": 0,
+      "errors_detail": [
+        {
+          "message": "Index 1 out of bounds for length 1",
+          "type": "java.lang.ArrayIndexOutOfBoundsException",
+          "trace": "java.lang.ArrayIndexOutOfBoundsException: Index 1 out of bounds for length 1\n\tat mathematics.jordan.Session94Field.inQi(Session94Field.java:35)\n\tat mathematics.jordan.Session107Operator.gaussian(Session107Operator.java:28)\n\tat mathematics.jordan.Session107ScalarOrbit.construct(Session107ScalarOrbit.java:33)\n\tat operations.simple.TransferOperation.performOperation(TransferOperation.java:17)\n\tat algebra.imp.AbstractAlgebra.performAlgebraTransfer(AbstractAlgebra.java:110)\n\tat algebraflow.imp.AlgebraFlow$8.perform(AlgebraFlow.java:241)\n\tat algebraflow.imp.AlgebraFlow.collectAlgebraItems(AlgebraFlow.java:494)\n\tat mathematics.jordan.Session105TypedGraph.transfer(Session105TypedGraph.java:25)\n\tat mathematics.jordan.Session107TypedGraph.scalarOrbit(Session107TypedGraph.java:25)\n\tat mathematics.jordan.Session107ContinuationTest.initialize(Session107ContinuationTest.java:19)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:569)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.RunBefores.invokeMethod(RunBefores.java:33)\n\tat org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:24)\n\tat org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:413)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)\n\tat org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)\n\tat org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)\n\tat org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)\n\tat org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)\n"
+        }
+      ]
+    }
+  ],
+  "independent": {
+    "status": "FAILED",
+    "counts": {
+      "equations": 0,
+      "entry_comparisons": 0,
+      "semantic": 0
+    },
+    "exception": "FileNotFoundError(2, 'No such file or directory')"
+  },
+  "test_methods_completed": 0,
+  "further_repair_or_gate_executed": false
+}

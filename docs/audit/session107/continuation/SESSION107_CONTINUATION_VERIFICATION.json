@@ -1,0 +1,123 @@
+{
+  "session": 107,
+  "continuation_status": "PASS_DECLARED_FINITE_DOMAINS",
+  "finished_delivery": true,
+  "accepted_source_commit": "5f17d9f218dd62cd627c898b013ade3f9724b57e",
+  "source_tree": "2d1ced92e6bf1a7ce884030a4d701b6fa6ad2518",
+  "production_tree": "1cc4afba3b89a6fb6681f82498ed5aea5b902791",
+  "test_tree": "b1a24c795519a8519e058226d352fe15c9ffc4d6",
+  "tools_tree": "96382676fae6e8ebfcfa5fa6b2ee2fc8b03e8d46",
+  "maven": {
+    "selector": [
+      "Session107ConstructionTest",
+      "Session107ContinuationTest"
+    ],
+    "tests": 30,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "classes": [
+      {
+        "class": "mathematics.jordan.Session107ConstructionTest",
+        "tests": 14,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "class": "mathematics.jordan.Session107ContinuationTest",
+        "tests": 16,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ],
+    "production_source_files_compiled": 1121,
+    "test_source_files_compiled": 403,
+    "full_repository_suite_run": false
+  },
+  "independent": {
+    "status": "PASS",
+    "counts": {
+      "equations": 620,
+      "entry_comparisons": 103800,
+      "semantic": 5
+    },
+    "input_sha256": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0",
+    "scope": "new continuation equations, matrix entries, complete bounded FO kernels and source semantics only; no historical theorem replay"
+  },
+  "epochs": [
+    {
+      "epoch": "C0",
+      "status": "FAILED",
+      "receipt": "docs/audit/session107/continuation/FAILED_C0.json"
+    },
+    {
+      "epoch": "C1",
+      "status": "FAILED",
+      "receipt": "docs/audit/session107/continuation/FAILED_C1.json"
+    },
+    {
+      "epoch": "C2",
+      "status": "PASS_SUPERSEDED_BY_STRONGER_C3_CONTROLS",
+      "source_commit": "54e5b012536b63dcdf01d8711f2cb2b0a9b7ee9d",
+      "maven": {
+        "tests": 30,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "independent": {
+        "status": "PASS",
+        "counts": {
+          "equations": 620,
+          "entry_comparisons": 103800,
+          "semantic": 5
+        },
+        "input_sha256": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0",
+        "scope": "new continuation equations, matrix entries, complete bounded FO kernels and source semantics only; no historical theorem replay"
+      }
+    },
+    {
+      "epoch": "C3",
+      "status": "PASS",
+      "source_commit": "5f17d9f218dd62cd627c898b013ade3f9724b57e",
+      "maven": {
+        "tests": 30,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "independent": {
+        "status": "PASS",
+        "counts": {
+          "equations": 620,
+          "entry_comparisons": 103800,
+          "semantic": 5
+        },
+        "input_sha256": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0",
+        "scope": "new continuation equations, matrix entries, complete bounded FO kernels and source semantics only; no historical theorem replay"
+      }
+    }
+  ],
+  "authorization": "26 December: continue repairing and verifying until both gates pass; supersedes exhausted earlier correction cap",
+  "repairs": [
+    "C2: rebase restricted scalar electromagnetic actions to the joined exact field before Gaussian conversion",
+    "C2: idempotent shared fixture prevents class-order duplicate charts",
+    "C3: normalized operator transports the selected full Dirac point rather than original bounded point",
+    "C3: effective normalization enforces actual neutrino tensor-line identity and full-heavy domain, with exact coefficient regression"
+  ],
+  "old_acceptance": "Earlier H0/H1 and C0/C1 failures retained; no previous receipt borrowed for changed bytes",
+  "no_new_author_adoption": true,
+  "native_T3": false,
+  "AD150_joint": false,
+  "frozen_domains": [
+    "frozen actual algebra/J/Gamma lift, all odd D in that lift; not classification of all lifts",
+    "pointwise and determinantal rank strata; not irreducible-component classification",
+    "ordinary4D Spin and connected physical Z6 quotient; no Spin-Z4, non-Spin, disconnected or gauged-family extension",
+    "supplied nonzero scalar and supported heavy split; no selected vacuum or mass fit",
+    "fixed E8; supplied Chevalley word and actual opposite; no source-to-E8 selection",
+    "actual9 eligible source facets with supplied internal data; local Spin sign, not global Spin structure"
+  ],
+  "archive_metadata": "SESSION107_SOURCE_MANIFEST.json records the final archive commit, SHA256 and exclusions separately to avoid a self-referential archive hash."
+}

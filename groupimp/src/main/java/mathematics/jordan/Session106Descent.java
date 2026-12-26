@@ -22,6 +22,8 @@ public final class Session106Descent {
   private Vertex(Session106Generated.Result g,Session106Scalar.Result s,List<Rational> extension,RationalComplex[][][] chosenFrame){need(g!=null&&s!=null&&g.valid()&&s.valid()&&g.parents.comparison.parents.family==s.parent.parent,"same actual generated/scalar local parents");generated=g;scalar=s;List<Rational> r=new ArrayList<>(g.radicands);if(extension!=null)r.addAll(extension);Session94Field K=Session94Field.fromRadicands(r);need(K.k<=6,"exact six-prime field bound");radicands=rs(K);familyFrame=chosenFrame==null?K.idM(g.common.dimension):ext(extension,K,chosenFrame);ExteriorModuleFamily.CommonFamily extended=Session106Generated.extendCommon(g.common,radicands);common=chosenFrame==null?extended:Session106Generated.reidentifyCommon(extended,familyFrame);couplings=Session106Couplings.construct(new Session106Couplings.Request(s.parent,common));}
   public RationalComplex[][][] familyFrame(){return Session106Couplings.cp(familyFrame);}
  }
+ /** Exact field extension retaining an actual local family-frame choice. */
+ public static Vertex extendVertex(Vertex v,List<Rational> extension){need(v!=null&&extension!=null,"actual vertex and coefficient field");Session94Field K=Session94Field.fromRadicands(join(v.radicands,extension));return new Vertex(v.generated,v.scalar,rs(K),ext(v.radicands,K,v.familyFrame()));}
  public static final class Edge implements java.io.Serializable {
   public final Vertex source,target;public final boolean conjugatesSource;public final List<Rational> radicands;
   private final RationalComplex[][][] fundamental,family,weyl,connection;
