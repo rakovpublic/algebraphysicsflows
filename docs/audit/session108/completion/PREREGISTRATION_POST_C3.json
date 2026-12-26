@@ -1,0 +1,45 @@
+{
+  "session": 108,
+  "tasks": "T8897\u2013T8968",
+  "next_task": "T8969",
+  "phase": "COMPLETION_CONTINUATION_IMPLEMENTED_UNVERIFIED",
+  "frozen_utc": "2026-12-26T19:38:19.350103+00:00",
+  "baseline_commit": "2840585f2cba40f2a12cab2293e91eeaec371f0d",
+  "baseline_tree": "93af26856454235a2577eed6de65a076464e5f82",
+  "owned_branch": "session108-post-c3-sol61",
+  "validation": {
+    "status": "NOT_RUN",
+    "compile_or_tests_run_in_continuation": false,
+    "fresh_final_pair": "focused Maven + combined independent",
+    "grouped_affected_only_repair_limit": 1
+  },
+  "files": {
+    "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md": "708c53c35de21deeea834dcfb86d533a15959bbc70c95a6c8fa30fd3e766de56",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession107Operations.java": "909222b3011f618b05851bd1b6e6c1ecdd9a610eff2fe412e467b3a9812a8613",
+    "groupimp/src/main/java/mathematics/jordan/Session107Characters.java": "cd95c34b0bded6654a4b66a7c1063d177c1764a216b015ac9c0107bdffeb9abf",
+    "groupimp/src/main/java/mathematics/jordan/Session107Completion.java": "71f7e67303c489f3f1206dede5a738bbc05d379ffdab1fa2fb353fc855e16083",
+    "groupimp/src/main/java/mathematics/jordan/Session107Effective.java": "e4bbb47e008fbf139a4932d8c091b378dc4fe5e3172667e3a4d39dc505ea1b93",
+    "groupimp/src/main/java/mathematics/jordan/Session107FluctuationMap.java": "83afcb5c73e1ced353e0d1e8d86bbf540fd2a842cd30f6c5a9138cbfa974556b",
+    "groupimp/src/main/java/mathematics/jordan/Session107GlobalAnomaly.java": "285d844cea4f16026c40a3470f8299b1d4507238f8b1288c7125f7df1fe9d18b",
+    "groupimp/src/main/java/mathematics/jordan/Session107LawFrames.java": "28316adee6999711876afa7cc89132ffddab03e8e6f79ece684e826f8c789b17",
+    "groupimp/src/main/java/mathematics/jordan/Session107Normalization.java": "ebb02b2329c739a5a172765d98033fb95de615f88fa97d58d54600ff4ad5a5a0",
+    "groupimp/src/main/java/mathematics/jordan/Session107Operator.java": "186251e7a532e670660bb92e775fdb3de050a668674951c8c92520fd0de71c95",
+    "groupimp/src/main/java/mathematics/jordan/Session107OperatorFamily.java": "619f7523f8dad3984faff97745c4a63e7c537701170e0e35f49d9e0101a7b8de",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "aa7ff91c83d1e36ec59e550983589a3c2b6726454996b0cee774d8833e0b03fb",
+    "groupimp/src/main/java/mathematics/jordan/Session108FamilyFluctuations.java": "fe7b9929e50dda2f091cd66f4f061bead5083fb00997282b025d33b1c0c863c3",
+    "groupimp/src/main/java/mathematics/jordan/Session108LocusDescent.java": "97376cbedc054768dab36abde8bd0a0a687d8608df9fe09a70d2c4c00861d391",
+    "groupimp/src/test/java/mathematics/jordan/Session107ConstructionTest.java": "9d05a80e6fa9893d5513be85e6cb153ee843069b120a6c2de5208f6cb6501bf7",
+    "groupimp/src/test/java/mathematics/jordan/Session107ContinuationTest.java": "b3046fa47f4dc2d229a3324163de9a31745064b73fae848ed96d58211d958754",
+    "groupimp/src/test/java/mathematics/jordan/Session108CompletionTest.java": "6b496aba109acfdcd4a389d5ede7859b53353cbcaebc88c8aa3a89d9a8f20a4d",
+    "groupimp/src/test/java/mathematics/jordan/Session108PostC3Test.java": "ba23e54c3eed3e6e5ba0b05c8e307d0d61727ea961e275f9d7c1061cfd9e1b2b",
+    "groupimp/src/test/resources/session108/C3_ORBIT_FACTORS_POST_C3.tsv": "83497066ca3a7708b19b3c6ea67c5f1057312e8416d3378149a1c6de52a2e176",
+    "tools/session108/independent_COMPLETION_POST_C3.py": "78cb4ea3805eddc4c10fdc15ec861b10415943eaa54267f7f39affef54874cda",
+    "tools/session108/maven_COMPLETION_POST_C3.sh": "58604d4237b3f4c0b4aed92495dfb72cd0beaaf27d7ad01fdfdd837e058189ad"
+  },
+  "input_bindings": {
+    "groupimp/src/test/resources/session108/C3_FROZEN_BASIS_POST_C3.tsv": "874b86717a904408b9e4ca5adaeecbca079a78755a94bce45c03d433b868a50c",
+    "groupimp/src/test/resources/session108/C3_ORBIT_FACTORS_POST_C3.tsv": "83497066ca3a7708b19b3c6ea67c5f1057312e8416d3378149a1c6de52a2e176",
+    "docs/audit/session107/continuation/exports/S107_CONTINUATION.json": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0"
+  },
+  "scope": "No old C3 census, root/Levi/geometry scans, full-first-order replay, dense96 carrier, global polynomial search or new source rule. Prior partial delivery preserved."
+}

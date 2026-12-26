@@ -1,0 +1,25 @@
+{
+  "epoch": "COMPLETION_H0",
+  "status": "FAILED_AT_COMPILE_INDEPENDENT_BLOCKED",
+  "source_commit": "4fa15d0e68412374efe5c81e4859512076125e7b",
+  "source_tree": "dc7f94382eb95cc4196fb999f40262811a3a4650",
+  "maven_exit": 1,
+  "java_tests_executed": 0,
+  "compiler_errors": [
+    "[ERROR] COMPILATION ERROR : ",
+    "[ERROR] ./groupimp/src/main/java/mathematics/jordan/Session107FluctuationMap.java:[117,442] incompatible types: mathematics.jordan.Session107Operator.Lift cannot be converted to mathematics.jordan.Session107Operator.Result",
+    "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project groupimp: Compilation failure",
+    "[ERROR] ./groupimp/src/main/java/mathematics/jordan/Session107FluctuationMap.java:[117,442] incompatible types: mathematics.jordan.Session107Operator.Lift cannot be converted to mathematics.jordan.Session107Operator.Result",
+    "[ERROR] -> [Help 1]",
+    "[ERROR] ",
+    "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+    "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+    "[ERROR] ",
+    "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
+    "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+  ],
+  "maven_log_sha256": "56be8b2e2c0ad4378086800740668532a0689e399a4699a760250a9275891a76",
+  "independent_receipt": "INDEPENDENT_H0_BLOCKED_POST_C3.json",
+  "independent_equations": 0,
+  "scope": "Actual compile failure, no prior receipt promoted. No H0 export exists. Entire same focused selection remains affected and unexecuted."
+}

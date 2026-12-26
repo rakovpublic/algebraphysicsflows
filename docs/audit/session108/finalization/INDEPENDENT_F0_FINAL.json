@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "counts": {
+    "equations": 12117,
+    "entry_comparisons": 57027,
+    "semantic_checks": 22,
+    "actual_parent_checks": 0
+  },
+  "legacy_changed_slice": {
+    "domain": 32,
+    "kernel": 2,
+    "visible": 30,
+    "full_upper": 30,
+    "label_operator_upper": 46,
+    "envelope": 30,
+    "colour_domain": 20,
+    "colour_family": 174,
+    "colour_upper": 10,
+    "samples": {
+      "aligned": 4,
+      "full22": 22,
+      "colour_general": 10,
+      "misaligned": 8,
+      "singlet": 2,
+      "invisible": 0,
+      "zero": 0,
+      "old_aligned_rotated": 4,
+      "old_aligned_zero_h": 0
+    }
+  },
+  "completion_sha256": "bd7374eed2b3c4c619f0b61cbd07ae0f7ef8704b53feccb72f68081f4b28e5e3",
+  "new": {
+    "v6": 6,
+    "family_dimension": 282,
+    "colour_family_dimension": 174,
+    "yukawa_complex_dimension": 36,
+    "family_sample_dimensions": {
+      "colour_general": 10,
+      "aligned": 4,
+      "zero": 0,
+      "invisible": 0,
+      "rank_one_Y": 4
+    },
+    "all_point_colour_envelope_dimension": 18,
+    "all_point_colour_charges": {
+      "singlet": {
+        "-6": 1,
+        "6": 1
+      },
+      "weak_doublet": {
+        "-3": 4,
+        "3": 4
+      },
+      "colour_antitriplet": {},
+      "colour_triplet": {},
+      "colour_weak_doublet": {},
+      "conjugate_colour_weak_doublet": {}
+    },
+    "nodes": 34
+  },
+  "scope": "Changed old scalar slice plus actual independent-parent v6, family realification/physical fields/couplings/optional Schur/new-locus frame-arrow-cell equations. Java actual identity/object-graph controls remain separate; no historical C3 block/root/geometry census replay."
+}

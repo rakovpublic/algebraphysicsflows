@@ -1,0 +1,32 @@
+{
+  "session": 108,
+  "phase": "POST_C3",
+  "epoch": "H0",
+  "status": "FAILED",
+  "maven": {
+    "tests": 3,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "new_class": "BeforeClass rejected single-colour-entry misalignment witness, outside completed colour-identity D domain",
+    "unaffected_old_methods_passed": 2
+  },
+  "independent": {
+    "status": "FAILED",
+    "counts": {
+      "equations": 8205,
+      "entry_comparisons": 15308,
+      "semantic_checks": 0,
+      "actual_parent_checks": 0
+    },
+    "error": "'zero'",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session108-post-c3-owned/tools/session108/independent_POST_C3.py\", line 233, in <module>\n    try:result=main(export,basis,root)\n               ~~~~^^^^^^^^^^^^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session108-post-c3-owned/tools/session108/independent_POST_C3.py\", line 215, in main\n    check(sample_dims['zero']==0 and sample_dims['invisible']==0 and bool(cm(data['samples']['invisible']['D'])),'nonzero D is not nonzero scalar')\n          ~~~~~~~~~~~^^^^^^^^\nKeyError: 'zero'\n"
+  },
+  "diagnosis": "No production arithmetic failure identified. Independent changed-map/kernel/quotient/support and available sample checks passed before missing zero export from failed fixture. No full acceptance claimed.",
+  "grouped_repair": "Replicate the misaligned Yukawa edge across the actual three colour diagonal entries. Only Session108PostC3Test bytes change; production source unchanged. Rerun only new class, reuse unaffected two old-method acceptance. Independent driver reruns on completed exports. No further repair wave authorized.",
+  "bindings": {
+    "H0-maven.log": "fcdd153ab3c833ee69f5264da0aae6e5beea6595aec8c3f439b43b66abbc9ac2",
+    "H0-independent.log": "e30e657fba4cd7c39870f60d65d1a841a0493497ed06ae30cc9ce14a4c4d16e3",
+    "exports-H0/S108_POST_C3.json": "772f8295d0a647c3b4bc7d38633ae65b06a5f20d3e8d8e4b2ed8095a82817b75"
+  }
+}

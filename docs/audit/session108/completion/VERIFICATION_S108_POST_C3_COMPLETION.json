@@ -1,0 +1,197 @@
+{
+  "session": 108,
+  "phase": "POST_C3_IMPLEMENTATION_CONTINUATION",
+  "created_utc": "2026-12-26T20:05:40.034548+00:00",
+  "overall": "JAVA_PASS__INDEPENDENT_H1_FAILED__NOT_FULLY_VERIFIED",
+  "all_required_final_gates_passed": false,
+  "production_implementation": "All previously missing finite production producers written and selected Java controls pass; this is NOT closure of all72 obligations.",
+  "tested_source_commit": "fa90d8c5e7dc29996d5e14b65ae72ef5e31b3725",
+  "tested_root_tree": "b81f7e93a79e42ab9ab120092b6fc6390367d895",
+  "tested_component_trees": {
+    "groupimp/src/main/java": "6538f357d966a6d013aadce8d86e7710b50ca227",
+    "groupimp/src/test/java": "52805fdc29473bcfb1716b5b40256bd962337762",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session108": "a9a4ca4c04e4e83e9a1b8a50260d8a1354236e62",
+    "tools/session107": "96382676fae6e8ebfcfa5fa6b2ee2fc8b03e8d46"
+  },
+  "current_source_file_sha256": {
+    "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md": "708c53c35de21deeea834dcfb86d533a15959bbc70c95a6c8fa30fd3e766de56",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession107Operations.java": "909222b3011f618b05851bd1b6e6c1ecdd9a610eff2fe412e467b3a9812a8613",
+    "groupimp/src/main/java/mathematics/jordan/Session107Characters.java": "cd95c34b0bded6654a4b66a7c1063d177c1764a216b015ac9c0107bdffeb9abf",
+    "groupimp/src/main/java/mathematics/jordan/Session107Completion.java": "71f7e67303c489f3f1206dede5a738bbc05d379ffdab1fa2fb353fc855e16083",
+    "groupimp/src/main/java/mathematics/jordan/Session107Effective.java": "e4bbb47e008fbf139a4932d8c091b378dc4fe5e3172667e3a4d39dc505ea1b93",
+    "groupimp/src/main/java/mathematics/jordan/Session107FluctuationMap.java": "83afcb5c73e1ced353e0d1e8d86bbf540fd2a842cd30f6c5a9138cbfa974556b",
+    "groupimp/src/main/java/mathematics/jordan/Session107GlobalAnomaly.java": "285d844cea4f16026c40a3470f8299b1d4507238f8b1288c7125f7df1fe9d18b",
+    "groupimp/src/main/java/mathematics/jordan/Session107LawFrames.java": "28316adee6999711876afa7cc89132ffddab03e8e6f79ece684e826f8c789b17",
+    "groupimp/src/main/java/mathematics/jordan/Session107Normalization.java": "ebb02b2329c739a5a172765d98033fb95de615f88fa97d58d54600ff4ad5a5a0",
+    "groupimp/src/main/java/mathematics/jordan/Session107Operator.java": "186251e7a532e670660bb92e775fdb3de050a668674951c8c92520fd0de71c95",
+    "groupimp/src/main/java/mathematics/jordan/Session107OperatorFamily.java": "11a26c0a3f2cdf4a2a6b16d3df66a75c2eb50c47689c554abfabff80c88041a4",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "aa7ff91c83d1e36ec59e550983589a3c2b6726454996b0cee774d8833e0b03fb",
+    "groupimp/src/main/java/mathematics/jordan/Session108FamilyFluctuations.java": "fe7b9929e50dda2f091cd66f4f061bead5083fb00997282b025d33b1c0c863c3",
+    "groupimp/src/main/java/mathematics/jordan/Session108LocusDescent.java": "97376cbedc054768dab36abde8bd0a0a687d8608df9fe09a70d2c4c00861d391",
+    "groupimp/src/test/java/mathematics/jordan/Session107ConstructionTest.java": "9d05a80e6fa9893d5513be85e6cb153ee843069b120a6c2de5208f6cb6501bf7",
+    "groupimp/src/test/java/mathematics/jordan/Session107ContinuationTest.java": "b3046fa47f4dc2d229a3324163de9a31745064b73fae848ed96d58211d958754",
+    "groupimp/src/test/java/mathematics/jordan/Session108CompletionTest.java": "632208961dab01d8c3cabfdd826bb4d713c17d247de797dbfe83ff0bad183b03",
+    "groupimp/src/test/java/mathematics/jordan/Session108PostC3Test.java": "ba23e54c3eed3e6e5ba0b05c8e307d0d61727ea961e275f9d7c1061cfd9e1b2b",
+    "groupimp/src/test/resources/session108/C3_ORBIT_FACTORS_POST_C3.tsv": "83497066ca3a7708b19b3c6ea67c5f1057312e8416d3378149a1c6de52a2e176",
+    "tools/session108/independent_COMPLETION_POST_C3.py": "193d3677e4bd00bb832ca1e6f519bc528ae3802641fe17c9484364659bd2081f",
+    "tools/session108/maven_COMPLETION_POST_C3.sh": "58604d4237b3f4c0b4aed92495dfb72cd0beaaf27d7ad01fdfdd837e058189ad",
+    "tools/session108/independent_POST_C3.py": "62c7fc3d86f81db40c1156f2c3edd605f2c3c71d14de23f3dce307e0a7a203d1"
+  },
+  "public_refresh": {
+    "count": 1,
+    "branch": "ccdr-derivation-audit",
+    "commit": "da17a8267c46614c89fbc15e8179af18eeefbf41",
+    "root": "11cb1e5a4f82b2e1941fcf27a8ad5eb110df7829",
+    "delta": "EMPTY"
+  },
+  "toolchain": {
+    "java": "Temurin 17.0.21.1+2",
+    "maven": "3.9.11",
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "maven_executable": "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "version_commands_passed": true,
+    "not_in_initial_PATH": true,
+    "binding": "Same already-discovered local toolchain; no new toolchain installation/refresh."
+  },
+  "baseline_partial_delivery": "2840585f2cba40f2a12cab2293e91eeaec371f0d",
+  "prior_partial_verification_preserved": "VERIFICATION_S108_POST_C3.json",
+  "continuation_allowance": {
+    "fresh_pair": true,
+    "grouped_repair_limit": 1,
+    "grouped_repair_used": 1,
+    "post_H1_source_fixes": 0,
+    "post_H1_checker_or_test_invocations": 0
+  },
+  "epochs": [
+    {
+      "epoch": "COMPLETION_H0",
+      "status": "JAVA_COMPILE_FAILED__INDEPENDENT_BLOCKED",
+      "source_commit": "4fa15d0e68412374efe5c81e4859512076125e7b",
+      "source_tree": "dc7f94382eb95cc4196fb999f40262811a3a4650",
+      "java_tests": 0,
+      "independent_counts": {
+        "equations": 0,
+        "entry_comparisons": 0,
+        "semantic_checks": 0
+      },
+      "record": "docs/audit/session108/completion/FAILED_EPOCH_H0_POST_C3.json"
+    },
+    {
+      "epoch": "COMPLETION_H1",
+      "status": "JAVA_PASS__INDEPENDENT_FAILED",
+      "source_commit": "fa90d8c5e7dc29996d5e14b65ae72ef5e31b3725",
+      "java": {
+        "status": "PASS",
+        "tests": 29,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "source_count": 1124,
+        "test_source_count": 405,
+        "classes": [
+          {
+            "name": "mathematics.jordan.Session108PostC3Test",
+            "tests": "14",
+            "failures": "0",
+            "errors": "0",
+            "skipped": "0",
+            "time": "24.221"
+          },
+          {
+            "name": "mathematics.jordan.Session107ConstructionTest",
+            "tests": "2",
+            "failures": "0",
+            "errors": "0",
+            "skipped": "0",
+            "time": "0.0"
+          },
+          {
+            "name": "mathematics.jordan.Session108CompletionTest",
+            "tests": "13",
+            "failures": "0",
+            "errors": "0",
+            "skipped": "0",
+            "time": "18.639"
+          }
+        ],
+        "selector": "Session108CompletionTest,Session108PostC3Test,Session107ConstructionTest#registrationIdentityOrderDuplicateAndUnreachable+actualV4AndPriorPremisesRetained",
+        "new_completion_tests": 13,
+        "changed_POST_C3_tests": 14,
+        "affected_old_methods": 2,
+        "maven_log_sha256": "6d0d6e0e686adf49a9797fd2e12e7509706ca3bedd749ffb316d5db4b591c7a7",
+        "elapsed": "05:27",
+        "finished_utc": "2026-12-26T19:59:48Z",
+        "note": "All selected methods ran in this invocation; old methods are not merely receipt reuse. No full suite/C3 test class executed."
+      },
+      "independent": {
+        "status": "FAILED",
+        "counts": {
+          "equations": 11502,
+          "entry_comparisons": 49874,
+          "semantic_checks": 7,
+          "actual_parent_checks": 0
+        },
+        "error": "actual arbitrary-family factorized evaluator, not only integer dimension:0: entry (14, 30)",
+        "receipt": "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "diagnosis": "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md",
+        "counts_are_not_a_pass": true
+      }
+    }
+  ],
+  "exports": {
+    "S108_COMPLETION_POST_C3.json": {
+      "path": "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+      "bytes": 13230852,
+      "sha256": "bd7374eed2b3c4c619f0b61cbd07ae0f7ef8704b53feccb72f68081f4b28e5e3"
+    },
+    "S108_POST_C3.json": {
+      "path": "docs/audit/session108/completion/exports/S108_POST_C3.json",
+      "bytes": 2084697,
+      "sha256": "661ffc41513ecf0d938f0d56f307ecfeae0233f5e64ed886b6ddcdb6f3b65dc7"
+    }
+  },
+  "input_sha256": {
+    "groupimp/src/test/resources/session108/C3_FROZEN_BASIS_POST_C3.tsv": "874b86717a904408b9e4ca5adaeecbca079a78755a94bce45c03d433b868a50c",
+    "groupimp/src/test/resources/session108/C3_ORBIT_FACTORS_POST_C3.tsv": "83497066ca3a7708b19b3c6ea67c5f1057312e8416d3378149a1c6de52a2e176",
+    "docs/audit/session107/continuation/exports/S107_CONTINUATION.json": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0"
+  },
+  "java_actual_identity_scope": {
+    "object_graph_objects_inspected": 1263,
+    "removed_legacy_classes": 9,
+    "live_fixture_parent_removal": true,
+    "normal_public_transfer": true,
+    "independent_actual_parent_count": 0,
+    "note": "1263 is an object-graph count, NOT number of tests or independent equations."
+  },
+  "independent_reached": [
+    "changed old labelled map/kernel/quotient/support/sample/frame equations",
+    "actual282 family factors and174 colour inclusion",
+    "complete18-dimensional all-point colour envelope/charges",
+    "five family-point field/rank/gauge/charged-Hom checks"
+  ],
+  "independent_not_reached": [
+    "new parameter-to-family-operator reconstruction did not pass",
+    "new independent lift character/kernel checks",
+    "SU5 cubic/AHSS arithmetic",
+    "invariant Yukawa Hom equations",
+    "optional rank-r Schur arithmetic",
+    "new normalized/mixed/semilinear/joined-field arrows and cells",
+    "global scalar comparison",
+    "new registrar and minimal-parent semantic scans"
+  ],
+  "unrun_scopes": [
+    "full Maven suite",
+    "full Session107ContinuationTest/C3 cohort",
+    "fresh root/Levi or source-geometry campaign",
+    "complete32/282 first-order kernel re-solve",
+    "dense96 carrier",
+    "polynomial irreducible-component search",
+    "GitHub refresh/push/CI",
+    "a second repair or rerun after H1"
+  ],
+  "warnings": [
+    "Maven encoding/Java8 target bootstrap warnings and inherited Log4j fallback; no selected Java test failure."
+  ],
+  "acceptance_boundary": "No full independent PASS, no new native source induction or support-rule entailment, no adoption. Later documentation/package operations are not mathematical revalidation."
+}

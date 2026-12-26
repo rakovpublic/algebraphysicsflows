@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "tests": 29,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "source_count": 1124,
+  "test_source_count": 405,
+  "classes": [
+    {
+      "name": "mathematics.jordan.Session108PostC3Test",
+      "tests": "14",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "24.221"
+    },
+    {
+      "name": "mathematics.jordan.Session107ConstructionTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.0"
+    },
+    {
+      "name": "mathematics.jordan.Session108CompletionTest",
+      "tests": "13",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "18.639"
+    }
+  ],
+  "selector": "Session108CompletionTest,Session108PostC3Test,Session107ConstructionTest#registrationIdentityOrderDuplicateAndUnreachable+actualV4AndPriorPremisesRetained",
+  "new_completion_tests": 13,
+  "changed_POST_C3_tests": 14,
+  "affected_old_methods": 2,
+  "maven_log_sha256": "6d0d6e0e686adf49a9797fd2e12e7509706ca3bedd749ffb316d5db4b591c7a7",
+  "elapsed": "05:27",
+  "finished_utc": "2026-12-26T19:59:48Z",
+  "note": "All selected methods ran in this invocation; old methods are not merely receipt reuse. No full suite/C3 test class executed."
+}

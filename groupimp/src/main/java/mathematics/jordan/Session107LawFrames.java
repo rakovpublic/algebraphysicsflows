@@ -10,7 +10,7 @@ public final class Session107LawFrames {
  private Session107LawFrames(){}
  public static final class Request implements java.io.Serializable {
   public final Session107TensorLaws.Result parent;private final List<RationalComplex[][]> frames;
-  public Request(Session107TensorLaws.Result p,List<RationalComplex[][]> fs){need(p!=null&&p.valid()&&fs!=null&&fs.size()==5,"five actual isotypic/scalar frames");int[] dims={3,3,6,6,1};for(int i=0;i<5;i++){Session107TensorLaws.shape(fs.get(i),dims[i],dims[i]);need(Qi.rank(fs.get(i))==dims[i],"invertible frame, not a fixed-metric gauge request");}parent=p;frames=Session107Operator.copy(fs);}public boolean valid(){return parent.valid();}
+  public Request(Session107TensorLaws.Result p,List<RationalComplex[][]> fs){need(p!=null&&p.valid()&&fs!=null&&fs.size()==5,"five actual isotypic/scalar frames");int[] dims={3,3,6,6,1};for(int i=0;i<5;i++){Session107TensorLaws.shape(fs.get(i),dims[i],dims[i]);need(Qi.rank(fs.get(i))==dims[i],"invertible frame, not a fixed-metric gauge request");}parent=p;frames=Session107Operator.copy(fs);}public boolean valid(){return parent.valid();}public List<RationalComplex[][]> frames(){return Session107Operator.copy(frames);}
  }
  public static final class MetricChart implements java.io.Serializable {
   public final List<Rational> radicands;private final RationalComplex[][][] frame;public final int dimension;

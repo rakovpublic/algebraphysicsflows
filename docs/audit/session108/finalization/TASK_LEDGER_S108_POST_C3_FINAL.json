@@ -1,0 +1,3179 @@
+{
+  "session": 108,
+  "phase": "POST_C3_FINAL",
+  "range": "T8897–T8968",
+  "next_task": "T8969",
+  "overall": "COMPLETE_APPLICABLE_FINITE_IMPLEMENTATION_AND_VERIFICATION_WITH_EXPLICIT_PERMITTED_BOUNDARY_OUTCOMES",
+  "counts": {
+    "CLOSED_SCOPED": 61,
+    "REUSED": 4,
+    "CLOSED_UNDEFINED_RULE": 2,
+    "SOURCE_BOUNDARY": 5
+  },
+  "requirements_with_recorded_complete_outcomes": 72,
+  "all_applicable_finite_implementation_complete": true,
+  "all_applicable_focused_verification_complete": true,
+  "all72_positive_physical_derivations": false,
+  "count_semantics": "61 scoped closures +4 reused +2 explicitly permitted undefined-rule outcomes +5 bounded source outcomes. Scope closure is not a positive physical theorem. No unresolved software is renamed a source boundary.",
+  "unimplemented_finite_tasks": [],
+  "unverified_finite_tasks": [],
+  "known_finite_verifier_defects": [],
+  "source_bound_tasks": [
+    "T8939",
+    "T8940",
+    "T8941",
+    "T8942",
+    "T8944"
+  ],
+  "undefined_rule_tasks": [
+    "T8913",
+    "T8914"
+  ],
+  "historical_ledgers_preserved": [
+    "TASK_LEDGER_S108_POST_C3.json",
+    "TASK_LEDGER_S108_POST_C3_COMPLETION.json"
+  ],
+  "original_S107_ledger_unchanged": {
+    "range": "T8811–T8896",
+    "CLOSED_SCOPED": 82,
+    "REUSED": 2,
+    "SOURCE_BOUNDARY": 2
+  },
+  "verification_summary": {
+    "java_tests": 29,
+    "java_reused_unchanged": true,
+    "independent_status": "PASS",
+    "independent_counts": {
+      "equations": 12117,
+      "entry_comparisons": 57027,
+      "semantic_checks": 22,
+      "actual_parent_checks": 0
+    }
+  },
+  "tasks": [
+    {
+      "task_id": "T8897",
+      "title": "Freeze C3-or-newer source.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Same owned branch/worktree and once-refreshed public base retained; no peer edits or second GitHub refresh.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P1"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Refreshed the named branch exactly once; unchanged da17a826/root11cb1e5a. Created exclusive same-project continuation without peer edits."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Same owned branch/worktree and once-refreshed public base retained; no peer edits or second GitHub refresh.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8898",
+      "title": "Retire completed work.",
+      "status": "REUSED",
+      "assertion": "Original86-row C3 ledger/17-operation history and first POST_C3 delivery remain historical and unchanged.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P1"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "REUSED",
+        "assertion": "Read C3 inputs and actual 86-row ledger; preserved82 scoped/2 reused/2 source boundaries and accepted 17-operation history. No retired producer reassignment."
+      },
+      "completion_attempt_history": {
+        "status": "REUSED",
+        "assertion": "Original86-row C3 ledger/17-operation history and first POST_C3 delivery remain historical and unchanged.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8899",
+      "title": "Freeze B_work and candidate domains.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Explicit finite sorts/equations, B89/equipped scopes and preregistered R_col/R_med domain distinction retained; no added third selection package.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P1"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Froze working/equipped/fixed-lift hypotheses, effective author scope and at most two proposed rule packages before outputs."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Explicit finite sorts/equations, B89/equipped scopes and preregistered R_col/R_med domain distinction retained; no added third selection package.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8900",
+      "title": "Fix positive targets.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Conditional scalar/structural targets separated from source-native/AD150/dynamics and compactification claims.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P1"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Positive targets and their parents frozen; conditional finite T2 distinguished from nativeT3 and explicit compactification non-results."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Conditional scalar/structural targets separated from source-native/AD150/dynamics and compactification claims.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8901",
+      "title": "Actual scalar-generating operator.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Shared Lift interface now feeds the actual complete32-coordinate,24x24-labelled generating map; independent changed-map reconstruction completed.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P2"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Implemented complete sparse real-linear generating map on accepted32 D coordinates with every fixed24x24 label and actual metric/J conventions; same physical span as actual one-forms."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Shared Lift interface now feeds the actual complete32-coordinate,24x24-labelled generating map; independent changed-map reconstruction completed.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8902",
+      "title": "Invisible operator kernel.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Two-real-dimensional entire-tuple neutral kernel retained, including nonzero invisible operators; no nonzero-D filter removes it.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P2"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Entire labelled tuple kernel has dimension2, coordinates28 and29 (zero-based); nonzero neutral commuting terms retained."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Two-real-dimensional entire-tuple neutral kernel retained, including nonzero invisible operators; no nonzero-D filter removes it.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8903",
+      "title": "Observable D quotient.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Exact30-dimensional generator-visible quotient, section and gauge squares retained and independently checked.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P2"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Exact quotient dimension30 with explicit section/projection and G=G S Q; no claim of quotient by all physical-field-module equivalences."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Exact30-dimensional generator-visible quotient, section and gauge squares retained and independently checked.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8904",
+      "title": "Parameter-dependent field action.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual12-generator actions remain on D, quotient and evaluated physical fields; new arbitrary-family point actions/decompositions execute through public producers.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P2"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P7"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Calculated12 gauge actions on D and visible quotient; actual physical actions/charged Hom decompositions on all exported admitted sample images."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Actual12-generator actions remain on D, quotient and evaluated physical fields; new arbitrary-family point actions/decompositions execute through public producers.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8905",
+      "title": "Generic maximum or honest bound.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Full32-domain bound remains22≤maximum≤30; one-family R_col generic maximum10 is proved by matching attained bound. Its universal field envelope has dimension18, not10.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P3"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Structured every-point upper certificates implemented. Full domain22<=maximum<=30, not an asserted maximum22. R_col achieves matching upper/lower10 and hence generic maximum10."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Full32-domain bound remains22≤maximum≤30; one-family R_col generic maximum10 is proved by matching attained bound. Its universal field envelope has dimension18, not10.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8906",
+      "title": "Exact degeneracy predicates.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "New ColourTheorem exposes the exact18x576 evaluated field-rank matrix for any admitted point. No irreducible parameter-component enumeration is claimed.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P4"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Exact sample ranks and sparse support equations are executable; determinantal nonvanishing/rank predicates stated without irreducible-component enumeration."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "New ColourTheorem exposes the exact18x576 evaluated field-rank matrix for any admitted point. No irreducible parameter-component enumeration is claimed.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8907",
+      "title": "Preregister support-rule packages.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "R_col preregistration retained; R_med still has no independent input-side definition, with no target-shaped replacement.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "R_col input-side definition and R_med admissibility test preregistered before favourable outputs; no posterior third package or field-count filter."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "R_col preregistration retained; R_med still has no independent input-side definition, with no target-shaped replacement.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8908",
+      "title": "Canonical colour-central projector.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual colour left/right central images and their commuting self-adjoint union projector retained.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P4"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Actual colour left/right central images checked as commuting metric-self-adjoint projections; union formula verified with its precise meaning."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Actual colour left/right central images and their commuting self-adjoint union projector retained.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8909",
+      "title": "Colour-conserving D subspace.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Complete one-family R_col inclusion20 and accepted factored family inclusion174 inside282 are executable; family factors independently reconstructed.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P4"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Complete colour-union residual has20 one-family coordinates and174 completed family-factor coordinates, with inclusion into old space and no stronger admission rule."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Complete one-family R_col inclusion20 and accepted factored family inclusion174 inside282 are executable; family factors independently reconstructed.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8910",
+      "title": "Colour-field consequence.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "New all-point envelope computed from every constrained basis direction; independent complete-span/action/Hom checks give four±3 weak copies in the complexified envelope plus a±6 singlet pair and no coloured irrep at any point. A single point has rank≤10, not envelope dimension18.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P4"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "Colour-union/cross-physical-support row systems proved equivalent; constrained generic witness has only colourless scalar types and upper10. No separately exported all-strata irreducible classification."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "New all-point envelope computed from every constrained basis direction; independent complete-span/action/Hom checks give four±3 weak copies in the complexified envelope plus a±6 singlet pair and no coloured irrep at any point. A single point has rank≤10, not envelope dimension18.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8911",
+      "title": "Charged-singlet/Majorana residuals.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Charged singlet±6 survives R_col; neutral invisible terms remain. Neither is removed by a posterior field-count admission rule.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P2"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P4"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Actual charged singlet with primitive charges+/-6 survives R_col; neutral two-real invisible kernel remains and is not removed by nonzero-D admission."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Charged singlet±6 survives R_col; neutral invisible terms remain. Neither is removed by a posterior field-count admission rule.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8912",
+      "title": "Weak alignment freedom.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Weak alignment is not selected by R_col: the existing misaligned8-real and aligned4-real alternatives remain admitted.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P6"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Actual admitted misaligned weak columns generate real8 under R_col, while old aligned point generates real4. No weak axis is selected by output."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Weak alignment is not selected by R_col: the existing misaligned8-real and aligned4-real alternatives remain admitted.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8913",
+      "title": "Common mediation map.",
+      "status": "CLOSED_UNDEFINED_RULE",
+      "assertion": "No independently specified pre-existing mediation map was supplied or recovered; R_med remains undefined, a permitted scoped outcome rather than a success producer.",
+      "mathematics": "UNDEFINED_INPUT_RULE_NO_POSITIVE_THEOREM",
+      "software": "NOT_APPLICABLE_UNDEFINED_MEDIATION_DOMAIN",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Explicitly permitted undefined-rule/dependence outcome, with actual old-aligned alternative kept distinct.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C5/C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_UNDEFINED_RULE",
+        "assertion": "No pre-existing interaction mediator/factorization diagram was identified from inspected representation intertwiners; R_med remains undefined, not replaced by a third rule."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_UNDEFINED_RULE",
+        "assertion": "No independently specified pre-existing mediation map was supplied or recovered; R_med remains undefined, a permitted scoped outcome rather than a success producer.",
+        "software": "NOT_APPLICABLE_UNDEFINED_RULE",
+        "verification": "Written bounded source/undefined-rule result; no positive arrow verification"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8914",
+      "title": "Factorization equations.",
+      "status": "CLOSED_UNDEFINED_RULE",
+      "assertion": "There are no R_med coefficient-image equations to implement on an undefined domain. The separately declared old aligned rule now has actual arbitrary-M3-family factorization/evaluation and rank-one/zero/invisible controls; it is not renamed mediation.",
+      "mathematics": "UNDEFINED_INPUT_RULE_NO_POSITIVE_THEOREM",
+      "software": "NOT_APPLICABLE_UNDEFINED_MEDIATION_DOMAIN",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Explicitly permitted undefined-rule/dependence outcome, with actual old-aligned alternative kept distinct.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C5/C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "No R_med coefficient image exists to solve. Old explicitly sourced aligned factorization is implemented separately with actual scalar comparison, not relabelled mediation."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_UNDEFINED_RULE",
+        "assertion": "There are no R_med coefficient-image equations to implement on an undefined domain. The separately declared old aligned rule now has actual arbitrary-M3-family factorization/evaluation and rank-one/zero/invisible controls; it is not renamed mediation.",
+        "software": "NOT_APPLICABLE_UNDEFINED_RULE",
+        "verification": "Written bounded source/undefined-rule result; no positive arrow verification"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8915",
+      "title": "Generated-family extension.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Complete accepted282 family expansion,174 colour inclusion, factored fields/gauge/charges and arbitrary-family aligned evaluator are implemented. Final independent reconstruction now matches the physical half-unit neutral convention and passes.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C5/C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "Extended colour support exactly through the accepted282 block-factor description to174. Complete family-wide fluctuation/factorization reconstruction was not implemented."
+      },
+      "completion_attempt_history": {
+        "status": "IMPLEMENTED_VERIFICATION_OPEN",
+        "assertion": "Implemented complete accepted282 family-factor expansion,174 colour inclusion, physical fields/gauge/charges and arbitrary four-matrix common-direction evaluator. Java passes; independent parameter reconstruction stops on its neutral seed normalization mismatch.",
+        "software": "IMPLEMENTED_JAVA_PASS_INDEPENDENT_OPEN",
+        "verification": "H1 Java29 PASS; independent stopped before this new section"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8916",
+      "title": "Actual scalar output.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual scalar image/comparison now exists for arbitrary family matrices: nonzero h and someY give real4, otherwise0; no invertibility/generic Y assumption. One-family R_col can still have real10.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C5/C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Actual one-family scalar images, conjugation and primitive charges computed. Old aligned common-direction rule has explicit real4 comparison; broader colour rule generically real10."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Actual scalar image/comparison now exists for arbitrary family matrices: nonzero h and someY give real4, otherwise0; no invertibility/generic Y assumption. One-family R_col can still have real10.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8917",
+      "title": "Zero and nongeneric branches.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Zero, invisible neutral, zero direction, all-zero matrices, rank-one Y, misalignment and unrestricted22 strata are retained and exercised.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C5/C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P6"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Zero, nonzero invisible, zero common direction, misalignment, charged singlet and real22 points remain admitted on their proper unchanged domains."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Zero, invisible neutral, zero direction, all-zero matrices, rank-one Y, misalignment and unrestricted22 strata are retained and exercised.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8918",
+      "title": "Necessity and sufficiency.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Scoped implication list is now explicit: R_col iff cross-union fields vanish; separate conservation follows only on solved domain; old alignment plus nonvanishing suffices for one doublet; colour support alone does not. No undefined-rule necessity or universal minimality claim.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C5/C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "R_col iff cross-union physical support vanishes on fixed lift; additional separate conservation follows there. Old aligned rule is sufficient for one doublet with nonvanishing. No complete necessity/minimality classification."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Scoped implication list is now explicit: R_col iff cross-union fields vanish; separate conservation follows only on solved domain; old alignment plus nonvanishing suffices for one doublet; colour support alone does not. No undefined-rule necessity or universal minimality claim.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8919",
+      "title": "Gauge/frame naturality.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Label-preserving frame covariance remains actual; new normalized/mixed factor-coordinate adapters transport metric/J/projectors rather than asserting fixed-metric GL symmetry.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P7"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Proved/implemented label-preserving GL frame covariance and actual domain/quotient gauge actions; GL equivalence not a new fixed-metric gauge symmetry."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Label-preserving frame covariance remains actual; new normalized/mixed factor-coordinate adapters transport metric/J/projectors rather than asserting fixed-metric GL symmetry.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8920",
+      "title": "Joint axiom scope.",
+      "status": "REUSED",
+      "assertion": "Original full AD150 stage is unchanged and obstructed at(A,J); weaker conditional finite constructions are not countermodels of its full conjunction.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P1"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P6"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "REUSED",
+        "assertion": "Retained actual stage-specific AD150 (A,J) family-line obstruction; no D-inclusive or A_LR redefinition and no inconsistent full-base countermodel."
+      },
+      "completion_attempt_history": {
+        "status": "REUSED",
+        "assertion": "Original full AD150 stage is unchanged and obstructed at(A,J); weaker conditional finite constructions are not countermodels of its full conjunction.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8921",
+      "title": "Rule-origin theorem.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Input support/factorization remain explicit unadopted additional model rules. No source q=1 implication has been added.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P6"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "R_col and old aligned factorization explicitly additional model rules; R_med undefined. No source entailment or q_source factorization implication asserted."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Input support/factorization remain explicit unadopted additional model rules. No source q=1 implication has been added.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8922",
+      "title": "Relative nonuniqueness witness.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual same-weaker-fibre aligned/misaligned/singlet/zero/invisible alternatives remain; the scope does not quantify over all unknown source axioms.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P6"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Same weaker fixed-lift fibre contains aligned/full22/neutral invisible alternatives; R_col fibre contains aligned/misaligned/singlet/zero alternatives. Relative scope only."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Actual same-weaker-fibre aligned/misaligned/singlet/zero/invisible alternatives remain; the scope does not quantify over all unknown source axioms.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8923",
+      "title": "Positive scalar theorem.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Written arbitrary-family common-direction proof and actual scalar comparison extend the old one-family theorem; no numerical Yukawa choice or genericity is an invariant-coupling-space premise.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Positive conditional theorem for the already declared old aligned-support factorization: h!=0 and someY!=0 gives one complex doublet; otherwise zero fields, neutral invisible coefficient arbitrary."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Written arbitrary-family common-direction proof and actual scalar comparison extend the old one-family theorem; no numerical Yukawa choice or genericity is an invariant-coupling-space premise.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8924",
+      "title": "Public scalar-support vertical slice.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Existing five POST_C3 operations and twelve additional real operations share the same registrar/builder/MathTool/typed graph, total34 nodes; no parallel framework.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Five new grouped operations registered through same Algebra/builder/MathTool/typed graph; actual transfer and invalid-input controls pass."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Existing five POST_C3 operations and twelve additional real operations share the same registrar/builder/MathTool/typed graph, total34 nodes; no parallel framework.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8925",
+      "title": "Axiom-level base.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Finite typed signature and explicit working/equipped algebra, metric/J/first-order/support/chirality/transport equations supplied in C1. This is not an invented complete axiomatization of every original source statement.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P1"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "Explicit B_work hierarchy and frozen-lift signature/equations written with historical source scopes. Full original CCDR axiom-level reconstruction not completed."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Finite typed signature and explicit working/equipped algebra, metric/J/first-order/support/chirality/transport equations supplied in C1. This is not an invented complete axiomatization of every original source statement.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8926",
+      "title": "Clause-specific proof dependencies.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual clause/parent structure now distinguishes bare coefficient-free v6 from optional neutral and global extensions, with retained/traded assumptions explicit.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Clause-specific actual dependency audit distinguishes mathematical input, old constructor ancestry and optional extensions; no erased-premise claim."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Actual clause/parent structure now distinguishes bare coefficient-free v6 from optional neutral and global extensions, with retained/traded assumptions explicit.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8927",
+      "title": "Fibre implication lemma.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Fixed operational history can be expanded by different admitted D in the explicitly weaker product/fibre signature; actual finite examples witness relative output nonconstancy.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P6"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Forgetful fixed-lift fibre lemma proves actual relative nonconstancy of D/scalar output; does not quantify over every source theory."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Fixed operational history can be expanded by different admitted D in the explicitly weaker product/fibre signature; actual finite examples witness relative output nonconstancy.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8928",
+      "title": "Full-base countermodel obligation.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "No all-core countermodel is claimed. The stronger unsupported universal non-entailment statement remains withdrawn.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P6"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Stronger full-core countermodel/non-entailment claim withdrawn; no failed search or missing call site used as model-theoretic proof."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "No all-core countermodel is claimed. The stronger unsupported universal non-entailment statement remains withdrawn.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8929",
+      "title": "Consistency and axiom-stage check.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Consistency/scope distinguishes the finite weaker extension from full obstructed AD150; no axiom stage is weakened and relabelled.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P1"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P6"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Weaker consistent fixed-lift base distinguished from obstructed full AD150 stage; prior scoped no-go retained."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Consistency/scope distinguishes the finite weaker extension from full obstructed AD150; no axiom stage is weakened and relabelled.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8930",
+      "title": "Natural-module versus natural-vector theorem.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "The SU2 minus-identity argument forbids a natural fixed nonzero fundamental vector, not natural scalar modules, orbits or parameterized families.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P6"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Minus identity in SU2 proves no natural fixed nonzero fundamental vector; does not obstruct natural module, invariant orbit or scalar family."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "The SU2 minus-identity argument forbids a natural fixed nonzero fundamental vector, not natural scalar modules, orbits or parameterized families.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8931",
+      "title": "Sequentiality versus tensor rank.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Operational q_source=1 is an explicit source assumption but no source-composition-to-D tensor-rank interface axiom is supplied. The product/fibre lemma has that weaker scope only; no source-to-alignment law is derived.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C1/C4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P6"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "Operational sequentiality separated from D tensor rank in the weaker signature. No new derivation of a source composition-to-operator rank/alignment law."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Operational q_source=1 is an explicit source assumption but no source-composition-to-D tensor-rank interface axiom is supplied. The product/fibre lemma has that weaker scope only; no source-to-alignment law is derived.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8932",
+      "title": "Independent central-character routes.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Independent trace/unimodular/integrated-character/faithful-kernel route runs without a generic fixed-law/active-M parent; final independent character/kernel checks pass. M0 does not inherit active-bilinear uniqueness.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "Actual unimodular trace route reused/calculated in new map independently of charge targets, but old operator ancestry remains. No minimal M0 constructor or active-M uniqueness promotion."
+      },
+      "completion_attempt_history": {
+        "status": "IMPLEMENTED_VERIFICATION_OPEN",
+        "assertion": "Independent lift-central trace/unimodular/integrated-character/faithful-kernel route implemented, retaining no fixed-law/active-M parent. M0 never receives generic-active-M uniqueness. Java passes; later independent checks were not reached.",
+        "software": "IMPLEMENTED_JAVA_PASS_INDEPENDENT_OPEN",
+        "verification": "H1 Java29 PASS; independent stopped before this new section"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8933",
+      "title": "Family role and independence.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Generated commonK3, actual invariant family coefficient factors and declared global-spurion/broken-family role are compatible; final invariant coupling checks pass. No gauged-family or triality theorem is asserted.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P4"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "Actual commonK3 and family-factor support compatibility retained; arbitrary coefficients remain parameters. No new full family symmetry/admission or gauged-family theorem."
+      },
+      "completion_attempt_history": {
+        "status": "IMPLEMENTED_VERIFICATION_OPEN",
+        "assertion": "Actual generated commonK3 and arbitrary invariant family coefficient spaces are explicit; global-spurion/broken-family role is a declared premise, not gauged-family or triality theorem. Independent coupling checks remain unreached.",
+        "software": "IMPLEMENTED_JAVA_PASS_INDEPENDENT_OPEN",
+        "verification": "H1 Java29 PASS; independent stopped before this new section"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8934",
+      "title": "Chirality/category premises.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Conventional left-Weyl/chiral-functor and conjugate-reality premise is explicit in the new request; opposite parabolic and Schur elimination are not mirror deletion.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Independent conventional Spin/Weyl, conjugate-reality and chiral matter-functor premises stated; no opposite-parabolic mirror removal inference."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Conventional left-Weyl/chiral-functor and conjugate-reality premise is explicit in the new request; opposite parabolic and Schur elimination are not mirror deletion.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8935",
+      "title": "Supported premise reductions.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual parent factorization removes legacy scalar-choice/fixed-law/active-M/full-heavy/v3-v5 ancestry from bare v6. Written reductions, Java1263-object/live-parent controls and final independent semantic/arithmetic checks pass; old alignment remains an explicit trade.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "No inherited structural premise eliminated in software. Supported maps and traded/retained rules distinguished; no universal minimal physical cut."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Real software prerequisite reductions now remove legacy scalar-choice/fixed coefficients/active-M/full-heavy/v3-v5 ancestry from bare v6. Old aligned factorization and equipped/chirality assumptions remain explicit trades/retentions; no universal physical premise minimum is claimed.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8936",
+      "title": "Core-relative theorem statement.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Strongest theorem is still conditional finite structural SM3 over the declared equipped/frozen/aligned/conventional premises, not native common-origin SM3.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P1"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Strongest new conclusion is B_work plus explicit equipped/frozen-lift/support premises conditional algebra, not a new native SM3/common-origin theorem."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Strongest theorem is still conditional finite structural SM3 over the declared equipped/frozen/aligned/conventional premises, not native common-origin SM3.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8937",
+      "title": "Actual source/equipped interface.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual oriented-A1/S104/native-Fock/exterior and generated-family interfaces are consumed, with their source/equipped status retained.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P8"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Inspected actual oriented-A1/S104 Fock/exterior comparison and generated-family source interfaces; provenance and extra equipped data retained."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Actual oriented-A1/S104/native-Fock/exterior and generated-family interfaces are consumed, with their source/equipped status retained.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8938",
+      "title": "Equipped implication squares.",
+      "status": "REUSED",
+      "assertion": "Original actual module/Lie-span comparison and generated six-sector evaluations are reused; no new S104 census or dimension-only substitute.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P8"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "REUSED",
+        "assertion": "Existing actual module/Lie-span comparison maps consumed from accepted source; no dimension-only replacement or repeated S104 census."
+      },
+      "completion_attempt_history": {
+        "status": "REUSED",
+        "assertion": "Original actual module/Lie-span comparison and generated six-sector evaluations are reused; no new S104 census or dimension-only substitute.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8939",
+      "title": "One bounded candidate arrow.",
+      "status": "SOURCE_BOUNDARY",
+      "assertion": "Exactly the one preregistered A1/comparison-to-exceptional route remains bounded: supplied data contain no source-to-target algebra/action signature.",
+      "mathematics": "MISSING_SOURCE_ARROW_NOT_A_UNIVERSAL_NO_GO",
+      "software": "NO_FAKE_SOURCE_PRODUCER",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Written exact source/category boundary; no positive source arrow or native induction claimed.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P8"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "SOURCE_BOUNDARY",
+        "assertion": "Exactly one A1/comparison-to-exceptional route frozen; no source-to-target algebra/action signature available from those inputs. No alternative envelope search."
+      },
+      "completion_attempt_history": {
+        "status": "SOURCE_BOUNDARY",
+        "assertion": "Exactly the one preregistered A1/comparison-to-exceptional route remains bounded: supplied data contain no source-to-target algebra/action signature.",
+        "software": "NO_FAKE_SOURCE_PRODUCER",
+        "verification": "Written bounded source/undefined-rule result; no positive arrow verification"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8940",
+      "title": "Actual map or scoped obstruction.",
+      "status": "SOURCE_BOUNDARY",
+      "assertion": "Module/Lie comparison alone is not an associative source-to-E8 algebra/action map. This specific missing-arrow/category boundary is not a universal no-go.",
+      "mathematics": "MISSING_SOURCE_ARROW_NOT_A_UNIVERSAL_NO_GO",
+      "software": "NO_FAKE_SOURCE_PRODUCER",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Written exact source/category boundary; no positive source arrow or native induction claimed.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P8"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "SOURCE_BOUNDARY",
+        "assertion": "Specified category/domain failure: module comparison is not an associative source-to-E8 map, and E8 was supplied as Lie target. No universal no-go inferred."
+      },
+      "completion_attempt_history": {
+        "status": "SOURCE_BOUNDARY",
+        "assertion": "Module/Lie comparison alone is not an associative source-to-E8 algebra/action map. This specific missing-arrow/category boundary is not a universal no-go.",
+        "software": "NO_FAKE_SOURCE_PRODUCER",
+        "verification": "Written bounded source/undefined-rule result; no positive arrow verification"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8941",
+      "title": "Naturality and family functor.",
+      "status": "SOURCE_BOUNDARY",
+      "assertion": "No undefined candidate arrow is assigned fake naturality/family-functor squares. Three source directions do not become generations by declaration.",
+      "mathematics": "MISSING_SOURCE_ARROW_NOT_A_UNIVERSAL_NO_GO",
+      "software": "NO_FAKE_SOURCE_PRODUCER",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Written exact source/category boundary; no positive source arrow or native induction claimed.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P8"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "SOURCE_BOUNDARY",
+        "assertion": "Undefined candidate arrow has no naturality/family-functor square to verify; triality directions not promoted to equivalent generations."
+      },
+      "completion_attempt_history": {
+        "status": "SOURCE_BOUNDARY",
+        "assertion": "No undefined candidate arrow is assigned fake naturality/family-functor squares. Three source directions do not become generations by declaration.",
+        "software": "NO_FAKE_SOURCE_PRODUCER",
+        "verification": "Written bounded source/undefined-rule result; no positive arrow verification"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8942",
+      "title": "Native induction obligation.",
+      "status": "SOURCE_BOUNDARY",
+      "assertion": "Native source base/successor/closure/flow induction remains unproved; AD229 and T8856/T8857 are preserved.",
+      "mathematics": "MISSING_SOURCE_ARROW_NOT_A_UNIVERSAL_NO_GO",
+      "software": "NO_FAKE_SOURCE_PRODUCER",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Written exact source/category boundary; no positive source arrow or native induction claimed.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P8"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "SOURCE_BOUNDARY",
+        "assertion": "Native source base/successor/closure/flow induction not proved; AD229 and T8856/T8857 preserved."
+      },
+      "completion_attempt_history": {
+        "status": "SOURCE_BOUNDARY",
+        "assertion": "Native source base/successor/closure/flow induction remains unproved; AD229 and T8856/T8857 are preserved.",
+        "software": "NO_FAKE_SOURCE_PRODUCER",
+        "verification": "Written bounded source/undefined-rule result; no positive arrow verification"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8943",
+      "title": "Bound the conclusion.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "One bounded source route is source-bound, not an all-CCDR impossibility; independent finite implementation proceeded without manufacturing it.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P8"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Bounded route outcome explicitly unproved/source-bound, not all-CCDR impossibility; remaining scalar work completed independently."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "One bounded source route is source-bound, not an all-CCDR impossibility; independent finite implementation proceeded without manufacturing it.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8944",
+      "title": "Public admission result.",
+      "status": "SOURCE_BOUNDARY",
+      "assertion": "No admission-success wrapper is exposed for a missing source map; authentic existing comparison operations remain.",
+      "mathematics": "MISSING_SOURCE_ARROW_NOT_A_UNIVERSAL_NO_GO",
+      "software": "NO_FAKE_SOURCE_PRODUCER",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Written exact source/category boundary; no positive source arrow or native induction claimed.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P8"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "SOURCE_BOUNDARY",
+        "assertion": "No supported new admission arrow exists to expose; no status-wrapper success producer was manufactured. Existing actual comparison operations retained."
+      },
+      "completion_attempt_history": {
+        "status": "SOURCE_BOUNDARY",
+        "assertion": "No admission-success wrapper is exposed for a missing source map; authentic existing comparison operations remain.",
+        "software": "NO_FAKE_SOURCE_PRODUCER",
+        "verification": "Written bounded source/undefined-rule result; no positive arrow verification"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8945",
+      "title": "Minimal actual mathematical contexts.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual typed LiftRequest, Frozen, LiftCharacters, CouplingRequest and MinimalRequest carriers implement sufficient mathematical contexts, not documentary aliases.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "Minimal sufficient contexts separated in written dependency table only; no complete minimal structural context carrier."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Actual typed LiftRequest, Frozen, LiftCharacters, CouplingRequest and MinimalRequest carriers implement sufficient mathematical contexts, not documentary aliases.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8946",
+      "title": "Real constructor factorization.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Shared constructLift core now serves both legacy and genuinely detached new paths; recursive1263-object and live old-parent-removal public controls passed.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "NOT_IMPLEMENTED",
+        "assertion": "Real constructor factorization removing legacy scalar/active-M/full-heavy/v4-v5 ancestry not implemented; no renamed wrapper claimed."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Shared constructLift core now serves both legacy and genuinely detached new paths; recursive1263-object and live old-parent-removal public controls passed.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8947",
+      "title": "Operator/scalar comparison proof.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "One-family and generated-family scalar comparisons and optional global v6 comparison are actual compatible maps, checked against all12 gauge-central actions by Java and the final independent driver.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P5"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "Actual old-aligned scalar-module comparison calculated; no new minimal structural-theorem comparison operation independent of legacy scalar ancestry."
+      },
+      "completion_attempt_history": {
+        "status": "IMPLEMENTED_VERIFICATION_OPEN",
+        "assertion": "New scalar-module comparison and optional v6/family scalar comparison execute on actual objects/all12 gauge-central actions. Java passes, independent comparison section unreached.",
+        "software": "IMPLEMENTED_JAVA_PASS_INDEPENDENT_OPEN",
+        "verification": "H1 Java29 PASS; independent stopped before this new section"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8948",
+      "title": "Actual charged-family structure.",
+      "status": "REUSED",
+      "assertion": "Actual generated charged-family representation/evaluation data reused, now consumed by bare v6 rather than inherited through v3-v5.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "REUSED",
+        "assertion": "Actual compatible charged-family representation/common-family data reused from C3; not recomposed from new minimal parents."
+      },
+      "completion_attempt_history": {
+        "status": "REUSED",
+        "assertion": "Actual generated charged-family representation/evaluation data reused, now consumed by bare v6 rather than inherited through v3-v5.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8949",
+      "title": "Characters,quotient and anomaly parent.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Independent-parent LiftCharacters and RepresentationResult produce the actual faithful Z6 characters and SU5/ordinary-Spin anomaly extension. Java controls and final independent cubic/AHSS/character arithmetic pass.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "NOT_IMPLEMENTED",
+        "assertion": "Independent character/faithful-kernel/anomaly parent factorization for a minimal theorem not implemented. Existing ordinary-Spin anomaly proof remains valid on its domain."
+      },
+      "completion_attempt_history": {
+        "status": "IMPLEMENTED_VERIFICATION_OPEN",
+        "assertion": "Independent LiftCharacters/RepresentationResult implement actual charges/faithful Z6 and shared SU5 cubic/Spin AHSS proof with new parents. Java controls pass; independent anomaly arithmetic unreached.",
+        "software": "IMPLEMENTED_JAVA_PASS_INDEPENDENT_OPEN",
+        "verification": "H1 Java29 PASS; independent stopped before this new section"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8950",
+      "title": "Couplings versus optional elimination.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual invariant gauge Hom lines tensor arbitrary M3 coefficient spaces (36 complex), with symmetric neutral space6 complex; numerical coefficients and optional elimination are not bare-v6 parents. Final independent Hom/Schur checks pass.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "Invariant coefficient freedom and optional elimination mathematically separated, but no new minimal coupling constructor without old full-heavy ancestry."
+      },
+      "completion_attempt_history": {
+        "status": "IMPLEMENTED_VERIFICATION_OPEN",
+        "assertion": "Invariant Hom lines tensor arbitrary M3 coefficient spaces and Sym2 neutral space are real new producers; no numerical Y/M or heavy parent required. Optional elimination is separate. Java passes, later independent arithmetic unreached.",
+        "software": "IMPLEMENTED_JAVA_PASS_INDEPENDENT_OPEN",
+        "verification": "H1 Java29 PASS; independent stopped before this new section"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8951",
+      "title": "Neutral/effective content cases.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Optional neutral extension uses the same Schur core for every supported r=0..3, retains light Y and48-r=45+(3-r) states; elimination is not projection or mirror removal.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Correct supported-rank particle count stated as3*15+(3-r); full16/optional15, projection/elimination/light interactions distinguished without replaying old rank producer."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Optional neutral extension uses the same Schur core for every supported r=0..3, retains light Y and48-r=45+(3-r) states; elimination is not projection or mirror removal.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8952",
+      "title": "Compatible-object composition.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Executable v6 composition enforces exact common lift/character/anomaly/scalar/coupling parents and exposes optional extensions. Actual Java object controls and complete affected independent validation pass.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "Actual clause-by-clause parent/access-path table delivered; no executable new compatible-object composition certificate."
+      },
+      "completion_attempt_history": {
+        "status": "IMPLEMENTED_VERIFICATION_OPEN",
+        "assertion": "Actual compatible-object minimal composition enforces exact common lift/character/anomaly/scalar/coupling parents, with visible optional extensions. Java passes; overall independent theorem gate open.",
+        "software": "IMPLEMENTED_JAVA_PASS_INDEPENDENT_OPEN",
+        "verification": "H1 Java29 PASS; independent stopped before this new section"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8953",
+      "title": "Versioned strongest theorem.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Version6 conditional structural theorem is implemented, publicly produced and covered by the completed focused gate. No native/common-origin/AD150/global-section or generic-active-M/full-heavy claim is added.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "NOT_IMPLEMENTED",
+        "assertion": "No version6 minimal constructor/theorem delivered. Version5 preserved; no removed-premise or native/AD150 promotion."
+      },
+      "completion_attempt_history": {
+        "status": "IMPLEMENTED_VERIFICATION_OPEN",
+        "assertion": "Version6 conditional structural result is implemented and publicly produced; no generic-active-M/full-heavy/native/AD150/global-section claim. Its complete independent gate is not passed.",
+        "software": "IMPLEMENTED_JAVA_PASS_INDEPENDENT_OPEN",
+        "verification": "H1 Java29 PASS; independent stopped before this new section"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8954",
+      "title": "Public structural producer.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Normal owner-qualified public v6 transfer, wrong/missing/native/support/unreachable/duplicate-registration and hidden-parent controls passed; twelve operations are not status stubs.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C2/C3"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "NOT_IMPLEMENTED",
+        "assertion": "No new minimal structural-composition registrar path or hidden-legacy-access controls delivered; not counted as a source boundary or positive theorem."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Normal owner-qualified public v6 transfer, wrong/missing/native/support/unreachable/duplicate-registration and hidden-parent controls passed; twelve operations are not status stubs.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8955",
+      "title": "New-rule frame covariance.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual normalized and general mixed6x6 site/family frames transport D/G/J/P/algebra and fresh3x3/3x6 laws. Both Java controls and final independent reconstructed frame/coefficient equations pass.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C6"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P7"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "Actual new-map/projector GL covariance implemented and all576 pointwise squares verified. Integration through every completed normalized/mixed-frame owner not implemented."
+      },
+      "completion_attempt_history": {
+        "status": "IMPLEMENTED_VERIFICATION_OPEN",
+        "assertion": "New family locus has actual normalized and general mixed6x6 factor frames, transported D/G/J/P/algebra and fresh3x3/3x6 law squares. Java passes; independent new-frame section unreached.",
+        "software": "IMPLEMENTED_JAVA_PASS_INDEPENDENT_OPEN",
+        "verification": "H1 Java29 PASS; independent stopped before this new section"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8956",
+      "title": "Descent on actual retained arrows.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Actual retained semilinear arrows/cells, normalized tensor-line/family maps and genuinely nonrational sqrt3 overlap in joined sqrt2/sqrt3 field act on the new locus. Final independent arrow/cell/point-defect checks pass.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C6"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P7"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "NOT_IMPLEMENTED",
+        "assertion": "Full new constrained-locus descent through all retained coefficient/internal overlap objects not implemented. No missing arrows filled by identity."
+      },
+      "completion_attempt_history": {
+        "status": "IMPLEMENTED_VERIFICATION_OPEN",
+        "assertion": "Actual original retained semilinear arrows/cells and normalized tensor-line/family maps act on the new factor locus; genuine sqrt3 family overlap joins existing sqrt2. Java passes; independent descent section unreached.",
+        "software": "IMPLEMENTED_JAVA_PASS_INDEPENDENT_OPEN",
+        "verification": "H1 Java29 PASS; independent stopped before this new section"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8957",
+      "title": "Global versus pointwise claim.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Every supplied new point is explicitly not a global section in these exports; locus closure, twisted-real semilinear and complex-chiral conventional presentation remain distinct.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C6"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P7"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Covariant constraint locus, global section and supplied point separated; ordinary-Spin retained domain only, no compulsory new backgrounds."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Every supplied new point is explicitly not a global section in these exports; locus closure, twisted-real semilinear and complex-chiral conventional presentation remain distinct.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8958",
+      "title": "Current public scope integration.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Current legacy-route v6=false export is explicitly route-local, not implementation census; separate completion export v6=6 is authoritative for new implementation. Historical v5/C3 records unchanged.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C6"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Active registrar/typed graph/structural-v4 descriptions distinguish generic characters from proved ordinary4D-Spin connected-Z6 representation anomaly including non-liftable bundles. V5/historical receipts unchanged."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Current legacy-route v6=false export is explicitly route-local, not implementation census; separate completion export v6=6 is authoritative for new implementation. Historical v5/C3 records unchanged.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8959",
+      "title": "Focused mathematical controls.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Thirteen new completion tests plus fourteen changed scalar tests and two selected affected old methods all pass, including rank-one, M0, parent graph and semilinear/joined-field controls.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C8"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "New map/kernel/quotient/support/scalar/frame/counterexample controls written before H and14 new tests pass after one scoped test-witness repair."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Thirteen new completion tests plus fourteen changed scalar tests and two selected affected old methods all pass, including rank-one, M0, parent graph and semilinear/joined-field controls.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8960",
+      "title": "Public/semantic negative controls.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Requested public/private-parent negative controls now exist and pass. Recursive inspection excludes nine legacy classes; live old fixture parents are temporarily removed during a normal public v6 call.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_JAVA_GATE_PASS",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Applicable existing Java controls/reached independent arithmetic or explicit written scoped proof; final evidence bindings distinguish these categories.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C8"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P9"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "PARTIAL",
+        "assertion": "Actual public registration, certificate, null/invalid support/frame/native controls pass. Requested minimal-v6 hidden-old-parent independence controls absent with that constructor."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Requested public/private-parent negative controls now exist and pass. Recursive inspection excludes nine legacy classes; live old fixture parents are temporarily removed during a normal public v6 call.",
+        "software": "IMPLEMENTED_JAVA_GATE_PASS",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8961",
+      "title": "Combined independent driver.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Combined independent driver is complete and passes12117 equations/57027 entries/22 semantic checks after correcting only the neutral seed convention; no assertion or tolerance was removed. Java identity evidence remains separate.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C8"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "One combined independent driver recomputes changed complete labelled map, kernel/quotient, support, sample one-form/field ranks, charged Homs and frame/registration equations; final categories recorded separately."
+      },
+      "completion_attempt_history": {
+        "status": "VALIDATION_FAILED",
+        "assertion": "Combined independent driver was implemented and executed, but failed at new neutral parameter reconstruction after11502 equations/49874 entries/7 semantics. It is not a complete passing certificate and has a known pending half-unit seed correction.",
+        "software": "INDEPENDENT_DRIVER_FAILED_KNOWN_NORMALIZATION_DEFECT",
+        "verification": "Actual H1 failure/blocked scopes, not PASS"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8962",
+      "title": "Static review and freeze.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "New checker-only continuation frozen at dacd5464 before F0; original H0/H1 freezes/failures preserved. Production/test/resources match H1 exactly; final records bind both evidence epochs.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C8"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Static source/control/input freeze committed before H. Correct owner order preserved, bounds/fixed labels and genuine v6 omission reviewed."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Implementation and controls frozen before H0; one grouped affected repair frozen before H1. Source/test/tool/input hashes and both failed epochs retained; no post-H1 source edits or acceptance waves.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8963",
+      "title": "One focused Maven invocation.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "H1 Java evidence remains29 selected tests passed after compiling1124 production/405 test sources. No new Maven invocation was needed: the new continuation changes only the checker and documentation, with identical Java/input trees.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C8"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json",
+        "docs/audit/session108/completion/exports/S108_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Initial focused Maven compiled1122 production/404 test sources; setup failed on one invalid witness, two selected old methods passed. No full suite."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Fresh H0 failed at main compilation; repaired H1 compiled1124 production/405 test sources and passed29 selected tests. No full suite/C3 cohort.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Relevant Java H1 controls and reached changed independent arithmetic as explicitly recorded"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8964",
+      "title": "One independent/semantic invocation.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "One fresh finalization independent invocation F0 passes12117 equations/57027 entries/22 semantics and reaches every previously unreached section. Historical blocked/failed receipts remain unchanged.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C8"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Initial independent invocation retained failed partial-export epoch after8205 successful equations/15308 entries; final affected rerun separately passes."
+      },
+      "completion_attempt_history": {
+        "status": "VALIDATION_FAILED",
+        "assertion": "H0 independent was blocked by absent exports; H1 failed after11502 equations/49874 entries/7 semantics. Later new sections were not reached; no inherited receipt is substituted.",
+        "software": "INDEPENDENT_DRIVER_FAILED_KNOWN_NORMALIZATION_DEFECT",
+        "verification": "Actual H1 failure/blocked scopes, not PASS"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8965",
+      "title": "One grouped affected-only repair.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Earlier grouped-repair allowance and failed H1 are preserved as historical outcomes. The explicit20:33 user continuation authorized the checker correction before a fresh gate; F0 passed without any subsequent repair or extra wave.",
+      "mathematics": "CONDITIONAL_FINITE_IMPLEMENTATION_PROOF_WITH_RECORDED_VERIFICATION_SCOPE",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C8"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json",
+        "docs/audit/session108/completion/INDEPENDENT_FAILURE_DIAGNOSIS_POST_C3.md"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Single grouped affected-only repair changes only misalignment fixture colour identity;14 new Java tests pass,2 unchanged methods reused; independent passes9006 equations/19979 entries/7 semantics."
+      },
+      "completion_attempt_history": {
+        "status": "VALIDATION_FAILED",
+        "assertion": "Single grouped repair was used. Java passes but independent does not; no second repair or rerun is authorized or claimed. Normalization diagnosis remains open finite verification work.",
+        "software": "INDEPENDENT_DRIVER_FAILED_KNOWN_NORMALIZATION_DEFECT",
+        "verification": "Actual H1 failure/blocked scopes, not PASS"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8966",
+      "title": "Reconcile72 assertions.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "All72 original IDs have complete task-specific outcomes:61 scoped closures,4 reused,2 undefined-rule outcomes and5 bounded source outcomes. No finite implementation or verification backlog remains; these are not72 positive physical derivations.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C8"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "All72 original new-task IDs individually reconciled with proof/software/premise/physical/verification states, including real partial/unimplemented obligations."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "All72 original IDs are individually reconciled by actual mathematical/software/premise/physical/verification states; implemented-but-not-fully-verified and failed-validation rows remain visibly open.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8967",
+      "title": "Commit compact results.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Verified checker/source bindings, compact passing receipt and final report/ledger/author/verification/handoff committed in the same owned project; final requested source ZIP, continuation patch and external manifest preserve both earlier deliveries.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C8"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Coherent source, controls, proofs, compact failed/passing receipts and delivery records committed; requested compact Maven-module source ZIP/patch prepared from Git archive, no build output or push."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Source/control/proof/failed-receipt and delivery records committed in the same owned project. Updated requested Git-archive module ZIP/continuation patch and external hash manifest preserve the first delivery.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    },
+    {
+      "task_id": "T8968",
+      "title": "Decisive continuous-run terminal.",
+      "status": "CLOSED_SCOPED",
+      "assertion": "Continuous finalization completes all applicable finite tasks and focused verification. Undefined R_med and bounded native-source outcomes remain explicit rather than fake code or physical proofs; original next pointerT8969 retained.",
+      "mathematics": "WRITTEN_SCOPED_ARGUMENT_NOT_FULL_CORE_ENTAILMENT",
+      "software": "IMPLEMENTED_OR_DOCUMENTED_WITH_COMPLETE_APPLICABLE_FOCUSED_VERIFICATION",
+      "premise": "Actual equipped/generated/frozen-lift data retained; R_col/old alignment are additional unadopted model rules; conventional chirality and global-spurion role explicit. See task-specific assertion.",
+      "physical": "CONDITIONAL_STRUCTURAL_ONLY; no nativeT3, full AD150, vacuum, masses or compactification promotion",
+      "verification": "Final F0 full affected independent PASS; Java29 PASS reused only on identical production/test/input trees. Written scope arguments retained.",
+      "proof_references": [
+        {
+          "path": "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+          "section": "C8"
+        },
+        {
+          "path": "docs/audit/session108/PROOFS_POST_C3.md",
+          "section": "P10"
+        }
+      ],
+      "evidence": [
+        "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/CONTRACT_AND_PROOFS_POST_C3.md",
+        "docs/audit/session108/completion/MAVEN_H1_POST_C3.json"
+      ],
+      "prior_partial_delivery": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Terminal distinguishes verified new finite mathematics from unfinished v6/integration, explicit support/admission extensions and compactification non-results; pointerT8969 retained."
+      },
+      "completion_attempt_history": {
+        "status": "CLOSED_SCOPED",
+        "assertion": "Continuous execution terminates honestly at the exhausted gate budget, not at a false all72 success. Remaining production producers are implemented; independent checker correction/revalidation, source/undefined-rule boundaries and nextT8969 are explicit.",
+        "software": "DOCUMENTARY_OR_REUSED_WITH_EXPLICIT_SCOPE",
+        "verification": "Written scoped proof/static record; no claim of a new independent physical theorem"
+      },
+      "requirement_outcome_complete": true,
+      "positive_native_derivation": false,
+      "final_verification_reference": "VERIFICATION_S108_POST_C3_FINAL.json"
+    }
+  ]
+}

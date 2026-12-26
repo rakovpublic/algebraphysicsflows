@@ -1,0 +1,192 @@
+{
+  "session": 108,
+  "phase": "POST_C3_FINAL",
+  "created_utc": "2026-12-26T20:39:05.587387+00:00",
+  "overall": "PASS_ALL_APPLICABLE_FINITE_IMPLEMENTATION_AND_FOCUSED_VERIFICATION",
+  "user_authorization": {
+    "sent_utc": "2026-12-26T20:33Z",
+    "request": "continue session 108 implementation until implement all tasks",
+    "scope": "New explicitly requested continuation after prior exhausted gate window; previous failures unchanged, not relabelled passes."
+  },
+  "independent": {
+    "status": "PASS",
+    "source_commit": "dacd54647a3ddae49155db37cbabeb38fff90a48",
+    "source_root_tree": "f06426912da69c19b60eae3538cc9e2b01e3d5f1",
+    "checker": {
+      "path": "tools/session108/independent_COMPLETION_POST_C3.py",
+      "sha256": "3ffe09a45d802b75a1e520588f84f584e9b6505f63c092854d19d02e9f3195aa"
+    },
+    "helpers": {
+      "tools/session108/independent_POST_C3.py": "62c7fc3d86f81db40c1156f2c3edd605f2c3c71d14de23f3dce307e0a7a203d1",
+      "tools/session107/continuation107.py": "dda4584ce2bf6e48688d981fb79b0a503ebbb8dc95fd4bfa1d886dc939462747",
+      "tools/session107/independent107.py": "c95d070468937f7936522de02d91936f2c16baeab416a92facaf668a734f4ae6"
+    },
+    "receipt": "docs/audit/session108/finalization/INDEPENDENT_F0_FINAL.json",
+    "receipt_sha256": "6aac481eabf57a0c39c9d5bf07f010d7075d35a938eedbdc6534387ad45b8a3b",
+    "counts": {
+      "equations": 12117,
+      "entry_comparisons": 57027,
+      "semantic_checks": 22,
+      "actual_parent_checks": 0
+    },
+    "new_invocations_this_continuation": 1,
+    "failures_this_continuation": 0,
+    "repair_after_this_gate": false,
+    "log_sha256": "6aac481eabf57a0c39c9d5bf07f010d7075d35a938eedbdc6534387ad45b8a3b",
+    "all_previously_unreached_sections_completed": true,
+    "scope": "Changed old scalar slice plus actual independent-parent v6, family realification/physical fields/couplings/optional Schur/new-locus frame-arrow-cell equations. Java actual identity/object-graph controls remain separate; no historical C3 block/root/geometry census replay."
+  },
+  "java": {
+    "status": "PASS_REUSED_IDENTICAL_PRODUCTION_TEST_INPUT_TREES",
+    "actual_execution_commit": "fa90d8c5e7dc29996d5e14b65ae72ef5e31b3725",
+    "actual_tests": 29,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "new_maven_invocations_this_continuation": 0,
+    "evidence": "docs/audit/session108/completion/MAVEN_H1_POST_C3.json",
+    "evidence_sha256": "4daaf506f303bbd4a0d3dfa50c9be6bd2ba9a6443e33e81f52228def398fb791",
+    "selection": "Session108CompletionTest,Session108PostC3Test,Session107ConstructionTest#registrationIdentityOrderDuplicateAndUnreachable+actualV4AndPriorPremisesRetained",
+    "new_completion_tests": 13,
+    "changed_POST_C3_tests": 14,
+    "affected_old_methods": 2,
+    "production_compiled": 1124,
+    "test_sources_compiled": 405,
+    "component_bindings": {
+      "groupimp/src/main/java": {
+        "java_tested": "6538f357d966a6d013aadce8d86e7710b50ca227",
+        "current": "6538f357d966a6d013aadce8d86e7710b50ca227",
+        "identical": true
+      },
+      "groupimp/src/test/java": {
+        "java_tested": "52805fdc29473bcfb1716b5b40256bd962337762",
+        "current": "52805fdc29473bcfb1716b5b40256bd962337762",
+        "identical": true
+      },
+      "groupimp/src/test/resources": {
+        "java_tested": "3921f0f4c60db97530449731a1677e5f794c4dce",
+        "current": "3921f0f4c60db97530449731a1677e5f794c4dce",
+        "identical": true
+      }
+    },
+    "note": "These29 tests were executed in the preserved H1 epoch, NOT rerun in this continuation. Only the Python checker and documentation changed."
+  },
+  "exports": {
+    "docs/audit/session108/completion/exports/S108_POST_C3.json": {
+      "bytes": 2084697,
+      "sha256": "661ffc41513ecf0d938f0d56f307ecfeae0233f5e64ed886b6ddcdb6f3b65dc7"
+    },
+    "docs/audit/session108/completion/exports/S108_COMPLETION_POST_C3.json": {
+      "bytes": 13230852,
+      "sha256": "bd7374eed2b3c4c619f0b61cbd07ae0f7ef8704b53feccb72f68081f4b28e5e3"
+    }
+  },
+  "inputs": {
+    "groupimp/src/test/resources/session108/C3_FROZEN_BASIS_POST_C3.tsv": "874b86717a904408b9e4ca5adaeecbca079a78755a94bce45c03d433b868a50c",
+    "groupimp/src/test/resources/session108/C3_ORBIT_FACTORS_POST_C3.tsv": "83497066ca3a7708b19b3c6ea67c5f1057312e8416d3378149a1c6de52a2e176",
+    "docs/audit/session107/continuation/exports/S107_CONTINUATION.json": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0"
+  },
+  "actual_parent_scope": {
+    "java_object_graph_count": 1263,
+    "legacy_classes_excluded": 9,
+    "live_old_parent_removal_public_transfer": "PASS",
+    "independent_actual_parent_count": 0,
+    "note": "Java actual-object/public-transfer controls are separate from independent serialized arithmetic;1263 is not a test count."
+  },
+  "historical_failed_epochs_preserved": [
+    "docs/audit/session108/FAILED_H0_POST_C3.json",
+    "docs/audit/session108/completion/FAILED_EPOCH_H0_POST_C3.json",
+    "docs/audit/session108/completion/INDEPENDENT_H0_BLOCKED_POST_C3.json",
+    "docs/audit/session108/completion/INDEPENDENT_H1_FAILED_POST_C3.json"
+  ],
+  "historical_delivery_records": [
+    "VERIFICATION_S108_POST_C3.json",
+    "VERIFICATION_S108_POST_C3_COMPLETION.json"
+  ],
+  "fix": {
+    "kind": "INDEPENDENT_RECONSTRUCTION_CONVENTION_ONLY",
+    "before": "neutral seed1",
+    "after": "neutral seed1/2 before star/J projection",
+    "production_changed": false,
+    "tolerance_relaxed": false,
+    "assertions_removed": false
+  },
+  "results": {
+    "v6": 6,
+    "family_dimension": 282,
+    "colour_family_dimension": 174,
+    "yukawa_complex_dimension": 36,
+    "family_sample_dimensions": {
+      "colour_general": 10,
+      "aligned": 4,
+      "zero": 0,
+      "invisible": 0,
+      "rank_one_Y": 4
+    },
+    "all_point_colour_envelope_dimension": 18,
+    "all_point_colour_charges": {
+      "singlet": {
+        "-6": 1,
+        "6": 1
+      },
+      "weak_doublet": {
+        "-3": 4,
+        "3": 4
+      },
+      "colour_antitriplet": {},
+      "colour_triplet": {},
+      "colour_weak_doublet": {},
+      "conjugate_colour_weak_doublet": {}
+    },
+    "nodes": 34
+  },
+  "legacy_changed_slice": {
+    "domain": 32,
+    "kernel": 2,
+    "visible": 30,
+    "full_upper": 30,
+    "label_operator_upper": 46,
+    "envelope": 30,
+    "colour_domain": 20,
+    "colour_family": 174,
+    "colour_upper": 10,
+    "samples": {
+      "aligned": 4,
+      "full22": 22,
+      "colour_general": 10,
+      "misaligned": 8,
+      "singlet": 2,
+      "invisible": 0,
+      "zero": 0,
+      "old_aligned_rotated": 4,
+      "old_aligned_zero_h": 0
+    }
+  },
+  "public_refresh": {
+    "count": 1,
+    "branch": "ccdr-derivation-audit",
+    "commit": "da17a8267c46614c89fbc15e8179af18eeefbf41",
+    "root": "11cb1e5a4f82b2e1941fcf27a8ad5eb110df7829",
+    "delta": "EMPTY"
+  },
+  "toolchain": {
+    "java": "Temurin 17.0.21.1+2",
+    "maven": "3.9.11",
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "maven_executable": "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "version_commands_passed": true,
+    "not_in_initial_PATH": true,
+    "binding": "Same already-discovered local toolchain; no new toolchain installation/refresh."
+  },
+  "unrun": [
+    "new Maven invocation (not needed for unchanged production/test/resources)",
+    "full suite or complete C3 cohort",
+    "fresh root/Levi/source-geometry campaign",
+    "complete32/282 first-order solve",
+    "dense96 carrier",
+    "irreducible polynomial-component search",
+    "GitHub refresh/push/CI"
+  ],
+  "known_finite_implementation_or_verifier_defects": [],
+  "physical_scope": "Conditional equipped/frozen/aligned/chiral/global-spurion structural theorem only; no support-rule core entailment, nativeT3, full AD150 solution, author adoption, vacuum or compactification formula."
+}

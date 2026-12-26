@@ -15,7 +15,7 @@ public final class Session107Theorem {
   public final String T1="B89_scoped plus supplied oriented A1; prior positive internal theorem consumed";
   public final String T2="Conditional revised-model SM3 plus fixed-law central reconstruction, bounded operator fluctuation theorem, intrinsic E8 maximal-parabolic admission and heavy/effective chart consequences";
   public final String T3="NOT_DERIVED: external E8/parabolic admission, indecomposable fermion functor, scalar or explicit bounded operator-support rule, independent conventional Spin/Weyl, determinant reduction and global/broken family spurions";
-  public final String qualifications="Old-neutral bilinear support is converse reconstruction. Full AD150 spectral conjunction obstructed. Quotient global/torsion anomaly not computed. Whole-diagram determinant-normalization extension not implemented here. No dynamical vacuum/coefficient selection.";
+  public final String qualifications="Old-neutral bilinear support is converse reconstruction. Full AD150 spectral conjunction obstructed. This v4 constructor has no global/normalization parents; later C3 producers establish the actual ordinary4D-Spin connected-Z6 representation anomaly including non-liftable bundles and whole-diagram normalization. This v4 result alone does not consume those proofs; excludes non-Spin/Spin-Z4/disconnected/gauged-family extensions. No dynamical vacuum/coefficient selection.";
   private Result(Request q){parents=q;}public boolean valid(){return parents.valid();}
  }
  public static Result compose(Request q){Session107TensorLaws.need(q!=null&&q.valid(),"actual compatible theorem request");return new Result(q);}

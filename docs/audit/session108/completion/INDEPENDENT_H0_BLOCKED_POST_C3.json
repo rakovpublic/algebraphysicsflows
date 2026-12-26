@@ -1,0 +1,11 @@
+{
+  "status": "FAILED",
+  "counts": {
+    "equations": 0,
+    "entry_comparisons": 0,
+    "semantic_checks": 0,
+    "actual_parent_checks": 0
+  },
+  "error": "[Errno 2] No such file or directory: '/tmp/ccdr-s108-completion/exports-H0/S108_POST_C3.json'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session108-post-c3-owned/tools/session108/independent_COMPLETION_POST_C3.py\", line 222, in <module>\n    try:out=main(legacy,completion,basis,factor,root)\n            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session108-post-c3-owned/tools/session108/independent_COMPLETION_POST_C3.py\", line 45, in main\n    old=B.main(legacy,basis,root);data=json.loads(completion.read_text());parts,blocks=B.read_basis(basis);pi=parts['pi'];g=parts['metric'][0];gi=B.inverse(g,32);J=parts['J'][0];P=B.cm(json.loads(legacy.read_text())['P_union']);gauges=[B.cm(x) for x in json.loads(legacy.read_text())['gauge']]\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session108-post-c3-owned/tools/session108/independent_POST_C3.py\", line 147, in main\n    data=json.loads(export.read_text());parts,blocks=read_basis(basis_path)\n                    ~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 788, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 772, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/tmp/ccdr-s108-completion/exports-H0/S108_POST_C3.json'\n"
+}

@@ -1,0 +1,213 @@
+{
+  "session": 108,
+  "phase": "POST_C3",
+  "overall": "PASS_NEW_FINITE_SLICE__OVERALL_PROMPT_PARTIAL",
+  "tested_source_commit": "b85712af89ae00da6173547cffe46492fb9024a9",
+  "tested_trees": {
+    "production": "39bd87e7e56e3b33862b3ff70b159938b2f9492e",
+    "tests": "189c10c96fbd4c1b706cf35a31a1e9a7b1a50bca",
+    "test_resources": "daf38b1f259c172a0392c58d927bdfadb77e0007",
+    "new_tools": "11a53da05ae7a4bd8cc5c65b2aef342bc13be0d0"
+  },
+  "public_refresh": {
+    "count": 1,
+    "branch": "ccdr-derivation-audit",
+    "commit": "da17a8267c46614c89fbc15e8179af18eeefbf41",
+    "root": "11cb1e5a4f82b2e1941fcf27a8ad5eb110df7829",
+    "delta": "EMPTY"
+  },
+  "toolchain": {
+    "java": "Temurin 17.0.21.1+2",
+    "maven": "3.9.11",
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "maven_executable": "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "version_commands_passed": true,
+    "not_in_initial_PATH": true
+  },
+  "historical_C3": {
+    "source": "5f17d9f218dd62cd627c898b013ade3f9724b57e",
+    "production": "1cc4afba3b89a6fb6681f82498ed5aea5b902791",
+    "tests": "b1a24c795519a8519e058226d352fe15c9ffc4d6",
+    "tools107": "96382676fae6e8ebfcfa5fa6b2ee2fc8b03e8d46",
+    "task_counts": {
+      "CLOSED_SCOPED": 82,
+      "REUSED": 2,
+      "SOURCE_BOUNDARY": 2
+    },
+    "rerun": false
+  },
+  "epochs": [
+    {
+      "epoch": "H0",
+      "status": "FAILED",
+      "record": "docs/audit/session108/FAILED_H0_POST_C3.json",
+      "maven": {
+        "tests": 3,
+        "failures": 0,
+        "errors": 1,
+        "skipped": 0,
+        "affected_old_methods_passed": 2
+      },
+      "independent_counts": {
+        "equations": 8205,
+        "entry_comparisons": 15308,
+        "semantic_checks": 0,
+        "actual_parent_checks": 0
+      },
+      "reason": "Out-of-domain single-colour test witness rejected before new tests; independent stopped on absent zero export from failed setup."
+    },
+    {
+      "epoch": "H1",
+      "status": "PASS_AFFECTED_ONLY_REPAIR",
+      "maven": {
+        "selector": "Session108PostC3Test",
+        "tests": 14,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "production_recompiled": false,
+        "test_source_files_compiled": 404,
+        "execution_classes": 1
+      },
+      "independent": {
+        "status": "PASS",
+        "counts": {
+          "equations": 9006,
+          "entry_comparisons": 19979,
+          "semantic_checks": 7,
+          "actual_parent_checks": 0
+        },
+        "input_sha256": "8f473b17413beedd02fe2580717265f40e06efa8a7f6be6f14886b845c731008",
+        "dimensions": {
+          "domain": 32,
+          "kernel": 2,
+          "visible": 30,
+          "full_upper": 30,
+          "label_operator_upper": 46,
+          "envelope": 30,
+          "colour_domain": 20,
+          "colour_family": 174,
+          "colour_upper": 10,
+          "samples": {
+            "aligned": 4,
+            "full22": 22,
+            "colour_general": 10,
+            "misaligned": 8,
+            "singlet": 2,
+            "invisible": 0,
+            "zero": 0,
+            "old_aligned_rotated": 4,
+            "old_aligned_zero_h": 0
+          }
+        },
+        "scope": "Changed labelled map/support/quotient/physical images/characters/frame equations and registration semantics only; Java actual-parent controls separate. No C3 block-kernel, historical equation, anomaly or geometry census replay."
+      },
+      "repair": "Only test witness replicated over three colour diagonals. Production and independent-driver bytes unchanged. No second repair wave."
+    }
+  ],
+  "unaffected_java_acceptance": {
+    "epoch": "H0",
+    "tests": 2,
+    "selector": "Session107ConstructionTest#registrationIdentityOrderDuplicateAndUnreachable+actualV4AndPriorPremisesRetained",
+    "status": "PASS_UNCHANGED_BYTES_REUSED"
+  },
+  "java_actual_parent_controls": {
+    "status": "PASS",
+    "individual_assertions_counted": false,
+    "methods": [
+      "realProductionParentsAndCertificateBinding",
+      "registrationTypedEdgesAndPublicNegativeControls",
+      "allLabelledFrameSquaresAndConstraintLocus",
+      "entireKernelAndVisibleQuotientReconstructTuple"
+    ],
+    "scope": "Actual normal ConcreteMathematics wiring, existing MathTool transfers, actual result references, pinned C3 matrix/certificate parents, missing registrar, duplicate registration, unreachable alias, null input and inadmissible support. Not full v6 hidden-dependency controls."
+  },
+  "independent_count_convention": "9006 equation assertions;19979 explicit sparse union-support entry comparisons, implicit zeros covered by support equality;7 source semantic assertions;0 simulated Java identity checks. Categories are not pooled.",
+  "input_bindings": {
+    "session": 108,
+    "phase": "POST_C3",
+    "baseline_commit": "da17a8267c46614c89fbc15e8179af18eeefbf41",
+    "baseline_root": "11cb1e5a4f82b2e1941fcf27a8ad5eb110df7829",
+    "inputs": [
+      {
+        "path": "uploads/RECOVERY_REPORT_S1_S107_C3.md",
+        "bytes": 16827,
+        "sha256": "51a371020b84617553edcc606e9fe83559c1eef0de468017e586f6062adcc42a"
+      },
+      {
+        "path": "uploads/DERIVATION_PLAN_AFTER_S107_C3.md",
+        "bytes": 10548,
+        "sha256": "675d2a02fc742a519163acc2351de6edb02827c1a1655f86462d131123e97e9f"
+      },
+      {
+        "path": "co-scientist-outputs/CCDR Standard Model derivation audit/LATEST_AUDIT_FOR_SESSION107_POST_C3.md",
+        "bytes": 11560,
+        "sha256": "363cc7864458d4341a3159850ebdf1a822d13ad07e66031cf6af18f40bcf2a76"
+      },
+      {
+        "path": "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION107_POST_C3_AUTHOR_CONTEXT.json",
+        "bytes": 89791,
+        "sha256": "7169101aa592dccb444c6952dba70468851ca79412b23dd2e1131eb0a5120708"
+      },
+      {
+        "path": "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION107_POST_C3_AUDIT_EVIDENCE.json",
+        "bytes": 18171,
+        "sha256": "51847827c9f5e59600ce488c92cf82cfcc24c11120765d52fd887ba36e4e9dc5"
+      }
+    ],
+    "c3_export_sha256": "a16a3e7276c98a4558d246c47d95aed40c2fda1f57e15aa079909de0524d72b0",
+    "completed_basis_tsv_sha256": "874b86717a904408b9e4ca5adaeecbca079a78755a94bce45c03d433b868a50c",
+    "production_gates_run": false
+  },
+  "export_sha256": "8f473b17413beedd02fe2580717265f40e06efa8a7f6be6f14886b845c731008",
+  "not_run": [
+    "Full repository suite, CI, push, historical 30-test replay, C3 620-equation replay",
+    "Complete frozen-lift first-order kernel recomputation (accepted basis consumed instead)",
+    "New E8/parabolic scans, geometry normalization replay, global-anomaly census",
+    "Minimal v6/no-old-parent constructor and its missing independence controls",
+    "Full new-locus transfer through every retained S106 normalized/mixed/semilinear overlap",
+    "Complete family-wide fluctuation classification on the full factored282 or retained174 parameters"
+  ],
+  "no_new_author_adoption": true,
+  "native_T3": false,
+  "AD150_joint": false,
+  "v6_implemented": false,
+  "inherited_premises_removed": [],
+  "source_bindings": [
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/Session107FluctuationMap.java",
+      "sha256": "eb1f91000c90947302549eed191565a7dc4aae42544f90e5c4b4930a65433f57"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/Session107OperatorFamily.java",
+      "sha256": "62649b6024de8b0334871167df885834651a261e8f7db6aaa85d124ba10720ec"
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRSession107Operations.java",
+      "sha256": "6e06ba1916d70d81e0bd3d43e027b2730d01da1fefee7ce73bc40a0300eb0033"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java",
+      "sha256": "2fb7831bc26ef770628bd9278f460c3f58e09f436a75696fad7a99358b18cb9e"
+    },
+    {
+      "path": "groupimp/src/test/java/mathematics/jordan/Session108PostC3Test.java",
+      "sha256": "a4b5267d3d929031f4e01838eceaa4e0c0467b2f453a219ec719c5ffc7370085"
+    },
+    {
+      "path": "tools/session108/independent_POST_C3.py",
+      "sha256": "5dfdece4d7a77439ff66256bf28e6375034a0543ac277b2914e818c98fb07dfe"
+    }
+  ],
+  "peer_heads_preserved": {
+    "session101": "36f25545803054f5606b344cca172b41d6883ff2",
+    "session101_v2": "a3c56d876d97cd6858869eede98dccc8f8bc13b5",
+    "session102": "1d0f3c4b738b326892a96597f17278a11a87027d",
+    "session103": "d314334fa363c62067216cbaab17ebeb9ac444e0",
+    "session104-sol61": "e844bb18f7e505bbc2a821f0bb91c487a564f148",
+    "session105-sol61": "c0f11395be135720364ae06cc338cff5b5cc5905",
+    "session106-sol61": "d8cf6ad7cd826444d3be794374cf7bdae45d7817",
+    "session107-sol61": "e9baa0e8daeb2227c385664e5f2a2bbe77c3c228"
+  },
+  "documentary_delivery_note": "Delivery docs/exports only follow the tested commit. Archive manifest separately binds final packaging commit without recursive self-hash."
+}
