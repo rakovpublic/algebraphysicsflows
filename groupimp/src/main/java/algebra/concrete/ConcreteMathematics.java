@@ -350,6 +350,7 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         equivariantBifurcation=new EquivariantBifurcationAlgebra(this); values.add(equivariantBifurcation);
         spectralTripleDeformation=new SpectralTripleDeformationAlgebra(this); values.add(spectralTripleDeformation);
         exceptionalLieRepresentation=new ExceptionalLieRepresentationAlgebra(this); values.add(exceptionalLieRepresentation);
+        CCDRSession106Operations.register(localCarrierDescent, exceptionalLieRepresentation, this); // post-E8: existing owners only
         equivariantIndex=new EquivariantIndexAlgebra(this,equivariantBifurcation); values.add(equivariantIndex);
         constrainedEvolutionEvents=new ConstrainedEvolutionEventAlgebra(this); values.add(constrainedEvolutionEvents);
         nativeLocalDynamics=new NativeLocalDynamicsAlgebra(this); values.add(nativeLocalDynamics);

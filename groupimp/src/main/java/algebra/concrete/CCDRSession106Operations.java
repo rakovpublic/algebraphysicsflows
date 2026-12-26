@@ -1,0 +1,110 @@
+package algebra.concrete;
+import algebra.imp.Algebra;
+import mathematics.jordan.*;
+import mathematics.topology.FiniteAlgebraFieldAction;
+
+/** Post-E8 lightweight registrar into the EXISTING local carrier owner. */
+public final class CCDRSession106Operations {
+ private CCDRSession106Operations(){}
+ public static final class Carriers {
+  public final EquivariantLocalCarrierDescentAlgebra owner;
+  public final ExceptionalLieRepresentationAlgebra exceptionalOwner;
+  public final Algebra<Session106Parabolic.Result> parabolics;
+  public final Algebra<Session106Forms.Result> alternatingForms;
+  public final Algebra<Session106Couplings.CovarianceRequest> covarianceInputs;
+  public final Algebra<Session106Couplings.Covariance> covariances;
+  public final Algebra<Session106Scalar.Result> scalars;
+  public final Algebra<Session106Couplings.TransportRequest> transportInputs;
+  public final Algebra<Session106Couplings.Transport> transports;
+  public final Algebra<Session106Couplings.Request> couplingInputs;
+  public final Algebra<Session106Couplings.Result> couplings;
+  public final Algebra<Session106Global.Request> globalInputs;
+  public final Algebra<Session106Global.Result> globals;
+  public final Algebra<Session106Global.TheoremRequest> theoremInputs;
+  public final Algebra<Session106Global.Theorem> theorems;
+  public final Algebra<Session106Generated.Request> generatedInputs;
+  public final Algebra<Session106Generated.Result> generated;
+  public final Algebra<Session106Descent.Request> descentInputs;
+  public final Algebra<Session106Descent.Result> descents;
+  public final Algebra<Session106Descent.ReframeRequest> reframeInputs;
+  public final Algebra<Session106Interactions.Request> interactionInputs;
+  public final Algebra<Session106Interactions.Result> interactions;
+  public final Algebra<Session106Higher.Request> higherInputs;
+  public final Algebra<Session106Higher.Result> higher;
+  public final Algebra<Session106Complements.Request> completionInputs;
+  public final Algebra<Session106Complements.Result> completions;
+  public final Algebra<Session106Interactions.TheoremRequest> theorem3Inputs;
+  public final Algebra<Session106Interactions.Theorem> theorems3;
+  public final Algebra<Session106Geometry.Request> geometryInputs;
+  public final Algebra<Session106Geometry.Result> geometries;
+  public final Algebra<Session106Geometry.SectionRequest> foldSectionInputs;
+  public final Algebra<Session106Geometry.Section> foldSections;
+  public final Algebra<Session106Lines.Request> lineInputs;
+  public final Algebra<Session106Lines.Result> lines;
+  public final Algebra<Session106Lines.GeneratedRequest> generatedLineInputs;
+  public final Algebra<Session106Lines.Generated> generatedLines;
+  public final Algebra<FiniteAlgebraFieldAction.PairFrameInput> frameInputs;
+  public final Algebra<FiniteAlgebraFieldAction.PairFrameResult> frames;
+  private Carriers(EquivariantLocalCarrierDescentAlgebra o,ExceptionalLieRepresentationAlgebra e,ConcreteMathematics m){
+   if(o==null||e==null||m==null||m.localCarrierDescent!=o||m.exceptionalLieRepresentation!=e||m.tannakianReconstruction==null||o.session106!=null)throw new IllegalStateException("S106 requires initialized existing Tannakian/local/E8 owners exactly once");owner=o;exceptionalOwner=e;
+   parabolics=o.carrier("ExternalE8ParabolicGenerators",Session106Parabolic.Result.class,"Actual graded Lie parent, brackets, derived quotient and D5/A2 action; no native induction",x->x!=null&&x.valid());
+   scalars=o.carrier("ColourFixedScalarFunctor",Session106Scalar.Result.class,"Actual normalized colour Casimir/projector/reality; X_scalar physical rule external",x->x!=null&&x.valid());
+   transportInputs=o.carrier("InducedCommonFamilyArrowInput",Session106Couplings.TransportRequest.class,"Actual E, ambient and normalized simple maps for all sectors",x->x!=null&&x.valid());
+   transports=o.carrier("InducedCommonFamilyArrow",Session106Couplings.Transport.class,"Calculated every-entry common-K arrow; preserves scalar normalization scope",x->x!=null&&x.valid());
+   couplingInputs=o.carrier("EvaluatedFamilyTensorInput",Session106Couplings.Request.class,"Actual compatible scalar and supplied common-K parents",x->x!=null&&x.valid());
+   couplings=o.carrier("EvaluatedFamilyTensors",Session106Couplings.Result.class,"Actual gauge/family bases and ambient Yukawa/Majorana evaluator; no mass prediction",x->x!=null&&x.valid());
+   globalInputs=o.carrier("CoefficientEdgeSectionInput",Session106Global.Request.class,"Separate actual transition, connection, frames and nonparallel coefficient section",x->x!=null&&x.valid());
+   globals=o.carrier("CoefficientEdgeSectionLaws",Session106Global.Result.class,"Calculated determinant, affine connection and coefficient section covariance",x->x!=null&&x.valid());
+   theoremInputs=o.carrier("StructuralTheoremV2Input",Session106Global.TheoremRequest.class,"Same actual T1/scalar/common-family parents; no generated-family coercion",x->x!=null&&x.valid());
+   theorems=o.carrier("StructuralTheoremV2",Session106Global.Theorem.class,"Positive conditional reduced-scalar and supplied-family tensor extension; T2/T3 not closed",x->x!=null&&x.valid());
+   frameInputs=o.carrier("PairFrameIsometryInput",FiniteAlgebraFieldAction.PairFrameInput.class,"Actual same-fibre pair and exact rational O4 map",x->x!=null&&x.valid());
+   frames=o.carrier("PairFrameNaturality",FiniteAlgebraFieldAction.PairFrameResult.class,"Actual both-duality/reflection, external right-action and octonion fold squares",x->x!=null&&x.valid());
+   alternatingForms=o.carrier("ActualAlternatingSingletForms",Session106Forms.Result.class,"Complete actual Hom-to-dual alternating projection and exact basis",x->x!=null&&x.valid());
+   covarianceInputs=o.carrier("ActualGlobalTrilinearInput",Session106Couplings.CovarianceRequest.class,"Actual ambient vectors, coefficient section and evaluated source/target parents",x->x!=null&&x.valid());
+   covariances=o.carrier("ActualGlobalTrilinearEvaluation",Session106Couplings.Covariance.class,"Evaluated ambient trilinear square on the supported same-simple-frame edge domain",x->x!=null&&x.valid());
+   generatedInputs=o.carrier("GeneratedParabolicFamilyInput",Session106Generated.Request.class,"Actual quotient and S89 comparison, not a copy count",x->x!=null&&x.valid());
+   generated=o.carrier("GeneratedParabolicFamily",Session106Generated.Result.class,"Calculated Clifford/S89 intertwiner and six actual quotient sectors",x->x!=null&&x.valid());
+   descentInputs=o.carrier("GeneratedFiniteDescentInput",Session106Descent.Request.class,"Actual heterogeneous finite presentation, explicit semilinear and Spin data",x->x!=null&&x.valid());
+   descents=o.carrier("GeneratedFiniteDescent",Session106Descent.Result.class,"Actual quotient-derived matter/scalar/K/Weyl arrows, signed cells and curved connection loops",x->x!=null&&x.valid());
+   interactionInputs=o.carrier("GeneratedInteractionInput",Session106Interactions.Request.class,"Actual generated descent and explicitly external field/symmetry rules",x->x!=null&&x.valid());
+   interactions=o.carrier("GeneratedInteractions",Session106Interactions.Result.class,"Actual gauge tensor-line characters, family coefficients and global evaluators",x->x!=null&&x.valid());
+   higherInputs=o.carrier("HigherGradeComparisonInput",Session106Higher.Request.class,"Same actual quotient/vector-scalar parents",x->x!=null&&x.valid());
+   higher=o.carrier("HigherGradeComparison",Session106Higher.Result.class,"Actual vector x dual-K evaluation; extra-symmetry selection obstruction retained",x->x!=null&&x.valid());
+   completionInputs=o.carrier("CompleteGeneratedActionInput",Session106Complements.Request.class,"Same actual descent, line and higher-grade diagram",x->x!=null&&x.valid());
+   completions=o.carrier("CompleteGeneratedAction",Session106Complements.Result.class,"Calculated full joint action/kernel, mixed anomalies and paired real/chiral accounting",x->x!=null&&x.valid());
+   theorem3Inputs=o.carrier("GeneratedStructuralTheoremV3Input",Session106Interactions.TheoremRequest.class,"Actual T1 and complete compatible generated diagram; no native-success flag",x->x!=null&&x.valid());
+   theorems3=o.carrier("GeneratedStructuralTheoremV3",Session106Interactions.Theorem.class,"Conditional finite StructuralSM3 on explicit external model premises; NOT native CCDR",x->x!=null&&x.valid());
+   geometryInputs=o.carrier("AssociatedGeometricFrameInput",Session106Geometry.Request.class,"Actual rational O4 source comparison, no sequential event invented",x->x!=null&&x.valid());
+   geometries=o.carrier("AssociatedGeometricFrame",Session106Geometry.Result.class,"Transported division fundamentals, associated algebraic pure pair and actual forgetting functors",x->x!=null&&x.valid());
+   foldSectionInputs=o.carrier("LocalFoldSectionInput",Session106Geometry.SectionRequest.class,"Actual regular/degenerate local raw pairs and supplied isometry comparisons",x->x!=null&&x.valid());
+   foldSections=o.carrier("LocalFoldSection",Session106Geometry.Section.class,"Calculated defect locus, regular axes and exact source-frame cells; no fallback axis",x->x!=null&&x.valid());
+   lineInputs=o.carrier("ActualFockLineInput",Session106Lines.Request.class,"Actual ordinary/charged/half-det Fock implementers and optional supplied vector section",x->x!=null&&x.valid());
+   lines=o.carrier("ActualFockLines",Session106Lines.Result.class,"Calculated vacuum and determinant characters, full sign-sensitive cocycles",x->x!=null&&x.valid());
+   generatedLineInputs=o.carrier("GeneratedLineInput",Session106Lines.GeneratedRequest.class,"Actual heterogeneous generated bundle, optional explicit square-root lifts and section",x->x!=null&&x.valid());
+   generatedLines=o.carrier("GeneratedLines",Session106Lines.Generated.class,"Actual vacuum/fundamental/family determinant lines and derived mu2 defects",x->x!=null&&x.valid());
+   reframeInputs=o.carrier("GeneratedFamilyReframeInput",Session106Descent.ReframeRequest.class,"Actual local GL(K) reidentifications, not a replacement ambient overlap",x->x!=null&&x.valid());
+   o.unary("generated-family-reframe",reframeInputs,descents,true,Session106Descent::reframe);
+   o.unary("generated-parabolic-family",generatedInputs,generated,true,Session106Generated::construct);
+   o.unary("generated-finite-descent",descentInputs,descents,true,Session106Descent::construct);
+   o.unary("generated-interactions",interactionInputs,interactions,true,Session106Interactions::construct);
+   o.unary("higher-grade-comparison",higherInputs,higher,true,Session106Higher::construct);
+   o.unary("complete-generated-action",completionInputs,completions,true,Session106Complements::construct);
+   o.unary("compose-structural-theorem-v3",theorem3Inputs,theorems3,true,Session106Interactions::compose);
+   o.unary("associated-geometric-frame",geometryInputs,geometries,true,Session106Geometry::construct);
+   o.unary("local-fold-section",foldSectionInputs,foldSections,true,Session106Geometry::section);
+   o.unary("actual-fock-lines",lineInputs,lines,true,Session106Lines::construct);
+   o.unary("generated-lines",generatedLineInputs,generatedLines,true,Session106Lines::generated);
+   o.unary("actual-singlet-alternating-forms",o.session105.forms,alternatingForms,true,Session106Forms::construct);
+   o.unary("evaluated-global-coupling",covarianceInputs,covariances,true,Session106Couplings::evaluateGlobal);
+   o.unary("parabolic-indecomposable-generators",e.algebra(),parabolics,true,Session106Parabolic::construct);
+   o.unary("colour-fixed-scalar",o.session105.scalars,scalars,true,Session106Scalar::construct);
+   o.unary("induced-family-transport",transportInputs,transports,true,Session106Couplings::induce);
+   o.unary("evaluated-family-tensors",couplingInputs,couplings,true,Session106Couplings::construct);
+   o.unary("coefficient-edge-section-laws",globalInputs,globals,true,Session106Global::construct);
+   o.unary("compose-structural-theorem-v2",theoremInputs,theorems,true,Session106Global::compose);
+   o.unary("pair-frame-naturality",frameInputs,frames,true,FiniteAlgebraFieldAction::pairFrame);
+   o.law("S106: external E8 parabolic is not native CCDR induction; SU3_F != SU3_C, U1_P != hypercharge. Ordinary alternating Lie bracket is not a symmetric left-Weyl Yukawa. Scalar fixed-point functor and independent Spin/Weyl choices are explicit premises; coefficient covariance is not parallelism.");
+  }
+ }
+ public static Carriers register(EquivariantLocalCarrierDescentAlgebra o,ExceptionalLieRepresentationAlgebra e,ConcreteMathematics m){Carriers c=new Carriers(o,e,m);o.session106=c;return c;}
+}

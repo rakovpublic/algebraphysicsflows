@@ -21,6 +21,8 @@ import java.util.Collections;
  */
 public final class EquivariantLocalCarrierDescentAlgebra extends ConcreteAlgebra<LocalCarrierAtlas> {
     public final CCDRSession105Operations.Carriers session105;
+    /** Initialized exactly once by the post-E8 registrar, never in this constructor. */
+    public CCDRSession106Operations.Carriers session106;
     private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.IndexCandidate> indexCandidates;
     private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.CandidateRequest> candidateBridgeInputs;
     private final Algebra<mathematics.topology.PhysicalCarrierBridgeCertificate.CandidateBoundary> candidateBoundaries;

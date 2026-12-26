@@ -1,0 +1,36 @@
+{
+  "session": 106,
+  "epoch": "C1_GROUPED_AFFECTED_VERIFIER_REPAIR_FROZEN",
+  "implementation_commit": "6cd4a462",
+  "C0": {
+    "maven": {
+      "tests": 31,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "accepted": true
+    },
+    "combined_independent": {
+      "accepted": false,
+      "exit": 1,
+      "affected_original": {
+        "passed": 11954,
+        "failed": 0
+      },
+      "continuation": "NO_ACCEPTANCE; execution exception before final receipt",
+      "exception": "TypeError: list object is not callable; global hom-loop variable map shadowed builtin used by eq and field arithmetic",
+      "exception_file_line": "tools/session106/completion106.py:81, called from line289"
+    }
+  },
+  "repair": {
+    "grouped_repair_number": 1,
+    "changed_files": [
+      "tools/session106/completion106.py"
+    ],
+    "change": "Rename two top-level Hom-basis loop variables from map to hom_map. No mathematical algorithm, assertion, export or Java byte changed.",
+    "prior_driver_sha256": "6226bd241503360b0d35f236f1a26d54953595b28156eac29bc36d400afa847e",
+    "repaired_driver_sha256": "b981c6634aec4c40a0f464bbe4803b8069a04ee191aa82f40638f973ba2d608f"
+  },
+  "affected_rerun": "Combined independent driver only. Java source/control hashes unchanged from accepted Maven C0; no additional Maven run needed.",
+  "verification_status": "COMMITTED_UNVERIFIED_REPAIR_PENDING_COMBINED_RERUN"
+}

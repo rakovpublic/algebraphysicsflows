@@ -1,0 +1,43 @@
+{
+  "session": 106,
+  "continuation_epoch": "C0_IMPLEMENTED_UNVERIFIED",
+  "baseline_delivery": "f61b17a9c5b2f60cab7c6a6ba7930edabaad4f40",
+  "verification_policy": "Deferred: static source inspection and repository metadata only before this freeze. No continuation compilation/tests/checkers/independent driver have run. One final focused Maven and one combined independent invocation; at most one grouped affected repair.",
+  "gate": {
+    "maven_selected_classes": [
+      "Session106ConstructionTest",
+      "Session106CompletionTest"
+    ],
+    "independent_driver": "tools/session106/completion106.py",
+    "scratch": "/tmp/ccdr-s106c",
+    "planned_repairs_max": 1
+  },
+  "files": {
+    "docs/audit/session106/ADMISSION.md": "c8c6c6516d9b269bd0764255bc5fe50aec6a5c0226e264ae8218d74e42368fee",
+    "docs/audit/session106/AUTHOR_DECISIONS_S106.json": "fd8c0cd8b6bf337c45aecd9843e4cb3a8cefbf0cf27f64ebed2b1081816e59a9",
+    "docs/audit/session106/COMPLETION_PROOF.md": "00e440e1a94f95382dabdc4674317df61d8522ff18040638b4e18566a293ddd0",
+    "docs/audit/session106/INPUTS.json": "7f8e691f23a66a43cfd7e296d5625e1209214dc893b0cb25a3a40d85174bcf9d",
+    "docs/audit/session106/SOURCE_CROSSWALK.md": "5c17fe213d33e178a07e24fb5d40c994c46e15b9d084f52c8ac0a6480e8794e9",
+    "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession106Operations.java": "68cbe3c9d6343eef60d20978e5d2680fc873c9e4ac5775c2a22b88107f90cbaa",
+    "groupimp/src/main/java/mathematics/jordan/ExteriorModuleFamily.java": "8a82b8e1dd8c24a1cf34457eb7b450ff2469b9c2bd30ac6785a910d1bb1bf237",
+    "groupimp/src/main/java/mathematics/jordan/Session106Complements.java": "13dcd26d6f8db3a72f73cff224c1a1cb3fe6a32a56ea24f89b92fc930d264927",
+    "groupimp/src/main/java/mathematics/jordan/Session106Couplings.java": "4c766fab496cadaa338f6b1bdf1e6db9c0a464f414052b1360ceaa01b86e2f6b",
+    "groupimp/src/main/java/mathematics/jordan/Session106Descent.java": "489a1630cefd47ab1b6b05b3409feff87ac729d4e92729086c8c9e7597e37ea6",
+    "groupimp/src/main/java/mathematics/jordan/Session106Forms.java": "52b97866b190c5452a46dc199eadcd02f59ca98894463aeebf4905163f3c42f0",
+    "groupimp/src/main/java/mathematics/jordan/Session106Generated.java": "3330193ca283c936bf47d8148a7db65c19731292d4d0894cc556ee0126d2a4f0",
+    "groupimp/src/main/java/mathematics/jordan/Session106Geometry.java": "362041629bfbdfc28103e1d37a69321e1db7454d0c653e5793c0dbb7fe978e07",
+    "groupimp/src/main/java/mathematics/jordan/Session106Global.java": "d180f2cd0b20f770959988478c08e47d7c08fe848651dcdd2b2673dbc8a34b49",
+    "groupimp/src/main/java/mathematics/jordan/Session106Higher.java": "0aaace26e0d75734a2c05a73bc26ded08ff28b6ec0d8bf4cf44ed7a86f9cc697",
+    "groupimp/src/main/java/mathematics/jordan/Session106Interactions.java": "6dc4ddab051099fee0cb1de7b34bd0ee931e09e0d059123c94c630fe0322c3f9",
+    "groupimp/src/main/java/mathematics/jordan/Session106Lines.java": "6647e5ff3479070fd6adcfb611b9960599c1774d29b3ec8cbae02d4a878bfe55",
+    "groupimp/src/main/java/mathematics/jordan/Session106Parabolic.java": "d4ea72b6a5a2f14565fdfc9634192faac72a42e94c7f4877ed31df4dab69bc84",
+    "groupimp/src/main/java/mathematics/jordan/Session106Scalar.java": "994a0b34337433166a9713d2f8a5f4ed170cd054c5356000671a5e3fcdd3cac8",
+    "groupimp/src/main/java/mathematics/jordan/Session106TypedGraph.java": "ecee61a5a690cc7a4301a0f7c2820785a6f3984313751da6abd90bf76b6ecb56",
+    "groupimp/src/test/java/mathematics/jordan/Session106CompletionTest.java": "a0f1ec747f13cf0d89059f3f2a6252cf91d3b9a259ca8c60c9070033dcabb4ac",
+    "groupimp/src/test/java/mathematics/jordan/Session106ConstructionTest.java": "7ce4d457e091c1675fa45532c002fd16fe7d813ea0c8959790212b5839e165db",
+    "tools/session106/completion106.py": "6226bd241503360b0d35f236f1a26d54953595b28156eac29bc36d400afa847e",
+    "tools/session106/independent106.py": "9838286de9cd17c06b0d7dfccd663be2df3a022c7e469b4a0b96254cd9692cb1",
+    "tools/session106/maven106.sh": "4eb21e4cfc652924458d643d5b4999681cdaed33b9c4666aa4a3842c9d858e94"
+  }
+}

@@ -1,0 +1,13 @@
+# S106 admission — frozen before quotient computation
+
+Base: public 37e1bbabaedf3585eb760572b0020ab10079aa81, root 9932fc0afbd8a779bc52b9d80784c7eb1acb6aae. One public fetch; no newer delta. Owned branch session106-sol61; worktree .worktrees/session106-owned. Sparse materialization excludes historical archives, not source from the Git object database. No peer worktree is altered.
+
+Admit ONE external complex E8 maximal-parabolic experiment: a maximal Levi containing the already relevant D5 factor, with complementary semisimple A2. Rationale: compatibility with the recovered internal Spin10, not a requested multiplicity. The admitted functor is the standard intrinsic indecomposable-generator functor n/[n,n], which is natural under Lie isomorphisms. Its physical identification as a fermion carrier is NOT native CCDR. Do not change this class/functor to fit a count. Display grading q(r)=r[5]+r[6]+r[7] acts on the existing S94 doubled orthogonal root coordinates, NEVER Kac/simple/Dynkin coordinates. Opposite grading is retained as conjugate complex chirality.
+
+Working source scope is B89_scoped + supplied oriented A1: X10; X22[I86]; X23b[I86]; Variant A author-interpolation X23a; X_TENSOR_alg[I88]; formal HC_P7; q_source=1 assumed. AD229 and AD230–237 unchanged. No new adoption or question allocated.
+
+Keep SU3_C inside Spin10 distinct from the parabolic A2/SU3_F action, and central U1_P distinct from U1_Y. The external quotient may yield an internal generated multiplicity only after its actual action is calculated; S89/S104 identification remains a separate map. Its gauged family anomaly must not be erased. Ordinary Lie antisymmetry cannot be substituted for the symmetric full internal tensor needed by a left-Weyl scalar bilinear.
+
+Other independent finite targets: induced family transport from actual supplied evaluations and normalized simple arrows; actual coefficient tensors and numerical evaluators; scalar colour Casimir kernel. Selecting S=V^SU3_C is an external scalar-carrier rule even when its projector is canonical. Independent conventional Spin/Weyl data, finite overlap presentation, and arbitrary supplied common K are explicit domain premises, not native selectors. Keep 16-state/full-vector T1; no T2/T3 closure from counts alone. Optional 15-state matter is not silently selected.
+
+Bounds: actual-action dimension/tensor <=64, Hom variables<=640, generator*variables<=32768. No dense 48->16 Hom, new root engine, broad scan, historical replay or intermediate compile/test/checker. Arithmetic exploration only for derivation; final acceptance deferred to Block H.

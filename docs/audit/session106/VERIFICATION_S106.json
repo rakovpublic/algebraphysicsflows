@@ -1,0 +1,170 @@
+{
+  "session": 106,
+  "updated_utc": "2026-12-26T02:36:53.808046+00:00",
+  "status": "PASS_DECLARED_FINITE_REVISED_MODEL_SCOPE; NATIVE_SOURCE_BOUNDARIES_RETAINED",
+  "implementation_freeze_commit": "6cd4a46263d1ff198ffcc6d56c806be3d6616f6a",
+  "repaired_verifier_commit": "69d93722dcb32b0adb15dffb109d62466b56e298",
+  "production_java_tree": "7fe701aad41b634f5d6999572c94a2bb515a746e",
+  "test_java_tree": "a941ef344cbf1d7884927fb500bc618686512f71",
+  "tools_tree_C1": "bdf0c2c974dc1ed5e16b2009af37993da7080a5c",
+  "pre_delivery_evidence_update_frozen_bytes_matched": true,
+  "post_gate_evidence_updates": "Report/ledger/handoff/verification, derived successor crosswalk, historical-proof banner and author execution-context only; governing decisions and all Java/test bytes unchanged. Original frozen input/evidence bytes remain in C0 commit.",
+  "maven": {
+    "invocations": 1,
+    "selector": "Session106ConstructionTest,Session106CompletionTest",
+    "tests": 31,
+    "continuation_tests": 18,
+    "affected_original_tests": 13,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "build_time": "6m34s",
+    "build_seconds": 394,
+    "implementation_commit": "6cd4a46263d1ff198ffcc6d56c806be3d6616f6a",
+    "command": "bash tools/session106/maven106.sh",
+    "scratch": "/tmp/ccdr-s106c",
+    "runtime": "cached Java17/Maven3.9.11; offline dependencies; compiler/test output only in /tmp"
+  },
+  "combined_independent": {
+    "invocations": 2,
+    "initial_C0": {
+      "accepted": false,
+      "exit": 1,
+      "affected_original": {
+        "passed": 11954,
+        "failed": 0
+      },
+      "continuation": "NO_ACCEPTANCE; execution exception before final receipt",
+      "exception": "TypeError: list object is not callable; global hom-loop variable map shadowed builtin used by eq and field arithmetic",
+      "exception_file_line": "tools/session106/completion106.py:81, called from line289"
+    },
+    "accepted_C1": {
+      "session": 106,
+      "continuation": true,
+      "accepted": true,
+      "modules": {
+        "affected_original": {
+          "exit_code": 0,
+          "checks": 11954,
+          "failed": 0
+        },
+        "continuation": {
+          "scalar_checks": 1187,
+          "matrix_equations": 959,
+          "entries_compared": 548007,
+          "failed": 0
+        }
+      },
+      "errors": [],
+      "exports": {
+        "BRACKETS.tsv": "00e47672aa14016d3cabdc8e38fd96e80ff2f6566360f86950b138ab24979968",
+        "COMPLETION_CONTEXT.json": "5380dcbd2c875bbf9b9cfe13c224c40741d5da41c46175fab62b18a7a2c24149",
+        "COMPLETION_MATRICES.jsonl": "f82daedbfcf29d01c0296469d85e42cea28cf75c0bd49e6b4cd47e38abaf489c",
+        "CONTEXT.json": "3b7675c24ad9870dd59d982131b5b261ec5423c26cb5bb1fb5a2eba2b7ca8237",
+        "GRADED.tsv": "4ab63daeb590ee34d0eb20264883e4e0687dd3725840b534576987145260e0cf",
+        "MATRICES.tsv": "c29fc36dabd28cd112540f37993c6756e9dbb9d4656823b52704210dabd28de1",
+        "ROOTS.tsv": "d919d8bbcf4e64426f152d67d3bbc6abf3e56734818a0372be5c6f04f509433c"
+      },
+      "scope": "exact independent Gaussian-multiquadratic arithmetic on exported matrices and scoped serialization/architecture; actual-parent identity and public transfer are Java controls"
+    },
+    "command": "python3 tools/session106/completion106.py /tmp/ccdr-s106c/exports /tmp/ccdr-s106c/INDEPENDENT_COMPLETION_C1.json"
+  },
+  "correction_groups": 1,
+  "repair_scope": {
+    "grouped_repair_number": 1,
+    "changed_files": [
+      "tools/session106/completion106.py"
+    ],
+    "change": "Rename two top-level Hom-basis loop variables from map to hom_map. No mathematical algorithm, assertion, export or Java byte changed.",
+    "prior_driver_sha256": "6226bd241503360b0d35f236f1a26d54953595b28156eac29bc36d400afa847e",
+    "repaired_driver_sha256": "b981c6634aec4c40a0f464bbe4803b8069a04ee191aa82f40638f973ba2d608f"
+  },
+  "epochs": [
+    {
+      "id": "C0",
+      "source_commit": "6cd4a46263d1ff198ffcc6d56c806be3d6616f6a",
+      "maven": "PASS31/31",
+      "combined_independent": "FAIL_EXECUTION_TYPEERROR; original11954PASS; no continuation acceptance"
+    },
+    {
+      "id": "C1",
+      "source_commit": "69d93722dcb32b0adb15dffb109d62466b56e298",
+      "maven": "C0_ACCEPTANCE_PRESERVED; JAVA_TEST_BYTES_UNCHANGED",
+      "combined_independent": "PASS; see separate counts"
+    }
+  ],
+  "exports": {
+    "BRACKETS.tsv": "00e47672aa14016d3cabdc8e38fd96e80ff2f6566360f86950b138ab24979968",
+    "COMPLETION_CONTEXT.json": "5380dcbd2c875bbf9b9cfe13c224c40741d5da41c46175fab62b18a7a2c24149",
+    "COMPLETION_MATRICES.jsonl": "f82daedbfcf29d01c0296469d85e42cea28cf75c0bd49e6b4cd47e38abaf489c",
+    "CONTEXT.json": "3b7675c24ad9870dd59d982131b5b261ec5423c26cb5bb1fb5a2eba2b7ca8237",
+    "GRADED.tsv": "4ab63daeb590ee34d0eb20264883e4e0687dd3725840b534576987145260e0cf",
+    "MATRICES.tsv": "c29fc36dabd28cd112540f37993c6756e9dbb9d4656823b52704210dabd28de1",
+    "ROOTS.tsv": "d919d8bbcf4e64426f152d67d3bbc6abf3e56734818a0372be5c6f04f509433c"
+  },
+  "verification_distinction": "Actual-parent identity/public transfer are Java controls. New exact arithmetic, matrix equations/entry comparisons, and serialized/static semantics have separately stated scopes and are not pooled into a theorem count.",
+  "unrun": [
+    "full suite",
+    "unrelated historical regression cohorts",
+    "CI",
+    "push",
+    "mutation campaign",
+    "native physical selector derivation"
+  ],
+  "historical_delivery": {
+    "commit": "f61b17a9c5b2f60cab7c6a6ba7930edabaad4f40",
+    "receipt": {
+      "session": 106,
+      "status": "PASS_FOCUSED_IMPLEMENTED_SCOPE_ONLY; FULL_PROGRAMME_PARTIAL",
+      "frozen_commit": "deffe326d47f42e6ac42f74ba7d3f13e44f8cdf7",
+      "production_java_tree": "0dddb49f1dca9cb5f4890bde88cb053690ca3759",
+      "test_java_tree": "c83e28743a969ca13dffce7ec8511a03c019707b",
+      "frozen_input_docs_tree": "939a5c1656f3857cd4cc141e399bee45ec95a2ab",
+      "tools_tree": "ae6d1d4b86f1604a0bbd4b12f75e7c001371ba93",
+      "maven": {
+        "invocations": 1,
+        "selector": "Session106ConstructionTest",
+        "tests": 13,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "test_seconds": "4.261",
+        "exit_code": 0,
+        "build_time": "4m58s",
+        "command": "bash tools/session106/maven106.sh",
+        "runtime": "Temurin17.0.21.1+2; Maven3.9.11; offline cache; isolated /tmp/ccdr-s106/build"
+      },
+      "independent": {
+        "invocations": 1,
+        "attempts": 11954,
+        "passed": 11954,
+        "failed": 0,
+        "exit_code": 0,
+        "command": "python3 tools/session106/independent106.py /tmp/ccdr-s106/exports /tmp/ccdr-s106/epoch1/independent.json"
+      },
+      "correction_groups": 0,
+      "failed_epochs": [],
+      "exports": {
+        "BRACKETS.tsv": "00e47672aa14016d3cabdc8e38fd96e80ff2f6566360f86950b138ab24979968",
+        "CONTEXT.json": "3b7675c24ad9870dd59d982131b5b261ec5423c26cb5bb1fb5a2eba2b7ca8237",
+        "GRADED.tsv": "4ab63daeb590ee34d0eb20264883e4e0687dd3725840b534576987145260e0cf",
+        "MATRICES.tsv": "c29fc36dabd28cd112540f37993c6756e9dbb9d4656823b52704210dabd28de1",
+        "ROOTS.tsv": "d919d8bbcf4e64426f152d67d3bbc6abf3e56734818a0372be5c6f04f509433c"
+      },
+      "verification_distinction": "Producer equations, exported independent arithmetic/semantics and Java actual-parent controls have different scopes; none proves native source selection",
+      "unrun": [
+        "full Maven suite",
+        "historical39/258/4293 replay",
+        "CI/push",
+        "all unfinished finite obligations explicitly listed in task ledger"
+      ]
+    },
+    "scope": "PRESERVED_HISTORY_NOT_SUBSTITUTE_FOR_CONTINUATION_ACCEPTANCE"
+  },
+  "native_induction": false,
+  "author_adoption": false,
+  "T2": "CONDITIONAL_REVISED_MODEL_STRUCTURAL_SM3",
+  "T3": "NATIVE_SOURCE_NOT_SUPPLIED_OR_ADOPTED",
+  "source_zip": "Recorded after final evidence commit to avoid self-referential archive/commit hash."
+}

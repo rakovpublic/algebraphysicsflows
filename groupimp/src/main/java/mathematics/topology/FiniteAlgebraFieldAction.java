@@ -5707,6 +5707,21 @@ public final class FiniteAlgebraFieldAction implements Serializable {
         }
         public boolean valid(){return first!=null&&second!=null;}
     }
+    /** S106 exact rational O(4) morphism, including orientation reversal. */
+    public static final class PairFrameInput implements java.io.Serializable {
+        public final FoldPairResult source; public final RationalMatrix isometry;
+        public PairFrameInput(FoldPairResult s,RationalMatrix q){if(s==null||!s.valid()||q==null||q.rows()!=4||q.columns()!=4||!q.transpose().multiply(q).equals(RationalMatrix.identity(4)))throw MathFailure.invalid("actual pair and rational O4 isometry required");source=s;isometry=q;}
+        public boolean valid(){return source!=null&&isometry!=null;}
+    }
+    public static final class PairFrameResult implements java.io.Serializable {
+        public final PairFrameInput parents;public final FoldPairResult target;
+        public final RationalMatrix embedded,opposite,external,octonion;
+        public final int orientation;
+        private PairFrameResult(PairFrameInput p,FoldPairResult t,RationalMatrix a,RationalMatrix b,RationalMatrix c,RationalMatrix d,int o){parents=p;target=t;embedded=a;opposite=b;external=c;octonion=d;orientation=o;}
+        public boolean valid(){return parents.valid()&&target.valid();}
+    }
+    private static RationalMatrix s106Bivector(RationalMatrix Q,int sourceSign,int targetSign){Rational[][][] s=s30Omega(sourceSign),t=s30Omega(targetSign);Rational[][] L=s30Z(3,3);for(int a=0;a<3;a++)for(int b=0;b<3;b++){RationalMatrix B=new RationalMatrix(t[a]).multiply(Q.multiply(new RationalMatrix(s[b])).multiply(Q.transpose()));Rational tr=Rational.ZERO;for(int i=0;i<4;i++)tr=tr.add(B.get(i,i));L[a][b]=tr.divide(Rational.of(-4));}return new RationalMatrix(L);}
+    public static PairFrameResult pairFrame(PairFrameInput p){if(p==null||!p.valid())throw MathFailure.invalid("pair frame morphism required");FoldPairResult s=p.source;RationalMatrix Q=p.isometry;int d=Q.determinant().signum();FoldPairResult t=foldPair(new FoldPairInput(Q.multiply(s.parents.first),Q.multiply(s.parents.second),d*s.parents.epsilon));RationalMatrix A=s106Bivector(Q,s.parents.epsilon,t.parents.epsilon),B=s106Bivector(Q,-s.parents.epsilon,-t.parents.epsilon),F=t.vectorToExternal.multiply(Q).multiply(s.vectorToExternal.transpose());if(!A.multiply(s.plus).equals(t.plus)||!B.multiply(s.minus).equals(t.minus))throw MathFailure.invalid("pair-frame projection naturality");RationalMatrix right=t.externalRightAxis.rightMultiplicationMatrix();if(!F.multiply(s.externalRightAxis.rightMultiplicationMatrix()).equals(right.multiply(F)))throw MathFailure.invalid("pair-frame right-module naturality");Rational[][] M=s30Z(8,8);M[0][0]=Rational.ONE;for(int i=0;i<3;i++)for(int j=0;j<3;j++)M[i+1][j+1]=A.get(i,j);for(int i=0;i<4;i++)for(int j=0;j<4;j++)M[i+4][j+4]=Q.get(i,j);RationalMatrix O=t.solderedToOctonion.multiply(new RationalMatrix(M)).multiply(s.solderedToOctonion.transpose());if(!O.multiply(new RationalVector(s.foldAxis.components().toArray(new Rational[0]))).equals(new RationalVector(t.foldAxis.components().toArray(new Rational[0]))))throw MathFailure.invalid("octonion fold-axis naturality");return new PairFrameResult(p,t,A,B,F,O,d);}
     public static final class FoldPairResult implements java.io.Serializable {
         private static final long serialVersionUID=1L;
         public final FoldPairInput parents;
