@@ -1,0 +1,44 @@
+{
+  "session": 111,
+  "epoch": "H0",
+  "utc": "2026-12-27T09:53:13.006439+00:00",
+  "source_commit": "8ba00abceb608c72804bf96476dedee9cf774c01",
+  "source_root": "c9217e13669f46e8ae2574e7e7055a3cb13ca249",
+  "components": {
+    "groupimp/src/main/java": "b3ac3ce10fedc4652d10e2f0ab949988568e903e",
+    "groupimp/src/test/java": "c23bfea34492bb9e47ed3d0fe2eb5615c5929781",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session111": "a671c029e2151515632f148bbe818b54da6fb586"
+  },
+  "files": {
+    "groupimp/src/main/java/mathematics/jordan/Session111TargetGrades.java": "7fc06bb849f8edf397d10e38bd340824a70fa4493c1eb0b703927b1bce294455",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession111Operations.java": "9688e06c04e6e0eef5e6d2b337707874ce5b6612141b6b81a3c5163c1a23d065",
+    "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": "8a5a1e1e9bddab8ac1b6ff16ad7b627d0bebe18f58b936697ad5ce980bd635db",
+    "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": "93f689859c4a2cbe2563ca3ca4870bf56345304745e76dc4599a6287b81d6aa8",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "94dfb3518f649f510b3e6fa504896dae15f3f5dec81c821a92dbd95904adf1c2",
+    "groupimp/src/test/java/mathematics/jordan/Session111TargetGradesTest.java": "d923d002c1a53aa3daf63c622e5276bc3111c54594c2d96381b9dbccf864fa5e",
+    "groupimp/src/test/java/mathematics/jordan/Session110PolarizationTest.java": "13c5785faf8619a92760d2cd83019c4949c4433022460082bad0e36aef4569f3",
+    "tools/session111/independent111.py": "47f5231b6da8ef458ef032f967295dbd80f855422f95484e1cde5206a494441a",
+    "docs/audit/session111/TARGET_GRADE_PROOF.md": "99c3d9da6a5edcefeb679370d2a823d6a5fe368a64066847ec0929bd4cd81582",
+    "docs/audit/session111/OWNERSHIP_AND_DEPENDENCIES.json": "2fd11b0be6c40b14a25f3f03d4a895688648b520796a8a6e78307dde86d51f7b"
+  },
+  "inputs": {
+    "CRITICAL_STRUCTURAL_SM_REFRAMING_S109.md": {
+      "status": "RECOVERED_AND_READ",
+      "path": "uploads/CRITICAL_STRUCTURAL_SM_REFRAMING_S109.md",
+      "sha256": "5176da5d943ba10ca1271e13a68babda47c18dc21f46791303ccc31fb743463c"
+    },
+    "SUGGESTION_TRIAGE_AFTER_S109.md": {
+      "status": "RECOVERED_AND_READ",
+      "path": "uploads/SUGGESTION_TRIAGE_AFTER_S109.md",
+      "sha256": "b5b330f55f9951725b09064c1d3e553526d46d3a1653261244b17bde8fd313ae"
+    }
+  },
+  "scope": "Target-side S106 grading, D5/A2 modules, target-only Hom spaces, external78 and root-unipotent inclusions/public paths; actual native source extension BLOCKED",
+  "maven_allowed": 1,
+  "independent_allowed": 1,
+  "grouped_repair_allowed": 1,
+  "no_intermediate_compilation_or_acceptance": true,
+  "no_baseline_tests": true,
+  "static_review": "git diff --check; inspected actual registration order and producers; source implementation reviewed before freeze"
+}

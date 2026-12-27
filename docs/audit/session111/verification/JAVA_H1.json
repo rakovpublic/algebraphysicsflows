@@ -1,0 +1,64 @@
+{
+  "epoch": "H1",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/ccdr-s111/build-H0",
+    "-Ds111.exports=/tmp/ccdr-s111/exports-H1",
+    "-Dtest=Session111TargetGradesTest",
+    "-DargLine=-Xmx2048m",
+    "test"
+  ],
+  "start": "2026-12-27T09:59:32.105070+00:00",
+  "source_commit": "fab0f63ae56a9603a5114b9e42c66451765919ca",
+  "scope": "all six new focused methods; H0 executed none; unchanged old heavy fixtures excluded",
+  "exit": 1,
+  "end": "2026-12-27T10:04:58.484744+00:00",
+  "log_sha256": "46326a0def5a4c9076966509fe49c065db7f59fbd485236d538a02ed3f0867c7",
+  "status": "FAILED",
+  "production_compiled": 1136,
+  "test_sources_compiled": 409,
+  "tests": 6,
+  "passed": 5,
+  "failures": 1,
+  "errors": 0,
+  "skipped": 0,
+  "cases": [
+    {
+      "name": "exactCenterAndDistinctCentralizers",
+      "status": "FAIL",
+      "message": "arrays first differed at element [0]; expected:<(2)+(0)i> but was:<(4)+(0)i>"
+    },
+    {
+      "name": "realPublicArchitectureAndPrivateIdentityControls",
+      "status": "PASS",
+      "message": null
+    },
+    {
+      "name": "integratedMixedInclusionsRetainEveryBracketAndEigenvalue",
+      "status": "PASS",
+      "message": null
+    },
+    {
+      "name": "allHomSpacesChiralityAndExactReconstruction",
+      "status": "PASS",
+      "message": null
+    },
+    {
+      "name": "fullTargetBracketsPairingAndReversal",
+      "status": "PASS",
+      "message": null
+    },
+    {
+      "name": "completeIntegerGradingAndActualModuleSupports",
+      "status": "PASS",
+      "message": null
+    }
+  ],
+  "xml_sha256": "c7f358b9fc8e1c764fb145246235129ed46e22136463a71318978ce9088646da",
+  "failure_diagnosis": "Test expected half of the actual S106 center; production solves and verifies the correct center. Hardcoded test and frozen pre-gate proof deliberately not repaired after allowance exhaustion.",
+  "unexecuted_in_failed_method": "All assertions after first center-array comparison; independent recomputation covers their mathematical center/centralizer scope.",
+  "actual_private_identity_and_public_path_controls": "realPublicArchitectureAndPrivateIdentityControls PASSED; no independent JSON claim of object identity"
+}

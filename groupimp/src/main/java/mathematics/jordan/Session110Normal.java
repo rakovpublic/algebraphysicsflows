@@ -43,6 +43,19 @@ public final class Session110Normal {
   /** Canonical point-evaluated normal-to-incidence square. The result is L-valued, not a physical interaction. */
   public List<RationalComplex[]> evaluate(List<RationalComplex[]> w){need(w!=null&&w.size()==vertices.size(),"factored vertex variations");List<RationalComplex[]> s=new ArrayList<>();for(int i=0;i<w.size();i++){Session110Polarization.checkSpinor(w.get(i));s.add(Qi.apply(vertices.get(i).beta,w.get(i)));}return Collections.unmodifiableList(s);}
   public List<RationalComplex[]> incidence(List<RationalComplex[]> w){return parent.parent.differential(evaluate(w));}
+  /** (delta beta)^*=beta^* delta^*, with the SAME S109 target-edge metric/domain. */
+  public List<RationalComplex[]> incidenceAdjoint(List<RationalComplex[]> edgeValues){List<RationalComplex[]> d=parent.parent.adjoint(edgeValues),out=new ArrayList<>();for(int i=0;i<vertices.size();i++)out.add(Qi.apply(Qi.adjoint(vertices.get(i).beta),d.get(i)));return Collections.unmodifiableList(out);}
  }
+ public static final class AdjointRequest implements java.io.Serializable {
+  public final Bundle parent;private final List<RationalComplex[]> values;
+  public AdjointRequest(Bundle p,List<RationalComplex[]> e){need(p!=null&&p.valid()&&e!=null,"actual normal bundle and target-edge cochain");parent=p;List<RationalComplex[]> z=new ArrayList<>();for(RationalComplex[] x:e){need(x!=null,"actual edge value");z.add(x.clone());}values=Collections.unmodifiableList(z);}
+  public boolean valid(){return parent.valid();}public List<RationalComplex[]> edgeValues(){List<RationalComplex[]> z=new ArrayList<>();for(RationalComplex[] x:values)z.add(x.clone());return Collections.unmodifiableList(z);}
+ }
+ public static final class Adjoint implements java.io.Serializable {
+  public final AdjointRequest parents;private final List<RationalComplex[]> values;
+  private Adjoint(AdjointRequest q){parents=q;values=q.parent.incidenceAdjoint(q.values);}
+  public boolean valid(){return parents.valid();}public List<RationalComplex[]> values(){List<RationalComplex[]> z=new ArrayList<>();for(RationalComplex[] x:values)z.add(x.clone());return Collections.unmodifiableList(z);}
+ }
+ public static Adjoint adjoint(AdjointRequest q){need(q!=null&&q.valid(),"actual adjoint request");return new Adjoint(q);}
  public static Bundle bundle(Session110Polarization.Result p){need(p!=null&&p.valid(),"actual native polarization parent");return new Bundle(p);}
 }

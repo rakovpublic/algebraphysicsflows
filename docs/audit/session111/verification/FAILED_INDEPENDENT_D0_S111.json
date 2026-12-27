@@ -1,0 +1,33 @@
+{
+  "status": "FAILED",
+  "error": "actual full source point",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/tools/session111/source_interaction111.py\", line 165, in <module>\n    try:r=run(a)\n          ~~~^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/tools/session111/source_interaction111.py\", line 152, in run\n    x=S.Matrix([S.Rational(z) for z in c['x']]);Y=cm(c['Y']);ds=raw(lin(As,x),Y);ck(pack(ds)==pack(unpack(c['raw'])),'actual full source point');ad=not any(R*x);ck(ad==c['admitted'],'actual source admission');inside=not fspan.rem(realpack(ds));ck(inside==c['full_admitted'],'whole-domain rather than selected-block membership')\n                                                                                 ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/tools/session111/source_interaction111.py\", line 13, in ck\n    if not b:raise AssertionError(s)\n             ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: actual full source point\n",
+  "counts": {
+    "identities": 258,
+    "entries": 210840,
+    "semantic": 962,
+    "private_parent_checks": 0
+  },
+  "run": {
+    "epoch": "D0",
+    "command": [
+      "python3",
+      "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/tools/session111/source_interaction111.py",
+      "--source",
+      "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned",
+      "--export",
+      "/tmp/ccdr-s111-ext/exports-D0/S111_SOURCE_INTERACTION.json",
+      "--freeze",
+      "/tmp/s111-ext/freeze-D0.json",
+      "--receipt",
+      "/tmp/ccdr-s111-ext/independent-D0.json"
+    ],
+    "start": "2026-12-27T12:10:05.663180+00:00",
+    "source_commit": "1c8531c6ad7fbf999b2abae2482a20bc6a96db3e",
+    "scope": "new native polarization/whole-D admission and universal family scalar pullback; historical independent280986 not rerun or pooled",
+    "exit": 1,
+    "end": "2026-12-27T12:10:13.030122+00:00",
+    "log_sha256": "30865a70c0e980f386016a9677bdc4302e5c43becd4d424655e3ca672738cd9b"
+  },
+  "repair_diagnosis": "Structural expression equality on generic complex coefficient products; expand exact Gaussian-rational entries. All prior258 tensor identities passed; no Java code changed."
+}

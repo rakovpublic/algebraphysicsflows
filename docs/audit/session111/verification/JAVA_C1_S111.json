@@ -1,0 +1,117 @@
+{
+  "status": "FAILED",
+  "counts": {
+    "tests": 13,
+    "passed": 12,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0
+  },
+  "classes": [
+    {
+      "class": "mathematics.jordan.Session111CompletionTest",
+      "methods": [
+        {
+          "name": "aActualNativeDegreeOneAndDegenerateStrata",
+          "status": "PASS",
+          "message": null
+        },
+        {
+          "name": "bActualNativeDegreeThreeAndRadicalRationalDescent",
+          "status": "PASS",
+          "message": null
+        },
+        {
+          "name": "cCompleteBroaderMixedNativeMaps",
+          "status": "PASS",
+          "message": null
+        },
+        {
+          "name": "dAllFreeCentralCoefficientsBothActionsAndDeltaRelations",
+          "status": "PASS",
+          "message": null
+        },
+        {
+          "name": "eActualIntegratedGroupsOrbitsAndImageQuotients",
+          "status": "PASS",
+          "message": null
+        },
+        {
+          "name": "fActualSignedAntilinearSourceAndTargetImageReversal",
+          "status": "PASS",
+          "message": null
+        },
+        {
+          "name": "gExistingOwnersTypedFailuresAndNoPhysicalPromotions",
+          "status": "ERROR",
+          "message": "mathematics.jordan.Session94Kato$Graph"
+        }
+      ],
+      "xml_sha256": "e7a9f9db061ad1fff135cf470a4412436578ff32c173e8cc01b76be12c21af42"
+    },
+    {
+      "class": "mathematics.jordan.Session111TargetGradesTest",
+      "methods": [
+        {
+          "name": "exactCenterAndDistinctCentralizers",
+          "status": "PASS",
+          "message": null
+        },
+        {
+          "name": "realPublicArchitectureAndPrivateIdentityControls",
+          "status": "PASS",
+          "message": null
+        },
+        {
+          "name": "integratedMixedInclusionsRetainEveryBracketAndEigenvalue",
+          "status": "PASS",
+          "message": null
+        },
+        {
+          "name": "allHomSpacesChiralityAndExactReconstruction",
+          "status": "PASS",
+          "message": null
+        },
+        {
+          "name": "fullTargetBracketsPairingAndReversal",
+          "status": "PASS",
+          "message": null
+        },
+        {
+          "name": "completeIntegerGradingAndActualModuleSupports",
+          "status": "PASS",
+          "message": null
+        }
+      ],
+      "xml_sha256": "d4927105972e9ef90a71639d82eac9f96997dce409ff1a19d3dac1f441a427c8"
+    }
+  ],
+  "diagnosis": "New final architecture method attempts Java serialization of the actual generated parent; a historical Session94Kato$Graph is not Serializable. Error occurs at the first serialization call. Six new native mathematics methods and all six target methods PASS. The failed method and every later assertion in it remain unexecuted; no postgate source/test repair or third wave.",
+  "unexecuted_in_failed_method": [
+    "serialized equal-array/different-native-parent equivalence rejection",
+    "remaining new-owner/late-derivative discovery assertions in that method",
+    "new-equivalence wrong-output-type and native-induction unreachable negative transfers",
+    "final branch-count/private-constructor assertions in that method"
+  ],
+  "other_actual_public_evidence": "New native branch, full-free-center, equivalence and reversal methods use the normal registered transfer and pass. TargetGrades realPublicArchitectureAndPrivateIdentityControls passes, including equal-array/different-parabolic-parent rejection, same owners, late-event chain and wrong/unreachable transfer controls. This is not a substitute for the unexecuted new native-parent adversary.",
+  "run": {
+    "epoch": "C1",
+    "command": [
+      "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+      "-o",
+      "-B",
+      "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+      "-Ds101.build.directory=/tmp/ccdr-s111-cont/build-C0",
+      "-Ds111.exports=/tmp/ccdr-s111-cont/exports-C1",
+      "-Dtest=Session111TargetGradesTest,Session111CompletionTest",
+      "-DargLine=-Xmx2048m",
+      "test"
+    ],
+    "start": "2026-12-27T11:15:45.266730+00:00",
+    "source_commit": "2d1898d14a712a7fb9cb3b21eb0f9a6b544e7940",
+    "scope": "13 new/directly affected methods only; no old fixture cohort",
+    "exit": 1,
+    "end": "2026-12-27T11:20:29.029115+00:00",
+    "log_sha256": "2b24a361da2087f4456dadb2241a9fa514b3ac3d4fdc2c5b9f03dd18256eba41"
+  }
+}

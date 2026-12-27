@@ -1,0 +1,27 @@
+{
+  "epoch": "C0",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/ccdr-s111-cont/build-C0",
+    "-Ds111.exports=/tmp/ccdr-s111-cont/exports-C0",
+    "-Dtest=Session111TargetGradesTest,Session111CompletionTest",
+    "-DargLine=-Xmx2048m",
+    "test"
+  ],
+  "start": "2026-12-27T11:05:16.961574+00:00",
+  "source_commit": "9a74d93eb0e1a7151ffd6330d6f21b25fd14cf44",
+  "scope": "13 new/directly affected methods only; no old fixture cohort",
+  "exit": 1,
+  "end": "2026-12-27T11:11:49.164957+00:00",
+  "log_sha256": "b7886e47a56e5ee761da4852383fb6d313556b6c9fe360b5196fba738b85aeb6",
+  "status": "FAILED_TEST_COMPILATION",
+  "tests_executed": 0,
+  "diagnosis": "missing mathematics.topology.FiniteAlgebraFieldAction import in new test; no production mathematical failure observed",
+  "log_compiled_counts": [
+    "1141",
+    "411"
+  ]
+}

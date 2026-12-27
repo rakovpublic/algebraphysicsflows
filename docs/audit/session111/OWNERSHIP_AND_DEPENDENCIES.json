@@ -1,0 +1,62 @@
+{
+  "session": 111,
+  "named_publication_refreshes": 1,
+  "publication_commit": "d93b29200fe9b15d2949d088723c6d9a4aefc17a",
+  "publication_root": "ac4fa8ba4475f0f8bd6e4137255cd62a800a554a",
+  "branch": "session111-sol61",
+  "owned_worktree": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned",
+  "locked": true,
+  "initial_capacity": {
+    "files": 16627,
+    "limit": 50000,
+    "estimated_full_checkout_files": 19175
+  },
+  "startup_interruption": {
+    "description": "Initial ordinary worktree expansion interrupted; Git rolled back worktree metadata and retained the assignment branch. Same branch resumed with no-checkout then sparse read-tree, not a new project or peer reset.",
+    "final_sparse_read_tree_exit": 0,
+    "initial_log_sha256": "0775f0435368eceec5245466d82a877f322d5979d1768ff07a3cccdc738c1ec4"
+  },
+  "peers_single_inspection": {
+    "S109": {
+      "head": "3cf310f163a3c81b8756a94ec9b77d00d141dd09",
+      "dirty": [
+        "CCDRSession109Operations.java",
+        "Session107TypedGraph.java",
+        "Session109SourceMultiplicity.java"
+      ],
+      "accepted_E0": false
+    },
+    "S110": {
+      "committed_code_inspected": "eec8e59ca306f1894cddf7c6b384bb6585ad7ebc",
+      "prior_static_code": "e9104a3d07d9628ec879990a8ac00320539a8d0b",
+      "committed_handoff_at_inspected_revision": "old partial H1 handoff, no compatible completed continuation release",
+      "independent_C1_launch_receipt": "source eec8e59c; exit0 completed09:24:06Z; not a committed delivered handoff",
+      "consumed": false
+    }
+  },
+  "no_dirty_source_copied_or_built": true,
+  "no_peer_edited_reset_unlocked_or_staged": true,
+  "no_ownership_transfer": true,
+  "main_cleanliness": "NOT_ASSERTED; initial main status scan timed out; no main build/stage",
+  "accepted_S110_scope": "public H1 polarization/normal/deformation only; not pair bridge or graded extension",
+  "blocked_dependency_status": "BLOCKED_BY_ACTIVE_OWNED_PREDECESSOR",
+  "toolchain": {
+    "java": "Temurin17.0.21.1",
+    "maven": "3.9.11",
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "m2": "/tmp/ccdr-java-toolchain/m2",
+    "PATH_default": "java and mvn not available on default PATH; explicit cached toolchain verified by mvn -v"
+  },
+  "attachments": {
+    "CRITICAL_STRUCTURAL_SM_REFRAMING_S109.md": {
+      "status": "RECOVERED_AND_READ",
+      "path": "uploads/CRITICAL_STRUCTURAL_SM_REFRAMING_S109.md",
+      "sha256": "5176da5d943ba10ca1271e13a68babda47c18dc21f46791303ccc31fb743463c"
+    },
+    "SUGGESTION_TRIAGE_AFTER_S109.md": {
+      "status": "RECOVERED_AND_READ",
+      "path": "uploads/SUGGESTION_TRIAGE_AFTER_S109.md",
+      "sha256": "b5b330f55f9951725b09064c1d3e553526d46d3a1653261244b17bde8fd313ae"
+    }
+  }
+}

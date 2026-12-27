@@ -1,0 +1,52 @@
+{
+  "epoch": "EXTENDED_D1",
+  "status": "STATIC_FROZEN_BEFORE_COMPILE",
+  "utc": "2026-12-27T12:11:35.178007+00:00",
+  "entry_commit": "128d47ad21fbd792f64bc6101d810e59b6e25266",
+  "source_commit": "ade6fc00a78d9016bf231b5c128095491759dfac",
+  "source_tree": "63685044f610210c9f32b57086dea12270801ae9",
+  "components": {
+    "groupimp/src/main/java": "3f574585357d62cbe659a547ee4e75e0cc6b195e",
+    "groupimp/src/test/java": "6b09df62111400209a8ba68dfb88dea418272c24",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session111": "3719cfb9e4851cf7c87a6eb183b893aae81127a4"
+  },
+  "files": {
+    "groupimp/src/main/java/mathematics/jordan/Session111SourceInteraction.java": "f4a8130638879d8534bc2a164157dd0ce508fe5519cf941f6cc05aa77a200887",
+    "groupimp/src/main/java/mathematics/jordan/Session110Polarization.java": "a4aaa717a397b32f32dda4abc53ada4f91508bcc4ed83b207c9695681cadedb1",
+    "groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java": "0631563e0fc9909dd60d8f39945cb4e5dae8bac7f41f39b2dc2efff0412c0cc5",
+    "groupimp/src/main/java/mathematics/jordan/Session110Graded.java": "d0b60fb31dd439049e9ae791ffe0e0dfc08ff6f2748c20bb060dbe43b3016ab4",
+    "groupimp/src/main/java/mathematics/jordan/Session111Equivalence.java": "f29d1f8c678b956b4f777c35e03bf92e561603d61d1dcbc22b26a61eef422335",
+    "groupimp/src/main/java/mathematics/jordan/Session111TargetGrades.java": "22fe85ab70f2fa9f7fd737bfc13fe6bd4f22347138c0ff20b6bd156ab23a2ad9",
+    "groupimp/src/main/java/mathematics/jordan/Session107Operator.java": "186251e7a532e670660bb92e775fdb3de050a668674951c8c92520fd0de71c95",
+    "groupimp/src/main/java/mathematics/jordan/Session107OperatorFamily.java": "31429c3a5d449d7d51dcead54438a7abad2188650bdfbb35e0932e7948d3f10d",
+    "groupimp/src/main/java/mathematics/jordan/Session108FamilyFluctuations.java": "fe7b9929e50dda2f091cd66f4f061bead5083fb00997282b025d33b1c0c863c3",
+    "groupimp/src/main/java/mathematics/jordan/Session109Selection.java": "841b860617e26bce54f569ed015d0d05258e42f87e7ba08017c6a6f5b6b80c4a",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "8f578a6f9325fd518a4d25545ffe4ceeaf58c468fd6d7d6442d52bc62520eb4a",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession111Operations.java": "41094700cb076da76b0173e6ed9c9178ffee29cb05ea098fb9ddd7a0ccbd0b08",
+    "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": "8a5a1e1e9bddab8ac1b6ff16ad7b627d0bebe18f58b936697ad5ce980bd635db",
+    "groupimp/src/test/java/mathematics/jordan/Session111CompletionTest.java": "997b3c9ef2e58b1e134edb7ffb8731d92230302ea17951f7e9174520970076ee",
+    "groupimp/src/test/java/mathematics/jordan/Session111TargetGradesTest.java": "68af586974d32c97648a7c8657426f95b1a128aa9cdef750d8e56c64ebae027d",
+    "groupimp/src/test/java/mathematics/jordan/Session111SourceInteractionTest.java": "74286eac45a855d88f5287fadcc46da19a2cdee3fe25c03b9361c4c7eb0705a8",
+    "groupimp/src/test/resources/session108/C3_FROZEN_BASIS_POST_C3.tsv": "874b86717a904408b9e4ca5adaeecbca079a78755a94bce45c03d433b868a50c",
+    "groupimp/src/test/resources/session108/C3_ORBIT_FACTORS_POST_C3.tsv": "83497066ca3a7708b19b3c6ea67c5f1057312e8416d3378149a1c6de52a2e176",
+    "tools/session111/source_interaction111.py": "d06b8666fed3f67727f784f40114293e23c8226a7bfbf278bf090da1143548af",
+    "docs/audit/session111/SOURCE_INTERACTION_PROOF_D111.md": "74dbdff476e4bb4a2bd294326ba8e478dde144abafd3ec8ff884ab21c2eabdf2",
+    "docs/audit/session111/EXTENDED_SCOPE_D111.json": "830b54acf29ef0ed0d64343effc7d35877d897839057f26f61ce01fccfb56e67",
+    "docs/audit/session111/AUTHOR_DECISIONS_S111.json": "ebd5baf9856874d2b4ed2b42361dce439703e0169ef9d4a8b762e4913d74e546"
+  },
+  "gate_plan": {
+    "java": "18 directly affected methods: Session111CompletionTest,Session111SourceInteractionTest,Session111TargetGradesTest",
+    "independent": "one source_interaction111 invocation, old independent C1 mathematics reused at immutable historical scope",
+    "remaining_grouped_repair": 0
+  },
+  "reused_unchanged_core": {
+    "groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java": "0631563e0fc9909dd60d8f39945cb4e5dae8bac7f41f39b2dc2efff0412c0cc5",
+    "groupimp/src/main/java/mathematics/jordan/Session110Graded.java": "d0b60fb31dd439049e9ae791ffe0e0dfc08ff6f2748c20bb060dbe43b3016ab4",
+    "groupimp/src/main/java/mathematics/jordan/Session111Equivalence.java": "f29d1f8c678b956b4f777c35e03bf92e561603d61d1dcbc22b26a61eef422335",
+    "groupimp/src/main/java/mathematics/jordan/Session111TargetGrades.java": "22fe85ab70f2fa9f7fd737bfc13fe6bd4f22347138c0ff20b6bd156ab23a2ad9"
+  },
+  "capacity": "Full visible nonhidden workspace16645 excluding apps, below50000; all build/cache under/tmp; count-tool truncation included hidden Git entries, no packing/deletion required.",
+  "repair": "Independent sparse pack canonical expansion only. Production/test/resources equal JavaD0; no Maven rerun.",
+  "java_components_unchanged": true
+}

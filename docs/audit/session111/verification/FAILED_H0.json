@@ -1,0 +1,28 @@
+{
+  "epoch": "H0",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/ccdr-s111/build-H0",
+    "-Ds111.exports=/tmp/ccdr-s111/exports-H0",
+    "-Dtest=Session111TargetGradesTest",
+    "-DargLine=-Xmx2048m",
+    "test"
+  ],
+  "start": "2026-12-27T09:53:54.930057+00:00",
+  "source_commit": "8ba00abceb608c72804bf96476dedee9cf774c01",
+  "scope": "S111 target-only six focused methods, not complete source-pair extension",
+  "exit": 1,
+  "end": "2026-12-27T09:57:05.271276+00:00",
+  "log_sha256": "8e1f0652f61f328b6bd71f415d8f12e9cf78f1a42c9877995fcaae48ffe9ce1a",
+  "status": "FAILED_COMPILATION",
+  "tests_executed": 0,
+  "errors": [
+    "Qi.mul(W,center) must be Qi.apply(W,center)",
+    "Qi.mul(B,c) must be Qi.apply(B,c)"
+  ],
+  "independent": "NOT_RUN_NO_EXPORT",
+  "allowance": "sole grouped repair now consumed"
+}

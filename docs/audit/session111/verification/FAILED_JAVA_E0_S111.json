@@ -1,0 +1,38 @@
+{
+  "epoch": "E0",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/ccdr-s111-e/build-E0",
+    "-Ds111.exports=/tmp/ccdr-s111-e/exports-E0",
+    "-Dtest=Session111CompletionTest,Session111SourceInteractionTest,Session111SourceReductionTest,Session111TargetGradesTest",
+    "-DargLine=-Xmx2048m",
+    "test"
+  ],
+  "source_commit": "9be46de5529c472014fe18cd7875ce82c871d0bf",
+  "start": "2026-12-27T12:59:32.177488+00:00",
+  "scope": "23 directly affected S111 methods; no broad old suite",
+  "exit": 1,
+  "end": "2026-12-27T13:03:52.061721+00:00",
+  "log_sha256": "61865467dcafe68e59958364c91f0534e2d558248d212fcf036e643c27bcf95f",
+  "status": "COMPILE_FAILED_BEFORE_TESTS",
+  "tests_executed": 0,
+  "test_compilation_reached": false,
+  "diagnostics": [
+    "[ERROR] COMPILATION ERROR : ",
+    "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java:[52,1046] not a statement",
+    "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java:[52,1052] ';' expected",
+    "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project groupimp: Compilation failure: Compilation failure: ",
+    "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java:[52,1046] not a statement",
+    "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java:[52,1052] ';' expected",
+    "[ERROR] -> [Help 1]",
+    "[ERROR] ",
+    "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+    "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+    "[ERROR] ",
+    "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
+    "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+  ]
+}

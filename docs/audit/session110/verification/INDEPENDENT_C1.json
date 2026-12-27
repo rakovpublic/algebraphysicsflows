@@ -1,0 +1,261 @@
+{
+  "status": "PASS",
+  "counts": {
+    "equations": 1196617,
+    "entry_comparisons": 859510,
+    "semantic_checks": 10,
+    "actual_parent_checks": 0
+  },
+  "scope": "S110 combined original and continuation exact tensor/normal/deformation/native-pair/graded/centralizer/restriction/declared-internal-reset arithmetic and semantics; no native physical closure",
+  "failures": [],
+  "export_sha256": "d1dcfa1afe911b91c8732f2acfa6c443f6c128602e9fc4faee68dc19a4b877f9",
+  "continuation": {
+    "export_sha256": "94f50b94bf2b95188678254760995a22bbf09d97c23542a1ce30695a03fd4fc3",
+    "triple_operator_comparisons": 2560,
+    "inner_relation_comparisons": 1280,
+    "same_grade_comparisons": 1200,
+    "cases": [
+      {
+        "contraction": "1",
+        "defects": [
+          0,
+          0,
+          0
+        ],
+        "fixed_D5": true
+      },
+      {
+        "contraction": "1",
+        "defects": [
+          0,
+          0,
+          0
+        ],
+        "fixed_D5": true
+      },
+      {
+        "contraction": "0",
+        "defects": [
+          0,
+          0,
+          0
+        ],
+        "fixed_D5": false
+      },
+      {
+        "contraction": "0",
+        "defects": [
+          512,
+          0,
+          0
+        ],
+        "fixed_D5": false
+      },
+      {
+        "contraction": "2",
+        "defects": [
+          512,
+          0,
+          0
+        ],
+        "fixed_D5": false
+      }
+    ],
+    "centralizer_dimension": 8,
+    "centralizer_Killing_rank": 8,
+    "restriction_real_rank": 32,
+    "reset_real_rank": 32,
+    "actual_object_parent_checks": 0,
+    "scope": "actual Java identities are separate; independent exported arithmetic is not object provenance"
+  },
+  "profiles": [
+    {
+      "complex": 0,
+      "vertices": 4,
+      "ranks": [
+        9,
+        35,
+        19,
+        26,
+        16
+      ]
+    },
+    {
+      "complex": 1,
+      "vertices": 4,
+      "ranks": [
+        13,
+        31,
+        25,
+        20,
+        6
+      ]
+    },
+    {
+      "complex": 2,
+      "vertices": 4,
+      "ranks": [
+        9,
+        35,
+        27,
+        18,
+        8
+      ]
+    },
+    {
+      "complex": 3,
+      "vertices": 4,
+      "ranks": [
+        12,
+        32,
+        31,
+        14,
+        1
+      ]
+    },
+    {
+      "complex": 4,
+      "vertices": 6,
+      "ranks": [
+        22,
+        44,
+        39,
+        6,
+        5
+      ]
+    },
+    {
+      "complex": 5,
+      "vertices": 8,
+      "ranks": [
+        30,
+        58,
+        31,
+        14,
+        27
+      ]
+    },
+    {
+      "complex": 6,
+      "vertices": 7,
+      "ranks": [
+        18,
+        59,
+        19,
+        26,
+        40
+      ]
+    },
+    {
+      "complex": 7,
+      "vertices": 4,
+      "ranks": [
+        14,
+        30,
+        30,
+        15,
+        0
+      ]
+    },
+    {
+      "complex": 8,
+      "vertices": 7,
+      "ranks": [
+        26,
+        51,
+        37,
+        8,
+        14
+      ]
+    },
+    {
+      "complex": 9,
+      "vertices": 6,
+      "ranks": [
+        21,
+        45,
+        33,
+        12,
+        12
+      ]
+    },
+    {
+      "complex": 10,
+      "vertices": 4,
+      "ranks": [
+        6,
+        38,
+        33,
+        12,
+        5
+      ]
+    },
+    {
+      "complex": 11,
+      "vertices": 4,
+      "ranks": [
+        9,
+        35,
+        27,
+        18,
+        8
+      ]
+    },
+    {
+      "complex": 12,
+      "vertices": 3,
+      "ranks": [
+        6,
+        27,
+        19,
+        26,
+        8
+      ]
+    },
+    {
+      "complex": 13,
+      "vertices": 7,
+      "ranks": [
+        18,
+        59,
+        27,
+        18,
+        32
+      ]
+    },
+    {
+      "complex": 14,
+      "vertices": 4,
+      "ranks": [
+        15,
+        29,
+        29,
+        16,
+        0
+      ]
+    },
+    {
+      "complex": 15,
+      "vertices": 5,
+      "ranks": [
+        20,
+        35,
+        35,
+        10,
+        0
+      ]
+    }
+  ],
+  "catalog": {
+    "vertices": 81,
+    "edges": 129,
+    "nonedges": 53
+  },
+  "independent_actual_parent_scope": "0: object identities/public path are tested privately in Java, not inferred from JSON",
+  "unrun": [
+    "E0 category",
+    "physical D map",
+    "native physical reset",
+    "full historical suites"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "epoch": "C0",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/ccdr-s110/build-C0",
+    "-Ds110.exports=/tmp/ccdr-s110/exports-C0",
+    "-Dtest=Session110PolarizationTest,Session110ContinuationTest",
+    "-DargLine=-Xmx2048m",
+    "test"
+  ],
+  "start": "2026-12-27T09:15:51.741885+00:00",
+  "source_commit": "e9104a3d07d9628ec879990a8ac00320539a8d0b",
+  "exit": 0,
+  "end": "2026-12-27T09:21:07.483618+00:00"
+}

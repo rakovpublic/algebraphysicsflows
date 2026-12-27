@@ -1,0 +1,15 @@
+{
+  "epoch": "C1",
+  "reason": "Independent parser collapsed legitimate16-by0 graded kernel to0-by0. Preserve explicit row/column shape, then retain all complete-kernel, rank, equation, bracket and Killing checks. Added explicit row-domain assertion.",
+  "source_parent": "e9104a3d07d9628ec879990a8ac00320539a8d0b",
+  "freeze_time": "2026-12-27T09:22:48.430279+00:00",
+  "production_java_changes": 0,
+  "java_test_changes": 0,
+  "java_gate": "C0 PASS13 tests,0 failures/errors/skips; no Java rerun because this is a verifier-only affected repair",
+  "independent_followup": "ONE full combined independent C1 invocation on C0 exports",
+  "additional_repair_allowance": 0,
+  "verifier_hashes": {
+    "tools/session110/independent110.py": "ac16568ad4954e1fd8aff7c5f05d8b9528c653446e075abc6ba02875c92c4110",
+    "tools/session110/continuation110.py": "ff86d2ff1030bca7c22791922f0a2586fd7ba9094fe9c8e23a06c935a5e0639d"
+  }
+}

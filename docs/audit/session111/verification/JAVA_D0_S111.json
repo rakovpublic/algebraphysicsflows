@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "tests": 18,
+  "passed": 18,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "classes": [
+    {
+      "class": "mathematics.jordan.Session111CompletionTest",
+      "methods": [
+        {
+          "name": "aActualNativeDegreeOneAndDegenerateStrata",
+          "status": "PASS"
+        },
+        {
+          "name": "bActualNativeDegreeThreeAndRadicalRationalDescent",
+          "status": "PASS"
+        },
+        {
+          "name": "cCompleteBroaderMixedNativeMaps",
+          "status": "PASS"
+        },
+        {
+          "name": "dAllFreeCentralCoefficientsBothActionsAndDeltaRelations",
+          "status": "PASS"
+        },
+        {
+          "name": "eActualIntegratedGroupsOrbitsAndImageQuotients",
+          "status": "PASS"
+        },
+        {
+          "name": "fActualSignedAntilinearSourceAndTargetImageReversal",
+          "status": "PASS"
+        },
+        {
+          "name": "gExistingOwnersTypedFailuresAndNoPhysicalPromotions",
+          "status": "PASS"
+        }
+      ],
+      "xml_sha256": "90be74d1ccaca75cf9cbecddebe6776539cbd9e35c11860c9924ef9e483ad323"
+    },
+    {
+      "class": "mathematics.jordan.Session111SourceInteractionTest",
+      "methods": [
+        {
+          "name": "aDerivedFullFirstOrderAdmissionAndNativeSymmetry",
+          "status": "PASS"
+        },
+        {
+          "name": "bActualFull282MorphismAndCompleteScalarImage",
+          "status": "PASS"
+        },
+        {
+          "name": "cNativeSpin10CounterWitnessNoSilentProjection",
+          "status": "PASS"
+        },
+        {
+          "name": "dSymmetricFamilySpurionCongruenceAndAllZeroStrata",
+          "status": "PASS"
+        },
+        {
+          "name": "eSameOwnerImmutabilityAndUnsupportedInputs",
+          "status": "PASS"
+        }
+      ],
+      "xml_sha256": "29412b9f5e64a3a1731385663f655e00708b6f64d238e733e0fd98b246d85506"
+    },
+    {
+      "class": "mathematics.jordan.Session111TargetGradesTest",
+      "methods": [
+        {
+          "name": "exactCenterAndDistinctCentralizers",
+          "status": "PASS"
+        },
+        {
+          "name": "realPublicArchitectureAndPrivateIdentityControls",
+          "status": "PASS"
+        },
+        {
+          "name": "integratedMixedInclusionsRetainEveryBracketAndEigenvalue",
+          "status": "PASS"
+        },
+        {
+          "name": "allHomSpacesChiralityAndExactReconstruction",
+          "status": "PASS"
+        },
+        {
+          "name": "fullTargetBracketsPairingAndReversal",
+          "status": "PASS"
+        },
+        {
+          "name": "completeIntegerGradingAndActualModuleSupports",
+          "status": "PASS"
+        }
+      ],
+      "xml_sha256": "d4e82236176181d9a7c4d115fd79fe0f72b5c41f1d81abcdb171273f32815e7f"
+    }
+  ],
+  "run": {
+    "epoch": "D0",
+    "command": [
+      "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+      "-o",
+      "-B",
+      "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+      "-Ds101.build.directory=/tmp/ccdr-s111-ext/build-D0",
+      "-Ds111.exports=/tmp/ccdr-s111-ext/exports-D0",
+      "-Dtest=Session111CompletionTest,Session111SourceInteractionTest,Session111TargetGradesTest",
+      "-DargLine=-Xmx2048m",
+      "test"
+    ],
+    "start": "2026-12-27T12:02:29.615507+00:00",
+    "source_commit": "1c8531c6ad7fbf999b2abae2482a20bc6a96db3e",
+    "scope": "18 directly affected methods; no historical full fixture suite",
+    "exit": 0,
+    "end": "2026-12-27T12:09:47.156821+00:00",
+    "log_sha256": "d4cc86327fc3479603a19aefa69c65183e142352e656cc323d229531368e49b6"
+  },
+  "private_parent_evidence": "Actual distinct valid generated targets through normal transfer, same arrays, rejection by actual parent identity; formerly unexecuted new-owner/late-derivative/negative transfer/private constructor controls now PASS."
+}

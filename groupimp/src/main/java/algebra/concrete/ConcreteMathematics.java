@@ -354,6 +354,7 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         CCDRSession107Operations.register(localCarrierDescent, exceptionalLieRepresentation, this); // post-S106: actual completed owners
         CCDRSession109Operations.structural(this); // structural only: event owners do not exist yet
         CCDRSession110Operations.structural(this);
+         CCDRSession111Operations.structural(this); // target-only, no predecessor takeover
         equivariantIndex=new EquivariantIndexAlgebra(this,equivariantBifurcation); values.add(equivariantIndex);
         constrainedEvolutionEvents=new ConstrainedEvolutionEventAlgebra(this); values.add(constrainedEvolutionEvents);
         nativeLocalDynamics=new NativeLocalDynamicsAlgebra(this); values.add(nativeLocalDynamics);

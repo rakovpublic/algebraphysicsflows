@@ -1,0 +1,50 @@
+{
+  "epoch": "CONTINUATION_C1",
+  "status": "STATIC_FROZEN_BEFORE_COMPILE",
+  "utc": "2026-12-27T11:15:16.735608+00:00",
+  "source_commit": "6ee41434dd767669e9e6be1d848b33c14f75cea9",
+  "source_tree": "a8ae1c47124bff8d4f32e5a4df9f7f7bb4efa8d5",
+  "components": {
+    "groupimp/src/main/java": "e5272929ace6c54e9ac71f070b4b72bed0fd8947",
+    "groupimp/src/test/java": "5b3ad077f3cb111b444e829a8ebc6fd5699ba3c5",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session111": "c1d162c92a906da58b51ec18ac85be64be658f59"
+  },
+  "files": {
+    "groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java": "0631563e0fc9909dd60d8f39945cb4e5dae8bac7f41f39b2dc2efff0412c0cc5",
+    "groupimp/src/main/java/mathematics/jordan/Session110Graded.java": "d0b60fb31dd439049e9ae791ffe0e0dfc08ff6f2748c20bb060dbe43b3016ab4",
+    "groupimp/src/main/java/mathematics/jordan/Session110Centralizer.java": "72fc2edeef5022465a870456d98160db06daeaca1c977be4f1aac717dcc8951b",
+    "groupimp/src/main/java/mathematics/jordan/Session111Equivalence.java": "f29d1f8c678b956b4f777c35e03bf92e561603d61d1dcbc22b26a61eef422335",
+    "groupimp/src/main/java/mathematics/jordan/Session111TargetGrades.java": "22fe85ab70f2fa9f7fd737bfc13fe6bd4f22347138c0ff20b6bd156ab23a2ad9",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "f310dfb3eeaa33b17736c42d10bb8b5f26cee5fdeb2d1564a34a9515ef266150",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession110Operations.java": "702ad5dcc9526f3762f3f2023c2e502b46090e6620bbcbe220863f799d75e6fa",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession111Operations.java": "fe5ca9a2e7e8014f995490d88beeee0993d60d874e26ddc9a02ed7f9acb31aa6",
+    "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": "8a5a1e1e9bddab8ac1b6ff16ad7b627d0bebe18f58b936697ad5ce980bd635db",
+    "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": "93f689859c4a2cbe2563ca3ca4870bf56345304745e76dc4599a6287b81d6aa8",
+    "groupimp/src/test/java/mathematics/jordan/Session111TargetGradesTest.java": "aa0cddcccdb175a320604a717466c5d2ccbc5a7963c5b0d601f0e7c731c26574",
+    "groupimp/src/test/java/mathematics/jordan/Session111CompletionTest.java": "5ab7e9b3f9b624acd7a6fa159ccd821535d52dd3efb3f98aaf8ed1a80c733e62",
+    "tools/session111/independent111.py": "be817774603125985dc26bf46ec916029e58f6402e8071b7de91192a6a16038a",
+    "tools/session111/native111.py": "87ba1e4e05f058001291086a325a876476f96009bceedd2624c39d0211fedd20",
+    "docs/audit/session111/COMPARISON_PROOF_C111.md": "9d448eaf923169189d9ba8dc6e03f1c8b7b907c418d744d4bd238eed4cc83964",
+    "docs/audit/session111/CONTINUATION_CONTEXT.json": "3ace08002943373fbd7d14f8c5bbe586c0575e0da218834fd9e927171f6411cc",
+    "docs/audit/session111/TARGET_GRADE_PROOF.md": "2def11a36f9a76d520e18502e9cadec47340cffe0fb0cbd0b6af1c24022ca050",
+    "docs/audit/session111/ERRATUM_CENTER_S111.md": "a0298ea6395b5d9e08f8bd15c0c59ea50fd84b1ddafce63bfc87b821b783391e",
+    "docs/audit/session111/AUTHOR_DECISIONS_S111.json": "ebd5baf9856874d2b4ed2b42361dce439703e0169ef9d4a8b762e4913d74e546",
+    "docs/audit/session110/SESSION110_HANDOFF.md": "561a4e78489cc70e0a6583e0e8c80799384b44ff2c5a9df9a9cabe5ab69b4429",
+    "docs/audit/session110/VERIFICATION_S110.json": "23cadfbeb4842c829f4d67f5e35514dee745f7c289b470a290306016e3db64de"
+  },
+  "inputs": {
+    "uploads/CRITICAL_STRUCTURAL_SM_REFRAMING_S109.md": "5176da5d943ba10ca1271e13a68babda47c18dc21f46791303ccc31fb743463c",
+    "uploads/SUGGESTION_TRIAGE_AFTER_S109.md": "b5b330f55f9951725b09064c1d3e553526d46d3a1653261244b17bde8fd313ae"
+  },
+  "accepted_handoff": "efb2c27d64d1b83cd9d04c39549c99cb0fe3c36c",
+  "gate_plan": {
+    "java": "Session111TargetGradesTest,Session111CompletionTest;13 methods written; no old fixture methods",
+    "independent": "One combined target+native+semantic invocation",
+    "remaining_grouped_repair": 0
+  },
+  "prior_epochs": "H0/H1/first ZIP remain preserved; do not pool their counters",
+  "ownership": "same locked S111 worktree; no peer dirty source, build or source modifications",
+  "repair": "ONE import-only test compilation repair; production and independent controls unchanged; Java C0 ran zero tests; no further repair authorized",
+  "production_unchanged": true
+}

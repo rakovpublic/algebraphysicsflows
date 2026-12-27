@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "epoch": "C0",
+  "counts": {
+    "tests": 13,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "classes": [
+    {
+      "class": "mathematics.jordan.Session110ContinuationTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "xml_sha256": "3749203a193c5a058ee89b2b7fe11b52175acdf1b648f71b46570174711c2982",
+      "cases": [
+        {
+          "name": "aNativeCliffordPairAndBothGrades",
+          "state": "PASS"
+        },
+        {
+          "name": "bActualUnitMixedZeroAndOrthogonalGradedEquations",
+          "state": "PASS"
+        },
+        {
+          "name": "cFullFactoredCentralizerNotDimensionRelabelling",
+          "state": "PASS"
+        },
+        {
+          "name": "dRestrictionActualNormalQuotientAndComposition",
+          "state": "PASS"
+        },
+        {
+          "name": "eAllCatalogNormalAdjointAndEnergyIdentity",
+          "state": "PASS"
+        },
+        {
+          "name": "fActualRegisteredBlockResetAdapterAndNegativeParents",
+          "state": "PASS"
+        },
+        {
+          "name": "gNormalPublicRegistrationOwnersAndWrongCategories",
+          "state": "PASS"
+        }
+      ]
+    },
+    {
+      "class": "mathematics.jordan.Session110PolarizationTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "xml_sha256": "e02068bcf39978e80bc2ddbaaff9100504911e16cff709aaa02c869271511cb5",
+      "cases": [
+        {
+          "name": "allActualDiagonalEdgeNonedgeAndDegenerateBranches",
+          "state": "PASS"
+        },
+        {
+          "name": "actualDeterminantalComplexQuotientAndStabilizer",
+          "state": "PASS"
+        },
+        {
+          "name": "lateExistingOwnerVelocityConeUnitProjective",
+          "state": "PASS"
+        },
+        {
+          "name": "actualTypedPairingTensorAndCovariance",
+          "state": "PASS"
+        },
+        {
+          "name": "normalExactnessPeirceAndRescaling",
+          "state": "PASS"
+        },
+        {
+          "name": "normalPublicPathsParentsAndNoPhysicalSuccess",
+          "state": "PASS"
+        }
+      ]
+    }
+  ],
+  "run": {
+    "epoch": "C0",
+    "command": [
+      "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+      "-o",
+      "-B",
+      "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+      "-Ds101.build.directory=/tmp/ccdr-s110/build-C0",
+      "-Ds110.exports=/tmp/ccdr-s110/exports-C0",
+      "-Dtest=Session110PolarizationTest,Session110ContinuationTest",
+      "-DargLine=-Xmx2048m",
+      "test"
+    ],
+    "start": "2026-12-27T09:15:51.741885+00:00",
+    "source_commit": "e9104a3d07d9628ec879990a8ac00320539a8d0b",
+    "exit": 0,
+    "end": "2026-12-27T09:21:07.483618+00:00"
+  },
+  "maven_log_sha256": "cf2ef05838ecbc6d688adf883f195954be0d95a849b17485167ee996e8b0f926",
+  "actual_parent_assertions": "Actual object-identity, same-owner registration and normal public transfer paths are tested in Java, not inferred from JSON; not separately counted."
+}

@@ -1,0 +1,15 @@
+{
+  "status": "FAILED",
+  "counts": {
+    "equations": 1162119,
+    "entry_comparisons": 567078,
+    "semantic_checks": 9,
+    "actual_parent_checks": 0
+  },
+  "scope": "S110 changed tensor/normal/determinantal constraints/action quotient only; no graded extension, reset, E0 or physical closure",
+  "failures": [
+    "Matrix size mismatch: (528, 16) * (0, 0)."
+  ],
+  "export_sha256": "d1dcfa1afe911b91c8732f2acfa6c443f6c128602e9fc4faee68dc19a4b877f9",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session110-sol61-owned/tools/session110/independent110.py\", line 162, in <module>\n    receipt['continuation']=verify(args.continuation_export,d,need,eq,mat,sparse,pivots,gamma,spin)\n                            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session110-sol61-owned/tools/session110/continuation110.py\", line 96, in verify\n    Q=S.SparseMatrix(rows);eq(Q,fm(piece['equations']),'all graded centralizer equations independently reconstructed');eq(Q*K,S.zeros(Q.rows,K.cols),'computed centralizer vectors annihilate all32 source generators');need(Q.rank()+K.cols==len(gs) and K.rank()==K.cols,'complete graded kernel, not just found vectors');basisvec.extend([vec(gs,K,j) for j in range(K.cols)]);dim+=K.cols\n                                                                                                                          ~^~\n  File \"/opt/cos/kernel/lib/python3.14/site-packages/sympy/core/decorators.py\", line 118, in binary_op_wrapper\n    return func(self, other)\n  File \"/opt/cos/kernel/lib/python3.14/site-packages/sympy/matrices/matrixbase.py\", line 2819, in __mul__\n    return self.multiply(other)\n           ~~~~~~~~~~~~~^^^^^^^\n  File \"/opt/cos/kernel/lib/python3.14/site-packages/sympy/matrices/matrixbase.py\", line 2846, in multiply\n    raise ShapeError(f\"Matrix size mismatch: {self.shape} * {other.shape}.\")\nsympy.matrices.exceptions.ShapeError: Matrix size mismatch: (528, 16) * (0, 0).\n"
+}
