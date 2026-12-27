@@ -1,0 +1,71 @@
+{
+  "epoch": "H1",
+  "kind": "JAVA",
+  "started_utc": "2026-12-27T16:05:14.961289+00:00",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/ccdr-s112/H1/build",
+    "-Ds112.exports=/tmp/ccdr-s112/H1/exports",
+    "-Dtest=Session112StructuralTest",
+    "-DargLine=-Xmx2048m",
+    "test"
+  ],
+  "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session112-sol61-owned/groupimp",
+  "source_commit": "44e69b8aba3f1af55dba346534338c33a63566ea",
+  "exit_code": 0,
+  "ended_utc": "2026-12-27T16:11:10.985230+00:00",
+  "status": "PASS",
+  "tests": 10,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "methods": [
+    {
+      "name": "aTargetFreeActualSourceFlag",
+      "status": "PASS"
+    },
+    {
+      "name": "bPencilRescalingOrthogonalizationAndSign",
+      "status": "PASS"
+    },
+    {
+      "name": "cActualNoncircularEquippedComparison",
+      "status": "PASS"
+    },
+    {
+      "name": "dActualAlgebraMultiplicationStarCentreAndOpposite",
+      "status": "PASS"
+    },
+    {
+      "name": "eDeterminantLineCharacterAndTraceDistinction",
+      "status": "PASS"
+    },
+    {
+      "name": "fCompleteCliffordChannelReconstructionAndParity",
+      "status": "PASS"
+    },
+    {
+      "name": "gCombinedFirstOrderAdmissionWholeFamilyAndScalarPullback",
+      "status": "PASS"
+    },
+    {
+      "name": "hVectorSemanticsRejectionAndInterchannelCancellations",
+      "status": "PASS"
+    },
+    {
+      "name": "iNewFlagAndHigherChannelWholeLiftNaturality",
+      "status": "PASS"
+    },
+    {
+      "name": "jPublicArchitectureAdversariesAndNoPhysicalPromotion",
+      "status": "PASS"
+    }
+  ],
+  "compiled_main_sources": 1147,
+  "compiled_test_sources": 414,
+  "xml_sha256": "97596bdaaaa4e2dda6c57e0ad99ef099608369df55768c8b4b7097cc8e686dde",
+  "export_sha256": "39a2f890d5f939fc18d19c15e63385097e2ea9d36f9dcec3384dd4dc93fdcda6"
+}

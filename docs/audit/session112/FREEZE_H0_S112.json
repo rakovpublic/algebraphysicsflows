@@ -1,0 +1,56 @@
+{
+  "session": 112,
+  "epoch": "H0",
+  "state": "STATIC_FROZEN_BEFORE_ANY_NEW_COMPILE_TEST_OR_CHECKER",
+  "utc": "2026-12-27T15:55:50.592636+00:00",
+  "source_commit": "ee1a485e9688ada7f67b869f25c237fcbbefc241",
+  "source_root": "5990ab23b8d3cb2bad2afd14a0ef3ca4fe625754",
+  "accepted_base": "58c0a9d6d3287298c857ca4629f6d8a10e85b717",
+  "public_refreshed_once": "3039ff7b8e3ee648e2b5d5b4bc3dcab1342f66d4",
+  "components": {
+    "groupimp/src/main/java": "c7cdf2892cc14b342600c615392afc84f12b2360",
+    "groupimp/src/test/java": "067605df17879e54bf56064b98f47316c4bcd978",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session112": "578beab6e3262c272c2fb892d0e1940b07b63af5",
+    "tools/session111": "e881107ef138a0606de304643807506a6a68e5bc",
+    "tools/session110": "d6c5c15c22e0553c40f96ecae15b4c7c457b7fa2"
+  },
+  "files": {
+    "groupimp/src/main/java/mathematics/jordan/Session112Channels.java": "dbab77d76416dc8e38263e444adc35c9992474b2af05fe3e6486f090039b5b91",
+    "groupimp/src/main/java/mathematics/jordan/Session112SourceAlgebra.java": "ed5b9d8aac9c72ae36f5dc6d727a057622e225509a4cb00d8911d43d5df69d46",
+    "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java": "e7d496e1c1f449ce476b7e60087bb5eeac69185da0c6382070d4dbadb7a42fba",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession112Operations.java": "7084bbbf82d697b47d021aa91ca423a0fdb690f63d618183368ebeeec108a0f4",
+    "groupimp/src/test/java/mathematics/jordan/Session112StructuralTest.java": "a4627f922c1fd63c32ecf91116376351f43dcb3c281ceecd1f82d311af39eaa8",
+    "tools/session112/independent112.py": "2bdca26c19e446f8bbc14bab67ca13d87f898fb12f33b99b26f933cde5a21de4",
+    "docs/audit/session112/CONTRACTS_S112.md": "82a41e0cf05d0f857d804e8b9c31982d111ed005b673ea4c531e56ceb5cd6553",
+    "docs/audit/session112/SOURCE_FLAG_ALGEBRA_CHANNEL_PROOF.md": "002804e104948dff5d5d2fec35d730f83eacfc32a0a2c45b9f24b027a39b92c9",
+    "docs/audit/session112/AUTHOR_DECISIONS_S112.json": "4f7e386dd50068b20665fa68b43a61d7ea791cf5ef4e74ddd207a6c0802e22d3",
+    "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": "52a3bd06b349f5774e63aa7dc9ab44dc4ec96ef0e85a31e770019435fb7ffcfe",
+    "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": "d23d594b3860b9b01beebb0904c01a9a18f5b8eda03be19490f3821f33825fef",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "b3b7c199663f092b375829a28b53c81d504c946c52ad53ec02378bc3b8096b6e",
+    "groupimp/src/main/java/mathematics/jordan/Session111SourceInteraction.java": "f4a8130638879d8534bc2a164157dd0ce508fe5519cf941f6cc05aa77a200887",
+    "groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java": "448591fc00cc8df122342c1ab12147d6e87d1bae391eac4d9c451b781624f9d8",
+    "groupimp/src/main/java/mathematics/jordan/Session110Polarization.java": "a4aaa717a397b32f32dda4abc53ada4f91508bcc4ed83b207c9695681cadedb1",
+    "groupimp/src/main/java/mathematics/jordan/Session89Local.java": "b88ba2d682d686ef2ff4fa469a28de8f23de67c034f12422e4fdd264a0b510ad",
+    "groupimp/src/main/java/mathematics/jordan/Session88Clifford.java": "bc1c571daa9643bd145a09114b6cb85818b5db83d1134a377d4f97dacc517e67",
+    "groupimp/src/test/resources/session108/C3_FROZEN_BASIS_POST_C3.tsv": "874b86717a904408b9e4ca5adaeecbca079a78755a94bce45c03d433b868a50c",
+    "groupimp/src/test/resources/session108/C3_ORBIT_FACTORS_POST_C3.tsv": "83497066ca3a7708b19b3c6ea67c5f1057312e8416d3378149a1c6de52a2e176",
+    "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342"
+  },
+  "bounds": {
+    "max_representation_carrier": 32,
+    "diagonal_real_variables": 272,
+    "off_diagonal_real_variables": 512,
+    "45_times_512": 23040,
+    "no_dense96_or_120_or_126_action": true
+  },
+  "gate": "One Session112StructuralTest Maven invocation then one independent112.py invocation; sole grouped H1 repair if necessary; no old @Test methods invoked",
+  "residuals": [
+    "Physical phase marking",
+    "Uniquely selected finite algebra/full physical bimodule",
+    "Domain I/II nonlinear higher-channel factorization and native field law",
+    "Physical Weyl/J, family-three/commonB, P7/history/global sections, AD229, original AD150"
+  ],
+  "architecture": "6 new same-owner operations, graph65->71; existing typed transfer; no event hook",
+  "cleanup": "Root groupimp/target removed (regenerable); historical evidence/2026-12-07,session35,session55-hsp archived beside their original folders; E/F archives untouched"
+}

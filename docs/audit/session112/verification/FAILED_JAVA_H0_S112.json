@@ -1,0 +1,82 @@
+{
+  "epoch": "H0",
+  "kind": "JAVA",
+  "started_utc": "2026-12-27T15:56:31.809122+00:00",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/ccdr-s112/H0/build",
+    "-Ds112.exports=/tmp/ccdr-s112/H0/exports",
+    "-Dtest=Session112StructuralTest",
+    "-DargLine=-Xmx2048m",
+    "test"
+  ],
+  "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session112-sol61-owned/groupimp",
+  "source_commit": "b58e2ba7a7035a4bf217a644d4d84910be810e7b",
+  "exit_code": 1,
+  "ended_utc": "2026-12-27T16:02:29.275653+00:00",
+  "status": "FAILED",
+  "tests": 10,
+  "failures": 1,
+  "errors": 0,
+  "skipped": 0,
+  "methods": [
+    {
+      "name": "aTargetFreeActualSourceFlag",
+      "outcome": "PASS",
+      "failure": null
+    },
+    {
+      "name": "bPencilRescalingOrthogonalizationAndSign",
+      "outcome": "PASS",
+      "failure": null
+    },
+    {
+      "name": "cActualNoncircularEquippedComparison",
+      "outcome": "PASS",
+      "failure": null
+    },
+    {
+      "name": "dActualAlgebraMultiplicationStarCentreAndOpposite",
+      "outcome": "PASS",
+      "failure": null
+    },
+    {
+      "name": "eDeterminantLineCharacterAndTraceDistinction",
+      "outcome": "PASS",
+      "failure": null
+    },
+    {
+      "name": "fCompleteCliffordChannelReconstructionAndParity",
+      "outcome": "PASS",
+      "failure": null
+    },
+    {
+      "name": "gCombinedFirstOrderAdmissionWholeFamilyAndScalarPullback",
+      "outcome": "FAILED",
+      "failure": {
+        "message": "expected:<34> but was:<32>",
+        "type": "java.lang.AssertionError"
+      }
+    },
+    {
+      "name": "hVectorSemanticsRejectionAndInterchannelCancellations",
+      "outcome": "PASS",
+      "failure": null
+    },
+    {
+      "name": "iNewFlagAndHigherChannelWholeLiftNaturality",
+      "outcome": "PASS",
+      "failure": null
+    },
+    {
+      "name": "jPublicArchitectureAdversariesAndNoPhysicalPromotion",
+      "outcome": "PASS",
+      "failure": null
+    }
+  ],
+  "export_sha256": "38db38876e6fbcefddb9a6b844a54dde0903c48c2e9d2164aaa0ab7f66378bd1",
+  "failure_scope": "Expected diagonal34 but actual32; 10 tests executed,1 assertion failed, no production failure. Offdiag actual62 not expected60."
+}

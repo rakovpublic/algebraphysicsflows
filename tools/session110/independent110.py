@@ -4,9 +4,9 @@ import argparse,json,hashlib,traceback
 from pathlib import Path
 from fractions import Fraction as F
 import sympy as S
-P=argparse.ArgumentParser();P.add_argument('--export',required=True);P.add_argument('--source',required=True);P.add_argument('--receipt',required=True);args=P.parse_args()
+P=argparse.ArgumentParser();P.add_argument('--export',required=True);P.add_argument('--source',required=True);P.add_argument('--receipt',required=True);P.add_argument('--continuation-export');args=P.parse_args()
 counts=dict(equations=0,entry_comparisons=0,semantic_checks=0,actual_parent_checks=0)
-receipt=dict(status='FAILED',counts=counts,scope='S110 changed tensor/normal/determinantal constraints/action quotient only; no graded extension, reset, E0 or physical closure',failures=[])
+receipt=dict(status='FAILED',counts=counts,scope=('S110 combined original and continuation arithmetic/semantics; no native physical closure' if args.continuation_export else 'S110 original tensor/normal/determinantal constraints/action quotient only; no graded extension, reset, E0 or physical closure'),failures=[])
 def need(b,msg,kind='equations'):
  counts[kind]+=1
  if not b:raise AssertionError(msg)
@@ -153,10 +153,15 @@ try:
  need(cm.index('CCDRSession109Operations.structural(this)')<cm.index('CCDRSession110Operations.structural(this)')<cm.index('constrainedEvolutionEvents=new'),'structural ordering','semantic_checks')
  need(cm.index('compactificationCascades=new')<cm.index('CCDRSession110Operations.events(this)')<cm.index('values.addAll(fields)'),'late event ordering before immutable snapshot','semantic_checks')
  need(cm.count('CCDRSession110Operations.events(this)')==1 and 'resetOwner.unary("admissible-velocity-s110"' in reg,'same-owner single registration','semantic_checks')
- need(d['nodes']==53 and all(k in graph for k in ['polarization-s110','normal-s110','normal-bundle-s110','deformation-s110','velocity-s110']),'current graph extension','semantic_checks')
- for key in ['physical_D_map_defined','family_three_derived','graded_extension_implemented','native_reset_derived']:need(d[key] is False,'explicit unclaimed '+key,'semantic_checks')
+ need(d['nodes']==(59 if args.continuation_export else 53) and all(k in graph for k in ['polarization-s110','normal-s110','normal-bundle-s110','deformation-s110','velocity-s110']),'current graph extension','semantic_checks')
+ for key in ['physical_D_map_defined','family_three_derived','native_reset_derived']:need(d[key] is False,'explicit unclaimed '+key,'semantic_checks')
+ need(d['graded_extension_implemented']==bool(args.continuation_export),'graded implementation flag matches requested combined coverage','semantic_checks')
  need('NO_SELECTED_EVOLUTION_RESET_SPATIAL_MAP_OR_COMPACTIFICATION' in vel,'velocity not native evolution','semantic_checks')
- receipt.update(status='PASS',profiles=profiles,catalog=dict(vertices=totalV,edges=totalE,nonedges=totalN),independent_actual_parent_scope='0: object identities/public path are tested privately in Java, not inferred from JSON',unrun=['E0 category','new restriction arrow controls','graded pair/TKK extension','physical D map','native reset derivative','full historical suites'])
+ if args.continuation_export:
+  from continuation110 import verify
+  receipt['continuation']=verify(args.continuation_export,d,need,eq,mat,sparse,pivots,gamma,spin)
+ receipt.update(status='PASS',profiles=profiles,catalog=dict(vertices=totalV,edges=totalE,nonedges=totalN),independent_actual_parent_scope='0: object identities/public path are tested privately in Java, not inferred from JSON',unrun=(['E0 category','physical D map','native physical reset','full historical suites'] if args.continuation_export else ['E0 category','new restriction arrow controls','graded pair/TKK extension','physical D map','native reset derivative','full historical suites']))
+ if args.continuation_export:receipt['scope']='S110 combined original and continuation exact tensor/normal/deformation/native-pair/graded/centralizer/restriction/declared-internal-reset arithmetic and semantics; no native physical closure'
 except Exception as ex:
  receipt['failures'].append(str(ex));receipt['traceback']=traceback.format_exc()
 Path(args.receipt).parent.mkdir(parents=True,exist_ok=True);Path(args.receipt).write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt,indent=2));raise SystemExit(0 if receipt['status']=='PASS' else 1)

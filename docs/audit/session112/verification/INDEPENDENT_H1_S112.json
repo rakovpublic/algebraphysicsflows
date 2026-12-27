@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "counts": {
+    "matrix_identities": 10875,
+    "entry_comparisons": 4161486,
+    "scalar_identities": 65536,
+    "semantic_assertions": 726,
+    "private_parent_claims": 0
+  },
+  "source_geometry": "actual source flag before equipped comparison, real4 plus real6; signed iH",
+  "source_algebras": {
+    "full_real_dimension": 26,
+    "full_real_centre": 4,
+    "quaternion_candidate_real_dimension": 22,
+    "candidate_real_centre": 3,
+    "canonical_epsilon_section": false
+  },
+  "channels": [
+    10,
+    120,
+    126
+  ],
+  "diagnostic_admission": {
+    "diagonal": 32,
+    "paired_off_diagonal": 62,
+    "whole_supplied_family": 282,
+    "physical_channel_selection": false
+  },
+  "export_sha256": "39a2f890d5f939fc18d19c15e63385097e2ea9d36f9dcec3384dd4dc93fdcda6",
+  "private_identity_scope": "0; only Java can check actual object identities",
+  "elapsed_seconds": 19.182
+}
