@@ -1,0 +1,72 @@
+{
+  "epoch": "CONTINUATION_C0",
+  "status": "PASS",
+  "exit_code": 0,
+  "tests": {
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "methods": [
+    "aCompleteDiagnosticDegreeKernelsAndGenuineMixedQuestion",
+    "bEveryLabelledFibreComponentAndZeroNonminimalStratum",
+    "cSimultaneousFourYukawaKineticAndMajoranaStrata",
+    "dActualFieldEmbeddingsAndMalformedParentAdversaries",
+    "eNormalOwnerGraphTypedTransferAndLogicalBoundaries"
+  ],
+  "compiler_summaries": [
+    "[INFO] Compiling 1159 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s114-cont-maven-C0/classes",
+    "[INFO] Compiling 420 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s114-cont-maven-C0/test-classes"
+  ],
+  "summary": [
+    "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 23.21 s -- in mathematics.jordan.Session114ContinuationTest",
+    "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0",
+    "[INFO] BUILD SUCCESS",
+    "[INFO] Total time:  06:22 min",
+    "[INFO] Finished at: 2026-12-27T20:41:42Z"
+  ],
+  "export_sha256": "d989c497f5878fa4f75c0afe9854527348361b1f0406e1233c3adddb424cad08",
+  "new_results": {
+    "slots": [
+      {
+        "slot": 0,
+        "dimension": 32,
+        "pure": {
+          "1": 8,
+          "3": 0,
+          "5": 18
+        },
+        "mixed": 6
+      },
+      {
+        "slot": 1,
+        "dimension": 62,
+        "pure": {
+          "1": 8,
+          "3": 30,
+          "5": 18
+        },
+        "mixed": 6
+      }
+    ],
+    "mixed_total": 36,
+    "actual_mixed_witnesses": 2,
+    "fixed_fibre_cases": 25,
+    "actual_rank_stratum_representatives": 205,
+    "flavour_lie_dimensions": [
+      54,
+      18,
+      12,
+      6,
+      2,
+      1,
+      27,
+      108,
+      78
+    ],
+    "field_cases": 2
+  },
+  "no_predecessor_or_K0_test_methods": true,
+  "new_private_parent_identity_checks": "Java only; independent claims0"
+}

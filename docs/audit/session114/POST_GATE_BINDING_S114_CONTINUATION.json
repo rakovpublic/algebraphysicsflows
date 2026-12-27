@@ -1,0 +1,118 @@
+{
+  "as_used_source_commit": "602c76f834724cf44c0a40242be10e94cd94d90e",
+  "tested_launch_commit": "116cede81a6b046b2dcd452ba2e7f7457e65f1fc",
+  "freeze_sha256": "e45e36bb6fe94b8404aa65e9bbe7c6ffe974abdeb0b99ca3da4d546f98d1cf39",
+  "production_tests_controls_unchanged": true,
+  "accepted_epoch": [
+    {
+      "epoch": "CONTINUATION_C0",
+      "java": {
+        "epoch": "CONTINUATION_C0",
+        "status": "PASS",
+        "exit_code": 0,
+        "tests": {
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "methods": [
+          "aCompleteDiagnosticDegreeKernelsAndGenuineMixedQuestion",
+          "bEveryLabelledFibreComponentAndZeroNonminimalStratum",
+          "cSimultaneousFourYukawaKineticAndMajoranaStrata",
+          "dActualFieldEmbeddingsAndMalformedParentAdversaries",
+          "eNormalOwnerGraphTypedTransferAndLogicalBoundaries"
+        ],
+        "compiler_summaries": [
+          "[INFO] Compiling 1159 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s114-cont-maven-C0/classes",
+          "[INFO] Compiling 420 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s114-cont-maven-C0/test-classes"
+        ],
+        "summary": [
+          "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 23.21 s -- in mathematics.jordan.Session114ContinuationTest",
+          "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0",
+          "[INFO] BUILD SUCCESS",
+          "[INFO] Total time:  06:22 min",
+          "[INFO] Finished at: 2026-12-27T20:41:42Z"
+        ],
+        "export_sha256": "d989c497f5878fa4f75c0afe9854527348361b1f0406e1233c3adddb424cad08",
+        "new_results": {
+          "slots": [
+            {
+              "slot": 0,
+              "dimension": 32,
+              "pure": {
+                "1": 8,
+                "3": 0,
+                "5": 18
+              },
+              "mixed": 6
+            },
+            {
+              "slot": 1,
+              "dimension": 62,
+              "pure": {
+                "1": 8,
+                "3": 30,
+                "5": 18
+              },
+              "mixed": 6
+            }
+          ],
+          "mixed_total": 36,
+          "actual_mixed_witnesses": 2,
+          "fixed_fibre_cases": 25,
+          "actual_rank_stratum_representatives": 205,
+          "flavour_lie_dimensions": [
+            54,
+            18,
+            12,
+            6,
+            2,
+            1,
+            27,
+            108,
+            78
+          ],
+          "field_cases": 2
+        },
+        "no_predecessor_or_K0_test_methods": true,
+        "new_private_parent_identity_checks": "Java only; independent claims0"
+      },
+      "independent": {
+        "epoch": "CONTINUATION_C0",
+        "status": "PASS",
+        "counts": {
+          "matrix_identities": 539,
+          "entry_comparisons": 453848,
+          "scalar_identities": 1202,
+          "semantic_assertions": 97,
+          "private_parent_claims": 0
+        },
+        "elapsed_seconds": 11.678679943084717,
+        "export_sha256": "d989c497f5878fa4f75c0afe9854527348361b1f0406e1233c3adddb424cad08",
+        "scope": "New grade decomposition, all labelled fibre rank components, all PSD kinetic/four-Yukawa/optional-Majorana linear symmetry strata and exact field embeddings; imported kernel theorem not replayed; no full S"
+      }
+    }
+  ],
+  "post_gate_files": {
+    "AUTHOR_DECISIONS_S114_CONTINUATION.json": "15341247621bac5c0c3f5357ac7c97c9afa814008203ae28773b2371ed364d17",
+    "CONTINUATION_PROOFS.md": "beca43bd88abec670e69274d57bae444f37c4ab9755f6f441dcd250c219aede5",
+    "FREEZE_S114_CONTINUATION_C0.json": "e45e36bb6fe94b8404aa65e9bbe7c6ffe974abdeb0b99ca3da4d546f98d1cf39",
+    "SESSION114_COVERAGE_CONTINUATION.json": "4e587100bf39694c82ad0127c6be6e2087c3f828f619c279d646176b6d875c14",
+    "SESSION114_HANDOFF_CONTINUATION.md": "1ad83554c59a73bd756684ddedc4abeea87814097aed75390cc6c2c9b886f6c4",
+    "SESSION114_INPUT_PROVENANCE_CONTINUATION.json": "3bf628d558ff0b0034a3ba5ae47b27a3b705545848180ecb476666ccef804c75",
+    "SESSION114_INPUT_PROVENANCE_CONTINUATION.md": "42bccd986f2f2a8af9ccbb646ed21f868a8b79c7df915f78eece5dbd9e9f8924",
+    "SESSION114_STRUCTURAL_SM_DERIVATION_CONTINUATION.md": "caa6d811452bdb8669967f5f5df68638f8001ba8ac7e5ac0fccb52e6a06379f0",
+    "SESSION114_TASK_LEDGER_CONTINUATION.json": "cb5c5fdf32233252e03da3c031e2cca12e8cc0ab1fdec1a64cd24222a7218afc",
+    "VERIFICATION_S114_CONTINUATION.json": "c97270821e4bed499144e0c2684dd5ec282b017df32d8591ed5eac702a267ad3"
+  },
+  "as_used_access": "Exact pre-annotation bytes in source_freeze_commit. ExistingK0records and earlyEL114-v1 unchanged.",
+  "operational_warning": {
+    "operation": "post-acceptance Git commit automatic maintenance",
+    "source_commit_succeeded": "4ee52a70a5c6699786b9db49bd0016e095e73c55",
+    "maintenance": "ABORTED_AT_EXISTING_REF_LOCK refs/heads/session88.lock",
+    "ownership_action": "No peer lock removed, no forced ref update, no peer working file restored/staged",
+    "continuation": "All subsequent git commands use command-local maintenance.auto=false and gc.auto=0",
+    "not_an_acceptance_failure_or_repair": true
+  }
+}

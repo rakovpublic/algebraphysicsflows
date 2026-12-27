@@ -1,0 +1,68 @@
+{
+  "epoch": "CONTINUATION_C0",
+  "source_commit": "602c76f834724cf44c0a40242be10e94cd94d90e",
+  "source_tree": "0171c364b7fe755367669c333b122d17a0235942",
+  "component_trees": {
+    "groupimp/src/main/java": "51133554f0bedcb915e2f45ef1e9aa027e1575a1",
+    "groupimp/src/test/java": "4fc40debbe0681c11b3ecb0c0e85ac577f6f1fb2",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session114": "972edb31d563cbe5ea6f7186ccf8ab71f63c1140"
+  },
+  "files": {
+    "docs/audit/session114/AUTHOR_DECISIONS_S114_CONTINUATION.json": "15341247621bac5c0c3f5357ac7c97c9afa814008203ae28773b2371ed364d17",
+    "docs/audit/session114/CONTINUATION_PROOFS.md": "b85b3a7421be7840ff00af9bc1597174659e8355f0b5a7416f70026a39ee1187",
+    "docs/audit/session114/FREEZE_S114_K0.json": "2127e78de406ea17dbedf7b954443f1ea43038b53342a99f952793ce9e9e65be",
+    "docs/audit/session114/PROOFS.md": "f2c408cb114e40854ad9cf86c1e683466bf11b127447c32040522005b58167eb",
+    "docs/audit/session114/SESSION114_COVERAGE_CONTINUATION.json": "644574fc74177711cae1512bc14baf85becd296165d0c4b26f07b45bf69ba6db",
+    "docs/audit/session114/SESSION114_HANDOFF_CONTINUATION.md": "b04e5b78aa7006d6676c46dbbcf673dd33c121e187632a39b29015466443b12f",
+    "docs/audit/session114/SESSION114_INPUT_PROVENANCE.json": "6892ce462cb1eea00d6cde948812f1cc82c6622d0510851b7f624bc0eae5687b",
+    "docs/audit/session114/SESSION114_INPUT_PROVENANCE_CONTINUATION.json": "a916cceb776f3d622606f5c288d5dfcb4460d5d63aa16193153526eeb0a870e1",
+    "docs/audit/session114/SESSION114_INPUT_PROVENANCE_CONTINUATION.md": "42bccd986f2f2a8af9ccbb646ed21f868a8b79c7df915f78eece5dbd9e9f8924",
+    "docs/audit/session114/SESSION114_STRUCTURAL_SM_DERIVATION_CONTINUATION.md": "08bfa8992b92b8bdcb1ba0f7df00d15d1b1562d50258030215206920e96d8acf",
+    "docs/audit/session114/SESSION114_TASK_LEDGER.json": "a28833a945384bc8bb8a2184e4a559fe9bebc055452c599d68b927487cb2b955",
+    "docs/audit/session114/SESSION114_TASK_LEDGER_CONTINUATION.json": "be8724f6733670f74d09c1e2bf604835069ae4aad3d0a0b8da6e6d0935382260",
+    "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession114Operations.java": "df8a65ab31d8eb60cf54b8466af3853185ee4e8e39a718dc88bab12512d95391",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "b28c7a7f1a069adb8fa55ceee879f20c67e83b14d8401f4ebd3264008e170de2",
+    "groupimp/src/main/java/mathematics/jordan/Session112Channels.java": "9f0022e6f6899274b9a44764a33df00392aa579e7298c68914aa8b8e65cff172",
+    "groupimp/src/main/java/mathematics/jordan/Session114ExactField.java": "f83e5f85c5d7873b4b11483dae140c96c4bd29506fa14cc8b6c8f07cc783ba04",
+    "groupimp/src/main/java/mathematics/jordan/Session114FactorizationFibres.java": "3b8dd7a20e9b91a70ac59ca42da862b70399a003c3fa06a4c475c3ecb1e9da79",
+    "groupimp/src/main/java/mathematics/jordan/Session114FlavourSymmetry.java": "9a759b5452c8c872d8cdd2d592c912a649cd35ce3fa581ae9f369849eff90002",
+    "groupimp/src/main/java/mathematics/jordan/Session114MixedChannels.java": "ae2c6be9a949535f4c63ac06a62a302838a63921c6da75828fe2c133276de19c",
+    "groupimp/src/main/java/mathematics/jordan/Session114SourcePairStandardModel.java": "fcddf4332745ad59520eed16a8b1b5a0d89380cf48e8dee6afc67006d066fab5",
+    "groupimp/src/main/java/mathematics/jordan/Session114VectorSumGeometry.java": "02f2c15c3965d3cda7ea5b0de32004a78a9490787c7d1a894ba42a105e065845",
+    "groupimp/src/main/java/mathematics/jordan/Session94Field.java": "0c07a3343892510108f5e66764c62a6b1b08b6ee329b6f6a32b186342ea17746",
+    "groupimp/src/test/java/mathematics/jordan/Session111SourceInteractionTest.java": "095bedb3cafe485d04fb558f1fb7e1719a65b2c88e9564152ffef2c1dc87b820",
+    "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "386c7f6a5aed2a4a5d5d912cdc3df4dca2982c4e36759055e507d3cfd9df13ff",
+    "groupimp/src/test/java/mathematics/jordan/Session113StructuralTest.java": "283c1719df50aeadc9e87dde127a20f32bbc8c4ece16af0c33c12727bcd1cb1a",
+    "groupimp/src/test/java/mathematics/jordan/Session114ContinuationTest.java": "a87a3665a2912e5075c07124bca9693de39d875d52f5cca5823ec369a7faab9d",
+    "tools/session114/continuation114.py": "d03cf6b368155c87e2411f0bc9e72b48118a78da1eca28861f7b190b4c86c983"
+  },
+  "selected_maven_tests": [
+    "Session114ContinuationTest"
+  ],
+  "selected_new_methods": 5,
+  "no_predecessor_or_K0_test_methods": true,
+  "independent_driver": "tools/session114/continuation114.py",
+  "policy": "one new focused final pair, one grouped affected-only repair; preserve all epochs; no full suite/CI/push/refetch",
+  "bounds": {
+    "actual_dense_carriers": [
+      3,
+      10,
+      12,
+      16,
+      32
+    ],
+    "mixed_coefficients_not_a_carrier": [
+      512,
+      62
+    ],
+    "mixed_equation_variable_product": 31744,
+    "spurion_equation_variable_product": 21384,
+    "spurion_variables": 108,
+    "extension_degree_over_Qi": 64
+  },
+  "static_review": "Current source declarations, nested private access, defensive copies, zero/empty factors, sparse label ranks, PSD zero-pivot rules, signed field images/readResolve, checked exceptions and final loop captures traced. Four same-owner registrations/graph keys/required fixtures/public exact output types match. No compilation/classloading/tests/driver before this freeze.",
+  "historical_K0": "Immutable accepted87cba80b, retained separately; current source need not match old as-used hashes after legitimate continuation source changes.",
+  "post_gate_policy": "Future annotations resolve as-used hashes via this source_commit; production/tests/controls unchanged unless documented sole repair."
+}

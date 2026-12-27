@@ -1,0 +1,198 @@
+{
+  "epoch": "CONTINUATION_C0",
+  "status": "PASS_NEW_FINITE_CONSTRUCTION_SCOPE_NOT_FULL_S114",
+  "historical_K0": "VERIFICATION_S114.json unchanged;8Java/179matrix/64719entry/46scalar/300semantic not added to continuation counts",
+  "maven_launches": 1,
+  "independent_launches": 1,
+  "epochs": [
+    {
+      "epoch": "CONTINUATION_C0",
+      "java": {
+        "epoch": "CONTINUATION_C0",
+        "status": "PASS",
+        "exit_code": 0,
+        "tests": {
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "methods": [
+          "aCompleteDiagnosticDegreeKernelsAndGenuineMixedQuestion",
+          "bEveryLabelledFibreComponentAndZeroNonminimalStratum",
+          "cSimultaneousFourYukawaKineticAndMajoranaStrata",
+          "dActualFieldEmbeddingsAndMalformedParentAdversaries",
+          "eNormalOwnerGraphTypedTransferAndLogicalBoundaries"
+        ],
+        "compiler_summaries": [
+          "[INFO] Compiling 1159 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s114-cont-maven-C0/classes",
+          "[INFO] Compiling 420 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s114-cont-maven-C0/test-classes"
+        ],
+        "summary": [
+          "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 23.21 s -- in mathematics.jordan.Session114ContinuationTest",
+          "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0",
+          "[INFO] BUILD SUCCESS",
+          "[INFO] Total time:  06:22 min",
+          "[INFO] Finished at: 2026-12-27T20:41:42Z"
+        ],
+        "export_sha256": "d989c497f5878fa4f75c0afe9854527348361b1f0406e1233c3adddb424cad08",
+        "new_results": {
+          "slots": [
+            {
+              "slot": 0,
+              "dimension": 32,
+              "pure": {
+                "1": 8,
+                "3": 0,
+                "5": 18
+              },
+              "mixed": 6
+            },
+            {
+              "slot": 1,
+              "dimension": 62,
+              "pure": {
+                "1": 8,
+                "3": 30,
+                "5": 18
+              },
+              "mixed": 6
+            }
+          ],
+          "mixed_total": 36,
+          "actual_mixed_witnesses": 2,
+          "fixed_fibre_cases": 25,
+          "actual_rank_stratum_representatives": 205,
+          "flavour_lie_dimensions": [
+            54,
+            18,
+            12,
+            6,
+            2,
+            1,
+            27,
+            108,
+            78
+          ],
+          "field_cases": 2
+        },
+        "no_predecessor_or_K0_test_methods": true,
+        "new_private_parent_identity_checks": "Java only; independent claims0"
+      },
+      "independent": {
+        "epoch": "CONTINUATION_C0",
+        "status": "PASS",
+        "counts": {
+          "matrix_identities": 539,
+          "entry_comparisons": 453848,
+          "scalar_identities": 1202,
+          "semantic_assertions": 97,
+          "private_parent_claims": 0
+        },
+        "elapsed_seconds": 11.678679943084717,
+        "export_sha256": "d989c497f5878fa4f75c0afe9854527348361b1f0406e1233c3adddb424cad08",
+        "scope": "New grade decomposition, all labelled fibre rank components, all PSD kinetic/four-Yukawa/optional-Majorana linear symmetry strata and exact field embeddings; imported kernel theorem not replayed; no full S"
+      }
+    }
+  ],
+  "repair_allowance": 1,
+  "new_selected_class": "Session114ContinuationTest",
+  "new_selected_methods": 5,
+  "source_freeze": "FREEZE_S114_CONTINUATION_C0.json",
+  "claim_strength": {
+    "SP1": "CONDITIONAL_SOURCE_PAIR_GAUGE_AND_ONE_FAMILY_TYPE",
+    "T9530": "UNRESOLVED",
+    "T9536": "UNRESOLVED",
+    "T9543": "UNRESOLVED_FAMILY_SELECTION",
+    "S": "NOT_PROVED",
+    "S_E_complete": false,
+    "C": "INHERITED_EQUIPPED_V6_RETAINED",
+    "A": "INHERITED_SYMMETRY_ALLOWED_CONDITIONAL_27_FAMILIES",
+    "original_AD150": "FIXED_PI_ORIGINAL_OBSTRUCTION_RETAINED",
+    "fullP7": "UNREPAIRED_15:0_DNT",
+    "AD229": "UNRESOLVED",
+    "completed_S_dependency_elimination": false
+  },
+  "private_parent_claims": "Java only; independent driver claims0",
+  "unrun_scopes": [
+    "K0/predecessor test cohorts",
+    "full suite",
+    "CI",
+    "push",
+    "old Clifford/Schur/2304/full-kernel census"
+  ],
+  "original_package": {
+    "AD150": "ORIGINAL_OBSTRUCTION_RETAINED",
+    "fullP7": "UNREPAIRED",
+    "AD229": "UNRESOLVED",
+    "completed_S_elimination": false
+  },
+  "source_freeze_commit": "602c76f834724cf44c0a40242be10e94cd94d90e",
+  "tested_launch_commit": "116cede81a6b046b2dcd452ba2e7f7457e65f1fc",
+  "freeze_sha256": "e45e36bb6fe94b8404aa65e9bbe7c6ffe974abdeb0b99ca3da4d546f98d1cf39",
+  "grouped_repairs_used": 0,
+  "failed_or_interrupted_continuation_epochs": [],
+  "lifetime_S114_acceptance_launches": {
+    "maven": 2,
+    "independent": 2,
+    "epochs": [
+      "K0",
+      "CONTINUATION_C0"
+    ],
+    "not_new_counts": "K0 counts not added to continuation counts"
+  },
+  "commands": {
+    "maven": "JAVA_HOME=/tmp/ccdr-java-toolchain/jdk MAVEN_OPTS=-Xmx768m /tmp/ccdr-java-toolchain/maven/bin/mvn -o -B --no-transfer-progress -f groupimp/pom.xml -Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2 -Ds101.build.directory=/tmp/s114-cont-maven-C0 -DargLine=-Xmx1800m -Dtest=Session114ContinuationTest -Ds114c.exports=/tmp/s114-cont-exports-C0 test",
+    "independent": "PYTHONDONTWRITEBYTECODE=1 python3 tools/session114/continuation114.py --export docs/audit/session114/CONTINUATION_C0/S114_CONTINUATION.json --records docs/audit/session114 --freeze docs/audit/session114/FREEZE_S114_CONTINUATION_C0.json --out /tmp/s114-cont-C0-independent.json"
+  },
+  "actual_new_results": {
+    "slots": [
+      {
+        "slot": 0,
+        "dimension": 32,
+        "pure": {
+          "1": 8,
+          "3": 0,
+          "5": 18
+        },
+        "mixed": 6
+      },
+      {
+        "slot": 1,
+        "dimension": 62,
+        "pure": {
+          "1": 8,
+          "3": 30,
+          "5": 18
+        },
+        "mixed": 6
+      }
+    ],
+    "mixed_total": 36,
+    "actual_mixed_witnesses": 2,
+    "fixed_fibre_cases": 25,
+    "actual_rank_stratum_representatives": 205,
+    "flavour_lie_dimensions": [
+      54,
+      18,
+      12,
+      6,
+      2,
+      1,
+      27,
+      108,
+      78
+    ],
+    "field_cases": 2
+  },
+  "as_used_post_gate_policy": "As-used code/proofs/controls/record hashes are retained at source_freeze_commit602c76f8; final source/test/control files unchanged since tested launch116cede8. This and the compact result annotations are post-gate records, not a replay or altered freeze.",
+  "native_source_theorems_newly_proved": [],
+  "operational_warning": {
+    "operation": "post-acceptance Git commit automatic maintenance",
+    "source_commit_succeeded": "4ee52a70a5c6699786b9db49bd0016e095e73c55",
+    "maintenance": "ABORTED_AT_EXISTING_REF_LOCK refs/heads/session88.lock",
+    "ownership_action": "No peer lock removed, no forced ref update, no peer working file restored/staged",
+    "continuation": "All subsequent git commands use command-local maintenance.auto=false and gc.auto=0",
+    "not_an_acceptance_failure_or_repair": true
+  }
+}
