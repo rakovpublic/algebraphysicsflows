@@ -1,0 +1,19 @@
+{
+  "epoch": "S115_CONTINUATION_C0",
+  "receipt_bearing_commit": "6547fbe9b5a71a39b84555158cd7d1ee5551ec90",
+  "receipt_bearing_tree": "1dda19493edd095f242dcd5323988905e51cb891",
+  "source_freeze_commit": "1d3cfb9930cd9956622c8a9fe6de995ed1148a22",
+  "tested_launch_commit": "8fe18f29ba76deab89e1c0336c3da1bca67401ef",
+  "roots_unchanged_after_acceptance": {
+    "groupimp/src/main/java": "6795c9cc08a148f0a0382e3092e23ad6c4f5f4cc",
+    "groupimp/src/test/java": "baf57d7b8d4d09c428930034f655ac3a8402a0d6",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session115": "b7c437149ca1787457df9b144e1d4816bb1f989f"
+  },
+  "frozen_files_unchanged": true,
+  "verification_sha256": "a11b4b2b73167fced83e5b22eddc53bd8caf2ade1075b11aa4bc9e426a8a7d20",
+  "java_export_sha256": "16b9b144e1a3b5e59f1f2d1ac297eab111234d971b99689164603041c8bbe52e",
+  "independent_receipt_sha256": "3d15c5cedf4b4192aa2ad7095ef5f4a8fdc2bb47bf4130c51a3028c9a01abfa0",
+  "post_gate_changes": "Only receipt/documentation/source-binding files; no production/test/control modification after freeze",
+  "parent_delivery_preserved": "e5e0bc8fc17a448326cb7c989fe211066058e68d"
+}

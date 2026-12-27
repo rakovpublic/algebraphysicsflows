@@ -13,6 +13,8 @@ public final class Session114ExactField {
   public final int dimension;
   public Field(List<Rational> rs){need(rs!=null&&rs.size()<=6,"at most six supplied radicands /64-dimensional coefficient bound");List<Rational> a=new ArrayList<>();for(Rational r:rs){need(r!=null&&r.signum()>0,"strictly positive real radicands");need(r.numerator().bitLength()<=20&&r.denominator().bitLength()<=20,"bounded exact existing radicand-factorization interface");a.add(r);}engine=Session94Field.fromRadicands(a);dimension=engine.n;need(dimension<=64,"exact coefficient dimension bound");radicands=Collections.unmodifiableList(a);}
   private Object readResolve(){return new Field(radicands);}
+  // Package-scoped access for actual typed module scalar extension; SAME engine.
+  Session94Field arithmetic(){return engine;}
   public List<Rational> radicands(){return radicands;}public List<BigInteger> generators(){return Collections.unmodifiableList(Arrays.asList(engine.p.clone()));}
   public Scalar scalar(RationalComplex[] c){need(c!=null&&c.length==dimension,"exact coefficient vector length for this actual field");for(RationalComplex z:c)need(z!=null&&z.real!=null&&z.imaginary!=null,"well-formed exact Gaussian-rational coefficient");return new Scalar(this,c);}
   public Scalar rational(RationalComplex q){need(q!=null&&q.real!=null&&q.imaginary!=null,"well-formed base coefficient");return scalar(engine.of(q));}

@@ -1,0 +1,55 @@
+{
+  "epoch": "S115_C0",
+  "launch": 1,
+  "kind": "MAVEN",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "--no-transfer-progress",
+    "-f",
+    "groupimp/pom.xml",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/s115-maven-C0",
+    "-DargLine=-Xmx1800m",
+    "-Dtest=Session115TransportTest",
+    "-Ds115.exports=/tmp/s115-exports-C0",
+    "test"
+  ],
+  "cwd": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session115-sol61-owned",
+  "start_utc": "2026-12-27T21:53:38.042525+00:00",
+  "source_freeze": "00d4949277da53d5468e156b816d6c58dd6c0450",
+  "tested_launch": "6dcde0593afbc9f80bbb0d2954063996a8f61870",
+  "status": "PASS",
+  "exit_code": 0,
+  "tests": {
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "methods": [
+    "aActualTransportedPairNativeAndAllSixSectorSquares",
+    "bNoncommutingOrderedCompositionAndInverseHistory",
+    "cRawContravariantSectionsAcrossDifferentActualPairs",
+    "dActualParentImmutabilityAndNormalPublicDiscovery"
+  ],
+  "test_elapsed_seconds": 21.029,
+  "compiler_summary": [
+    "[INFO] Compiling 1162 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s115-maven-C0/classes",
+    "[INFO] Compiling 421 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s115-maven-C0/test-classes"
+  ],
+  "summary": [
+    "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.03 s -- in mathematics.jordan.Session115TransportTest",
+    "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0",
+    "[INFO] BUILD SUCCESS",
+    "[INFO] Total time:  05:35 min",
+    "[INFO] Finished at: 2026-12-27T21:59:15Z"
+  ],
+  "not_421_executed_tests": true,
+  "actual_private_parent_identity": "Java-only: exact actual bridge/previous pair/Frame and middle pair/cochain parent checks and normal registered owner discovery. Independent claims0.",
+  "warnings": [
+    "Existing source/target8 bootstrap warning and compiler unchecked/deprecation warnings",
+    "Existing Log4j SimpleLogger fallback; build/test exit0"
+  ]
+}

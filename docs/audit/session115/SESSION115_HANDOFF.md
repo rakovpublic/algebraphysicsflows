@@ -1,0 +1,13 @@
+# Session115 handoff
+
+Owned branch `session115-sol61`, locked worktree `.worktrees/session115-sol61-owned` in the SAME original project. Public entry is0e59801f/treec26a981a, identical to acceptedS11409e0a98e. One publication fetch only. Source-authority/family decision commit73a1c9d9; pair/raw-map static implementation commit22143024. Later freeze/acceptance/final commits are in VERIFICATION_S115.json and package manifest. No peer worktree was altered or built.
+
+Actual strongest NEW results: PAIR115 actual transported pair, creator/exterior/native/central/six-sector action maps and noncommuting composition; RAW115 raw contravariant vertex/inverse-Spin sections across different pair parents; ANOM115 conditional finite-copy anomaly transfer including torsion. All actual constructor/signature/owner/prerequisite/variance/immutable-copy/registration checks are tabulated in PROOFS.md. They reuse existing Frame, source flag, exact arithmetic and normal Algebra→MathTool→AlgebraFlow/typed graph; no engine/registry or status-only theorem API was added.
+
+T9699/T9702 unresolved; T9710 UNRESOLVED_FAMILY_SELECTION. NEW physical U/t/F/B maps: NONE. Exact missing source equations and attempted constructions are in AUTH115/FAM115. S, new completeS[E], native gauging/Weyl/J/domain/mirror/scalar-exclusivity/full-required-category descent and A_source remain unproved. No eligibility-preserving independence theorem has been produced. The assumed core is not the unfinished task: the unfinished mathematics is the actual physical interpretation/constraint/evaluation/naturality chain.
+
+Original fullP7 remains15:0/DNT, original AD150 bound remains12n≤rank≤24n<32n, AD229 unresolved, completed-S-only elimination unproved. Accepted S114 finite positives and inherited equippedC/conditionalA27 are credited without predecessor acceptance replay. Full scalar-field extension and the physical mixed36 intersection are not implemented by new pair transport.
+
+No task ceiling was used. No appended independent obligation was discovered beyond the initial maps/composition/coverage tasks; all128 original IDs are preserved with honest subclaim links and unresolved original outcomes. Actual nextunused ID: **T9809**.
+
+Final acceptance is one selected new/affected Maven invocation plus one combined independent driver, with sole grouped affected-only repair if necessary. Before those runs, all code/control/record changes are statically frozen. No full suite, predecessor/K0/C0 cohort, old census, CI or push is authorized. Actual receipts and unrun scopes are separate from mathematical proof. The user explicitly requested ZIP at the start; final source ZIP uses git archive and does not imply derivation success.

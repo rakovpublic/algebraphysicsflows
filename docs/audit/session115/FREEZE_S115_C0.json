@@ -1,0 +1,84 @@
+{
+  "epoch": "S115_C0",
+  "source_commit": "00d4949277da53d5468e156b816d6c58dd6c0450",
+  "source_tree": "fb8559b7e71e1035011a9b865172602a7b30c268",
+  "roots": {
+    "groupimp/src/main/java": "ba56a53e15861a4ce3ece59feeddc4c94ff5eba6",
+    "groupimp/src/test/java": "795eeeccb621dfc95bca8e32eb54287631c9789d",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session115": "2ead6bde2017b3e5e671dcbe95e8dc21cf349dbe"
+  },
+  "files": {
+    "docs/audit/session114/AUTHOR_DECISIONS_S114_CONTINUATION.json": "15341247621bac5c0c3f5357ac7c97c9afa814008203ae28773b2371ed364d17",
+    "docs/audit/session114/CONTINUATION_PROOFS.md": "beca43bd88abec670e69274d57bae444f37c4ab9755f6f441dcd250c219aede5",
+    "docs/audit/session114/PROOFS.md": "f2c408cb114e40854ad9cf86c1e683466bf11b127447c32040522005b58167eb",
+    "docs/audit/session114/SESSION114_COVERAGE_CONTINUATION.json": "4e587100bf39694c82ad0127c6be6e2087c3f828f619c279d646176b6d875c14",
+    "docs/audit/session114/SESSION114_INPUT_PROVENANCE_CONTINUATION.json": "3bf628d558ff0b0034a3ba5ae47b27a3b705545848180ecb476666ccef804c75",
+    "docs/audit/session114/SESSION114_TASK_LEDGER_CONTINUATION.json": "cb5c5fdf32233252e03da3c031e2cca12e8cc0ab1fdec1a64cd24222a7218afc",
+    "docs/audit/session114/VERIFICATION_S114.json": "5522896de291b5d532391773efdbdd3ebffaf0ce6110777b4d282e24622acbf5",
+    "docs/audit/session114/VERIFICATION_S114_CONTINUATION.json": "c97270821e4bed499144e0c2684dd5ec282b017df32d8591ed5eac702a267ad3",
+    "docs/audit/session115/AUTHOR_DECISIONS_S115_EXECUTION.json": "bc9c1d61ef46a4edaaa3b35751722398d142499e9109ca1515c5cd25bc2eb20a",
+    "docs/audit/session115/CLAIM_STRENGTH_S115.json": "9a2431b91b8b2c5848e901ff24b8494063f8cbfe6754affaacdb038c5770e82e",
+    "docs/audit/session115/ENTRY_BINDING_S115.json": "2fb2a1147318139dee7a6e2ebe0cf14c34d4dfd5c3eb55f3bd84e59576dd84dc",
+    "docs/audit/session115/PROOFS.md": "cf04034e5272d58cd071126d77e2ad1d22ccdaaff8d960b3fa410a53d9524987",
+    "docs/audit/session115/SESSION115_COVERAGE.json": "e5862d1ed5a1cf9d04fc9560929315520d5a83a51bb327b5845ba97f80d299ba",
+    "docs/audit/session115/SESSION115_HANDOFF.md": "1f6ddd7c36c41ecb39ebb42dcb694ba1d0a79b07bf6e7c716e6c9348e3531dea",
+    "docs/audit/session115/SESSION115_INPUT_PROVENANCE.json": "9935ee226659dc868116aae1ab63ecb8c65cf68529497099827d69bdef620b7d",
+    "docs/audit/session115/SESSION115_INPUT_PROVENANCE.md": "8c41db13237f8a139ad020efa495394bd23a6b16db2b196a5292e8a3038156df",
+    "docs/audit/session115/SESSION115_STRUCTURAL_SM_DERIVATION.md": "f27a622f37cf995736a75bd8e0449a3240a791a6755a8855e7eb89861fe1687f",
+    "docs/audit/session115/SESSION115_TASK_LEDGER.json": "fb44ad47e5c9d714b9700d83dfd4fcbf517979c870f13353b9112725a745562f",
+    "docs/audit/session115/SOURCE_COVERAGE_43.json": "d0b36ea60486b5b29d01303b2998b206ad14404f80e98c13ff3304afeaf04902",
+    "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession115Operations.java": "b34423668a49d86fc6d1817f2fe86989371dd68212d08aca11bb5280e1850ca2",
+    "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": "8e532dcde0ec5fce239e430d5b870cc64f70dc390e55794e472b24cac2dedb8f",
+    "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": "7541b17b14970b429b36c61a9a45770ba91a227da916c1ef3649db4171668f12",
+    "groupimp/src/main/java/mathematics/jordan/Session105TypedGraph.java": "23517676ade934a632948b750720258bf8d1ae050309b03e919c53d9cf9287b1",
+    "groupimp/src/main/java/mathematics/jordan/Session107FluctuationMap.java": "6fc7a69ab44b450ded01462c4cbd5d584666eb1cfdf5b6034d91d14da2735c65",
+    "groupimp/src/main/java/mathematics/jordan/Session107GlobalAnomaly.java": "285d844cea4f16026c40a3470f8299b1d4507238f8b1288c7125f7df1fe9d18b",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "442d94a1d2d239c5ffa220b961570ae146a9175c691b1771587dc0b62718cf9b",
+    "groupimp/src/main/java/mathematics/jordan/Session109SourceMultiplicity.java": "c6a84b135c69bdba796c9bf341cae45b44d6acba3aeb70945c667ce47d39ff3d",
+    "groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java": "0631563e0fc9909dd60d8f39945cb4e5dae8bac7f41f39b2dc2efff0412c0cc5",
+    "groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java": "448591fc00cc8df122342c1ab12147d6e87d1bae391eac4d9c451b781624f9d8",
+    "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java": "bba1dea16fa8b35acf31142e97ef1b147cd2803f76b1a8092e4ba33f93452309",
+    "groupimp/src/main/java/mathematics/jordan/Session114SourcePairStandardModel.java": "c996fc5bc719a4b66a71c4dfb262884a2665b1a0c1a138fbb925be5f24040800",
+    "groupimp/src/main/java/mathematics/jordan/Session114SourceSections.java": "d795db47d0f5bcbe6bad63c47214d01ecd776aa9e7c4d3e66c8b1deb2e0c60b7",
+    "groupimp/src/main/java/mathematics/jordan/Session115PairTransport.java": "9e697823c877f8719bba527a49344ecdea477cebb15333e2116fc7aa17d8c1a0",
+    "groupimp/src/main/java/mathematics/jordan/Session115SourceSectionArrow.java": "5c33a021c3f45436acd79ffd39a86595c10cba3d6c564996a4b0577c74824fc7",
+    "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "3381f2ac14e4751ec22bace9d3f23fafe38d94a2824220bce48c09c5d7b5db04",
+    "groupimp/src/test/java/mathematics/jordan/Session115TransportTest.java": "f75f8cad8b8c9110a7b20cfb643f682b1b0049778785ad33d547ae0423c52855",
+    "tools/session115/independent115.py": "10eabc3f400ee590b45ba8576b7ae66df5b8bbc66c0ebbc17cb53e923c15076c"
+  },
+  "inputs": {
+    "../../../../../uploads/Synthesis_v3_9_EN(3).docx": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+    "../../../../../uploads/CCDR_v7_10_EN(1).docx": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb",
+    "../../../../CCDR Standard Model derivation audit/SESSION114_AUDIT_EVIDENCE.json": "1cdfb822503b41f4ba1932ac67f4b1dcb1c2fe23166b538eb8b69f3b24843948",
+    "../../../../CCDR Standard Model derivation audit/SESSION115_AUDIT_EVIDENCE.json": "b64d5b81f63afedef5941bb7abefaeca925ece4fbfc608481dae67fdf88331a4",
+    "../../../../CCDR Standard Model derivation audit/SESSION115_FINAL_PUSH_PROMPT_SOL61.md": "84ba4457819f6364997d70b4239432f89833e4208f564c97a3be89cc4abdfb7c",
+    "../../../../CCDR Standard Model derivation audit/AUTHOR_DECISIONS_S115.json": "b09eb5da2b39c778fc93c6908be739b5031b68de443d63e4eea7346fcd959abb"
+  },
+  "authority_paths": {
+    "original43": "../../../../CCDR Standard Model derivation audit/SESSION114_AUDIT_EVIDENCE.json"
+  },
+  "selected_class": "Session115TransportTest",
+  "selected_methods": [
+    "aActualTransportedPairNativeAndAllSixSectorSquares",
+    "bNoncommutingOrderedCompositionAndInverseHistory",
+    "cRawContravariantSectionsAcrossDifferentActualPairs",
+    "dActualParentImmutabilityAndNormalPublicDiscovery"
+  ],
+  "maven_launches_before_freeze": 0,
+  "independent_launches_before_freeze": 0,
+  "static_review": "Exact declarations/callers/argument types/parent identities/registration phases/graph result types and defensive-copy contracts reviewed; diff --check passed; no compile/class loading/tests",
+  "bounds": {
+    "carrier": "existing internal16/32 and vector10, creators5, sector factors\u22646; raw values factored per vertex",
+    "new_elimination": "existing full-column solves10x5 only; no new solver/Frame/field engine"
+  },
+  "unrun_scopes": [
+    "predecessor/K0/C0 tests",
+    "full suite",
+    "old discovery/census/acceptance drivers",
+    "CI",
+    "push",
+    "physical source maps that remain absent"
+  ]
+}

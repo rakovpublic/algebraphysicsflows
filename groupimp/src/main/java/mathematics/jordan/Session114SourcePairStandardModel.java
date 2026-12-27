@@ -13,11 +13,18 @@ public final class Session114SourcePairStandardModel {
  public static final class PairInput implements java.io.Serializable {
   public final Session110JordanBridge.Result source;
   public final Session112SourceFlag.Flag flag;
+  public final PairCore previous;
   public PairInput(Session110JordanBridge.Result s,Session112SourceFlag.Flag f){
    need(s!=null&&s.valid()&&f!=null&&f.valid(),"actual native Clifford bridge and supplied-edge source flag");
-   need(f.sourceArrow==null,"rooted source flag; transported pair needs its actual Clifford bridge comparison");source=s;flag=f;
+   need(f.sourceArrow==null,"rooted source flag; transported pair needs its actual Clifford bridge comparison");source=s;flag=f;previous=null;
   }
-  public boolean valid(){return source.valid()&&flag.valid();}
+  // Package-only: the S115 arrow constructs and verifies the actual comparison.
+  PairInput(PairCore p,Session112SourceFlag.Flag f){
+   need(p!=null&&p.valid()&&f!=null&&f.valid()&&f.previous==p.parents.flag&&f.sourceArrow!=null,"actual preceding pair and transported flag identity");
+   need(f.sourceArrow.parents.previous==p.parents.flag.sourceArrow&&f.sourceArrow.parents.source.parents.source==p.parents.source,"same preceding source arrow and native Clifford bridge");
+   source=p.parents.source;flag=f;previous=p;
+  }
+  public boolean valid(){return source.valid()&&flag.valid()&&(previous==null||previous.valid()&&flag.previous==previous.parents.flag);}
  }
  /** Actual exterior summand, before any SM label. */
  public static final class Branch implements java.io.Serializable {
