@@ -1,0 +1,11 @@
+{
+  "status": "FAILED",
+  "counts": {
+    "equations": 2416,
+    "entry_comparisons": 4068,
+    "semantic_checks": 0,
+    "actual_parent_checks": 0
+  },
+  "error": "'L'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session109-sol61-owned/tools/session109/independent109.py\", line 140, in <module>\n    try:r=main(export)\n          ~~~~^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session109-sol61-owned/tools/session109/independent109.py\", line 88, in main\n    a.same(A,a.cm(d[name]),'actual central support '+name);a.same(a.mul(A,A),A,'idempotent '+name);a.same(a.mul(Gi,a.mul(a.adj(A),G)),A,'metric self-adjoint '+name)\n                  ~^^^^^^\nKeyError: 'L'\n"
+}

@@ -1,0 +1,141 @@
+{
+  "session": 109,
+  "cycle": "SOURCE_EXTENSION_D1",
+  "utc": "2026-12-27T00:33:52.122547+00:00",
+  "status": "PASS_SCOPED_NATIVE_LINEAR_SOURCE_AND_EXTERNAL_D5_COMPARISON",
+  "implementation_commit": "98abe9c99d1e5d8f21f3a264edf60a1a1c5c866e",
+  "tested_source_commit": "002425fb0c393f3922c309a0a1eb0b192aaa77cb",
+  "tested_source_root": "78d9035afdbb4c8cdd98f776bccdfc7b0122b306",
+  "component_trees": {
+    "groupimp/src/main/java": "7fed3ad6e10c1095f3bd257eb9b6446f9b170c03",
+    "groupimp/src/test/java": "def7763626b32d8677af5ee92a554202bcdec732",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session109": "c8446223291cdf6d99c1ecf916ab091130ca44f4",
+    "tools/session107": "96382676fae6e8ebfcfa5fa6b2ee2fc8b03e8d46",
+    "tools/session108": "93c18afe8634fe2550a281e751b2109391bcf08f"
+  },
+  "java": {
+    "status": "PASS",
+    "selected_tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "cases": [
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "twoPhaseProductionDiscoverySameOwnersAndMissingPaths",
+        "state": "PASS",
+        "seconds": "0.055"
+      },
+      {
+        "class": "mathematics.jordan.Session108CompletionTest",
+        "method": "normalProductionRegistrationAndMissingProducerControls",
+        "state": "PASS",
+        "seconds": "0.001"
+      },
+      {
+        "class": "mathematics.jordan.Session109SourceTest",
+        "method": "actualNativeSpinorSchurAndSourceIsotypicEvaluation",
+        "state": "PASS",
+        "seconds": "0.005"
+      },
+      {
+        "class": "mathematics.jordan.Session109SourceTest",
+        "method": "sameOwnedNormalProductionGraphAndWrongTypedPaths",
+        "state": "PASS",
+        "seconds": "0.0"
+      },
+      {
+        "class": "mathematics.jordan.Session109SourceTest",
+        "method": "actualLieEmbeddingAndSameFamilyMapInAllSixSectors",
+        "state": "PASS",
+        "seconds": "0.003"
+      },
+      {
+        "class": "mathematics.jordan.Session109SourceTest",
+        "method": "actualRefinementPullbackAndEvaluationNotARankPreservingK3",
+        "state": "PASS",
+        "seconds": "0.004"
+      }
+    ],
+    "compiled_main_sources": 1129,
+    "compiled_test_sources": 407,
+    "maven_elapsed": "07:08",
+    "maven_log_sha256": "c3a5fdee638ae3ad9083dda5535ca651c6da0e5431c4039bcb99836bd708d547",
+    "selector": "Session109SourceTest,Session109FiniteTest#twoPhaseProductionDiscoverySameOwnersAndMissingPaths,Session108CompletionTest#normalProductionRegistrationAndMissingProducerControls"
+  },
+  "independent": {
+    "status": "PASS",
+    "counts": {
+      "equations": 3276,
+      "entry_comparisons": 19522,
+      "semantic_checks": 4,
+      "actual_parent_checks": 41
+    },
+    "input_sha256": "6c382979b99ad0821f1f8268c9f94c3eb182bfcfd94f1cb751b5afec27556d26",
+    "native_schur_rank": 255,
+    "source_multiplicities": [
+      4,
+      4,
+      4,
+      4,
+      6,
+      8,
+      7,
+      4,
+      7,
+      6,
+      4,
+      4,
+      3,
+      7,
+      4,
+      5
+    ],
+    "refinement": [
+      4,
+      7
+    ],
+    "Lie_embedding_rank": 45,
+    "Lie_bracket_pairs": 990,
+    "comparison_ranks": [
+      0,
+      1,
+      3,
+      3
+    ],
+    "scope": "New native linear cochain carrier/Schur/evaluation/refinement and actual external D5 Lie/family maps only. Physical family3 selection,selected B,full native E8 induction,full history descent and AD150 remain unproved."
+  },
+  "budget": {
+    "D0_maven_launches": 1,
+    "D0_status": "INTERRUPTED_NO_RESULT",
+    "D0_independent": "NOT_RUN_NO_ELIGIBLE_EXPORT",
+    "D1_maven_launches": 1,
+    "D1_independent_invocations": 1,
+    "post_D0_source_code_changes": false,
+    "remaining_repair_allowance": 0
+  },
+  "interrupted_D0_receipt": "docs/audit/session109/verification/SOURCE_D0_INTERRUPTED.json",
+  "D0_log_sha256": "ee481417408333a034f9bd4426fde059e9d16185214bfb266fc59833050ee73f",
+  "scope_exclusions": [
+    "nonlinear admissible-state identification",
+    "physical family3 necessity",
+    "source-selected B",
+    "complete P7/history descent",
+    "native E8 induction/AD229",
+    "spacetime Weyl/chiral source functor",
+    "original-stage AD150 repair",
+    "native event/compactification mechanism",
+    "full suite/baseline/CI/push/historical12117 replay"
+  ],
+  "capacity": {
+    "complete_quota_rule_file_count_before_gate": 22445,
+    "packed_or_removed": [],
+    "build_location": "/tmp/ccdr-s109/build-H0"
+  },
+  "warnings": [
+    "Repository Java8 source/target bootstrap warning under JDK17",
+    "Existing unchecked/deprecation warnings",
+    "Existing Log4j2 fallback to SimpleLogger"
+  ]
+}

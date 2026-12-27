@@ -43,6 +43,19 @@ public final class Session106Parabolic {
   public int familyCubicAnomalyMagnitude(){for(int[][] A:familyMatrices)for(int[][] B:familyMatrices){int n=familyDimension;int[][] H=new int[n][n];for(int i=0;i<n;i++)for(int j=0;j<n;j++)for(int k=0;k<n;k++)H[i][j]+=A[i][k]*B[k][j]-B[i][k]*A[k][j];for(int[][] D:familyMatrices)for(int[][] F:familyMatrices){int[][] T=copy(H);for(int i=0;i<n;i++)for(int j=0;j<n;j++)for(int k=0;k<n;k++)T[i][j]+=2*(D[i][k]*F[k][j]-F[i][k]*D[k][j]);boolean diag=true;int trace=0,cube=0;for(int i=0;i<n;i++){trace+=T[i][i];cube+=T[i][i]*T[i][i]*T[i][i];for(int j=0;j<n;j++)if(i!=j&&T[i][j]!=0)diag=false;}if(diag&&trace==0&&Math.abs(cube)==6)return Math.abs(spinorDimension*cube/6);}}throw MathFailure.invalid("actual fundamental cubic normalization not found");}
   public boolean bracketIsSymmetricWeylYukawa(){Map<String,Integer> b=new HashMap<>();for(BracketEntry x:brackets)if(grades[x.left]==-1&&grades[x.right]==-1)b.put(x.left+":"+x.right+":"+x.target,x.coefficient);for(BracketEntry x:brackets)if(grades[x.left]==-1&&grades[x.right]==-1&&!Objects.equals(b.get(x.right+":"+x.left+":"+x.target),x.coefficient))return false;return true;}
  }
+ /** Correct-category inherited quotient action plus one exact full-E8 adjoint obstruction. */
+ public enum QuotientCategory { LEVI_LIE_ACTION, FULL_E8_ADJOINT_QUOTIENT, ASSOCIATIVE_E8_PRODUCT }
+ public static final class QuotientRequest implements java.io.Serializable {
+  public final Result parent;public final QuotientCategory category;
+  public QuotientRequest(Result p,QuotientCategory c){need(p!=null&&p.valid(),"actual parabolic/Levi parent");need(c==QuotientCategory.LEVI_LIE_ACTION,"quotient action is Levi/parabolic Lie, not full-E8 adjoint or associative E8 product");parent=p;category=c;}
+  public boolean valid(){return parent.valid()&&category==QuotientCategory.LEVI_LIE_ACTION;}
+ }
+ public static final class QuotientInterface implements java.io.Serializable {
+  public final QuotientRequest parents;public final GradedPiece action;public final int nilradicalRoot,oppositeGenerator;public final Map<Integer,Integer> obstructionBracket;
+  private QuotientInterface(QuotientRequest q,int r,int g,Map<Integer,Integer> b){parents=q;action=q.parent.negative.get(0);nilradicalRoot=r;oppositeGenerator=g;obstructionBracket=Collections.unmodifiableMap(new TreeMap<>(b));}
+  public boolean valid(){return parents.valid()&&!obstructionBracket.isEmpty();}
+ }
+ public static QuotientInterface quotientInterface(QuotientRequest q){need(q!=null&&q.valid(),"actual correct-category quotient request");Result p=q.parent;need(p.negative.get(0).roots.equals(p.quotient),"same actual grade-minus-one indecomposable quotient and Levi action");int r=p.quotient.get(0),opposite=E8SubsystemClassification.neg(r);Map<Integer,Integer> bracket=Session94Strat.br(Session94Strat.e8(),opposite+8,r+8);need(!bracket.isEmpty(),"opposite-root bracket is nonzero Cartan");for(int key:bracket.keySet())need(key<8,"bracket exits nilradical, so FULL E8 inherited adjoint quotient is not defined");return new QuotientInterface(q,r,opposite+8,bracket);}
  private static int count(int[] a,int x){int n=0;for(int v:a)if(v==x)n++;return n;}
  private static int[][] copy(int[][] a){int[][] b=new int[a.length][];for(int i=0;i<a.length;i++)b[i]=a[i].clone();return b;}
  private static Map<Integer,Integer> jacobi(Session94Strat.E8 e,int a,int b,int c){Map<Integer,Integer> s=Session94Strat.brV(e,Session94Strat.br(e,a,b),c);for(Map.Entry<Integer,Integer> x:Session94Strat.brV(e,Session94Strat.br(e,b,c),a).entrySet())s.merge(x.getKey(),x.getValue(),Integer::sum);for(Map.Entry<Integer,Integer> x:Session94Strat.brV(e,Session94Strat.br(e,c,a),b).entrySet())s.merge(x.getKey(),x.getValue(),Integer::sum);s.values().removeIf(v->v==0);return s;}

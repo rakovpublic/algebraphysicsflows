@@ -1,0 +1,92 @@
+{
+  "session": 109,
+  "record_type": "EXECUTION_PREREGISTRATION_NOT_ACCEPTANCE",
+  "utc": "2026-12-26T22:14:03.846320+00:00",
+  "base": {
+    "head": "ec82eb7aa9d1c0e866031a1944ca1a38b4eba570",
+    "root": "3f29341f985288e6dfe3ad22c6cd5fa6419af9a4",
+    "production": "6538f357d966a6d013aadce8d86e7710b50ca227",
+    "tests": "52805fdc29473bcfb1716b5b40256bd962337762",
+    "test_resources": "3921f0f4c60db97530449731a1677e5f794c4dce"
+  },
+  "ownership": {
+    "branch": "session109-sol61",
+    "worktree": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session109-sol61-owned",
+    "locked": true,
+    "created_new": true,
+    "initial_owned_status_after_population": "CLEAN",
+    "main_dirty_check": "TIMED_OUT_NOT_ASSUMED_CLEAN;main never used as base",
+    "peer_worktrees": "INSPECTED_RECORDS_ONLY;no unlock/reset/edits"
+  },
+  "companions": [
+    {
+      "path": "co-scientist-outputs/CCDR Standard Model derivation audit/LATEST_AUDIT_FOR_SESSION109.md",
+      "bytes": 15389,
+      "sha256": "08e048e5651dd2867e075e745a0e5139b9f227f8324fef50a8b281607ac916c6"
+    },
+    {
+      "path": "co-scientist-outputs/CCDR Standard Model derivation audit/AUTHOR_DECISIONS_S109.json",
+      "bytes": 98842,
+      "sha256": "bb7245971a51295854fd26803e1447abb8abf33316ee895fae410d3536ed6dcd"
+    },
+    {
+      "path": "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION109_AUDIT_EVIDENCE.json",
+      "bytes": 30346,
+      "sha256": "d3fc4104e32f7b7c6bc9f8f59efb054ff60868f5885b9201222079d4f5649d13"
+    },
+    {
+      "path": "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION109_PROMPT_REVISION_AUDIT.md",
+      "bytes": 9176,
+      "sha256": "15dfb55865cfeb7f443d6ff73e633093ed112a5092404c0e7ba7933420a89cfe"
+    }
+  ],
+  "source_identity_checks": [
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java",
+      "preparation_sha256": "a6356ed360caf572ec565dd6fa29092f8e1728dfb15d5a1472224bf9c875f51d",
+      "actual_base_sha256": "a6356ed360caf572ec565dd6fa29092f8e1728dfb15d5a1472224bf9c875f51d",
+      "base_matches_preparation": true,
+      "current_sha256": "79acbf8bf047074dfb952e2faf3bff0246d98baa84f5ae7d0f551185943e71aa"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/Session105TypedGraph.java",
+      "preparation_sha256": "23517676ade934a632948b750720258bf8d1ae050309b03e919c53d9cf9287b1",
+      "actual_base_sha256": "23517676ade934a632948b750720258bf8d1ae050309b03e919c53d9cf9287b1",
+      "base_matches_preparation": true,
+      "current_sha256": "23517676ade934a632948b750720258bf8d1ae050309b03e919c53d9cf9287b1"
+    },
+    {
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRSession107Operations.java",
+      "preparation_sha256": "909222b3011f618b05851bd1b6e6c1ecdd9a610eff2fe412e467b3a9812a8613",
+      "actual_base_sha256": "909222b3011f618b05851bd1b6e6c1ecdd9a610eff2fe412e467b3a9812a8613",
+      "base_matches_preparation": true,
+      "current_sha256": "909222b3011f618b05851bd1b6e6c1ecdd9a610eff2fe412e467b3a9812a8613"
+    },
+    {
+      "path": "groupimp/src/main/java/mathematics/jordan/Session108FamilyFluctuations.java",
+      "preparation_sha256": "fe7b9929e50dda2f091cd66f4f061bead5083fb00997282b025d33b1c0c863c3",
+      "actual_base_sha256": "fe7b9929e50dda2f091cd66f4f061bead5083fb00997282b025d33b1c0c863c3",
+      "base_matches_preparation": true,
+      "current_sha256": "fe7b9929e50dda2f091cd66f4f061bead5083fb00997282b025d33b1c0c863c3"
+    }
+  ],
+  "author_governing_source": {
+    "path": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session109-sol61-owned/docs/audit/session108/finalization/AUTHOR_DECISIONS_S108_POST_C3_FINAL.json",
+    "bytes": 90658,
+    "sha256": "c383b82932faf0d8999df3baf6d42b1bc42e81ce004777c61e287d703ccba6cc"
+  },
+  "author_preparation_governing_hash_matches": true,
+  "toolchain": {
+    "java": "cached Temurin17.0.21.1",
+    "maven": "cached3.9.11",
+    "default_PATH": "java/mvn absent;cached executables verified"
+  },
+  "capacity": {
+    "nonhidden_nonbuild_files_before_worktree": 20107,
+    "worktree_sparse": true,
+    "build_output": "isolated /tmp;not tracked or delivered"
+  },
+  "verification_policy": "No production compile/test/checker executed before H. One focused Maven,one combined independent/semantic invocation;one grouped affected-only repair allowance. No baseline/full-suite/history census.",
+  "requested_zip": true,
+  "new_adoptions": []
+}

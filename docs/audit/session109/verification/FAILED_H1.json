@@ -1,0 +1,142 @@
+{
+  "epoch": "H1",
+  "source_commit": "f556fb5d1ef65eff583a1a872d0b2f365bdff5f3",
+  "source_root": "e78e1ec3bfe24db8211841ef2076ec259a41fdf2",
+  "tested_component_trees": {
+    "groupimp/src/main/java": "7cc8887ab8126feceace6f521c056fdff21101a1",
+    "groupimp/src/test/java": "1833550aae2668b096868f5d5ddfa4224a9832b9",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session109": "5b3e24afb00c2e804e4819f55be2ef3f2d65690f"
+  },
+  "maven_status": "FAILED",
+  "maven_exit": 1,
+  "tests": {
+    "run": 14,
+    "passed": 7,
+    "failures": 2,
+    "errors": 5,
+    "skipped": 0,
+    "cases": [
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "zeroAndNonzeroInvisibleDoNotBecomeActive",
+        "state": "ERROR",
+        "diagnostic": "unreachable registered operation full-scalar-property-s109",
+        "seconds": "0.055"
+      },
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "colourCentralUniformEntangledJObstructionAtOriginalStage",
+        "state": "ERROR",
+        "diagnostic": "unreachable registered operation central-ad150-obstruction-s109",
+        "seconds": "0.0"
+      },
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "typedSerialExactSequenceRepeatedDirectionAndQuotients",
+        "state": "PASS",
+        "diagnostic": null,
+        "seconds": "0.002"
+      },
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "variableMultiplicityIsDerivedFromActualOrbitTranspose",
+        "state": "ERROR",
+        "diagnostic": "unreachable registered operation variable-orbit-multiplicity-s109",
+        "seconds": "0.001"
+      },
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "transportedWeakPseudorealityAndColumnFrames",
+        "state": "ERROR",
+        "diagnostic": "unreachable registered operation weak-line-frame-s109",
+        "seconds": "0.001"
+      },
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "existingRegisteredResetLeafAdapter",
+        "state": "PASS",
+        "diagnostic": null,
+        "seconds": "0.007"
+      },
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "twoLineAndRetainedExoticMisuseRejected",
+        "state": "FAILURE",
+        "diagnostic": "expected:<2> but was:<1>",
+        "seconds": "0.0"
+      },
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "groundedOriginalP7IncidenceAndAdjoint",
+        "state": "ERROR",
+        "diagnostic": "unreachable registered operation p7-metric-incidence-s109",
+        "seconds": "0.004"
+      },
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "twoPhaseProductionDiscoverySameOwnersAndMissingPaths",
+        "state": "FAILURE",
+        "diagnostic": " unreachable registered operation intrinsic-weak-line-s109",
+        "seconds": "0.001"
+      },
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "fullRealOrbitDecompositionReconstructsEverySector",
+        "state": "PASS",
+        "diagnostic": null,
+        "seconds": "0.004"
+      },
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "nonlinearDerivativesBindMatchedStatesAddressesAndLeaves",
+        "state": "PASS",
+        "diagnostic": null,
+        "seconds": "0.017"
+      },
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "intrinsicLineChartsAndActualEntireScalarComparison",
+        "state": "PASS",
+        "diagnostic": null,
+        "seconds": "1.309"
+      },
+      {
+        "class": "mathematics.jordan.Session109FiniteTest",
+        "method": "actualLeviQuotientAndWrongCategoryObstruction",
+        "state": "PASS",
+        "diagnostic": null,
+        "seconds": "0.001"
+      },
+      {
+        "class": "mathematics.jordan.Session108CompletionTest",
+        "method": "normalProductionRegistrationAndMissingProducerControls",
+        "state": "PASS",
+        "diagnostic": null,
+        "seconds": "0.001"
+      }
+    ]
+  },
+  "production_compile": "1128 sources compiled successfully in H0;unchanged production reused in H1",
+  "test_compile": "406 sources compiled successfully in H1",
+  "maven_log_sha256": "3026d93acad69ec68c03b5245c7d7406d3d04ed464300faaf5e7db4e6cc91c9e",
+  "independent": {
+    "status": "FAILED",
+    "counts": {
+      "equations": 2416,
+      "entry_comparisons": 4068,
+      "semantic_checks": 0,
+      "actual_parent_checks": 0
+    },
+    "error": "'L'",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session109-sol61-owned/tools/session109/independent109.py\", line 140, in <module>\n    try:r=main(export)\n          ~~~~^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session109-sol61-owned/tools/session109/independent109.py\", line 88, in main\n    a.same(A,a.cm(d[name]),'actual central support '+name);a.same(a.mul(A,A),A,'idempotent '+name);a.same(a.mul(Gi,a.mul(a.adj(A),G)),A,'metric self-adjoint '+name)\n                  ~^^^^^^\nKeyError: 'L'\n"
+  },
+  "export_binding": {
+    "path": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session109-sol61-owned/docs/audit/session109/verification/S109_EXPORTS_H1_PARTIAL.json",
+    "bytes": 349062,
+    "sha256": "560c9aa15e24a08cec52d5fc80dbdca512e1fef4f63d6ffdce192245e3193b0b"
+  },
+  "repairs_used": 1,
+  "further_repairs_or_acceptance_gates": 0,
+  "policy_terminal": "EXHAUSTED_ONE_GROUPED_REPAIR;PRESERVE_FAILED_PARTIAL_UNVERIFIED"
+}

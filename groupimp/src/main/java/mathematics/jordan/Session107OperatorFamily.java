@@ -45,6 +45,22 @@ public final class Session107OperatorFamily {
   }catch(java.security.NoSuchAlgorithmException e){throw new IllegalStateException(e);}
  }
  static Rational readRational(String s){String[] a=s.split("/");return new Rational(new java.math.BigInteger(a[0]),a.length==1?java.math.BigInteger.ONE:new java.math.BigInteger(a[1]));}
+ /** Variable n theorem from accepted orbit types; no enlarged family carrier. */
+ public static final class MultiplicityRequest implements java.io.Serializable {
+  public final CompletedBasis parent;public final java.math.BigInteger n;
+  public MultiplicityRequest(CompletedBasis b,java.math.BigInteger families){need(b!=null&&b.valid()&&families!=null&&families.signum()>0,"actual accepted orbit parent and positive multiplicity, not source-selected three");parent=b;n=families;}
+  public boolean valid(){return parent.valid();}
+ }
+ public static final class OrbitDimension implements java.io.Serializable {
+  public final CompletedBlock parent;public final String transposeType;public final boolean colour;public final java.math.BigInteger dimension;
+  private OrbitDimension(CompletedBlock p,String t,boolean c,java.math.BigInteger d){parent=p;transposeType=t;colour=c;dimension=d;}
+ }
+ public static final class Multiplicity implements java.io.Serializable {
+  public final MultiplicityRequest parents;public final java.math.BigInteger dimension,colourDimension;public final List<OrbitDimension> orbits;
+  private Multiplicity(MultiplicityRequest q,java.math.BigInteger d,java.math.BigInteger c,List<OrbitDimension> o){parents=q;dimension=d;colourDimension=c;orbits=Collections.unmodifiableList(o);}
+  public boolean valid(){return parents.valid();}
+ }
+ public static Multiplicity variableMultiplicity(MultiplicityRequest q){need(q!=null&&q.valid(),"actual variable multiplicity request");java.math.BigInteger total=java.math.BigInteger.ZERO,col=total,n=q.n,n2=n.multiply(n);RationalComplex[][] L=Qi.zero(32,32);for(int i=0;i<3;i++)L=Qi.add(L,q.parent.lift.left().get(6+8*i));RationalComplex[][] R=Session107Operator.realConjugate(q.parent.lift.realStructure(),L),P=Qi.sub(Qi.add(L,R),Qi.mul(L,R));List<OrbitDimension> out=new ArrayList<>();for(CompletedBlock b:q.parent.blocks){if(b.complexDimension==0)continue;boolean self=(b.rowSector+6)%12==b.columnSector;java.math.BigInteger d;String type;if(self){need(b.rowSector==4&&b.columnSector==10&&b.complexDimension==1,"actual unique self-partner neutral orbit");RationalComplex[][] seed=Qi.zero(32,32);seed[14][30]=Qi.ONE;RationalComplex[][] tau=Session107Operator.realConjugate(q.parent.lift.realStructure(),Session107Operator.hermitianReverse(q.parent.lift.metric(),seed));need(Qi.equal(seed,tau),"actual PLUS transpose neutral involution, not dimension fitting");d=n.multiply(n.add(java.math.BigInteger.ONE));type="SYMMETRIC_PLUS";}else{d=n2.multiply(java.math.BigInteger.valueOf(2L*b.complexDimension));type="GENERIC_Mn_COMPLEX";}boolean colour=P[off(b.rowSector)][off(b.rowSector)].equals(P[off(b.columnSector)][off(b.columnSector)]);total=total.add(d);if(colour)col=col.add(d);out.add(new OrbitDimension(b,type,colour,d));}need(out.size()==8&&total.equals(n2.multiply(java.math.BigInteger.valueOf(31)).add(n))&&col.equals(n2.multiply(java.math.BigInteger.valueOf(19)).add(n)),"orbit-derived variable-n identities");return new Multiplicity(q,total,col,out);}
  public static final class Request implements java.io.Serializable {
   public final Session107Operator.Result parent;private final RationalComplex[][] sample;
   public Request(Session107Operator.Result p,RationalComplex[][] d){need(p!=null&&p.valid(),"actual frozen lift");parent=p;sample=d==null?p.dirac():Qi.copy(d);Session107TensorLaws.shape(sample,32,32);}public boolean valid(){return parent.valid();}
