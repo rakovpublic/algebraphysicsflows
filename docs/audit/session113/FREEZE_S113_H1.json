@@ -1,0 +1,71 @@
+{
+  "epoch": "H1",
+  "purpose": "Sole grouped repair freeze, before affected-only H1 rerun",
+  "source_commit": "66d746ef2053639ed898579344e0dd0312b6533a",
+  "source_tree": "5c64716a90bec4349271c49e12a3cdd36454169c",
+  "base_commit": "9ba8c61628826a957d61dcddb512d54b87ef0344",
+  "files": {
+    "docs/audit/session113/AUTHOR_DECISIONS_S113.json": "8ac45b15b2d053898555b78ff58dc2f2c45fe6dab5f4216484336a21142512ea",
+    "docs/audit/session113/ENTRY_BINDING_S113.json": "6f53141c9994f6a2cdbe236fa2eecd1420391607550f2348cb0fb25456c50771",
+    "docs/audit/session113/FREEZE_S113_H0.json": "3500cd8c0e5424d8b10dc39f193679d9e7c32d654e0f75658e92be6d6276c08c",
+    "docs/audit/session113/H0/INDEPENDENT_S113_H0.json": "0e0e26c9ca560664d031ea900bc0631696f1b1db41f3bf1305048aee33737411",
+    "docs/audit/session113/H0/JAVA_S113_H0.json": "2275b24513bac03f34792525e527484deae20b8d4f4200e85c406122c28e92f5",
+    "docs/audit/session113/PROOFS.md": "47b7dba0ddf80522218644ac46d9c704da9605fad76cc2da4687184f99ebe3fa",
+    "docs/audit/session113/REPAIR_S113_H1.json": "c860ac49cb8a599e1b188c14c93ca6f87815f1d9620ba06f0299404109f87f9f",
+    "docs/audit/session113/SESSION113_COVERAGE.json": "b3ce127be51179f8f834606a3792bf239822563d1dd2ac607d1b4e429f986074",
+    "docs/audit/session113/SESSION113_INPUT_PROVENANCE.json": "057b0a86a0b3ec70c26b562433ded104e1c603cd4dcb3bebea13a349ba4b0097",
+    "docs/audit/session113/SESSION113_INPUT_PROVENANCE.md": "b55f40ef2f8d9f74a73442c557cf5f19c67a4b2c7b755fb898dd582c079debb3",
+    "docs/audit/session113/SESSION113_TASK_LEDGER.json": "415bd3f51251dc46d89df821ae2d1fb11d17d7bca33833a8d2c2ebfc57487f20",
+    "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession113Operations.java": "40451d2822fb5bd429194cb41325440bd8b1312a0d263101f633267854427067",
+    "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": "206f1e67bebf8ab15a94f5b580cfed414f577ff2da9f5367ebff854ad7513305",
+    "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": "bb978ab2056f02b70c8a6141803aa5eec96f5cd180528fdd867d29fa5b308f3f",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "72f8412eeda69e38979d6bcb2b2e10c13c39ecd9674a2ae014712e40eda002f7",
+    "groupimp/src/main/java/mathematics/jordan/Session112Channels.java": "094dfaf884f82840da57ca7c3be4ad35dbd9020b6bd71138a7d2566438facb15",
+    "groupimp/src/main/java/mathematics/jordan/Session112SourceAlgebra.java": "79161d151f8235f3b09bf3c3d10e08f46692774c09c80b7c3e943b7a7bae1b46",
+    "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java": "bba1dea16fa8b35acf31142e97ef1b147cd2803f76b1a8092e4ba33f93452309",
+    "groupimp/src/main/java/mathematics/jordan/Session113Action.java": "bfbbc8a6ba5dab3e969667c76cbdcb9257b51d70478ae43c7623ccf7f388623c",
+    "groupimp/src/main/java/mathematics/jordan/Session113Lorentz.java": "fd2ed8fe81d40a4bf3af0ddceeb77c4946fe340f9b4275849c2d5ff7bb99c304",
+    "groupimp/src/test/java/mathematics/jordan/Session108CompletionTest.java": "96b9a1fb593b963df37bf97e2f9ed693288f4a90be67a27433fb770d8c13cfd7",
+    "groupimp/src/test/java/mathematics/jordan/Session109FiniteTest.java": "00b4d250d14613ecbe07f53b9c6023db4b699abf5903c26ed8f814fd6704b9a1",
+    "groupimp/src/test/java/mathematics/jordan/Session109SourceTest.java": "8ef53a234bf535cc2a9f9ae209fde3dd4d889ecb252b2c95cb0e6da85d3da8a9",
+    "groupimp/src/test/java/mathematics/jordan/Session110ContinuationTest.java": "1af1fd3d3b4ff9399da9da5dbe5a1e30069b0813d76ead4177681aad3ea02e68",
+    "groupimp/src/test/java/mathematics/jordan/Session110PolarizationTest.java": "6d1a11af1eec0b3367deb1c23ab6be0eccf4d8ef8237a13fe6701781179f8588",
+    "groupimp/src/test/java/mathematics/jordan/Session111CompletionTest.java": "52a88f7ac613137f0828109328913206c0e2b49d140b94d3d12f84cf5a2e497a",
+    "groupimp/src/test/java/mathematics/jordan/Session111SourceInteractionTest.java": "095bedb3cafe485d04fb558f1fb7e1719a65b2c88e9564152ffef2c1dc87b820",
+    "groupimp/src/test/java/mathematics/jordan/Session111SourceReductionTest.java": "996a89281cb94ca8af55b24dfcfb31363de2cb2d93766e6cfa3afb5d12d3942a",
+    "groupimp/src/test/java/mathematics/jordan/Session111TargetGradesTest.java": "c7c7e3d719a1960f5290b307d4546e73f0c7fbae12aafed4eec6b957aa1ee1a0",
+    "groupimp/src/test/java/mathematics/jordan/Session112StructuralTest.java": "e836f21e2bdc6d4b00cea1d788c809246d2e42bf3059f318a389bbd736c302e5",
+    "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "2918624ead624aee7ffabcbbc6e8ebfb030d426f3334117b66e5abf0bb43c02e",
+    "groupimp/src/test/java/mathematics/jordan/Session113GraphFixtureTest.java": "dbae7ba8910c9f676f656f7e34cc4f47e09de852955b8eca218c11af819534a5",
+    "groupimp/src/test/java/mathematics/jordan/Session113StructuralTest.java": "d6c4dfc3303a70e10dd2f3b71ef701f3009eb6c9a56b972affa95d1a8f3999d3",
+    "tools/session113/independent113.py": "da3d257293afca37addf04b4671fccb885e298318d22e36ef8d859bd58d3aa8f"
+  },
+  "selected_maven_tests": [
+    "Session113StructuralTest",
+    "Session113GraphFixtureTest"
+  ],
+  "expected_new_test_methods": 9,
+  "predecessor_cohorts_run": false,
+  "verification_at_creation": "H0 production compilation FAIL,0 tests; independent FAIL missing export; H1 not yet launched",
+  "allowed_cycle": "one focused Maven plus one combined independent invocation, one grouped affected-only repair",
+  "toolchain": {
+    "java": "17.0.21.1",
+    "maven": "3.9.11"
+  },
+  "bounds": {
+    "max_dense_carrier": 32,
+    "lorentz_factor": 4,
+    "family_factor": 3,
+    "elementary_real_factor": [
+      10,
+      12
+    ],
+    "no_dense96": true
+  },
+  "S": "UNRESOLVED",
+  "A": "conditional equipped-v6 symmetry-allowed form",
+  "C": "inherited scoped conditional theorem retained",
+  "H0_preserved": true,
+  "repair_record": "REPAIR_S113_H1.json"
+}

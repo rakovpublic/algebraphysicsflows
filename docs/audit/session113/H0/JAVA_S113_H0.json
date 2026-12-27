@@ -1,0 +1,27 @@
+{
+  "epoch": "H0",
+  "status": "FAIL",
+  "maven_exit": 1,
+  "tests_executed": 0,
+  "stage": "production compilation",
+  "errors": [
+    "[ERROR] COMPILATION ERROR : ",
+    "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session113-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java:[71,59] incompatible types: java.util.List<mathematics.numbers.RationalComplex[]> cannot be converted to mathematics.numbers.RationalComplex[][]",
+    "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project groupimp: Compilation failure",
+    "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session113-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java:[71,59] incompatible types: java.util.List<mathematics.numbers.RationalComplex[]> cannot be converted to mathematics.numbers.RationalComplex[][]",
+    "[ERROR] -> [Help 1]",
+    "[ERROR] ",
+    "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+    "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+    "[ERROR] ",
+    "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
+    "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+  ],
+  "summary": [
+    "[INFO] BUILD FAILURE",
+    "[INFO] Total time:  05:37 min"
+  ],
+  "independent": "FAIL, missing export downstream of compilation failure; preserved INDEPENDENT_S113_H0.json",
+  "source_freeze": "FREEZE_S113_H0.json",
+  "failure_preserved": true
+}

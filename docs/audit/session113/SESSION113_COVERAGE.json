@@ -1,0 +1,837 @@
+{
+  "schema": "S113-evidence-crosswalk-v1",
+  "packages": [
+    {
+      "id": "P0",
+      "title": "Freeze the fixed base, actual objects and coverage",
+      "status": "PARTIAL",
+      "actual_result": "Source/author/root/provenance bound; exact expanded HC formula unrecovered and unused",
+      "evidence": "T9333-T9340; provenance"
+    },
+    {
+      "id": "P1",
+      "title": "Source A1 flag and marking before the lift",
+      "status": "PARTIAL_POSITIVE",
+      "actual_result": "Target-free plane credited; new orthogonal reversal/arrows; physical edge/marking remains supplied",
+      "evidence": "T9341-T9343; PROOFS5"
+    },
+    {
+      "id": "P2",
+      "title": "Actual source algebra, bimodule and gauge-trace condition",
+      "status": "UNRESOLVED_WITH_LINE_POSITIVES",
+      "actual_result": "Actual source endomorphism candidates and determinant tensor; no independent C/full32/physical trace law",
+      "evidence": "T9355-T9372; PROOFS3,7"
+    },
+    {
+      "id": "P3",
+      "title": "Complete admitted interaction channels and source coupling image",
+      "status": "PARTIAL_FINITE_POSITIVE_PHYSICAL_DOMAIN_OPEN",
+      "actual_result": "Full diagnostic residuals and supplied elementary nonlinear/zero intersection; physical field copy/channel law/exclusivity/source couplings open",
+      "evidence": "T9373-T9390; PROOFS4,5"
+    },
+    {
+      "id": "P4",
+      "title": "Physical Weyl/native-real-structure comparison",
+      "status": "PARTIAL_CONDITIONAL_POSITIVE_NATIVE_OPEN",
+      "actual_result": "Exact Lorentzian Clifford/J-adjoint and associated-Weyl assembly; no physical native intertwiners/mirror/domain proof",
+      "evidence": "T9391-T9406; PROOFS2"
+    },
+    {
+      "id": "P5",
+      "title": "Eligible families, common B and family role",
+      "status": "UNRESOLVED_NOT_INDEPENDENCE_THEOREM",
+      "actual_result": "Raw/cohomology/normal/kinetic/BZ attempts; no eligible rank3 or canonical quotient B",
+      "evidence": "T9407-T9428; PROOFS1"
+    },
+    {
+      "id": "P6",
+      "title": "Native exceptional admission, only where the route needs it",
+      "status": "SCOPED_REUSE_NATIVE_DEPENDENCE_UNRESOLVED",
+      "actual_result": "No TKK replay; AD229 remains; complete S route/dependency elimination absent",
+      "evidence": "T9429-T9440; PROOFS7"
+    },
+    {
+      "id": "P7",
+      "title": "Simultaneous source descent and local gauge-field category",
+      "status": "PARTIAL_FINITE_POSITIVE_FULL_P7_UNREPAIRED",
+      "actual_result": "Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair",
+      "evidence": "T9441-T9458; PROOFS6"
+    },
+    {
+      "id": "P8",
+      "title": "End-to-end structural theorem",
+      "status": "UNRESOLVED_FULL_S_C_RETAINED",
+      "actual_result": "Finite actual-parent slice/conditional action; no complete S theorem or provenance entailment",
+      "evidence": "T9475-T9492; PROOFS"
+    },
+    {
+      "id": "P9",
+      "title": "Local-action completion clause, if included in \u201cfull\u201d",
+      "status": "CONDITIONAL_ACTION_FORM_POSITIVE",
+      "actual_result": "27 symmetry-allowed local polynomial families on supplied ordinarySpin v6 fields; no source functional image",
+      "evidence": "T9459-T9474; PROOFS8"
+    }
+  ],
+  "nine_goals": [
+    {
+      "id": 1,
+      "original_goal": "Geometric/exceptional admission",
+      "historical_status": "`PARTIAL_POSITIVE_SOURCE_ORIGIN_OPEN`",
+      "packages": [
+        "P1",
+        "P6"
+      ],
+      "session113_result": "Target-free plane credited; new orthogonal reversal/arrows; physical edge/marking remains supplied; No TKK replay; AD229 remains; complete S route/dependency elimination absent"
+    },
+    {
+      "id": 2,
+      "original_goal": "Algebra/lift/original axioms",
+      "historical_status": "`PARTIAL_FACTORS_ORIGINAL_AD150_OBSTRUCTED`",
+      "packages": [
+        "P2"
+      ],
+      "session113_result": "Actual source endomorphism candidates and determinant tensor; no independent C/full32/physical trace law"
+    },
+    {
+      "id": 3,
+      "original_goal": "Physical spacetime chirality",
+      "historical_status": "`OPEN_PHYSICAL_FUNCTOR`",
+      "packages": [
+        "P4"
+      ],
+      "session113_result": "Exact Lorentzian Clifford/J-adjoint and associated-Weyl assembly; no physical native intertwiners/mirror/domain proof"
+    },
+    {
+      "id": 4,
+      "original_goal": "Eligible physical family-three",
+      "historical_status": "`OPEN_NOT_RAW_DIMENSIONS`",
+      "packages": [
+        "P5"
+      ],
+      "session113_result": "Raw/cohomology/normal/kinetic/BZ attempts; no eligible rank3 or canonical quotient B"
+    },
+    {
+      "id": 5,
+      "original_goal": "Common source B and family role",
+      "historical_status": "`OPEN_PHYSICAL_SELECTION_AND_FULL_NATURALITY`",
+      "packages": [
+        "P5",
+        "P7"
+      ],
+      "session113_result": "Raw/cohomology/normal/kinetic/BZ attempts; no eligible rank3 or canonical quotient B; Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair"
+    },
+    {
+      "id": 6,
+      "original_goal": "Actual source-to-full-D map",
+      "historical_status": "`EQUIPPED_VECTOR_RESULT_NOW_POSITIVE`",
+      "packages": [
+        "P3"
+      ],
+      "session113_result": "Full diagnostic residuals and supplied elementary nonlinear/zero intersection; physical field copy/channel law/exclusivity/source couplings open"
+    },
+    {
+      "id": 7,
+      "original_goal": "Complete one-doublet pullback",
+      "historical_status": "`EQUIPPED_VECTOR_RESULT_NOW_POSITIVE`",
+      "packages": [
+        "P3"
+      ],
+      "session113_result": "Full diagnostic residuals and supplied elementary nonlinear/zero intersection; physical field copy/channel law/exclusivity/source couplings open"
+    },
+    {
+      "id": 8,
+      "original_goal": "Simultaneous source/global compatibility",
+      "historical_status": "`PARTIAL_FOUR_ARROWS_NOT_FULL_SOURCE_DESCENT`",
+      "packages": [
+        "P7"
+      ],
+      "session113_result": "Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair"
+    },
+    {
+      "id": 9,
+      "original_goal": "End-to-end working-base implication",
+      "historical_status": "`CONDITIONAL_POSITIVE_FULL_SOURCE_IMPLICATION_OPEN`",
+      "packages": [
+        "P8"
+      ],
+      "session113_result": "Finite actual-parent slice/conditional action; no complete S theorem or provenance entailment"
+    }
+  ],
+  "s112_nonclosures": [
+    {
+      "topic": "target-free-plane",
+      "status": "REUSED_CLOSED_AT_SUPPLIED_EDGE_SCOPE",
+      "evidence": "L04/L05; not physical edge selector"
+    },
+    {
+      "topic": "reversal",
+      "status": "NEW_FINITE_POSITIVE",
+      "evidence": "Reversal; PROOFS5.1"
+    },
+    {
+      "topic": "composition-algebra-arrows",
+      "status": "PARTIAL_NEW_FINITE_POSITIVE",
+      "evidence": "Ad/metric/star/preceding-parent/inverse equations; no full category"
+    },
+    {
+      "topic": "arbitrary-raw-rejection",
+      "status": "NEW_FINITE_POSITIVE",
+      "evidence": "RawResult; all residual slots before coordinates"
+    },
+    {
+      "topic": "residual-kernel",
+      "status": "NEW_IMPLEMENTATION_WITH_IMPORTED_COMPLETENESS",
+      "evidence": "PROOFS5.3; fixed equipped kernel282"
+    },
+    {
+      "topic": "source-real-nonlinear",
+      "status": "PARTIAL_SUPPLIED_CHANNEL_POSITIVE",
+      "evidence": "DomainI10x12 factor rank<=1; zero-inclusive intersection"
+    },
+    {
+      "topic": "declared-sums",
+      "status": "UNIMPLEMENTED_FINITE_AND_SOURCE_AUTHORITY_OPEN",
+      "evidence": "Conditional sum equation only; no API/physical copy law"
+    },
+    {
+      "topic": "full32-bimodule",
+      "status": "UNRESOLVED_SOURCE_AND_UNIMPLEMENTED",
+      "evidence": "No extra C/full representation inserted"
+    },
+    {
+      "topic": "simultaneous-theorem",
+      "status": "FINITE_SLICE_ONLY",
+      "evidence": "Actual same parents; not full S"
+    },
+    {
+      "topic": "forged-field-adversaries",
+      "status": "PARTIAL_CONTROLS",
+      "evidence": "New null/shape/domain/parent checks; not complete all-field forged module controls"
+    },
+    {
+      "topic": "graph-fixtures",
+      "status": "EXACT_KEYSET_MAINTENANCE",
+      "evidence": "10 literal counts replaced; exact78 keys and ops; old cohorts unrun"
+    },
+    {
+      "topic": "residual-covariance-export",
+      "status": "PROOF_WITH_UNFINISHED_INTERFACE",
+      "evidence": "Universal substitution proof; new public arbitrary-transport residual export absent"
+    },
+    {
+      "topic": "neutral-zero-singular",
+      "status": "RETAINED_AND_ZERO_FIBRE_STRENGTHENED",
+      "evidence": "No neutral deletion/active-only admission"
+    },
+    {
+      "topic": "exotic-witness",
+      "status": "CORRECTED_SCOPE_RETAINED",
+      "evidence": "Degree pieces separately admitted, no false cancellation"
+    }
+  ],
+  "saved_suggestions": [
+    {
+      "number": 1,
+      "title": "Compute twisted zero-mode sectors against the CCDR spinor",
+      "original_route": "ALTERNATIVE",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `ALTERNATIVE`.\n- **Current assessment:** The anonymous fourteen-twist construction is not identified in the supplied text. Matching charges/cohomology of an external geometry is not native CCDR admission.\n- **Action/boundary:** Identify the exact paper, geometry, spin or Spin-c and line-bundle data; compute actual zero modes rather than only an index, and an equivariant comparison to all six S89 sectors.",
+      "disposition": "OPTIONAL_ALTERNATIVE_NOT_USED",
+      "session113_result": "No actual dependency from the new finite/conditional action proof; no old outstanding classification recertified"
+    },
+    {
+      "number": 2,
+      "title": "Calculate a source-to-parabolic selection criterion on CCDR stars",
+      "original_route": "P1, P6",
+      "historical_text": "- **Then:** `KEEP_REFRAME`. **Now route:** `P1, P6`.\n- **Current assessment:** Actual graded TKK/Hom/bracket/orbit comparison is now completed. What remains is independently sourced geometry/admission and AD229 when the route retains an external target.\n- **Action/boundary:** Reuse S110/S111 maps; derive source admission or prove the external dependency eliminated.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Target-free plane credited; new orthogonal reversal/arrows; physical edge/marking remains supplied; No TKK replay; AD229 remains; complete S route/dependency elimination absent"
+    },
+    {
+      "number": 3,
+      "title": "Construct a B\u2212L spin-compensation model for the 16 states",
+      "original_route": "ALTERNATIVE",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `ALTERNATIVE`.\n- **Current assessment:** The ordinary-Spin connected-SM-quotient anomaly is already covered. B\u2212L changes the gauge/global model, not a repair required by that theorem.\n- **Action/boundary:** If a non-Spin or spin-compensated target is chosen, derive its centre/action/anomalies and all Yukawa/Majorana line laws on the actual states.",
+      "disposition": "OPTIONAL_ALTERNATIVE_NOT_USED",
+      "session113_result": "No actual dependency from the new finite/conditional action proof; no old outstanding classification recertified"
+    },
+    {
+      "number": 4,
+      "title": "Calculate family-symmetry breaking patterns and Yukawa ranks",
+      "original_route": "ALTERNATIVE",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `ALTERNATIVE`.\n- **Current assessment:** Arbitrary invariant Yukawa coefficient spaces and actual mass ranks already exist. Breaking a supplied K3 symmetry does not explain why there are three physical families.\n- **Action/boundary:** After a source-defined family action/role exists, compute exact stabilizer strata and allowed matrices, keeping degenerate cases.",
+      "disposition": "OPTIONAL_ALTERNATIVE_NOT_USED",
+      "session113_result": "No actual dependency from the new finite/conditional action proof; no old outstanding classification recertified"
+    },
+    {
+      "number": 5,
+      "title": "Find anomaly-balanced family sectors in the E8 grading",
+      "original_route": "ALTERNATIVE",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `ALTERNATIVE`.\n- **Current assessment:** GLOBAL_SPURION is retained; gauging the family group is not needed for the current SM target. Extra E8 sectors can change chirality and particle content.\n- **Action/boundary:** Only for an explicitly gauged family theory, calculate actual local/global anomalies and source-admitted completion sectors with preserved SM chirality.",
+      "disposition": "OPTIONAL_ALTERNATIVE_NOT_USED",
+      "session113_result": "No actual dependency from the new finite/conditional action proof; no old outstanding classification recertified"
+    },
+    {
+      "number": 6,
+      "title": "Construct a rank-two P7 carrier at component 15:0",
+      "original_route": "P2, P7",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `P2, P7`.\n- **Current assessment:** The 15:0 local obstruction is not repaired by F111\u2019s different source-plane/framed reduction.\n- **Action/boundary:** An independently justified changed carrier/category is needed; do not resize to force rank2.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Original15:0/DNT remains; no cover/changed carrier repair without source-parent-physical-output descent and original required-scope coverage"
+    },
+    {
+      "number": 7,
+      "title": "Calculate event admission from CCDR trigger certificates",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** Existing typed declared admission already joins actual parents; F111 adds no native event law.\n- **Action/boundary:** Reuse existing owner only for a separately specified source mechanism.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 8,
+      "title": "Bound CCDR trigger rates under constrained state changes",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** Velocity constraints can bound derivatives but do not specify a native evolution. This is useful mechanism work, not a missing gauge/fermion/scalar representation calculation.\n- **Action/boundary:** Derive feasible tangent/velocity constraints from actual source laws and calculate conditional derivative bounds with exact dual certificates.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 9,
+      "title": "Calculate moving-region entropy and area terms for CCDR",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** Moving-domain/flux terms are genuine missing physical inputs, not algebraic SM representation gates.\n- **Action/boundary:** Formulate one source-supported moving-domain balance and its exact transport/boundary terms.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 10,
+      "title": "Map conditions that stop the CCDR cascade at four dimensions",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** Operational sequentiality and exact capacity updates do not select a four-dimensional endpoint. Requiring it now would reintroduce a cosmology gate.\n- **Action/boundary:** For a separately chosen native mechanism, derive stopping criteria and distinguish permitted from forced endpoints.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 11,
+      "title": "Calculate CCDR trigger trajectories for two kinetic laws",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** Two arbitrarily supplied kinetics can demonstrate underdetermination but cannot establish the native law.\n- **Action/boundary:** Use only as a clearly conditional comparison after documenting which source equation fixes each velocity.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 12,
+      "title": "Calculate nonlinear constraint transport through a reset",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** Matched nonlinear derivative/serial exact sequence work already exists; global nonlinear ideal/fibre questions are stronger and separate.\n- **Action/boundary:** Specify actual reset and constraint ideals if pursuing that stronger parallel problem.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 13,
+      "title": "Derive conditional matter-transfer balances for a fold event",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** The source event-to-matter law remains open; chosen transfer balances would be explicit additional mechanism assumptions.\n- **Action/boundary:** Specify conserved quantities and actual pre/post state/module maps, then derive conditional balances in existing owners.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 14,
+      "title": "Compare direct and sequential compactification on one carrier",
+      "original_route": "P4, P7",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `P4, P7`.\n- **Current assessment:** Whole-lift native Spin transport is now verified on four arrows, not a physical direct-versus-sequential compactification functor.\n- **Action/boundary:** Only compare real matter/Spin/line maps for a chosen source compactification route.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Exact Lorentzian Clifford/J-adjoint and associated-Weyl assembly; no physical native intertwiners/mirror/domain proof; Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair"
+    },
+    {
+      "number": 15,
+      "title": "Calculate the P7 intertwiner family on matched components",
+      "original_route": "P5, P7",
+      "historical_text": "- **Then:** `KEEP_REFRAME`. **Now route:** `P5, P7`.\n- **Current assessment:** Arbitrary common-B comparisons are classified and F111 has actual whole-lift transport. Selected physical B/full source history remains open; separately owned E0 is not accepted by this snapshot.\n- **Action/boundary:** Derive the eligible common source comparison and full required naturality; consume accepted E0 without duplication.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Raw/cohomology/normal/kinetic/BZ attempts; no eligible rank3 or canonical quotient B; Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair; eligible rank3/common-B/full source gluing UNRESOLVED, E0 protected"
+    },
+    {
+      "number": 16,
+      "title": "Calculate P7 orientation cocycles on the native overlap graph",
+      "original_route": "P1, P7",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `P1, P7`.\n- **Current assessment:** F111 computes ray13/framed12 and transports actual equipped data, but native overlap orientation data are not thereby supplied.\n- **Action/boundary:** Use actual A1 markings/transitions and legitimate local systems; do not fill missing signs or force a phase.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Target-free plane credited; new orthogonal reversal/arrows; physical edge/marking remains supplied; Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair"
+    },
+    {
+      "number": 17,
+      "title": "Calculate exact spectral flags for the occupancy examples",
+      "original_route": "REUSE",
+      "historical_text": "- **Then:** `REUSE_FIRST`. **Now route:** `REUSE`.\n- **Current assessment:** Existing spectral/frame machinery is not a physical flag adoption. The current missing input is the justified dynamics/flag-to-direction law, not the existence of more toy eigenspaces.\n- **Action/boundary:** Audit/reuse actual spectral flags and tied eigenspaces only if this route is pursued; preserve AD231 nonadoption.",
+      "disposition": "SCOPED_REUSE_NO_REPLAY",
+      "session113_result": "Historical accepted exact scope retained; no new acceptance of stronger variants"
+    },
+    {
+      "number": 18,
+      "title": "Produce a compactification event-transition table",
+      "original_route": "REUSE",
+      "historical_text": "- **Then:** `REUSE_FIRST`. **Now route:** `REUSE`.\n- **Current assessment:** Actual queue/history/admission parents already exist. Another rational example table does not close native transition equations.\n- **Action/boundary:** Reuse the current adapters and extract cases only for a specific missing-law test.",
+      "disposition": "SCOPED_REUSE_NO_REPLAY",
+      "session113_result": "Historical accepted exact scope retained; no new acceptance of stronger variants"
+    },
+    {
+      "number": 19,
+      "title": "Calculate circle and orbifold fermion zero modes",
+      "original_route": "ALTERNATIVE",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `ALTERNATIVE`.\n- **Current assessment:** Useful for a chosen compactification-based chiral functor, but not a substitute for mapping the actual internal spinor to spacetime Weyl fields.\n- **Action/boundary:** Compute spectra and parity projections with actual source-derived involution/spin data, then compare chiral representations and intertwiners.",
+      "disposition": "OPTIONAL_ALTERNATIVE_NOT_USED",
+      "session113_result": "No actual dependency from the new finite/conditional action proof; no old outstanding classification recertified; physical-Weyl/native-J bridge remains open, not omitted as off-path"
+    },
+    {
+      "number": 20,
+      "title": "Map full-reset fibre ranks in exact transition models",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** S109 already proves the serial kernel/intersection sequence and matched derivative theorem. A complete native reset and nonlinear compact fibres remain separate.\n- **Action/boundary:** Use actual supplied full-state resets to distinguish differential nullity, new loss and global fibre rank; prove topology only with its hypotheses.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 21,
+      "title": "Produce a source-bound evolution-law specification for Session 101",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** Still useful for the separate mechanism programme, but no specification may invent missing laws from bookkeeping or stationary equations.\n- **Action/boundary:** Extract exact state, velocity, trigger, reset and matter-transfer contracts with undefined physical arrows retained.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 22,
+      "title": "Produce explicit invariant-plane equations for one P7 component",
+      "original_route": "REUSE",
+      "historical_text": "- **Then:** `REUSE_FIRST`. **Now route:** `REUSE`.\n- **Current assessment:** Original full-atlas equations/15:0 obstruction remain diagnostic; F111 does not erase them.\n- **Action/boundary:** Reuse; one favourable component is not a new global source theorem.",
+      "disposition": "SCOPED_REUSE_NO_REPLAY",
+      "session113_result": "Original15:0/DNT remains; no cover/changed carrier repair without source-parent-physical-output descent and original required-scope coverage"
+    },
+    {
+      "number": 23,
+      "title": "Calculate a local-collapse trigger for the CCDR cascade",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** Radius/content/entropy evolution remains source-dependent; finite chosen collapse laws are conditional models.\n- **Action/boundary:** Derive the missing source evolution and region content first, or clearly label a separate comparison model.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 24,
+      "title": "Resolve graded E8 matter sectors beyond the adjoint trace",
+      "original_route": "P6",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `P6`.\n- **Current assessment:** The actual fixed-D5 homogeneous/mixed branching and comparison is completed; an alternative E6/A2 matter assignment is not native chirality/family selection.\n- **Action/boundary:** Only reopen for an independently specified source-matter functor; no repeated adjoint census.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "No TKK replay; AD229 remains; complete S route/dependency elimination absent"
+    },
+    {
+      "number": 25,
+      "title": "Calculate a destabilizing filtration for native A3 stars",
+      "original_route": "P1",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `P1`.\n- **Current assessment:** An independently given stability problem could supply a selector, but no such problem is licensed merely by wanting a parabolic.\n- **Action/boundary:** Prefer the ready source-A1 comparison; use stability only with an actual source contract.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Target-free plane credited; new orthogonal reversal/arrows; physical edge/marking remains supplied"
+    },
+    {
+      "number": 26,
+      "title": "Calculate the post-fold Kaluza\u2013Klein spectrum on a circle",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** Massive towers/radius evolution lie beyond the present algebraic zero-mode representation target.\n- **Action/boundary:** Pursue only after a declared native compactification/radius model, with truncation assumptions explicit.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 27,
+      "title": "Map the signed occupancy tensor\u2019s fold-direction candidates",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** A signed Hessian does not supply its physical tangent/axis identification. AD231/source-frame gaps remain.\n- **Action/boundary:** Derive the actual constrained state-to-direction map, then calculate supported modes.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 28,
+      "title": "Construct finite spectral data from the A3 star",
+      "original_route": "P1, P2, P3",
+      "historical_text": "- **Then:** `KEEP_REFRAME`. **Now route:** `P1, P2, P3`.\n- **Current assessment:** A full-D source vector morphism exists at equipped scope. The remaining finite-data target is source-independent plane, extra central C/full associative bimodule and interaction law.\n- **Action/boundary:** Use S112\u2019s source endomorphism contract and actual left/right/star equations; no new Clifford engine.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Target-free plane credited; new orthogonal reversal/arrows; physical edge/marking remains supplied; Actual source endomorphism candidates and determinant tensor; no independent C/full32/physical trace law; Full diagnostic residuals and supplied elementary nonlinear/zero intersection; physical field copy/channel law/exclusivity/source couplings open"
+    },
+    {
+      "number": 29,
+      "title": "Calculate shape-mode directions for finite CCDR transitions",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** The shape instability and the map to a physical direction are distinct. Finite deformation modes alone do not derive the latter.\n- **Action/boundary:** State a source-supported deformation-to-spatial-direction map before interpreting its eigenmodes physically.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 30,
+      "title": "Select finite-algebra branches with the native constraints",
+      "original_route": "P2",
+      "historical_text": "- **Then:** `KEEP_REFRAME`. **Now route:** `P2`.\n- **Current assessment:** Uniform fixed-pi AD150 obstruction survives all transported/entangled-J variants; intrinsic quaternion/colour factors do not derive a full algebra or repair it.\n- **Action/boundary:** Test only independently sourced genuinely changed algebra/module data at original(A, J).",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Actual source endomorphism candidates and determinant tensor; no independent C/full32/physical trace law"
+    },
+    {
+      "number": 31,
+      "title": "Identify the symmetry algebra of admissible finite Dirac operators",
+      "original_route": "P2",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `P2`.\n- **Current assessment:** F111 verifies an equipped framed source reduction against FULL32 gauge actions. A preserver algebra of an operator family is still not automatically the physical gauge algebra.\n- **Action/boundary:** Tie any new preserver calculation to the independent source-algebra contract and real integrated action.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Actual source endomorphism candidates and determinant tensor; no independent C/full32/physical trace law"
+    },
+    {
+      "number": 32,
+      "title": "Calculate physical-spinor restrictions on the P7 carrier",
+      "original_route": "P4",
+      "historical_text": "- **Then:** `KEEP_REFRAME`. **Now route:** `P4`.\n- **Current assessment:** Internal half-spinor, native bridge, and whole-lift transport are positive; physical spacetime Weyl/native-J identification remains open.\n- **Action/boundary:** Construct actual physical Spin/internal commuting actions and chiral/real transport maps, not another charge table.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Exact Lorentzian Clifford/J-adjoint and associated-Weyl assembly; no physical native intertwiners/mirror/domain proof; physical-Weyl/native-J bridge remains open, not omitted as off-path"
+    },
+    {
+      "number": 33,
+      "title": "Compute family-kernel changes under native graph refinement",
+      "original_route": "P5",
+      "historical_text": "- **Then:** `KEEP_REFRAME`. **Now route:** `P5`.\n- **Current assessment:** Raw refinement 4\u21927 and admitted geometric quotient dimensions 16\u219240 are already computed; neither is a stable eligible physical family object.\n- **Action/boundary:** Define the eligible physical category/object and its actual refinement maps, then common rank3 families/B.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Raw/cohomology/normal/kinetic/BZ attempts; no eligible rank3 or canonical quotient B; eligible rank3/common-B/full source gluing UNRESOLVED, E0 protected"
+    },
+    {
+      "number": 34,
+      "title": "Compute an E8 order-five orbit certificate",
+      "original_route": "DEFER",
+      "historical_text": "- **Then:** `DEFER_CLASSIFICATION`. **Now route:** `DEFER`.\n- **Current assessment:** No present source-to-SM implication for the order-five orbit calculation has been identified; its old remaining status is not revalidated here.\n- **Action/boundary:** Check final historical evidence and require an explicit bridge before a new classification campaign.",
+      "disposition": "OPTIONAL_ALTERNATIVE_NOT_USED",
+      "session113_result": "No actual dependency from the new finite/conditional action proof; no old outstanding classification recertified"
+    },
+    {
+      "number": 35,
+      "title": "Calculate the global gauge-group kernel on your 16 states",
+      "original_route": "REUSE",
+      "historical_text": "- **Then:** `REUSE_FIRST`. **Now route:** `REUSE`.\n- **Current assessment:** Global physical kernel was already known; F111 additionally derives framed source determinant weights(3, -2) and kernel6 at equipped scope.\n- **Action/boundary:** Reuse both exact group maps; new work is independent source marking/lift, not another kernel census.",
+      "disposition": "SCOPED_REUSE_NO_REPLAY",
+      "session113_result": "Historical accepted exact scope retained; no new acceptance of stronger variants"
+    },
+    {
+      "number": 36,
+      "title": "Calculate weighted fold-history observables on finite CDT slabs",
+      "original_route": "PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `PARALLEL`.\n- **Current assessment:** Weights require a separately supplied dynamics/measure. They do not select algebraic SM representations merely by enumeration.\n- **Action/boundary:** Only after a justified history measure, calculate actual conditional finite observables using existing slabs/history owners.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 37,
+      "title": "Find the smallest cover carrying a coherent Q plane",
+      "original_route": "P7",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `P7`.\n- **Current assessment:** A cover can affect global monodromy, but cannot remove an unchanged local15:0 module obstruction; F111\u2019s four-arrow transport is not such a repair.\n- **Action/boundary:** Require actual source-domain/category justification and lifted transport before selecting a restricted cover.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Original15:0/DNT remains; no cover/changed carrier repair without source-parent-physical-output descent and original required-scope coverage"
+    },
+    {
+      "number": 38,
+      "title": "Compute Wilson-loop spectra on the native vertex complex",
+      "original_route": "P7_OR_PARALLEL",
+      "historical_text": "- **Then:** `PARALLEL_MECHANISM`. **Now route:** `P7_OR_PARALLEL`.\n- **Current assessment:** Actual transport observables can be useful, but extra loop spectra neither supply native connections nor replace full source descent.\n- **Action/boundary:** Reuse existing holonomy and calculate only observables tied to a stated new source law.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair"
+    },
+    {
+      "number": 39,
+      "title": "Calculate transport-compatible Yukawa blocks across the native stars",
+      "original_route": "P3, P7",
+      "historical_text": "- **Then:** `REUSE_FIRST`. **Now route:** `P3, P7`.\n- **Current assessment:** Generic invariant Yukawa lines/36+6 coefficient spaces and retained-arrow laws are already done. D111\u2019s source uses one symmetric Y; its full source coupling image must not be overstated.\n- **Action/boundary:** Reuse local/global tensor machinery; derive genuinely new channel coefficient relations and source descent.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Full diagnostic residuals and supplied elementary nonlinear/zero intersection; physical field copy/channel law/exclusivity/source couplings open; Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair"
+    },
+    {
+      "number": 40,
+      "title": "Calculate global chiral-anomaly conditions for the CCDR carrier",
+      "original_route": "REUSE",
+      "historical_text": "- **Then:** `REUSE_FIRST`. **Now route:** `REUSE`.\n- **Current assessment:** Ordinary4D-Spin connected-quotient anomaly, including non-liftable bundles, is already covered. F111 changes no background or field model by adoption.\n- **Action/boundary:** Transfer the theorem on equivalent actual representations; broader groups/backgrounds are separately chosen models.",
+      "disposition": "SCOPED_REUSE_NO_REPLAY",
+      "session113_result": "Historical accepted exact scope retained; no new acceptance of stronger variants"
+    },
+    {
+      "number": 41,
+      "title": "Derive a B-sector selector from CCDR finite data",
+      "original_route": "P1, P2, P3",
+      "historical_text": "- **Then:** `KEEP_REFRAME`. **Now route:** `P1, P2, P3`.\n- **Current assessment:** The old absent-map premise is superseded by D111\u2019s actual equipped full-D operator and complete vector one-doublet pullback. Source origin/exclusive law/higher channels remain.\n- **Action/boundary:** Clarify historical B-sector meaning; derive independent source algebra/marking and physical channel admission rather than renaming R_med.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Target-free plane credited; new orthogonal reversal/arrows; physical edge/marking remains supplied; Actual source endomorphism candidates and determinant tensor; no independent C/full32/physical trace law; Full diagnostic residuals and supplied elementary nonlinear/zero intersection; physical field copy/channel law/exclusivity/source couplings open"
+    },
+    {
+      "number": 42,
+      "title": "Build a finite CCDR compactification-transition model",
+      "original_route": "REUSE_OR_PARALLEL",
+      "historical_text": "- **Then:** `REUSE_FIRST`. **Now route:** `REUSE_OR_PARALLEL`.\n- **Current assessment:** Finite conditional cascade/reset/admission examples already exist and are not the missing source structural theorem.\n- **Action/boundary:** No new toy transition engine; native mechanism work only if an actual chosen route uses it.",
+      "disposition": "NOT_REQUIRED_BY_CHOSEN_STRUCTURAL_PROOF",
+      "session113_result": "Mechanism/history/cosmology work not a prerequisite; no source derivation borrowed from optional examples"
+    },
+    {
+      "number": 43,
+      "title": "Calculate Baez\u2019s three E7 families on the CCDR carrier",
+      "original_route": "ALTERNATIVE",
+      "historical_text": "- **Then:** `CONDITIONAL_ALTERNATIVE`. **Now route:** `ALTERNATIVE`.\n- **Current assessment:** The precise2026 source/representation claim is not identified here. Three32-dimensional modules need not be three equivalent complex chiral physical families.\n- **Action/boundary:** Verify the exact reference, construct actual branching/intersection maps and compare chirality, central characters and source admission with the accepted E8 route.",
+      "disposition": "OPTIONAL_ALTERNATIVE_NOT_USED",
+      "session113_result": "No actual dependency from the new finite/conditional action proof; no old outstanding classification recertified"
+    },
+    {
+      "number": 44,
+      "title": "Compute the E8 order-five theta little Weyl group",
+      "original_route": "DEFER",
+      "historical_text": "- **Then:** `DEFER_CLASSIFICATION`. **Now route:** `DEFER`.\n- **Current assessment:** No current structural implication requires a new order-five little-Weyl campaign.\n- **Action/boundary:** Keep separate classification unless a source-selection bridge is stated.",
+      "disposition": "OPTIONAL_ALTERNATIVE_NOT_USED",
+      "session113_result": "No actual dependency from the new finite/conditional action proof; no old outstanding classification recertified"
+    },
+    {
+      "number": 45,
+      "title": "Resolve the remaining E8 theta characteristic",
+      "original_route": "DEFER",
+      "historical_text": "- **Then:** `DEFER_CLASSIFICATION`. **Now route:** `DEFER`.\n- **Current assessment:** The old63/64 claim is not a current verified open-task count.\n- **Action/boundary:** Recover the final theta epoch first; do not assign historical cards as current facts.",
+      "disposition": "OPTIONAL_ALTERNATIVE_NOT_USED",
+      "session113_result": "No actual dependency from the new finite/conditional action proof; no old outstanding classification recertified"
+    },
+    {
+      "number": 46,
+      "title": "Classify the open seven-dimensional raw selection stratum",
+      "original_route": "DEFER",
+      "historical_text": "- **Then:** `DEFER_CLASSIFICATION`. **Now route:** `DEFER`.\n- **Current assessment:** The old raw-k7 remaining case is not re-certified from the current F scope and has no demonstrated present SM implication.\n- **Action/boundary:** Check final historical evidence; reopen only with a concrete source/physical interface.",
+      "disposition": "OPTIONAL_ALTERNATIVE_NOT_USED",
+      "session113_result": "No actual dependency from the new finite/conditional action proof; no old outstanding classification recertified"
+    },
+    {
+      "number": 47,
+      "title": "Calculate selection across mixed CCDR star complexes",
+      "original_route": "P1, P5, P7",
+      "historical_text": "- **Then:** `KEEP_REFRAME`. **Now route:** `P1, P5, P7`.\n- **Current assessment:** All 16 source complexes, admissible incidence deformation and supplied restriction arrows already have finite results. Full admissible physical gluing/refinement/family identification is not done.\n- **Action/boundary:** Build actual eligible source objects/maps and their stability; not another favourable two-star toy.",
+      "disposition": "SCOPED_PROGRESS_WITH_REMAINDER",
+      "session113_result": "Target-free plane credited; new orthogonal reversal/arrows; physical edge/marking remains supplied; Raw/cohomology/normal/kinetic/BZ attempts; no eligible rank3 or canonical quotient B; Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair; eligible rank3/common-B/full source gluing UNRESOLVED, E0 protected"
+    }
+  ],
+  "six_risks": [
+    {
+      "risk": "formal-provenance",
+      "actual_scope": "E01/E02/E05/E06/E07/E09 equipment not native; HC formal only; S provenance not complete",
+      "assertions": "T9335,T9484,T9500"
+    },
+    {
+      "risk": "Lorentzian-domain",
+      "actual_scope": "Exact +---,SL2,PL/PR,adjoint/B,metric/o/t/Spin/measure/support; supplied background",
+      "assertions": "T9391-T9406,T9466"
+    },
+    {
+      "risk": "physical-family-three",
+      "actual_scope": "T9418/T9421/T9426 unresolved; raw/external/directions not eligible rank/B",
+      "assertions": "T9407-T9428"
+    },
+    {
+      "risk": "physical-domain-first",
+      "actual_scope": "D04 beforeD05; DomainIII not physical; DomainI positive scoped; no false cancellation",
+      "assertions": "T9373-T9390"
+    },
+    {
+      "risk": "full-P7-descent",
+      "actual_scope": "15:0/DNT retained; actual source/parent/output descent plus original scope coverage absent",
+      "assertions": "T9445,T9482"
+    },
+    {
+      "risk": "original-AD150",
+      "actual_scope": "Fixed-pi uniform obstruction retained; no transport/lateD/stage repair or S elimination",
+      "assertions": "T9370-T9371,T9482"
+    }
+  ],
+  "blind_spots": [
+    {
+      "topic": "physical-A1-marking",
+      "package": "P1",
+      "actual_result": "Target-free plane credited; new orthogonal reversal/arrows; physical edge/marking remains supplied"
+    },
+    {
+      "topic": "extra-C-origin",
+      "package": "P2",
+      "actual_result": "Actual source endomorphism candidates and determinant tensor; no independent C/full32/physical trace law"
+    },
+    {
+      "topic": "associative-not-dLambda",
+      "package": "P2",
+      "actual_result": "Actual source endomorphism candidates and determinant tensor; no independent C/full32/physical trace law"
+    },
+    {
+      "topic": "opposite-J-original-stage",
+      "package": "P2",
+      "actual_result": "Actual source endomorphism candidates and determinant tensor; no independent C/full32/physical trace law"
+    },
+    {
+      "topic": "determinant-line-not-section",
+      "package": "P2",
+      "actual_result": "Actual source endomorphism candidates and determinant tensor; no independent C/full32/physical trace law"
+    },
+    {
+      "topic": "preservers-not-gauge-fields",
+      "package": "P2",
+      "actual_result": "Actual source endomorphism candidates and determinant tensor; no independent C/full32/physical trace law"
+    },
+    {
+      "topic": "extra-central-U1",
+      "package": "P2",
+      "actual_result": "Actual source endomorphism candidates and determinant tensor; no independent C/full32/physical trace law"
+    },
+    {
+      "topic": "physical-field-copy-count",
+      "package": "P3",
+      "actual_result": "Full diagnostic residuals and supplied elementary nonlinear/zero intersection; physical field copy/channel law/exclusivity/source couplings open"
+    },
+    {
+      "topic": "zero-Y-singular-fibres",
+      "package": "P3",
+      "actual_result": "Full diagnostic residuals and supplied elementary nonlinear/zero intersection; physical field copy/channel law/exclusivity/source couplings open"
+    },
+    {
+      "topic": "neutral12-and-16-vs15",
+      "package": "P3",
+      "actual_result": "Full diagnostic residuals and supplied elementary nonlinear/zero intersection; physical field copy/channel law/exclusivity/source couplings open"
+    },
+    {
+      "topic": "complete-source-Yukawa-image",
+      "package": "P3",
+      "actual_result": "Full diagnostic residuals and supplied elementary nonlinear/zero intersection; physical field copy/channel law/exclusivity/source couplings open"
+    },
+    {
+      "topic": "physical-higher-channel-reality",
+      "package": "P3",
+      "actual_result": "Full diagnostic residuals and supplied elementary nonlinear/zero intersection; physical field copy/channel law/exclusivity/source couplings open"
+    },
+    {
+      "topic": "DomainII-cancellation-not-span",
+      "package": "P3",
+      "actual_result": "Full diagnostic residuals and supplied elementary nonlinear/zero intersection; physical field copy/channel law/exclusivity/source couplings open"
+    },
+    {
+      "topic": "Lorentzian-vs-internal-Euclidean",
+      "package": "P4",
+      "actual_result": "Exact Lorentzian Clifford/J-adjoint and associated-Weyl assembly; no physical native intertwiners/mirror/domain proof"
+    },
+    {
+      "topic": "source-parity-domain-not-Pi",
+      "package": "P4",
+      "actual_result": "Exact Lorentzian Clifford/J-adjoint and associated-Weyl assembly; no physical native intertwiners/mirror/domain proof"
+    },
+    {
+      "topic": "native-mirror-accounting",
+      "package": "P4",
+      "actual_result": "Exact Lorentzian Clifford/J-adjoint and associated-Weyl assembly; no physical native intertwiners/mirror/domain proof"
+    },
+    {
+      "topic": "ordinarySpin-not-spinC-Z4",
+      "package": "P4",
+      "actual_result": "Exact Lorentzian Clifford/J-adjoint and associated-Weyl assembly; no physical native intertwiners/mirror/domain proof"
+    },
+    {
+      "topic": "Grassmann-not-quantum-statistics",
+      "package": "P4",
+      "actual_result": "Exact Lorentzian Clifford/J-adjoint and associated-Weyl assembly; no physical native intertwiners/mirror/domain proof"
+    },
+    {
+      "topic": "eligible-family-not-colour-BZ-label",
+      "package": "P5",
+      "actual_result": "Raw/cohomology/normal/kinetic/BZ attempts; no eligible rank3 or canonical quotient B"
+    },
+    {
+      "topic": "canonical-orbit-not-basis",
+      "package": "P5",
+      "actual_result": "Raw/cohomology/normal/kinetic/BZ attempts; no eligible rank3 or canonical quotient B"
+    },
+    {
+      "topic": "refinement-gluing-B",
+      "package": "P5",
+      "actual_result": "Raw/cohomology/normal/kinetic/BZ attempts; no eligible rank3 or canonical quotient B"
+    },
+    {
+      "topic": "GLOBAL_SPURION-not-family-gauge",
+      "package": "P5",
+      "actual_result": "Raw/cohomology/normal/kinetic/BZ attempts; no eligible rank3 or canonical quotient B"
+    },
+    {
+      "topic": "AD229-no-imported-E8",
+      "package": "P6",
+      "actual_result": "No TKK replay; AD229 remains; complete S route/dependency elimination absent"
+    },
+    {
+      "topic": "alternative-route-actual-bridge",
+      "package": "P6",
+      "actual_result": "No TKK replay; AD229 remains; complete S route/dependency elimination absent"
+    },
+    {
+      "topic": "source-full-category-not-four-arrows",
+      "package": "P7",
+      "actual_result": "Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair"
+    },
+    {
+      "topic": "fullP7-required-scope-coverage",
+      "package": "P7",
+      "actual_result": "Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair"
+    },
+    {
+      "topic": "connections-not-transitions-flatness",
+      "package": "P7",
+      "actual_result": "Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair"
+    },
+    {
+      "topic": "coefficient-bundle-not-section",
+      "package": "P7",
+      "actual_result": "Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair"
+    },
+    {
+      "topic": "manifold-supplied-not-emergent",
+      "package": "P7",
+      "actual_result": "Actual finite arrow laws and curved connection control; no full source physical descent/coverage repair"
+    },
+    {
+      "topic": "native-entailment-not-constructor",
+      "package": "P8",
+      "actual_result": "Finite actual-parent slice/conditional action; no complete S theorem or provenance entailment"
+    },
+    {
+      "topic": "no-failed-candidate-independence",
+      "package": "P8",
+      "actual_result": "Finite actual-parent slice/conditional action; no complete S theorem or provenance entailment"
+    },
+    {
+      "topic": "finite-heat-not-SeeleyDewitt",
+      "package": "P9",
+      "actual_result": "27 symmetry-allowed local polynomial families on supplied ordinarySpin v6 fields; no source functional image"
+    },
+    {
+      "topic": "boson-action-not-Yukawa",
+      "package": "P9",
+      "actual_result": "27 symmetry-allowed local polynomial families on supplied ordinarySpin v6 fields; no source functional image"
+    },
+    {
+      "topic": "curvature-inclusive-local-basis",
+      "package": "P9",
+      "actual_result": "27 symmetry-allowed local polynomial families on supplied ordinarySpin v6 fields; no source functional image"
+    },
+    {
+      "topic": "theta-allowed-not-source-coefficients",
+      "package": "P9",
+      "actual_result": "27 symmetry-allowed local polynomial families on supplied ordinarySpin v6 fields; no source functional image"
+    },
+    {
+      "topic": "no-coupling-vacuum-fit",
+      "package": "P9",
+      "actual_result": "27 symmetry-allowed local polynomial families on supplied ordinarySpin v6 fields; no source functional image"
+    }
+  ],
+  "unseen_live_backlog_coverage": false,
+  "optional_not_used": [
+    "predictive flavour/Koide",
+    "cosmological trigger/rates/entropy/cascade endpoint",
+    "nonSpin or gauged-BminusL/family alternatives",
+    "isolated theta/root classifications",
+    "continuum limit/numerical fit/vacuum"
+  ],
+  "old_publication_discrepancy": "Repaired at entry; whole roots/components matched, not reissued as missing work",
+  "plans_sha256": {
+    "FULL_STRUCTURAL_SM_DERIVATION_PLAN_AFTER_F111.md": "c46108d069a9f80c514d95c921e3401edf6ce856c108654bfacfac54dedd0ecd",
+    "PLAN_AND_SUGGESTION_RECONCILIATION_AFTER_F111.md": "d605a44a5747b7adfd21d00812a97a99a2c3f9796751b73fc9749e9918f19a5a"
+  }
+}

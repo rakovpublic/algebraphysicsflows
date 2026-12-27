@@ -1,0 +1,37 @@
+{
+  "allowance": "S113 sole grouped affected-only repair",
+  "H0": "Production compilation failed before all9 selected methods; downstream independent failed for absent export",
+  "changes": [
+    {
+      "path": "Session112SourceFlag.java",
+      "change": "Use existing canonical span(10,list), not incompatible raw Sp matrix constructor; no source geometry change"
+    },
+    {
+      "path": "Session112Channels.java",
+      "change": "Make explicit actual Pplus A Pminus corner and even left/right premises supporting nonzero-complex-family admission equivalence"
+    },
+    {
+      "path": "Session113StructuralTest.java",
+      "change": "Export actual elementary amplitude basis/full operators for independent corner and tensor verification"
+    },
+    {
+      "path": "tools/session113/independent113.py",
+      "change": "Independently reconstruct vector amplitudes and verify all corner/evenness premises, full elementary operators"
+    },
+    {
+      "path": "PROOFS.md",
+      "change": "Supply grading-separation argument for arbitrary nonzero complex Y; actual residual codomain W, rank6, not a silently compressed6-row matrix"
+    }
+  ],
+  "unchanged": [
+    "Source physical S remains unproved",
+    "No physical adoption/selector or new domain inserted",
+    "No predecessor gate/old H1/F allowance reused"
+  ],
+  "affected_gate": [
+    "Session113StructuralTest (all8 methods previously unexecuted)",
+    "Session113GraphFixtureTest (previously unexecuted due production compile failure)",
+    "combined independent driver (all branches previously unexecuted because export absent)"
+  ],
+  "further_repair_authorized": false
+}

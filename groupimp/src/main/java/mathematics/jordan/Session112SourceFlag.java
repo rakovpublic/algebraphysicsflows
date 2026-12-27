@@ -60,6 +60,27 @@ public final class Session112SourceFlag {
  }
  static RationalComplex[][] join(RationalComplex[][] a,RationalComplex[][] b){List<RationalComplex[]> c=new ArrayList<>();for(int i=0;i<a[0].length;i++)c.add(Qi.column(a,i));for(int i=0;i<b[0].length;i++)c.add(Qi.column(b,i));return cols(c);}
  static RationalComplex[][] fixedBasis(RationalComplex[][] a){List<RationalComplex[]> out=new ArrayList<>();for(int k=0;k<a[0].length;k++){RationalComplex[] x=Qi.column(a,k),s=Session88Clifford.sigma(x);out.add(Qi.add(x,s));out.add(Qi.scale(Qi.sub(x,s),Qi.I));}return cols(out);}
+ /** Orthogonal-pair reversal, not reversal of the original nonorthogonal rays.
+  * The result retains its source Flag rather than forging a reversed LocalAction. */
+ public static final class Reversal implements java.io.Serializable {
+  public final Flag parent;
+  public final String scope="Actual orthogonal pencil endpoints exchanged; original nonorthogonal endpoint history retained only in parent; no physical orientation selector";
+  private final RationalComplex[][] annihilator,complement,grading,complex;
+  private Reversal(Flag f){parent=f;annihilator=cols(Session88Clifford.Lof(f.orth).vecs());
+   Sp common=cap(Session88Clifford.Lof(f.p),Session88Clifford.Lof(f.orth));
+   need(Session89Local.sameSp(common,span(10,columnsList(f.n))),"same actual reversal intersection");
+   complement=sigma(f.e);grading=Session88Clifford.grading(Session88Clifford.Lof(f.orth));complex=Qi.scale(grading,Qi.I);
+   need(Qi.isZero(Qi.sub(Qi.mul(projector(annihilator),join(f.n,complement)),join(f.n,complement))),"L_qperp=N+sigma(E)");
+   need(Qi.isZero(Qi.add(Qi.mul(complex,f.real),Qi.mul(f.j,f.real))),"orthogonal reversal negates J on the SAME real four-plane");
+   need(Qi.equal(projector(join(complement,sigma(complement))),projector(f.real)),"orthogonal reversal preserves real plane complexification");
+  }
+  public boolean valid(){return parent.valid();}
+  public RationalComplex[] first(){return parent.orthogonalSecond();}public RationalComplex[] second(){return parent.first();}
+  public RationalComplex[][] annihilator(){return Qi.copy(annihilator);}public RationalComplex[][] complement(){return Qi.copy(complement);}
+  public RationalComplex[][] grading(){return Qi.copy(grading);}public RationalComplex[][] complexStructure(){return Qi.copy(complex);}
+ }
+ static List<RationalComplex[]> columnsList(RationalComplex[][] a){List<RationalComplex[]> out=new ArrayList<>();for(int i=0;i<a[0].length;i++)out.add(Qi.column(a,i));return out;}
+ public static Reversal reverseOrthogonal(Flag f){need(f!=null&&f.valid(),"actual source flag for orthogonal reversal");return new Reversal(f);}
  public static Flag construct(Request r){need(r!=null&&r.valid(),"actual source flag request");Session89Local.LocalAction a=r.edge;Session85Complex.Cx cx=Session88Clifford.cx(a.complex);RationalComplex[] p=cx.V.get(a.x).p,q=cx.V.get(a.y).p;if(a.orientation==1){RationalComplex[] old=p;p=Session88Clifford.orth(old,q);q=old;}need(Qi.equal(Session89Local.s105Full(a.sourceSpinor()),p)&&Qi.equal(Session89Local.s105Full(a.targetSpinor()),Session88Clifford.orth(p,q)),"actual oriented LocalAction representative parents, not equal dimensions");return new Flag(r,null,null,p,q);}
  /** Same actual pencil, exact nonzero rescalings. Never overwrite endpoint history. */
  public static Flag representative(Flag f,RationalComplex a,RationalComplex b,RationalComplex c){need(f!=null&&f.valid()&&a!=null&&b!=null&&c!=null&&!Qi.isZero(a)&&!Qi.isZero(b),"nonzero permitted pencil representative scalars");return new Flag(f.parents,f,null,Qi.scale(f.p,a),Qi.add(Qi.scale(f.q,b),Qi.scale(f.p,c)));}

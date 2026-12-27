@@ -1,0 +1,306 @@
+{
+  "schema": "S113-actual-verification-v1",
+  "entry": {
+    "base_commit": "9ba8c61628826a957d61dcddb512d54b87ef0344",
+    "base_tree": "502184c21c1d4601946c835ed48227b376fd53e2",
+    "accepted_local_S112": "31c4a8825160e57cce9004f27c41ef5813e0655e",
+    "refresh_count": 1,
+    "audit_ref": "refs/audit/session113-sol61-entry",
+    "whole_root_equality": true,
+    "components": {
+      "groupimp/src/main/java": "c7cdf2892cc14b342600c615392afc84f12b2360",
+      "groupimp/src/test/java": "dc7bbb2fcd69854f6d0c0970fc49ad3981933184",
+      "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+      "tools/session112": "4f6f257986b13bba5f4d386ec040364838e04109",
+      "tools/session111": "e881107ef138a0606de304643807506a6a68e5bc",
+      "tools/session110": "d6c5c15c22e0553c40f96ecae15b4c7c457b7fa2"
+    },
+    "metadata_erratum": {
+      "as_used_H1_retained": true,
+      "source_commit": "805fdadc422df8aa1567c3c54ec77b8f3d4b08fd",
+      "actual_tree": "d4a506ca5c4b9188b27c6560b3df17c6350c31a9",
+      "stale_description_not_current_root": true
+    },
+    "toolchain": {
+      "java": "17.0.21.1",
+      "maven": "3.9.11",
+      "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+      "maven_path": "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+      "default_PATH": "java/mvn not found; cached versions explicitly invoked"
+    },
+    "ownership": {
+      "branch": "session113-sol61",
+      "worktree": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session113-sol61-owned",
+      "locked": true,
+      "S109_E0": "Still separate locked dirty owned branch at3cf310f1; no code copied, no tests/build/reset/stage there",
+      "other_peers_modified": false,
+      "workspace_visible_files_before": 13805,
+      "capacity_limit": 50000,
+      "checkout": "Sparse; initial checkout timed out; only own abandoned index lock removed. Persistent read-tree completed; root duplicate-path warnings recorded in /tmp/s113-checkout2.log. No foreign lock deletion."
+    },
+    "assertion_ids": "No newer public delta; no remapping needed"
+  },
+  "tested_epoch": "H1",
+  "launch_source_commit": "bc3cc436734702fb37bc56e597ca06de49f8210b",
+  "freeze": {
+    "epoch": "H1",
+    "purpose": "Sole grouped repair freeze, before affected-only H1 rerun",
+    "source_commit": "66d746ef2053639ed898579344e0dd0312b6533a",
+    "source_tree": "5c64716a90bec4349271c49e12a3cdd36454169c",
+    "base_commit": "9ba8c61628826a957d61dcddb512d54b87ef0344",
+    "files": {
+      "docs/audit/session113/AUTHOR_DECISIONS_S113.json": "8ac45b15b2d053898555b78ff58dc2f2c45fe6dab5f4216484336a21142512ea",
+      "docs/audit/session113/ENTRY_BINDING_S113.json": "6f53141c9994f6a2cdbe236fa2eecd1420391607550f2348cb0fb25456c50771",
+      "docs/audit/session113/FREEZE_S113_H0.json": "3500cd8c0e5424d8b10dc39f193679d9e7c32d654e0f75658e92be6d6276c08c",
+      "docs/audit/session113/H0/INDEPENDENT_S113_H0.json": "0e0e26c9ca560664d031ea900bc0631696f1b1db41f3bf1305048aee33737411",
+      "docs/audit/session113/H0/JAVA_S113_H0.json": "2275b24513bac03f34792525e527484deae20b8d4f4200e85c406122c28e92f5",
+      "docs/audit/session113/PROOFS.md": "47b7dba0ddf80522218644ac46d9c704da9605fad76cc2da4687184f99ebe3fa",
+      "docs/audit/session113/REPAIR_S113_H1.json": "c860ac49cb8a599e1b188c14c93ca6f87815f1d9620ba06f0299404109f87f9f",
+      "docs/audit/session113/SESSION113_COVERAGE.json": "b3ce127be51179f8f834606a3792bf239822563d1dd2ac607d1b4e429f986074",
+      "docs/audit/session113/SESSION113_INPUT_PROVENANCE.json": "057b0a86a0b3ec70c26b562433ded104e1c603cd4dcb3bebea13a349ba4b0097",
+      "docs/audit/session113/SESSION113_INPUT_PROVENANCE.md": "b55f40ef2f8d9f74a73442c557cf5f19c67a4b2c7b755fb898dd582c079debb3",
+      "docs/audit/session113/SESSION113_TASK_LEDGER.json": "415bd3f51251dc46d89df821ae2d1fb11d17d7bca33833a8d2c2ebfc57487f20",
+      "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+      "groupimp/src/main/java/algebra/concrete/CCDRSession113Operations.java": "40451d2822fb5bd429194cb41325440bd8b1312a0d263101f633267854427067",
+      "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": "206f1e67bebf8ab15a94f5b580cfed414f577ff2da9f5367ebff854ad7513305",
+      "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": "bb978ab2056f02b70c8a6141803aa5eec96f5cd180528fdd867d29fa5b308f3f",
+      "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "72f8412eeda69e38979d6bcb2b2e10c13c39ecd9674a2ae014712e40eda002f7",
+      "groupimp/src/main/java/mathematics/jordan/Session112Channels.java": "094dfaf884f82840da57ca7c3be4ad35dbd9020b6bd71138a7d2566438facb15",
+      "groupimp/src/main/java/mathematics/jordan/Session112SourceAlgebra.java": "79161d151f8235f3b09bf3c3d10e08f46692774c09c80b7c3e943b7a7bae1b46",
+      "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java": "bba1dea16fa8b35acf31142e97ef1b147cd2803f76b1a8092e4ba33f93452309",
+      "groupimp/src/main/java/mathematics/jordan/Session113Action.java": "bfbbc8a6ba5dab3e969667c76cbdcb9257b51d70478ae43c7623ccf7f388623c",
+      "groupimp/src/main/java/mathematics/jordan/Session113Lorentz.java": "fd2ed8fe81d40a4bf3af0ddceeb77c4946fe340f9b4275849c2d5ff7bb99c304",
+      "groupimp/src/test/java/mathematics/jordan/Session108CompletionTest.java": "96b9a1fb593b963df37bf97e2f9ed693288f4a90be67a27433fb770d8c13cfd7",
+      "groupimp/src/test/java/mathematics/jordan/Session109FiniteTest.java": "00b4d250d14613ecbe07f53b9c6023db4b699abf5903c26ed8f814fd6704b9a1",
+      "groupimp/src/test/java/mathematics/jordan/Session109SourceTest.java": "8ef53a234bf535cc2a9f9ae209fde3dd4d889ecb252b2c95cb0e6da85d3da8a9",
+      "groupimp/src/test/java/mathematics/jordan/Session110ContinuationTest.java": "1af1fd3d3b4ff9399da9da5dbe5a1e30069b0813d76ead4177681aad3ea02e68",
+      "groupimp/src/test/java/mathematics/jordan/Session110PolarizationTest.java": "6d1a11af1eec0b3367deb1c23ab6be0eccf4d8ef8237a13fe6701781179f8588",
+      "groupimp/src/test/java/mathematics/jordan/Session111CompletionTest.java": "52a88f7ac613137f0828109328913206c0e2b49d140b94d3d12f84cf5a2e497a",
+      "groupimp/src/test/java/mathematics/jordan/Session111SourceInteractionTest.java": "095bedb3cafe485d04fb558f1fb7e1719a65b2c88e9564152ffef2c1dc87b820",
+      "groupimp/src/test/java/mathematics/jordan/Session111SourceReductionTest.java": "996a89281cb94ca8af55b24dfcfb31363de2cb2d93766e6cfa3afb5d12d3942a",
+      "groupimp/src/test/java/mathematics/jordan/Session111TargetGradesTest.java": "c7c7e3d719a1960f5290b307d4546e73f0c7fbae12aafed4eec6b957aa1ee1a0",
+      "groupimp/src/test/java/mathematics/jordan/Session112StructuralTest.java": "e836f21e2bdc6d4b00cea1d788c809246d2e42bf3059f318a389bbd736c302e5",
+      "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "2918624ead624aee7ffabcbbc6e8ebfb030d426f3334117b66e5abf0bb43c02e",
+      "groupimp/src/test/java/mathematics/jordan/Session113GraphFixtureTest.java": "dbae7ba8910c9f676f656f7e34cc4f47e09de852955b8eca218c11af819534a5",
+      "groupimp/src/test/java/mathematics/jordan/Session113StructuralTest.java": "d6c4dfc3303a70e10dd2f3b71ef701f3009eb6c9a56b972affa95d1a8f3999d3",
+      "tools/session113/independent113.py": "da3d257293afca37addf04b4671fccb885e298318d22e36ef8d859bd58d3aa8f"
+    },
+    "selected_maven_tests": [
+      "Session113StructuralTest",
+      "Session113GraphFixtureTest"
+    ],
+    "expected_new_test_methods": 9,
+    "predecessor_cohorts_run": false,
+    "verification_at_creation": "H0 production compilation FAIL,0 tests; independent FAIL missing export; H1 not yet launched",
+    "allowed_cycle": "one focused Maven plus one combined independent invocation, one grouped affected-only repair",
+    "toolchain": {
+      "java": "17.0.21.1",
+      "maven": "3.9.11"
+    },
+    "bounds": {
+      "max_dense_carrier": 32,
+      "lorentz_factor": 4,
+      "family_factor": 3,
+      "elementary_real_factor": [
+        10,
+        12
+      ],
+      "no_dense96": true
+    },
+    "S": "UNRESOLVED",
+    "A": "conditional equipped-v6 symmetry-allowed form",
+    "C": "inherited scoped conditional theorem retained",
+    "H0_preserved": true,
+    "repair_record": "REPAIR_S113_H1.json"
+  },
+  "maven_launches": 2,
+  "independent_launches": 2,
+  "epochs": [
+    {
+      "epoch": "H0",
+      "maven_exit": 1,
+      "test_suites": [],
+      "test_totals": {
+        "tests": 0,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "maven_summary": [
+        "[INFO] BUILD FAILURE",
+        "[INFO] Total time:  05:37 min"
+      ],
+      "maven_errors": [
+        "[ERROR] COMPILATION ERROR : ",
+        "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session113-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java:[71,59] incompatible types: java.util.List<mathematics.numbers.RationalComplex[]> cannot be converted to mathematics.numbers.RationalComplex[][]",
+        "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project groupimp: Compilation failure",
+        "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session113-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java:[71,59] incompatible types: java.util.List<mathematics.numbers.RationalComplex[]> cannot be converted to mathematics.numbers.RationalComplex[][]",
+        "[ERROR] -> [Help 1]",
+        "[ERROR] ",
+        "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+        "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+        "[ERROR] ",
+        "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
+        "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      ],
+      "independent": {
+        "status": "FAIL",
+        "error": "[Errno 2] No such file or directory: 'docs/audit/session113/H0/S113_CERTIFICATES.json'",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session113-sol61-owned/tools/session113/independent113.py\", line 130, in <module>\n    try:r=run(a);code=0\n          ~~~^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session113-sol61-owned/tools/session113/independent113.py\", line 30, in run\n    root=Path(a.source);freeze=json.loads(Path(a.freeze).read_text());d=json.loads(Path(a.export).read_text())\n                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 788, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 772, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'docs/audit/session113/H0/S113_CERTIFICATES.json'\n",
+        "counts": {
+          "matrix_identities": 0,
+          "entry_comparisons": 0,
+          "scalar_identities": 0,
+          "semantic_assertions": 0,
+          "private_parent_claims": 0
+        },
+        "elapsed_seconds": 0.16199803352355957
+      },
+      "gate_log": "S113 H0 MAVEN START 2026-12-27T17:50:39Z\nS113 H0 MAVEN END exit=1 2026-12-27T17:56:18Z\nS113 H0 INDEPENDENT START 2026-12-27T17:56:18Z\nS113 H0 INDEPENDENT END exit=1 2026-12-27T17:56:20Z\nDONE\n",
+      "build_directory": "/tmp/s113-maven-H0"
+    },
+    {
+      "epoch": "H1",
+      "maven_exit": 1,
+      "test_suites": [
+        {
+          "classname": "mathematics.jordan.Session113GraphFixtureTest",
+          "tests": 1,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0,
+          "details": []
+        },
+        {
+          "classname": "mathematics.jordan.Session113StructuralTest",
+          "tests": 8,
+          "failures": 1,
+          "errors": 0,
+          "skipped": 0,
+          "details": [
+            {
+              "method": "cArbitraryDiagnosticResidualsBeforeAdmission",
+              "kind": "failure",
+              "message": " S107 tensor laws: matrix entries",
+              "detail": "java.lang.AssertionError:  S107 tensor laws: matrix entries\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat org.junit.Assert.assertTrue(Assert.java:42)\n\tat mathematics.jordan.Session107ConstructionTest.rejects(Session107ConstructionTest.java:17)\n\tat mathematics.jordan.Session113StructuralTest.cArbitraryDiagnosticResidualsBeforeAdmission(Session113StructuralTest.java:27)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:569)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)\n\tat org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)\n\tat org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)\n\tat org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)\n\tat org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:413)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)\n\tat org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)\n\tat org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)\n\tat org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)\n\tat org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)\n"
+            }
+          ]
+        }
+      ],
+      "test_totals": {
+        "tests": 9,
+        "failures": 1,
+        "errors": 0,
+        "skipped": 0
+      },
+      "maven_summary": [
+        "[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s -- in mathematics.jordan.Session113GraphFixtureTest",
+        "[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 21.89 s <<< FAILURE! -- in mathematics.jordan.Session113StructuralTest",
+        "[ERROR] Tests run: 9, Failures: 1, Errors: 0, Skipped: 0",
+        "[INFO] BUILD FAILURE",
+        "[INFO] Total time:  06:26 min"
+      ],
+      "maven_errors": [
+        "[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 21.89 s <<< FAILURE! -- in mathematics.jordan.Session113StructuralTest",
+        "[ERROR] mathematics.jordan.Session113StructuralTest.cArbitraryDiagnosticResidualsBeforeAdmission -- Time elapsed: 1.462 s <<< FAILURE!",
+        "[ERROR] Failures: ",
+        "[ERROR]   Session113StructuralTest.cArbitraryDiagnosticResidualsBeforeAdmission:27  S107 tensor laws: matrix entries",
+        "[ERROR] Tests run: 9, Failures: 1, Errors: 0, Skipped: 0",
+        "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project groupimp: There are test failures.",
+        "[ERROR] ",
+        "[ERROR] Please refer to /tmp/s113-maven-H1/surefire-reports for the individual test results.",
+        "[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.",
+        "[ERROR] -> [Help 1]",
+        "[ERROR] ",
+        "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+        "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+        "[ERROR] ",
+        "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
+        "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+      ],
+      "independent": {
+        "status": "PASS",
+        "counts": {
+          "matrix_identities": 16565,
+          "entry_comparisons": 16152683,
+          "scalar_identities": 5,
+          "semantic_assertions": 584,
+          "private_parent_claims": 0
+        },
+        "export_sha256": "a1048437bc42859ae571bdd9127ddd94bbe8e54657dce9f0054b83f0f6cdd25c",
+        "freeze_sha256": "5e60837045d781b1bba1b1cc86593704299c3d77c4dd853925f2255ca73c9151",
+        "claim_scope": "New finite equations plus explicit conditional Lorentzian operator form; not native source physical identification or full S",
+        "universal_proofs": "PROOFS.md; imported completeness used, no old Gram/kernel census replay",
+        "private_identity_scope": "0; actual-parent identity/reachability is Java evidence only",
+        "elapsed_seconds": 10.440711259841919
+      },
+      "gate_log": "S113 H1 MAVEN START 2026-12-27T18:01:31Z\nS113 H1 MAVEN END exit=1 2026-12-27T18:07:58Z\nS113 H1 INDEPENDENT START 2026-12-27T18:07:58Z\nS113 H1 INDEPENDENT END exit=0 2026-12-27T18:08:10Z\nDONE\n",
+      "build_directory": "/tmp/s113-maven-H1"
+    }
+  ],
+  "grouped_repair_allowance_used": true,
+  "gate_selection": [
+    "Session113StructuralTest (8 methods)",
+    "Session113GraphFixtureTest (1 affected inventory method)"
+  ],
+  "commands": {
+    "maven": "JAVA_HOME=/tmp/ccdr-java-toolchain/jdk /tmp/ccdr-java-toolchain/maven/bin/mvn -o -B --no-transfer-progress -f groupimp/pom.xml -Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2 -Ds101.build.directory=/tmp/s113-maven-<epoch> -DargLine=-Xmx1800m -Dtest=Session113StructuralTest,Session113GraphFixtureTest -Ds113.exports=<owned source>/docs/audit/session113/<epoch> test",
+    "independent": "python3 tools/session113/independent113.py --source . --freeze docs/audit/session113/FREEZE_S113_<epoch>.json --export docs/audit/session113/<epoch>/S113_CERTIFICATES.json --receipt docs/audit/session113/<epoch>/INDEPENDENT_S113_<epoch>.json"
+  },
+  "inherited_initialization": "Actual inherited producers execute their necessary constructor invariants, including tensor-parent validation; no old @Test cohort or independent old Gram/kernel census was run or counted as new S113 proof",
+  "testscope": "Only new assertions/essential graph fixture; old fixture initialization reused but historical @Test methods not invoked",
+  "production_compilation": "H0 production compile failed; H1 successfully compiled1150 production and417 test sources. Compilation does not mean historical tests ran",
+  "overall_software_acceptance": "FAIL: H1 Java9 tests,1 failed diagnostic-message assertion; independent PASS. No further repair/rerun under exhausted allowance",
+  "remaining_test_failure": {
+    "method": "cArbitraryDiagnosticResidualsBeforeAdmission",
+    "line": 27,
+    "expected": "Gaussian rational",
+    "actual": "S107 tensor laws: matrix entries",
+    "interpretation": "Malformed scalar was rejected by the earlier inherited shape validator. The assertion expected the later custom diagnostic text; it therefore fails. No post-H1 test patch or rerun was made."
+  },
+  "bounds": {
+    "dense_carrier_max": 32,
+    "spacetime_factor": 4,
+    "internal_chiral_factor": 16,
+    "family_factor": 3,
+    "elementary_factor": [
+      10,
+      12
+    ],
+    "no_dense96": true,
+    "no_new_Hom_solver": true,
+    "arbitrary_raw_equations": "evaluated on factored input; no generator-by-variable equation matrix constructed"
+  },
+  "unrun": [
+    "full Maven suite",
+    "all predecessor/H1/F historical cohorts",
+    "CI",
+    "push",
+    "new physical-source family/Weyl/full-bimodule/full-P7 claims",
+    "native induction/AD229",
+    "source functional/4D heat bridge",
+    "all declared-sum/higher-real-channel/control variants"
+  ],
+  "source_claims": {
+    "FULL_SOURCE_STRUCTURAL_SM": false,
+    "SOURCE_RELATIVE_SM_WITH_EQUIPMENT_complete": false,
+    "C": "inherited positive compatible equipped v6 retained",
+    "A": "complete conditional symmetry-allowed polynomial operator form on supplied neutral-retaining v6 fields/background, not source-produced",
+    "T9418": "UNRESOLVED",
+    "T9421": "UNRESOLVED",
+    "T9426": "UNRESOLVED_NOT_PROVED_UNDERDETERMINED",
+    "original_AD150": "FIXED_PI_ORDER_ZERO_OBSTRUCTION_RETAINED",
+    "AD150_eliminated_for_S": "NOT_PROVED",
+    "full_P7": "ORIGINAL15:0_DNT_NOT_REPAIRED",
+    "AD229": "NATIVE_INDUCTION_NOT_PROVED; complete S dependency elimination not established"
+  },
+  "visible_capacity_before_build": {
+    "visible_files": 13800,
+    "generic_count": "stopped after50000 stored entries including hidden .git; direct count excludes apps/dot dirs per workspace rule",
+    "builds_in_tmp": true,
+    "no_archiving_or_user_file_removal_needed": true
+  },
+  "publication_refresh_count": 1,
+  "no_author_adoption": true,
+  "next_unused_id": "T9513"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "FAIL",
+  "error": "[Errno 2] No such file or directory: 'docs/audit/session113/H0/S113_CERTIFICATES.json'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session113-sol61-owned/tools/session113/independent113.py\", line 130, in <module>\n    try:r=run(a);code=0\n          ~~~^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session113-sol61-owned/tools/session113/independent113.py\", line 30, in run\n    root=Path(a.source);freeze=json.loads(Path(a.freeze).read_text());d=json.loads(Path(a.export).read_text())\n                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 788, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 772, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'docs/audit/session113/H0/S113_CERTIFICATES.json'\n",
+  "counts": {
+    "matrix_identities": 0,
+    "entry_comparisons": 0,
+    "scalar_identities": 0,
+    "semantic_assertions": 0,
+    "private_parent_claims": 0
+  },
+  "elapsed_seconds": 0.16199803352355957
+}

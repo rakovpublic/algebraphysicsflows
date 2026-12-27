@@ -60,6 +60,61 @@ public final class Session112Channels {
  }
  static Map<Integer,RationalComplex> packCoefficients(List<RationalComplex[][]> s){Map<Integer,RationalComplex> out=new TreeMap<>();for(int t=0;t<9;t++)for(int i=0;i<16;i++)for(int j=0;j<16;j++)if(!Qi.isZero(s.get(t)[i][j]))out.put((16*i+j)*9+t,s.get(t)[i][j]);return out;}
  static List<RationalComplex[][]> unpackCoefficients(Map<Integer,RationalComplex> s){List<RationalComplex[][]> out=new ArrayList<>();for(int t=0;t<9;t++)out.add(Qi.zero(16,16));for(Map.Entry<Integer,RationalComplex> e:s.entrySet()){int site=e.getKey()/9;out.get(e.getKey()%9)[site/16][site%16]=e.getValue();}return out;}
+ /** Arbitrary coefficient input is kept separate from admitted coordinates.
+  * Domain III is diagnostic; the actual Admission identity binds all parents. */
+ public static final class RawRequest implements java.io.Serializable {
+  public final Admission parent;private final List<RationalComplex[][]> blocks;
+  public RawRequest(Admission p,List<RationalComplex[][]> s){need(p!=null&&p.valid()&&s!=null&&s.size()==9,"actual diagnostic parent and nine coefficient blocks");for(RationalComplex[][] x:s){Session107TensorLaws.shape(x,16,16);for(RationalComplex[] row:x)for(RationalComplex z:row)need(z!=null&&z.real!=null&&z.imaginary!=null,"exact Gaussian rational scalar; no forged field coefficient");}parent=p;blocks=Session107Operator.copy(s);}
+  public boolean valid(){return parent.valid();}public List<RationalComplex[][]> blocks(){return Session107Operator.copy(blocks);}
+ }
+ /** Sparse nonzero residual, with omitted entries exactly zero. All generator
+  * pairs are evaluated; rejection never substitutes a target coordinate. */
+ public static final class Residual implements java.io.Serializable {
+  public final String law;public final int familyRow,familyColumn,leftGenerator,rightGenerator;
+  private final Map<Integer,RationalComplex> entries;
+  private Residual(String l,int a,int b,int x,int y,RationalComplex[][] m){law=l;familyRow=a;familyColumn=b;leftGenerator=x;rightGenerator=y;Map<Integer,RationalComplex> e=new TreeMap<>();for(int i=0;i<32;i++)for(int j=0;j<32;j++)if(!Qi.isZero(m[i][j]))e.put(32*i+j,m[i][j]);entries=Collections.unmodifiableMap(e);}
+  public Map<Integer,RationalComplex> entries(){return entries;}
+ }
+ public static final class RawResult implements java.io.Serializable {
+  public final RawRequest parents;public final int testedMatrixLaws;public final boolean admitted;
+  public final String scope="COMPLETE_DIAGNOSTIC_RESIDUAL_KERNEL_ON_FIXED_EQUIPPED_PARENT; NOT_A_PHYSICAL_FIELD_DOMAIN";
+  private final List<RationalComplex[][]> raw;private final List<Residual> residuals;private final RationalVector coordinates;
+  private RawResult(RawRequest q){parents=q;raw=q.parent.raw(q.blocks);Session107Operator.Lift p=q.parent.parents.equipped.audit.target.parent.lift();
+   List<RationalComplex[][]> left=p.left(),right=p.right();RationalComplex[][] J=p.realStructure(),G=p.metric(),gamma=p.grading();List<Residual> out=new ArrayList<>();int tests=0;
+   for(int a=0;a<3;a++)for(int b=0;b<3;b++){RationalComplex[][] d=raw.get(3*a+b);
+    residual(out,"J",a,b,-1,-1,Qi.sub(d,Session107Operator.realConjugate(J,d)));tests++;
+    residual(out,"STAR",a,b,-1,-1,Qi.sub(d,Session107Operator.hermitianReverse(G,raw.get(3*b+a))));tests++;
+    residual(out,"ODD",a,b,-1,-1,Qi.add(Qi.mul(gamma,d),Qi.mul(d,gamma)));tests++;
+    for(int x=0;x<left.size();x++){RationalComplex[][] c=Qi.commutator(d,left.get(x));for(int y=0;y<right.size();y++){if(!Qi.isZero(c))residual(out,"FIRST_ORDER",a,b,x,y,Qi.commutator(c,right.get(y)));tests++;}}
+   }
+   residuals=Collections.unmodifiableList(out);testedMatrixLaws=tests;admitted=out.isEmpty();
+   // The inherited complete-basis theorem is used AFTER all raw equations.
+   need(admitted==q.parent.parents.equipped.audit.target.parent.contains(raw),"complete residual-kernel/admitted-basis equivalence on this fixed lift");
+   coordinates=admitted?q.parent.coordinates(q.blocks):null;
+  }
+  public boolean valid(){return parents.valid();}public List<RationalComplex[][]> raw(){return Session107Operator.copy(raw);}public List<Residual> residuals(){return residuals;}
+  public RationalVector coordinates(){return coordinates==null?null:new RationalVector(Session107FluctuationMap.values(coordinates));}
+ }
+ static void residual(List<Residual> out,String law,int a,int b,int x,int y,RationalComplex[][] m){if(!Qi.isZero(m))out.add(new Residual(law,a,b,x,y,m));}
+ public static RawResult residuals(RawRequest q){need(q!=null&&q.valid(),"actual arbitrary-input diagnostic residual request");return new RawResult(q);}
+ /** Exact nonlinear Domain-I intersection on the inherited SUPPLIED channel.
+  * This does not select this channel or its number of copies as physical. */
+ public static final class ElementaryIntersection implements java.io.Serializable {
+  public final Session111SourceInteraction.Result parent;public final boolean coefficientZero,vectorAdmitted,operatorAdmitted;public final int realFactorRank;
+  public final String scope="SUPPLIED_ELEMENTARY_REAL10_TIMES_SYMMETRIC_FAMILY_COEFFICIENT; NOT_UNIVERSAL_PHYSICAL_EXCLUSIVITY";
+  private final RationalMatrix factor;
+  private ElementaryIntersection(Session111SourceInteraction.Result r){parent=r;RationalComplex[][] y=r.parents.family();coefficientZero=Qi.isZero(y);vectorAdmitted=r.sourceAdmitted;operatorAdmitted=r.fullDomainAdmitted;
+   // First-order residuals of A and J-bar(A) occupy opposite Gamma blocks.
+   // A nonzero complex family entry therefore cannot hide vector rejection.
+   Session107Operator.Lift p=r.audit.target.parent.lift();RationalComplex[][] gamma=p.grading(),plus=Qi.scale(Qi.add(Qi.identity(32),gamma),Rational.of(1,2)),minus=Qi.sub(Qi.identity(32),plus),amp=Session111SourceInteraction.linear(r.audit.rawAmplitudes(),r.parents.vector());
+   need(Qi.equal(amp,Qi.mul(plus,Qi.mul(amp,minus))),"actual oriented chiral amplitude support; nonzero complex coefficient cannot cancel opposite grade");
+   List<RationalComplex[][]> even=new ArrayList<>(p.left());even.addAll(p.right());for(RationalComplex[][] a:even)need(Qi.isZero(Qi.commutator(gamma,a)),"actual even left/right actions separate first-order chiral residuals");
+   Rational[][] a=Session106Geometry.zeros(10,12);int k=0;for(int i=0;i<3;i++)for(int j=i;j<3;j++){for(int v=0;v<10;v++){a[v][2*k]=r.parents.vector().get(v).multiply(y[i][j].real);a[v][2*k+1]=r.parents.vector().get(v).multiply(y[i][j].imaginary);}k++;}factor=new RationalMatrix(a);realFactorRank=factor.rank();need(realFactorRank<=1,"real elementary decomposability; not configuration-rank equals field-copy count");
+   need(operatorAdmitted==(vectorAdmitted||coefficientZero),"exact supplied-channel nonlinear admission including zero-family stratum");
+  }
+  public boolean valid(){return parent.valid();}public RationalMatrix factor(){return factor;}
+ }
+ public static ElementaryIntersection elementary(Session111SourceInteraction.Result r){need(r!=null&&r.valid(),"actual supplied vector-channel result");return new ElementaryIntersection(r);}
  public static Admission admit(AdmissionRequest q){need(q!=null&&q.valid(),"actual diagnostic channel admission");return new Admission(q);}
  /** Actual congruence on complete tensor coefficients. Parent coherence is
   * inherited from the accepted whole-lift arrow, not from old-sector masks. */
