@@ -1,0 +1,42 @@
+{
+  "as_used_source_commit": "6b7f81be0ab0cd501f101ac3137b60916524affa",
+  "tested_launch_commit": "416719b7881a36e6550b8f773c503e5785a14a47",
+  "immutable_freeze_sha256": "2127e78de406ea17dbedf7b954443f1ea43038b53342a99f952793ce9e9e65be",
+  "code_tests_controls_unchanged_after_gate": true,
+  "post_gate_annotations": [
+    "docs/audit/session114/SESSION114_COVERAGE.json",
+    "docs/audit/session114/SESSION114_HANDOFF.md",
+    "docs/audit/session114/SESSION114_INPUT_PROVENANCE.json",
+    "docs/audit/session114/SESSION114_STRUCTURAL_SM_DERIVATION.md",
+    "docs/audit/session114/SESSION114_TASK_LEDGER.json",
+    "docs/audit/session114/VERIFICATION_S114.json"
+  ],
+  "final_execution": {
+    "java": {
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "independent": {
+      "matrix_identities": 179,
+      "entry_comparisons": 64719,
+      "scalar_identities": 46,
+      "semantic_assertions": 300,
+      "private_parent_claims": 0
+    }
+  },
+  "files": {
+    "AUTHOR_DECISIONS_S114.json": "6f119e7ed7dfdf588be474425bff3bdc8857828616b7e880fdafbfa56254cbec",
+    "ENTRY_BINDING_S114.json": "9b0d174996b7f2d8ee39c31bc68d40c258e25bd181507bbcaf724a365a5e223e",
+    "FREEZE_S114_K0.json": "2127e78de406ea17dbedf7b954443f1ea43038b53342a99f952793ce9e9e65be",
+    "PROOFS.md": "f2c408cb114e40854ad9cf86c1e683466bf11b127447c32040522005b58167eb",
+    "SESSION114_COVERAGE.json": "9fd85361a14a8ab857614f8f98472b6228b8657c4ad883a360679a188b9f2611",
+    "SESSION114_HANDOFF.md": "2acb5498a60083077b839b53bf28c5c78b4c907ccfeafdeebd5bd8618432dd28",
+    "SESSION114_INPUT_PROVENANCE.json": "6892ce462cb1eea00d6cde948812f1cc82c6622d0510851b7f624bc0eae5687b",
+    "SESSION114_INPUT_PROVENANCE.md": "e36d1597c75873de08a765b115ee73485d39a808c2e415bc8e083c9dd194aefa",
+    "SESSION114_STRUCTURAL_SM_DERIVATION.md": "6babf8e4b315bbbc26e2fca01442f4b2723f149ace4ca91ca0ae661454b819b3",
+    "SESSION114_TASK_LEDGER.json": "a28833a945384bc8bb8a2184e4a559fe9bebc055452c599d68b927487cb2b955",
+    "VERIFICATION_S114.json": "5522896de291b5d532391773efdbdd3ebffaf0ce6110777b4d282e24622acbf5"
+  }
+}

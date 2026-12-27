@@ -1,0 +1,73 @@
+{
+  "epoch": "K0",
+  "source_commit": "6b7f81be0ab0cd501f101ac3137b60916524affa",
+  "source_tree": "42e2c353d558ba3a4f29276c1eb59c95e9a1e64c",
+  "component_trees": {
+    "groupimp/src/main/java": "50ee76ccdbba20d21731cc505867393eb6a2a264",
+    "groupimp/src/test/java": "06b4d0939b1e7e5506f10d8ae47fcc17829e0432",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session114": "a7a08d57d7947d84515a310542297a1e38386f4c"
+  },
+  "files": {
+    "docs/audit/session111/SESSION111_VERIFICATION_F111.md": "a451f915e7cf3c3686b526e379c67f3f878d9b0286aee084687a4f81a2caf2d7",
+    "docs/audit/session111/SOURCE_REDUCTION_PROOF_E111.md": "a4d502eae80aa76cfa96406cb3e964d1f81cbebf373b7ef6825df5a298b2a2b9",
+    "docs/audit/session113/SESSION113_INPUT_PROVENANCE.json": "ec8bcbd294229f2778c0c1dff4019aba8de4d9f2164e0167af7362fe461d8260",
+    "docs/audit/session113/VERIFICATION_S113.json": "390a4fd94b1de167a568112318c3c829a12c0f5464d0a1dc66959ff3e0cf3ffd",
+    "docs/audit/session114/AUTHOR_DECISIONS_S114.json": "6f119e7ed7dfdf588be474425bff3bdc8857828616b7e880fdafbfa56254cbec",
+    "docs/audit/session114/ENTRY_BINDING_S114.json": "9b0d174996b7f2d8ee39c31bc68d40c258e25bd181507bbcaf724a365a5e223e",
+    "docs/audit/session114/PROOFS.md": "f2c408cb114e40854ad9cf86c1e683466bf11b127447c32040522005b58167eb",
+    "docs/audit/session114/SESSION114_COVERAGE.json": "7bb1ad92ef2761d1a31ed5229c5dafd83c8cf97ab3161e08aa6e29a97bf75ae4",
+    "docs/audit/session114/SESSION114_HANDOFF.md": "e13311d1eb928461577d4dfa229c5bf1bdee768dd62ed6fbc088e287feb0a756",
+    "docs/audit/session114/SESSION114_INPUT_PROVENANCE.json": "a7622982e074feb07eb0f1416837f81b0a691c7ed4806c249f00db2bc44c7948",
+    "docs/audit/session114/SESSION114_INPUT_PROVENANCE.md": "e36d1597c75873de08a765b115ee73485d39a808c2e415bc8e083c9dd194aefa",
+    "docs/audit/session114/SESSION114_STRUCTURAL_SM_DERIVATION.md": "3a3b94ebccc7fbc4e8255f8b4b832f86db44dfff221ea15a1a2d93ead10c7956",
+    "docs/audit/session114/SESSION114_TASK_LEDGER.json": "318ab2b97d2b064621341e06eb2fdc360031320f22ac684c8043c6fd926f323c",
+    "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession114Operations.java": "3c981776a9fff782686120e898010dde5d6611623ca5dc33e90a1760ac9b58ea",
+    "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": "92b92b27f85af519dd1b2775ad1b7ed1cc12e011715ff4e60d22a945b6e94ed0",
+    "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": "0f0f75e02e94f6e18c0f15025fcefb3a16068690428a6680f693b4dccf16fa0e",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "4f228db6516f0dcd7e215ec1de4706867817e21317ec943a525efa900b0ae531",
+    "groupimp/src/main/java/mathematics/jordan/Session109SourceMultiplicity.java": "c6a84b135c69bdba796c9bf341cae45b44d6acba3aeb70945c667ce47d39ff3d",
+    "groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java": "0631563e0fc9909dd60d8f39945cb4e5dae8bac7f41f39b2dc2efff0412c0cc5",
+    "groupimp/src/main/java/mathematics/jordan/Session111SourceInteraction.java": "f4a8130638879d8534bc2a164157dd0ce508fe5519cf941f6cc05aa77a200887",
+    "groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java": "448591fc00cc8df122342c1ab12147d6e87d1bae391eac4d9c451b781624f9d8",
+    "groupimp/src/main/java/mathematics/jordan/Session112Channels.java": "9f0022e6f6899274b9a44764a33df00392aa579e7298c68914aa8b8e65cff172",
+    "groupimp/src/main/java/mathematics/jordan/Session112SourceAlgebra.java": "5431c6da410a35bda4d892a683e845793a7875962c08ab2dc150eeb500519138",
+    "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java": "bba1dea16fa8b35acf31142e97ef1b147cd2803f76b1a8092e4ba33f93452309",
+    "groupimp/src/main/java/mathematics/jordan/Session114CoefficientSymmetry.java": "e2ba1a15e20fad4d7a913cc32d0195817a22cf7b6f7e58e84f0f3fadd58b9abf",
+    "groupimp/src/main/java/mathematics/jordan/Session114SourcePairStandardModel.java": "fcddf4332745ad59520eed16a8b1b5a0d89380cf48e8dee6afc67006d066fab5",
+    "groupimp/src/main/java/mathematics/jordan/Session114SourceSections.java": "d795db47d0f5bcbe6bad63c47214d01ecd776aa9e7c4d3e66c8b1deb2e0c60b7",
+    "groupimp/src/main/java/mathematics/jordan/Session114VectorSumGeometry.java": "02f2c15c3965d3cda7ea5b0de32004a78a9490787c7d1a894ba42a105e065845",
+    "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "e553f977a73bc6abb08197e4769f387bd28b3bc1e7a7b9ecdd56fa4de7be8ccd",
+    "groupimp/src/test/java/mathematics/jordan/Session114SourcePairTest.java": "bc1337df5bb5755bf392829f96e748e016fc94d2af8e593c389291e76119b265",
+    "tools/session114/independent114.py": "28a66c2dd8da10cda52f450fab38140c5c656843bec5373816f0a44bd9f52a66"
+  },
+  "canonical_proof": "docs/audit/session114/PROOFS.md",
+  "eligibility_section_sha256": "bf9f6e9249774247f36102d98b280131f10da8d99066967fcd0b51483f8a27ff",
+  "selected_maven_tests": [
+    "Session114SourcePairTest"
+  ],
+  "expected_new_test_methods": 8,
+  "predecessor_test_cohorts": false,
+  "one_normal_public_graph_path": "Session114SourcePairTest.hActualParentsSixRiskRejectionsAndNormalArchitecture",
+  "static_review": "Source declarations, all new callers, owner/registration order, five graph prerequisite sets, exact output classes, fixture/export and defensive-copy paths reviewed; no known mismatch deferred. No compilation/classloading/test before this freeze.",
+  "independent": "tools/session114/independent114.py; new exact lower-level equations plus metadata semantics; no private parent claims",
+  "bounds": {
+    "max_dense_carrier": 32,
+    "family": 3,
+    "vector_factor": [
+      10,
+      12
+    ],
+    "equation_matrix": [
+      18,
+      9
+    ],
+    "residual_witness": [
+      6,
+      10
+    ]
+  },
+  "gate_policy": "one final selected Maven and one combined independent invocation; one grouped affected-only repair; preserve every launch",
+  "as_used_records": "Any post-gate annotations are in later commits; the hashes above and source_commit retain as-used bytes."
+}

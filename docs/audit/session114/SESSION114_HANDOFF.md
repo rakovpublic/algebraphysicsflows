@@ -1,0 +1,18 @@
+# Session114 handoff
+
+- Same original Git project; locked sparse `.worktrees/session114-sol61-owned`, branch `session114-sol61`. Publication frozen once at fef7bda6 (tree152b1876), same tree as accepted S113377394d7. Dirty S113 and locked S109 remain untouched.
+- Cached Java17.0.21.1 and Maven3.9.11 work when explicitly invoked; not on default PATH.
+- Early SP1 code9a09b506; canonical proof/EL114-v1/T9543 decision6f43ebfe, before downstream expansion. Actual immutable SP1 pair-only map requires no interaction/full associative/E8 input; tail retains matching equipped282/Sym3/frozenJ/metric/lift parents.
+- T9543 UNRESOLVED_FAMILY_SELECTION. The source-defined physicalU/t ->naturalF/rank3/common[B]/Weyl/global chain is absent. Raw cochain six-sector splitting and universal isotypic-evaluation lemma are smaller positives, not eligible physical-three and not an independence theorem.
+- New matched vector-sum rank-six COMPLEX residual witness proves E(Phi(T))=0 iff QT=0, at this exact supplied lift. This was NOT assumed from a real kernel. Explicit T=HZ identifies the admitted unlabelled image with real4x12 rank<=min(m,4), one irreducible component, dimensions0/15/28/39/48, singularrank<r only for0<r<4.
+- Exact18x9 coefficient-isotropy equation and full Takagi-stratum theorem cover the common supplied symmetric3 coefficient, including zero/singular/repeated values. Not full four-independent-Yukawa/kinetic-spurion intersections or family gauging.
+- C equippedv6 and A conditional27-operator-family symmetry-allowed form remain positive at original explicit equipment/background; neither is a source-produced functional/native field selection. No new complete S[E]; S not proved. Original AD150 obstruction and fullP7 15:0/DNT retained; AD229 unresolved; no completed-S dependency elimination.
+- Incremental exact signature/constructor/owner/two-phase/graph/transfer reviews: PROOFS sections7/11. All five new operations use the SAME owner and normal typed transfer. No new event extension, engine, registry or stabilizer solver.
+- Formal provenance preserves all77 historical rows/classes and exposes duplicate E25 IDs with stable row_uids. New rows L18,E29,E30,D22--D28 are not new native primitives. Original coverage contains36 explicit blind spots, not43; seven unidentified inherited entries are NOT fabricated.
+- Finite unfinished: diagnostic mixed-Clifford-degree cancellation decomposition; full labelled nonminimal-fibre components; broader malformed exact-field-extension controls; simultaneous independent-spurion/kinetic stabilizers. Physical and original-scope unresolved implications are independently listed in the main report.
+- Final actual launch/source/freeze/outcomes: VERIFICATION_S114.json; as-used freeze FREEZE_S114_K0.json. No full suite/predecessor cohorts/CI/push. ZIP is explicitly requested and must be `git archive` of the final committed source.
+- Preserve initial prompt-preparation files and old failure epochs. No ownership release is inferred. Next UNUSED ID **T9681**; unfinished original tasks remain unfinished.
+
+## Accepted execution
+
+K0 Java:8PASS/0failures/errors/skips; independent:{'matrix_identities': 179, 'entry_comparisons': 64719, 'scalar_identities': 46, 'semantic_assertions': 300, 'private_parent_claims': 0}. Exactly1+1 launches,0repairs/failures/interruptions. Tested launch416719b7, immutable source freeze6b7f81be. Actual p/I/Fock comparison passes; scalar-tail transfer is matched, not inferred from plane equality. The final archive commit is in PACKAGE_MANIFEST.json. No further production/test/control changes after K0. Reports/ledger/provenance only receive post-gate annotations, preserving their as-used versions in the frozen commit.

@@ -1,0 +1,123 @@
+{
+  "session": 114,
+  "epoch": "K0",
+  "status": "PASS_AT_STATED_FINITE_AND_CONDITIONAL_SCOPE_NOT_FULL_SOURCE_SM",
+  "entry": "ENTRY_BINDING_S114.json",
+  "freeze": "FREEZE_S114_K0.json",
+  "maven_launches": 1,
+  "independent_launches": 1,
+  "epochs": [
+    {
+      "epoch": "K0",
+      "java": {
+        "epoch": "K0",
+        "status": "PASS",
+        "maven_exit": 0,
+        "launch_source_commit": "416719b7",
+        "freeze": "FREEZE_S114_K0.json",
+        "tests": {
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "test_methods": [
+          "aPairCoreBeforeEquippedTailAndActualBranching",
+          "bExteriorActionCompositionAndLocalConsistency",
+          "cEquippedTailActuallyMatchesPureVectorComplexStructureAndFock",
+          "dActualRawSourceSectionsReconstructAndPullBack",
+          "eAllCoefficientDegeneracyEquationsAtActualTailParents",
+          "fNewComplexWitnessAndResolvedComponents",
+          "gNewReductionAgreesWithFullResidualForComplexAndZeroFactors",
+          "hActualParentsSixRiskRejectionsAndNormalArchitecture"
+        ],
+        "compiler_summaries": [
+          "[INFO] Compiling 1155 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s114-maven-K0/classes",
+          "[INFO] Compiling 419 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s114-maven-K0/test-classes"
+        ],
+        "summary": [
+          "[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 21.44 s -- in mathematics.jordan.Session114SourcePairTest",
+          "[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0",
+          "[INFO] BUILD SUCCESS",
+          "[INFO] Total time:  05:58 min",
+          "[INFO] Finished at: 2026-12-27T20:03:07Z"
+        ],
+        "export_sha256": "d16ae788106cfea0b4c263dc2044fc40916f7a4b20be14596b03f0a2f2b75dfe",
+        "warnings": [
+          "Inherited logging-fallback warning and source8/bootstrap/encoding/deprecation/unchecked warnings; no test failure"
+        ],
+        "inherited_initialization": "Necessary actual constructors executed, no predecessor test methods or their assertion counts claimed as new S114 evidence",
+        "private_parent_identity": "Java-only actual identity/discovery/wrong-type/unreachable-operation controls in selected class"
+      },
+      "independent": {
+        "epoch": "K0",
+        "status": "PASS",
+        "counts": {
+          "matrix_identities": 179,
+          "entry_comparisons": 64719,
+          "scalar_identities": 46,
+          "semantic_assertions": 300,
+          "private_parent_claims": 0
+        },
+        "private_parent_claims": 0,
+        "elapsed_seconds": 2.821333646774292,
+        "export_sha256": "d16ae788106cfea0b4c263dc2044fc40916f7a4b20be14596b03f0a2f2b75dfe"
+      }
+    }
+  ],
+  "historical_S113_receipts": "Inherited only, not added to current counts",
+  "claim_strength": {
+    "SP1": "CONDITIONAL_SOURCE_PAIR_GAUGE_AND_ONE_FAMILY_TYPE",
+    "T9530": "UNRESOLVED",
+    "T9536": "UNRESOLVED",
+    "T9543": "UNRESOLVED_FAMILY_SELECTION",
+    "S": "NOT_PROVED",
+    "S_E_complete": false,
+    "C": "INHERITED_EQUIPPED_V6_RETAINED",
+    "A": "INHERITED_SYMMETRY_ALLOWED_CONDITIONAL_27_FAMILIES",
+    "original_AD150": "FIXED_PI_ORIGINAL_OBSTRUCTION_RETAINED",
+    "fullP7": "UNREPAIRED_15:0_DNT",
+    "AD229": "UNRESOLVED",
+    "completed_S_dependency_elimination": false
+  },
+  "unrun_scopes": [
+    "full suite",
+    "predecessor test cohorts",
+    "CI",
+    "push",
+    "old stabilizer/CAR/Schur/root/2304/anomaly censuses",
+    "native physical selection absent from construction"
+  ],
+  "grouped_affected_repair_allowance": 1,
+  "tested_launch_source_commit": "416719b7881a36e6550b8f773c503e5785a14a47",
+  "source_freeze_commit": "6b7f81be0ab0cd501f101ac3137b60916524affa",
+  "source_freeze_tree": "42e2c353d558ba3a4f29276c1eb59c95e9a1e64c",
+  "freeze_sha256": "2127e78de406ea17dbedf7b954443f1ea43038b53342a99f952793ce9e9e65be",
+  "grouped_repairs_used": 0,
+  "failed_or_interrupted_S114_epochs": [],
+  "actual_pair_comparison": "PASS: actual pure-vector line, compact complex structure and Fock map agree; matching-plane result alone was not used for this conclusion",
+  "static_integration_review": "PROOFS sections7,11; all five normal operations same owner, after S113, before fields snapshot/normal registration; exact graph fixture updated; no known mismatch at freeze",
+  "commands": {
+    "maven": "JAVA_HOME=/tmp/ccdr-java-toolchain/jdk MAVEN_OPTS=-Xmx768m /tmp/ccdr-java-toolchain/maven/bin/mvn -o -B --no-transfer-progress -f groupimp/pom.xml -Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2 -Ds101.build.directory=/tmp/s114-maven-K0 -DargLine=-Xmx1800m -Dtest=Session114SourcePairTest -Ds114.exports=/tmp/s114-exports-K0 test",
+    "independent": "PYTHONDONTWRITEBYTECODE=1 python3 tools/session114/independent114.py --exports docs/audit/session114/K0/S114_CERTIFICATES.json --records docs/audit/session114 --freeze docs/audit/session114/FREEZE_S114_K0.json --out /tmp/s114-K0-independent.json"
+  },
+  "no_new_launches_after_post_gate_annotations": true,
+  "post_gate_annotation_policy": "As-used file hashes resolve to source_freeze_commit6b7f81be. Later ledger/report/provenance status annotations do not change code/tests/controls or the immutable freeze; final manifest binds final bytes.",
+  "bounds": {
+    "max_dense_carrier": 32,
+    "family": 3,
+    "vector_factor": [
+      10,
+      12
+    ],
+    "equation_matrix": [
+      18,
+      9
+    ],
+    "residual_witness": [
+      6,
+      10
+    ]
+  },
+  "diagnostic_note": "All1155 production and419 test sources compiled, but only8 selected S114 tests ran. Necessary inherited constructors are not old test-cohort acceptance."
+}
