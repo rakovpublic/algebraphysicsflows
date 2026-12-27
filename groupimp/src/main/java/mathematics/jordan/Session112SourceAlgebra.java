@@ -53,7 +53,7 @@ public final class Session112SourceAlgebra {
   public boolean valid(){return from.valid()&&to.valid();}
  }
  public static final class Arrow implements java.io.Serializable {
-  public final ArrowRequest parents;public final DeterminantLine sourceLine,targetLine;
+  public final ArrowRequest parents;public final DeterminantLine sourceLine,targetLine;public final LineTensors sourceTensors,targetTensors;
   private final RationalComplex[][] map,inverse;private final List<mathematics.linear.RationalVector> coordinates;
   public final RationalComplex determinantCharacter;
   private Arrow(ArrowRequest q){parents=q;Session112SourceFlag.Flag a=q.from.parents.flag,b=q.to.parents.flag;
@@ -66,14 +66,42 @@ public final class Session112SourceAlgebra {
    for(RationalComplex[][] x:q.from.basis){RationalComplex[][] y=apply(x);Rational[] c=span.coordinates(Qi.flattenRealified(y));need(c!=null,"source-algebra arrow closure, not target product insertion");cs.add(new mathematics.linear.RationalVector(c));need(Qi.equal(apply(Session107Operator.hermitianReverse(q.from.metric,x)),Session107Operator.hermitianReverse(q.to.metric,y)),"actual source star arrow law");}
    coordinates=Collections.unmodifiableList(cs);RationalComplex[][] u=Qi.zero(2,2);for(int i=0;i<2;i++)for(int j=0;j<2;j++)u[i][j]=map[i][j];
    for(int i=0;i<5;i++)for(int j=0;j<5;j++)if((i<2)!=(j<2))need(Qi.isZero(map[i][j]),"actual E/N grading arrow");
-   determinantCharacter=Session88Clifford.det(u);determinantTransform(u);sourceLine=determinantLine(a);targetLine=determinantLine(b);
+   determinantCharacter=Session88Clifford.det(u);determinantTransform(u);sourceLine=determinantLine(a);targetLine=determinantLine(b);sourceTensors=lines(a);targetTensors=lines(b);
+   for(Piece piece:Piece.values()){RationalComplex[][] block=pieceMap(piece);int r=block.length;RationalComplex det=Session88Clifford.det(block);for(int k=0;k<=r;k++)need(Qi.equal(Qi.mul(Qi.transpose(exterior(block,k)),Qi.mul(sourceTensors.pairing(piece,k),exterior(block,r-k))),Qi.scale(sourceTensors.pairing(piece,k),det)),"actual all-degree det(E)/det(N)/volume duality arrow law");}
+   need(Qi.equal(Qi.mul(q.to.localPseudoreality(),Qi.conj(u)),Qi.scale(Qi.mul(u,q.from.localPseudoreality()),determinantCharacter.conjugate())),"metric-raised alternating tensor determinant character; no invariant chosen epsilon section");
   }
   public boolean valid(){return parents.valid();}public RationalComplex[][] map(){return Qi.copy(map);}public RationalComplex[][] inverse(){return Qi.copy(inverse);}public List<mathematics.linear.RationalVector> coordinates(){return coordinates;}
   public RationalComplex[][] apply(RationalComplex[][] x){Session107TensorLaws.shape(x,5,5);return Qi.mul(map,Qi.mul(x,inverse));}
+  public RationalComplex[][] pieceMap(Piece p){return part(map,p);}
+  public LineValue transfer(LineValue x){need(x!=null&&x.parent==sourceTensors,"actual source determinant/conjugate line parent");RationalComplex d=Session88Clifford.det(pieceMap(x.piece));return new LineValue(targetTensors,x.piece,x.conjugated,x.value.multiply(x.conjugated?d.conjugate():d));}
  }
  public static Arrow arrow(ArrowRequest q){need(q!=null&&q.valid(),"actual algebra arrow request");return new Arrow(q);}
  /** Matrix laws are universal: Ad(g2)Ad(g1)=Ad(g2g1), with actual middle parent. */
  public static RationalComplex[][] compose(Arrow first,Arrow second){need(first!=null&&second!=null&&first.valid()&&second.valid()&&first.parents.to==second.parents.from,"actual shared algebra arrow middle parent");return Qi.mul(second.map,first.map);}
+ public enum Piece { E, N, VOLUME }
+ static int rank(Piece p){need(p!=null,"declared actual source summand");return p==Piece.E?2:p==Piece.N?3:5;}
+ static RationalComplex[][] part(RationalComplex[][] m,Piece p){int n=rank(p),off=p==Piece.N?2:0;RationalComplex[][] b=Qi.zero(n,n);for(int i=0;i<n;i++)for(int j=0;j<n;j++)b[i][j]=m[off+i][off+j];return b;}
+ static List<Integer> masks(int n,int k){need(k>=0&&k<=n,"exterior degree within actual rank");List<Integer> ms=new ArrayList<>();for(int a=0;a<(1<<n);a++)if(Integer.bitCount(a)==k)ms.add(a);return ms;}
+ /** Exterior functor of the EXISTING source map, not the nonassociative dLambda. */
+ public static RationalComplex[][] exterior(RationalComplex[][] u,int k){need(u!=null&&u.length>0&&u.length<=5,"source E/N/volume exterior map");Session107TensorLaws.shape(u,u.length,u.length);List<Integer> ms=masks(u.length,k);if(k==0)return Qi.identity(1);RationalComplex[][] out=Qi.zero(ms.size(),ms.size());for(int i=0;i<ms.size();i++)for(int j=0;j<ms.size();j++){RationalComplex[][] b=Qi.zero(k,k);int x=0;for(int a=0;a<u.length;a++)if((ms.get(i)&(1<<a))!=0){int y=0;for(int c=0;c<u.length;c++)if((ms.get(j)&(1<<c))!=0)b[x][y++]=u[a][c];x++;}out[i][j]=Session88Clifford.det(b);}return out;}
+ public static final class LineValue implements java.io.Serializable {
+  public final LineTensors parent;public final Piece piece;public final boolean conjugated;private final RationalComplex value;
+  private LineValue(LineTensors p,Piece s,boolean c,RationalComplex v){parent=p;piece=s;conjugated=c;value=v;}
+  public RationalComplex coefficient(){return value;}
+ }
+ /** Perfect line-valued dualities for E,N,E+N in the actual ordered frame.
+  * No determinant line is identified with C as a source-natural trivialization. */
+ public static final class LineTensors implements java.io.Serializable {
+  public final Session112SourceFlag.Flag parent;private final RationalComplex[][] metric;
+  private LineTensors(Session112SourceFlag.Flag f){parent=f;RationalComplex[][] b=Session112SourceFlag.join(f.complement(),f.intersection());metric=Qi.mul(Qi.adjoint(b),b);}
+  public boolean valid(){return parent.valid();}public RationalComplex[][] metric(Piece p){return part(metric,p);}
+  public RationalComplex[][] pairing(Piece p,int k){int r=rank(p);List<Integer> a=masks(r,k),b=masks(r,r-k);RationalComplex[][] out=Qi.zero(a.size(),b.size());for(int i=0;i<a.size();i++)for(int j=0;j<b.size();j++)if((a.get(i)&b.get(j))==0){int inversions=0;for(int x=0;x<r;x++)if((a.get(i)&(1<<x))!=0)for(int y=0;y<x;y++)if((b.get(j)&(1<<y))!=0)inversions++;out[i][j]=Qi.of((inversions%2==0)?1:-1,0);}return out;}
+  public LineValue wedge(Piece p,int k,RationalComplex[] x,RationalComplex[] y){RationalComplex[][] b=pairing(p,k);need(x!=null&&y!=null&&x.length==b.length&&y.length==b[0].length,"actual complementary exterior coordinates");for(RationalComplex z:x)need(z!=null,"exact scalar");for(RationalComplex z:y)need(z!=null,"exact scalar");RationalComplex v=Qi.ZERO;for(int i=0;i<x.length;i++)for(int j=0;j<y.length;j++)v=v.add(x[i].multiply(b[i][j]).multiply(y[j]));return new LineValue(this,p,false,v);}
+  public LineValue conjugate(LineValue x){need(x!=null&&x.parent==this,"actual determinant line before conjugation");return new LineValue(this,x.piece,!x.conjugated,x.value.conjugate());}
+  public LineValue volume(LineValue e,LineValue n){need(e!=null&&n!=null&&e.parent==this&&n.parent==this&&e.piece==Piece.E&&n.piece==Piece.N&&e.conjugated==n.conjugated,"same actual det(E),det(N) or conjugate lines in E-before-N order");return new LineValue(this,Piece.VOLUME,e.conjugated,e.value.multiply(n.value));}
+ }
+ private static final Map<Session112SourceFlag.Flag,LineTensors> LINES=new IdentityHashMap<>();
+ public static synchronized LineTensors lines(Session112SourceFlag.Flag f){need(f!=null&&f.valid(),"actual source flag for line tensors");return LINES.computeIfAbsent(f,LineTensors::new);}
  public static Result construct(Request q){need(q!=null&&q.valid(),"actual source endomorphism request");return new Result(q);}
  /** U^t epsilon U=det(U)epsilon, for arbitrary GL2, not an SU2 assertion. */
  public static RationalComplex[][] determinantTransform(RationalComplex[][] u){Session107TensorLaws.shape(u,2,2);RationalComplex d=Session88Clifford.det(u);need(!Qi.isZero(d),"invertible actual determinant-line frame");RationalComplex[][] ep={{Qi.ZERO,Qi.ONE},{Qi.ONE.negate(),Qi.ZERO}},out=Qi.mul(Qi.transpose(u),Qi.mul(ep,u));need(Qi.equal(out,Qi.scale(ep,d)),"determinant character, not epsilon invariance");return out;}

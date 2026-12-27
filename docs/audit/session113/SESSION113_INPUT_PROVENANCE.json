@@ -1543,6 +1543,92 @@
       "initial_class": "Comparison target",
       "final_class": "Comparison target",
       "discharge": "NOT_DISCHARGED"
+    },
+    {
+      "input_id": "E25",
+      "object_or_equation": "Supplied declared finite list ((x_l,Y_l)) with m>=0; no physical source copy-count law",
+      "primary_class": "Supplied equipment",
+      "role": "E_declared",
+      "authority_or_proof": "docs/audit/session113/PROOFS_CONTINUATION.md; Session112Channels.java/Session112SourceAlgebra.java",
+      "accepted_source_binding": "Continuation entry 2bd7d1452ff903300f4c9d17840c9822a60e06a5; new code IMPLEMENTED_UNVERIFIED before C0",
+      "parent_ids": [
+        "E09"
+      ],
+      "signature_field_category_domain": "R10 x Sym3(C) to the power m on the same actual equipped audit",
+      "fixed_or_variable": "supplied variable m/terms",
+      "used_in": "S113 finite continuation only",
+      "selects_physical_data": false,
+      "remaining_obligation": "Physical summation/copy selection and higher-form reality still unproved",
+      "strongest_allowed_claim": "Domain II generating map; not physical field selection",
+      "initial_class": "Supplied equipment",
+      "final_class": "Supplied equipment",
+      "discharge": "SUPPLIED_NOT_DISCHARGED"
+    },
+    {
+      "input_id": "D19",
+      "object_or_equation": "Actual det(E),det(N),det(E+N), perfect exterior dualities and typed conjugate lines",
+      "primary_class": "Derived object",
+      "role": "D_constructed",
+      "authority_or_proof": "docs/audit/session113/PROOFS_CONTINUATION.md; Session112Channels.java/Session112SourceAlgebra.java",
+      "accepted_source_binding": "Continuation entry 2bd7d1452ff903300f4c9d17840c9822a60e06a5; new code IMPLEMENTED_UNVERIFIED before C0; actual C0 PASS in VERIFICATION_S113.json",
+      "parent_ids": [
+        "L04",
+        "E02",
+        "E11"
+      ],
+      "signature_field_category_domain": "E,N,E+N ranks2,3,5; all complementary exterior degrees",
+      "fixed_or_variable": "constructed at explicit supplied scope; C0 PASS",
+      "used_in": "S113 finite continuation only",
+      "selects_physical_data": false,
+      "remaining_obligation": "No physical finite algebra/bimodule or global Higgs identification follows",
+      "strongest_allowed_claim": "Source-present line functor on supplied flag/arrows",
+      "initial_class": "Derived object",
+      "final_class": "Derived object",
+      "discharge": "PROVED_AT_EXPLICIT_SUPPLIED_SCOPE"
+    },
+    {
+      "input_id": "D20",
+      "object_or_equation": "Authenticated preceding-Frame full residual/rejection covariance",
+      "primary_class": "Derived object",
+      "role": "D_constructed",
+      "authority_or_proof": "docs/audit/session113/PROOFS_CONTINUATION.md; Session112Channels.java/Session112SourceAlgebra.java",
+      "accepted_source_binding": "Continuation entry 2bd7d1452ff903300f4c9d17840c9822a60e06a5; new code IMPLEMENTED_UNVERIFIED before C0; actual C0 PASS in VERIFICATION_S113.json",
+      "parent_ids": [
+        "D14",
+        "E11",
+        "E08"
+      ],
+      "signature_field_category_domain": "Nine32 blocks, all J/star/odd/first-order slots under actual existing Frames",
+      "fixed_or_variable": "constructed at explicit supplied scope; C0 PASS",
+      "used_in": "S113 finite continuation only",
+      "selects_physical_data": false,
+      "remaining_obligation": "Not fixed-lift gauge, physical-source selection or fullP7 descent",
+      "strongest_allowed_claim": "Exact transported kernel/rejection on equipped parents",
+      "initial_class": "Derived object",
+      "final_class": "Derived object",
+      "discharge": "PROVED_AT_EXPLICIT_SUPPLIED_SCOPE"
+    },
+    {
+      "input_id": "D21",
+      "object_or_equation": "Supplied vector-sum factor T, injective whole image and rank/residual intersection",
+      "primary_class": "Derived object",
+      "role": "D_constructed",
+      "authority_or_proof": "docs/audit/session113/PROOFS_CONTINUATION.md; Session112Channels.java/Session112SourceAlgebra.java",
+      "accepted_source_binding": "Continuation entry 2bd7d1452ff903300f4c9d17840c9822a60e06a5; new code IMPLEMENTED_UNVERIFIED before C0; actual C0 PASS in VERIFICATION_S113.json",
+      "parent_ids": [
+        "D14",
+        "E25",
+        "L10"
+      ],
+      "signature_field_category_domain": "T in Mat_R(10,12), rank<=m; full unprojected operator",
+      "fixed_or_variable": "constructed at explicit supplied scope; C0 PASS",
+      "used_in": "S113 finite continuation only",
+      "selects_physical_data": false,
+      "remaining_obligation": "No source-derived m/domain, irreducible-component classification or real higher-channel theorem",
+      "strongest_allowed_claim": "Exact implicit determinantal/equation characterization, including zero/cancellation",
+      "initial_class": "Derived object",
+      "final_class": "Derived object",
+      "discharge": "PROVED_AT_EXPLICIT_SUPPLIED_SCOPE"
     }
   ],
   "initial_final_link": "Stable input_id; no supplied equipment promoted to primitive",
@@ -1552,5 +1638,13 @@
     "epoch": "H1",
     "classification_changes": [],
     "interpretation": "Gate pending phrases describe the frozen pre-execution state; final receipt supplies software outcome, not additional native provenance."
+  },
+  "continuation_authorization": "2026-12-27 18:16 UTC: implement unfinished tasks; no new physical adoption",
+  "continuation_entry": "2bd7d1452ff903300f4c9d17840c9822a60e06a5",
+  "continuation_execution": {
+    "epoch": "C0",
+    "software": "PASS",
+    "verification": "VERIFICATION_S113.json",
+    "class_changes": false
   }
 }

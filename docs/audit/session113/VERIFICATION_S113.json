@@ -40,33 +40,35 @@
     },
     "assertion_ids": "No newer public delta; no remapping needed"
   },
-  "tested_epoch": "H1",
-  "launch_source_commit": "bc3cc436734702fb37bc56e597ca06de49f8210b",
+  "tested_epoch": "C0",
+  "launch_source_commit": "bd75961d3f0c285b40e87cffffc71e0e05af2f32",
   "freeze": {
-    "epoch": "H1",
-    "purpose": "Sole grouped repair freeze, before affected-only H1 rerun",
-    "source_commit": "66d746ef2053639ed898579344e0dd0312b6533a",
-    "source_tree": "5c64716a90bec4349271c49e12a3cdd36454169c",
+    "epoch": "C0",
+    "purpose": "Fresh continuation pair after user18:16 instruction; H0/H1 retained",
+    "source_commit": "b9663cf9d6b4b0b37dfdd47e9c49c2fe6af5edfa",
+    "source_tree": "37bfc76f7c0c6de99d9613a893e6ad49b9fd3d29",
     "base_commit": "9ba8c61628826a957d61dcddb512d54b87ef0344",
     "files": {
       "docs/audit/session113/AUTHOR_DECISIONS_S113.json": "8ac45b15b2d053898555b78ff58dc2f2c45fe6dab5f4216484336a21142512ea",
       "docs/audit/session113/ENTRY_BINDING_S113.json": "6f53141c9994f6a2cdbe236fa2eecd1420391607550f2348cb0fb25456c50771",
       "docs/audit/session113/FREEZE_S113_H0.json": "3500cd8c0e5424d8b10dc39f193679d9e7c32d654e0f75658e92be6d6276c08c",
+      "docs/audit/session113/FREEZE_S113_H1.json": "5e60837045d781b1bba1b1cc86593704299c3d77c4dd853925f2255ca73c9151",
       "docs/audit/session113/H0/INDEPENDENT_S113_H0.json": "0e0e26c9ca560664d031ea900bc0631696f1b1db41f3bf1305048aee33737411",
       "docs/audit/session113/H0/JAVA_S113_H0.json": "2275b24513bac03f34792525e527484deae20b8d4f4200e85c406122c28e92f5",
       "docs/audit/session113/PROOFS.md": "47b7dba0ddf80522218644ac46d9c704da9605fad76cc2da4687184f99ebe3fa",
+      "docs/audit/session113/PROOFS_CONTINUATION.md": "be7989e38481dc5c2990091e4c03cd8c1f2394c17e1e294572730b39650683c7",
       "docs/audit/session113/REPAIR_S113_H1.json": "c860ac49cb8a599e1b188c14c93ca6f87815f1d9620ba06f0299404109f87f9f",
-      "docs/audit/session113/SESSION113_COVERAGE.json": "b3ce127be51179f8f834606a3792bf239822563d1dd2ac607d1b4e429f986074",
-      "docs/audit/session113/SESSION113_INPUT_PROVENANCE.json": "057b0a86a0b3ec70c26b562433ded104e1c603cd4dcb3bebea13a349ba4b0097",
-      "docs/audit/session113/SESSION113_INPUT_PROVENANCE.md": "b55f40ef2f8d9f74a73442c557cf5f19c67a4b2c7b755fb898dd582c079debb3",
-      "docs/audit/session113/SESSION113_TASK_LEDGER.json": "415bd3f51251dc46d89df821ae2d1fb11d17d7bca33833a8d2c2ebfc57487f20",
+      "docs/audit/session113/SESSION113_COVERAGE.json": "0529662de2a4f8d208adddbb9b76071033c64d6b72e06579f3517a69551f30d8",
+      "docs/audit/session113/SESSION113_INPUT_PROVENANCE.json": "23c342f4384b85d358fec07437b771bc91db545c22a9db8ecd2c66e59d684782",
+      "docs/audit/session113/SESSION113_INPUT_PROVENANCE.md": "3af9ee174c60ffa6268004b54dbdf6a2f1a5f5c3f42ecea3ceba45e4cf7ac4f1",
+      "docs/audit/session113/SESSION113_TASK_LEDGER.json": "17a09fd2fba430356178f1aebcadb894de00d3afc77c50eba0cf571ad7f10e96",
       "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
-      "groupimp/src/main/java/algebra/concrete/CCDRSession113Operations.java": "40451d2822fb5bd429194cb41325440bd8b1312a0d263101f633267854427067",
+      "groupimp/src/main/java/algebra/concrete/CCDRSession113Operations.java": "2c36723a4993904062507d2100159e860848d889610a7115e166a596f10a7036",
       "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": "206f1e67bebf8ab15a94f5b580cfed414f577ff2da9f5367ebff854ad7513305",
       "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": "bb978ab2056f02b70c8a6141803aa5eec96f5cd180528fdd867d29fa5b308f3f",
-      "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "72f8412eeda69e38979d6bcb2b2e10c13c39ecd9674a2ae014712e40eda002f7",
-      "groupimp/src/main/java/mathematics/jordan/Session112Channels.java": "094dfaf884f82840da57ca7c3be4ad35dbd9020b6bd71138a7d2566438facb15",
-      "groupimp/src/main/java/mathematics/jordan/Session112SourceAlgebra.java": "79161d151f8235f3b09bf3c3d10e08f46692774c09c80b7c3e943b7a7bae1b46",
+      "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "61ffe8b60b1c6743399716d3c53f53cd4b43d1dd68b81c8518c47663008854aa",
+      "groupimp/src/main/java/mathematics/jordan/Session112Channels.java": "9f0022e6f6899274b9a44764a33df00392aa579e7298c68914aa8b8e65cff172",
+      "groupimp/src/main/java/mathematics/jordan/Session112SourceAlgebra.java": "5431c6da410a35bda4d892a683e845793a7875962c08ab2dc150eeb500519138",
       "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java": "bba1dea16fa8b35acf31142e97ef1b147cd2803f76b1a8092e4ba33f93452309",
       "groupimp/src/main/java/mathematics/jordan/Session113Action.java": "bfbbc8a6ba5dab3e969667c76cbdcb9257b51d70478ae43c7623ccf7f388623c",
       "groupimp/src/main/java/mathematics/jordan/Session113Lorentz.java": "fd2ed8fe81d40a4bf3af0ddceeb77c4946fe340f9b4275849c2d5ff7bb99c304",
@@ -80,10 +82,12 @@
       "groupimp/src/test/java/mathematics/jordan/Session111SourceReductionTest.java": "996a89281cb94ca8af55b24dfcfb31363de2cb2d93766e6cfa3afb5d12d3942a",
       "groupimp/src/test/java/mathematics/jordan/Session111TargetGradesTest.java": "c7c7e3d719a1960f5290b307d4546e73f0c7fbae12aafed4eec6b957aa1ee1a0",
       "groupimp/src/test/java/mathematics/jordan/Session112StructuralTest.java": "e836f21e2bdc6d4b00cea1d788c809246d2e42bf3059f318a389bbd736c302e5",
-      "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "2918624ead624aee7ffabcbbc6e8ebfb030d426f3334117b66e5abf0bb43c02e",
+      "groupimp/src/test/java/mathematics/jordan/Session113ContinuationTest.java": "7728e8fc524d431cec96c507018990a488bc5987044e4f188176e39796ac6e1d",
+      "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "bb892eeee7c4757c7f44fe8bb0a0efe07b1ad98c8481bfbf74aba0b9ea4e3876",
       "groupimp/src/test/java/mathematics/jordan/Session113GraphFixtureTest.java": "dbae7ba8910c9f676f656f7e34cc4f47e09de852955b8eca218c11af819534a5",
-      "groupimp/src/test/java/mathematics/jordan/Session113StructuralTest.java": "d6c4dfc3303a70e10dd2f3b71ef701f3009eb6c9a56b972affa95d1a8f3999d3",
-      "tools/session113/independent113.py": "da3d257293afca37addf04b4671fccb885e298318d22e36ef8d859bd58d3aa8f"
+      "groupimp/src/test/java/mathematics/jordan/Session113StructuralTest.java": "283c1719df50aeadc9e87dde127a20f32bbc8c4ece16af0c33c12727bcd1cb1a",
+      "tools/session113/continuation113.py": "49d155bacbbd0f0597e5d38b2a1ec35a51c3e4048f9d03902161bdcd4e477eec",
+      "tools/session113/independent113.py": "fb0545c6585efcb232bbc3a46e6123aa1431ae1dc0856a58062ac7b596cc509b"
     },
     "selected_maven_tests": [
       "Session113StructuralTest",
@@ -91,7 +95,7 @@
     ],
     "expected_new_test_methods": 9,
     "predecessor_cohorts_run": false,
-    "verification_at_creation": "H0 production compilation FAIL,0 tests; independent FAIL missing export; H1 not yet launched",
+    "verification_at_creation": "C0 NOT RUN; new independent driver does not call old driver.run",
     "allowed_cycle": "one focused Maven plus one combined independent invocation, one grouped affected-only repair",
     "toolchain": {
       "java": "17.0.21.1",
@@ -111,10 +115,16 @@
     "A": "conditional equipped-v6 symmetry-allowed form",
     "C": "inherited scoped conditional theorem retained",
     "H0_preserved": true,
-    "repair_record": "REPAIR_S113_H1.json"
+    "repair_record": "REPAIR_S113_H1.json",
+    "continuation_entry": "2bd7d1452ff903300f4c9d17840c9822a60e06a5",
+    "gate_selection": [
+      "Session113StructuralTest",
+      "Session113GraphFixtureTest",
+      "Session113ContinuationTest"
+    ]
   },
-  "maven_launches": 2,
-  "independent_launches": 2,
+  "maven_launches": 3,
+  "independent_launches": 3,
   "epochs": [
     {
       "epoch": "H0",
@@ -236,28 +246,144 @@
       },
       "gate_log": "S113 H1 MAVEN START 2026-12-27T18:01:31Z\nS113 H1 MAVEN END exit=1 2026-12-27T18:07:58Z\nS113 H1 INDEPENDENT START 2026-12-27T18:07:58Z\nS113 H1 INDEPENDENT END exit=0 2026-12-27T18:08:10Z\nDONE\n",
       "build_directory": "/tmp/s113-maven-H1"
+    },
+    {
+      "epoch": "C0",
+      "maven_exit": 0,
+      "independent_exit": 0,
+      "test_totals": {
+        "tests": 14,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "classes": [
+        {
+          "name": "mathematics.jordan.Session113ContinuationTest",
+          "counts": {
+            "tests": 5,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "cases": [
+            {
+              "name": "aDeclaredSumsAllZeroRejectedAndNonzeroCancellation",
+              "failures": []
+            },
+            {
+              "name": "bTransportWholeRejectedExoticNeutralAndZeroResiduals",
+              "failures": []
+            },
+            {
+              "name": "cNoncommutingActualPrecedingResidualComposition",
+              "failures": []
+            },
+            {
+              "name": "dAllDeterminantDualitiesConjugationAndVolume",
+              "failures": []
+            },
+            {
+              "name": "eActualParentsGradesAndUnreachablePhysicalClaims",
+              "failures": []
+            }
+          ]
+        },
+        {
+          "name": "mathematics.jordan.Session113GraphFixtureTest",
+          "counts": {
+            "tests": 1,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "cases": [
+            {
+              "name": "exactPrerequisiteAndOperationSet",
+              "failures": []
+            }
+          ]
+        },
+        {
+          "name": "mathematics.jordan.Session113StructuralTest",
+          "counts": {
+            "tests": 8,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 0
+          },
+          "cases": [
+            {
+              "name": "aOrthogonalReversalSignedMaps",
+              "failures": []
+            },
+            {
+              "name": "bActualPrecedingAlgebraArrowsAndDeterminantLine",
+              "failures": []
+            },
+            {
+              "name": "cArbitraryDiagnosticResidualsBeforeAdmission",
+              "failures": []
+            },
+            {
+              "name": "dSuppliedElementaryNonlinearIntersectionAndZeroBranch",
+              "failures": []
+            },
+            {
+              "name": "eLorentzianWeylAdjointAndChargeDictionary",
+              "failures": []
+            },
+            {
+              "name": "fConditionalActionSameFieldsAndPublicFiniteSlice",
+              "failures": []
+            },
+            {
+              "name": "gNewCurvedConnectionLawUsesExistingProducer",
+              "failures": []
+            },
+            {
+              "name": "hActualParentsPublicArchitectureAndSixRisks",
+              "failures": []
+            }
+          ]
+        }
+      ],
+      "compiler_summaries": [
+        "[INFO] Compiling 1150 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s113-maven-C0/classes",
+        "[INFO] Compiling 418 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s113-maven-C0/test-classes"
+      ],
+      "maven_errors": [],
+      "independent": {
+        "status": "PASS",
+        "counts": {
+          "matrix_identities": 94718,
+          "entry_comparisons": 96781532,
+          "scalar_identities": 4,
+          "semantic_assertions": 1760,
+          "private_parent_claims": 0
+        },
+        "claim_scope": "New finite transported residuals, supplied vector-sum equations and E/N/volume line tensors only; no physical source theorem",
+        "export_sha256": "e6822a7a18ff22b91bba56d777179368a760d701bf5185a83f8d44645ee1eadd",
+        "freeze_sha256": "e03c916f909910bf6674b2a6e796ef9b0a8c36423f0504704f31f79eca773f12",
+        "elapsed_seconds": 11.28654956817627
+      }
     }
   ],
   "grouped_repair_allowance_used": true,
   "gate_selection": [
-    "Session113StructuralTest (8 methods)",
-    "Session113GraphFixtureTest (1 affected inventory method)"
+    "Session113StructuralTest:8",
+    "Session113GraphFixtureTest:1",
+    "Session113ContinuationTest:5"
   ],
   "commands": {
-    "maven": "JAVA_HOME=/tmp/ccdr-java-toolchain/jdk /tmp/ccdr-java-toolchain/maven/bin/mvn -o -B --no-transfer-progress -f groupimp/pom.xml -Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2 -Ds101.build.directory=/tmp/s113-maven-<epoch> -DargLine=-Xmx1800m -Dtest=Session113StructuralTest,Session113GraphFixtureTest -Ds113.exports=<owned source>/docs/audit/session113/<epoch> test",
-    "independent": "python3 tools/session113/independent113.py --source . --freeze docs/audit/session113/FREEZE_S113_<epoch>.json --export docs/audit/session113/<epoch>/S113_CERTIFICATES.json --receipt docs/audit/session113/<epoch>/INDEPENDENT_S113_<epoch>.json"
+    "maven": "JAVA_HOME=/tmp/ccdr-java-toolchain/jdk /tmp/ccdr-java-toolchain/maven/bin/mvn -o -B --no-transfer-progress -f groupimp/pom.xml -Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2 -Ds101.build.directory=/tmp/s113-maven-<epoch> -DargLine=-Xmx1800m -Dtest=Session113StructuralTest,Session113GraphFixtureTest,Session113ContinuationTest -Ds113.exports=<owned>/docs/audit/session113/<epoch> test",
+    "independent": "PYTHONDONTWRITEBYTECODE=1 python3 tools/session113/continuation113.py --source . --freeze docs/audit/session113/FREEZE_S113_<epoch>.json --export docs/audit/session113/<epoch>/S113_CONTINUATION.json --receipt docs/audit/session113/<epoch>/INDEPENDENT_S113_<epoch>.json"
   },
   "inherited_initialization": "Actual inherited producers execute their necessary constructor invariants, including tensor-parent validation; no old @Test cohort or independent old Gram/kernel census was run or counted as new S113 proof",
-  "testscope": "Only new assertions/essential graph fixture; old fixture initialization reused but historical @Test methods not invoked",
-  "production_compilation": "H0 production compile failed; H1 successfully compiled1150 production and417 test sources. Compilation does not mean historical tests ran",
-  "overall_software_acceptance": "FAIL: H1 Java9 tests,1 failed diagnostic-message assertion; independent PASS. No further repair/rerun under exhausted allowance",
-  "remaining_test_failure": {
-    "method": "cArbitraryDiagnosticResidualsBeforeAdmission",
-    "line": 27,
-    "expected": "Gaussian rational",
-    "actual": "S107 tensor laws: matrix entries",
-    "interpretation": "Malformed scalar was rejected by the earlier inherited shape validator. The assertion expected the later custom diagnostic text; it therefore fails. No post-H1 test patch or rerun was made."
-  },
+  "testscope": "Nine affected prior S113 focused tests plus five new continuation tests; no S112/predecessor campaign @Test cohorts",
+  "production_compilation": "Latest C0: ['[INFO] Compiling 1150 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s113-maven-C0/classes', '[INFO] Compiling 418 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s113-maven-C0/test-classes']; see retained H0/H1 epochs for prior compilation failures/counts",
+  "overall_software_acceptance": "PASS: fresh continuation Java and independent outcomes above; H0/H1 retained, not current acceptance",
+  "remaining_test_failure": "H1 historical diagnostic-text failure fixed in continuation; see current epoch for any remaining failures",
   "bounds": {
     "dense_carrier_max": 32,
     "spacetime_factor": 4,
@@ -269,17 +395,18 @@
     ],
     "no_dense96": true,
     "no_new_Hom_solver": true,
-    "arbitrary_raw_equations": "evaluated on factored input; no generator-by-variable equation matrix constructed"
+    "arbitrary_raw_equations": "evaluated on factored input; no generator-by-variable equation matrix constructed",
+    "declared_sum": "m supplied real-vector copies, 10x12 factor, nine32 whole blocks; no dense96"
   },
   "unrun": [
     "full Maven suite",
-    "all predecessor/H1/F historical cohorts",
+    "S112/earlier campaign @Test cohorts and old independent driver.run",
     "CI",
     "push",
-    "new physical-source family/Weyl/full-bimodule/full-P7 claims",
+    "physical source family/Weyl/full32/fullP7 derivation",
     "native induction/AD229",
     "source functional/4D heat bridge",
-    "all declared-sum/higher-real-channel/control variants"
+    "higher-real-channel/all-nonlinear-component/all-accidental-flavour/field-extension variants"
   ],
   "source_claims": {
     "FULL_SOURCE_STRUCTURAL_SM": false,
@@ -302,5 +429,24 @@
   },
   "publication_refresh_count": 1,
   "no_author_adoption": true,
-  "next_unused_id": "T9513"
+  "next_unused_id": "T9513",
+  "historical_java_failures_retained": [
+    "H0 compile failure,0 tests",
+    "H1 one diagnostic-expectation failure, corrected in continuation"
+  ],
+  "continuation_launch_counts": {
+    "maven": 1,
+    "independent": 1
+  },
+  "cumulative_launch_counts": {
+    "maven": 3,
+    "independent": 3
+  },
+  "continuation_scope": "New residual transports, supplied vector sum and source determinant lines; old S113 focused tests affected by shared evaluator/algebra/graph are rerun, no S112/predecessor @Test cohort",
+  "continuation_grouped_repair_used": false,
+  "visible_capacity_before_continuation_build": {
+    "visible_files": 13815,
+    "builds_in_tmp": true,
+    "no_user_file_removal": true
+  }
 }

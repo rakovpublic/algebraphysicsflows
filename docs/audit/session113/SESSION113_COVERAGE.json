@@ -833,5 +833,46 @@
   "plans_sha256": {
     "FULL_STRUCTURAL_SM_DERIVATION_PLAN_AFTER_F111.md": "c46108d069a9f80c514d95c921e3401edf6ce856c108654bfacfac54dedd0ecd",
     "PLAN_AND_SUGGESTION_RECONCILIATION_AFTER_F111.md": "d605a44a5747b7adfd21d00812a97a99a2c3f9796751b73fc9749e9918f19a5a"
+  },
+  "continuation": {
+    "finite_interfaces": [
+      "all-degree E/N/volume duality and conjugate lines",
+      "parent-bound complete residual/rejection transport",
+      "supplied Domain-II whole-image/factored residual equations and singular/cancelling copies"
+    ],
+    "implementation": "VERIFIED_AT_SCOPED_FINITE_DOMAIN",
+    "unclosed": [
+      "source physical domain/copy selection and higher-form reality",
+      "full source32 algebra/bimodule",
+      "physical Weyl/nativeJ identification",
+      "M_phys/rank3/commonB",
+      "all coefficient-stratum accidental groups",
+      "fullP7 and original AD150"
+    ],
+    "all_original_assertions_complete": false,
+    "verification": {
+      "epoch": "C0",
+      "status": "PASS",
+      "test_totals": {
+        "tests": 14,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "independent": {
+        "status": "PASS",
+        "counts": {
+          "matrix_identities": 94718,
+          "entry_comparisons": 96781532,
+          "scalar_identities": 4,
+          "semantic_assertions": 1760,
+          "private_parent_claims": 0
+        },
+        "claim_scope": "New finite transported residuals, supplied vector-sum equations and E/N/volume line tensors only; no physical source theorem",
+        "export_sha256": "e6822a7a18ff22b91bba56d777179368a760d701bf5185a83f8d44645ee1eadd",
+        "freeze_sha256": "e03c916f909910bf6674b2a6e796ef9b0a8c36423f0504704f31f79eca773f12",
+        "elapsed_seconds": 11.28654956817627
+      }
+    }
   }
 }

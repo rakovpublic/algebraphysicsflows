@@ -80,14 +80,8 @@ public final class Session112Channels {
   public final String scope="COMPLETE_DIAGNOSTIC_RESIDUAL_KERNEL_ON_FIXED_EQUIPPED_PARENT; NOT_A_PHYSICAL_FIELD_DOMAIN";
   private final List<RationalComplex[][]> raw;private final List<Residual> residuals;private final RationalVector coordinates;
   private RawResult(RawRequest q){parents=q;raw=q.parent.raw(q.blocks);Session107Operator.Lift p=q.parent.parents.equipped.audit.target.parent.lift();
-   List<RationalComplex[][]> left=p.left(),right=p.right();RationalComplex[][] J=p.realStructure(),G=p.metric(),gamma=p.grading();List<Residual> out=new ArrayList<>();int tests=0;
-   for(int a=0;a<3;a++)for(int b=0;b<3;b++){RationalComplex[][] d=raw.get(3*a+b);
-    residual(out,"J",a,b,-1,-1,Qi.sub(d,Session107Operator.realConjugate(J,d)));tests++;
-    residual(out,"STAR",a,b,-1,-1,Qi.sub(d,Session107Operator.hermitianReverse(G,raw.get(3*b+a))));tests++;
-    residual(out,"ODD",a,b,-1,-1,Qi.add(Qi.mul(gamma,d),Qi.mul(d,gamma)));tests++;
-    for(int x=0;x<left.size();x++){RationalComplex[][] c=Qi.commutator(d,left.get(x));for(int y=0;y<right.size();y++){if(!Qi.isZero(c))residual(out,"FIRST_ORDER",a,b,x,y,Qi.commutator(c,right.get(y)));tests++;}}
-   }
-   residuals=Collections.unmodifiableList(out);testedMatrixLaws=tests;admitted=out.isEmpty();
+   Evaluation e=evaluate(raw,p.left(),p.right(),p.realStructure(),p.metric(),p.grading());
+   residuals=e.residuals;testedMatrixLaws=e.tests;admitted=residuals.isEmpty();
    // The inherited complete-basis theorem is used AFTER all raw equations.
    need(admitted==q.parent.parents.equipped.audit.target.parent.contains(raw),"complete residual-kernel/admitted-basis equivalence on this fixed lift");
    coordinates=admitted?q.parent.coordinates(q.blocks):null;
@@ -96,6 +90,55 @@ public final class Session112Channels {
   public RationalVector coordinates(){return coordinates==null?null:new RationalVector(Session107FluctuationMap.values(coordinates));}
  }
  static void residual(List<Residual> out,String law,int a,int b,int x,int y,RationalComplex[][] m){if(!Qi.isZero(m))out.add(new Residual(law,a,b,x,y,m));}
+ /** One equation evaluator shared by frozen inputs and authenticated Frames. */
+ private static final class Evaluation {final List<Residual> residuals;final int tests;Evaluation(List<Residual> r,int n){residuals=Collections.unmodifiableList(r);tests=n;}}
+ private static Evaluation evaluate(List<RationalComplex[][]> raw,List<RationalComplex[][]> left,List<RationalComplex[][]> right,RationalComplex[][] J,RationalComplex[][] G,RationalComplex[][] gamma){List<Residual> out=new ArrayList<>();int tests=0;
+  for(int a=0;a<3;a++)for(int b=0;b<3;b++){RationalComplex[][] d=raw.get(3*a+b);
+   residual(out,"J",a,b,-1,-1,Qi.sub(d,Session107Operator.realConjugate(J,d)));tests++;
+   residual(out,"STAR",a,b,-1,-1,Qi.sub(d,Session107Operator.hermitianReverse(G,raw.get(3*b+a))));tests++;
+   residual(out,"ODD",a,b,-1,-1,Qi.add(Qi.mul(gamma,d),Qi.mul(d,gamma)));tests++;
+   for(int x=0;x<left.size();x++){RationalComplex[][] c=Qi.commutator(d,left.get(x));for(int y=0;y<right.size();y++){if(!Qi.isZero(c))residual(out,"FIRST_ORDER",a,b,x,y,Qi.commutator(c,right.get(y)));tests++;}}
+  }return new Evaluation(out,tests);
+ }
+ public static final class TransportRequest implements java.io.Serializable {
+  public final RawResult source;public final Session111SourceReduction.Result arrow;public final TransportResult previous;
+  public TransportRequest(RawResult s,Session111SourceReduction.Result a){this(s,a,null);}
+  public TransportRequest(TransportResult p,Session111SourceReduction.Result a){this(p==null?null:p.parents.source,a,p);}
+  private TransportRequest(RawResult s,Session111SourceReduction.Result a,TransportResult p){need(s!=null&&s.valid()&&a!=null&&a.valid(),"actual raw residual and source arrow");need(a.parents.source.audit==s.parents.parent.parents.equipped.audit,"same actual source/lift/family audit");need(p==null?a.parents.previous==null:p.valid()&&p.parents.source==s&&a.parents.previous==p.parents.arrow,"actual preceding residual/Frame arrow; not equal endpoints");source=s;arrow=a;previous=p;}
+  public boolean valid(){return source.valid()&&arrow.valid()&&(previous==null||previous.valid());}
+ }
+ public static final class TransportResult implements java.io.Serializable {
+  public final TransportRequest parents;public final boolean admitted;public final int testedMatrixLaws;
+  public final String scope="ACTUAL_FRAME_RESIDUAL_COVARIANCE_NOT_FIXED_LIFT_GAUGE_OR_PHYSICAL_DOMAIN";
+  private final List<RationalComplex[][]> coefficients,raw;private final List<Residual> residuals;
+  private TransportResult(TransportRequest q){parents=q;RationalComplex[][] p=q.arrow.incomingPhysical(),pi=Session107Effective.inverse(p);List<RationalComplex[][]> before=q.previous==null?q.source.raw:q.previous.raw;List<RationalComplex[][]> ds=new ArrayList<>();for(RationalComplex[][] d:before)ds.add(Qi.mul(p,Qi.mul(d,pi)));raw=Session107Operator.copy(ds);
+   coefficients=transport(q.source.parents.parent,q.arrow,q.source.parents.blocks());Session107FluctuationMap.Frame f=q.arrow.frame;RationalComplex[][] C=q.source.parents.parent.comparison(),v=Qi.mul(Session107Effective.inverse(f.metric()),Qi.mul(f.realStructure(),Qi.transpose(C)));
+   for(int k=0;k<9;k++){RationalComplex[][] amp=Qi.mul(v,Qi.mul(coefficients.get(k),C));need(Qi.equal(raw.get(k),Qi.add(amp,Session107Operator.realConjugate(f.realStructure(),amp))),"actual transported coefficient/operator square");}
+   Evaluation e=evaluate(raw,f.left(),f.right(),f.realStructure(),f.metric(),f.grading());residuals=e.residuals;testedMatrixLaws=e.tests;admitted=residuals.isEmpty();
+   List<Residual> old=q.previous==null?q.source.residuals:q.previous.residuals;need(old.size()==residuals.size(),"invertible arrow preserves every nonzero residual slot");for(int k=0;k<old.size();k++){Residual a=old.get(k),b=residuals.get(k);need(a.law.equals(b.law)&&a.familyRow==b.familyRow&&a.familyColumn==b.familyColumn&&a.leftGenerator==b.leftGenerator&&a.rightGenerator==b.rightGenerator,"actual residual slot parents");need(Qi.equal(matrix(b),Qi.mul(p,Qi.mul(matrix(a),pi))),"complete residual conjugation including rejection");}need(admitted==q.source.admitted,"kernel and rejection preserved without fixed-sector masks");
+  }
+  public boolean valid(){return parents.valid();}public List<RationalComplex[][]> raw(){return Session107Operator.copy(raw);}public List<RationalComplex[][]> coefficients(){return Session107Operator.copy(coefficients);}public List<Residual> residuals(){return residuals;}public RationalVector sourceCoordinates(){return parents.source.coordinates();}
+ }
+ static RationalComplex[][] matrix(Residual r){RationalComplex[][] m=Qi.zero(32,32);for(Map.Entry<Integer,RationalComplex> x:r.entries.entrySet())m[x.getKey()/32][x.getKey()%32]=x.getValue();return m;}
+ public static TransportResult transportResiduals(TransportRequest q){need(q!=null&&q.valid(),"actual residual transport request");return new TransportResult(q);}
+ /** Domain II is an EXPLICITLY SUPPLIED number of real-vector summands.
+  * No source copy-count or physical field-domain selection is asserted. */
+ public static final class SumRequest implements java.io.Serializable {
+  public final Admission parent;public final Domain domain=Domain.DECLARED_SUM;public final List<Session111SourceInteraction.Result> terms;
+  public SumRequest(Admission a,List<Session111SourceInteraction.Result> ts){need(a!=null&&a.valid()&&ts!=null,"actual diagnostic comparison and declared vector sum");for(Session111SourceInteraction.Result t:ts)need(t!=null&&t.valid()&&t.audit==a.parents.equipped.audit,"same actual source/lift/family for every declared term");parent=a;terms=Collections.unmodifiableList(new ArrayList<>(ts));}
+  public boolean valid(){return parent.valid();}
+ }
+ public static final class SumResult implements java.io.Serializable {
+  public final SumRequest parents;public final int declaredCopies,factorRank;public final boolean admitted;public final RawResult diagnostic;
+  public final String scope="SUPPLIED_REAL_VECTOR_SUM_RANK_DETERMINANTAL_INTERSECTION_NOT_PHYSICAL_COPY_SELECTION";
+  private final RationalMatrix factor;private final List<RationalComplex[][]> coefficients;
+  private SumResult(SumRequest q){parents=q;declaredCopies=q.terms.size();RationalMatrix t=new RationalMatrix(Session106Geometry.zeros(10,12));List<RationalComplex[][]> ss=new ArrayList<>(),sum=new ArrayList<>();for(int i=0;i<9;i++){ss.add(Qi.zero(16,16));sum.add(Qi.zero(32,32));}
+   for(Session111SourceInteraction.Result r:q.terms){ElementaryIntersection e=elementary(r);t=t.add(e.factor);RationalComplex[][] s=Session111SourceInteraction.linear(q.parent.parents.tensors.blocks().subList(0,10),r.parents.vector()),y=r.parents.family();for(int i=0;i<3;i++)for(int j=0;j<3;j++){int k=3*i+j;ss.set(k,Qi.add(ss.get(k),Qi.scale(s,y[i][j])));sum.set(k,Qi.add(sum.get(k),r.rawDirac().get(k)));}}
+   factor=t;factorRank=t.rank();need(factorRank<=declaredCopies,"actual sum-of-rank-one factor bound, zeros allowed");coefficients=Session107Operator.copy(ss);diagnostic=residuals(new RawRequest(q.parent,ss));admitted=diagnostic.admitted;need(Session109Selection.equal(sum,diagnostic.raw()),"whole operator is the sum before any admission or scalar projection");
+  }
+  public boolean valid(){return parents.valid();}public RationalMatrix factor(){return factor;}public List<RationalComplex[][]> coefficients(){return Session107Operator.copy(coefficients);}
+ }
+ public static SumResult declaredSum(SumRequest q){need(q!=null&&q.valid(),"actual supplied declared-sum request");return new SumResult(q);}
  public static RawResult residuals(RawRequest q){need(q!=null&&q.valid(),"actual arbitrary-input diagnostic residual request");return new RawResult(q);}
  /** Exact nonlinear Domain-I intersection on the inherited SUPPLIED channel.
   * This does not select this channel or its number of copies as physical. */

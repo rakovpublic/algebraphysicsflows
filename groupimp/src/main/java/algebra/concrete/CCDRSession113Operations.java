@@ -10,6 +10,9 @@ public final class CCDRSession113Operations {
   public final Algebra<Session112SourceAlgebra.ArrowRequest> algebraArrowInputs;public final Algebra<Session112SourceAlgebra.Arrow> algebraArrows;
   public final Algebra<Session112Channels.RawRequest> residualInputs;public final Algebra<Session112Channels.RawResult> residuals;
   public final Algebra<Session112Channels.ElementaryIntersection> elementary;
+  public final Algebra<Session112Channels.TransportRequest> residualTransportInputs;public final Algebra<Session112Channels.TransportResult> transportedResiduals;
+  public final Algebra<Session112Channels.SumRequest> sumInputs;public final Algebra<Session112Channels.SumResult> sums;
+  public final Algebra<Session112SourceAlgebra.LineTensors> lines;
   public final Algebra<Session113Lorentz.Request> weylInputs;public final Algebra<Session113Lorentz.Weyl> weyl;
   public final Algebra<Session113Action.Request> actionInputs;public final Algebra<Session113Action.Form> actions;
   public final Algebra<Session113Action.SliceRequest> sliceInputs;public final Algebra<Session113Action.Slice> slices;
@@ -26,6 +29,14 @@ public final class CCDRSession113Operations {
    actions=owner.carrier("LocalActionFormS113",Session113Action.Form.class,"Symmetry-allowed local polynomial operator form with curvature; not source image",x->x!=null&&x.valid());
    sliceInputs=owner.carrier("FiniteCompatibilityInputS113",Session113Action.SliceRequest.class,"Actual matching finite/source and conditional-action parents",x->x!=null&&x.valid());
    slices=owner.carrier("FiniteCompatibilityS113",Session113Action.Slice.class,"Finite compatibility, not a full native SM implication",x->x!=null&&x.valid());
+   residualTransportInputs=owner.carrier("ResidualTransportInputS113",Session112Channels.TransportRequest.class,"Actual preceding source/Frame arrow and full residual",x->x!=null&&x.valid());
+   transportedResiduals=owner.carrier("ResidualTransportS113",Session112Channels.TransportResult.class,"Transport all equations and rejection without frozen sector masks",x->x!=null&&x.valid());
+   sumInputs=owner.carrier("DeclaredVectorSumInputS113",Session112Channels.SumRequest.class,"Supplied Domain II copies, not source physical selection",x->x!=null&&x.valid());
+   sums=owner.carrier("DeclaredVectorSumS113",Session112Channels.SumResult.class,"Exact factored whole-operator sum and residual intersection",x->x!=null&&x.valid());
+   lines=owner.carrier("SourceLineTensorsS113",Session112SourceAlgebra.LineTensors.class,"Typed E/N/volume determinant dualities, not chosen sections",x->x!=null&&x.valid());
+   owner.unary("raw-residual-transport-s113",residualTransportInputs,transportedResiduals,true,Session112Channels::transportResiduals);
+   owner.unary("declared-vector-sum-s113",sumInputs,sums,true,Session112Channels::declaredSum);
+   owner.unary("source-line-tensors-s113",owner.session112.flags,lines,true,Session112SourceAlgebra::lines);
    owner.unary("source-orthogonal-reversal-s113",owner.session112.flags,reversals,true,Session112SourceFlag::reverseOrthogonal);
    owner.unary("source-algebra-arrow-s113",algebraArrowInputs,algebraArrows,true,Session112SourceAlgebra::arrow);
    owner.unary("raw-channel-residual-s113",residualInputs,residuals,true,Session112Channels::residuals);

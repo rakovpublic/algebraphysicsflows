@@ -1323,3 +1323,17 @@ Desired physical exclusivity, exactly3 equivalent complete families and one scal
 ## Final verification linkage
 
 The table above is the preserved pre-gate initial/final class inventory. No classes were promoted. The final `VERIFICATION_S113.json` (H1) supplies execution results for implemented finite paths; it does not discharge physical source-selection obligations or recover the unavailable expanded HC_P7 formula.
+
+
+## 18:16 continuation additions — initial/final classes retained
+
+All original73 rows remain; new rows are scoped finite constructions/equipment, not native physical selectors. Full columns and actual parent IDs are in the JSON. C0 has not run at this freeze.
+
+|ID|Primary class|Exact object/domain|Strongest allowed claim|Remaining obligation|
+|---|---|---|---|---|
+|E25|Supplied equipment|Supplied declared finite list ((x_l,Y_l)) with m>=0; no physical source copy-count law; R10 x Sym3(C) to the power m on the same actual equipped audit|Domain II generating map; not physical field selection|Physical summation/copy selection and higher-form reality still unproved|
+|D19|Derived object|Actual det(E),det(N),det(E+N), perfect exterior dualities and typed conjugate lines; E,N,E+N ranks2,3,5; all complementary exterior degrees|Source-present line functor on supplied flag/arrows|No physical finite algebra/bimodule or global Higgs identification follows|
+|D20|Derived object|Authenticated preceding-Frame full residual/rejection covariance; Nine32 blocks, all J/star/odd/first-order slots under actual existing Frames|Exact transported kernel/rejection on equipped parents|Not fixed-lift gauge, physical-source selection or fullP7 descent|
+|D21|Derived object|Supplied vector-sum factor T, injective whole image and rank/residual intersection; T in Mat_R(10,12), rank<=m; full unprojected operator|Exact implicit determinantal/equation characterization, including zero/cancellation|No source-derived m/domain, irreducible-component classification or real higher-channel theorem|
+
+Continuation execution annotation: C0 Java/independent PASS. All77 input classes unchanged; no equipment discharged as a native selector. As-used bytes are bound by FREEZE_S113_C0.json.
