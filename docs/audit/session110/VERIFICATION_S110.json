@@ -1,0 +1,399 @@
+{
+  "session": 110,
+  "overall": "PARTIAL_IMPLEMENTATION_WITH_PASS_SCOPED_H1",
+  "native_research_complete": false,
+  "all80_positive_implementations_or_proofs": false,
+  "utc": "2026-12-27T08:42:52.282572+00:00",
+  "accepted_base": {
+    "remote": "https://github.com/rakovpublic/algebraphysicsflows.git",
+    "branch": "ccdr-derivation-audit",
+    "refreshes": 1,
+    "commit": "eab32d297e3a92ef184536c0a079a650ad73dca1",
+    "root": "d21e8f4950f29e46894cab85b420d70e420f9a28",
+    "production": "7fed3ad6e10c1095f3bd257eb9b6446f9b170c03",
+    "tests": "def7763626b32d8677af5ee92a554202bcdec732",
+    "test_resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools_session109": "c8446223291cdf6d99c1ecf916ab091130ca44f4",
+    "owned_initial_index_root_authenticated": true,
+    "main_worktree_cleanliness": "NOT_ASSERTED: original main status scans timed out; never built or staged main"
+  },
+  "ownership": {
+    "branch": "session110-sol61",
+    "worktree": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session110-sol61-owned",
+    "locked": true,
+    "peer_E0": "UNACCEPTED_DIRTY_AT_SINGLE_READ_ONLY_INSPECTION; no peer source copied/built/modified",
+    "accepted_graph_base": 48,
+    "S110_nodes": 5,
+    "current_graph": 53,
+    "provisional_peer50_not_consumed": true
+  },
+  "tested_source": {
+    "implementation_freeze": "b4cd7a40",
+    "H1_commit": "37b33b619fe51585862c44154a5ac4d342200ddb",
+    "H1_root": "5f1136f5dd5fd47b9f454b337ff97ead69bc1e19",
+    "components": {
+      "groupimp/src/main/java": "d8573f647399f0987395c8ff9f35cd7c4428bf19",
+      "groupimp/src/test/java": "7c0480ea325cf084436f9315c776e558c61d48d7",
+      "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+      "tools/session110": "f66d8215d8a85a67cd808dc292249b7840f25177"
+    },
+    "preregistration_sha256": "baeb0c5893dd194cc93cdf1195397eb35aaf23fcb8b0c9c58a5192ab5693c2b2",
+    "repair_freeze_sha256": "2c61c5a1386f2e714e1b11d190820ae9536678eec043ece294bebc68fefe9834",
+    "files_changed_since_initial_freeze": [
+      "groupimp/src/main/java/mathematics/jordan/Session110Deformation.java"
+    ],
+    "current_file_bindings": {
+      "groupimp/src/main/java/mathematics/jordan/Session110Deformation.java": "6bec08795ceaf18cdc95e387aa015f23b0ed9a7ce271e03d13a7bcb619a003cd",
+      "groupimp/src/main/java/mathematics/jordan/Session110Normal.java": "1de4053d4ac51fc3acb29b3adac3a1de7c56ee7be11805dc09c943b52a16742b",
+      "groupimp/src/main/java/mathematics/jordan/Session110Polarization.java": "a4aaa717a397b32f32dda4abc53ada4f91508bcc4ed83b207c9695681cadedb1",
+      "groupimp/src/main/java/mathematics/jordan/Session110Velocity.java": "64b8bca44e3b5cbbde5f4510474d76584bf2005df12afd1031d456692ea44502",
+      "groupimp/src/main/java/mathematics/representation/SparseRationalSystem.java": "6be9e19f085de31b57c89ce495bbbade912c926b08a8de0b2840e6853f0eb734",
+      "groupimp/src/main/java/algebra/concrete/CCDRSession110Operations.java": "27150ecd58595354c1cdfd7ae20e793821f76f3bfa2ac708c268ebe154bdae8e",
+      "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": "a0d0d3041d652e1f90330923f925fd1229c8cb906aa0570d47146c3171c6521a",
+      "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": "d8cdc993fe850661c75de1e46a9ba73885d0eb320ac0fae9ef20fb58fdd9355f",
+      "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "34c3261124e2e2c524c1ddcf8711cb2eb5acffde0234932daa47caed3f3c583d",
+      "groupimp/src/test/java/mathematics/jordan/Session110PolarizationTest.java": "0eaa0383e89e5f4b0930e664b04ca8e55dda1e0f809c1a03e5a24469466ab809",
+      "tools/session110/independent110.py": "c94752b0d7ed4516834a6eccf097483d36e32fe6c08969645a82dc14a5b13053",
+      "docs/audit/session110/POLARIZATION_NORMAL_PROOF.md": "d8448b70c25079fc0fd151c89747aaf5db4be3013b15c9139ac7a365060b3b54",
+      "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342"
+    }
+  },
+  "toolchain": {
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "java": "Temurin17.0.21.1",
+    "maven": "3.9.11",
+    "m2": "/tmp/ccdr-java-toolchain/m2",
+    "build": "/tmp/ccdr-s110/build-H0",
+    "production_sources_compiled": 1134,
+    "test_sources_compiled": 408,
+    "repository_source_target": "1.8 under JDK17",
+    "warnings": [
+      "platform/default UTF8 encoding",
+      "Java8 bootstrap class path warning",
+      "existing deprecated/unchecked notes",
+      "existing Log4j2 SimpleLogger fallback"
+    ]
+  },
+  "gates": {
+    "maven_launches": 2,
+    "independent_invocations": 1,
+    "grouped_repairs": 1,
+    "H0": {
+      "status": "FAILED",
+      "java_reported_tests": 1,
+      "errors": 1,
+      "six_new_methods_executed": 0,
+      "independent": "NOT_RUN_NO_ELIGIBLE_EXPORT",
+      "receipt": "verification/FAILED_H0.json",
+      "correction": "FAILED_H0 compilation string says1133; actual immutable Maven log says1134 production sources,408 tests. This is a documentary counting correction, not a hidden execution."
+    },
+    "H1": {
+      "java": {
+        "status": "PASS",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "cases": [
+          {
+            "name": "allActualDiagonalEdgeNonedgeAndDegenerateBranches",
+            "state": "PASS"
+          },
+          {
+            "name": "actualDeterminantalComplexQuotientAndStabilizer",
+            "state": "PASS"
+          },
+          {
+            "name": "lateExistingOwnerVelocityConeUnitProjective",
+            "state": "PASS"
+          },
+          {
+            "name": "actualTypedPairingTensorAndCovariance",
+            "state": "PASS"
+          },
+          {
+            "name": "normalExactnessPeirceAndRescaling",
+            "state": "PASS"
+          },
+          {
+            "name": "normalPublicPathsParentsAndNoPhysicalSuccess",
+            "state": "PASS"
+          }
+        ],
+        "log_sha256": "9e92c2a1ee670859fc0e6e177e62fd9125f4d27bec453a6999567cea357d87a7",
+        "xml_sha256": "8414fe3b06ccf7c7e58fed3845528c046a41f23f6834af918a2449be4b88eb6d",
+        "actual_parent_checks": "NOT_SEPARATELY_COUNTED: private object-identity and public-transfer assertions are inside these Java methods, not inferred from JSON"
+      },
+      "independent": {
+        "status": "PASS",
+        "counts": {
+          "equations": 1117683,
+          "entry_comparisons": 381015,
+          "semantic_checks": 9,
+          "actual_parent_checks": 0
+        },
+        "scope": "S110 changed tensor/normal/determinantal constraints/action quotient only; no graded extension, reset, E0 or physical closure",
+        "failures": [],
+        "export_sha256": "adffec2558563e04f80cc64de3e15a7f1ec58c30b2a8f68958c33e78d85ddc41",
+        "profiles": [
+          {
+            "complex": 0,
+            "vertices": 4,
+            "ranks": [
+              9,
+              35,
+              19,
+              26,
+              16
+            ]
+          },
+          {
+            "complex": 1,
+            "vertices": 4,
+            "ranks": [
+              13,
+              31,
+              25,
+              20,
+              6
+            ]
+          },
+          {
+            "complex": 2,
+            "vertices": 4,
+            "ranks": [
+              9,
+              35,
+              27,
+              18,
+              8
+            ]
+          },
+          {
+            "complex": 3,
+            "vertices": 4,
+            "ranks": [
+              12,
+              32,
+              31,
+              14,
+              1
+            ]
+          },
+          {
+            "complex": 4,
+            "vertices": 6,
+            "ranks": [
+              22,
+              44,
+              39,
+              6,
+              5
+            ]
+          },
+          {
+            "complex": 5,
+            "vertices": 8,
+            "ranks": [
+              30,
+              58,
+              31,
+              14,
+              27
+            ]
+          },
+          {
+            "complex": 6,
+            "vertices": 7,
+            "ranks": [
+              18,
+              59,
+              19,
+              26,
+              40
+            ]
+          },
+          {
+            "complex": 7,
+            "vertices": 4,
+            "ranks": [
+              14,
+              30,
+              30,
+              15,
+              0
+            ]
+          },
+          {
+            "complex": 8,
+            "vertices": 7,
+            "ranks": [
+              26,
+              51,
+              37,
+              8,
+              14
+            ]
+          },
+          {
+            "complex": 9,
+            "vertices": 6,
+            "ranks": [
+              21,
+              45,
+              33,
+              12,
+              12
+            ]
+          },
+          {
+            "complex": 10,
+            "vertices": 4,
+            "ranks": [
+              6,
+              38,
+              33,
+              12,
+              5
+            ]
+          },
+          {
+            "complex": 11,
+            "vertices": 4,
+            "ranks": [
+              9,
+              35,
+              27,
+              18,
+              8
+            ]
+          },
+          {
+            "complex": 12,
+            "vertices": 3,
+            "ranks": [
+              6,
+              27,
+              19,
+              26,
+              8
+            ]
+          },
+          {
+            "complex": 13,
+            "vertices": 7,
+            "ranks": [
+              18,
+              59,
+              27,
+              18,
+              32
+            ]
+          },
+          {
+            "complex": 14,
+            "vertices": 4,
+            "ranks": [
+              15,
+              29,
+              29,
+              16,
+              0
+            ]
+          },
+          {
+            "complex": 15,
+            "vertices": 5,
+            "ranks": [
+              20,
+              35,
+              35,
+              10,
+              0
+            ]
+          }
+        ],
+        "catalog": {
+          "vertices": 81,
+          "edges": 129,
+          "nonedges": 53
+        },
+        "independent_actual_parent_scope": "0: object identities/public path are tested privately in Java, not inferred from JSON",
+        "unrun": [
+          "E0 category",
+          "new restriction arrow controls",
+          "graded pair/TKK extension",
+          "physical D map",
+          "native reset derivative",
+          "full historical suites"
+        ]
+      },
+      "source_repair": "Only rank-five annihilator image solve; source constraints, assertions and bounds unchanged."
+    },
+    "budget_exhausted": true,
+    "further_production_acceptance_runs": 0
+  },
+  "bindings": {
+    "export": {
+      "path": "verification/S110_EXPORTS_H1.json",
+      "sha256": "adffec2558563e04f80cc64de3e15a7f1ec58c30b2a8f68958c33e78d85ddc41",
+      "bytes": 2230322
+    },
+    "driver": {
+      "path": "tools/session110/independent110.py",
+      "sha256": "c94752b0d7ed4516834a6eccf097483d36e32fe6c08969645a82dc14a5b13053"
+    },
+    "proof": {
+      "path": "POLARIZATION_NORMAL_PROOF.md",
+      "sha256": "d8448b70c25079fc0fd151c89747aaf5db4be3013b15c9139ac7a365060b3b54"
+    },
+    "author": {
+      "path": "AUTHOR_DECISIONS_S110.json",
+      "sha256": "a0428940a6efc94e2ddb7a05dd99ff963e5be03539f297df2b26a59a23849043"
+    }
+  },
+  "bounds": {
+    "representation_max": 32,
+    "hom_variables": 40,
+    "generators_times_variables": 1800,
+    "max_local_tangent": [
+      16,
+      11
+    ],
+    "max_edge_map": [
+      19,
+      22
+    ]
+  },
+  "historical_receipts": {
+    "S109_D1": "6 Java;3276 equations/19522 entries/4 semantics/41 parent checks, separately bound old scope, NOT_RERUN_OR_POOLED",
+    "S109_C0_and_H0_H1_D0": "Retained old records, not current acceptance"
+  },
+  "unrun": [
+    "baseline/full suite/CI/push",
+    "historical990 brackets/Schur/scalar/family cohorts",
+    "three modified legacy graph-count methods (constants updated, new same-owner public test replaces their affected discovery slice in this gate)",
+    "E0 full category/naturality",
+    "new specialized restriction arrow public/independent controls",
+    "new incidence adjoint square controls",
+    "Jordan-pair/Clifford/TKK external graded coefficients and bracket equations",
+    "physical source-D full support/nonzero pullbacks",
+    "source-selected physical family representation/comparison",
+    "native reset/pre-post residual/derivative quotient adapter",
+    "native state/evolution/trigger/spatial leaf/timing/compactification/event-matter maps"
+  ],
+  "capacity": {
+    "quota_count_before_final_gate": 16610,
+    "build_expansion": "isolated /tmp only",
+    "losslessly_packed_in_original_main": [
+      "docs/audit/evidence/task054",
+      "docs/audit/evidence/task055",
+      "docs/audit/evidence/task056",
+      "docs/audit/evidence/task061",
+      "docs/audit/evidence/task066"
+    ],
+    "archive_destination": "Each corresponding adjacent .zip; no content discarded, no peers altered."
+  },
+  "next_task": "T9137",
+  "delivery_binding_note": "External verification/handoff add final docs-only commit and source archive binding after packaging; no executable change or extra acceptance gate."
+}

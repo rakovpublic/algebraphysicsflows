@@ -1,0 +1,31 @@
+{
+  "epoch": "H0",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/ccdr-s110/build-H0",
+    "-Ds110.exports=/tmp/ccdr-s110/exports-H0",
+    "-Dtest=Session110PolarizationTest",
+    "-DargLine=-Xmx2048m",
+    "test"
+  ],
+  "start": "2026-12-27T08:26:38.581316+00:00",
+  "source_commit": "b4cd7a40",
+  "exit": 1,
+  "end": "2026-12-27T08:31:42.115956+00:00",
+  "status": "FAILED",
+  "compilation": "PASS:1133 production and408 test sources compiled; fixture error before six methods",
+  "java": {
+    "reported_tests": 1,
+    "failures": 0,
+    "errors": 1,
+    "skipped": 0,
+    "six_new_methods_executed": 0
+  },
+  "failure": "Qi.solve requires full-column-rank; annihilatorVariation passed rank5 16x10 A",
+  "independent": "NOT_RUN: no eligible complete export",
+  "log_sha256": "e19f98bd3f21ae74c8dbd64984d92284ade7070163c774c3ce9c600b8506b63c",
+  "preservation": "Original immutable log and build report remain in /tmp/ccdr-s110; compact failure receipt committed, no build output archived."
+}

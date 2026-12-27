@@ -1,0 +1,110 @@
+{
+  "session": 110,
+  "status": "STATIC_FREEZE_UNVERIFIED",
+  "utc": "2026-12-27T08:25:48.531728+00:00",
+  "base_commit": "eab32d297e3a92ef184536c0a079a650ad73dca1",
+  "base_root": "d21e8f4950f29e46894cab85b420d70e420f9a28",
+  "branch": "session110-sol61",
+  "pending_E0": "Peer dirty/unaccepted at single inspection; no copied peer source or provisional counts; accepted graph48 extended by5 S110 maps.",
+  "working_base": [
+    "PR-B89/B89_scoped",
+    "B88-A[I86]",
+    "native bi-Cayley/Clifford model",
+    "actual U86-BLD complexes",
+    "X10/X22[I86]/X23b[I86]",
+    "X23a VariantA author interpolation",
+    "X_TENSOR_alg=C0(K;S+) [I88]",
+    "supplied oriented A1",
+    "formal HC_P7"
+  ],
+  "new_routes": [
+    "Fock polarization and local-scheme normal sequence; physical D arrow absent",
+    "rank-seven determinantal incidence tangent/source action quotient; physical family category absent",
+    "existing Jordan/TKK graded extension inspected but NOT IMPLEMENTED",
+    "internal velocity constraint only; source-state/reset/spatial identification absent"
+  ],
+  "pre_freeze_execution": "No compilation, tests, checkers or acceptance drivers. Java/Maven version inspection only.",
+  "gate_limits": {
+    "maven": 1,
+    "combined_independent_semantic": 1,
+    "grouped_affected_repair": 1
+  },
+  "focused_tests": [
+    "Session110PolarizationTest (6 methods)"
+  ],
+  "unrun": [
+    "Historical990 brackets/Schur/family/scalar cohorts",
+    "Full suite/baseline/CI/push",
+    "E0 category",
+    "new restriction-map control",
+    "graded extension coefficients/brackets",
+    "native reset compatibility/physical source arrows"
+  ],
+  "bounds": {
+    "representation_max": 32,
+    "hom_variables": 40,
+    "generators_times_variables": 1800,
+    "max_local_tangent": [
+      16,
+      11
+    ],
+    "max_edge_map": [
+      19,
+      22
+    ]
+  },
+  "files": {
+    "groupimp/src/main/java/mathematics/jordan/Session110Deformation.java": {
+      "sha256": "64eaa1eb774dc45c25c7dacc31dc192626d2352487bb5de7bb8bde37104cc178",
+      "bytes": 12135
+    },
+    "groupimp/src/main/java/mathematics/jordan/Session110Normal.java": {
+      "sha256": "1de4053d4ac51fc3acb29b3adac3a1de7c56ee7be11805dc09c943b52a16742b",
+      "bytes": 5677
+    },
+    "groupimp/src/main/java/mathematics/jordan/Session110Polarization.java": {
+      "sha256": "a4aaa717a397b32f32dda4abc53ada4f91508bcc4ed83b207c9695681cadedb1",
+      "bytes": 6860
+    },
+    "groupimp/src/main/java/mathematics/jordan/Session110Velocity.java": {
+      "sha256": "64b8bca44e3b5cbbde5f4510474d76584bf2005df12afd1031d456692ea44502",
+      "bytes": 2613
+    },
+    "groupimp/src/main/java/mathematics/representation/SparseRationalSystem.java": {
+      "sha256": "6be9e19f085de31b57c89ce495bbbade912c926b08a8de0b2840e6853f0eb734",
+      "bytes": 7820
+    },
+    "groupimp/src/main/java/algebra/concrete/CCDRSession110Operations.java": {
+      "sha256": "27150ecd58595354c1cdfd7ae20e793821f76f3bfa2ac708c268ebe154bdae8e",
+      "bytes": 4397
+    },
+    "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": {
+      "sha256": "a0d0d3041d652e1f90330923f925fd1229c8cb906aa0570d47146c3171c6521a",
+      "bytes": 32848
+    },
+    "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": {
+      "sha256": "d8cdc993fe850661c75de1e46a9ba73885d0eb320ac0fae9ef20fb58fdd9355f",
+      "bytes": 30045
+    },
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": {
+      "sha256": "34c3261124e2e2c524c1ddcf8711cb2eb5acffde0234932daa47caed3f3c583d",
+      "bytes": 23652
+    },
+    "groupimp/src/test/java/mathematics/jordan/Session110PolarizationTest.java": {
+      "sha256": "0eaa0383e89e5f4b0930e664b04ca8e55dda1e0f809c1a03e5a24469466ab809",
+      "bytes": 11431
+    },
+    "tools/session110/independent110.py": {
+      "sha256": "c94752b0d7ed4516834a6eccf097483d36e32fe6c08969645a82dc14a5b13053",
+      "bytes": 11068
+    },
+    "docs/audit/session110/POLARIZATION_NORMAL_PROOF.md": {
+      "sha256": "d8448b70c25079fc0fd151c89747aaf5db4be3013b15c9139ac7a365060b3b54",
+      "bytes": 14093
+    },
+    "groupimp/pom.xml": {
+      "sha256": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+      "bytes": 1642
+    }
+  }
+}

@@ -74,6 +74,24 @@ public final class SparseRationalSystem implements Serializable {
         }
         return false;
     }
+    /** Canonical representative modulo the stored row space, using the SAME exact echelon.
+     * Free columns are retained; pivot columns are eliminated in increasing order. */
+    public Map<Integer,Rational> remainder(Map<Integer,Rational> vector) {
+        TreeMap<Integer,Rational> out=new TreeMap<>();
+        for(Map.Entry<Integer,Rational> e:vector.entrySet()) {
+            if(e.getKey()<0||e.getKey()>=width) throw MathFailure.invalid("Vector column out of range");
+            if(e.getValue().signum()!=0) out.put(e.getKey(),e.getValue());
+        }
+        List<Integer> order=new ArrayList<>(pivots.keySet()); Collections.sort(order);
+        for(int pc:order) {
+            Rational f=out.get(pc); if(f==null) continue; Row p=pivots.get(pc);
+            for(int i=0;i<p.c.length;i++) {
+                Rational q=out.getOrDefault(p.c[i],Rational.ZERO).subtract(f.multiply(p.v[i]));
+                if(q.signum()==0) out.remove(p.c[i]); else out.put(p.c[i],q);
+            }
+        }
+        return Collections.unmodifiableMap(out);
+    }
     /** Exact nullspace basis, one vector per free column, in increasing free-column order. */
     public List<Map<Integer,Rational>> sparseNullspace() {
         List<Integer> pivotColumns=new ArrayList<>(pivots.keySet()); Collections.sort(pivotColumns,Collections.reverseOrder());

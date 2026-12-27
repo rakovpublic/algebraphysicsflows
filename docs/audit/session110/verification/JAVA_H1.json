@@ -1,0 +1,65 @@
+{
+  "source_commit": "37b33b619fe51585862c44154a5ac4d342200ddb",
+  "source_root": "5f1136f5dd5fd47b9f454b337ff97ead69bc1e19",
+  "components": {
+    "groupimp/src/main/java": "d8573f647399f0987395c8ff9f35cd7c4428bf19",
+    "groupimp/src/test/java": "7c0480ea325cf084436f9315c776e558c61d48d7",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session110": "f66d8215d8a85a67cd808dc292249b7840f25177"
+  },
+  "java": {
+    "status": "PASS",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "cases": [
+      {
+        "name": "allActualDiagonalEdgeNonedgeAndDegenerateBranches",
+        "state": "PASS"
+      },
+      {
+        "name": "actualDeterminantalComplexQuotientAndStabilizer",
+        "state": "PASS"
+      },
+      {
+        "name": "lateExistingOwnerVelocityConeUnitProjective",
+        "state": "PASS"
+      },
+      {
+        "name": "actualTypedPairingTensorAndCovariance",
+        "state": "PASS"
+      },
+      {
+        "name": "normalExactnessPeirceAndRescaling",
+        "state": "PASS"
+      },
+      {
+        "name": "normalPublicPathsParentsAndNoPhysicalSuccess",
+        "state": "PASS"
+      }
+    ],
+    "log_sha256": "9e92c2a1ee670859fc0e6e177e62fd9125f4d27bec453a6999567cea357d87a7",
+    "xml_sha256": "8414fe3b06ccf7c7e58fed3845528c046a41f23f6834af918a2449be4b88eb6d",
+    "actual_parent_checks": "NOT_SEPARATELY_COUNTED: private object-identity and public-transfer assertions are inside these Java methods, not inferred from JSON"
+  },
+  "launcher": {
+    "epoch": "H1",
+    "command": [
+      "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+      "-o",
+      "-B",
+      "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+      "-Ds101.build.directory=/tmp/ccdr-s110/build-H0",
+      "-Ds110.exports=/tmp/ccdr-s110/exports-H1",
+      "-Dtest=Session110PolarizationTest",
+      "-DargLine=-Xmx2048m",
+      "test"
+    ],
+    "start": "2026-12-27T08:33:02.904244+00:00",
+    "source_commit": "REPAIR_H1_COMMIT",
+    "exit": 0,
+    "end": "2026-12-27T08:40:19.367143+00:00"
+  },
+  "launcher_binding_correction": "REPAIR_H1_COMMIT in scratch launcher denotes exact owned37b33b619fe51585862c44154a5ac4d342200ddb, authenticated by component identities here."
+}
