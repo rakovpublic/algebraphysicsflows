@@ -1,0 +1,23 @@
+{
+  "epoch": "F0",
+  "command": [
+    "python3",
+    "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/tools/session111/source_reduction111.py",
+    "--source",
+    "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned",
+    "--export",
+    "/tmp/ccdr-s111-f/exports-F0/S111_SOURCE_REDUCTION.json",
+    "--freeze",
+    "/tmp/s111-f/freeze-F0.json",
+    "--receipt",
+    "/tmp/ccdr-s111-f/independent-F0.json"
+  ],
+  "source_commit": "a1722b7c13bd5d120c947e458a24ceddf9d04b39",
+  "start": "2026-12-27T13:42:47.147964+00:00",
+  "exit": -15,
+  "end": "2026-12-27T14:14:35.923879+00:00",
+  "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "status": "INTERRUPTED_NO_MATHEMATICAL_VERDICT",
+  "reason": "Agent stopped slow symbolic F0 run after over30 minutes; SIGINT ignored, SIGTERM exit-15. No final checker receipt or partial counts claimed.",
+  "production_or_test_changes": false
+}

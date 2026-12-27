@@ -1,4 +1,6 @@
-# Session111 E continuation — implemented, compilation blocked
+# Historical E111 continuation — compilation blocked at E delivery
+
+**For the separately repaired and accepted F111 snapshot, read `SESSION111_VERIFICATION_F111.md`.** This report retains the original E failures and unexecuted status at that epoch; the original E111 ZIP remains unchanged and compile-failing.
 
 ## Current verdict
 

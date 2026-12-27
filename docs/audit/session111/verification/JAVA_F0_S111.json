@@ -1,0 +1,149 @@
+{
+  "status": "PASS",
+  "tests": 23,
+  "passed": 23,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "classes": [
+    {
+      "class": "mathematics.jordan.Session111CompletionTest",
+      "methods": [
+        {
+          "name": "aActualNativeDegreeOneAndDegenerateStrata",
+          "status": "PASS"
+        },
+        {
+          "name": "bActualNativeDegreeThreeAndRadicalRationalDescent",
+          "status": "PASS"
+        },
+        {
+          "name": "cCompleteBroaderMixedNativeMaps",
+          "status": "PASS"
+        },
+        {
+          "name": "dAllFreeCentralCoefficientsBothActionsAndDeltaRelations",
+          "status": "PASS"
+        },
+        {
+          "name": "eActualIntegratedGroupsOrbitsAndImageQuotients",
+          "status": "PASS"
+        },
+        {
+          "name": "fActualSignedAntilinearSourceAndTargetImageReversal",
+          "status": "PASS"
+        },
+        {
+          "name": "gExistingOwnersTypedFailuresAndNoPhysicalPromotions",
+          "status": "PASS"
+        }
+      ],
+      "xml_sha256": "c0315d300e2976cb09e221f0039f59e4aa6d614470ddc3138670fbf04d479a64"
+    },
+    {
+      "class": "mathematics.jordan.Session111SourceInteractionTest",
+      "methods": [
+        {
+          "name": "aDerivedFullFirstOrderAdmissionAndNativeSymmetry",
+          "status": "PASS"
+        },
+        {
+          "name": "bActualFull282MorphismAndCompleteScalarImage",
+          "status": "PASS"
+        },
+        {
+          "name": "cNativeSpin10CounterWitnessNoSilentProjection",
+          "status": "PASS"
+        },
+        {
+          "name": "dSymmetricFamilySpurionCongruenceAndAllZeroStrata",
+          "status": "PASS"
+        },
+        {
+          "name": "eSameOwnerImmutabilityAndUnsupportedInputs",
+          "status": "PASS"
+        }
+      ],
+      "xml_sha256": "0a65319b34bef5deac043911e9c8208388315ee2759b1648ca5431eba4d44ed1"
+    },
+    {
+      "class": "mathematics.jordan.Session111SourceReductionTest",
+      "methods": [
+        {
+          "name": "aCompleteNativeRayAndFramedJointAlgebras",
+          "status": "PASS"
+        },
+        {
+          "name": "bIntrinsicQuaternionColourAndPrimitiveGlobalKernel",
+          "status": "PASS"
+        },
+        {
+          "name": "cActualNativeSpinArrowTransportsTheExistingLift",
+          "status": "PASS"
+        },
+        {
+          "name": "dGenuinelyComposableNoncommutingWordAndInverse",
+          "status": "PASS"
+        },
+        {
+          "name": "eSameOwnerTypedFailuresImmutabilityAndNoAdoption",
+          "status": "PASS"
+        }
+      ],
+      "xml_sha256": "496894852ed0844b899f05c3498f90ceda4144576cc3a687814f4404634f53e5"
+    },
+    {
+      "class": "mathematics.jordan.Session111TargetGradesTest",
+      "methods": [
+        {
+          "name": "exactCenterAndDistinctCentralizers",
+          "status": "PASS"
+        },
+        {
+          "name": "realPublicArchitectureAndPrivateIdentityControls",
+          "status": "PASS"
+        },
+        {
+          "name": "integratedMixedInclusionsRetainEveryBracketAndEigenvalue",
+          "status": "PASS"
+        },
+        {
+          "name": "allHomSpacesChiralityAndExactReconstruction",
+          "status": "PASS"
+        },
+        {
+          "name": "fullTargetBracketsPairingAndReversal",
+          "status": "PASS"
+        },
+        {
+          "name": "completeIntegerGradingAndActualModuleSupports",
+          "status": "PASS"
+        }
+      ],
+      "xml_sha256": "eac6df65e3bd570da42cc462b97ecce34530c79ee089c61d3201a8460c972968"
+    }
+  ],
+  "run": {
+    "epoch": "F0",
+    "command": [
+      "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+      "-o",
+      "-B",
+      "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+      "-Ds101.build.directory=/tmp/ccdr-s111-f/build-F0",
+      "-Ds111.exports=/tmp/ccdr-s111-f/exports-F0",
+      "-Dtest=Session111CompletionTest,Session111SourceInteractionTest,Session111SourceReductionTest,Session111TargetGradesTest",
+      "-DargLine=-Xmx2048m",
+      "test"
+    ],
+    "source_commit": "a1722b7c13bd5d120c947e458a24ceddf9d04b39",
+    "start": "2026-12-27T13:35:20.149240+00:00",
+    "exit": 0,
+    "end": "2026-12-27T13:42:27.782874+00:00",
+    "log_sha256": "254cea80783233eac55c140a0cafe06716eb24f516a001f8fb3c4ed8ed319965"
+  },
+  "compiled_sources": [
+    "1143",
+    "413"
+  ]
+}

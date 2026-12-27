@@ -1,20 +1,34 @@
 {
   "session": 111,
-  "overall": "E111_IMPLEMENTED_UNVERIFIED_COMPILE_BLOCKED",
-  "software_acceptance": "FAILED",
-  "full_native_structural_SM_derived": false,
-  "entry_verified_commit": "5ac521f31be1c225c87258f8f46e1e0002594d04",
-  "static_implementation_commit": "e1f85aa0",
-  "sole_syntax_repair_commit": "d9681e78ba12b74dbb152fec940e4aaf8c5f3042",
-  "last_failed_compile_launch_commit": "1a1ecc566c2b3d00dd004ecb934edbe41b3013cc",
-  "last_failed_compile_components": {
-    "groupimp/src/main/java": "462c652254c4cc6406dc3328d130a814ddff187a",
-    "groupimp/src/test/java": "2d5cdcda3ec8c76158448d6e1dac93278b4bbd09",
-    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
-    "tools/session111": "ed85f2f88005fba2f8a59bd571ea16d2c30a2622"
+  "overall": "CORRECTED_F111_VERIFIED_ORIGINAL_E111_REMAINS_FAILED",
+  "software_acceptance": "PASS",
+  "original_archive_software_acceptance": "FAILED_AS_DELIVERED",
+  "original_archive_as_is": {
+    "original_archive": "co-scientist-outputs/Session 111 comparison - S106 target-grade branch equations/SESSION111_SOURCE_E111_UNVERIFIED.zip",
+    "sha256": "4b13e3f488933c28e72d97a9718c86367a2ab49f667c1b466573048efbebc5c7",
+    "bytes": 6749664,
+    "entries": 1748,
+    "CRC_bad_member": null,
+    "git_archive_reproduced_sha256": "4b13e3f488933c28e72d97a9718c86367a2ab49f667c1b466573048efbebc5c7",
+    "exact_entry_commit": "7d97c6cbe3fb4033c6ba4bbfbdd07c351c1c24a9",
+    "source_bound": true,
+    "as_is_software_status": "FAILED_E1_MAIN_COMPILE_KNOWN_INCOMPATIBLE_ADAPTER",
+    "original_modified": false
   },
+  "full_native_structural_SM_derived": false,
+  "all_original_physical_requirements_closed": false,
+  "localized_production_repair_commit": "3eb617a28664ac218c20d9e74fc0991b4881a7c5",
+  "java_F0_launch_commit": "a1722b7c13bd5d120c947e458a24ceddf9d04b39",
+  "independent_F1_repair_commit": "0c49938ae3309e3bd79690daf18fa83890f2bbf2",
+  "independent_F1_launch_commit": "7acbe9683968246f7ed5fdcf42e7011ed479167c",
+  "java_tested_components": {
+    "groupimp/src/main/java": "8a1671ba7dc82d286dd7a5e94319b9cf5b436750",
+    "groupimp/src/test/java": "2d5cdcda3ec8c76158448d6e1dac93278b4bbd09",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce"
+  },
+  "independent_tested_tools_component": "e881107ef138a0606de304643807506a6a68e5bc",
   "frozen_files_sha256": {
-    "groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java": "4f68c463628e82730bd50dc4096e9165f96c9fdc563ae0f030325adf9bac2823",
+    "groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java": "448591fc00cc8df122342c1ab12147d6e87d1bae391eac4d9c451b781624f9d8",
     "groupimp/src/main/java/mathematics/jordan/Session111SourceInteraction.java": "f4a8130638879d8534bc2a164157dd0ce508fe5519cf941f6cc05aa77a200887",
     "groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java": "0631563e0fc9909dd60d8f39945cb4e5dae8bac7f41f39b2dc2efff0412c0cc5",
     "groupimp/src/main/java/mathematics/jordan/Session110Polarization.java": "a4aaa717a397b32f32dda4abc53ada4f91508bcc4ed83b207c9695681cadedb1",
@@ -31,143 +45,266 @@
     "groupimp/src/test/java/mathematics/jordan/Session111TargetGradesTest.java": "0d96c4d9140cba6b3156f9535444868a7bfe50581c20a7b0336895a72de84bd1",
     "groupimp/src/test/resources/session108/C3_FROZEN_BASIS_POST_C3.tsv": "874b86717a904408b9e4ca5adaeecbca079a78755a94bce45c03d433b868a50c",
     "groupimp/src/test/resources/session108/C3_ORBIT_FACTORS_POST_C3.tsv": "83497066ca3a7708b19b3c6ea67c5f1057312e8416d3378149a1c6de52a2e176",
-    "tools/session111/source_reduction111.py": "38ed0f908b2217efe4be4d26cb3472922a80b84448eb2a2052b0b52d481d1085",
+    "tools/session111/source_reduction111.py": "1f1d31b52e268266e2857cb5a4105e4fba897a1b0986562cbc9c1cf3a84c4edf",
     "tools/session111/source_interaction111.py": "66152c4d6cc3911e4670494079c7f7dedeb129adc2348297e90b3471c79d4abf",
     "tools/session111/native111.py": "81707a4a8f3f2553ebeb2cce30138a8d28e16e9fa42101fb526c6f3d8cc66d7e",
     "docs/audit/session111/SOURCE_REDUCTION_PROOF_E111.md": "a4d502eae80aa76cfa96406cb3e964d1f81cbebf373b7ef6825df5a298b2a2b9",
     "docs/audit/session111/EXTENDED_SCOPE_E111.json": "4a0ad42878f180f47b35326a07f332a901d64914d3ce452d3e937e26ec246029",
-    "docs/audit/session111/AUTHOR_DECISIONS_S111.json": "ebd5baf9856874d2b4ed2b42361dce439703e0169ef9d4a8b762e4913d74e546"
+    "docs/audit/session111/AUTHOR_DECISIONS_S111.json": "ebd5baf9856874d2b4ed2b42361dce439703e0169ef9d4a8b762e4913d74e546",
+    "docs/audit/session111/F111_VERIFICATION_SCOPE.json": "57c422f2c7fe39525f96f504ac9910fbf50ecc9dc5c1457229679d2e023b507d"
   },
-  "java_runs": {
-    "E0": {
-      "epoch": "E0",
+  "java": {
+    "status": "PASS",
+    "tests": 23,
+    "passed": 23,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "classes": [
+      {
+        "class": "mathematics.jordan.Session111CompletionTest",
+        "methods": [
+          {
+            "name": "aActualNativeDegreeOneAndDegenerateStrata",
+            "status": "PASS"
+          },
+          {
+            "name": "bActualNativeDegreeThreeAndRadicalRationalDescent",
+            "status": "PASS"
+          },
+          {
+            "name": "cCompleteBroaderMixedNativeMaps",
+            "status": "PASS"
+          },
+          {
+            "name": "dAllFreeCentralCoefficientsBothActionsAndDeltaRelations",
+            "status": "PASS"
+          },
+          {
+            "name": "eActualIntegratedGroupsOrbitsAndImageQuotients",
+            "status": "PASS"
+          },
+          {
+            "name": "fActualSignedAntilinearSourceAndTargetImageReversal",
+            "status": "PASS"
+          },
+          {
+            "name": "gExistingOwnersTypedFailuresAndNoPhysicalPromotions",
+            "status": "PASS"
+          }
+        ],
+        "xml_sha256": "c0315d300e2976cb09e221f0039f59e4aa6d614470ddc3138670fbf04d479a64"
+      },
+      {
+        "class": "mathematics.jordan.Session111SourceInteractionTest",
+        "methods": [
+          {
+            "name": "aDerivedFullFirstOrderAdmissionAndNativeSymmetry",
+            "status": "PASS"
+          },
+          {
+            "name": "bActualFull282MorphismAndCompleteScalarImage",
+            "status": "PASS"
+          },
+          {
+            "name": "cNativeSpin10CounterWitnessNoSilentProjection",
+            "status": "PASS"
+          },
+          {
+            "name": "dSymmetricFamilySpurionCongruenceAndAllZeroStrata",
+            "status": "PASS"
+          },
+          {
+            "name": "eSameOwnerImmutabilityAndUnsupportedInputs",
+            "status": "PASS"
+          }
+        ],
+        "xml_sha256": "0a65319b34bef5deac043911e9c8208388315ee2759b1648ca5431eba4d44ed1"
+      },
+      {
+        "class": "mathematics.jordan.Session111SourceReductionTest",
+        "methods": [
+          {
+            "name": "aCompleteNativeRayAndFramedJointAlgebras",
+            "status": "PASS"
+          },
+          {
+            "name": "bIntrinsicQuaternionColourAndPrimitiveGlobalKernel",
+            "status": "PASS"
+          },
+          {
+            "name": "cActualNativeSpinArrowTransportsTheExistingLift",
+            "status": "PASS"
+          },
+          {
+            "name": "dGenuinelyComposableNoncommutingWordAndInverse",
+            "status": "PASS"
+          },
+          {
+            "name": "eSameOwnerTypedFailuresImmutabilityAndNoAdoption",
+            "status": "PASS"
+          }
+        ],
+        "xml_sha256": "496894852ed0844b899f05c3498f90ceda4144576cc3a687814f4404634f53e5"
+      },
+      {
+        "class": "mathematics.jordan.Session111TargetGradesTest",
+        "methods": [
+          {
+            "name": "exactCenterAndDistinctCentralizers",
+            "status": "PASS"
+          },
+          {
+            "name": "realPublicArchitectureAndPrivateIdentityControls",
+            "status": "PASS"
+          },
+          {
+            "name": "integratedMixedInclusionsRetainEveryBracketAndEigenvalue",
+            "status": "PASS"
+          },
+          {
+            "name": "allHomSpacesChiralityAndExactReconstruction",
+            "status": "PASS"
+          },
+          {
+            "name": "fullTargetBracketsPairingAndReversal",
+            "status": "PASS"
+          },
+          {
+            "name": "completeIntegerGradingAndActualModuleSupports",
+            "status": "PASS"
+          }
+        ],
+        "xml_sha256": "eac6df65e3bd570da42cc462b97ecce34530c79ee089c61d3201a8460c972968"
+      }
+    ],
+    "run": {
+      "epoch": "F0",
       "command": [
         "/tmp/ccdr-java-toolchain/maven/bin/mvn",
         "-o",
         "-B",
         "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
-        "-Ds101.build.directory=/tmp/ccdr-s111-e/build-E0",
-        "-Ds111.exports=/tmp/ccdr-s111-e/exports-E0",
+        "-Ds101.build.directory=/tmp/ccdr-s111-f/build-F0",
+        "-Ds111.exports=/tmp/ccdr-s111-f/exports-F0",
         "-Dtest=Session111CompletionTest,Session111SourceInteractionTest,Session111SourceReductionTest,Session111TargetGradesTest",
         "-DargLine=-Xmx2048m",
         "test"
       ],
-      "source_commit": "9be46de5529c472014fe18cd7875ce82c871d0bf",
-      "start": "2026-12-27T12:59:32.177488+00:00",
-      "scope": "23 directly affected S111 methods; no broad old suite",
-      "exit": 1,
-      "end": "2026-12-27T13:03:52.061721+00:00",
-      "log_sha256": "61865467dcafe68e59958364c91f0534e2d558248d212fcf036e643c27bcf95f",
-      "status": "COMPILE_FAILED_BEFORE_TESTS",
-      "tests_executed": 0,
-      "test_compilation_reached": false,
-      "diagnostics": [
-        "[ERROR] COMPILATION ERROR : ",
-        "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java:[52,1046] not a statement",
-        "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java:[52,1052] ';' expected",
-        "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project groupimp: Compilation failure: Compilation failure: ",
-        "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java:[52,1046] not a statement",
-        "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java:[52,1052] ';' expected",
-        "[ERROR] -> [Help 1]",
-        "[ERROR] ",
-        "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
-        "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
-        "[ERROR] ",
-        "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
-        "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
-      ]
+      "source_commit": "a1722b7c13bd5d120c947e458a24ceddf9d04b39",
+      "start": "2026-12-27T13:35:20.149240+00:00",
+      "exit": 0,
+      "end": "2026-12-27T13:42:27.782874+00:00",
+      "log_sha256": "254cea80783233eac55c140a0cafe06716eb24f516a001f8fb3c4ed8ed319965"
     },
-    "E1": {
-      "epoch": "E1",
-      "command": [
-        "/tmp/ccdr-java-toolchain/maven/bin/mvn",
-        "-o",
-        "-B",
-        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
-        "-Ds101.build.directory=/tmp/ccdr-s111-e/build-E0",
-        "-Ds111.exports=/tmp/ccdr-s111-e/exports-E1",
-        "-Dtest=Session111CompletionTest,Session111SourceInteractionTest,Session111SourceReductionTest,Session111TargetGradesTest",
-        "-DargLine=-Xmx2048m",
-        "test"
-      ],
-      "source_commit": "1a1ecc566c2b3d00dd004ecb934edbe41b3013cc",
-      "start": "2026-12-27T13:06:23.191532+00:00",
-      "scope": "23 directly affected S111 methods; no broad old suite",
-      "exit": 1,
-      "end": "2026-12-27T13:10:49.009093+00:00",
-      "log_sha256": "9ab017a3ec5160ee10946c08f47232f4f85ececa78a2b132c5c1b564f5f18498",
-      "status": "COMPILE_FAILED_BEFORE_TESTS",
-      "tests_executed": 0,
-      "test_compilation_reached": false,
-      "diagnostics": [
-        "[ERROR] COMPILATION ERROR : ",
-        "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java:[60,166] incompatible types: mathematics.linear.RationalMatrix cannot be converted to mathematics.numbers.Rational[][]",
-        "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project groupimp: Compilation failure",
-        "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java:[60,166] incompatible types: mathematics.linear.RationalMatrix cannot be converted to mathematics.numbers.Rational[][]",
-        "[ERROR] -> [Help 1]",
-        "[ERROR] ",
-        "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
-        "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
-        "[ERROR] ",
-        "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
-        "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
-      ]
-    }
+    "compiled_sources": [
+      "1143",
+      "413"
+    ]
   },
-  "tests_planned": 23,
-  "tests_executed": 0,
-  "tests_passed": 0,
   "independent": {
-    "status": "NOT_RUN",
-    "reason": "Main Java compilation failed in E0 and E1; no source-reduction export produced. No independent invocation launched.",
-    "invocations": 0,
-    "matrix_identities": 0,
-    "entry_comparisons": 0,
-    "private_parent_checks": 0,
-    "control_sha256": "38ed0f908b2217efe4be4d26cb3472922a80b84448eb2a2052b0b52d481d1085"
+    "status": "PASS",
+    "counts": {
+      "identities": 2881,
+      "entries": 2760347,
+      "assertions": 5858,
+      "labelled_transport_squares": 2304,
+      "private_parent_checks": 0
+    },
+    "native_framed_joint_dimension": 12,
+    "native_ray_joint_dimension": 13,
+    "intrinsic_quaternion_real_dimension": 4,
+    "weak_colour_complex_ranks": [
+      2,
+      3
+    ],
+    "primitive_weights": [
+      3,
+      -2
+    ],
+    "connected_framed_global_kernel_order": 6,
+    "arrows": 4,
+    "scope": "actual framed/ray native joint reduction and supplied-lift Spin transport; NO independent source-plane/phase/P7/family/Weyl/full native SM selection",
+    "export_sha256": "e020e04b3bf582680df1badcddc1984109a50305f0e163cdc4c416559af4b75a"
+  },
+  "independent_run": {
+    "epoch": "F1",
+    "command": [
+      "python3",
+      "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned/tools/session111/source_reduction111.py",
+      "--source",
+      "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session111-sol61-owned",
+      "--export",
+      "/tmp/ccdr-s111-f/exports-F0/S111_SOURCE_REDUCTION.json",
+      "--freeze",
+      "/tmp/s111-f/freeze-F1.json",
+      "--receipt",
+      "/tmp/ccdr-s111-f/independent-F1.json"
+    ],
+    "source_commit": "7acbe9683968246f7ed5fdcf42e7011ed479167c",
+    "start": "2026-12-27T14:17:15.873560+00:00",
+    "exit": 0,
+    "end": "2026-12-27T14:18:02.852006+00:00",
+    "log_sha256": "38011e027771198cc3c18131d20f680a49f0e6a914837f7e8e3bd6ce84d4784b"
   },
   "gate_usage": {
-    "maven_invocations": 2,
-    "grouped_repairs": 1,
-    "independent_invocations": 0,
-    "remaining_repairs": 0,
-    "new_acceptance_waves_authorized_by_record": 0
+    "maven_invocations": 1,
+    "independent_invocations": 2,
+    "grouped_F1_repairs": 1,
+    "production_changes_after_Java_F0": 0,
+    "test_resource_changes_after_Java_F0": 0,
+    "Maven_reruns": 0,
+    "remaining_repairs": 0
   },
-  "localized_remaining_error": {
-    "path": "groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java",
-    "line": 60,
-    "method": "toComplex(List<RationalMatrix>)",
-    "actual": "Qi.fromRational(v) expects Rational[][], given RationalMatrix",
-    "available_existing_adapter": "Session107FluctuationMap.realMatrix(v)",
-    "correction_applied_after_failed_E1": false
+  "interrupted_F0": "INTERRUPTED_NO_MATHEMATICAL_VERDICT after over30min; no partial counts claimed; receipt retained",
+  "F1_repair": "Verifier only: canonical sparse exact Gaussian arithmetic, cached invariant inverses/progress; all2304 labelled equations and four arrows retained. No mathematical requirement changed.",
+  "current_checked_native_scope": {
+    "native_framed_joint_dimension": 12,
+    "native_ray_joint_dimension": 13,
+    "intrinsic_quaternion_real_dimension": 4,
+    "source_complex_factor_ranks": [
+      2,
+      3
+    ],
+    "primitive_weights": [
+      3,
+      -2
+    ],
+    "connected_framed_cover_kernel_order": 6,
+    "full_fermion_gauge_compared": true,
+    "actual_existing_operator_Frame_used": true,
+    "all_ten_raw_columns_checked": true,
+    "whole_family_operator_checked": true,
+    "actual_preceding_arrow_parent_controls": "Java PASS; independent numeric cocycle PASS, no private identity claims",
+    "source_plane_independently_selected": false,
+    "native_phase_framing_physically_derived": false
   },
-  "new_implementation_claims": "STATIC_ONLY: native ray/framed joint equations, actual gauge comparison, intrinsic quaternion/colour factors, central weights/cover kernel, native Spin/whole-operator/family transport and composable arrows using existing Frame. New numerical assertions NOT EXECUTED.",
-  "previous_verified_delivery": {
-    "commit": "5ac521f31be1c225c87258f8f46e1e0002594d04",
-    "archive_sha256": "28c007a120030e9e2af70c2d2d543c19b5af2264c5c8e766659bfa925e03e02d",
-    "java_pass": 18,
-    "independent_matrix_identities": 262,
-    "independent_entries": 211128,
-    "independent_semantic": 998,
-    "evidence_scope": "IMMUTABLE_PREVIOUS_D111_ONLY_NOT_CURRENT_E",
-    "preserved": true
+  "certificate_sha256": {
+    "S111_SOURCE_REDUCTION_F0.json": "e020e04b3bf582680df1badcddc1984109a50305f0e163cdc4c416559af4b75a",
+    "S111_SOURCE_INTERACTION_F0.json": "a3f0495d7f7e94cf15b7ce8bbf297fd5036281c68c7a0230ca4c0be07c0dd32f",
+    "S111_TARGET_CERTIFICATES_F0.json": "3fade76b86ec6061249a0ea4a473f744630c8daae8bb732eb68f7a0eb7e34b89",
+    "S111_NATIVE_CERTIFICATES_F0.json": "b2e24b2f791392314f56316a4f231a9eb881868040a64a37c32a2e7ab798262e"
   },
-  "not_claimed": [
-    "current runtime registration or65-node graph acceptance",
-    "current23-method test pass",
-    "any newly verified12/13 stabilizer or full gauge comparison",
-    "any newly verified quaternion factor or connected Z6 kernel",
-    "any newly verified native operator transport/cocycle",
-    "native independent source-plane or phase selection",
-    "full C+H+M3 algebra/bimodule derivation",
-    "physical Weyl/J, native family-three/commonB or exclusive physical interaction law",
-    "all P7/history/global section or AD229 induction",
-    "original-stage AD150 repair",
-    "full native structural SM"
-  ],
-  "author_decision_bytes_unchanged": true,
+  "certificate_scopes": {
+    "S111_SOURCE_REDUCTION_F0.json": "Current JavaF0 and independentF1 exact checks PASS",
+    "other_F0_exports": "Fresh JavaF0; historical legacy independent full drivers not rerun/pooled"
+  },
+  "author_decisions_unchanged": true,
   "AD238_allocated": false,
-  "workspace_capacity": "Full nonhidden visible count16651 excluding apps; tool count truncated at hidden Git storage entries. All build/cache under/tmp, no packing/deletion.",
-  "delivery_commit": "BOUND_EXTERNALLY_AFTER_FINAL_DOC_COMMIT",
-  "next": "T9257"
+  "not_claimed": [
+    "independently native source-plane/algebra/lift/unimodularity selection",
+    "physical phase framing or a preferred physical vacuum",
+    "extra central C/full bimodule origin",
+    "native family-three/commonB",
+    "physical spacetime/Weyl/nativeJ functor",
+    "exclusive physical interaction channel or exclusion of higher source channels",
+    "full P7/history/global coefficient section",
+    "AD229 induction",
+    "original-stage AD150 repair",
+    "full native structural SM",
+    "full repository regression,CI,push or historical independent checks at current source"
+  ],
+  "original_author_decision_sha256": "ebd5baf9856874d2b4ed2b42361dce439703e0169ef9d4a8b762e4913d74e546",
+  "delivery_commit": "BOUND_EXTERNALLY_AFTER_DOCUMENTATION_COMMIT",
+  "next": "T9261"
 }
