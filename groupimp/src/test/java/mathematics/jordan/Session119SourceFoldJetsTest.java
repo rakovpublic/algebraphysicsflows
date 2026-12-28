@@ -1,0 +1,56 @@
+package mathematics.jordan;
+import algebra.concrete.*;import algebra.imp.Algebra;import mathematics.numbers.*;import java.util.*;import java.nio.file.*;import java.nio.charset.StandardCharsets;import org.junit.*;import org.junit.runners.MethodSorters;import static org.junit.Assert.*;
+
+/** New C2 controls only. No predecessor fixtures/tests/run/main are called.
+ * The sole borrowed test utility is the stateless JSON string formatter. */
+@FixMethodOrder(MethodSorters.NAME_ASCENDING)
+public class Session119SourceFoldJetsTest {
+ static ConcreteMathematics m;static CCDRSession119Operations.Structural owner;
+ static final List<Session119SourceFoldJets.Result> cases=new ArrayList<>();
+ static final List<Session119SourceFoldJets.Jet> jets=new ArrayList<>();
+ static final List<Map<String,Object>> records=new ArrayList<>();static final Map<String,Object> out=new LinkedHashMap<>();
+ static <I,T>T run(Algebra<I> a,I q,String key,Class<T> t){return Session105TypedGraph.transfer(m,a,q,Session107TypedGraph.NODES.get(key).algebra,t);}
+ static Session119SourceFoldJets.Result result(int eps,int order){return run(owner.parityJetInputs,new Session119SourceFoldJets.Request(eps,order),"source-orbifold-parity-jets-s119-c2",Session119SourceFoldJets.Result.class);}
+ static void eq(RationalComplex[][] a,RationalComplex[][] b){assertTrue(Qi.equal(a,b));}
+ static void lists(List<RationalComplex[][]> a,List<RationalComplex[][]> b){assertEquals(a.size(),b.size());for(int k=0;k<a.size();k++)eq(a.get(k),b.get(k));}
+ static void reject(Runnable r){try{r.run();fail("actual parent/shape/parity rejection required");}catch(mathematics.core.MathFailure|IllegalArgumentException e){}}
+ static RationalComplex[][] matrix(int r,int c,int seed){RationalComplex[][] a=Qi.zero(r,c);for(int i=0;i<r;i++)for(int j=0;j<c;j++)a[i][j]=Qi.of((seed+3*i+j)%7-3,(seed+i+2*j)%5-2);return a;}
+ static Object mat(RationalComplex[][] a){Map<String,Object> x=new LinkedHashMap<>();x.put("rows",a.length);x.put("columns",a[0].length);List<Object> es=new ArrayList<>();for(int i=0;i<a.length;i++)for(int j=0;j<a[i].length;j++)if(!Qi.isZero(a[i][j]))es.add(Arrays.asList(i,j,a[i][j].real.toString(),a[i][j].imaginary.toString()));x.put("entries",es);return x;}
+ static List<Object> mats(List<RationalComplex[][]> a){List<Object> x=new ArrayList<>();for(RationalComplex[][] v:a)x.add(mat(v));return x;}
+ static RationalComplex[][] polynomial(List<RationalComplex[][]> a,int y){RationalComplex[][] p=Qi.zero(4,a.get(0)[0].length);int power=1,factorial=1;for(int k=0;k<a.size();k++){if(k>0){power*=y;factorial*=k;}p=Qi.add(p,Qi.scale(a.get(k),Qi.of(power,0).divide(Qi.of(factorial,0))));}return p;}
+ @BeforeClass public static void freshOwner(){m=new ConcreteMathematics();owner=m.localCarrierDescent.session115.session116.session117.session118.session119;for(int eps:new int[]{1,-1})for(int q:new int[]{0,1,4})cases.add(result(eps,q));}
+ @Test public void aEveryDegreeKernelRetractionProjectionAndArbitraryUntouchedColumns(){
+  for(Session119SourceFoldJets.Result d:cases){int eps=d.parents.orientation,q=d.parents.order,c=q==0?1:(q==1?2:5);Map<String,Object> v=new LinkedHashMap<>();v.put("epsilon",eps);v.put("order",q);v.put("coefficient_columns",c);v.put("gamma5",mat(d.gamma5()));v.put("spin_jet_dimension",d.spinJetDimension());v.put("zero_trace_spin_dimension",d.zeroTraceSpinJetDimension());
+   eq(d.gamma5(),Qi.scale(Session96Chirality.g5(),Qi.ONE.negate()));
+   List<Object> degrees=new ArrayList<>();List<RationalComplex[][]> coords=new ArrayList<>(),raw=new ArrayList<>();
+   for(int k=0;k<=q;k++){RationalComplex[][] C=d.constraint(k),I=d.inclusion(k),R=d.retraction(k),P=d.projector(k);assertEquals(2,Qi.rank(I));assertEquals(2,Qi.rank(C));eq(Qi.mul(C,I),Qi.zero(4,2));eq(Qi.mul(R,I),Qi.identity(2));eq(P,Qi.mul(I,R));eq(Qi.mul(P,P),P);eq(Qi.adjoint(P),P);eq(Qi.mul(C,P),Qi.zero(4,4));eq(Qi.scale(P,Qi.of(2,0)),Qi.add(Qi.identity(4),Qi.scale(d.gamma5(),Qi.of(d.chirality(k),0))));
+    coords.add(matrix(2,c,7+k));raw.add(matrix(4,c,13+k));Map<String,Object> z=new LinkedHashMap<>();z.put("degree",k);z.put("chirality",d.chirality(k));z.put("constraint",mat(C));z.put("inclusion",mat(I));z.put("retraction",mat(R));z.put("projector",mat(P));degrees.add(z);
+   }
+   Session119SourceFoldJets.Jet a=d.include(coords),p=d.project(raw);lists(d.coordinates(a),coords);lists(d.jet(a.derivatives()).derivatives(),a.derivatives());for(int k=0;k<=q;k++)eq(p.derivatives().get(k),Qi.mul(d.projector(k),raw.get(k)));lists(d.project(a.derivatives()).derivatives(),a.derivatives());assertSame(d,a.parent);assertEquals(c,a.coefficientColumns);
+   v.put("degrees",degrees);v.put("coordinates",mats(coords));v.put("derivatives",mats(a.derivatives()));v.put("raw",mats(raw));v.put("projected",mats(p.derivatives()));records.add(v);jets.add(a);
+  }
+ }
+ @Test public void bNormalDerivativeReversesParityAndCommutesWithActualJetTruncation(){
+  for(int j=0;j<cases.size();j++){Session119SourceFoldJets.Result d=cases.get(j);Session119SourceFoldJets.Jet a=jets.get(j);int eps=d.parents.orientation,q=d.parents.order;if(q==0)continue;Map<String,Object> v=records.get(j);Session119SourceFoldJets.Result target=result(-eps,q-1);Session119SourceFoldJets.Jet da=d.differentiate(a,target);lists(da.derivatives(),a.derivatives().subList(1,q+1));v.put("derivative",mats(da.derivatives()));
+   Session119SourceFoldJets.Jet lift=target.zeroTracePrimitive(da,d);assertTrue(d.hasZeroTrace(lift));lists(d.differentiate(lift,target).derivatives(),da.derivatives());List<RationalComplex[][]> constantCoordinates=new ArrayList<>();for(int k=0;k<=q;k++)constantCoordinates.add(k==0?d.coordinates(a).get(0):Qi.zero(2,a.coefficientColumns));Session119SourceFoldJets.Jet constant=d.include(constantCoordinates);for(int k=0;k<=q;k++)eq(a.derivatives().get(k),Qi.add(constant.derivatives().get(k),lift.derivatives().get(k)));v.put("zero_trace_primitive",mats(lift.derivatives()));v.put("derivative_of_zero_trace_primitive",mats(d.differentiate(lift,target).derivatives()));v.put("constant_jet",mats(constant.derivatives()));
+   Session119SourceFoldJets.Result one=result(eps,1),zero=result(-eps,0);Session119SourceFoldJets.Jet first=d.truncate(a,one),left=one.differentiate(first,zero),right=target.truncate(da,zero);lists(left.derivatives(),right.derivatives());v.put("derivative_of_order_one_truncation",mats(left.derivatives()));v.put("order_zero_truncation_of_derivative",mats(right.derivatives()));
+   if(q>=2){Session119SourceFoldJets.Result twice=result(eps,q-2);Session119SourceFoldJets.Jet dda=target.differentiate(da,twice);lists(dda.derivatives(),a.derivatives().subList(2,q+1));v.put("second_derivative",mats(dda.derivatives()));}
+   reject(()->d.differentiate(a,result(eps,q-1)));reject(()->d.differentiate(a,result(-eps,q)));reject(()->d.truncate(a,result(-eps,0)));
+  }
+ }
+ @Test public void cFullZeroTraceKernelAndLocalPolynomialRealizationNotZeroModeTruncation(){
+  for(int j=0;j<cases.size();j++){Session119SourceFoldJets.Result d=cases.get(j);Session119SourceFoldJets.Jet a=jets.get(j);int q=d.parents.order,c=a.coefficientColumns;Map<String,Object> v=records.get(j);eq(d.trace(a),a.derivatives().get(0));List<Object> evals=new ArrayList<>();
+   for(int y:new int[]{1,2}){RationalComplex[][] positive=polynomial(a.derivatives(),y),negative=polynomial(a.derivatives(),-y);eq(positive,Qi.scale(Qi.mul(d.gamma5(),negative),Qi.of(d.parents.orientation,0)));Map<String,Object> e=new LinkedHashMap<>();e.put("y",y);e.put("positive",mat(positive));e.put("negative",mat(negative));evals.add(e);}v.put("polynomial_evaluations",evals);
+   List<RationalComplex[][]> z=new ArrayList<>();for(int k=0;k<=q;k++)z.add(k==0?Qi.zero(2,c):matrix(2,c,31+k));Session119SourceFoldJets.Jet zero=d.include(z);assertTrue(d.hasZeroTrace(zero));eq(d.trace(zero),Qi.zero(4,c));v.put("zero_trace_derivatives",mats(zero.derivatives()));v.put("zero_trace_coordinates",mats(z));
+   if(q>0){assertFalse(Qi.isZero(zero.derivatives().get(1)));eq(Qi.mul(d.retraction(0),zero.derivatives().get(1)),Qi.zero(2,c));Session119SourceFoldJets.Result minus=result(-d.parents.orientation,q-1);assertFalse(minus.hasZeroTrace(d.differentiate(zero,minus)));v.put("derivative_trace_of_zero_trace_jet",mat(minus.trace(d.differentiate(zero,minus))));}
+  }
+ }
+ @Test public void dDiscoveryIdentityTypedRejectionsDefensiveDataAndNoOrderSizedConstructor()throws Exception{
+  Session113GraphAssertions.assertRequiredGraph();assertSame(owner.parityJets,m.initialize().getAlgebra(owner.parityJets.getAlgebraName()));assertEquals(0,Session119SourceFoldJets.Result.class.getConstructors().length);assertEquals(0,Session119SourceFoldJets.Jet.class.getConstructors().length);
+  reject(()->new Session119SourceFoldJets.Request(0,1));reject(()->new Session119SourceFoldJets.Request(1,-1));reject(()->Session119SourceFoldJets.construct(null));Session119SourceFoldJets.Result d=cases.get(1);Session119SourceFoldJets.Jet a=jets.get(1);reject(()->d.constraint(-1));reject(()->d.inclusion(2));reject(()->d.jet(Collections.singletonList(Qi.zero(4,2))));reject(()->d.include(Arrays.asList(Qi.zero(1,2),Qi.zero(2,2))));reject(()->d.jet(Arrays.asList(Qi.zero(4,2),Qi.zero(4,1))));reject(()->d.trace(Session119SourceFoldJets.construct(new Session119SourceFoldJets.Request(1,1)).include(Arrays.asList(Qi.zero(2,2),Qi.zero(2,2)))));
+  List<RationalComplex[][]> wrong=new ArrayList<>();wrong.add(Qi.mul(d.inclusion(1),matrix(2,2,1)));wrong.add(Qi.zero(4,2));reject(()->d.jet(wrong));reject(()->cases.get(0).differentiate(jets.get(0),result(-1,0)));reject(()->d.truncate(a,result(1,4)));reject(()->d.zeroTracePrimitive(a,result(1,2)));reject(()->d.zeroTracePrimitive(a,result(-1,1)));
+  RationalComplex[][] g=d.gamma5();g[0][0]=Qi.of(999,0);assertNotEquals(g[0][0],d.gamma5()[0][0]);RationalComplex[][] i=d.inclusion(0);i[0][0]=Qi.of(998,0);assertNotEquals(i[0][0],d.inclusion(0)[0][0]);List<RationalComplex[][]> raw=new ArrayList<>(a.derivatives());Session119SourceFoldJets.Jet copy=d.jet(raw);raw.get(0)[0][0]=Qi.of(997,0);assertNotEquals(raw.get(0)[0][0],d.trace(copy)[0][0]);List<RationalComplex[][]> exposed=copy.derivatives();exposed.get(0)[0][0]=Qi.of(996,0);assertNotEquals(exposed.get(0)[0][0],d.trace(copy)[0][0]);try{exposed.add(Qi.zero(4,2));fail("immutable derivative list");}catch(UnsupportedOperationException expected){}
+  Session119SourceFoldJets.Result large=result(-1,Integer.MAX_VALUE);assertEquals(4294967296L,large.spinJetDimension());assertEquals(4294967294L,large.zeroTraceSpinJetDimension());assertEquals(2,Qi.rank(large.inclusion(Integer.MAX_VALUE)));out.put("large_order_descriptor",Arrays.asList(Integer.MAX_VALUE,large.spinJetDimension(),large.zeroTraceSpinJetDimension()));
+  out.put("cases",records);out.put("graph_node_count",Session107TypedGraph.NODES.size());out.put("scope","Source-conditional LOCAL parity jets with arbitrary coefficient columns; actual D_CDT, physical field/operator domain, source K and physical admission remain unavailable; no zero-mode, family-three or same-object closure claim");Path dest=Paths.get(System.getProperty("s119.c2.exports"));Files.createDirectories(dest);Files.write(dest.resolve("S119_C2_JETS.json"),Session111TargetGradesTest.json(out).getBytes(StandardCharsets.UTF_8));
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "S119C2K0_INDEPENDENT_RECONSTRUCTION",
+  "started_utc": "2026-12-28T18:48:27.559123+00:00",
+  "predecessor_acceptance_called": false,
+  "source_operator_synthesized": false,
+  "as_used_sha256": "de93eae85f49bf5ee9d0538af553251b7d2f2898fe381c3d5b4cc45337f8ca28",
+  "cases": 6,
+  "epsilon_values": [
+    1,
+    -1
+  ],
+  "orders": [
+    0,
+    1,
+    4
+  ],
+  "coefficient_column_controls": [
+    1,
+    2,
+    5
+  ],
+  "scope": "new local source-conditional parity jets only; no D_CDT, physical K, global/operator domain or actual leakage",
+  "counts": {
+    "new_matrix_checks": 408,
+    "new_entry_comparisons": 5292,
+    "parent_matrix_comparisons": 6,
+    "parent_entry_comparisons": 96,
+    "scalar_checks": 112,
+    "administrative_checks": 2272
+  },
+  "status": "PASS",
+  "elapsed_seconds": 136.51670601998921,
+  "ended_utc": "2026-12-28T18:50:44.078257+00:00"
+}

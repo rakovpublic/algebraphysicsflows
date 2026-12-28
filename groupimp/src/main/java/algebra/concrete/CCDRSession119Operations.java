@@ -2,6 +2,7 @@ package algebra.concrete;
 import algebra.imp.Algebra;
 import mathematics.jordan.Session119SourceDomain;
 import mathematics.jordan.Session119VariationalDescent;
+import mathematics.jordan.Session119SourceFoldJets;
 
 /** One actual source-domain theorem family, on the existing initialized owner. */
 public final class CCDRSession119Operations {
@@ -10,6 +11,8 @@ public final class CCDRSession119Operations {
   public final EquivariantLocalCarrierDescentAlgebra owner;
   public final Algebra<Session119SourceDomain.Result> domains;
   public final Algebra<Session119VariationalDescent.Result> variational;
+  public final Algebra<Session119SourceFoldJets.Request> parityJetInputs;
+  public final Algebra<Session119SourceFoldJets.Result> parityJets;
   private Structural(ConcreteMathematics m){
    owner=m.localCarrierDescent;
    if(owner==null||owner.session115==null||owner.session115.session116==null||owner.session115.session116.session117==null||owner.session115.session116.session117.session118==null||owner.session115.session116.session117.session118.session119!=null)
@@ -18,6 +21,10 @@ public final class CCDRSession119Operations {
    owner.unary("source-generated-domain-algebra-s119",owner.session115.session116.session117.session118.generated,domains,true,Session119SourceDomain::construct);
    variational=owner.carrier("GeneratedSourceVariationalDescentS119",Session119VariationalDescent.Result.class,"Exact action pullback, full stationary elimination and vertical-radical arrow descent on the same source; not physical D_CDT or admission",x->x!=null&&x.valid());
    owner.unary("source-variational-descent-s119-c1",domains,variational,true,Session119VariationalDescent::construct);
+   parityJetInputs=owner.carrier("SourceOrbifoldParityJetInputS119C2",Session119SourceFoldJets.Request.class,"Explicit unresolved parity sign and local derivative order; no physical source operator, family or spin-structure choice",x->x!=null&&x.valid());
+   parityJets=owner.carrier("SourceOrbifoldParityJetsS119C2",Session119SourceFoldJets.Result.class,"Exact local normal-jet parity constraints and opposite-parity derivative; not a normal zero-mode or operator-domain construction",x->x!=null&&x.valid());
+   owner.unary("source-orbifold-parity-jets-s119-c2",parityJetInputs,parityJets,true,Session119SourceFoldJets::construct);
+   owner.law("S119C2 recovers only the source-conditional orbifold parity: derivative degree k has ordinary gamma5 eigenvalue epsilon*(-1)^k. Normal differentiation reverses parity. Boundary trace is not the complete off-shell field, a normal zero-mode projection, a Hilbert/operator domain or physical admission. No D_CDT is chosen and no B^mu,C leakage result is asserted without actual source coefficients.");
    owner.law("S119C1 quadratic action pullback, operator restriction and equipped complement elimination are distinct. Functional descent along an actual family coisometry holds exactly when its vertical subspace is in both radicals; a nondegenerate fine form cannot descend across rank loss. No physical domain, action, metric or three-family selector is adopted.");
    owner.law("S119 local pointwise End(W) operators preserve the generated source module exactly when their entries are constant on its label-matroid components. Multiplier pullback and dual coefficient pushforward differ; intrinsic coisometry is not a physical kinetic law. No physical field, family-three, scalar or gauging admission is adopted.");
   }
