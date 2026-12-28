@@ -105,6 +105,7 @@ public final class Session113GraphAssertions {
   "source-restriction-s109",
   "source-image-interaction-s118",
   "source-tangent-family-core-s118",
+  "source-generated-family-s118-c1",
   "source-spinors-s109",
   "split",
   "target-grades-s111",

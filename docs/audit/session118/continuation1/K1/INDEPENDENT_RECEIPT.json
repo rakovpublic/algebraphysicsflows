@@ -1,0 +1,82 @@
+{
+  "start_utc": "2026-12-28T14:46:51.473893+00:00",
+  "freeze_sha256": "5d9ac06a14d7b0689b568f4c42364cc9754d31d944635f20c5157d027002c2e0",
+  "new_cases": [
+    {
+      "catalogue": 0,
+      "vertices": 4,
+      "derived_family_rank": 2,
+      "quadratic_image_rank": 3,
+      "restricted_purity_quadric_rank": 0,
+      "closure_certificate_profile_parameter": 2
+    },
+    {
+      "catalogue": 6,
+      "vertices": 7,
+      "derived_family_rank": 2,
+      "quadratic_image_rank": 3,
+      "restricted_purity_quadric_rank": 0,
+      "closure_certificate_profile_parameter": 2
+    },
+    {
+      "catalogue": 1,
+      "vertices": 4,
+      "derived_family_rank": 3,
+      "quadratic_image_rank": 4,
+      "restricted_purity_quadric_rank": 0,
+      "closure_certificate_profile_parameter": 2
+    },
+    {
+      "catalogue": 8,
+      "vertices": 7,
+      "derived_family_rank": 5,
+      "quadratic_image_rank": 7,
+      "restricted_purity_quadric_rank": 3,
+      "closure_certificate_profile_parameter": 3
+    },
+    {
+      "catalogue": 12,
+      "vertices": 3,
+      "derived_family_rank": 2,
+      "quadratic_image_rank": 3,
+      "restricted_purity_quadric_rank": 0,
+      "closure_certificate_profile_parameter": 2
+    },
+    {
+      "catalogue": 2,
+      "vertices": 4,
+      "derived_family_rank": 3,
+      "quadratic_image_rank": 4,
+      "restricted_purity_quadric_rank": 1,
+      "closure_certificate_profile_parameter": 2
+    }
+  ],
+  "matrix_bounds": {
+    "largest_compared_square_order": 32,
+    "canonical_NPU_equation_shape": [
+      48,
+      16
+    ]
+  },
+  "scope": "new cyclic-source, actual arrow, quadratic coefficient and fold/sector composition maps only; no old acceptance cohort",
+  "new_physical_implications": 0,
+  "minimal_marked_seed_ranks": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "status": "PASS",
+  "counts": {
+    "matrix_identities": 347,
+    "matrix_entry_comparisons": 10969,
+    "scalar_assertions": 68,
+    "semantic_binding_assertions": 8991,
+    "independent_private_Java_claims": 0
+  },
+  "elapsed_seconds": 83.08838515001116,
+  "end_utc": "2026-12-28T14:48:14.563750+00:00",
+  "export_sha256": "4b087d311c0a62e5c21d0963ecb2cc9cf7692116d87c416b98f31eaed57775e1"
+}

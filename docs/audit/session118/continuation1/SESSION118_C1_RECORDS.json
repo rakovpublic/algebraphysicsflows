@@ -1,0 +1,378 @@
+{
+  "schema": "S118_C1_FRESH_DELTA_WITH_IMMUTABLE_PREDECESSOR_BINDINGS",
+  "written_utc": "2026-12-28T14:18:24.821156+00:00",
+  "continuation_entry_utc": "2026-12-28T13:38:08+00:00",
+  "entry_commit": "dfbfc4a5b577bf18a0c27de9e2f0a6dc48c78519",
+  "same_owned_worktree": true,
+  "same_owner_chain": "S115/S116/S117/S118",
+  "public_refreshes_in_this_continuation": 0,
+  "earlier_S118_public_refreshes": 1,
+  "administrative_incidents": [
+    {
+      "operation": "Read-only owned git diff --name-only --no-ext-diff after printing HEAD",
+      "outcome": "Tool timeout at60seconds; no test/build or source mutation; subsequent process check found no lingering command",
+      "resolution": "Use hash-object/update-index/write-tree/commit-tree/update-ref plumbing without mounted-FS refresh",
+      "not_a_mathematical_verification_epoch": true
+    }
+  ],
+  "preserved_records": [
+    {
+      "path": "docs/audit/session118/SESSION118_STRUCTURAL_SM_DERIVATION.md",
+      "sha256": "c5804356a2ebbe35cb62d0ddcaf3d10ceebeb5419ad3c351d6bab7da945f2194"
+    },
+    {
+      "path": "docs/audit/session118/SESSION118_HANDOFF.md",
+      "sha256": "5d6c5ede4639131f2e5960870bff5dbc848b4553c283f97fda8e34d996bf9633"
+    },
+    {
+      "path": "docs/audit/session118/VERIFICATION_S118.json",
+      "sha256": "bc6ca0d985767da80d45b5173ef16b74993cc30992eedd1be5fca622089ef61b"
+    },
+    {
+      "path": "docs/audit/session118/STATIC_INTEGRATION_S118.md",
+      "sha256": "949a5eaa76aca6d5464047297127a3ec770f729d3ade7cbb566892524b6e1af0"
+    },
+    {
+      "path": "docs/audit/session118/SESSION118_INPUT_PROVENANCE.md",
+      "sha256": "554a5ce3f1f11348965bb1d08ee01a2584ec4cce696d17002ee461d696d83ab1"
+    },
+    {
+      "path": "docs/audit/session118/SESSION118_INPUT_PROVENANCE.json",
+      "sha256": "6a20f4bef4c30d0932068d4a4e0a98262db2eaefc234fca3eb104d1bfa57fcd5"
+    },
+    {
+      "path": "docs/audit/session118/SESSION118_TASK_LEDGER.json",
+      "sha256": "11a798623ffdc4afa1d364182605a359d9189869ef54ad689019ba68dee2d1b7"
+    },
+    {
+      "path": "docs/audit/session118/SESSION118_COVERAGE.json",
+      "sha256": "759bf086fb13087e12a273341b091c5934db8991303998f79890d4d281ce0a44"
+    },
+    {
+      "path": "docs/audit/session118/AUTHOR_DECISIONS_S118_EXECUTION.json",
+      "sha256": "83b273d7771e62fb5f21c8c56f2e9aa07fc9832ddc0722d57319f21b44f9df70"
+    },
+    {
+      "path": "docs/audit/session118/ENTRY_BINDING_S118.json",
+      "sha256": "77979fc761bff4ccb835af59777cd648bf9dc64ba6fd8df61656a6049fd3fcc9"
+    },
+    {
+      "path": "docs/audit/session118/AS_USED_S118_K0.json",
+      "sha256": "65851d5bb03a92b1801f4e3069f95801651a00c8b772407c7b2f5c56ac0ebe3f"
+    },
+    {
+      "path": "docs/audit/session118/AS_USED_S118_L1.json",
+      "sha256": "f91ca1b183dedd14c68d4cad3a45cbdaa9237a898612f1cc6bd19e88563e5bce"
+    },
+    {
+      "path": "docs/audit/session118/REPAIR_S118_L1.md",
+      "sha256": "cd0f86e049cb9fa777fb2c49269feb33c9f95033cd114f63753c0d34d6f71d8d"
+    },
+    {
+      "path": "docs/audit/session118/PACKAGING_S118.json",
+      "sha256": "5025bc69a0fcc3acc5ec8903c57ac3df539a915db94d32d2839725653491ae15"
+    }
+  ],
+  "preserved_counts": {
+    "initial_tasks": 320,
+    "inherited_assertions": 843,
+    "initial_provenance_rows": 127,
+    "original_S118_additions": 6
+  },
+  "preservation_method": "Whole-record immutable SHA256/pointer binding preserves every row and its old status/class; no inherited copying, deduplication or status replacement.",
+  "appended_tasks": [
+    {
+      "id": "T10496",
+      "title": "Native cyclic source module",
+      "obligation": "CYCLIC118: minimal actual-action module Hom(span labels,W), source-derived I/R/D/N/C/L and evaluation/algebra-lift inverse",
+      "status_at_source_freeze": "DERIVED_AT_STATED_ALGEBRAIC_SCOPE",
+      "proof_sections": "1\u20132",
+      "canonical_proof": "SESSION118_C1_DERIVATION.md",
+      "runtime_overlay": "VERIFICATION_S118_C1.json; frozen statuses are historical"
+    },
+    {
+      "id": "T10497",
+      "title": "Actual source-arrow and refinement maps",
+      "obligation": "T=R f* I, surjective family restriction, rank-loss kernel, composition and common source span on equal-rank arrows",
+      "status_at_source_freeze": "DERIVED_AT_STATED_ALGEBRAIC_SCOPE",
+      "proof_sections": "3",
+      "canonical_proof": "SESSION118_C1_DERIVATION.md",
+      "runtime_overlay": "VERIFICATION_S118_C1.json; frozen statuses are historical"
+    },
+    {
+      "id": "T10498",
+      "title": "NPU linear versus quadratic dimension",
+      "obligation": "Connected NPU with A1 edge gives r2; at least three distinct rays gives quadratic h3; neither is physical family selection",
+      "status_at_source_freeze": "DERIVED_AT_STATED_ALGEBRAIC_SCOPE",
+      "proof_sections": "4",
+      "canonical_proof": "SESSION118_C1_DERIVATION.md",
+      "runtime_overlay": "VERIFICATION_S118_C1.json; frozen statuses are historical"
+    },
+    {
+      "id": "T10499",
+      "title": "Exact generated-module odd coefficient image",
+      "obligation": "Quadratic moments, exact image/kernel, Q M=0 and full factored offdiagonal odd blocks; plane r3/h4",
+      "status_at_source_freeze": "DERIVED_AT_STATED_ALGEBRAIC_SCOPE",
+      "proof_sections": "5",
+      "canonical_proof": "SESSION118_C1_DERIVATION.md",
+      "runtime_overlay": "VERIFICATION_S118_C1.json; frozen statuses are historical"
+    },
+    {
+      "id": "T10500",
+      "title": "Marked-algebra cyclic seed versus restricted Spin module",
+      "obligation": "Six actual projected-seed row spaces including zero sectors; singlet single-seed multiplicity bound; not physical no-go",
+      "status_at_source_freeze": "DERIVED_AT_STATED_ALGEBRAIC_SCOPE",
+      "proof_sections": "7",
+      "canonical_proof": "SESSION118_C1_DERIVATION.md",
+      "runtime_overlay": "VERIFICATION_S118_C1.json; frozen statuses are historical"
+    },
+    {
+      "id": "T10501",
+      "title": "Follow ready scalar and geometric consequences",
+      "obligation": "h>=r copy envelope, family-only channel limitation, closure/covariance, fold and representation trace/kernel consequences at exact hypotheses",
+      "status_at_source_freeze": "DERIVED_AT_STATED_ALGEBRAIC_SCOPE",
+      "proof_sections": "5\u20138",
+      "canonical_proof": "SESSION118_C1_DERIVATION.md",
+      "runtime_overlay": "VERIFICATION_S118_C1.json; frozen statuses are historical"
+    },
+    {
+      "id": "T10502",
+      "title": "Integrate on the same normal public owner",
+      "obligation": "One concrete-map operation and named graph entry; actual-parent, private-constructor, defensive-output and empty-domain controls",
+      "status_at_source_freeze": "IMPLEMENTED_STATIC_GATE_PENDING",
+      "proof_sections": "9",
+      "canonical_proof": "SESSION118_C1_DERIVATION.md",
+      "runtime_overlay": "VERIFICATION_S118_C1.json; frozen statuses are historical"
+    },
+    {
+      "id": "T10503",
+      "title": "Freeze and execute bounded new continuation controls",
+      "obligation": "One focused new-class Maven and one independent reconstruction, at most one grouped affected repair; retain failures",
+      "status_at_source_freeze": "PENDING_FINAL_CONTINUATION_GATE",
+      "proof_sections": "9",
+      "canonical_proof": "SESSION118_C1_DERIVATION.md",
+      "runtime_overlay": "VERIFICATION_S118_C1.json; frozen statuses are historical"
+    },
+    {
+      "id": "T10504",
+      "title": "Preserve records and deliver new source archive",
+      "obligation": "Bind all original obligations/provenance/decisions; new continuation records and Git source archive without overwriting earlier delivery",
+      "status_at_source_freeze": "PENDING_DELIVERY",
+      "proof_sections": "0,9\u201310",
+      "canonical_proof": "SESSION118_C1_DERIVATION.md",
+      "runtime_overlay": "VERIFICATION_S118_C1.json; frozen statuses are historical"
+    }
+  ],
+  "next_unused": "T10505",
+  "provenance_additions": [
+    {
+      "row_uid": "S118C1:I22",
+      "class": "Imported proved mathematical theorem",
+      "object_or_equation": "Finite-dimensional complex *-algebra/Burnside structure and its multiplicity-free block form; ordinary mathematics, not source physical equipment",
+      "parent_uids": [
+        "S113:22:L06"
+      ],
+      "proof_sections": "1,7",
+      "selects_physical_data": false,
+      "physical_admission": "NOT_DERIVED; no rank or visible coefficient count is promoted to physical field content"
+    },
+    {
+      "row_uid": "S118C1:D63",
+      "class": "Derived object",
+      "object_or_equation": "Actual source-action cyclic module Hom(span{p_v},W), row-relation constraints, all-field evaluation/inverse and derived operator representative",
+      "parent_uids": [
+        "S113:06:N06",
+        "S118C1:I22"
+      ],
+      "proof_sections": "1\u20132",
+      "selects_physical_data": false,
+      "physical_admission": "NOT_DERIVED; no rank or visible coefficient count is promoted to physical field content"
+    },
+    {
+      "row_uid": "S118C1:D64",
+      "class": "Derived object",
+      "object_or_equation": "Actual contravariant family restriction, kernel/composition and canonical common source span on span-preserving refinements",
+      "parent_uids": [
+        "S118C1:D63",
+        "S118:D61"
+      ],
+      "proof_sections": "3",
+      "selects_physical_data": false,
+      "physical_admission": "NOT_DERIVED; no rank or visible coefficient count is promoted to physical field content"
+    },
+    {
+      "row_uid": "S118C1:D65",
+      "class": "Derived lemma",
+      "object_or_equation": "Common isotropic3 annihilation leaves2-dimensional internal spinor space; conditional connected-NPU rank2 and distinct-ray quadratic rank3",
+      "parent_uids": [
+        "S118C1:D63",
+        "S118:I21"
+      ],
+      "proof_sections": "4",
+      "selects_physical_data": false,
+      "physical_admission": "NOT_DERIVED; no rank or visible coefficient count is promoted to physical field content"
+    },
+    {
+      "row_uid": "S118C1:D66",
+      "class": "Derived object",
+      "object_or_equation": "Exact quadratic moment image/kernel, source purity relations and symmetric family coefficients with full factored odd charge form",
+      "parent_uids": [
+        "S118C1:D63",
+        "S117C1:I20",
+        "S117C1:D57"
+      ],
+      "proof_sections": "5",
+      "selects_physical_data": false,
+      "physical_admission": "NOT_DERIVED; no rank or visible coefficient count is promoted to physical field content"
+    },
+    {
+      "row_uid": "S118C1:D67",
+      "class": "Derived object",
+      "object_or_equation": "Minimal marked-GSM cyclic seed projected row spaces, actual zero-sector maps and one-dimensional-irrep generator bound",
+      "parent_uids": [
+        "S118C1:D63",
+        "S118C1:I22",
+        "S114:D24"
+      ],
+      "proof_sections": "7",
+      "selects_physical_data": false,
+      "physical_admission": "NOT_DERIVED; no rank or visible coefficient count is promoted to physical field content"
+    },
+    {
+      "row_uid": "S118C1:D68",
+      "class": "Derived lemma",
+      "object_or_equation": "Actual product/unit defects, finite-function algebra closure consequence and labelled/ray coordinate covariance, without an unnecessary fermion algebra gate",
+      "parent_uids": [
+        "S118C1:D63"
+      ],
+      "proof_sections": "6",
+      "selects_physical_data": false,
+      "physical_admission": "NOT_DERIVED; no rank or visible coefficient count is promoted to physical field content"
+    },
+    {
+      "row_uid": "S118C1:D69",
+      "class": "Derived lemma and map composition",
+      "object_or_equation": "Coefficient-copy h>=r envelope and family-only channel limitation; same-source fold/all-sector comparison and representation trace/kernel consequences, retaining physical hypotheses",
+      "parent_uids": [
+        "S118C1:D66",
+        "S118C1:D67",
+        "S117C1:D55",
+        "S118:D59"
+      ],
+      "proof_sections": "5,8",
+      "selects_physical_data": false,
+      "physical_admission": "NOT_DERIVED; no rank or visible coefficient count is promoted to physical field content"
+    }
+  ],
+  "author_scope": {
+    "effective_answers": "AD224\u2013237 unchanged; exact prior author execution file bound above",
+    "current_user_mandate": "Continue implementation toward full SM derivation in the existing project; save new outputs in the named Session118 folder",
+    "new_author_answers": [],
+    "new_adoptions": [],
+    "AD238_allocated": false,
+    "working_core": "Assumed unchanged; no empirical/numerical/vacuum/cosmology/quantum gate",
+    "physical_minimality_or_rank3_adopted": false
+  },
+  "new_physical_axioms": [],
+  "equipment_removed": [],
+  "surviving_equipment": "OrdinarySpin/product-fold/normal-domain and marked physical interpretation premises survive where used. Auxiliary linear splitting L is not physical metric/operator. No scalar/channel/coefficient eligibility law is manufactured.",
+  "coverage_delta": [
+    {
+      "id": "S118C1-Q1",
+      "question": "Native cyclic source module",
+      "task": "T10496",
+      "proof": "1\u20132"
+    },
+    {
+      "id": "S118C1-Q2",
+      "question": "Actual source-arrow and refinement maps",
+      "task": "T10497",
+      "proof": "3"
+    },
+    {
+      "id": "S118C1-Q3",
+      "question": "NPU linear versus quadratic dimension",
+      "task": "T10498",
+      "proof": "4"
+    },
+    {
+      "id": "S118C1-Q4",
+      "question": "Exact generated-module odd coefficient image",
+      "task": "T10499",
+      "proof": "5"
+    },
+    {
+      "id": "S118C1-Q5",
+      "question": "Marked-algebra cyclic seed versus restricted Spin module",
+      "task": "T10500",
+      "proof": "7"
+    },
+    {
+      "id": "S118C1-Q6",
+      "question": "Follow ready scalar and geometric consequences",
+      "task": "T10501",
+      "proof": "5\u20138"
+    },
+    {
+      "id": "S118C1-Q7",
+      "question": "Integrate on the same normal public owner",
+      "task": "T10502",
+      "proof": "9"
+    },
+    {
+      "id": "S118C1-Q8",
+      "question": "Freeze and execute bounded new continuation controls",
+      "task": "T10503",
+      "proof": "9"
+    },
+    {
+      "id": "S118C1-Q9",
+      "question": "Preserve records and deliver new source archive",
+      "task": "T10504",
+      "proof": "0,9\u201310"
+    }
+  ],
+  "physical_closure_boundary": {
+    "T10252": "UNRESOLVED_FAMILY_SELECTION",
+    "new_authorized_physical_eligible_three_commonB_implications": 0,
+    "full_S_proved": false,
+    "new_complete_S_E_proved": false,
+    "A_source_proved": false,
+    "P7": "UNREPAIRED15:0/DNT",
+    "AD150": "Original permitted fixed-(A,J) statement unchanged",
+    "native_AD229": "UNPROVED",
+    "completed_S_only_equipment_elimination": "UNPROVED",
+    "physical_independence_or_empty_eligibility_theorem": false
+  },
+  "strengths": {
+    "S_alg": "New CYCLIC118, actual-source family arrows, MOMENT118, MARKED-CYCLIC118 and exact ready consequences",
+    "SP1_C": "Inherited equipped scope only",
+    "A_allowed": "Inherited matched-physical-field scope only",
+    "A_source": "Physical source-functional domain/image still unproved"
+  },
+  "test_scope": {
+    "construction_compilation_test_checker_runs": 0,
+    "planned_focused_class": "Session118GeneratedSourceTest",
+    "planned_JUnit_methods": 3,
+    "new_fixture_catalogue_addresses": [
+      0,
+      6,
+      1,
+      8,
+      12,
+      2
+    ],
+    "new_operation": "source-generated-family-s118-c1",
+    "graph_named_inventory": 112,
+    "predecessor_test_methods_scheduled": 0,
+    "predecessor_driver_run_main_scheduled": 0,
+    "full_suite_CI_push": false,
+    "max_new_square_comparison_order": 32,
+    "standalone_NPU_equation_shape": [
+      48,
+      16
+    ],
+    "gate_budget": "One focused Maven plus one combined independent invocation; at most one grouped affected repair.",
+    "workspace_quota_note": "Workspace counter was incomplete because it reached 50000 stored entries including hidden Git entries. No mass workspace addition is scheduled: all build/Surefire/cache files remain under /tmp; this continuation adds only bounded source/control/record files. No peer folder was packed, removed, reset or unlocked."
+  }
+}

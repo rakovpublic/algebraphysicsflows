@@ -1,0 +1,345 @@
+{
+  "schema": "S118_C1_RUNTIME_OVERLAY_NOT_A_REWRITE_OF_FROZEN_PROOF",
+  "written_utc": "2026-12-28T14:54:06.337241+00:00",
+  "entry_commit": "dfbfc4a5b577bf18a0c27de9e2f0a6dc48c78519",
+  "source_commit": "9fcb93669b3a730a56ed7a2f4d21f9c3440d91c2",
+  "source_tree": "1fb13e8e75c607015146f5463480e1f168784cea",
+  "freeze_commit": "4b77f7c1c5b3286e40a9f0efde3ab7644736e310",
+  "freeze_tree": "801e1fd274c717450091d529016002466f236251",
+  "freeze_manifest": "AS_USED_S118_C1_K1.json",
+  "freeze_sha256": "5d9ac06a14d7b0689b568f4c42364cc9754d31d944635f20c5157d027002c2e0",
+  "as_used_files": 1690,
+  "authority_files": 8,
+  "accepted_epoch": "S118_C1_K1",
+  "Java": {
+    "epoch": "S118_C1_K1",
+    "freeze_commit": "4b77f7c1c5b3286e40a9f0efde3ab7644736e310",
+    "freeze_tree": "801e1fd274c717450091d529016002466f236251",
+    "freeze_sha256": "5d9ac06a14d7b0689b568f4c42364cc9754d31d944635f20c5157d027002c2e0",
+    "environment": {
+      "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+      "MAVEN_OPTS": "-Xmx1000m",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned/groupimp",
+    "command": [
+      "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+      "-o",
+      "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+      "-Ds101.build.directory=/tmp/s118-C1-K1",
+      "-Dtest=Session118GeneratedSourceTest",
+      "-Ds118c1.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned/docs/audit/session118/continuation1/K1/exports",
+      "-DargLine=-Xmx1800m",
+      "test"
+    ],
+    "start_utc": "2026-12-28T14:34:28.011912+00:00",
+    "scope": "New three-method shared-owner C1 class only; inherited parent constructor checks disclosed separately. Compilation of other source files is not their test execution.",
+    "exit_code": 0,
+    "end_utc": "2026-12-28T14:46:50.763076+00:00",
+    "elapsed_seconds": 742.7371628400288,
+    "new_JUnit_results": {
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "221.457"
+    }
+  },
+  "independent": {
+    "start_utc": "2026-12-28T14:46:51.473893+00:00",
+    "freeze_sha256": "5d9ac06a14d7b0689b568f4c42364cc9754d31d944635f20c5157d027002c2e0",
+    "new_cases": [
+      {
+        "catalogue": 0,
+        "vertices": 4,
+        "derived_family_rank": 2,
+        "quadratic_image_rank": 3,
+        "restricted_purity_quadric_rank": 0,
+        "closure_certificate_profile_parameter": 2
+      },
+      {
+        "catalogue": 6,
+        "vertices": 7,
+        "derived_family_rank": 2,
+        "quadratic_image_rank": 3,
+        "restricted_purity_quadric_rank": 0,
+        "closure_certificate_profile_parameter": 2
+      },
+      {
+        "catalogue": 1,
+        "vertices": 4,
+        "derived_family_rank": 3,
+        "quadratic_image_rank": 4,
+        "restricted_purity_quadric_rank": 0,
+        "closure_certificate_profile_parameter": 2
+      },
+      {
+        "catalogue": 8,
+        "vertices": 7,
+        "derived_family_rank": 5,
+        "quadratic_image_rank": 7,
+        "restricted_purity_quadric_rank": 3,
+        "closure_certificate_profile_parameter": 3
+      },
+      {
+        "catalogue": 12,
+        "vertices": 3,
+        "derived_family_rank": 2,
+        "quadratic_image_rank": 3,
+        "restricted_purity_quadric_rank": 0,
+        "closure_certificate_profile_parameter": 2
+      },
+      {
+        "catalogue": 2,
+        "vertices": 4,
+        "derived_family_rank": 3,
+        "quadratic_image_rank": 4,
+        "restricted_purity_quadric_rank": 1,
+        "closure_certificate_profile_parameter": 2
+      }
+    ],
+    "matrix_bounds": {
+      "largest_compared_square_order": 32,
+      "canonical_NPU_equation_shape": [
+        48,
+        16
+      ]
+    },
+    "scope": "new cyclic-source, actual arrow, quadratic coefficient and fold/sector composition maps only; no old acceptance cohort",
+    "new_physical_implications": 0,
+    "minimal_marked_seed_ranks": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "status": "PASS",
+    "counts": {
+      "matrix_identities": 347,
+      "matrix_entry_comparisons": 10969,
+      "scalar_assertions": 68,
+      "semantic_binding_assertions": 8991,
+      "independent_private_Java_claims": 0
+    },
+    "elapsed_seconds": 83.08838515001116,
+    "end_utc": "2026-12-28T14:48:14.563750+00:00",
+    "export_sha256": "4b087d311c0a62e5c21d0963ecb2cc9cf7692116d87c416b98f31eaed57775e1"
+  },
+  "independent_process": {
+    "epoch": "S118_C1_K1",
+    "freeze_commit": "4b77f7c1c5b3286e40a9f0efde3ab7644736e310",
+    "freeze_tree": "801e1fd274c717450091d529016002466f236251",
+    "freeze_sha256": "5d9ac06a14d7b0689b568f4c42364cc9754d31d944635f20c5157d027002c2e0",
+    "environment": {
+      "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+      "MAVEN_OPTS": "-Xmx1000m",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned",
+    "command": [
+      "python3",
+      "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned/tools/session118/independent118_c1.py",
+      "--worktree",
+      "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned",
+      "--freeze",
+      "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned/docs/audit/session118/continuation1/AS_USED_S118_C1_K1.json",
+      "--export",
+      "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned/docs/audit/session118/continuation1/K1/exports/S118_C1_MAPS.json",
+      "--receipt",
+      "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned/docs/audit/session118/continuation1/K1/INDEPENDENT_RECEIPT.json"
+    ],
+    "start_utc": "2026-12-28T14:46:50.766928+00:00",
+    "scope": "One combined new-equation reconstruction; arithmetic and native-form definitions imported, no predecessor run/main.",
+    "exit_code": 0,
+    "end_utc": "2026-12-28T14:48:14.577892+00:00",
+    "elapsed_seconds": 83.80823090003105
+  },
+  "Maven_invocations": 1,
+  "combined_independent_invocations": 1,
+  "grouped_affected_repairs_used": 0,
+  "predecessor_JUnit_methods_scheduled": 0,
+  "predecessor_driver_run_main_calls": 0,
+  "full_suite_CI_push": false,
+  "compilation_counts_not_execution": {
+    "production_sources": 1181,
+    "test_sources": 430,
+    "only_executed_JUnit_methods": 3
+  },
+  "inherited_constructor_scope": "Bare Session115ContinuationTest.parents plus normal public source/Spinor/polarization/Lorentz/fold/marked-source constructors retain inherited checks; not a new acceptance of their old Lie/Clifford/branching/normal census.",
+  "Java_only_claims": [
+    "same owner and normal public discovery/transfers",
+    "private constructors and actual-parent identity",
+    "foreign-domain rejection and defensive copies",
+    "retained zero-dimensional marked sectors and antiperiodic zero domain"
+  ],
+  "independent_private_Java_claims": 0,
+  "scope_clarification": {
+    "frozen_proof_section9_phrase": "no candidate representation above64",
+    "precise_meaning": "No dense candidate matrix above64 is materialized; abstract factored modules can exceed64. Mixed-source U has abstract internal dimension80, and the tested plane spin2/internal16/family3 product has dimension96; all compared square matrices have order<=32.",
+    "no_source_or_test_change": true
+  },
+  "counter_scope": "347 new-equation matrix identities compare10969 entries; scalar assertions include ranks/bounds/invertibility;8991 semantic bindings include1690 as-used file hashes, authority/record links and sparse serialization domain/uniqueness controls. None is a physical law or a proof of universal mathematics by samples.",
+  "raw_epoch_hashes": {
+    "docs/audit/session118/continuation1/K1/FREEZE2_JOB_RECEIPT.json": "f5a254c683ccab1d0303769ec99469368acaecdd595683b4ed83b10b76dcce7f",
+    "docs/audit/session118/continuation1/K1/FREEZE2_PROGRESS.log": "093ee6b828c9adfe1259323b8b05d795462b67bd32744285ff4a7ca47fcc0982",
+    "docs/audit/session118/continuation1/K1/FREEZE_JOB_RECEIPT.json": "fbfb2a1666dce29959b8638d2c9b925b5613948426233983827b1ab293f4297f",
+    "docs/audit/session118/continuation1/K1/FREEZE_PROGRESS.log": "19d4a4c84ea7cdbd054cd8206012157e7e8b475495b5e04cb18357baeab324c4",
+    "docs/audit/session118/continuation1/K1/GATE_RECEIPT.json": "7350e20db847ebbf4233d6a229e3f39c700fa8e5e552a10776e98044707e190f",
+    "docs/audit/session118/continuation1/K1/GATE_WRAPPER.log": "7350e20db847ebbf4233d6a229e3f39c700fa8e5e552a10776e98044707e190f",
+    "docs/audit/session118/continuation1/K1/INDEPENDENT.log": "37d4c64ea4a1429d8a6efa27f3e8b472bc14d3c61a1f13a6f616824f459b372f",
+    "docs/audit/session118/continuation1/K1/INDEPENDENT_LAUNCH.json": "896bdcb94fa109fa1120de4f145b3814d23edd7286cae6e06d47ff7c2f72dbf6",
+    "docs/audit/session118/continuation1/K1/INDEPENDENT_PROCESS_RECEIPT.json": "6668796e6cd722f937698c06d3e3c8f33b274d8bb20aed044686878d9a988634",
+    "docs/audit/session118/continuation1/K1/INDEPENDENT_RECEIPT.json": "37d4c64ea4a1429d8a6efa27f3e8b472bc14d3c61a1f13a6f616824f459b372f",
+    "docs/audit/session118/continuation1/K1/JAVA.log": "9a749bb3fd07bffebdfb76e82b824c88fde10ca0231ccae9a514a449404f9ca0",
+    "docs/audit/session118/continuation1/K1/JAVA_LAUNCH.json": "2351aa9fa5eeeceed46ce7631f158dae217dfec44db65709454d07f384d4083c",
+    "docs/audit/session118/continuation1/K1/JAVA_RECEIPT.json": "e60ad96b09e51e63a7fb1d888e3fe1a2ffa6ee8ebc3959276c64f1adc578f67c",
+    "docs/audit/session118/continuation1/K1/LAUNCH_GUARD": "715c86eebb4a4769bfea860804cdbfb27d94e71f46c48119d0471eab7b40e9f0",
+    "docs/audit/session118/continuation1/K1/PRE_FREEZE_FAILED_WORKER.py": "60988a7e2237cbfd66efefeff3a8964413eef1aa5c653c69db4084bbc09f456e",
+    "docs/audit/session118/continuation1/K1/PRE_FREEZE_SUCCESS_WORKER.py": "572d29e9377927f009cc7c0859a325b191b5dee00a9aa244d3207e071b13f05c",
+    "docs/audit/session118/continuation1/K1/RUN_GATE.py": "caa9e290dad1cd6585c1ac1a1012263e321cd939d4cf356c703d0299605688da",
+    "docs/audit/session118/continuation1/K1/exports/S118_C1_MAPS.json": "4b087d311c0a62e5c21d0963ecb2cc9cf7692116d87c416b98f31eaed57775e1"
+  },
+  "frozen_record_hashes": {
+    "SESSION118_C1_DERIVATION.md": "8d29f1fa2fdc50de7e02effb89bc92dbc332662db38a5b304474537afaa440c6",
+    "SESSION118_C1_RECORDS.json": "96476f9bbc1fbe97f23ec268ecf7f3cee66ae6c74820d4d628f518dc06f0b02e",
+    "STATIC_INTEGRATION_S118_C1.md": "49570efec132fb8c515e6b72d74ceec221f703db05775240a935558112e40224"
+  },
+  "preserved_predecessor_records": [
+    {
+      "path": "docs/audit/session118/SESSION118_STRUCTURAL_SM_DERIVATION.md",
+      "sha256": "c5804356a2ebbe35cb62d0ddcaf3d10ceebeb5419ad3c351d6bab7da945f2194"
+    },
+    {
+      "path": "docs/audit/session118/SESSION118_HANDOFF.md",
+      "sha256": "5d6c5ede4639131f2e5960870bff5dbc848b4553c283f97fda8e34d996bf9633"
+    },
+    {
+      "path": "docs/audit/session118/VERIFICATION_S118.json",
+      "sha256": "bc6ca0d985767da80d45b5173ef16b74993cc30992eedd1be5fca622089ef61b"
+    },
+    {
+      "path": "docs/audit/session118/STATIC_INTEGRATION_S118.md",
+      "sha256": "949a5eaa76aca6d5464047297127a3ec770f729d3ade7cbb566892524b6e1af0"
+    },
+    {
+      "path": "docs/audit/session118/SESSION118_INPUT_PROVENANCE.md",
+      "sha256": "554a5ce3f1f11348965bb1d08ee01a2584ec4cce696d17002ee461d696d83ab1"
+    },
+    {
+      "path": "docs/audit/session118/SESSION118_INPUT_PROVENANCE.json",
+      "sha256": "6a20f4bef4c30d0932068d4a4e0a98262db2eaefc234fca3eb104d1bfa57fcd5"
+    },
+    {
+      "path": "docs/audit/session118/SESSION118_TASK_LEDGER.json",
+      "sha256": "11a798623ffdc4afa1d364182605a359d9189869ef54ad689019ba68dee2d1b7"
+    },
+    {
+      "path": "docs/audit/session118/SESSION118_COVERAGE.json",
+      "sha256": "759bf086fb13087e12a273341b091c5934db8991303998f79890d4d281ce0a44"
+    },
+    {
+      "path": "docs/audit/session118/AUTHOR_DECISIONS_S118_EXECUTION.json",
+      "sha256": "83b273d7771e62fb5f21c8c56f2e9aa07fc9832ddc0722d57319f21b44f9df70"
+    },
+    {
+      "path": "docs/audit/session118/ENTRY_BINDING_S118.json",
+      "sha256": "77979fc761bff4ccb835af59777cd648bf9dc64ba6fd8df61656a6049fd3fcc9"
+    },
+    {
+      "path": "docs/audit/session118/AS_USED_S118_K0.json",
+      "sha256": "65851d5bb03a92b1801f4e3069f95801651a00c8b772407c7b2f5c56ac0ebe3f"
+    },
+    {
+      "path": "docs/audit/session118/AS_USED_S118_L1.json",
+      "sha256": "f91ca1b183dedd14c68d4cad3a45cbdaa9237a898612f1cc6bd19e88563e5bce"
+    },
+    {
+      "path": "docs/audit/session118/REPAIR_S118_L1.md",
+      "sha256": "cd0f86e049cb9fa777fb2c49269feb33c9f95033cd114f63753c0d34d6f71d8d"
+    },
+    {
+      "path": "docs/audit/session118/PACKAGING_S118.json",
+      "sha256": "5025bc69a0fcc3acc5ec8903c57ac3df539a915db94d32d2839725653491ae15"
+    }
+  ],
+  "original_counts_bound": {
+    "initial_tasks": 320,
+    "inherited_assertions": 843,
+    "initial_provenance_rows": 127,
+    "original_S118_additions": 6
+  },
+  "appended_tasks": "T10496\u2013T10504, nine genuine new tasks; predecessor rows/statuses unchanged",
+  "next_unused": "T10505",
+  "runtime_task_overlay": {
+    "T10496": "PASS at stated cyclic-module scope; physical admission not proved",
+    "T10497": "PASS actual refinement/composition/rank-dropping maps",
+    "T10498": "Analytic connected-NPU theorem; canonical contraction calculation and actual pencil fixtures independently reconstructed",
+    "T10499": "PASS actual moment image, purity relations, non-diagonal coefficients and odd block",
+    "T10500": "PASS new marked-seed maps; exact zero sectors retained",
+    "T10501": "Universal printed consequences at exact hypotheses, not a physical scalar/admission theorem",
+    "T10502": "PASS new normal-owner/public/parent/defensive/empty-domain controls",
+    "T10503": "Single frozen pair accepted without repair",
+    "T10504": "Records complete; archive identity and final commit are bound separately by the external publication receipt to avoid a self-hash"
+  },
+  "new_authorized_physical_eligible_three_commonB_implications": 0,
+  "family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "full_S_proved": false,
+  "new_complete_S_E_proved": false,
+  "A_source_proved": false,
+  "strengths": {
+    "S_alg": "New CYCLIC118, actual-source family arrows, MOMENT118, MARKED-CYCLIC118 and exact ready consequences",
+    "SP1_C": "Inherited equipped scope only",
+    "A_allowed": "Inherited matched-physical-field scope only",
+    "A_source": "Physical source-functional domain/image still unproved"
+  },
+  "original_independent_answers": {
+    "T10252": "UNRESOLVED_FAMILY_SELECTION",
+    "new_authorized_physical_eligible_three_commonB_implications": 0,
+    "full_S_proved": false,
+    "new_complete_S_E_proved": false,
+    "A_source_proved": false,
+    "P7": "UNREPAIRED15:0/DNT",
+    "AD150": "Original permitted fixed-(A,J) statement unchanged",
+    "native_AD229": "UNPROVED",
+    "completed_S_only_equipment_elimination": "UNPROVED",
+    "physical_independence_or_empty_eligibility_theorem": false
+  },
+  "new_adoptions": [],
+  "AD238_allocated": false,
+  "source_authority_or_manuscript_edits": false,
+  "remaining_physical_obligations": [
+    "Actual source physical state/action/operator-domain admission of the new U or another proved module",
+    "Sufficient physical source eligibility/nonemptiness and uniform rank3 across required objects/arrows",
+    "Physical marking/gauging, ordinarySpin/fold/CDT operator and domain comparison",
+    "Same-object physical Weyl/mirror/J/reality/metric/kinetic assembly",
+    "Physical weak/color/exotic scalar-channel admission, one-copy/exclusivity and invisible-kernel law",
+    "Actual physical source coefficient/functional image and required global bundle/connection/line/measure coverage"
+  ],
+  "administrative_incidents": [
+    "First evidence-publication worker timed out on a Git hash-object write at60seconds before the final commit/archive; failed worker/log/receipt retained as PACKAGING_FAILED_WORKER1.py, PACKAGING_FAILED1.log and PACKAGING_FAILURE_C1_ATTEMPT1.json. Publication resumes only owned staged records, without short subprocess timeouts. No producer/test/driver/authority/formula change or new mathematical invocation.",
+    "Read-only mounted-FS git diff timed out60seconds; subsequent commits used owned plumbing",
+    "Foreground full-file snapshot timed out180seconds before a manifest or mathematical gate",
+    "Persistent snapshot found an unused predecessor script tracked but absent in this sparse worktree; failed worker/log/receipt preserved; actual imported controls stayed bound; corrected snapshot1690 files succeeded"
+  ],
+  "not_a_physical_independence_or_empty_eligibility_proof": true,
+  "post_freeze_analytic_corollaries": {
+    "status": "Analytic consequences of already frozen/compared C,L and actual source-span inclusion; proof in the new handoff; no added runtime comparisons or source changes",
+    "items": [
+      "Native dual-span Hermitian metric H=(C\u2020C)^(-T); actual family restrictions are coisometries, isometries on equal-rank arrows",
+      "If stability under the full pointwise source scalar algebra is additionally required, the seed-generated hull is the full raw carrier; not imposed as physical closure"
+    ]
+  },
+  "timing": {
+    "continuation_entry_utc": "2026-12-28T13:38:08+00:00",
+    "source_commit_utc": "2026-12-28T14:18:44.577825+00:00",
+    "freeze_utc": "2026-12-28T14:33:50.887385+00:00",
+    "gate_end_utc": "2026-12-28T14:48:14.579304+00:00",
+    "through_overlay_minutes": 75.97228735,
+    "pure_mathematical_research_duration": "NOT_SEPARATELY_INSTRUMENTED; elapsed time includes static construction, filesystem snapshot delays, compilation, controls and records",
+    "original_6_to_10_hour_useful_work_target_claimed_met": false,
+    "stopping_boundary": "A further implemented/verified algebraic partial delivery, not full-S completion, physical independence or research exhaustion. The original long-duration mandate is not represented as fulfilled."
+  },
+  "archive_scope": "Reuse prior source-only git archive selection, including this new continuation subtree; no build/cache/Surefire output, peer trees, .git or authority uploads. Final ZIP identity is in external DELIVERY_S118_C1.json, not self-referential input data."
+}

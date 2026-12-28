@@ -1,0 +1,9 @@
+{
+  "job": "persistent immutable as-used snapshot; no mathematical gate",
+  "start_utc": "2026-12-28T14:25:37.422719+00:00",
+  "previous_attempt": "Foreground full-file freeze timed out at180seconds with no manifest/commit or mathematical execution; no lingering own process was found.",
+  "status": "FAIL",
+  "exception": "Traceback (most recent call last):\n  File \"/tmp/s118-c1-freeze.py\", line 8, in <module>\n    files[p]=hashlib.sha256((w/p).read_bytes()).hexdigest()\n                            ~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 778, in read_bytes\n    with self.open(mode='rb', buffering=0) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 772, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned/tools/session116/independent116.py'\n",
+  "end_utc": "2026-12-28T14:29:11.399087+00:00",
+  "elapsed_seconds": 213.972630830016
+}

@@ -1,6 +1,7 @@
 package algebra.concrete;
 import algebra.imp.Algebra;
 import mathematics.jordan.Session118SourceDescent;
+import mathematics.jordan.Session118GeneratedSource;
 
 /** Actual source-arrow and pure-tangent comparisons on the existing S115/116/117 owner. */
 public final class CCDRSession118Operations {
@@ -11,6 +12,8 @@ public final class CCDRSession118Operations {
   public final Algebra<Session118SourceDescent.Result> results;
   public final Algebra<Session118SourceDescent.TangentRequest> tangentInputs;
   public final Algebra<Session118SourceDescent.TangentCore> tangentCores;
+  public final Algebra<Session118GeneratedSource.Request> generatedInputs;
+  public final Algebra<Session118GeneratedSource.Result> generated;
   private Structural(ConcreteMathematics m){
    owner=m.localCarrierDescent;
    if(owner==null||owner.session115==null||owner.session115.session116==null||owner.session115.session116.session117==null||owner.session115.session116.session117.session118!=null)throw new IllegalStateException("S118 follows SAME initialized S117 exactly once");
@@ -20,6 +23,9 @@ public final class CCDRSession118Operations {
    tangentInputs=owner.carrier("SourcePureTangentInputS118",Session118SourceDescent.TangentRequest.class,"Identical actual image and released pure-normal parent; not physical matter admission",x->x!=null&&x.valid());
    tangentCores=owner.carrier("SourcePureTangentCoreS118",Session118SourceDescent.TangentCore.class,"Actual derivative-derived saturation constraint, left inverse, kernel and matrix-unit nonclosure witnesses",x->x!=null&&x.valid());
    owner.unary("source-tangent-family-core-s118",tangentInputs,tangentCores,true,Session118SourceDescent::tangentCore);
+   generatedInputs=owner.carrier("SourceCyclicFamilyInputS118C1",Session118GeneratedSource.Request.class,"Actual source-label section and native irreducible action; no supplied family/rank/physical admission",x->x!=null&&x.valid());
+   generated=owner.carrier("SourceCyclicFamilyMapsS118C1",Session118GeneratedSource.Result.class,"Actual source-generated module, row-relation quotient, all-sector factor and quadratic coefficient image",x->x!=null&&x.valid());
+   owner.unary("source-generated-family-s118-c1",generatedInputs,generated,true,Session118GeneratedSource::construct);
    owner.law("S118 actual cochain-arrow image is a unital fibre algebra; counting retraction is not multiplicative on raw fields. Source coefficient pushforward has diagonal image only. Physical states, eligibility, rank3, selected common B and scalar/source-action laws remain separate.");
   }
  }
