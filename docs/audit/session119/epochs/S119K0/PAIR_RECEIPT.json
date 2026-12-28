@@ -1,0 +1,74 @@
+{
+  "schema": "S119K0_ONE_FINAL_PAIR",
+  "started_utc": "2026-12-28T16:36:50.168449+00:00",
+  "pid": 9626,
+  "commands": [
+    [
+      "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+      "-o",
+      "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+      "-Ds101.build.directory=/tmp/s119-K0-build",
+      "-Dtest=Session119SourceDomainTest",
+      "-Ds119.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/epochs/S119K0/exports",
+      "-DargLine=-Xmx1800m",
+      "test"
+    ],
+    [
+      "/opt/cos/kernel/bin/python3",
+      "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/tools/session119/independent119.py",
+      "--worktree",
+      "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned",
+      "--freeze",
+      "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/AS_USED_S119_K0.json",
+      "--export",
+      "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/epochs/S119K0/exports/S119_MAPS.json",
+      "--receipt",
+      "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/epochs/S119K0/INDEPENDENT_RECEIPT.json"
+    ]
+  ],
+  "launches": [
+    {
+      "label": "JAVA",
+      "started_utc": "2026-12-28T16:36:50.169990+00:00",
+      "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/groupimp",
+      "command": [
+        "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+        "-o",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-Ds101.build.directory=/tmp/s119-K0-build",
+        "-Dtest=Session119SourceDomainTest",
+        "-Ds119.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/epochs/S119K0/exports",
+        "-DargLine=-Xmx1800m",
+        "test"
+      ],
+      "pid": 9644,
+      "returncode": 0,
+      "ended_utc": "2026-12-28T16:43:49.059824+00:00"
+    },
+    {
+      "label": "INDEPENDENT",
+      "started_utc": "2026-12-28T16:43:49.101420+00:00",
+      "cwd": "/home/sprite/workspace",
+      "command": [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/tools/session119/independent119.py",
+        "--worktree",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned",
+        "--freeze",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/AS_USED_S119_K0.json",
+        "--export",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/epochs/S119K0/exports/S119_MAPS.json",
+        "--receipt",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/epochs/S119K0/INDEPENDENT_RECEIPT.json"
+      ],
+      "pid": 10150,
+      "returncode": 0,
+      "ended_utc": "2026-12-28T16:45:14.749439+00:00"
+    }
+  ],
+  "no_predecessor_run_or_main": true,
+  "automatic_retry": false,
+  "status": "PASS",
+  "ended_utc": "2026-12-28T16:45:14.816885+00:00",
+  "elapsed_seconds": 504.63943909003865
+}

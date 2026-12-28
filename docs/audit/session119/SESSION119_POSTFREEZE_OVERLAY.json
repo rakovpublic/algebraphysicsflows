@@ -1,0 +1,95 @@
+{
+  "schema": "S119_POSTFREEZE_ANALYTICAL_OVERLAY",
+  "recorded_utc": "2026-12-28T16:49:29.002869+00:00",
+  "frozen_records_unchanged": true,
+  "frozen_record_commit": "4cfd60d03d6cbe909d7e4a593ed61617788dbdcc",
+  "proof": "SESSION119_POSTFREEZE_ANALYTICAL_SCOPE.md",
+  "proof_sha256": "91d458efbcc7491aeba64308f9f73f1a380307723b6f3a47b63c45e74c3e61e0",
+  "finite_acceptance_claimed_for_this_note": false,
+  "next_unused": "T11529",
+  "new_task_ids": [],
+  "reason_no_new_task_ids": "These consequences serve the original listed obligations, not new obligations per proof line.",
+  "provenance_additions": [
+    {
+      "row_uid": "S119:D78",
+      "class": "Derived lemma",
+      "parent_uids": [
+        "S119:D70",
+        "S119:D72",
+        "S119:D75"
+      ],
+      "object_or_equation": "Local preservers are direct sums g_c tensor Id_Fc; intrinsic-self-adjoint ones merge metric-linked components; complete family-blind normal kernels and Schur eliminations retain F.",
+      "proof": "SESSION119_POSTFREEZE_ANALYTICAL_SCOPE.md section 6",
+      "domain": "Candidate generated source U; finite label factors and explicitly equipped closed normal/heavy operator domains only.",
+      "analytic_status": "Proved under stated mathematical hypotheses",
+      "implementation": "No new implementation after freeze",
+      "runtime": "NOT EXERCISED as a new theorem by S119K0",
+      "selects_physical_data": false,
+      "equipment_removed": false
+    }
+  ],
+  "new_coverage_findings": [
+    {
+      "id": "POST119-01",
+      "finding": "Source-vertex locality is distinct from four-dimensional spacetime locality; common g(x) preserves U.",
+      "proof": "section 1",
+      "tasks": [
+        "T10557-T10560",
+        "T11129-T11132"
+      ],
+      "physical_claim_promoted": false
+    },
+    {
+      "id": "POST119-02",
+      "finding": "Equipped Schur elimination can define an effective operator despite non-invariant light subspace; literal restriction is not a mandatory physical gate.",
+      "proof": "section 2",
+      "tasks": [
+        "T10709-T10712",
+        "T10965-T10968"
+      ],
+      "physical_claim_promoted": false
+    },
+    {
+      "id": "POST119-03",
+      "finding": "Even background seed is not an odd physical field; an auxiliary odd parameter alone is not a full off-shell field functor.",
+      "proof": "section 3",
+      "tasks": [
+        "T10537-T10540"
+      ],
+      "physical_claim_promoted": false
+    },
+    {
+      "id": "POST119-04",
+      "finding": "Finite coisometry is not global operator-domain equivalence; exact domain equality differs from embedding.",
+      "proof": "section 4",
+      "tasks": [
+        "T10709-T10712",
+        "T10837-T10840",
+        "T11221-T11224"
+      ],
+      "physical_claim_promoted": false
+    },
+    {
+      "id": "POST119-05",
+      "finding": "Local family-blindness theorem, intrinsic-self-adjoint merging, full normal kernel factorization and preservation by family-blind Schur elimination.",
+      "proof": "section 6",
+      "tasks": [
+        "T10569-T10572",
+        "T10685-T10692",
+        "T10697-T10712"
+      ],
+      "physical_claim_promoted": false
+    }
+  ],
+  "runtime_overlay": "VERIFICATION_S119.json",
+  "original_statuses": {
+    "T10688": "UNRESOLVED_FAMILY_SELECTION",
+    "full_S": false,
+    "complete_S_E": false,
+    "full_physical_A_source": false,
+    "original_P7": "UNREPAIRED15:0/DNT",
+    "original_fixed_A_J_AD150": "UNCHANGED",
+    "native_AD229": "UNPROVED",
+    "completed_S_only_equipment_elimination": "UNPROVED"
+  }
+}

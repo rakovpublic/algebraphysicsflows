@@ -1,0 +1,197 @@
+{
+  "schema": "S119_C1_ACTUAL_VERIFICATION",
+  "recorded_utc": "2026-12-28T17:52:19.891164+00:00",
+  "source_commit": "87445bea40a601645309116c9347e172208aea10",
+  "source_tree": "014efa24b8eb144f03bf3cfab78d9891ef893312",
+  "baseline": "03140da44711a505d66ba621935eade298a8482a",
+  "as_used": "AS_USED_S119_C1_K0.json",
+  "as_used_sha256": "2dc1cfe922f1e7a36a7b6436dc56fd35d384afcce9cc59132f8f76b4669925fa",
+  "actual_frozen_input_files": 1694,
+  "authority_bindings": 6,
+  "frozen_code_proof_record_diff_after_pair": [],
+  "manifest_committed_with_later_evidence": "Manifest excluded itself from source tree; exact bytes were SHA-bound by launcher before execution, then retained with raw evidence.",
+  "epoch": "S119C1K0",
+  "status": "PASS",
+  "commands_and_launches": {
+    "schema": "S119C1K0_ONE_AFFECTED_CONTINUATION_PAIR",
+    "started_utc": "2026-12-28T17:36:44.088228+00:00",
+    "pid": 18332,
+    "as_used_sha256": "2dc1cfe922f1e7a36a7b6436dc56fd35d384afcce9cc59132f8f76b4669925fa",
+    "commands": [
+      [
+        "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+        "-o",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-Ds101.build.directory=/tmp/s119-C1K0-build",
+        "-Dtest=Session119VariationalDescentTest",
+        "-Ds119.c1.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/continuation1/epochs/S119C1K0/exports",
+        "-DargLine=-Xmx1800m",
+        "test"
+      ],
+      [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/tools/session119/independent119_c1.py",
+        "--worktree",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned",
+        "--freeze",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/continuation1/AS_USED_S119_C1_K0.json",
+        "--export",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/continuation1/epochs/S119C1K0/exports/S119_C1_ACTIONS.json",
+        "--receipt",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/continuation1/epochs/S119C1K0/INDEPENDENT_RECEIPT.json"
+      ]
+    ],
+    "launches": [
+      {
+        "label": "JAVA",
+        "started_utc": "2026-12-28T17:36:44.091720+00:00",
+        "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/groupimp",
+        "command": [
+          "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+          "-o",
+          "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+          "-Ds101.build.directory=/tmp/s119-C1K0-build",
+          "-Dtest=Session119VariationalDescentTest",
+          "-Ds119.c1.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/continuation1/epochs/S119C1K0/exports",
+          "-DargLine=-Xmx1800m",
+          "test"
+        ],
+        "pid": 18405,
+        "returncode": 0,
+        "ended_utc": "2026-12-28T17:45:54.023456+00:00"
+      },
+      {
+        "label": "INDEPENDENT",
+        "started_utc": "2026-12-28T17:45:54.187350+00:00",
+        "cwd": "/home/sprite/workspace",
+        "command": [
+          "/opt/cos/kernel/bin/python3",
+          "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/tools/session119/independent119_c1.py",
+          "--worktree",
+          "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned",
+          "--freeze",
+          "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/continuation1/AS_USED_S119_C1_K0.json",
+          "--export",
+          "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/continuation1/epochs/S119C1K0/exports/S119_C1_ACTIONS.json",
+          "--receipt",
+          "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session119-sol61-owned/docs/audit/session119/continuation1/epochs/S119C1K0/INDEPENDENT_RECEIPT.json"
+        ],
+        "pid": 19157,
+        "returncode": 0,
+        "ended_utc": "2026-12-28T17:47:51.011914+00:00"
+      }
+    ],
+    "original_S119K0_rerun": false,
+    "no_predecessor_run_or_main": true,
+    "automatic_retry": false,
+    "status": "PASS",
+    "ended_utc": "2026-12-28T17:47:51.238966+00:00",
+    "elapsed_seconds": 667.1367381099844
+  },
+  "maven": {
+    "test_class": "Session119VariationalDescentTest",
+    "methods": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "class_seconds": 5.2,
+    "maven_reported_duration": "09:07 min",
+    "compiled_production_sources_NOT_TESTS": 1184,
+    "compiled_test_sources_NOT_TESTS": 432,
+    "warnings": [
+      "UTF-8/platform encoding",
+      "Java8 bootstrap classpath",
+      "unchecked/deprecated APIs",
+      "Log4j2 missing implementation fallback"
+    ]
+  },
+  "independent": {
+    "status": "PASS",
+    "scope": "NEW S119C1 quadratic action/complete stationary elimination/functional descent/effective source-image polynomial/split-frame covariance; not physical source admission or full S",
+    "counts": {
+      "matrix_identities": 614,
+      "matrix_entry_comparisons": 4937,
+      "scalar_assertions": 590,
+      "semantic_binding_assertions": 8091,
+      "independent_private_Java_claims": 0
+    },
+    "included_accepted_parent_reconstruction": {
+      "matrix_identities": 11,
+      "matrix_entry_comparisons": 85
+    },
+    "new_equation_matrix_identities": 603,
+    "new_equation_entry_comparisons": 4852,
+    "old_acceptance_cohorts_run": false,
+    "universal_proofs": "SESSION119_C1_DERIVATION.md; analytical, not inferred from finite examples",
+    "private_Java_claims": "Java only, not independently recertified",
+    "started_utc": "2026-12-28T17:45:55.388378+00:00",
+    "ended_utc": "2026-12-28T17:47:50.996771+00:00",
+    "elapsed_seconds": 115.6063745500287
+  },
+  "counts_separation": "603 new-equation matrix identities/4852 entries;11 accepted-parent reconstruction comparisons/85 entries; totals614/4937.590 scalar and8091 semantic assertions are distinct.0 independent private-Java claims.",
+  "mathematical_failed_epochs": [],
+  "mathematical_repairs_used": 0,
+  "pre_freeze_static_review_correction": "Initial inventory parser saw108 node(n,...) entries and omitted6 literal n.put entries. Added the latter syntax; no Java or mathematical acceptance ran. Original diagnostic is in conversation tool output, not an invented raw log.",
+  "raw_evidence_sha256": {
+    "docs/audit/session119/continuation1/epochs/S119C1K0/DONE": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+    "docs/audit/session119/continuation1/epochs/S119C1K0/INDEPENDENT.log": "c0d5a6c4cf08f8444f361f252e2f67cb0572f53d54fdd7f2a2e5909f672ca537",
+    "docs/audit/session119/continuation1/epochs/S119C1K0/INDEPENDENT_RECEIPT.json": "c0d5a6c4cf08f8444f361f252e2f67cb0572f53d54fdd7f2a2e5909f672ca537",
+    "docs/audit/session119/continuation1/epochs/S119C1K0/JAVA.log": "350e635ef8cf81373420c1204cbd1ada25df98274275e89d453aa981155cd9ff",
+    "docs/audit/session119/continuation1/epochs/S119C1K0/LAUNCHER.log": "d33275e47d37b3e2026e1fdf8e50ebf6e03c1a6f1b8fccf71b91c0507fe69904",
+    "docs/audit/session119/continuation1/epochs/S119C1K0/PAIR_RECEIPT.json": "d33275e47d37b3e2026e1fdf8e50ebf6e03c1a6f1b8fccf71b91c0507fe69904",
+    "docs/audit/session119/continuation1/epochs/S119C1K0/exports/S119_C1_ACTIONS.json": "99ba45df4e7650c7969986f861e763fa850f360bb0542a138fd12a4320d06c7e"
+  },
+  "claim_runtime_overlay": {
+    "T11529": "Finite implementation and new equation controls PASS; universal proof remains analytical",
+    "T11530": "Complete finite stationary maps/kernels PASS; no unbounded physical domain theorem",
+    "T11531": "Actual-arrow and nonunitary split-frame finite controls PASS; post-freeze D85/D86 analytical only",
+    "T11532": "Actual five native graph-energy applications PASS; graph is not physical Dirac",
+    "T11533": "Exact polynomial source-image coefficients and evaluated source elimination PASS; not physical A_source",
+    "T11534": "Actual registry/parent/private-constructor/defensive/negative controls PASS in Java only",
+    "T11535": "One NEW affected continuation pair PASS; original S119K0 not rerun",
+    "T11536": "Historical preservation/runtime reconciliation delivered; full SM not closed"
+  },
+  "private_Java_only": [
+    "Normal actual owner and Session105 transfer/discovery",
+    "Private constructors",
+    "Pairing/domain/foreign-parent rejection",
+    "Defensive matrix copies",
+    "Required114-key inventory; not a mathematical identity"
+  ],
+  "domain_assertion_count": "Not separately instrumented; do not turn number of methods into number of negative assertions.",
+  "dependencies": "One normal owner and actual parent constructors with inherited checks. Existing JSON formatter only; no predecessor test fixture or @Test/checker.run/main invoked.",
+  "not_run": [
+    "Original S119K0 pair",
+    "Any predecessor acceptance cohort",
+    "Full test suite",
+    "CI",
+    "Git push",
+    "Frame-dependent new source operation or physical global PDE/domain acceptance"
+  ],
+  "postfreeze_scope": "SESSION119_C1_POSTFREEZE_OVERLAY.json; no finite acceptance attributed to those added proofs",
+  "scientific_status": {
+    "T10688": "UNRESOLVED_FAMILY_SELECTION",
+    "full_S": false,
+    "complete_S_E": false,
+    "full_physical_A_source": false,
+    "new_physical_admission_implications_proved": 0,
+    "original_P7": "UNREPAIRED15:0/DNT",
+    "original_fixed_A_J_AD150": "UNCHANGED",
+    "native_AD229": "UNPROVED",
+    "completed_S_only_equipment_elimination": "UNPROVED"
+  },
+  "next_unused": "T11537",
+  "time_accounting": {
+    "request_utc_minute": "2026-12-28T17:07Z",
+    "first_explicit_work_clock_utc": "2026-12-28T17:12:23.445039+00:00",
+    "record_snapshot_utc": "2026-12-28T17:52:19.891164+00:00",
+    "elapsed_seconds_from_first_explicit_clock": 2396.446125,
+    "earlier_reading_not_separately_timed": true,
+    "pure_math_useful_work_separately_timed": false,
+    "pair_seconds": 667.1367381099844,
+    "requested_6_to_10_hour_sustained_mandate_met": false,
+    "hard_platform_failure_established": false,
+    "boundary": "Verified additional partial implementation, not fulfillment of full-SM or continuous-duration stopping mandate; no exhaustion/impossibility or background-continuation claim."
+  },
+  "final_evidence_commit_and_archive_binding": "External DELIVERY_S119_C1.json; non-self-referential binding after final commit."
+}

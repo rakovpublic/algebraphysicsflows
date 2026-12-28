@@ -1,0 +1,4142 @@
+{
+  "schema": "S119_LITERAL_PROVENANCE_PRESERVATION_AND_REAL_DELTAS",
+  "evidence_source": {
+    "path": "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION119_AUDIT_EVIDENCE.json",
+    "sha256": "a3d4942aa7a4f598b2a418c18966dab682305b9343334e1e63fbb4560bcb53ef"
+  },
+  "inherited_rows": [
+    {
+      "row_uid": "S113:01:N01",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [],
+      "object_or_equation": "Working CCDR/synthesis core, operational q_source=1; no new event/fold/rank law",
+      "original_reference": {
+        "row_uid": "S113:01:N01",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/0",
+        "row_sha256": "c509708c45ca422822b29756764baed6107a20d206293e9bbb26f754dd52a548",
+        "class": "Native fixed primitive",
+        "parent_uids": [],
+        "object_or_equation": "Working CCDR/synthesis core, operational q_source=1; no new event/fold/rank law"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:02:N02",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:01:N01"
+      ],
+      "object_or_equation": "Native bi-Cayley triple and its fixed bilinear/triple maps",
+      "original_reference": {
+        "row_uid": "S113:02:N02",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/1",
+        "row_sha256": "a3d8edaf08dc11a38613bafc54516e8095a716f08ece5a972e86358c280c1382",
+        "class": "Native fixed primitive",
+        "parent_uids": [
+          "S113:01:N01"
+        ],
+        "object_or_equation": "Native bi-Cayley triple and its fixed bilinear/triple maps"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:03:N03",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:02:N02"
+      ],
+      "object_or_equation": "Splus=Lambda^even C5; V=C5+dual C5; gamma(v)=wedge+contraction",
+      "original_reference": {
+        "row_uid": "S113:03:N03",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/2",
+        "row_sha256": "5fd0c4f80d5da620b7b7ff763dcc4ca7c6ec2cbe644efde334513b7ce46b0b59",
+        "class": "Native fixed primitive",
+        "parent_uids": [
+          "S113:02:N02"
+        ],
+        "object_or_equation": "Splus=Lambda^even C5; V=C5+dual C5; gamma(v)=wedge+contraction"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:04:N04",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:03:N03"
+      ],
+      "object_or_equation": "Declared internal Hermitian form h and compact conjugation sigma; q(sigma v,w)=h(v,w)",
+      "original_reference": {
+        "row_uid": "S113:04:N04",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/3",
+        "row_sha256": "db9941c98fc9754bd22f7991315046369c8f0f00acf09084fb219260bdf4168d",
+        "class": "Native fixed primitive",
+        "parent_uids": [
+          "S113:03:N03"
+        ],
+        "object_or_equation": "Declared internal Hermitian form h and compact conjugation sigma; q(sigma v,w)=h(v,w)"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:05:N05",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:03:N03"
+      ],
+      "object_or_equation": "U86-BLD actual source complexes with label/edge maps",
+      "original_reference": {
+        "row_uid": "S113:05:N05",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/4",
+        "row_sha256": "501810de269b18df1cc356983be2049be7d0dfe697419e3de1030a46ceb41361",
+        "class": "Native fixed primitive",
+        "parent_uids": [
+          "S113:03:N03"
+        ],
+        "object_or_equation": "U86-BLD actual source complexes with label/edge maps"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:06:N06",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:05:N05"
+      ],
+      "object_or_equation": "X_TENSOR_alg(K)=C^0(K;Splus)[I88,AD90]",
+      "original_reference": {
+        "row_uid": "S113:06:N06",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/5",
+        "row_sha256": "aee7275c14ec72cfda888083fdfdbef8661a39ecd5e71f9df3d65669062e88b6",
+        "class": "Native fixed primitive",
+        "parent_uids": [
+          "S113:03:N03",
+          "S113:05:N05"
+        ],
+        "object_or_equation": "X_TENSOR_alg(K)=C^0(K;Splus)[I88,AD90]"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:07:N07",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:05:N05"
+      ],
+      "object_or_equation": "X23a Variant A author interpolation at P7 label-definition scope",
+      "original_reference": {
+        "row_uid": "S113:07:N07",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/6",
+        "row_sha256": "f58ada04a8f6dae1232a13116c5be4f5fa835ffcafe717427c09b71225c2c71d",
+        "class": "Native fixed primitive",
+        "parent_uids": [
+          "S113:05:N05"
+        ],
+        "object_or_equation": "X23a Variant A author interpolation at P7 label-definition scope"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:08:N08",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:01:N01"
+      ],
+      "object_or_equation": "Formal HC_P7 retained unchanged at formal-hypothesis scope",
+      "original_reference": {
+        "row_uid": "S113:08:N08",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/7",
+        "row_sha256": "b461dadf29092a12d5c739b51ca078d91b7a33429b97a31e75214d88763165b1",
+        "class": "Native fixed primitive",
+        "parent_uids": [
+          "S113:01:N01"
+        ],
+        "object_or_equation": "Formal HC_P7 retained unchanged at formal-hypothesis scope"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:09:E01",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:04:N04",
+        "S113:05:N05"
+      ],
+      "object_or_equation": "Supplied oriented A1 edge e=(K,x,y,orientation); dim(Lp cap Lq)=3",
+      "original_reference": {
+        "row_uid": "S113:09:E01",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/8",
+        "row_sha256": "a8655999e27a895193681d93f2eb79f12ed54645f83ccd4265fca3b3bb3e83b9",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:03:N03",
+          "S113:04:N04",
+          "S113:05:N05"
+        ],
+        "object_or_equation": "Supplied oriented A1 edge e=(K,x,y,orientation); dim(Lp cap Lq)=3"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:10:E02",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:09:E01"
+      ],
+      "object_or_equation": "Declared marking reading: rays, first vector/second ray, both vectors or annihilator flag",
+      "original_reference": {
+        "row_uid": "S113:10:E02",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/9",
+        "row_sha256": "fe68be63d1d090e43c4ff8638f1ae3339286067609d60e13f4ed11e69893963c",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:09:E01"
+        ],
+        "object_or_equation": "Declared marking reading: rays, first vector/second ray, both vectors or annihilator flag"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:11:L01",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:04:N04"
+      ],
+      "object_or_equation": "X10 frame transitivity/representative independence at stated orbit scope",
+      "original_reference": {
+        "row_uid": "S113:11:L01",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/10",
+        "row_sha256": "0dc2cd9d165ba2eeb7c83b52e58714ec2d576f9aef6d15af1c97dd3b176e18c1",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:03:N03",
+          "S113:04:N04"
+        ],
+        "object_or_equation": "X10 frame transitivity/representative independence at stated orbit scope"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:12:L02",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:09:E01",
+        "S113:03:N03"
+      ],
+      "object_or_equation": "X22[I86]: A1 incidence forces rank-one decomposable labels",
+      "original_reference": {
+        "row_uid": "S113:12:L02",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/11",
+        "row_sha256": "cc616b45c99907560339a1f68b83902d4065960664b4841aaacaa308edaa1d01",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:09:E01",
+          "S113:03:N03"
+        ],
+        "object_or_equation": "X22[I86]: A1 incidence forces rank-one decomposable labels"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:13:L03",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:09:E01",
+        "S113:03:N03"
+      ],
+      "object_or_equation": "X23b[I86]: A1 forces purity (nonpure D5 spinor annihilator rank1)",
+      "original_reference": {
+        "row_uid": "S113:13:L03",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/12",
+        "row_sha256": "a005c389d43f63c69ea31ad80057f8a882b43cebe250cbd02d6b662ed3db81ab",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:09:E01",
+          "S113:03:N03"
+        ],
+        "object_or_equation": "X23b[I86]: A1 forces purity (nonpure D5 spinor annihilator rank1)"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:14:E03",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:04:N04"
+      ],
+      "object_or_equation": "Declared ordered internal compact volume and pairing Splus x Sminus -> C",
+      "original_reference": {
+        "row_uid": "S113:14:E03",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/13",
+        "row_sha256": "1eab990ed437bfa17f301ceae65c418473bf2a10365a3b4036c4005b8b15439a",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:03:N03",
+          "S113:04:N04"
+        ],
+        "object_or_equation": "Declared ordered internal compact volume and pairing Splus x Sminus -> C"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:15:L04",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:09:E01",
+        "S113:10:E02",
+        "S113:03:N03",
+        "S113:04:N04"
+      ],
+      "object_or_equation": "N=Lp cap Lq_perp rank3; E=Lp cap N^perp rank2; H=Fix sigma(E+sigmaE) rank4",
+      "original_reference": {
+        "row_uid": "S113:15:L04",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/14",
+        "row_sha256": "2b1e48387c617cf1fc547b8b5bb05df3ea83158d53c4fbf7e4803d79fc9091cd",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:09:E01",
+          "S113:10:E02",
+          "S113:03:N03",
+          "S113:04:N04"
+        ],
+        "object_or_equation": "N=Lp cap Lq_perp rank3; E=Lp cap N^perp rank2; H=Fix sigma(E+sigmaE) rank4"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:16:E04",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:09:E01",
+        "S113:03:N03"
+      ],
+      "object_or_equation": "External generated D5/parabolic quotient and K3 comparison target, source-to-external comparison maps",
+      "original_reference": {
+        "row_uid": "S113:16:E04",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/15",
+        "row_sha256": "91aec82af69a7575425ff9344b44e6ff5bbacfb21a0a2fbd136749312d96ecde",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:09:E01",
+          "S113:03:N03"
+        ],
+        "object_or_equation": "External generated D5/parabolic quotient and K3 comparison target, source-to-external comparison maps"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:17:E05",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:16:E04"
+      ],
+      "object_or_equation": "External common family space K3 with six sector identifications",
+      "original_reference": {
+        "row_uid": "S113:17:E05",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/16",
+        "row_sha256": "aba2d82c7dd1dcaf6e558bdec51d0deb2d25c411f3b2473a7bd218526af9078b",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:16:E04"
+        ],
+        "object_or_equation": "External common family space K3 with six sector identifications"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:18:E06",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:17:E05",
+        "S113:06:N06"
+      ],
+      "object_or_equation": "External quotient/comparison B and sector identifications",
+      "original_reference": {
+        "row_uid": "S113:18:E06",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/17",
+        "row_sha256": "c4b96c93e9e4b91d02ca0664a4636598d73b5e662b09b59ff70b2221e1f74652",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:17:E05",
+          "S113:06:N06"
+        ],
+        "object_or_equation": "External quotient/comparison B and sector identifications"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:19:E07",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:16:E04",
+        "S113:17:E05",
+        "S113:04:N04"
+      ],
+      "object_or_equation": "Frozen real algebra C+H+M3(C) and full32 left/right/J/Gamma",
+      "original_reference": {
+        "row_uid": "S113:19:E07",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/18",
+        "row_sha256": "a19f905040c26bdb50506224187201e46657f4fdab55a96a36ba45c487c8f749",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:16:E04",
+          "S113:17:E05",
+          "S113:04:N04"
+        ],
+        "object_or_equation": "Frozen real algebra C+H+M3(C) and full32 left/right/J/Gamma"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:20:E08",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:04:N04"
+      ],
+      "object_or_equation": "Induced internal metric G and frozen J/Gamma; KO6 JGamma=-GammaJ",
+      "original_reference": {
+        "row_uid": "S113:20:E08",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/19",
+        "row_sha256": "390c98f8d79a964e939f00dc3104b2861ad2a861ec4bfcf1a596ffd946bda41d",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:19:E07",
+          "S113:04:N04"
+        ],
+        "object_or_equation": "Induced internal metric G and frozen J/Gamma; KO6 JGamma=-GammaJ"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:21:L05",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:15:L04",
+        "S113:19:E07",
+        "S113:20:E08"
+      ],
+      "object_or_equation": "H_A1=H_D through actual Clifford-coordinate comparison",
+      "original_reference": {
+        "row_uid": "S113:21:L05",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/20",
+        "row_sha256": "a09cac1404a1ba72b90dcd1993d51172b1a00d3e57d60f9e429013b7db854b7c",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:15:L04",
+          "S113:19:E07",
+          "S113:20:E08"
+        ],
+        "object_or_equation": "H_A1=H_D through actual Clifford-coordinate comparison"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:22:L06",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:06:N06",
+        "S113:16:E04",
+        "S113:18:E06"
+      ],
+      "object_or_equation": "Raw multiplicity Hom_so10(Splus,H0(K))=C^V; all six maps use same arbitrary B",
+      "original_reference": {
+        "row_uid": "S113:22:L06",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/21",
+        "row_sha256": "71742f2e2100c26404ccbfa37dd096039c88adb535da5113d6cd6d2e997585f0",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:06:N06",
+          "S113:16:E04",
+          "S113:18:E06"
+        ],
+        "object_or_equation": "Raw multiplicity Hom_so10(Splus,H0(K))=C^V; all six maps use same arbitrary B"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:23:L07",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:14:E03",
+        "S113:19:E07",
+        "S113:20:E08"
+      ],
+      "object_or_equation": "Complete chiral coefficient inverse 10+120+126=256 and LDR reconstruction",
+      "original_reference": {
+        "row_uid": "S113:23:L07",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/22",
+        "row_sha256": "380c2726a99f994da3aa7f2c47c3eb649c0d497ba751af3fd9d9d2ad692845cf",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:14:E03",
+          "S113:19:E07",
+          "S113:20:E08"
+        ],
+        "object_or_equation": "Complete chiral coefficient inverse 10+120+126=256 and LDR reconstruction"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:24:L08",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:20:E08",
+        "S113:17:E05"
+      ],
+      "object_or_equation": "Complete fixed-lift first-order basis: diag32, paired62, whole282",
+      "original_reference": {
+        "row_uid": "S113:24:L08",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/23",
+        "row_sha256": "e9448ae283dc6772523c820fd8ddbcdb1588a687bceb6920e0d5a9e28dde122d",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:19:E07",
+          "S113:20:E08",
+          "S113:17:E05"
+        ],
+        "object_or_equation": "Complete fixed-lift first-order basis: diag32, paired62, whole282"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:25:E09",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:02:N02",
+        "S113:17:E05",
+        "S113:19:E07",
+        "S113:20:E08"
+      ],
+      "object_or_equation": "Domain I elementary real10 x one symmetric complex3x3 coefficient",
+      "original_reference": {
+        "row_uid": "S113:25:E09",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/24",
+        "row_sha256": "15bd5977134eafbe17f17005d8dbd72b69b7de2c955a72a35eeca4cf4211eeeb",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:02:N02",
+          "S113:17:E05",
+          "S113:19:E07",
+          "S113:20:E08"
+        ],
+        "object_or_equation": "Domain I elementary real10 x one symmetric complex3x3 coefficient"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:26:E10",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:25:E09"
+      ],
+      "object_or_equation": "Domain II finite sums/copy count/channels and summation law",
+      "original_reference": {
+        "row_uid": "S113:26:E10",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/25",
+        "row_sha256": "59fa5d605111bf926cea993205d9d2aa2a422a0a8ff4c11870a4e20d97c41fa3",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:25:E09"
+        ],
+        "object_or_equation": "Domain II finite sums/copy count/channels and summation law"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:27:D01",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:23:L07"
+      ],
+      "object_or_equation": "Domain III unrestricted complex envelope as a physical field law",
+      "original_reference": {
+        "row_uid": "S113:27:D01",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/26",
+        "row_sha256": "7b5c1957228e9039259a768845b86102c1892ddd8afd9e78b8c507ae2e32741e",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:23:L07"
+        ],
+        "object_or_equation": "Domain III unrestricted complex envelope as a physical field law"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:28:L09",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:24:L08"
+      ],
+      "object_or_equation": "Complete scalar criterion complement=0 and all minors W_2x36=0; active iff W nonzero",
+      "original_reference": {
+        "row_uid": "S113:28:L09",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/27",
+        "row_sha256": "9e12b4438260ee1b64b2c0cb85fa7f45d7206e6568cf01a981ecfd17d0187789",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:24:L08"
+        ],
+        "object_or_equation": "Complete scalar criterion complement=0 and all minors W_2x36=0; active iff W nonzero"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:29:L10",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:25:E09",
+        "S113:21:L05"
+      ],
+      "object_or_equation": "Domain-I W(x,Y)=h(x)y(Y)^t; admitted x-plane4; no complement",
+      "original_reference": {
+        "row_uid": "S113:29:L10",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/28",
+        "row_sha256": "6cbb65ce9ff6ad329632cd6c399857423e04bdb314ba8549d37b53ac6264f315",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:25:E09",
+          "S113:21:L05"
+        ],
+        "object_or_equation": "Domain-I W(x,Y)=h(x)y(Y)^t; admitted x-plane4; no complement"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:30:L11",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:20:E08",
+        "S113:25:E09"
+      ],
+      "object_or_equation": "Whole-lift Frame/source Spin transport on supplied arrows",
+      "original_reference": {
+        "row_uid": "S113:30:L11",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/29",
+        "row_sha256": "45546ba301f613f93d47323a6f4f96754bb31a0c93197d45b2ecf2b42be9b6c0",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:19:E07",
+          "S113:20:E08",
+          "S113:25:E09"
+        ],
+        "object_or_equation": "Whole-lift Frame/source Spin transport on supplied arrows"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:31:E11",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:30:L11"
+      ],
+      "object_or_equation": "Actual rotor steps, incoming Frame maps and parent chain",
+      "original_reference": {
+        "row_uid": "S113:31:E11",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/30",
+        "row_sha256": "faa13ca38ca71c61eba0133e05c1d11c9973406ba5bdfad176cb6b68118b5cb8",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:30:L11"
+        ],
+        "object_or_equation": "Actual rotor steps, incoming Frame maps and parent chain"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:32:E12",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:15:L04",
+        "S113:04:N04"
+      ],
+      "object_or_equation": "Source endomorphism contract: all graded complex endomorphisms OR quaternion candidate",
+      "original_reference": {
+        "row_uid": "S113:32:E12",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/31",
+        "row_sha256": "083e5cf8a64975f6aa7deead2160226e5843f830a5a2fc981d5c0fbae82e970d",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:15:L04",
+          "S113:04:N04"
+        ],
+        "object_or_equation": "Source endomorphism contract: all graded complex endomorphisms OR quaternion candidate"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:33:L12",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:32:E12",
+        "S113:15:L04"
+      ],
+      "object_or_equation": "Actual source algebra product/star/centre: real26 centre4 or real22 centre3",
+      "original_reference": {
+        "row_uid": "S113:33:L12",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/32",
+        "row_sha256": "e70c6d35e8f44f73229efd8005d87eba7d591692eac872c67117bf0fa0d82a2e",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:32:E12",
+          "S113:15:L04"
+        ],
+        "object_or_equation": "Actual source algebra product/star/centre: real26 centre4 or real22 centre3"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:34:L13",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:20:E08"
+      ],
+      "object_or_equation": "Original fixed-pi AD150 central-union obstruction: 12n<=rank(L+R-LR)<=24n<32n",
+      "original_reference": {
+        "row_uid": "S113:34:L13",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/33",
+        "row_sha256": "b01e5e53d75b2e3f33d2a41c39726d0cf3536e0b38532352a5742ccedc4c875a",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:19:E07",
+          "S113:20:E08"
+        ],
+        "object_or_equation": "Original fixed-pi AD150 central-union obstruction: 12n<=rank(L+R-LR)<=24n<32n"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:35:L14",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:05:N05"
+      ],
+      "object_or_equation": "Original full-P7 atlas15:0/DNT obstruction",
+      "original_reference": {
+        "row_uid": "S113:35:L14",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/34",
+        "row_sha256": "52d51a9ee2d7ae1c1788dd77e121e1e480de82e00ab14be250d3b6df2bf98753",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:05:N05"
+        ],
+        "object_or_equation": "Original full-P7 atlas15:0/DNT obstruction"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:36:E13",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "object_or_equation": "smooth manifold M: dim_R M=4",
+      "original_reference": {
+        "row_uid": "S113:36:E13",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/35",
+        "row_sha256": "17ec8e3b77e6fd2d1a5b5b3a400dbd10a80df03492b9dc0c8fd9b34fc5558d06",
+        "class": "Supplied equipment",
+        "parent_uids": [],
+        "object_or_equation": "smooth manifold M: dim_R M=4"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:37:E14",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "object_or_equation": "Lorentzian metric g: signature(1,3), eta=diag(+---)",
+      "original_reference": {
+        "row_uid": "S113:37:E14",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/36",
+        "row_sha256": "9f822e1472dcc01513fb5d56a646dfe5b75a26e96b0b04f8a901c25eb9142ce8",
+        "class": "Supplied equipment",
+        "parent_uids": [],
+        "object_or_equation": "Lorentzian metric g: signature(1,3), eta=diag(+---)"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:38:E15",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "object_or_equation": "orientation o: oriented atlas",
+      "original_reference": {
+        "row_uid": "S113:38:E15",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/37",
+        "row_sha256": "c46bcbf3f4ee73f3437e963f59db02c5e7f04e6f98ec51e75d606044c4e71338",
+        "class": "Supplied equipment",
+        "parent_uids": [],
+        "object_or_equation": "orientation o: oriented atlas"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:39:E16",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "object_or_equation": "time orientation t: future timelike cone",
+      "original_reference": {
+        "row_uid": "S113:39:E16",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/38",
+        "row_sha256": "f2db0d9af7f55d96ad7d024cb2a7f08a0be99719673b1d419e859a89fb0683c4",
+        "class": "Supplied equipment",
+        "parent_uids": [],
+        "object_or_equation": "time orientation t: future timelike cone"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:40:E17",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "object_or_equation": "ordinary Spin structure P_Spin: Spin^+(1,3)=SL2(C) covering SO^+(1,3)",
+      "original_reference": {
+        "row_uid": "S113:40:E17",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/39",
+        "row_sha256": "647535f86f1a99c90a6e2cc3b31844285526e1ea0b91efa294c2f6f7d2d4ea77",
+        "class": "Supplied equipment",
+        "parent_uids": [],
+        "object_or_equation": "ordinary Spin structure P_Spin: Spin^+(1,3)=SL2(C) covering SO^+(1,3)"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:41:E18",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "object_or_equation": "compatible volume/density: dvol_g=sqrt(abs(det g)) d^4x, used once",
+      "original_reference": {
+        "row_uid": "S113:41:E18",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/40",
+        "row_sha256": "5a4d9ddaa3bae705c160ade5c7284f80b9966042361d7386d49f5c6b83905085",
+        "class": "Supplied equipment",
+        "parent_uids": [],
+        "object_or_equation": "compatible volume/density: dvol_g=sqrt(abs(det g)) d^4x, used once"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:42:E19",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "object_or_equation": "variation/boundary convention: compactly supported varied fields and variations; no boundary integrations claimed",
+      "original_reference": {
+        "row_uid": "S113:42:E19",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/41",
+        "row_sha256": "0a3d759baeaf75669b47fcc8ca26043d21b82405c74a2509187fa2d16e23d8fc",
+        "class": "Supplied equipment",
+        "parent_uids": [],
+        "object_or_equation": "variation/boundary convention: compactly supported varied fields and variations; no boundary integrations claimed"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:43:E20",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17"
+      ],
+      "object_or_equation": "Classical odd Grassmann statistics and local polynomial natural operator category",
+      "original_reference": {
+        "row_uid": "S113:43:E20",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/42",
+        "row_sha256": "e78275cf93c5b3170468ba8de6603c203bcde003cab1e47a0b755cdc393ef7ba",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:36:E13",
+          "S113:37:E14",
+          "S113:38:E15",
+          "S113:39:E16",
+          "S113:40:E17"
+        ],
+        "object_or_equation": "Classical odd Grassmann statistics and local polynomial natural operator category"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:44:E21",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:36:E13",
+        "S113:40:E17",
+        "S113:19:E07"
+      ],
+      "object_or_equation": "Gauge principal G_SM bundle and smooth compatible connections",
+      "original_reference": {
+        "row_uid": "S113:44:E21",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/43",
+        "row_sha256": "cfb5c35644c164be5410578a97b16ef806022a1ad15e05041a3f51c1db273ab8",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:36:E13",
+          "S113:40:E17",
+          "S113:19:E07"
+        ],
+        "object_or_equation": "Gauge principal G_SM bundle and smooth compatible connections"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:45:E22",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:17:E05",
+        "S113:20:E08",
+        "S113:44:E21"
+      ],
+      "object_or_equation": "Hermitian family/internal pairings for kinetic terms",
+      "original_reference": {
+        "row_uid": "S113:45:E22",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/44",
+        "row_sha256": "9c4403a814d561dce7056ce677f5d2ce31b9860d398ce24703fa906026951ffd",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:17:E05",
+          "S113:20:E08",
+          "S113:44:E21"
+        ],
+        "object_or_equation": "Hermitian family/internal pairings for kinetic terms"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:46:E23",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:17:E05"
+      ],
+      "object_or_equation": "Old aligned scalar support and common nonzero direction with some coefficient nonzero",
+      "original_reference": {
+        "row_uid": "S113:46:E23",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/45",
+        "row_sha256": "83e5b8b9161de130858d6a58bdb7400bdc381a3af77cf56785d018bc0a30d6e0",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:19:E07",
+          "S113:17:E05"
+        ],
+        "object_or_equation": "Old aligned scalar support and common nonzero direction with some coefficient nonzero"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:47:E24",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:17:E05",
+        "S113:46:E23"
+      ],
+      "object_or_equation": "Conventional left-Weyl chirality and GLOBAL_SPURION family role",
+      "original_reference": {
+        "row_uid": "S113:47:E24",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/46",
+        "row_sha256": "877031d44a2b8ff21c3ad1228ae4a0f5bca8f9f667e2996fece139a74791c250",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:17:E05",
+          "S113:46:E23"
+        ],
+        "object_or_equation": "Conventional left-Weyl chirality and GLOBAL_SPURION family role"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:48:L15",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:46:E23",
+        "S113:47:E24"
+      ],
+      "object_or_equation": "Four Yukawa invariant lines tensor Mat3(C); neutral Sym3(C)",
+      "original_reference": {
+        "row_uid": "S113:48:L15",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/47",
+        "row_sha256": "156febd4cf593a41fb993817649476683b09690ca871a733537583540a794cfa",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:19:E07",
+          "S113:46:E23",
+          "S113:47:E24"
+        ],
+        "object_or_equation": "Four Yukawa invariant lines tensor Mat3(C); neutral Sym3(C)"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:49:L16",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:47:E24"
+      ],
+      "object_or_equation": "Connected faithful Z6 kernel and ordinary4D-Spin representation anomaly including nonliftable bundles",
+      "original_reference": {
+        "row_uid": "S113:49:L16",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/48",
+        "row_sha256": "e8b37f8714040aedf780b3b458245a1550e573135e2e2d713c8770f871715407",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:19:E07",
+          "S113:47:E24"
+        ],
+        "object_or_equation": "Connected faithful Z6 kernel and ordinary4D-Spin representation anomaly including nonliftable bundles"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:50:L17",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:16:E04",
+        "S113:17:E05",
+        "S113:19:E07",
+        "S113:20:E08",
+        "S113:46:E23",
+        "S113:47:E24",
+        "S113:48:L15",
+        "S113:49:L16"
+      ],
+      "object_or_equation": "Positive compatible conditional v6 / later locus descent",
+      "original_reference": {
+        "row_uid": "S113:50:L17",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/49",
+        "row_sha256": "2f6400be80e05b5cc7f8469dafd2dfa0074c963a69c9570fd7ae3c7e68b2f301",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:16:E04",
+          "S113:17:E05",
+          "S113:19:E07",
+          "S113:20:E08",
+          "S113:46:E23",
+          "S113:47:E24",
+          "S113:48:L15",
+          "S113:49:L16"
+        ],
+        "object_or_equation": "Positive compatible conditional v6 / later locus descent"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:51:E25",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:01:N01"
+      ],
+      "object_or_equation": "Boundary/orbifold involutions, lifts, operator domains and pairings if used",
+      "original_reference": {
+        "row_uid": "S113:51:E25",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/50",
+        "row_sha256": "d712cf6c282d644d840e459f5f0a5f4b7df49ccc09df469d6deb13bebf89097d",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:01:N01"
+        ],
+        "object_or_equation": "Boundary/orbifold involutions, lifts, operator domains and pairings if used"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:52:E26",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "object_or_equation": "BZ band Hilbert module, lattice/band operator, six-sector evaluation",
+      "original_reference": {
+        "row_uid": "S113:52:E26",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/51",
+        "row_sha256": "296f0f85652fbe7a74771d481b9526ef017cd0df5705a20383c44e98a168aa0a",
+        "class": "Supplied equipment",
+        "parent_uids": [],
+        "object_or_equation": "BZ band Hilbert module, lattice/band operator, six-sector evaluation"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:53:E27",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "object_or_equation": "Spectral/source functional, coefficients and scaling bridge",
+      "original_reference": {
+        "row_uid": "S113:53:E27",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/52",
+        "row_sha256": "89a6aedee532d9f4aadfa3bf1e62067683e7d316c2d68b810e2213bc86d942dc",
+        "class": "Supplied equipment",
+        "parent_uids": [],
+        "object_or_equation": "Spectral/source functional, coefficients and scaling bridge"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:54:E28",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:05:N05"
+      ],
+      "object_or_equation": "Supplied links and frames in finite connection example",
+      "original_reference": {
+        "row_uid": "S113:54:E28",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/53",
+        "row_sha256": "0b54a7e56c3e21371d8c1da940b8fa9d13780b000d6d88ed57cde85fbae74f4e",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:05:N05"
+        ],
+        "object_or_equation": "Supplied links and frames in finite connection example"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:55:D02",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:33:L12",
+        "S113:32:E12"
+      ],
+      "object_or_equation": "Physical endomorphism category / extra independent scalar factor",
+      "original_reference": {
+        "row_uid": "S113:55:D02",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/54",
+        "row_sha256": "8cf14012f39e2e05afe77cc883b945db26c5c24607993c1cceee24cd34707990",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:33:L12",
+          "S113:32:E12"
+        ],
+        "object_or_equation": "Physical endomorphism category / extra independent scalar factor"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:56:D03",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:55:D02",
+        "S113:09:E01",
+        "S113:10:E02"
+      ],
+      "object_or_equation": "Independently sourced full associative32-state bimodule and gauge reduction",
+      "original_reference": {
+        "row_uid": "S113:56:D03",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/55",
+        "row_sha256": "8ebddee645b490d242a7cedc5fd185490c23373eff62f51acff6c1dfa250e891",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:55:D02",
+          "S113:09:E01",
+          "S113:10:E02"
+        ],
+        "object_or_equation": "Independently sourced full associative32-state bimodule and gauge reduction"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:57:D04",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:06:N06",
+        "S113:56:D03"
+      ],
+      "object_or_equation": "Actual source physical field domain, copy count, reality and summation law",
+      "original_reference": {
+        "row_uid": "S113:57:D04",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/56",
+        "row_sha256": "f56bc673d365bd3526d3d0b2b37e75ae27bc6db75ac09447e06158c42cd4fba2",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:06:N06",
+          "S113:56:D03"
+        ],
+        "object_or_equation": "Actual source physical field domain, copy count, reality and summation law"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:58:D05",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:57:D04",
+        "S113:28:L09",
+        "S113:29:L10"
+      ],
+      "object_or_equation": "Exclusive physical one-doublet field representation on that domain",
+      "original_reference": {
+        "row_uid": "S113:58:D05",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/57",
+        "row_sha256": "8fe16c0ac6210be3239ed228095b8e0c776292fab351be717807ea0eeba3a827",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:57:D04",
+          "S113:28:L09",
+          "S113:29:L10"
+        ],
+        "object_or_equation": "Exclusive physical one-doublet field representation on that domain"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:59:D06",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:06:N06",
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17"
+      ],
+      "object_or_equation": "Native physical source-to-Lorentz/internal commuting module/J map",
+      "original_reference": {
+        "row_uid": "S113:59:D06",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/58",
+        "row_sha256": "8a72916d57e888acc47be9cf34a797320e3c4765dc75c79d8be214036c8c12a7",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:06:N06",
+          "S113:36:E13",
+          "S113:37:E14",
+          "S113:38:E15",
+          "S113:39:E16",
+          "S113:40:E17"
+        ],
+        "object_or_equation": "Native physical source-to-Lorentz/internal commuting module/J map"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:60:D07",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:59:D06",
+        "S113:56:D03"
+      ],
+      "object_or_equation": "Physical eligible M_phys and linear internal-module identification",
+      "original_reference": {
+        "row_uid": "S113:60:D07",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/59",
+        "row_sha256": "16494b7b24696f7c75a315b948531606ea6027b5ac4f55cacc7ef1b100dd6128",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:59:D06",
+          "S113:56:D03"
+        ],
+        "object_or_equation": "Physical eligible M_phys and linear internal-module identification"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:61:D08",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:60:D07",
+        "S113:22:L06"
+      ],
+      "object_or_equation": "Natural physical rank-three family module/evaluation theorem T9418",
+      "original_reference": {
+        "row_uid": "S113:61:D08",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/60",
+        "row_sha256": "8c1873fc0c850812fd4d54507298f73c3bb27bae8bf4cb969df71ce0c915d4b0",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:60:D07",
+          "S113:22:L06"
+        ],
+        "object_or_equation": "Natural physical rank-three family module/evaluation theorem T9418"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:62:D09",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:61:D08",
+        "S113:18:E06"
+      ],
+      "object_or_equation": "Source-selected B or canonical quotient/equivalence class T9421",
+      "original_reference": {
+        "row_uid": "S113:62:D09",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/61",
+        "row_sha256": "5cfa1ed6e67ed04d43c922931e8b84fc41a57b209a2efc196b47fc6777572f05",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:61:D08",
+          "S113:18:E06"
+        ],
+        "object_or_equation": "Source-selected B or canonical quotient/equivalence class T9421"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:63:D10",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:56:D03",
+        "S113:58:D05",
+        "S113:59:D06",
+        "S113:61:D08",
+        "S113:62:D09",
+        "S113:35:L14"
+      ],
+      "object_or_equation": "Full source category functor, parent/output descent and original scope coverage",
+      "original_reference": {
+        "row_uid": "S113:63:D10",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/62",
+        "row_sha256": "cc76c0943490335bdf94d5cf5a5ac77df9919444c0d4bf55328f2900dae165ad",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:56:D03",
+          "S113:58:D05",
+          "S113:59:D06",
+          "S113:61:D08",
+          "S113:62:D09",
+          "S113:35:L14"
+        ],
+        "object_or_equation": "Full source category functor, parent/output descent and original scope coverage"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:64:D11",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:56:D03",
+        "S113:59:D06",
+        "S113:61:D08"
+      ],
+      "object_or_equation": "AD229 native induction or proved dependency elimination for actual S",
+      "original_reference": {
+        "row_uid": "S113:64:D11",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/63",
+        "row_sha256": "2141535c5fcf1b3c6e8ede078f2a4465cb705f255787e7c65889e64ad5f3af2e",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:56:D03",
+          "S113:59:D06",
+          "S113:61:D08"
+        ],
+        "object_or_equation": "AD229 native induction or proved dependency elimination for actual S"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:65:D12",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:15:L04"
+      ],
+      "object_or_equation": "Orthogonal reversal Lq=N+sigmaE and Jq=-Jp on same H",
+      "original_reference": {
+        "row_uid": "S113:65:D12",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/64",
+        "row_sha256": "475dc6e0ffb779989a86308b5a1485f4ce910024b06fe39b5f127ddbe221a1d3",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:15:L04"
+        ],
+        "object_or_equation": "Orthogonal reversal Lq=N+sigmaE and Jq=-Jp on same H"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:66:D13",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:33:L12",
+        "S113:30:L11",
+        "S113:31:E11"
+      ],
+      "object_or_equation": "Source algebra arrows Ad(g), determinant-line character and preceding-parent composition",
+      "original_reference": {
+        "row_uid": "S113:66:D13",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/65",
+        "row_sha256": "dfb43dffd59ec95d94131a5faed2ded5534ba62cdaac1cde5829097524da480e",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:33:L12",
+          "S113:30:L11",
+          "S113:31:E11"
+        ],
+        "object_or_equation": "Source algebra arrows Ad(g), determinant-line character and preceding-parent composition"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:67:D14",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:23:L07",
+        "S113:24:L08",
+        "S113:19:E07",
+        "S113:20:E08"
+      ],
+      "object_or_equation": "Full arbitrary diagnostic raw residual/rejection before coordinates",
+      "original_reference": {
+        "row_uid": "S113:67:D14",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/66",
+        "row_sha256": "600a554369eae05daa6e6c4d4a3e417894eadf2deea3f683729e40d21d5045b1",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:23:L07",
+          "S113:24:L08",
+          "S113:19:E07",
+          "S113:20:E08"
+        ],
+        "object_or_equation": "Full arbitrary diagnostic raw residual/rejection before coordinates"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:68:D15",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:25:E09",
+        "S113:29:L10"
+      ],
+      "object_or_equation": "Domain-I decomposability/admission: rank_R factor<=1; admitted iff x in H or Y=0",
+      "original_reference": {
+        "row_uid": "S113:68:D15",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/67",
+        "row_sha256": "09f0f55eb3e91e226c4b75d5557db2b86e3e158f45f573453964176a346f3046",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:25:E09",
+          "S113:29:L10"
+        ],
+        "object_or_equation": "Domain-I decomposability/admission: rank_R factor<=1; admitted iff x in H or Y=0"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:69:D16",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17",
+        "S113:41:E18",
+        "S113:42:E19",
+        "S113:19:E07"
+      ],
+      "object_or_equation": "Lorentzian Clifford/adjoint/charge-conjugation dictionary and conditional Weyl assembly",
+      "original_reference": {
+        "row_uid": "S113:69:D16",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/68",
+        "row_sha256": "85bb61072bae859df766b88a220b6a5c30022a353b8389d6e00f051a846a536e",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:03:N03",
+          "S113:36:E13",
+          "S113:37:E14",
+          "S113:38:E15",
+          "S113:39:E16",
+          "S113:40:E17",
+          "S113:41:E18",
+          "S113:42:E19",
+          "S113:19:E07"
+        ],
+        "object_or_equation": "Lorentzian Clifford/adjoint/charge-conjugation dictionary and conditional Weyl assembly"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:70:D17",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:48:L15",
+        "S113:49:L16",
+        "S113:50:L17",
+        "S113:69:D16",
+        "S113:43:E20",
+        "S113:44:E21",
+        "S113:45:E22"
+      ],
+      "object_or_equation": "Conditional symmetry-allowed local dim<=4 action form incl curvature",
+      "original_reference": {
+        "row_uid": "S113:70:D17",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/69",
+        "row_sha256": "c26ffd8d812da6e3459665e6ed1e319acafa158f60268dc313ee2bb793e02486",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:48:L15",
+          "S113:49:L16",
+          "S113:50:L17",
+          "S113:69:D16",
+          "S113:43:E20",
+          "S113:44:E21",
+          "S113:45:E22"
+        ],
+        "object_or_equation": "Conditional symmetry-allowed local dim<=4 action form incl curvature"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:71:D18",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:21:L05",
+        "S113:65:D12",
+        "S113:67:D14",
+        "S113:70:D17"
+      ],
+      "object_or_equation": "Actual-parent finite compatibility slice of source plane/residual/conditional action",
+      "original_reference": {
+        "row_uid": "S113:71:D18",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/70",
+        "row_sha256": "80aed3d0066b4c8a20c3ec41e89e81c38d88ca94d9f0fc1e2518ad63c1c337eb",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:21:L05",
+          "S113:65:D12",
+          "S113:67:D14",
+          "S113:70:D17"
+        ],
+        "object_or_equation": "Actual-parent finite compatibility slice of source plane/residual/conditional action"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:72:T01",
+      "class_unchanged": "Comparison target",
+      "parent_uids": [],
+      "object_or_equation": "G_SM=(SU3xSU2xU1)/Z6; 3x(Q,uc,dc,L,ec,[nuc]); H=(1,2,1/2)",
+      "original_reference": {
+        "row_uid": "S113:72:T01",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/71",
+        "row_sha256": "3c911b3a5633973f4ce37ac681faf233ad47eb90fd880bc02172db9dfcc36335",
+        "class": "Comparison target",
+        "parent_uids": [],
+        "object_or_equation": "G_SM=(SU3xSU2xU1)/Z6; 3x(Q,uc,dc,L,ec,[nuc]); H=(1,2,1/2)"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:73:T02",
+      "class_unchanged": "Comparison target",
+      "parent_uids": [],
+      "object_or_equation": "Desired physical exclusivity, exactly3 equivalent complete families and one scalar field copy",
+      "original_reference": {
+        "row_uid": "S113:73:T02",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/72",
+        "row_sha256": "b25a606dc56e840b5c0b1ba984eead57d54cf1f73ad3302831ac26ed67afad30",
+        "class": "Comparison target",
+        "parent_uids": [],
+        "object_or_equation": "Desired physical exclusivity, exactly3 equivalent complete families and one scalar field copy"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:74:E25",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:25:E09"
+      ],
+      "object_or_equation": "Supplied declared finite list ((x_l,Y_l)) with m>=0; no physical source copy-count law",
+      "original_reference": {
+        "row_uid": "S113:74:E25",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/73",
+        "row_sha256": "508c9d2ab0a684ff93188d6a414979b442a887f0d51541b51106281368b305a1",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:25:E09"
+        ],
+        "object_or_equation": "Supplied declared finite list ((x_l,Y_l)) with m>=0; no physical source copy-count law"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:75:D19",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:15:L04",
+        "S113:10:E02",
+        "S113:31:E11"
+      ],
+      "object_or_equation": "Actual det(E),det(N),det(E+N), perfect exterior dualities and typed conjugate lines",
+      "original_reference": {
+        "row_uid": "S113:75:D19",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/74",
+        "row_sha256": "a73023c629fdc3491abcd8653f9bbc3b86350b9579dfdc1e168d6179870e1ca8",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:15:L04",
+          "S113:10:E02",
+          "S113:31:E11"
+        ],
+        "object_or_equation": "Actual det(E),det(N),det(E+N), perfect exterior dualities and typed conjugate lines"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:76:D20",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:67:D14",
+        "S113:31:E11",
+        "S113:20:E08"
+      ],
+      "object_or_equation": "Authenticated preceding-Frame full residual/rejection covariance",
+      "original_reference": {
+        "row_uid": "S113:76:D20",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/75",
+        "row_sha256": "0deda97e687e6ffebc0d373fa05f55dfaddb7663b0ca49d1d929f85fbb7ce2e4",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:67:D14",
+          "S113:31:E11",
+          "S113:20:E08"
+        ],
+        "object_or_equation": "Authenticated preceding-Frame full residual/rejection covariance"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S113:77:D21",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:67:D14",
+        "S113:74:E25",
+        "S113:29:L10"
+      ],
+      "object_or_equation": "Supplied vector-sum factor T, injective whole image and rank/residual intersection",
+      "original_reference": {
+        "row_uid": "S113:77:D21",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/76",
+        "row_sha256": "ea558d0665be5beeb8272529566ca8ed2dbcb2e3c463c263810f07aa894f193d",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:67:D14",
+          "S113:74:E25",
+          "S113:29:L10"
+        ],
+        "object_or_equation": "Supplied vector-sum factor T, injective whole image and rank/residual intersection"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114:L18",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:04:N04",
+        "S113:09:E01",
+        "S113:15:L04"
+      ],
+      "object_or_equation": "Accepted pair-only stabilizer/global-quotient lemma extracted at weaker mathematical hypotheses, not S111 Request constructor",
+      "original_reference": {
+        "row_uid": "S114:L18",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/77",
+        "row_sha256": "e22f46b6f4194e6eadba006cd8bef562e4dfef9522f7be38ffd90c0c789b0ef8",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:03:N03",
+          "S113:04:N04",
+          "S113:09:E01",
+          "S113:15:L04"
+        ],
+        "object_or_equation": "Accepted pair-only stabilizer/global-quotient lemma extracted at weaker mathematical hypotheses, not S111 Request constructor"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114:E29",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:17:E05"
+      ],
+      "object_or_equation": "Standard positive Hermitian family metric on supplied C3, for coefficient isotropy only",
+      "original_reference": {
+        "row_uid": "S114:E29",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/78",
+        "row_sha256": "1346c6aef625c3100630322c189b74ab8a690c6eb58166a4a5a210e6e15ef0bf",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:17:E05"
+        ],
+        "object_or_equation": "Standard positive Hermitian family metric on supplied C3, for coefficient isotropy only"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114:E30",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:09:E01",
+        "S113:10:E02"
+      ],
+      "object_or_equation": "Physical transformations fix the pure VECTOR rather than only its ray",
+      "original_reference": {
+        "row_uid": "S114:E30",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/79",
+        "row_sha256": "9ae2635f59336e21c14ca6ccbfea0e0531ba82a5c92152e47538f810932b96ce",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:09:E01",
+          "S113:10:E02"
+        ],
+        "object_or_equation": "Physical transformations fix the pure VECTOR rather than only its ray"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114:D22",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:04:N04",
+        "S113:09:E01",
+        "S113:15:L04",
+        "S114:L18"
+      ],
+      "object_or_equation": "Actual creator Fock map, six exterior inclusion/retraction maps, primitive weights and full ten-vector branching",
+      "original_reference": {
+        "row_uid": "S114:D22",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/80",
+        "row_sha256": "3009ad5de53620f19195111605d35c1aa79c034971850852ce317a0b0f6a1372",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:03:N03",
+          "S113:04:N04",
+          "S113:09:E01",
+          "S113:15:L04",
+          "S114:L18"
+        ],
+        "object_or_equation": "Actual creator Fock map, six exterior inclusion/retraction maps, primitive weights and full ten-vector branching"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114:D23",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D22",
+        "S113:21:L05",
+        "S113:29:L10",
+        "S113:17:E05",
+        "S113:19:E07",
+        "S113:20:E08",
+        "S113:25:E09",
+        "S114:E30"
+      ],
+      "object_or_equation": "SP1 actual-parent equipped interaction tail and p/I/Fock comparison; local trace/parity corollary",
+      "original_reference": {
+        "row_uid": "S114:D23",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/81",
+        "row_sha256": "0b8d3294b28cb6984dc0175b665b557b2077db0ae5acc000df1d3f64e56f4381",
+        "class": "Derived object",
+        "parent_uids": [
+          "S114:D22",
+          "S113:21:L05",
+          "S113:29:L10",
+          "S113:17:E05",
+          "S113:19:E07",
+          "S113:20:E08",
+          "S113:25:E09",
+          "S114:E30"
+        ],
+        "object_or_equation": "SP1 actual-parent equipped interaction tail and p/I/Fock comparison; local trace/parity corollary"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114:D24",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D22",
+        "S113:06:N06",
+        "S113:22:L06"
+      ],
+      "object_or_equation": "Pointwise six-sector raw source-section splitting/reconstruction and actual pullback; isotypic-constraint factorization lemma",
+      "original_reference": {
+        "row_uid": "S114:D24",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/82",
+        "row_sha256": "ab085f8ec6b730681ebaf778120b5fc35648051094b6f4435a5d8ea8cdd9747f",
+        "class": "Derived object",
+        "parent_uids": [
+          "S114:D22",
+          "S113:06:N06",
+          "S113:22:L06"
+        ],
+        "object_or_equation": "Pointwise six-sector raw source-section splitting/reconstruction and actual pullback; isotypic-constraint factorization lemma"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114:D25",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:29:L10",
+        "S113:19:E07",
+        "S113:20:E08"
+      ],
+      "object_or_equation": "Rank_C six actual complex-corner residual witness, ker L=H_C",
+      "original_reference": {
+        "row_uid": "S114:D25",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/83",
+        "row_sha256": "f71659cfbbacbd2a7c1861485aa3d5f9cb9c66efefa83fbb3a03751e704d1a45",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:29:L10",
+          "S113:19:E07",
+          "S113:20:E08"
+        ],
+        "object_or_equation": "Rank_C six actual complex-corner residual witness, ker L=H_C"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114:D26",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D25",
+        "S113:77:D21"
+      ],
+      "object_or_equation": "E(Phi(T))=0 iff QT=0; T=HZ and resolved rank<=min(m,4) determinantal operator-image components/strata",
+      "original_reference": {
+        "row_uid": "S114:D26",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/84",
+        "row_sha256": "f717522fb206645363a0caeaf19956fe3288efda6d660ca3e35f2fe66d2ee9b7",
+        "class": "Derived object",
+        "parent_uids": [
+          "S114:D25",
+          "S113:77:D21"
+        ],
+        "object_or_equation": "E(Phi(T))=0 iff QT=0; T=HZ and resolved rank<=min(m,4) determinantal operator-image components/strata"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114:D27",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D23",
+        "S114:E29"
+      ],
+      "object_or_equation": "Complete exact infinitesimal symmetric-coefficient isotropy and global Takagi-stratum theorem",
+      "original_reference": {
+        "row_uid": "S114:D27",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/85",
+        "row_sha256": "ffb1df31caa3e3be89283b423f683a62a949f098fc89968152c8d382ceed945a",
+        "class": "Derived object",
+        "parent_uids": [
+          "S114:D23",
+          "S114:E29"
+        ],
+        "object_or_equation": "Complete exact infinitesimal symmetric-coefficient isotropy and global Takagi-stratum theorem"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114:D28",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:06:N06",
+        "S113:59:D06",
+        "S113:60:D07",
+        "S113:61:D08",
+        "S113:62:D09"
+      ],
+      "object_or_equation": "Physical eligibility/source module -> natural rank-three complete-family quotient and common [B]",
+      "original_reference": {
+        "row_uid": "S114:D28",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/86",
+        "row_sha256": "9e7db2159b3cfe8dc08b36881be3463132f4a8822d79c58f3067494d28bcd8d8",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:06:N06",
+          "S113:59:D06",
+          "S113:60:D07",
+          "S113:61:D08",
+          "S113:62:D09"
+        ],
+        "object_or_equation": "Physical eligibility/source module -> natural rank-three complete-family quotient and common [B]"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114C:E31",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S114:D23",
+        "S114:E29"
+      ],
+      "object_or_equation": "Six Hermitian positive-semidefinite family kinetic pairings, including zero/singular",
+      "original_reference": {
+        "row_uid": "S114C:E31",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/87",
+        "row_sha256": "4b10ff21839c0fa99cf37fb84f55844e79c13f5c48322a7f3de40d2a5c53136b",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S114:D23",
+          "S114:E29"
+        ],
+        "object_or_equation": "Six Hermitian positive-semidefinite family kinetic pairings, including zero/singular"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114C:E32",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S114:D23"
+      ],
+      "object_or_equation": "Four independent complex3x3 bilinear Yukawa spurions",
+      "original_reference": {
+        "row_uid": "S114C:E32",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/88",
+        "row_sha256": "69cea01d016900b586cb4107fec4596ed34a3601ef5d24e96113bfb6dc68d4b0",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S114:D23"
+        ],
+        "object_or_equation": "Four independent complex3x3 bilinear Yukawa spurions"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114C:E33",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S114:D23",
+        "S114C:E31"
+      ],
+      "object_or_equation": "Optional symmetric neutral3x3 Majorana spurion",
+      "original_reference": {
+        "row_uid": "S114C:E33",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/89",
+        "row_sha256": "35d5b5e0a6649f4497bb9296d39c5e784e490be98bbf15854566b01410074a1d",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S114:D23",
+          "S114C:E31"
+        ],
+        "object_or_equation": "Optional symmetric neutral3x3 Majorana spurion"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114C:E34",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:35:L14",
+        "S114:D22"
+      ],
+      "object_or_equation": "Explicit multiquadratic extension radicands and generator images",
+      "original_reference": {
+        "row_uid": "S114C:E34",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/90",
+        "row_sha256": "9b14401be4efd1524eaea308e8670e19dbff2ef8ec4c5f15cabcf4c55d895f41",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:35:L14",
+          "S114:D22"
+        ],
+        "object_or_equation": "Explicit multiquadratic extension radicands and generator images"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114C:D29",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D26"
+      ],
+      "object_or_equation": "All labelled real factorization-fibre components/ranks/representatives at actual admittedT",
+      "original_reference": {
+        "row_uid": "S114C:D29",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/91",
+        "row_sha256": "85fe1372568b472b0d94f862ef8619d2878a2a598646983ae7950206b775d07d",
+        "class": "Derived object",
+        "parent_uids": [
+          "S114:D26"
+        ],
+        "object_or_equation": "All labelled real factorization-fibre components/ranks/representatives at actual admittedT"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114C:D30",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:75:D19",
+        "S113:76:D20",
+        "S113:77:D21"
+      ],
+      "object_or_equation": "Actual full diagnostic pure-Clifford-degree kernels and mixed quotient",
+      "original_reference": {
+        "row_uid": "S114C:D30",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/92",
+        "row_sha256": "1dfdac9f6ab0e2610e3123d06ceec4203caaf755b8f559c5522230a071d0024f",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:75:D19",
+          "S113:76:D20",
+          "S113:77:D21"
+        ],
+        "object_or_equation": "Actual full diagnostic pure-Clifford-degree kernels and mixed quotient"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114C:D31",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D23",
+        "S114C:E31",
+        "S114C:E32",
+        "S114C:E33"
+      ],
+      "object_or_equation": "All simultaneous spurion Lie-rank strata and full finite stabilizer equations",
+      "original_reference": {
+        "row_uid": "S114C:D31",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/93",
+        "row_sha256": "852325f819c52e2a15190dc947c25447a6b17d0b6dfae37ae04d7c835cb09518",
+        "class": "Derived object",
+        "parent_uids": [
+          "S114:D23",
+          "S114C:E31",
+          "S114C:E32",
+          "S114C:E33"
+        ],
+        "object_or_equation": "All simultaneous spurion Lie-rank strata and full finite stabilizer equations"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S114C:D32",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D22",
+        "S114C:E34",
+        "S113:35:L14"
+      ],
+      "object_or_equation": "Checked parent-bound exact field embedding and coefficient maps",
+      "original_reference": {
+        "row_uid": "S114C:D32",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/94",
+        "row_sha256": "0cca5b3306a73e21c6f7743d151497bbeb43f6e856f62eac0cd3f95cd366519d",
+        "class": "Derived object",
+        "parent_uids": [
+          "S114:D22",
+          "S114C:E34",
+          "S113:35:L14"
+        ],
+        "object_or_equation": "Checked parent-bound exact field embedding and coefficient maps"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S115:D33",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D22",
+        "S113:03:N03",
+        "S113:04:N04",
+        "S113:17:E05",
+        "S113:19:E07",
+        "S113:20:E08",
+        "S113:31:E11",
+        "S113:30:L11"
+      ],
+      "object_or_equation": "Actual preceding-parent transported PairCore, creator/exterior/native/central and six-sector invertible maps, factor-action conjugation and ordered composition",
+      "original_reference": {
+        "row_uid": "S115:D33",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/95",
+        "row_sha256": "839a82d684a3b72428b4b69e552f3e87255e1c35ea52dd38812e74458e26b75a",
+        "class": "Derived object",
+        "parent_uids": [
+          "S114:D22",
+          "S113:03:N03",
+          "S113:04:N04",
+          "S113:17:E05",
+          "S113:19:E07",
+          "S113:20:E08",
+          "S113:31:E11",
+          "S113:30:L11"
+        ],
+        "object_or_equation": "Actual preceding-parent transported PairCore, creator/exterior/native/central and six-sector invertible maps, factor-action conjugation and ordered composition"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S115:D34",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S115:D33",
+        "S114:D24",
+        "S113:05:N05",
+        "S113:06:N06"
+      ],
+      "object_or_equation": "Actual raw contravariant vertex/inverse-Spin section map and complete six-sector reconstruction square between distinct endpoint pairs",
+      "original_reference": {
+        "row_uid": "S115:D34",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/96",
+        "row_sha256": "57dc25d3101c5f43500eae52d3c6288eba2210d2efd8b4b45f036ff86a3206ae",
+        "class": "Derived object",
+        "parent_uids": [
+          "S115:D33",
+          "S114:D24",
+          "S113:05:N05",
+          "S113:06:N06"
+        ],
+        "object_or_equation": "Actual raw contravariant vertex/inverse-Spin section map and complete six-sector reconstruction square between distinct endpoint pairs"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S115:D35",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:49:L16",
+        "S114:D22",
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17",
+        "S113:44:E21",
+        "S113:47:E24"
+      ],
+      "object_or_equation": "Conditional direct-sum anomaly-line/reduced-eta additivity, including torsion; per16 SU5-extension parent distinguished from three-copy receipt",
+      "original_reference": {
+        "row_uid": "S115:D35",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/97",
+        "row_sha256": "72f9b41955fce753cb32c8abee8d481a257f42ac24db6ba5a5b8d764dec3fc3f",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:49:L16",
+          "S114:D22",
+          "S113:36:E13",
+          "S113:37:E14",
+          "S113:38:E15",
+          "S113:39:E16",
+          "S113:40:E17",
+          "S113:44:E21",
+          "S113:47:E24"
+        ],
+        "object_or_equation": "Conditional direct-sum anomaly-line/reduced-eta additivity, including torsion; per16 SU5-extension parent distinguished from three-copy receipt"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S115C:D36",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S115:D33",
+        "S114:D23",
+        "S114:D25",
+        "S114:D26"
+      ],
+      "object_or_equation": "Actual SAME equipped32 pair/J-partner reconstruction, adapted polarization, full unprojected vector-operator and admission/scalar transport",
+      "original_reference": {
+        "row_uid": "S115C:D36",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/98",
+        "row_sha256": "09dd25a80957e5b389e27fdd3c036d80dadd2b6206796b93820dfde69c29df2e",
+        "class": "Derived object",
+        "parent_uids": [
+          "S115:D33",
+          "S114:D23",
+          "S114:D25",
+          "S114:D26"
+        ],
+        "object_or_equation": "Actual SAME equipped32 pair/J-partner reconstruction, adapted polarization, full unprojected vector-operator and admission/scalar transport"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S115C:D37",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S115C:D36",
+        "S114C:D32",
+        "S114C:E34"
+      ],
+      "object_or_equation": "Actual fixed-map scalar extension and eta-semilinear module/Clifford/polarization/J/metric/full32-block naturality over the existing bounded S94 fields",
+      "original_reference": {
+        "row_uid": "S115C:D37",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/99",
+        "row_sha256": "fd36e4f8d243200cde68c454b18b0871e52d8a98186818c5892a14232f093d08",
+        "class": "Derived object",
+        "parent_uids": [
+          "S115C:D36",
+          "S114C:D32",
+          "S114C:E34"
+        ],
+        "object_or_equation": "Actual fixed-map scalar extension and eta-semilinear module/Clifford/polarization/J/metric/full32-block naturality over the existing bounded S94 fields"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S115D:D38",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S115C:D36",
+        "S115C:D37",
+        "S115:D33"
+      ],
+      "object_or_equation": "Actual coupled pair/Frame and scalar-field semilinear maps, explicit conjugate-adapted module, full Clifford32 rotor transport, actual-middle paths/units/interchange and tensor/J/metric/full32-block naturality",
+      "original_reference": {
+        "row_uid": "S115D:D38",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/100",
+        "row_sha256": "fb413a7ab65e7d7c57bc6a7f3faaa840177721dd0f1fa7a0579459e6bbf42e10",
+        "class": "Derived object",
+        "parent_uids": [
+          "S115C:D36",
+          "S115C:D37",
+          "S115:D33"
+        ],
+        "object_or_equation": "Actual coupled pair/Frame and scalar-field semilinear maps, explicit conjugate-adapted module, full Clifford32 rotor transport, actual-middle paths/units/interchange and tensor/J/metric/full32-block naturality"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S115D:D39",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S115C:D36",
+        "S115C:D37",
+        "S115D:D38"
+      ],
+      "object_or_equation": "Compact-vector real/imaginary coefficient split and exact full32 D(r+iw,y)=D(r,y)+D(w,iy) identity, preserved by actual coupled arrows; no single-doublet promotion under complexification",
+      "original_reference": {
+        "row_uid": "S115D:D39",
+        "source": {
+          "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+          "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+        },
+        "json_pointer": "/rows/101",
+        "row_sha256": "1a7d8a41e39930b1927a05a9af08cb40a6c9b3844777cbdbcc69908a72a187cb",
+        "class": "Derived object",
+        "parent_uids": [
+          "S115C:D36",
+          "S115C:D37",
+          "S115D:D38"
+        ],
+        "object_or_equation": "Compact-vector real/imaginary coefficient split and exact full32 D(r+iw,y)=D(r,y)+D(w,iy) identity, preserved by actual coupled arrows; no single-doublet promotion under complexification"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:E36",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:01:N01"
+      ],
+      "object_or_equation": "Original exact row at source/pointer",
+      "original_reference": {
+        "row_uid": "S116:E36",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+          "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+        },
+        "json_pointer": "/new_rows/0",
+        "row_sha256": "e2372252f78c45d8f248df7dcd6ef177bf48533acfa4eae351d3a52b2914ae8d",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:01:N01"
+        ],
+        "object_or_equation": "Original exact row at source/pointer"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:E37",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S116:E36"
+      ],
+      "object_or_equation": "Original exact row at source/pointer",
+      "original_reference": {
+        "row_uid": "S116:E37",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+          "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+        },
+        "json_pointer": "/new_rows/1",
+        "row_sha256": "0491d6bbb62c59724b85e1d6cb12df527b085c7ddf34d539e9a912878f56dd9b",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S116:E36"
+        ],
+        "object_or_equation": "Original exact row at source/pointer"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:I19",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S116:E36"
+      ],
+      "object_or_equation": "Original exact row at source/pointer",
+      "original_reference": {
+        "row_uid": "S116:I19",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+          "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+        },
+        "json_pointer": "/new_rows/2",
+        "row_sha256": "af3f14b6f784c3c1e39fa5ddf082e215ffdbec39bcdce3251c0e394ad18c4d6f",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S116:E36"
+        ],
+        "object_or_equation": "Original exact row at source/pointer"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:D40",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:E36",
+        "S116:I19"
+      ],
+      "object_or_equation": "Original exact row at source/pointer",
+      "original_reference": {
+        "row_uid": "S116:D40",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+          "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+        },
+        "json_pointer": "/new_rows/3",
+        "row_sha256": "84356e9600e31f040c5a89b78859f458337ab37dc6cfcc026a80de750112b380",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:E36",
+          "S116:I19"
+        ],
+        "object_or_equation": "Original exact row at source/pointer"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:D41",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D40"
+      ],
+      "object_or_equation": "Original exact row at source/pointer",
+      "original_reference": {
+        "row_uid": "S116:D41",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+          "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+        },
+        "json_pointer": "/new_rows/4",
+        "row_sha256": "6ad345f4709eb3d1b1e5882b80bb485eb62e95f2fd1642e8f59381923abcc90f",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D40"
+        ],
+        "object_or_equation": "Original exact row at source/pointer"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:D42",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D40",
+        "S116:D41"
+      ],
+      "object_or_equation": "Original exact row at source/pointer",
+      "original_reference": {
+        "row_uid": "S116:D42",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+          "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+        },
+        "json_pointer": "/new_rows/5",
+        "row_sha256": "b267802e1a5e6eee4c3b6f55097ae61c9eec7324ef26e1eeffc1c14c4345ea74",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D40",
+          "S116:D41"
+        ],
+        "object_or_equation": "Original exact row at source/pointer"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:D43",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D42",
+        "S116:E37"
+      ],
+      "object_or_equation": "Original exact row at source/pointer",
+      "original_reference": {
+        "row_uid": "S116:D43",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+          "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+        },
+        "json_pointer": "/new_rows/6",
+        "row_sha256": "9c9736b443ae6f444051d6d290c79f717035591eb82c9ec7c90aea47c57b37e2",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D42",
+          "S116:E37"
+        ],
+        "object_or_equation": "Original exact row at source/pointer"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:D44",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D40",
+        "S116:D41",
+        "S116:D42",
+        "S116:E36",
+        "S115:D33"
+      ],
+      "object_or_equation": "actual source-real compactGSM chart/group and Cartan-real96 evaluation",
+      "original_reference": {
+        "row_uid": "S116:D44",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/continuation/SESSION116_INPUT_PROVENANCE_CONTINUATION.json",
+          "sha256": "5a565adc6ac98a820ba0dbf895ec4054f3383adb296bd69160ba033f04dc4687"
+        },
+        "json_pointer": "/new_rows/0",
+        "row_sha256": "517fd881c459aa16659fcc4059a32ffbeb10025778a8a594bc2b220d1126c383",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D40",
+          "S116:D41",
+          "S116:D42",
+          "S116:E36",
+          "S115:D33"
+        ],
+        "object_or_equation": "actual source-real compactGSM chart/group and Cartan-real96 evaluation"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:D45",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D44",
+        "S116:D42",
+        "S115C:D36",
+        "S115D:D38"
+      ],
+      "object_or_equation": "actual conjugate-typed equipped-tail Fock/source-real completions and actual-arrow square",
+      "original_reference": {
+        "row_uid": "S116:D45",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/continuation/SESSION116_INPUT_PROVENANCE_CONTINUATION.json",
+          "sha256": "5a565adc6ac98a820ba0dbf895ec4054f3383adb296bd69160ba033f04dc4687"
+        },
+        "json_pointer": "/new_rows/1",
+        "row_sha256": "d790c504bb2c7aeceeff439e8b3e1e93e6ff238248dec71f7dadce0bbaee882f",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D44",
+          "S116:D42",
+          "S115C:D36",
+          "S115D:D38"
+        ],
+        "object_or_equation": "actual conjugate-typed equipped-tail Fock/source-real completions and actual-arrow square"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:D46",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D43",
+        "S116:D45",
+        "S116:E37",
+        "S115C:D36",
+        "S115D:D39"
+      ],
+      "object_or_equation": "same-family4D currents, source/D7 reality intersections and actual20-real operator pullbacks",
+      "original_reference": {
+        "row_uid": "S116:D46",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/continuation/SESSION116_INPUT_PROVENANCE_CONTINUATION.json",
+          "sha256": "5a565adc6ac98a820ba0dbf895ec4054f3383adb296bd69160ba033f04dc4687"
+        },
+        "json_pointer": "/new_rows/2",
+        "row_sha256": "c0ae973952a1ef7909a6450a7da2846f405860b7ed32cb241bfe028d21b2631a",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D43",
+          "S116:D45",
+          "S116:E37",
+          "S115C:D36",
+          "S115D:D39"
+        ],
+        "object_or_equation": "same-family4D currents, source/D7 reality intersections and actual20-real operator pullbacks"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:E38",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S116:D40"
+      ],
+      "object_or_equation": "Declared compact generation Cartan element h=i diag(lambda), all real trace-zero triples allowed",
+      "original_reference": {
+        "row_uid": "S116:E38",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/continuation2/SESSION116_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "2355e052c6372f9e8194c7eb2bda09e1800538730a162d4ffe1e05d2738149c9"
+        },
+        "json_pointer": "/new_rows/0",
+        "row_sha256": "7e5ad580fa41f102c801ef95770a3b30cfe86abd597ff4f65092f8325af12a61",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S116:D40"
+        ],
+        "object_or_equation": "Declared compact generation Cartan element h=i diag(lambda), all real trace-zero triples allowed"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:E39",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S116:E37",
+        "S116:D44"
+      ],
+      "object_or_equation": "Local orthonormal-frame field first jet and compactGSM/Lorentz potential coefficients",
+      "original_reference": {
+        "row_uid": "S116:E39",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/continuation2/SESSION116_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "2355e052c6372f9e8194c7eb2bda09e1800538730a162d4ffe1e05d2738149c9"
+        },
+        "json_pointer": "/new_rows/1",
+        "row_sha256": "7b57e624f25e1630c175804cd0f48864faa8a7e929ed8dfa0f8814817dc4cc81",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S116:E37",
+          "S116:D44"
+        ],
+        "object_or_equation": "Local orthonormal-frame field first jet and compactGSM/Lorentz potential coefficients"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:D47",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D40",
+        "S116:E38"
+      ],
+      "object_or_equation": "Actual ad(h), all rank strata, polynomial HS projections, partial inverse and real generic Cartan96 image",
+      "original_reference": {
+        "row_uid": "S116:D47",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/continuation2/SESSION116_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "2355e052c6372f9e8194c7eb2bda09e1800538730a162d4ffe1e05d2738149c9"
+        },
+        "json_pointer": "/new_rows/2",
+        "row_sha256": "387f673dd1ec3bf52ac1a50f7b902e306e95f5fea101efb81dcf64204f073c5d",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D40",
+          "S116:E38"
+        ],
+        "object_or_equation": "Actual ad(h), all rank strata, polynomial HS projections, partial inverse and real generic Cartan96 image"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:D48",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D43",
+        "S116:D45"
+      ],
+      "object_or_equation": "Actual source-compatible changed Clifford comparison and positive Gram metric, with original equipped metric retained separately",
+      "original_reference": {
+        "row_uid": "S116:D48",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/continuation2/SESSION116_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "2355e052c6372f9e8194c7eb2bda09e1800538730a162d4ffe1e05d2738149c9"
+        },
+        "json_pointer": "/new_rows/3",
+        "row_sha256": "405a841b4d78fd059cdb8dd53eba54b3dc7ff5a5134d184153be3c2152bff4b9",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D43",
+          "S116:D45"
+        ],
+        "object_or_equation": "Actual source-compatible changed Clifford comparison and positive Gram metric, with original equipped metric retained separately"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S116:D49",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D48",
+        "S116:D44",
+        "S116:E39"
+      ],
+      "object_or_equation": "Parent-stamped local first-jet Dirac map, source reality, inhomogeneous gauge covariance and complex kinetic pairing",
+      "original_reference": {
+        "row_uid": "S116:D49",
+        "source": {
+          "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+          "path": "docs/audit/session116/continuation2/SESSION116_INPUT_PROVENANCE_CONTINUATION2.json",
+          "sha256": "2355e052c6372f9e8194c7eb2bda09e1800538730a162d4ffe1e05d2738149c9"
+        },
+        "json_pointer": "/new_rows/4",
+        "row_sha256": "0db03f27cb09af7ff3a054a4a23e051305c3186cb44f8440d3a35b95d0646337",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D48",
+          "S116:D44",
+          "S116:E39"
+        ],
+        "object_or_equation": "Parent-stamped local first-jet Dirac map, source reality, inhomogeneous gauge covariance and complex kinetic pairing"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S117:D50",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D40",
+        "S116:D47",
+        "S116:E38"
+      ],
+      "object_or_equation": "Fixed-Cartan support-stratum equivalence P_h=P_hprime iff supports equal; actual common-image/kernel maps",
+      "original_reference": {
+        "row_uid": "S117:D50",
+        "source": {
+          "commit": "f6cc98bf8a049258dab80532e657c62a9df7f0d9",
+          "path": "docs/audit/session117/SESSION117_INPUT_PROVENANCE.json",
+          "sha256": "c1eca4121cac2082db76508fd7a20b6cd8e110c0da2eb20d7c093e50158711c2"
+        },
+        "json_pointer": "/additions/0",
+        "row_sha256": "206377d90a46d40ac9935dc22706f61e9de208aab176e40baafb6e07ec42e61b",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D40",
+          "S116:D47",
+          "S116:E38"
+        ],
+        "object_or_equation": "Fixed-Cartan support-stratum equivalence P_h=P_hprime iff supports equal; actual common-image/kernel maps"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S117:D51",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D40",
+        "S116:D41",
+        "S116:D42",
+        "S116:D44",
+        "S116:E36"
+      ],
+      "object_or_equation": "Actual compact generation-torus action, complete neutral/ten/five-bar characters and18x9 Hom obstruction; separate associated choice-bundle construction",
+      "original_reference": {
+        "row_uid": "S117:D51",
+        "source": {
+          "commit": "f6cc98bf8a049258dab80532e657c62a9df7f0d9",
+          "path": "docs/audit/session117/SESSION117_INPUT_PROVENANCE.json",
+          "sha256": "c1eca4121cac2082db76508fd7a20b6cd8e110c0da2eb20d7c093e50158711c2"
+        },
+        "json_pointer": "/additions/1",
+        "row_sha256": "e8439837189d17283c89586d3ec4f2afdedc9e1e2a8afbe216491a0e440cdc67",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D40",
+          "S116:D41",
+          "S116:D42",
+          "S116:D44",
+          "S116:E36"
+        ],
+        "object_or_equation": "Actual compact generation-torus action, complete neutral/ten/five-bar characters and18x9 Hom obstruction; separate associated choice-bundle construction"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S117:D52",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D44",
+        "S116:D45",
+        "S116:D48",
+        "S116:D49"
+      ],
+      "object_or_equation": "Original equipped metric ordinary4D kinetic pairing and actual gauge/source-real defects, no new metric adoption",
+      "original_reference": {
+        "row_uid": "S117:D52",
+        "source": {
+          "commit": "f6cc98bf8a049258dab80532e657c62a9df7f0d9",
+          "path": "docs/audit/session117/SESSION117_INPUT_PROVENANCE.json",
+          "sha256": "c1eca4121cac2082db76508fd7a20b6cd8e110c0da2eb20d7c093e50158711c2"
+        },
+        "json_pointer": "/additions/2",
+        "row_sha256": "2e6a563bf91ecf9314d256fe5b74dc8a9c8bd37044ee03166ce587c2e08ea272",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D44",
+          "S116:D45",
+          "S116:D48",
+          "S116:D49"
+        ],
+        "object_or_equation": "Original equipped metric ordinary4D kinetic pairing and actual gauge/source-real defects, no new metric adoption"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S117:D53",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D44",
+        "S116:D45",
+        "S116:D46",
+        "S116:D49",
+        "S116:E39",
+        "S117:D52",
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17",
+        "S113:41:E18",
+        "S113:42:E19",
+        "S113:43:E20",
+        "S113:44:E21"
+      ],
+      "object_or_equation": "Actual finite inhomogeneous gauge Jet/Potential transformations, ordered derivative cocycle/inverse, SAME-tail vector/real20 unprojected operator covariance; supplied-bundle global differential-expression theorem",
+      "original_reference": {
+        "row_uid": "S117:D53",
+        "source": {
+          "commit": "f6cc98bf8a049258dab80532e657c62a9df7f0d9",
+          "path": "docs/audit/session117/SESSION117_INPUT_PROVENANCE.json",
+          "sha256": "c1eca4121cac2082db76508fd7a20b6cd8e110c0da2eb20d7c093e50158711c2"
+        },
+        "json_pointer": "/additions/3",
+        "row_sha256": "b7abdacc4d075e64ce4588ecf2773ee8356c8a8311dad87b9549db3a9bddcfb5",
+        "class": "Derived object",
+        "parent_uids": [
+          "S116:D44",
+          "S116:D45",
+          "S116:D46",
+          "S116:D49",
+          "S116:E39",
+          "S117:D52",
+          "S113:36:E13",
+          "S113:37:E14",
+          "S113:38:E15",
+          "S113:39:E16",
+          "S113:40:E17",
+          "S113:41:E18",
+          "S113:42:E19",
+          "S113:43:E20",
+          "S113:44:E21"
+        ],
+        "object_or_equation": "Actual finite inhomogeneous gauge Jet/Potential transformations, ordered derivative cocycle/inverse, SAME-tail vector/real20 unprojected operator covariance; supplied-bundle global differential-expression theorem"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S117C1:E40",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17"
+      ],
+      "object_or_equation": "Canonical product circle radius R>0, explicit periodic/antiperiodic spin structure, combined orientation, trivial normal holonomy/potential/mass, normal expression -gamma5 partial_y",
+      "original_reference": {
+        "row_uid": "S117C1:E40",
+        "source": {
+          "commit": "f6cc98bf8a049258dab80532e657c62a9df7f0d9",
+          "path": "docs/audit/session117/continuation1/SESSION117_C1_PROVENANCE.json",
+          "sha256": "c5ee90fcc342563784af6c51e912dc19a00228a0e8f5be85215c6c023a684a02"
+        },
+        "json_pointer": "/additions/0",
+        "row_sha256": "8a8119e8ed3ed97588e4523cba4c49959461afe63d1915bb9e48ae5a6b34e3c8",
+        "class": "Supplied equipment",
+        "parent_uids": [
+          "S113:36:E13",
+          "S113:37:E14",
+          "S113:38:E15",
+          "S113:39:E16",
+          "S113:40:E17"
+        ],
+        "object_or_equation": "Canonical product circle radius R>0, explicit periodic/antiperiodic spin structure, combined orientation, trivial normal holonomy/potential/mass, normal expression -gamma5 partial_y"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S117C1:D54",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S117C1:E40",
+        "S113:06:N06",
+        "S113:69:D16",
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17"
+      ],
+      "object_or_equation": "Actual factored Fourier derivative/reflection/normal operator, complete normal-kernel inclusion/retraction for both circle spin structures",
+      "original_reference": {
+        "row_uid": "S117C1:D54",
+        "source": {
+          "commit": "f6cc98bf8a049258dab80532e657c62a9df7f0d9",
+          "path": "docs/audit/session117/continuation1/SESSION117_C1_PROVENANCE.json",
+          "sha256": "c5ee90fcc342563784af6c51e912dc19a00228a0e8f5be85215c6c023a684a02"
+        },
+        "json_pointer": "/additions/1",
+        "row_sha256": "45cade8833966ed4bdc7f93742bc13cc861427d573947349ee824365bcb60b70",
+        "class": "Derived object",
+        "parent_uids": [
+          "S117C1:E40",
+          "S113:06:N06",
+          "S113:69:D16",
+          "S113:36:E13",
+          "S113:37:E14",
+          "S113:38:E15",
+          "S113:39:E16",
+          "S113:40:E17"
+        ],
+        "object_or_equation": "Actual factored Fourier derivative/reflection/normal operator, complete normal-kernel inclusion/retraction for both circle spin structures"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S117C1:D55",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S117C1:D54",
+        "S113:06:N06",
+        "S114:D22",
+        "S114:D24"
+      ],
+      "object_or_equation": "Actual raw-source complete-family tensor evaluation and six-sector/source-restriction squares; periodic multiplicity |V(K)|, antiperiodic zero space0",
+      "original_reference": {
+        "row_uid": "S117C1:D55",
+        "source": {
+          "commit": "f6cc98bf8a049258dab80532e657c62a9df7f0d9",
+          "path": "docs/audit/session117/continuation1/SESSION117_C1_PROVENANCE.json",
+          "sha256": "c5ee90fcc342563784af6c51e912dc19a00228a0e8f5be85215c6c023a684a02"
+        },
+        "json_pointer": "/additions/2",
+        "row_sha256": "978134398c3de7e2d65d350c8f5f40b6afdb99663f7e9449b117743c0d2c7477",
+        "class": "Derived object",
+        "parent_uids": [
+          "S117C1:D54",
+          "S113:06:N06",
+          "S114:D22",
+          "S114:D24"
+        ],
+        "object_or_equation": "Actual raw-source complete-family tensor evaluation and six-sector/source-restriction squares; periodic multiplicity |V(K)|, antiperiodic zero space0"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S117C1:D56",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S117C1:D54",
+        "S113:69:D16",
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17"
+      ],
+      "object_or_equation": "Same-chirality Dirac scalar overlap vanishes, charge-contracted overlap has rank2; no physical no-Yukawa inference",
+      "original_reference": {
+        "row_uid": "S117C1:D56",
+        "source": {
+          "commit": "f6cc98bf8a049258dab80532e657c62a9df7f0d9",
+          "path": "docs/audit/session117/continuation1/SESSION117_C1_PROVENANCE.json",
+          "sha256": "c5ee90fcc342563784af6c51e912dc19a00228a0e8f5be85215c6c023a684a02"
+        },
+        "json_pointer": "/additions/3",
+        "row_sha256": "d5e2a8d8d6c6ef9196e60fa17d0abbf80eccfe112013a6688703abc405b89810",
+        "class": "Derived object",
+        "parent_uids": [
+          "S117C1:D54",
+          "S113:69:D16",
+          "S113:36:E13",
+          "S113:37:E14",
+          "S113:38:E15",
+          "S113:39:E16",
+          "S113:40:E17"
+        ],
+        "object_or_equation": "Same-chirality Dirac scalar overlap vanishes, charge-contracted overlap has rank2; no physical no-Yukawa inference"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S117C1:I20",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:06:N06"
+      ],
+      "object_or_equation": "Existing S110 native symmetric vector polarization in the fixed native Spin/ordered-volume trivialization, not global GL5 determinant triviality",
+      "original_reference": {
+        "row_uid": "S117C1:I20",
+        "source": {
+          "commit": "f6cc98bf8a049258dab80532e657c62a9df7f0d9",
+          "path": "docs/audit/session117/continuation1/SESSION117_C1_PROVENANCE.json",
+          "sha256": "c5ee90fcc342563784af6c51e912dc19a00228a0e8f5be85215c6c023a684a02"
+        },
+        "json_pointer": "/additions/4",
+        "row_sha256": "d65a2deb8845ee9073b5b62365667245a6f0cd89707424a8d5a5d10e8235cb40",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:06:N06"
+        ],
+        "object_or_equation": "Existing S110 native symmetric vector polarization in the fixed native Spin/ordered-volume trivialization, not global GL5 determinant triviality"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S117C1:D57",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S117C1:D54",
+        "S117C1:D55",
+        "S117C1:D56",
+        "S117C1:I20"
+      ],
+      "object_or_equation": "SAME actual source/polarization/normal-zero pointwise odd exterior2 form and actual restriction square",
+      "original_reference": {
+        "row_uid": "S117C1:D57",
+        "source": {
+          "commit": "f6cc98bf8a049258dab80532e657c62a9df7f0d9",
+          "path": "docs/audit/session117/continuation1/SESSION117_C1_PROVENANCE.json",
+          "sha256": "c5ee90fcc342563784af6c51e912dc19a00228a0e8f5be85215c6c023a684a02"
+        },
+        "json_pointer": "/additions/5",
+        "row_sha256": "638eb156be1a7d4e8e2084a732bbc185b503c0835c1bce3cbc11ae174f8cb5c7",
+        "class": "Derived object",
+        "parent_uids": [
+          "S117C1:D54",
+          "S117C1:D55",
+          "S117C1:D56",
+          "S117C1:I20"
+        ],
+        "object_or_equation": "SAME actual source/polarization/normal-zero pointwise odd exterior2 form and actual restriction square"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118:D58",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:06:N06",
+        "S114:D24"
+      ],
+      "object_or_equation": "Actual f* = I Q, Q E=R I=1, D=1−IR, quotient-support ideal and kernel-pair image",
+      "original_reference": {
+        "row_uid": "S118:D58",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/SESSION118_INPUT_PROVENANCE.json",
+          "sha256": "6a20f4bef4c30d0932068d4a4e0a98262db2eaefc234fca3eb104d1bfa57fcd5"
+        },
+        "json_pointer": "/additions/0",
+        "row_sha256": "9522f53bd9119281c344fc733aceb3a807eeb00cec6bedcc3dc131af78e2e4ba",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:06:N06",
+          "S114:D24"
+        ],
+        "object_or_equation": "Actual f* = I Q, Q E=R I=1, D=1−IR, quotient-support ideal and kernel-pair image"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118:D59",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S118:D58",
+        "S114:D24",
+        "S117C1:D54",
+        "S117C1:D55"
+      ],
+      "object_or_equation": "ev:W tensor C^S→ker(1_W tensor D), inverse1_W tensor R, six-sector and product-normal-zero comparison",
+      "original_reference": {
+        "row_uid": "S118:D59",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/SESSION118_INPUT_PROVENANCE.json",
+          "sha256": "6a20f4bef4c30d0932068d4a4e0a98262db2eaefc234fca3eb104d1bfa57fcd5"
+        },
+        "json_pointer": "/additions/1",
+        "row_sha256": "2fc1a049a93f34741517424a1e04e060d39c32d92c752cc8c52e85b8cc9a17cf",
+        "class": "Derived object",
+        "parent_uids": [
+          "S118:D58",
+          "S114:D24",
+          "S117C1:D54",
+          "S117C1:D55"
+        ],
+        "object_or_equation": "ev:W tensor C^S→ker(1_W tensor D), inverse1_W tensor R, six-sector and product-normal-zero comparison"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118:D60",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S118:D59",
+        "S117C1:I20",
+        "S117C1:D57"
+      ],
+      "object_or_equation": "Π_f ell=I^T ell; Y_a=I^T diag(ell_a) I; full odd blocks C_epsilon tensor beta(Π_f ell)",
+      "original_reference": {
+        "row_uid": "S118:D60",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/SESSION118_INPUT_PROVENANCE.json",
+          "sha256": "6a20f4bef4c30d0932068d4a4e0a98262db2eaefc234fca3eb104d1bfa57fcd5"
+        },
+        "json_pointer": "/additions/2",
+        "row_sha256": "ae4c72e4cd35d8ee02e06017948f3f6e3f2a727f3e1f9719a2556e05eff52573",
+        "class": "Derived object",
+        "parent_uids": [
+          "S118:D59",
+          "S117C1:I20",
+          "S117C1:D57"
+        ],
+        "object_or_equation": "Π_f ell=I^T ell; Y_a=I^T diag(ell_a) I; full odd blocks C_epsilon tensor beta(Π_f ell)"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118:D61",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S118:D58",
+        "S118:D60"
+      ],
+      "object_or_equation": "Existing source composite (gf)*=f*g* and dual projection formula; no counting-average transporter",
+      "original_reference": {
+        "row_uid": "S118:D61",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/SESSION118_INPUT_PROVENANCE.json",
+          "sha256": "6a20f4bef4c30d0932068d4a4e0a98262db2eaefc234fca3eb104d1bfa57fcd5"
+        },
+        "json_pointer": "/additions/3",
+        "row_sha256": "b288528732580cb2cfcd7b1d734b6761ef52c97cd64157dd6fac9d2c5982c15d",
+        "class": "Derived object",
+        "parent_uids": [
+          "S118:D58",
+          "S118:D60"
+        ],
+        "object_or_equation": "Existing source composite (gf)*=f*g* and dual projection formula; no counting-average transporter"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118:D62",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S118:D58",
+        "S118:I21",
+        "S114:D24"
+      ],
+      "object_or_equation": "Actual beta(p_v,-) full16 core/hull certificates, radial/matrix-unit witnesses, and six marked-GSM factors ker(C_r I) with actual evaluation/inverse",
+      "original_reference": {
+        "row_uid": "S118:D62",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/SESSION118_INPUT_PROVENANCE.json",
+          "sha256": "6a20f4bef4c30d0932068d4a4e0a98262db2eaefc234fca3eb104d1bfa57fcd5"
+        },
+        "json_pointer": "/additions/4",
+        "row_sha256": "3f2e912066ced7787dcf96696c3ec7f8750f1db61d21439ff0d5c017d81fc64d",
+        "class": "Derived object",
+        "parent_uids": [
+          "S118:D58",
+          "S118:I21",
+          "S114:D24"
+        ],
+        "object_or_equation": "Actual beta(p_v,-) full16 core/hull certificates, radial/matrix-unit witnesses, and six marked-GSM factors ker(C_r I) with actual evaluation/inverse"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118:I21",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:06:N06",
+        "S117C1:I20"
+      ],
+      "object_or_equation": "Released nonzero-pure normal sequence B_v=beta(p_v,-), rank5, tangent11, actual source normal bundle and native point/target maps",
+      "original_reference": {
+        "row_uid": "S118:I21",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/SESSION118_INPUT_PROVENANCE.json",
+          "sha256": "6a20f4bef4c30d0932068d4a4e0a98262db2eaefc234fca3eb104d1bfa57fcd5"
+        },
+        "json_pointer": "/additions/5",
+        "row_sha256": "6f41695e9fe8de8acb7f91714d937b8d5872cb164b616bbb4e44905b16bf5475",
+        "class": "Imported proved theorem",
+        "parent_uids": [
+          "S113:06:N06",
+          "S117C1:I20"
+        ],
+        "object_or_equation": "Released nonzero-pure normal sequence B_v=beta(p_v,-), rank5, tangent11, actual source normal bundle and native point/target maps"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118C1:I22",
+      "class_unchanged": "Imported proved mathematical theorem",
+      "parent_uids": [
+        "S113:22:L06"
+      ],
+      "object_or_equation": "Finite-dimensional complex *-algebra/Burnside structure and its multiplicity-free block form; ordinary mathematics, not source physical equipment",
+      "original_reference": {
+        "row_uid": "S118C1:I22",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/continuation1/SESSION118_C1_RECORDS.json",
+          "sha256": "96476f9bbc1fbe97f23ec268ecf7f3cee66ae6c74820d4d628f518dc06f0b02e"
+        },
+        "json_pointer": "/provenance_additions/0",
+        "row_sha256": "2d28c4bdab638e273e63224707d0a104c5378c7cd4e413349c4465adc61ef58e",
+        "class": "Imported proved mathematical theorem",
+        "parent_uids": [
+          "S113:22:L06"
+        ],
+        "object_or_equation": "Finite-dimensional complex *-algebra/Burnside structure and its multiplicity-free block form; ordinary mathematics, not source physical equipment"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118C1:D63",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:06:N06",
+        "S118C1:I22"
+      ],
+      "object_or_equation": "Actual source-action cyclic module Hom(span{p_v},W), row-relation constraints, all-field evaluation/inverse and derived operator representative",
+      "original_reference": {
+        "row_uid": "S118C1:D63",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/continuation1/SESSION118_C1_RECORDS.json",
+          "sha256": "96476f9bbc1fbe97f23ec268ecf7f3cee66ae6c74820d4d628f518dc06f0b02e"
+        },
+        "json_pointer": "/provenance_additions/1",
+        "row_sha256": "d64e12739b61bbaed43bb1ac52547b485e96a760b1548ece972c4a276ce2f30f",
+        "class": "Derived object",
+        "parent_uids": [
+          "S113:06:N06",
+          "S118C1:I22"
+        ],
+        "object_or_equation": "Actual source-action cyclic module Hom(span{p_v},W), row-relation constraints, all-field evaluation/inverse and derived operator representative"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118C1:D64",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S118C1:D63",
+        "S118:D61"
+      ],
+      "object_or_equation": "Actual contravariant family restriction, kernel/composition and canonical common source span on span-preserving refinements",
+      "original_reference": {
+        "row_uid": "S118C1:D64",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/continuation1/SESSION118_C1_RECORDS.json",
+          "sha256": "96476f9bbc1fbe97f23ec268ecf7f3cee66ae6c74820d4d628f518dc06f0b02e"
+        },
+        "json_pointer": "/provenance_additions/2",
+        "row_sha256": "bdd54d9a5182a796dabd035234e75b56b174852fb43ac74a484643a5e7b68ff9",
+        "class": "Derived object",
+        "parent_uids": [
+          "S118C1:D63",
+          "S118:D61"
+        ],
+        "object_or_equation": "Actual contravariant family restriction, kernel/composition and canonical common source span on span-preserving refinements"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118C1:D65",
+      "class_unchanged": "Derived lemma",
+      "parent_uids": [
+        "S118C1:D63",
+        "S118:I21"
+      ],
+      "object_or_equation": "Common isotropic3 annihilation leaves2-dimensional internal spinor space; conditional connected-NPU rank2 and distinct-ray quadratic rank3",
+      "original_reference": {
+        "row_uid": "S118C1:D65",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/continuation1/SESSION118_C1_RECORDS.json",
+          "sha256": "96476f9bbc1fbe97f23ec268ecf7f3cee66ae6c74820d4d628f518dc06f0b02e"
+        },
+        "json_pointer": "/provenance_additions/3",
+        "row_sha256": "d0deee8a8ea1bcfd691c67226a52823d5b7491ba3671779f08338a70577196db",
+        "class": "Derived lemma",
+        "parent_uids": [
+          "S118C1:D63",
+          "S118:I21"
+        ],
+        "object_or_equation": "Common isotropic3 annihilation leaves2-dimensional internal spinor space; conditional connected-NPU rank2 and distinct-ray quadratic rank3"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118C1:D66",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S118C1:D63",
+        "S117C1:I20",
+        "S117C1:D57"
+      ],
+      "object_or_equation": "Exact quadratic moment image/kernel, source purity relations and symmetric family coefficients with full factored odd charge form",
+      "original_reference": {
+        "row_uid": "S118C1:D66",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/continuation1/SESSION118_C1_RECORDS.json",
+          "sha256": "96476f9bbc1fbe97f23ec268ecf7f3cee66ae6c74820d4d628f518dc06f0b02e"
+        },
+        "json_pointer": "/provenance_additions/4",
+        "row_sha256": "6984650ecce9a77a713dba1a6928edafdde7ef4093b41dbca019faf2d0b2efdc",
+        "class": "Derived object",
+        "parent_uids": [
+          "S118C1:D63",
+          "S117C1:I20",
+          "S117C1:D57"
+        ],
+        "object_or_equation": "Exact quadratic moment image/kernel, source purity relations and symmetric family coefficients with full factored odd charge form"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118C1:D67",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S118C1:D63",
+        "S118C1:I22",
+        "S114:D24"
+      ],
+      "object_or_equation": "Minimal marked-GSM cyclic seed projected row spaces, actual zero-sector maps and one-dimensional-irrep generator bound",
+      "original_reference": {
+        "row_uid": "S118C1:D67",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/continuation1/SESSION118_C1_RECORDS.json",
+          "sha256": "96476f9bbc1fbe97f23ec268ecf7f3cee66ae6c74820d4d628f518dc06f0b02e"
+        },
+        "json_pointer": "/provenance_additions/5",
+        "row_sha256": "39f4aca468346fe2c343a5f8858fb2931a68ae3c0373a6ab7783608e3cbce145",
+        "class": "Derived object",
+        "parent_uids": [
+          "S118C1:D63",
+          "S118C1:I22",
+          "S114:D24"
+        ],
+        "object_or_equation": "Minimal marked-GSM cyclic seed projected row spaces, actual zero-sector maps and one-dimensional-irrep generator bound"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118C1:D68",
+      "class_unchanged": "Derived lemma",
+      "parent_uids": [
+        "S118C1:D63"
+      ],
+      "object_or_equation": "Actual product/unit defects, finite-function algebra closure consequence and labelled/ray coordinate covariance, without an unnecessary fermion algebra gate",
+      "original_reference": {
+        "row_uid": "S118C1:D68",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/continuation1/SESSION118_C1_RECORDS.json",
+          "sha256": "96476f9bbc1fbe97f23ec268ecf7f3cee66ae6c74820d4d628f518dc06f0b02e"
+        },
+        "json_pointer": "/provenance_additions/6",
+        "row_sha256": "2a23ba92fb135e4c0a5eabbed74c60ab4ab065ce0d490f045100f881d247ecfe",
+        "class": "Derived lemma",
+        "parent_uids": [
+          "S118C1:D63"
+        ],
+        "object_or_equation": "Actual product/unit defects, finite-function algebra closure consequence and labelled/ray coordinate covariance, without an unnecessary fermion algebra gate"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    },
+    {
+      "row_uid": "S118C1:D69",
+      "class_unchanged": "Derived lemma and map composition",
+      "parent_uids": [
+        "S118C1:D66",
+        "S118C1:D67",
+        "S117C1:D55",
+        "S118:D59"
+      ],
+      "object_or_equation": "Coefficient-copy h>=r envelope and family-only channel limitation; same-source fold/all-sector comparison and representation trace/kernel consequences, retaining physical hypotheses",
+      "original_reference": {
+        "row_uid": "S118C1:D69",
+        "source": {
+          "commit": "14d5182e91dfa3be19d6f0bf5568bb51af46b95e",
+          "path": "docs/audit/session118/continuation1/SESSION118_C1_RECORDS.json",
+          "sha256": "96476f9bbc1fbe97f23ec268ecf7f3cee66ae6c74820d4d628f518dc06f0b02e"
+        },
+        "json_pointer": "/provenance_additions/7",
+        "row_sha256": "378730496787961c58a112e29d1e25e0f2007ed8061cda2bb482bb5358ed8584",
+        "class": "Derived lemma and map composition",
+        "parent_uids": [
+          "S118C1:D66",
+          "S118C1:D67",
+          "S117C1:D55",
+          "S118:D59"
+        ],
+        "object_or_equation": "Coefficient-copy h>=r envelope and family-only channel limitation; same-source fold/all-sector comparison and representation trace/kernel consequences, retaining physical hypotheses"
+      },
+      "S119_class_change": null,
+      "S119_equipment_discharge": null
+    }
+  ],
+  "inherited_count": 141,
+  "inherited_literal_class_counts": {
+    "Native fixed primitive": 8,
+    "Supplied equipment": 40,
+    "Imported proved theorem": 22,
+    "Derived object": 66,
+    "Comparison target": 2,
+    "Derived lemma": 2,
+    "Derived lemma and map composition": 1
+  },
+  "inherited_normalized_five_families": {
+    "Native primitives": 8,
+    "Supplied equipment": 40,
+    "Imported proved theorems": 22,
+    "Derived entries": 69,
+    "Comparison targets": 2
+  },
+  "additions": [
+    {
+      "row_uid": "S119:D70",
+      "class": "Derived object",
+      "object_or_equation": "A[(v,j),w]=D[v,w]I[w,j]; complete multiplier masks E and local pointwise matrix stabilizer",
+      "parent_uids": [
+        "S118C1:D63"
+      ],
+      "proof": "DOM119,LOC119 §§4–5",
+      "field": "Q(i), with stated analytical scalar extension to C",
+      "signature_category_domain": "Actual exact-labelled source generated module; native Hermitian metric mathematical only; smooth/real/odd equipment explicitly conditional where stated",
+      "analytic_status": "PROVED_AT_PRINTED_SCOPE",
+      "implementation": "Session119SourceDomain except explicitly analytical-only theorems",
+      "runtime": "UNRUN_AT_SOURCE_FREEZE; exact later VERIFICATION_S119.json overlay",
+      "selects_physical_data": false,
+      "equipment_removed": []
+    },
+    {
+      "row_uid": "S119:D71",
+      "class": "Derived lemma and map composition",
+      "object_or_equation": "BI=I(RBI)+DBI; K_CB-K_C K_B=R C D B I; full off-shell finite-jet conditions",
+      "parent_uids": [
+        "S118C1:D63",
+        "S119:D70"
+      ],
+      "proof": "LEAK119 §6",
+      "field": "Q(i), with stated analytical scalar extension to C",
+      "signature_category_domain": "Actual exact-labelled source generated module; native Hermitian metric mathematical only; smooth/real/odd equipment explicitly conditional where stated",
+      "analytic_status": "PROVED_AT_PRINTED_SCOPE",
+      "implementation": "Session119SourceDomain except explicitly analytical-only theorems",
+      "runtime": "UNRUN_AT_SOURCE_FREEZE; exact later VERIFICATION_S119.json overlay",
+      "selects_physical_data": false,
+      "equipment_removed": []
+    },
+    {
+      "row_uid": "S119:D72",
+      "class": "Derived object",
+      "object_or_equation": "ME exact image/kernel/cokernel; intrinsic-unitary phase equations from H",
+      "parent_uids": [
+        "S118C1:D66",
+        "S119:D70"
+      ],
+      "proof": "MOMDOM119 §7, MET119 §9",
+      "field": "Q(i), with stated analytical scalar extension to C",
+      "signature_category_domain": "Actual exact-labelled source generated module; native Hermitian metric mathematical only; smooth/real/odd equipment explicitly conditional where stated",
+      "analytic_status": "PROVED_AT_PRINTED_SCOPE",
+      "implementation": "Session119SourceDomain except explicitly analytical-only theorems",
+      "runtime": "UNRUN_AT_SOURCE_FREEZE; exact later VERIFICATION_S119.json overlay",
+      "selects_physical_data": false,
+      "equipment_removed": []
+    },
+    {
+      "row_uid": "S119:D73",
+      "class": "Derived object",
+      "object_or_equation": "R_EK J E_L multiplier pullback; D_EL J^T E_K raw and Q_VL M_L J^T E_K visible defects",
+      "parent_uids": [
+        "S118C1:D64",
+        "S119:D70",
+        "S119:D72"
+      ],
+      "proof": "ARR119 §8",
+      "field": "Q(i), with stated analytical scalar extension to C",
+      "signature_category_domain": "Actual exact-labelled source generated module; native Hermitian metric mathematical only; smooth/real/odd equipment explicitly conditional where stated",
+      "analytic_status": "PROVED_AT_PRINTED_SCOPE",
+      "implementation": "Session119SourceDomain except explicitly analytical-only theorems",
+      "runtime": "UNRUN_AT_SOURCE_FREEZE; exact later VERIFICATION_S119.json overlay",
+      "selects_physical_data": false,
+      "equipment_removed": []
+    },
+    {
+      "row_uid": "S119:D74",
+      "class": "Derived lemma",
+      "object_or_equation": "Actual line-refinement multiplier profile fails even visible congruence; nonzero minor140",
+      "parent_uids": [
+        "S119:D73"
+      ],
+      "proof": "ARR119 §8",
+      "field": "Q(i), with stated analytical scalar extension to C",
+      "signature_category_domain": "Actual exact-labelled source generated module; native Hermitian metric mathematical only; smooth/real/odd equipment explicitly conditional where stated",
+      "analytic_status": "PROVED_AT_PRINTED_SCOPE",
+      "implementation": "Session119SourceDomain except explicitly analytical-only theorems",
+      "runtime": "UNRUN_AT_SOURCE_FREEZE; exact later VERIFICATION_S119.json overlay",
+      "selects_physical_data": false,
+      "equipment_removed": []
+    },
+    {
+      "row_uid": "S119:D75",
+      "class": "Derived object",
+      "object_or_equation": "H=G^(-T), Tstar=H_L^-1 Tdagger H_K, orthogonal kernel projector 1-Tstar T",
+      "parent_uids": [
+        "S118C1:D63",
+        "S118C1:D64"
+      ],
+      "proof": "MET119 §9",
+      "field": "Q(i), with stated analytical scalar extension to C",
+      "signature_category_domain": "Actual exact-labelled source generated module; native Hermitian metric mathematical only; smooth/real/odd equipment explicitly conditional where stated",
+      "analytic_status": "PROVED_AT_PRINTED_SCOPE",
+      "implementation": "Session119SourceDomain except explicitly analytical-only theorems",
+      "runtime": "UNRUN_AT_SOURCE_FREEZE; exact later VERIFICATION_S119.json overlay",
+      "selects_physical_data": false,
+      "equipment_removed": []
+    },
+    {
+      "row_uid": "S119:D76",
+      "class": "Derived lemma",
+      "object_or_equation": "Moving-span leakage/connection/curvature; coefficient rescaling and whole-action invisible-kernel descent criteria",
+      "parent_uids": [
+        "S119:D71",
+        "S119:D72"
+      ],
+      "proof": "Analytical only §§10,15,16",
+      "field": "Q(i), with stated analytical scalar extension to C",
+      "signature_category_domain": "Actual exact-labelled source generated module; native Hermitian metric mathematical only; smooth/real/odd equipment explicitly conditional where stated",
+      "analytic_status": "PROVED_AT_PRINTED_SCOPE",
+      "implementation": "Session119SourceDomain except explicitly analytical-only theorems",
+      "runtime": "UNRUN_AT_SOURCE_FREEZE; exact later VERIFICATION_S119.json overlay",
+      "selects_physical_data": false,
+      "equipment_removed": []
+    },
+    {
+      "row_uid": "S119:D77",
+      "class": "Derived lemma",
+      "object_or_equation": "Ambient coefficient tensor q=C Y C^T; all-arrow coherent image intersection and exact two-containment admission comparison",
+      "parent_uids": [
+        "S118C1:D63",
+        "S118C1:D64",
+        "S118C1:D66"
+      ],
+      "proof": "Analytical only §§14,17",
+      "field": "Q(i), with stated analytical scalar extension to C",
+      "signature_category_domain": "Actual exact-labelled source generated module; native Hermitian metric mathematical only; smooth/real/odd equipment explicitly conditional where stated",
+      "analytic_status": "PROVED_AT_PRINTED_SCOPE",
+      "implementation": "Session119SourceDomain except explicitly analytical-only theorems",
+      "runtime": "UNRUN_AT_SOURCE_FREEZE; exact later VERIFICATION_S119.json overlay",
+      "selects_physical_data": false,
+      "equipment_removed": []
+    }
+  ],
+  "new_physical_axioms": [],
+  "equipment_removed": [],
+  "surviving_equipment": "Every prior supplied marking/history/normal/Weyl/J/metric/bundle/action comparison remains at its original scope. Intrinsic span metric and local stabilizer are not physical kinetic/gauge selections."
+}

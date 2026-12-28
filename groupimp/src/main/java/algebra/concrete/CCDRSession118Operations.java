@@ -8,6 +8,7 @@ public final class CCDRSession118Operations {
  private CCDRSession118Operations(){}
  public static final class Structural {
   public final EquivariantLocalCarrierDescentAlgebra owner;
+  public CCDRSession119Operations.Structural session119;
   public final Algebra<Session118SourceDescent.Request> inputs;
   public final Algebra<Session118SourceDescent.Result> results;
   public final Algebra<Session118SourceDescent.TangentRequest> tangentInputs;
@@ -26,7 +27,7 @@ public final class CCDRSession118Operations {
    generatedInputs=owner.carrier("SourceCyclicFamilyInputS118C1",Session118GeneratedSource.Request.class,"Actual source-label section and native irreducible action; no supplied family/rank/physical admission",x->x!=null&&x.valid());
    generated=owner.carrier("SourceCyclicFamilyMapsS118C1",Session118GeneratedSource.Result.class,"Actual source-generated module, row-relation quotient, all-sector factor and quadratic coefficient image",x->x!=null&&x.valid());
    owner.unary("source-generated-family-s118-c1",generatedInputs,generated,true,Session118GeneratedSource::construct);
-   owner.law("S118 actual cochain-arrow image is a unital fibre algebra; counting retraction is not multiplicative on raw fields. Source coefficient pushforward has diagonal image only. Physical states, eligibility, rank3, selected common B and scalar/source-action laws remain separate.");
+   owner.law("S118 actual cochain-arrow image is a unital fibre algebra; counting retraction is not multiplicative on raw fields. For this image-of-restriction construction only, source coefficient pushforward has diagonal image; the separate generated-source moment image need not be diagonal. Physical states, eligibility, rank3, selected common B and scalar/source-action laws remain separate.");
   }
  }
  public static Structural structural(ConcreteMathematics m){Structural s=new Structural(m);m.localCarrierDescent.session115.session116.session117.session118=s;return s;}
