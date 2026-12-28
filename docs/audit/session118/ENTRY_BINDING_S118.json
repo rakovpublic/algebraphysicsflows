@@ -1,0 +1,37 @@
+{
+  "schema": "S118_OWNED_ENTRY",
+  "public_commit": "f6cc98bf8a049258dab80532e657c62a9df7f0d9",
+  "public_root": "2c5f4614439a5cf86de03e423230ae4c25650ba9",
+  "accepted_local": "9fb718e5ae820efa10c40bbcc60870e4373ba9b4",
+  "local_root": "18b4a65642114670eec233ebcd86d499a43841c4",
+  "publication_fetch_count": 1,
+  "public_diff_only": [
+    "docs/audit/session117/continuation1/L0/INDEPENDENT_FAILURE.log",
+    "docs/audit/session117/continuation1/L0/JAVA_FAILURE.log"
+  ],
+  "retention_commit": "4af52ce22727b54c1d9c562d052f81178af35410",
+  "preparation_evidence": {
+    "workspace_path": "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION118_AUDIT_EVIDENCE.json",
+    "sha256": "999e7590d18d1209364c92c4be89165441ec7436594af0a5df319b194287cff2"
+  },
+  "prior_prompt": {
+    "workspace_path": "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION118_FINAL_PUSH_PROMPT_SOL61.md",
+    "sha256": "371ae3254a4f3a1aee67572370351964c4ce0f6a7e1fe01c72de0449d39eaf3a"
+  },
+  "branch": "session118-sol61",
+  "worktree": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned",
+  "first_obligation": "T10176",
+  "next_unused": "T10496",
+  "toolchain": {
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "java": "Temurin17.0.21.1+2",
+    "maven": "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "maven_version": "3.9.11"
+  },
+  "capacity": {
+    "visible_nonhidden_nonapp_files_before_setup": 13942,
+    "workspace_count_tool": "truncated at50000hidden-inclusive entries; no capacity inference from that incomplete count",
+    "build_output": "/tmp/s118-K0; no project target/cache/Surefire output"
+  },
+  "setup_interruptions": "Sparse setup/checkout and broad index-refresh commands timed out. Own index reconstructed, source bytes restored, sparse flags restored; no foreign lock removal/reset/staging. Coherent commits use owned index write-tree/commit-tree/update-ref to avoid broad mounted-FS stat refresh."
+}

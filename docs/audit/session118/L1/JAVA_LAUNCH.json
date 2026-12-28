@@ -1,0 +1,22 @@
+{
+  "epoch": "S118_L1_SOLE_REPAIR",
+  "freeze_commit": "b4d5af96aa881d2ba9eb37d374a3967371a5fcdb",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/s118-K0",
+    "-Dtest=Session118SourceDescentTest",
+    "-Ds118.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned/docs/audit/session118/L1/exports",
+    "-DargLine=-Xmx1800m",
+    "test"
+  ],
+  "cwd": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned/groupimp",
+  "environment": {
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "MAVEN_OPTS": "-Xmx1000m",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "start_utc": "2026-12-28T13:19:22.738877+00:00",
+  "scope": "Affected new shared-export class only; production bytes unchanged; existing /tmp build reused, not an old cohort."
+}

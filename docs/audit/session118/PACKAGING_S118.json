@@ -1,0 +1,25 @@
+{
+  "schema": "S118_PACKAGING_OPERATIONAL_RECEIPT_NOT_ACCEPTANCE_EPOCH",
+  "first_archive_attempt": {
+    "commit": "bb527f3be191e1f6bc0032cc52f01ce45ee05e06",
+    "exit_code": 128,
+    "error": "Explicit selected historical failure-log path was absent from current owned tree; git archive rejected the pathspec before a valid archive was produced."
+  },
+  "scope": "Packaging metadata/evidence restoration only; no production/test/control/proof input changed and no verification rerun. Original retained failure bytes were already available in original Git object store and remain unchanged in all peers.",
+  "restored_to_own_branch_only": [
+    {
+      "path": "docs/audit/session117/continuation1/L0/INDEPENDENT_FAILURE.log",
+      "source_commit": "4af52ce22727b54c1d9c562d052f81178af35410",
+      "sha256": "5a4f423d7189698e26d705f8a485a7aa9431d6c54798f27b82e0d47949827198",
+      "bytes": 1291
+    },
+    {
+      "path": "docs/audit/session117/continuation1/L0/JAVA_FAILURE.log",
+      "source_commit": "4af52ce22727b54c1d9c562d052f81178af35410",
+      "sha256": "eb27676adeed9093ff50c7890f72732e360c7fd82b8158b212c0799b802d0014",
+      "bytes": 8637
+    }
+  ],
+  "restored_utc": "2026-12-28T13:34:17.167597+00:00",
+  "planned_retry": "One final git archive after restoring the two exact retained historical artifacts; not another mathematical acceptance or a completed release cycle."
+}

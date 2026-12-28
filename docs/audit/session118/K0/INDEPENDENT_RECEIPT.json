@@ -1,0 +1,14 @@
+{
+  "status": "FAIL",
+  "counts": {
+    "matrix_identities": 101,
+    "matrix_entry_comparisons": 7592,
+    "scalar_assertions": 484,
+    "semantic_binding_assertions": 1679,
+    "independent_private_Java_claims": 0
+  },
+  "error": "actual nonzero matrix-unit witness indices, not caller-selected rank",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned/tools/session118/independent118.py\", line 155, in <module>\n    try:extra=run(a);report={'status':'PASS','counts':C,**extra,'independent_private_Java_claims':0,'old_driver_run_calls':0,'full_S_proved':False};code=0\n              ~~~^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned/tools/session118/independent118.py\", line 84, in run\n    scalar(av==tc['vector_rows'] and iv==tc['spin_columns'] and jv==tc['input_columns'],'actual nonzero matrix-unit witness indices, not caller-selected rank')\n    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session118-sol61-owned/tools/session116/independent116_continuation.py\", line 49, in scalar\n    if not v:raise AssertionError(label)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: actual nonzero matrix-unit witness indices, not caller-selected rank\n",
+  "full_S_proved": false,
+  "elapsed_seconds": 172.12401646998478
+}

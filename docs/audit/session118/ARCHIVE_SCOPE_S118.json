@@ -1,0 +1,48 @@
+{
+  "schema": "S118_SINGLE_SOURCE_ARCHIVE_SCOPE",
+  "archive_filename": "algebraphysicsflows-session118-source.zip",
+  "method": "git archive --format=zip --prefix=algebraphysicsflows/ FINAL_COMMIT -- selected_paths",
+  "selected_paths": [
+    "groupimp/src",
+    "groupimp/pom.xml",
+    "tools/session118",
+    "tools/session116",
+    "tools/session117",
+    "AGENTS.md",
+    "AGENTS_SECURITY.md",
+    "LICENSE",
+    "README.md",
+    "MANUAL.md",
+    ".gitignore",
+    "docs/audit/session118",
+    "docs/audit/session110/POLARIZATION_NORMAL_PROOF.md",
+    "docs/audit/session115/AUTHOR_DECISIONS_S115_EXECUTION_CONTINUATION2.json",
+    "docs/audit/session117/AUTHOR_DECISIONS_S117_EXECUTION.json",
+    "docs/audit/session117/SESSION117_STRUCTURAL_SM_DERIVATION.md",
+    "docs/audit/session117/VERIFICATION_S117.json",
+    "docs/audit/session117/continuation1/SESSION117_C1_PROOFS.md",
+    "docs/audit/session117/continuation1/SESSION117_C1_VERIFICATION.json",
+    "docs/audit/session117/continuation1/L0/INDEPENDENT_FAILURE.log",
+    "docs/audit/session117/continuation1/L0/JAVA_FAILURE.log"
+  ],
+  "user_facing_records": [
+    "SESSION118_STRUCTURAL_SM_DERIVATION.md",
+    "SESSION118_HANDOFF.md",
+    "VERIFICATION_S118.json",
+    "STATIC_INTEGRATION_S118.md",
+    "SESSION118_INPUT_PROVENANCE.md",
+    "SESSION118_INPUT_PROVENANCE.json",
+    "SESSION118_TASK_LEDGER.json",
+    "SESSION118_COVERAGE.json",
+    "AUTHOR_DECISIONS_S118_EXECUTION.json"
+  ],
+  "source_scope": "Complete groupimp Java/resources and Maven module plus new/minimal inherited controls and selected proof/authority/evidence records. Not a copied repository, not a Git history bundle or a claim the archive contains the entire19559-file tree.",
+  "excluded": [
+    ".git and all peer worktrees",
+    "target/build/cache/Surefire output",
+    "IDE metadata and root pax_global_header",
+    "authority DOCX uploads",
+    "recursively copied historical evidence trees other than explicitly selected proof/authority and original retained S117 failure logs"
+  ],
+  "final_commit": "ZIP Git archive comment identifies actual final commit; no self-hash inside own committed content."
+}

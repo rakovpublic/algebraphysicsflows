@@ -6,6 +6,7 @@ public final class CCDRSession117Operations {
  private CCDRSession117Operations(){}
  public static final class Structural {
   public final EquivariantLocalCarrierDescentAlgebra owner;
+  public CCDRSession118Operations.Structural session118;
   public final Algebra<Session117CartanFamily.Request> cartanInputs;
   public final Algebra<Session117CartanFamily.Result> cartan;
   public final Algebra<Session117OrdinaryKinetics.Request> kineticInputs;
