@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python3",
+    "tools/session117/independent117_c1.py",
+    "--worktree",
+    ".",
+    "--freeze",
+    "docs/audit/session117/continuation1/FREEZE_S117_C1_L0.json",
+    "--export",
+    "docs/audit/session117/continuation1/L0/exports/S117_C1_MAPS.json",
+    "--receipt",
+    "docs/audit/session117/continuation1/L0/INDEPENDENT_RECEIPT.json"
+  ],
+  "start": "2026-12-28T10:42:36.111407+00:00",
+  "status": "FAIL",
+  "freeze_sha256": "a1a16c6ad7aef8f37a0c24c9c13eadfc19d5355ffbcc14a08e9db85e374fecba",
+  "end": "2026-12-28T10:42:39.081888+00:00",
+  "elapsed_seconds": 2.9693329334259033,
+  "exit_code": 1
+}

@@ -1,0 +1,61 @@
+{
+  "epoch": "K0",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "--no-transfer-progress",
+    "-f",
+    "groupimp/pom.xml",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/s117-K0",
+    "-DargLine=-Xmx1800m",
+    "-Dtest=Session117SourceSelectionTest",
+    "-Ds117.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned/docs/audit/session117/K0/exports",
+    "test"
+  ],
+  "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned",
+  "start": "2026-12-28T09:37:24.202813+00:00",
+  "status": "PASS",
+  "freeze_sha256": "aaa13b3682c4c68dd002210f05046063461fb0e6321fc7a940b6e5208134686a",
+  "exit_code": 0,
+  "end": "2026-12-28T09:45:06.819798+00:00",
+  "elapsed_seconds": 462.615407705307,
+  "summary": [
+    "[INFO] Compiling 1177 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s117-K0/classes",
+    "[INFO] Compiling 427 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s117-K0/test-classes",
+    "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 40.91 s -- in mathematics.jordan.Session117SourceSelectionTest",
+    "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0",
+    "[INFO] BUILD SUCCESS"
+  ],
+  "selected_methods": [
+    {
+      "method": "aActualSourceAnsatzSupportAndCompleteCharacterEquations",
+      "seconds": "38.636",
+      "failure": false,
+      "error": false,
+      "skipped": false
+    },
+    {
+      "method": "bOriginalMetricAndFiniteInhomogeneousGaugeJets",
+      "seconds": "0.237",
+      "failure": false,
+      "error": false,
+      "skipped": false
+    },
+    {
+      "method": "cOrderedCompositionInverseAndCocycle",
+      "seconds": "0.105",
+      "failure": false,
+      "error": false,
+      "skipped": false
+    },
+    {
+      "method": "dNormalDiscoveryParentsAndDefensiveExports",
+      "seconds": "1.889",
+      "failure": false,
+      "error": false,
+      "skipped": false
+    }
+  ]
+}

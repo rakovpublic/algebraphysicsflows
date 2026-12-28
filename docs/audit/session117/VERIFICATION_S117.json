@@ -1,0 +1,311 @@
+{
+  "schema": "S117_ACTUAL_FINAL_FOCUSED_VERIFICATION",
+  "status": "PASS_NEW_CHOICE_RELATIVE_AND_CONDITIONAL_MAPS_NOT_FULL_SM",
+  "full_S_proved": false,
+  "new_complete_S_E_proved": false,
+  "family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "as_used_source_commit": "3c232899f5e89f1fcb5c2d19ae48bbca371aba7f",
+  "freeze_commit": "3946d30f1dc24a73ee45f86d72e21a4f9eaed816",
+  "freeze": {
+    "path": "docs/audit/session117/FREEZE_S117_K0.json",
+    "sha256": "aaa13b3682c4c68dd002210f05046063461fb0e6321fc7a940b6e5208134686a",
+    "files_pointer": "/files",
+    "authority_files_pointer": "/authority_files"
+  },
+  "as_used_roots": {
+    "groupimp/src/main/java": "78558077f58baad7247934aa3933177399f928f0",
+    "groupimp/src/test/java": "5d930c0cca936b77764c5083177955004de415eb",
+    "groupimp/src/main/resources": "cbc7726b04201a4b88b183cd4cd1b782a146d801",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session117": "974baf96c7b26227500314b324f830dc1432757f"
+  },
+  "new_scope_counts": {
+    "Maven_invocations": 1,
+    "independent_invocations": 1,
+    "Java_tests_executed": 4,
+    "Java_failures": 0,
+    "Java_errors": 0,
+    "Java_skips": 0,
+    "production_sources_compiled": 1177,
+    "test_sources_compiled": 427,
+    "matrix_identities": 127,
+    "matrix_entry_comparisons": 165263,
+    "scalar_and_mathematical_domain_assertions": 85,
+    "semantic_binding_and_coverage_assertions": 2415,
+    "independent_private_Java_identity_discovery_claims": 0,
+    "grouped_repairs": 0,
+    "K1_invoked": false
+  },
+  "Java": {
+    "epoch": "K0",
+    "command": [
+      "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+      "-o",
+      "-B",
+      "--no-transfer-progress",
+      "-f",
+      "groupimp/pom.xml",
+      "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+      "-Ds101.build.directory=/tmp/s117-K0",
+      "-DargLine=-Xmx1800m",
+      "-Dtest=Session117SourceSelectionTest",
+      "-Ds117.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned/docs/audit/session117/K0/exports",
+      "test"
+    ],
+    "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned",
+    "start": "2026-12-28T09:37:24.202813+00:00",
+    "status": "PASS",
+    "freeze_sha256": "aaa13b3682c4c68dd002210f05046063461fb0e6321fc7a940b6e5208134686a",
+    "exit_code": 0,
+    "end": "2026-12-28T09:45:06.819798+00:00",
+    "elapsed_seconds": 462.615407705307,
+    "summary": [
+      "[INFO] Compiling 1177 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s117-K0/classes",
+      "[INFO] Compiling 427 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s117-K0/test-classes",
+      "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 40.91 s -- in mathematics.jordan.Session117SourceSelectionTest",
+      "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0",
+      "[INFO] BUILD SUCCESS"
+    ],
+    "selected_methods": [
+      {
+        "method": "aActualSourceAnsatzSupportAndCompleteCharacterEquations",
+        "seconds": "38.636",
+        "failure": false,
+        "error": false,
+        "skipped": false
+      },
+      {
+        "method": "bOriginalMetricAndFiniteInhomogeneousGaugeJets",
+        "seconds": "0.237",
+        "failure": false,
+        "error": false,
+        "skipped": false
+      },
+      {
+        "method": "cOrderedCompositionInverseAndCocycle",
+        "seconds": "0.105",
+        "failure": false,
+        "error": false,
+        "skipped": false
+      },
+      {
+        "method": "dNormalDiscoveryParentsAndDefensiveExports",
+        "seconds": "1.889",
+        "failure": false,
+        "error": false,
+        "skipped": false
+      }
+    ]
+  },
+  "independent": {
+    "status": "PASS",
+    "counts": {
+      "matrix_identities": 127,
+      "matrix_entry_comparisons": 165263,
+      "scalar_assertions": 85,
+      "semantic_binding_assertions": 2415,
+      "independent_private_Java_claims": 0
+    },
+    "analytic_proof_ids": [
+      "AUTH117",
+      "SUP117",
+      "CHAR117",
+      "DEC117",
+      "KIN117",
+      "FIN117",
+      "STR117"
+    ],
+    "analytic_scope": "Analytic proofs reviewed separately; finite controls do not prove source physical laws or enumerate all parameters.",
+    "independent_private_Java_claims": 0,
+    "old_driver_run_calls": 0,
+    "full_SM_proved": false,
+    "elapsed_seconds": 8.142273664474487
+  },
+  "independent_launch": {
+    "epoch": "K0",
+    "command": [
+      "python3",
+      "tools/session117/independent117.py",
+      "--worktree",
+      ".",
+      "--export",
+      "docs/audit/session117/K0/exports/S117_MAPS.json",
+      "--freeze",
+      "docs/audit/session117/FREEZE_S117_K0.json",
+      "--receipt",
+      "docs/audit/session117/K0/INDEPENDENT_RECEIPT.json"
+    ],
+    "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned",
+    "start": "2026-12-28T09:45:07.013476+00:00",
+    "status": "PASS",
+    "freeze_sha256": "aaa13b3682c4c68dd002210f05046063461fb0e6321fc7a940b6e5208134686a",
+    "exit_code": 0,
+    "end": "2026-12-28T09:45:16.135597+00:00",
+    "elapsed_seconds": 9.120777130126953
+  },
+  "claim_level_overlay": [
+    {
+      "id": "AUTH117",
+      "analytic": "targeted source equations/trivial-generation source-Hom ansatz obstruction only",
+      "runtime": "No physical source U/J/t construction or new native source-selection implication; character certificates support the stated conditional obstruction"
+    },
+    {
+      "id": "SUP117",
+      "analytic": "universal fixed-Cartan P equality iff support equality; image-only eigenvalue elimination",
+      "runtime": "matching regular and scaled-degenerate support examples; actual common-image/kernel domain checks; no exhaustive real-lambda enumeration"
+    },
+    {
+      "id": "CHAR117",
+      "analytic": "complete T-character Hom obstruction, common-line-twist obstruction, separate associated choice bundles",
+      "runtime": "actual9 nonzero source vectors against2 Cartan generators, all9 degree-pair Hom systems, finite real-family torus squares; no new global subgroup census"
+    },
+    {
+      "id": "KIN117",
+      "analytic": "ordinary4D original-equipped-metric pairing requires compact gauge invariance, not internalClifford10 Hermiticity",
+      "runtime": "12 gauge defects/source antiunitarity and positive original metric in actual fixture; SAME finite first-jet kinetic coefficient; no replacement metric adoption"
+    },
+    {
+      "id": "FIN117",
+      "analytic": "finite gauge first jets, derivative cocycle/inverse, conditional supplied-bundle differential-expression/connection/curvature laws",
+      "runtime": "finite inhomogeneous transformation on actual Jet/Potential, ordered two-transition composition/inverse, SAME-vector/real20 whole unprojected operator/field/charge/bilinear squares; global manifold/PDE/source-descent not executed"
+    },
+    {
+      "id": "STATIC117",
+      "analytic": "same owners/prerequisites and named graph registration",
+      "runtime": "Java-only one ConcreteMathematics normal public path and parent/discovery/defensive-copy/negative controls; independent private-Java claims0"
+    },
+    {
+      "id": "STR117",
+      "analytic": "S_alg plus conditional ordinary4D field subtheorems; no complete S or new complete S[E]",
+      "runtime": "green finite gate does not supply physical eligibility/rank3/commonB/scalar/global source laws"
+    }
+  ],
+  "current_F0_scope_overlay": {
+    "authority": {
+      "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+      "path": "docs/audit/session116/continuation2/verificationF/VERIFICATION_S116_F.json",
+      "sha256": "e0193a4a3108b2086f088b3eda98c68eafb5b229cb73c93cd67763708200c75c"
+    },
+    "report": {
+      "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+      "path": "docs/audit/session116/continuation2/verificationF/SESSION116_VERIFICATION_F_REPORT.md",
+      "sha256": "3f799c473813d33797d2a62e64ffbbeb9bddf448e4c69bbbe4f8785b56e3f287"
+    },
+    "status": "ACCEPTED_AT_F0_PRINTED_SCOPE; stale E0/E1 summaries remain historical",
+    "tests": 5,
+    "matrix_identities": 1086,
+    "entries": 2919602,
+    "pooled_into_S117_counts": false,
+    "ten_original_equipped_Clifford_metric_defects": "NONZERO_RETAINED",
+    "source_physical_U_or_selector": "UNPROVED"
+  },
+  "source_matter_eligibility_and_family_implications": {
+    "new_native_source_to_physical_U_constraints_F_rank_B_implications_proved": 0,
+    "positive_results": "actual source-Hom ansatz obstruction; fixed-support parameter reduction; torus/line common-family obstruction; conditional ordinary field/jet/operator maps",
+    "not_independence": true,
+    "missing": [
+      "authorized physical matter carrier and source-to-carrier comparison",
+      "authorized domain/constraint and sufficient pre-rank eligibility",
+      "actual reduced multiplicity equations, complete-family evaluation and required-scope rank3",
+      "source-selected common[B] and six-sector/source-arrow descent",
+      "native physical gauge/Weyl/domain/mirror/scalar-copy/exclusivity/source-coefficient/global laws"
+    ]
+  },
+  "original_package": {
+    "fullP7": "UNREPAIRED15:0/DNT",
+    "fixed_pi_AD150": "fixed(A,J), n>0,12n<=rank_C(L+R-LR)<=24n<32n, including permitted entangledJ",
+    "AD229": "native induction unproved; no imported E8 adoption",
+    "completed_S_only_elimination": "NOT PROVED"
+  },
+  "source_of_counts": "new K0 receipts only; source compilation counts and binding assertions are not executed tests or physical claims",
+  "unrun_scopes": [
+    "predecessor @Test/checker.run/main cohorts",
+    "full suite",
+    "CI",
+    "push",
+    "independent private-Java identity/discovery",
+    "exhaustive numerical lambda strata enumeration",
+    "original physical source-to-U/rank3/commonB theorem",
+    "physical scalar-copy/exclusivity/source Yukawa image",
+    "original fullP7 coverage/descent",
+    "global coordinate/bundle algorithm, analytic operator realization/PDE",
+    "A_source/actual D_CDT or spectral-action bridge"
+  ],
+  "setup_and_shell_events": [
+    {
+      "event": "Initial F0 reads in historical main checkout returned missing paths; corrected to exact accepted S116 worktree, read-only",
+      "acceptance_failure": false
+    },
+    {
+      "event": "Initial own worktree shell timeout left own empty index.lock; no live Git process; only own stale lock removed",
+      "acceptance_failure": false
+    },
+    {
+      "event": "Sparse add initially staged code but not new outside-pattern docs; used explicit --sparse in next coherent documentation commit",
+      "acceptance_failure": false
+    },
+    {
+      "event": "Freeze-stage shell timeout left the identical freeze staged; committed unchanged after inspection",
+      "acceptance_failure": false
+    },
+    {
+      "event": "K0 launching shell timed out at120s while actual runner/Maven remained live; inspected and awaited without restart/kill",
+      "acceptance_failure": false
+    }
+  ],
+  "new_failed_or_interrupted_Maven_independent_epochs": [],
+  "ownership": {
+    "project": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows",
+    "branch": "session117-sol61",
+    "worktree": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned",
+    "protected_peers": "No peer reset/restore/stage/unlock/build or foreign-lock removal; same original Git project",
+    "historical_folders_removed_or_packed": [],
+    "build_output": "/tmp/s117-K0 only; not committed or archived"
+  },
+  "timing": {
+    "observed_execution_start_utc": "2026-12-28T08:50:45+00:00",
+    "acceptance_end_utc": "2026-12-28T09:45:16.135597+00:00",
+    "wall_seconds_to_acceptance": 3271.135597,
+    "Maven_seconds": 462.615407705307,
+    "independent_driver_seconds": 8.142273664474487,
+    "metadata_generated_utc": "2026-12-28T09:50:22.819709+00:00",
+    "requested_duration_fulfilled": false,
+    "statement": "Partial run:54.5minutes from first entry command through acceptance, plus post-gate evidence/packaging. Includes setup/build/wait; no4\u201310h or continuously-busy CPU claim."
+  },
+  "post_gate_binding": {
+    "frozen_input_count": 36,
+    "unchanged_frozen_input_count_at_metadata_generation": 36,
+    "frozen_files_changed": [],
+    "post_gate_additions": [
+      "K0 actual receipts/exports",
+      "VERIFICATION_S117.json",
+      "SESSION117_HANDOFF.md",
+      "ARCHIVE_README_S117.md"
+    ],
+    "no_post_annotation_reverification": true,
+    "meaning": "As-used proof/provenance/ledger/coverage remain frozen bytes. New receipt overlays do not retroactively enter frozen inputs."
+  },
+  "coverage_scope": {
+    "historical_provenance_rows": 117,
+    "new_Derived_rows": 4,
+    "all156_initial_tasks_preserved": true,
+    "nextunused": "T10164",
+    "original_assertions": {
+      "S116": 190,
+      "S115": 137,
+      "S114": 168,
+      "S113": 180
+    },
+    "saved_topic_counts": {
+      "P0_P9": 10,
+      "goals": 9,
+      "suggestions": 47,
+      "original_blind_topics": 43,
+      "execution_blind_topics": 36,
+      "risks": 6,
+      "S115_issues": 11,
+      "S116_issues": 15
+    },
+    "counts_are_not_proof_closure": true
+  }
+}

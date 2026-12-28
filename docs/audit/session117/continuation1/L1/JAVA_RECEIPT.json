@@ -1,0 +1,59 @@
+{
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "--no-transfer-progress",
+    "-f",
+    "groupimp/pom.xml",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/s117c1-L1",
+    "-DargLine=-Xmx1800m",
+    "-Dtest=Session117FoldDescentTest",
+    "-Ds117c1.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned/docs/audit/session117/continuation1/L1/exports",
+    "test"
+  ],
+  "start": "2026-12-28T10:47:25.848096+00:00",
+  "status": "PASS",
+  "freeze_sha256": "46723a59ae8b9ba01367146de32a3f543c8bda383b918e1f122d7bf92ca84fe2",
+  "end": "2026-12-28T10:54:01.915260+00:00",
+  "elapsed_seconds": 396.0656599998474,
+  "exit_code": 0,
+  "summary": [
+    "[INFO] Compiling 1178 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s117c1-L1/classes",
+    "[INFO] Compiling 428 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s117c1-L1/test-classes",
+    "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 20.73 s -- in mathematics.jordan.Session117FoldDescentTest",
+    "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0",
+    "[INFO] BUILD SUCCESS"
+  ],
+  "selected_methods": [
+    {
+      "method": "aNormalFourierOperatorReflectionAndCompleteFactorKernels",
+      "seconds": "0.068",
+      "failure": false,
+      "error": false,
+      "skipped": false
+    },
+    {
+      "method": "bActualSourceZeroEvaluationAllSixSectorsAndPullback",
+      "seconds": "0.056",
+      "failure": false,
+      "error": false,
+      "skipped": false
+    },
+    {
+      "method": "cDiracAndChargeBilinearsAreDifferentChannels",
+      "seconds": "0.137",
+      "failure": false,
+      "error": false,
+      "skipped": false
+    },
+    {
+      "method": "dSameOwnerActualParentsDomainsAndDefensiveCopies",
+      "seconds": "0.115",
+      "failure": false,
+      "error": false,
+      "skipped": false
+    }
+  ]
+}

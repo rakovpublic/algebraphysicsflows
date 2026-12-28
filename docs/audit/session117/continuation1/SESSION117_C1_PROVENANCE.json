@@ -1,0 +1,188 @@
+{
+  "schema": "S117_C1_PROVENANCE_DELTA",
+  "preserved_records": [
+    {
+      "commit": "abd30a5c27f30a8fcb715a9a5159b8916f023325",
+      "path": "docs/audit/session117/SESSION117_STRUCTURAL_SM_DERIVATION.md",
+      "sha256": "eee5ca93d15d8fcca208d6bd35a943ab412bb42c35a000c60ad8dcae3fb11d57"
+    },
+    {
+      "commit": "abd30a5c27f30a8fcb715a9a5159b8916f023325",
+      "path": "docs/audit/session117/SESSION117_HANDOFF.md",
+      "sha256": "0bc8be572bfefcf7557be3e7f9f32e02f39c708da8b78adf97e97a64c39d1cdd"
+    },
+    {
+      "commit": "abd30a5c27f30a8fcb715a9a5159b8916f023325",
+      "path": "docs/audit/session117/SESSION117_INPUT_PROVENANCE.md",
+      "sha256": "a9fea86845e0a2b6bb77b0461a19511dc5965e5dfde0c8e966ef6021b340d43f"
+    },
+    {
+      "commit": "abd30a5c27f30a8fcb715a9a5159b8916f023325",
+      "path": "docs/audit/session117/SESSION117_INPUT_PROVENANCE.json",
+      "sha256": "c1eca4121cac2082db76508fd7a20b6cd8e110c0da2eb20d7c093e50158711c2"
+    },
+    {
+      "commit": "abd30a5c27f30a8fcb715a9a5159b8916f023325",
+      "path": "docs/audit/session117/SESSION117_TASK_LEDGER.json",
+      "sha256": "88e76ff827885eb7a3ca3bf5fbccd3dd3d11cd43de3b0bf4e1279975e782000f"
+    },
+    {
+      "commit": "abd30a5c27f30a8fcb715a9a5159b8916f023325",
+      "path": "docs/audit/session117/SESSION117_COVERAGE.json",
+      "sha256": "4806f8c10270bb359230d4b381a7462c425e15c6e05519ff747cc6973d5f0b0c"
+    },
+    {
+      "commit": "abd30a5c27f30a8fcb715a9a5159b8916f023325",
+      "path": "docs/audit/session117/AUTHOR_DECISIONS_S117_EXECUTION.json",
+      "sha256": "2f4acf8487fbbfd3703e196924d8f4308ac8fbd71e83d5166e3abca6cd2b86b8"
+    },
+    {
+      "commit": "abd30a5c27f30a8fcb715a9a5159b8916f023325",
+      "path": "docs/audit/session117/VERIFICATION_S117.json",
+      "sha256": "f8ea02b21b42f4f49510379a13ad12d6dadab2ed08fdf34e934e7d5acd46ccb1"
+    },
+    {
+      "commit": "abd30a5c27f30a8fcb715a9a5159b8916f023325",
+      "path": "docs/audit/session117/FREEZE_S117_K0.json",
+      "sha256": "aaa13b3682c4c68dd002210f05046063461fb0e6321fc7a940b6e5208134686a"
+    },
+    {
+      "commit": "abd30a5c27f30a8fcb715a9a5159b8916f023325",
+      "path": "docs/audit/session117/ENTRY_BINDING_S117.json",
+      "sha256": "0dab097f6b1632a95c66cf476b4db9476eaacb0035f41a0a4bf02e85368f5d3a"
+    }
+  ],
+  "preserved_rows": 121,
+  "additions": [
+    {
+      "row_uid": "S117C1:E40",
+      "class": "Supplied equipment",
+      "object_or_equation": "Canonical product circle radius R>0, explicit periodic/antiperiodic spin structure, combined orientation, trivial normal holonomy/potential/mass, normal expression -gamma5 partial_y",
+      "parent_uids": [
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17"
+      ],
+      "proof_status": "EXPLICIT_MATHEMATICAL_HYPOTHESIS_NOT_NATIVE_PHYSICAL_LAW",
+      "implementation": "Session117FoldDescent.Request",
+      "source_equation": "CCDR v7.10 section3.7.3 Step2 Ppsi(y)=epsilon5 gamma5 psi(-y); canonical operator/circle data remain declared equipment",
+      "field_signature_category_domain": "Q(i) exact coordinates; ordinary Lorentzian(+---), product(+----); dense Fourier polynomial core and specified H1 circle spin domain; actual raw cochains and label-preserving source arrows",
+      "selects_physical_data": false,
+      "source_authority": "docs/audit/session117/continuation1/SESSION117_C1_PROOFS.md",
+      "runtime_scope": "separate continuation verification overlay, no old cohort or private-Java independent claim"
+    },
+    {
+      "row_uid": "S117C1:D54",
+      "class": "Derived object",
+      "object_or_equation": "Actual factored Fourier derivative/reflection/normal operator, complete normal-kernel inclusion/retraction for both circle spin structures",
+      "parent_uids": [
+        "S117C1:E40",
+        "S113:06:N06",
+        "S113:69:D16",
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17"
+      ],
+      "proof_status": "PROVED_CONDITIONAL_CANONICAL_NORMAL_DOMAIN",
+      "implementation": "Session117FoldDescent.Result/Mode",
+      "source_equation": "FOLD117A-B: P=diag(epsilon gamma5,-epsilon gamma5), N=[[0,-nu gamma5],[nu gamma5,0]], -N^2=nu^2",
+      "field_signature_category_domain": "Q(i) exact coordinates; ordinary Lorentzian(+---), product(+----); dense Fourier polynomial core and specified H1 circle spin domain; actual raw cochains and label-preserving source arrows",
+      "selects_physical_data": false,
+      "source_authority": "docs/audit/session117/continuation1/SESSION117_C1_PROOFS.md",
+      "runtime_scope": "separate continuation verification overlay, no old cohort or private-Java independent claim"
+    },
+    {
+      "row_uid": "S117C1:D55",
+      "class": "Derived object",
+      "object_or_equation": "Actual raw-source complete-family tensor evaluation and six-sector/source-restriction squares; periodic multiplicity |V(K)|, antiperiodic zero space0",
+      "parent_uids": [
+        "S117C1:D54",
+        "S113:06:N06",
+        "S114:D22",
+        "S114:D24"
+      ],
+      "proof_status": "PROVED_RAW_SOURCE_FACTOR_NOT_PHYSICAL_ELIGIBLE_THREE",
+      "implementation": "Session117FoldDescent.includeZero/extractZero/pullback/splitZero",
+      "source_equation": "FAM117C: ker(N|P+)=S_epsilon tensor Splus tensor C^V for periodic structure",
+      "field_signature_category_domain": "Q(i) exact coordinates; ordinary Lorentzian(+---), product(+----); dense Fourier polynomial core and specified H1 circle spin domain; actual raw cochains and label-preserving source arrows",
+      "selects_physical_data": false,
+      "source_authority": "docs/audit/session117/continuation1/SESSION117_C1_PROOFS.md",
+      "runtime_scope": "separate continuation verification overlay, no old cohort or private-Java independent claim"
+    },
+    {
+      "row_uid": "S117C1:D56",
+      "class": "Derived object",
+      "object_or_equation": "Same-chirality Dirac scalar overlap vanishes, charge-contracted overlap has rank2; no physical no-Yukawa inference",
+      "parent_uids": [
+        "S117C1:D54",
+        "S113:69:D16",
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17"
+      ],
+      "proof_status": "PROVED_LORENTZ_BILINEAR_COMPARISON_NOT_SOURCE_INTERACTION_LAW",
+      "implementation": "Session117FoldDescent.chiralityDiracBilinear/chiralityChargeBilinear",
+      "source_equation": "BIL117D: Q^dagger gamma0 Q=0; rank(Q^T C Q)=2",
+      "field_signature_category_domain": "Q(i) exact coordinates; ordinary Lorentzian(+---), product(+----); dense Fourier polynomial core and specified H1 circle spin domain; actual raw cochains and label-preserving source arrows",
+      "selects_physical_data": false,
+      "source_authority": "docs/audit/session117/continuation1/SESSION117_C1_PROOFS.md",
+      "runtime_scope": "separate continuation verification overlay, no old cohort or private-Java independent claim"
+    },
+    {
+      "row_uid": "S117C1:I20",
+      "class": "Imported proved theorem",
+      "object_or_equation": "Existing S110 native symmetric vector polarization in the fixed native Spin/ordered-volume trivialization, not global GL5 determinant triviality",
+      "parent_uids": [
+        "S113:06:N06"
+      ],
+      "proof_status": "INHERITED_AT_FIXED_NATIVE_FOCK_SCOPE_NOT_NEW_ACCEPTANCE",
+      "implementation": "Session110Polarization.Tensor",
+      "source_equation": "beta_a(u,w)=B(u,c(qdual(e_a))w), with raw determinant-line scope retained",
+      "source_authority": {
+        "commit": "abd30a5c27f30a8fcb715a9a5159b8916f023325",
+        "path": "groupimp/src/main/java/mathematics/jordan/Session110Polarization.java",
+        "sha256": "a4aaa717a397b32f32dda4abc53ada4f91508bcc4ed83b207c9695681cadedb1"
+      },
+      "field_signature_category_domain": "Q(i) exact coordinates; ordinary Lorentzian(+---), product(+----); dense Fourier polynomial core and specified H1 circle spin domain; actual raw cochains and label-preserving source arrows",
+      "selects_physical_data": false,
+      "runtime_scope": "separate continuation verification overlay, no old cohort or private-Java independent claim"
+    },
+    {
+      "row_uid": "S117C1:D57",
+      "class": "Derived object",
+      "object_or_equation": "SAME actual source/polarization/normal-zero pointwise odd exterior2 form and actual restriction square",
+      "parent_uids": [
+        "S117C1:D54",
+        "S117C1:D55",
+        "S117C1:D56",
+        "S117C1:I20"
+      ],
+      "proof_status": "PROVED_ALGEBRAIC_POLARIZATION_ENVELOPE_NOT_PHYSICAL_HIGGS_OR_COEFFICIENT_IMAGE",
+      "implementation": "Session117FoldDescent.ChargeTensor",
+      "source_equation": "INT117E: A(ell)=(j^T C j) tensor sum ell_a beta_a; pointwise r* naturality",
+      "field_signature_category_domain": "Q(i) exact coordinates; ordinary Lorentzian(+---), product(+----); dense Fourier polynomial core and specified H1 circle spin domain; actual raw cochains and label-preserving source arrows",
+      "selects_physical_data": false,
+      "source_authority": "docs/audit/session117/continuation1/SESSION117_C1_PROOFS.md",
+      "runtime_scope": "separate continuation verification overlay, no old cohort or private-Java independent claim"
+    }
+  ],
+  "total_rows": 127,
+  "class_totals": {
+    "Native fixed primitive": 8,
+    "Supplied equipment": 40,
+    "Imported proved theorem": 20,
+    "Derived object": 57,
+    "Comparison target": 2
+  },
+  "EL114_v1": "unchanged at exact inherited record",
+  "effective_AD224_237": "unchanged at exact inherited author record; no AD238/adoption",
+  "full_S_proved": false,
+  "family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "equipment_removed_from_C": []
+}

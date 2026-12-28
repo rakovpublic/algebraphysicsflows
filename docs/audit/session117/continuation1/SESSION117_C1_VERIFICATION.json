@@ -1,0 +1,409 @@
+{
+  "schema": "S117_C1_ACTUAL_VERIFICATION",
+  "status": "L1_PASS_CONDITIONAL_SOURCE_FOLD_AND_ODD_POLARIZATION_NOT_FULL_SM",
+  "family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "full_S_proved": false,
+  "new_complete_S_E_proved": false,
+  "A_source_proved": false,
+  "new_native_source_to_physical_eligible_three_commonB_implications": 0,
+  "continuation_base": "abd30a5c27f30a8fcb715a9a5159b8916f023325",
+  "mathematical_production_source_commit": "15eb93048c92328e90679f4a7b4c07f3211a4a15",
+  "repaired_as_used_source_commit": "9287e79f8d56c39d0361ed89c565a6fdaf15fdda",
+  "L0_freeze_commit": "860749991e645fce445ad342d4eb5ee36934e443",
+  "L1_freeze_commit": "581d36ee304648ba9684d48f707194c0d4ebfc52",
+  "freezes": [
+    {
+      "epoch": "L0",
+      "path": "docs/audit/session117/continuation1/FREEZE_S117_C1_L0.json",
+      "sha256": "a1a16c6ad7aef8f37a0c24c9c13eadfc19d5355ffbcc14a08e9db85e374fecba",
+      "source_commit": "15eb93048c92328e90679f4a7b4c07f3211a4a15",
+      "as_used_roots": {
+        "groupimp/src/main/java": "f5848ea3cd7a4b490af670975681b2f1c960eeb2",
+        "groupimp/src/test/java": "882d3112f1ad261fe91a6560e9bd683f774031cd",
+        "groupimp/src/main/resources": "cbc7726b04201a4b88b183cd4cd1b782a146d801",
+        "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+        "tools/session117": "c0a8bb57b80de63bfe337868460a58ee1e7d04f3"
+      },
+      "files_pointer": "/files",
+      "authority_pointer": "/authority_files"
+    },
+    {
+      "epoch": "L1",
+      "path": "docs/audit/session117/continuation1/FREEZE_S117_C1_L1.json",
+      "sha256": "46723a59ae8b9ba01367146de32a3f543c8bda383b918e1f122d7bf92ca84fe2",
+      "source_commit": "9287e79f8d56c39d0361ed89c565a6fdaf15fdda",
+      "as_used_roots": {
+        "groupimp/src/main/java": "f5848ea3cd7a4b490af670975681b2f1c960eeb2",
+        "groupimp/src/test/java": "db5c8f68c82b949d91b5342df85921243a1b36c8",
+        "groupimp/src/main/resources": "cbc7726b04201a4b88b183cd4cd1b782a146d801",
+        "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+        "tools/session117": "c0a8bb57b80de63bfe337868460a58ee1e7d04f3"
+      },
+      "files_pointer": "/files",
+      "authority_pointer": "/authority_files"
+    }
+  ],
+  "epochs": [
+    {
+      "epoch": "L0",
+      "status": "FAILED_NOT_POOLED",
+      "java": {
+        "command": [
+          "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+          "-o",
+          "-B",
+          "--no-transfer-progress",
+          "-f",
+          "groupimp/pom.xml",
+          "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+          "-Ds101.build.directory=/tmp/s117c1-L0",
+          "-DargLine=-Xmx1800m",
+          "-Dtest=Session117FoldDescentTest",
+          "-Ds117c1.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned/docs/audit/session117/continuation1/L0/exports",
+          "test"
+        ],
+        "start": "2026-12-28T10:35:25.681312+00:00",
+        "status": "FAIL",
+        "freeze_sha256": "a1a16c6ad7aef8f37a0c24c9c13eadfc19d5355ffbcc14a08e9db85e374fecba",
+        "end": "2026-12-28T10:42:36.054061+00:00",
+        "elapsed_seconds": 430.3712878227234,
+        "exit_code": 1,
+        "summary": [
+          "[INFO] Compiling 1178 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s117c1-L0/classes",
+          "[INFO] Compiling 428 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s117c1-L0/test-classes",
+          "[ERROR] Tests run: 4, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 20.44 s <<< FAILURE! -- in mathematics.jordan.Session117FoldDescentTest",
+          "[ERROR] mathematics.jordan.Session117FoldDescentTest.cDiracAndChargeBilinearsAreDifferentChannels -- Time elapsed: 0.006 s <<< ERROR!",
+          "[ERROR] Errors: ",
+          "[ERROR]   Session117FoldDescentTest.cDiracAndChargeBilinearsAreDifferentChannels:54->run:12 NullPointer Cannot read field \"algebra\" because the return value of \"java.util.Map.get(Object)\" is null",
+          "[ERROR] Tests run: 4, Failures: 0, Errors: 1, Skipped: 0",
+          "[INFO] BUILD FAILURE",
+          "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project groupimp: ",
+          "[ERROR] ",
+          "[ERROR] Please refer to /tmp/s117c1-L0/surefire-reports for the individual test results.",
+          "[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.",
+          "[ERROR] -> [Help 1]",
+          "[ERROR] ",
+          "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+          "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+          "[ERROR] ",
+          "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
+          "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+        ],
+        "selected_methods": [
+          {
+            "method": "aNormalFourierOperatorReflectionAndCompleteFactorKernels",
+            "seconds": "0.062",
+            "failure": false,
+            "error": false,
+            "skipped": false
+          },
+          {
+            "method": "bActualSourceZeroEvaluationAllSixSectorsAndPullback",
+            "seconds": "0.059",
+            "failure": false,
+            "error": false,
+            "skipped": false
+          },
+          {
+            "method": "cDiracAndChargeBilinearsAreDifferentChannels",
+            "seconds": "0.006",
+            "failure": false,
+            "error": true,
+            "skipped": false
+          },
+          {
+            "method": "dSameOwnerActualParentsDomainsAndDefensiveCopies",
+            "seconds": "0.104",
+            "failure": false,
+            "error": false,
+            "skipped": false
+          }
+        ]
+      },
+      "independent": {
+        "status": "FAIL",
+        "counts": {
+          "matrix_identities": 682,
+          "matrix_entry_comparisons": 43488,
+          "scalar_assertions": 106,
+          "semantic_binding_assertions": 38,
+          "independent_private_Java_claims": 0
+        },
+        "error": "'bilinears'",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned/tools/session117/independent117_c1.py\", line 117, in <module>\n    try:run(a);report={'status':'PASS','counts':C,'analytic_scope':'complete Sobolev/Fourier kernel proof is analytic; finite blocks do not identify native D_CDT or physical matter','full_S_proved':False,'independent_private_Java_claims':0,'old_driver_run_calls':0}\n        ~~~^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned/tools/session117/independent117_c1.py\", line 77, in run\n    for row in x['bilinears']:\n               ~^^^^^^^^^^^^^\nKeyError: 'bilinears'\n",
+        "elapsed_seconds": 2.135352373123169
+      },
+      "independent_failure_reason": "Java graph-key fixture error left missing bilinear export; partial driver result is not full acceptance"
+    },
+    {
+      "epoch": "L1",
+      "status": "PASS",
+      "java": {
+        "command": [
+          "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+          "-o",
+          "-B",
+          "--no-transfer-progress",
+          "-f",
+          "groupimp/pom.xml",
+          "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+          "-Ds101.build.directory=/tmp/s117c1-L1",
+          "-DargLine=-Xmx1800m",
+          "-Dtest=Session117FoldDescentTest",
+          "-Ds117c1.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned/docs/audit/session117/continuation1/L1/exports",
+          "test"
+        ],
+        "start": "2026-12-28T10:47:25.848096+00:00",
+        "status": "PASS",
+        "freeze_sha256": "46723a59ae8b9ba01367146de32a3f543c8bda383b918e1f122d7bf92ca84fe2",
+        "end": "2026-12-28T10:54:01.915260+00:00",
+        "elapsed_seconds": 396.0656599998474,
+        "exit_code": 0,
+        "summary": [
+          "[INFO] Compiling 1178 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s117c1-L1/classes",
+          "[INFO] Compiling 428 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s117c1-L1/test-classes",
+          "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 20.73 s -- in mathematics.jordan.Session117FoldDescentTest",
+          "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0",
+          "[INFO] BUILD SUCCESS"
+        ],
+        "selected_methods": [
+          {
+            "method": "aNormalFourierOperatorReflectionAndCompleteFactorKernels",
+            "seconds": "0.068",
+            "failure": false,
+            "error": false,
+            "skipped": false
+          },
+          {
+            "method": "bActualSourceZeroEvaluationAllSixSectorsAndPullback",
+            "seconds": "0.056",
+            "failure": false,
+            "error": false,
+            "skipped": false
+          },
+          {
+            "method": "cDiracAndChargeBilinearsAreDifferentChannels",
+            "seconds": "0.137",
+            "failure": false,
+            "error": false,
+            "skipped": false
+          },
+          {
+            "method": "dSameOwnerActualParentsDomainsAndDefensiveCopies",
+            "seconds": "0.115",
+            "failure": false,
+            "error": false,
+            "skipped": false
+          }
+        ]
+      },
+      "independent": {
+        "status": "PASS",
+        "counts": {
+          "matrix_identities": 736,
+          "matrix_entry_comparisons": 51496,
+          "scalar_assertions": 123,
+          "semantic_binding_assertions": 97,
+          "independent_private_Java_claims": 0
+        },
+        "analytic_scope": "complete Sobolev/Fourier kernel proof is analytic; finite blocks do not identify native D_CDT or physical matter",
+        "full_S_proved": false,
+        "independent_private_Java_claims": 0,
+        "old_driver_run_calls": 0,
+        "elapsed_seconds": 4.396299362182617
+      },
+      "independent_launch": {
+        "command": [
+          "python3",
+          "tools/session117/independent117_c1.py",
+          "--worktree",
+          ".",
+          "--freeze",
+          "docs/audit/session117/continuation1/FREEZE_S117_C1_L1.json",
+          "--export",
+          "docs/audit/session117/continuation1/L1/exports/S117_C1_MAPS.json",
+          "--receipt",
+          "docs/audit/session117/continuation1/L1/INDEPENDENT_RECEIPT.json"
+        ],
+        "start": "2026-12-28T10:54:01.976967+00:00",
+        "status": "PASS",
+        "freeze_sha256": "46723a59ae8b9ba01367146de32a3f543c8bda383b918e1f122d7bf92ca84fe2",
+        "end": "2026-12-28T10:54:07.122113+00:00",
+        "elapsed_seconds": 5.143405199050903,
+        "exit_code": 0
+      }
+    }
+  ],
+  "current_task_overlay": {
+    "construction_ledger_is_immutable": true,
+    "T10164": "EXECUTION_BOUNDARY_PRESERVED_OWNED_BRANCH_AND_BINDINGS",
+    "T10165": "SCOPED_SOURCE_INTERPRETATION_E40_EXPLICIT_NOT_ADOPTED",
+    "T10166": "ANALYTICALLY_PROVED_MODEL_SCOPED_L1_CONTROLLED",
+    "T10167": "ANALYTICALLY_PROVED_MODEL_SCOPED_L1_CONTROLLED",
+    "T10168": "ANALYTICALLY_PROVED_MODEL_SCOPED_L1_CONTROLLED",
+    "T10169": "ANALYTICALLY_PROVED_RAW_FAMILY_SCOPED_L1_CONTROLLED",
+    "T10170": "ANALYTICALLY_PROVED_SOURCE_ARROW_SCOPED_L1_CONTROLLED_NOT_FULL_P7",
+    "T10171": "ANALYTICALLY_PROVED_ODD_INTERACTION_SCOPED_L1_CONTROLLED_NOT_PHYSICAL_SCALAR_LAW",
+    "T10172": "SAME_OWNER_TYPED_PUBLIC_PATH_L1_PASS",
+    "T10173": "L0_ROUTING_ERROR_PRESERVED_SOLE_L1_TEST_KEY_REPAIR_4_PASS",
+    "T10174": "L0_INCOMPLETE_EXPORT_PRESERVED_L1_PASS_736_IDENTITIES_51496_ENTRIES_123_SCALAR_97_BINDINGS",
+    "T10175": "POST_GATE_RECORDS_COMPLETE_SOURCE_ZIP_AND_EXTERNAL_RELEASE_MANIFEST_FOLLOW_EVIDENCE_COMMIT",
+    "full_original_physical_clauses_newly_closed": 0,
+    "nextunused": "T10176"
+  },
+  "fixture_initialization_scope": "Existing declared parents fixture in the one normal path; no predecessor @Test or checker run/main and no new E7/TKK algorithm or census requested. Cold sub-initializations were not individually instrumented; no separately measured zero-FTS count is claimed.",
+  "accepted_counts_only": {
+    "Java_tests": 4,
+    "compiled_production_sources": 1178,
+    "compiled_test_sources": 428,
+    "matrix_identities": 736,
+    "matrix_entry_comparisons": 51496,
+    "scalar_assertions": 123,
+    "semantic_binding_assertions": 97,
+    "independent_private_Java_identity_discovery_claims": 0
+  },
+  "actual_invocations": {
+    "Maven": 2,
+    "independent": 2,
+    "distinct_new_test_methods": 4,
+    "L0_method_executions": 4,
+    "L1_method_executions": 4,
+    "grouped_repairs": 1,
+    "old_cohorts_run": 0,
+    "full_suite": false,
+    "CI": false,
+    "push": false,
+    "L2": false
+  },
+  "repair": {
+    "record": "docs/audit/session117/continuation1/GROUPED_REPAIR_L1.md",
+    "changed": "two graph-key strings in new test: operation suffix replaced by existing polarization-s110 key",
+    "production_math_changed": false,
+    "independent_formulas_changed": false,
+    "same_instance_fixture_reexecuted": "a/b build the source/operator maps used by c; d writes the combined export; no predecessor test methods",
+    "L0_L1_production_root_equal": true
+  },
+  "failed_raw_logs": [
+    {
+      "commit": "4af52ce22727b54c1d9c562d052f81178af35410",
+      "path": "docs/audit/session117/continuation1/L0/JAVA_FAILURE.log",
+      "sha256": "eb27676adeed9093ff50c7890f72732e360c7fd82b8158b212c0799b802d0014",
+      "source_commit_path_claim": false
+    },
+    {
+      "commit": "4af52ce22727b54c1d9c562d052f81178af35410",
+      "path": "docs/audit/session117/continuation1/L0/INDEPENDENT_FAILURE.log",
+      "sha256": "5a4f423d7189698e26d705f8a485a7aa9431d6c54798f27b82e0d47949827198",
+      "source_commit_path_claim": false
+    }
+  ],
+  "claim_overlay": [
+    {
+      "id": "FOLD117A-B",
+      "analytic": "complete canonical product-circle H1 normal-kernel theorem, periodic versus antiperiodic; actual Clifford/reflection/Fourier maps",
+      "runtime": "16 factor blocks, actual normal/parity/mass/inclusion certificates and domain controls; not exhaustive spectrum or native D_CDT identification"
+    },
+    {
+      "id": "FAM117C",
+      "analytic": "raw zero-space common C^V factor and all-six-sector/source-pullback naturality",
+      "runtime": "same actual4/7 source parents and actual six pair-sector inclusion/retractions; no physical eligible-three theorem"
+    },
+    {
+      "id": "BIL117D",
+      "analytic": "Dirac same-chirality scalar compression0 versus rank2 charge overlap",
+      "runtime": "exact S113 dictionary/compression matrices for both orientation signs; not a no-Yukawa or source-action theorem"
+    },
+    {
+      "id": "INT117E",
+      "analytic": "native polarization tensor composed with normal-zero charge form gives actual odd exterior2 coefficients; source and properSpin covariance",
+      "runtime": "one nonzero full-support vector-dual combination from independent wedge/top-form formulas, full32x32 odd coefficient, pointwise actual source-arrow square and nonunitary ordinarySpin field comparison; not a channel census or physical Higgs law"
+    }
+  ],
+  "surviving_model_hypotheses": [
+    "canonical product S1/Z2 model and constant positive radius",
+    "explicit circle spin structure and combined orientation sign",
+    "trivial normal gauge holonomy/potential/mass",
+    "supplied ordinarySpin Lorentzian background and existing Weyl object",
+    "fixed native Spin/ordered-volume trivialization for the inherited polarization",
+    "raw cochain carrier; no physical source identification/admission law"
+  ],
+  "scientific_remaining_chain": [
+    "actual source physical carrier/action and constraint law",
+    "source-to-normal/operator/domain identification or another legitimate matter route",
+    "sufficient pre-rank eligibility and actual physical U",
+    "complete-family reduced equations of required-scope rank3",
+    "selected physical common[B] and required source-arrow squares",
+    "native gauge/Weyl/mirror/scalar-copy/exclusivity/source-coefficient/global compatibility"
+  ],
+  "original_package": {
+    "fullP7": "UNREPAIRED15:0/DNT",
+    "AD150": "fixed(A,J) uniform12n<=rank<=24n<32n for n>0, entangledJ included",
+    "AD229": "native induction unproved",
+    "completed_S_only_elimination": "unproved",
+    "TEN_internal_Clifford_metric_defects": "inherited NONZERO, not rerun or repaired",
+    "SP1_C_A_allowed_ANOM115": "inherited exact equipped scope"
+  },
+  "preservation": {
+    "old_rows": 121,
+    "new_rows": 6,
+    "total_rows": 127,
+    "class_totals": {
+      "Native fixed primitive": 8,
+      "Supplied equipment": 40,
+      "Imported proved theorem": 20,
+      "Derived object": 57,
+      "Comparison target": 2
+    },
+    "original156_tasks_and675_assertions": "unchanged accepted records pinned in C1 provenance; hashes checked, no old mathematical cohort replay",
+    "continuation_tasks": "T10164-T10175",
+    "nextunused": "T10176",
+    "AD224_237": "unchanged",
+    "AD238_used": false,
+    "new_physical_axioms_or_adoptions": []
+  },
+  "unrun_or_unproved": [
+    "full source D_CDT/physical spectral admission",
+    "physical mirror/extras exclusion across full source spectrum",
+    "physical rank3/commonB and eligibility-preserving independence",
+    "one physical complex scalar doublet/copy/channel exclusivity/source coefficient image",
+    "integrated source functional/measure/coefficient law",
+    "global originalP7 parent/output descent and required coverage",
+    "global self-adjoint realization/PDE or native Pin lift",
+    "predecessor cohorts/full suite/CI/push"
+  ],
+  "post_gate_packaging_binding": {
+    "frozen_input_count": 34,
+    "changed_frozen_inputs": [],
+    "new_post_gate_files": [
+      "L1 actual receipts/export",
+      "SESSION117_C1_VERIFICATION.json",
+      "SESSION117_C1_HANDOFF.md",
+      "ARCHIVE_README_S117_C1.md"
+    ],
+    "packaging_hash_checks_are_not_new_mathematical_acceptance": true
+  },
+  "timing": {
+    "first_explicit_toolchain_timestamp_utc": "2026-12-28T10:08:47+00:00",
+    "earlier_entry_project_reads": "precede first explicit timestamp; not misrepresented as zero work",
+    "acceptance_end_utc": "2026-12-28T10:54:07.122113+00:00",
+    "seconds_from_logged_timestamp_to_acceptance": 2720.122113,
+    "L0_Maven_seconds": 430.3712878227234,
+    "L1_Maven_seconds": 396.0656599998474,
+    "L0_independent_seconds": 2.135352373123169,
+    "L1_independent_seconds": 4.396299362182617,
+    "metadata_generated_utc": "2026-12-28T10:58:03.544775+00:00",
+    "duration_claim": "roughly an hour continuation, not4-10hours and not full mandate completion"
+  },
+  "ownership": {
+    "branch": "session117-sol61",
+    "worktree": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned",
+    "same_original_project": true,
+    "foreign_worktrees_staged_reset_unlocked_built": false,
+    "historical_files_deleted_or_packed": [],
+    "builds": "/tmp/s117c1-L0 and /tmp/s117c1-L1 only",
+    "second_publication_fetch": false,
+    "initial_Maven_version_JAVA_HOME_error": "corrected before gate; no toolchain installation or test retry"
+  },
+  "as_used_vs_retained_logs": "L0 failure bytes produced after L0 source freeze, explicitly retained at4af52ce2; never falsely attributed to an earlier source-commit path",
+  "no_post_annotation_test_or_driver_replay": true
+}

@@ -21,9 +21,13 @@ public final class Session116SourceClifford {
   public List<Session116D7.Half> derivatives(){return new ArrayList<>(partial);}
  }
  public static final class Potential implements java.io.Serializable {
-  public final Result parent;private final List<RationalComplex[][]> matrices;
-  private Potential(Result p,List<RationalComplex[][]> weak,List<RationalComplex[][]> colour,Rational[] theta){need(weak!=null&&colour!=null&&theta!=null&&weak.size()==4&&colour.size()==4&&theta.length==4,"four supplied actual compactGSM potential components");parent=p;List<RationalComplex[][]> a=new ArrayList<>();for(int mu=0;mu<4;mu++)a.add(p.gauge(weak.get(mu),colour.get(mu),theta[mu]));matrices=Session107Operator.copy(a);}
+  public final Result parent;private final List<RationalComplex[][]> matrices,weakComponents,colourComponents;private final Rational[] thetaComponents;
+  private Potential(Result p,List<RationalComplex[][]> weak,List<RationalComplex[][]> colour,Rational[] theta){need(weak!=null&&colour!=null&&theta!=null&&weak.size()==4&&colour.size()==4&&theta.length==4,"four supplied actual compactGSM potential components");parent=p;List<RationalComplex[][]> a=new ArrayList<>();for(int mu=0;mu<4;mu++)a.add(p.gauge(weak.get(mu),colour.get(mu),theta[mu]));matrices=Session107Operator.copy(a);weakComponents=Session107Operator.copy(weak);colourComponents=Session107Operator.copy(colour);thetaComponents=theta.clone();}
   public RationalComplex[][] matrix(int mu){need(mu>=0&&mu<4,"potential component");return Qi.copy(matrices.get(mu));}
+  /** Defensive exports of ALREADY supplied coefficients for exact finite transitions. */
+  public RationalComplex[][] weak(int mu){need(mu>=0&&mu<4,"potential component");return Qi.copy(weakComponents.get(mu));}
+  public RationalComplex[][] colour(int mu){need(mu>=0&&mu<4,"potential component");return Qi.copy(colourComponents.get(mu));}
+  public Rational theta(int mu){need(mu>=0&&mu<4,"potential component");return thetaComponents[mu];}
  }
  public static final class Result implements java.io.Serializable {
   public final Request parents;

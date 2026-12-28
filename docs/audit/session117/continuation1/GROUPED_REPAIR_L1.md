@@ -1,0 +1,9 @@
+# Sole grouped continuation repair — L1
+
+L0 compiled1178 production/428 test sources and executed the four NEW continuation methods: a,b,d passed; c errored at the first native-polarization graph lookup. Its test helper indexes Session107TypedGraph.NODES by graph KEY, not by operation suffix. The existing graph key is `polarization-s110`, whose operation is `native-polarization-s110`. The test supplied the latter as the key, producing a null lookup before the bilinear controls ran.
+
+Only the two coarse/fine test lookup strings are corrected. No production mathematics, mathematical proof, independent reconstruction formula, authority, old metadata or original selector is changed. The L0 raw failure log/receipts/export remain immutable. The L0 independent run reached682 identities/43488 entry comparisons,106 scalar assertions and38 frozen bindings before failing on the absent `bilinears` section. That partial work is NOT a passing full combined receipt and is not pooled into L1.
+
+L1 runs the coherent four-method NEW fixture because a/b construct the same-instance normal/source parents and coefficient certificates used by c, and d exports the complete combined certificate. It does not invoke any predecessor @Test/checker/run/main or a full suite. This is the one affected normal-source/interaction producer/export slice, not a new acceptance campaign. The independent invocation checks the complete combined L1 certificate at its immutable freeze. There is no authorization here for a further L2; any residual failure after L1 must remain unverified.
+
+The complete source/test roots and exact as-used test repair are bound in FREEZE_S117_C1_L1.json. L0 evidence remains tied to its original L0 source/freeze, not to repaired bytes. Full S and physical family selection remain unproved irrespective of the repair outcome.

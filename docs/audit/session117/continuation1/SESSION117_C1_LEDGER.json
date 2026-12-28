@@ -1,0 +1,153 @@
+{
+  "schema": "S117_C1_TASK_DELTA",
+  "original156_and675_predecessors": "unchanged exact records in provenance.preserved_records; no recursive copies or blanket closures",
+  "tasks": [
+    {
+      "id": "T10164",
+      "title": "Bind owned continuation and immutable authority",
+      "obligation": "Existing same project/locked owned branch; preserve all old records/K0 receipts",
+      "dependencies": [],
+      "status_at_construction": "EXECUTION_BOUNDARY",
+      "proof": "FOLD117A",
+      "full_original_physical_clause_closed": false
+    },
+    {
+      "id": "T10165",
+      "title": "Use actual source fold equation without promoting product model",
+      "obligation": "Read CCDR3.7.3; explicit E40 nonphysical model hypotheses",
+      "dependencies": [
+        "T10164"
+      ],
+      "status_at_construction": "SCOPED_SOURCE_INTERPRETATION",
+      "proof": "FOLD117A",
+      "full_original_physical_clause_closed": false
+    },
+    {
+      "id": "T10166",
+      "title": "Construct actual5D Clifford/reflection factor",
+      "obligation": "Reuse S113 four-dimensional matrices and add i gamma5, no new Clifford engine",
+      "dependencies": [
+        "T10165"
+      ],
+      "status_at_construction": "IMPLEMENTED_STATICALLY_REVIEWED",
+      "proof": "FOLD117B",
+      "full_original_physical_clause_closed": false
+    },
+    {
+      "id": "T10167",
+      "title": "Construct actual Fourier normal operator/domain",
+      "obligation": "Factored exact derivatives; exclude nonexistent sine-zero coefficient; both spin structures",
+      "dependencies": [
+        "T10166"
+      ],
+      "status_at_construction": "IMPLEMENTED_STATICALLY_REVIEWED",
+      "proof": "FOLD117B",
+      "full_original_physical_clause_closed": false
+    },
+    {
+      "id": "T10168",
+      "title": "Prove complete canonical normal kernel",
+      "obligation": "Fourier completeness/H1 constants, not only an index/truncation; actual kernel maps",
+      "dependencies": [
+        "T10167"
+      ],
+      "status_at_construction": "PROVED_CONDITIONAL_IMPLEMENTED",
+      "proof": "FOLD117B",
+      "full_original_physical_clause_closed": false
+    },
+    {
+      "id": "T10169",
+      "title": "Extract actual raw complete-family evaluation",
+      "obligation": "Canonical cochain multiplicity, include/extract all internal16; no desired rank input",
+      "dependencies": [
+        "T10168"
+      ],
+      "status_at_construction": "PROVED_RAW_NOT_PHYSICAL_ELIGIBILITY",
+      "proof": "FAM117C",
+      "full_original_physical_clause_closed": false
+    },
+    {
+      "id": "T10170",
+      "title": "Prove all-six-sector/source-arrow squares",
+      "obligation": "Existing actual pair projections and actual cochain pullbacks on the SAME parents",
+      "dependencies": [
+        "T10169"
+      ],
+      "status_at_construction": "PROVED_SCOPED_NOT_FULL_P7",
+      "proof": "FAM117C",
+      "full_original_physical_clause_closed": false
+    },
+    {
+      "id": "T10171",
+      "title": "Compose actual source charge-contracted interactions",
+      "obligation": "Dirac compression0 versus charge rank2; actual native pointwise odd2 coefficients and source-arrow square; source scalar law still unknown",
+      "dependencies": [
+        "T10170"
+      ],
+      "status_at_construction": "PROVED_SCOPED_NO_PHYSICAL_EXCLUSIVITY",
+      "proof": "BIL117D/INT117E",
+      "full_original_physical_clause_closed": false
+    },
+    {
+      "id": "T10172",
+      "title": "Integrate same-owner typed public path",
+      "obligation": "One new operation before unchanged snapshot/single registration, actual names not count",
+      "dependencies": [
+        "T10171"
+      ],
+      "status_at_construction": "IMPLEMENTED_STATICALLY_REVIEWED",
+      "proof": "STATIC",
+      "full_original_physical_clause_closed": false
+    },
+    {
+      "id": "T10173",
+      "title": "Fresh focused Java continuation controls",
+      "obligation": "Only Session117FoldDescentTest, no old tests/FTS initialization; actual receipt separate",
+      "dependencies": [
+        "T10172"
+      ],
+      "status_at_construction": "FINAL_GATE_PENDING_AT_SOURCE_FREEZE",
+      "proof": "VERIFICATION",
+      "full_original_physical_clause_closed": false
+    },
+    {
+      "id": "T10174",
+      "title": "Fresh independent formulas and binding controls",
+      "obligation": "Reuse arithmetic only; separate matrix/scalar/binding scopes; no old run/main",
+      "dependencies": [
+        "T10173"
+      ],
+      "status_at_construction": "FINAL_GATE_PENDING_AT_SOURCE_FREEZE",
+      "proof": "VERIFICATION",
+      "full_original_physical_clause_closed": false
+    },
+    {
+      "id": "T10175",
+      "title": "Freeze, commit and deliver source-bound results",
+      "obligation": "No original-record overwrite; no full S or complete-S[E] claim; nextunused exact",
+      "dependencies": [
+        "T10174"
+      ],
+      "status_at_construction": "DELIVERY_PENDING_AT_SOURCE_FREEZE",
+      "proof": "HANDOFF",
+      "full_original_physical_clause_closed": false
+    }
+  ],
+  "nextunused": "T10176",
+  "family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "full_S_proved": false,
+  "new_complete_S_E_proved": false,
+  "new_native_source_to_physical_family_selection_implications": 0,
+  "positive_scope": [
+    "actual canonical normal operator/domain and complete kernel",
+    "raw complete-family source evaluation and source-arrow squares",
+    "bilinear-channel comparison"
+  ],
+  "original_package": {
+    "fullP7": "UNREPAIRED15:0/DNT",
+    "AD150": "unchanged uniform fixed(A,J) bound",
+    "AD229": "native induction unproved",
+    "completed_S_elimination": "unproved"
+  },
+  "runtime_overlay": "separate continuation verification, no rerun of frozen metadata after post-gate annotation"
+}

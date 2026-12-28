@@ -1,0 +1,83 @@
+{
+  "schema": "S117_ACTUAL_ENTRY",
+  "execution_started_utc": "2026-12-28T08:50:45Z",
+  "refreshed_once_to": "refs/audit/session117/execution-public",
+  "actual_public": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+  "newer_accepted_source_delta": [],
+  "accepted_local": "773327679ba1cba980d09e57fb9a45378cd09a74",
+  "component_roots": {
+    "groupimp/src/main/java": "2a0fcac7c41fe873d4cde86e2b8670566265df11",
+    "groupimp/src/test/java": "107e5a967894400499f5958e81daf3629bd4b9ac",
+    "groupimp/src/main/resources": "cbc7726b04201a4b88b183cd4cd1b782a146d801",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session116": "5e68e643b4fc11afa80403890a6e636466c9f3d4"
+  },
+  "whole_trees_equal": false,
+  "only_public_local_differences": [
+    {
+      "commit": "773327679ba1cba980d09e57fb9a45378cd09a74",
+      "path": "docs/audit/session116/C0/JAVA_FAILURE.log",
+      "bytes": 6164,
+      "sha256": "6ebdf6a1f288c3a9f4c1340a6845c539abd419491fddd0990d59b4957510f7bb",
+      "publication_status": "omitted_from_public_tree;retained_in_local_commit"
+    },
+    {
+      "commit": "773327679ba1cba980d09e57fb9a45378cd09a74",
+      "path": "docs/audit/session116/continuation2/E0/JAVA_FAILURE.log",
+      "bytes": 6322,
+      "sha256": "9578747230bc494c28dd925fb46e04c58e5556b0606d840d195251b024f79e0c",
+      "publication_status": "omitted_from_public_tree;retained_in_local_commit"
+    },
+    {
+      "commit": "773327679ba1cba980d09e57fb9a45378cd09a74",
+      "path": "docs/audit/session116/continuation2/E1/JAVA_FAILURE.log",
+      "bytes": 6001,
+      "sha256": "2b3964a7dbe55d8455f1b81d7afb26822342e5e9bae4cec07e1ebce8def545b8",
+      "publication_status": "omitted_from_public_tree;retained_in_local_commit"
+    }
+  ],
+  "F0": {
+    "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+    "path": "docs/audit/session116/continuation2/verificationF/VERIFICATION_S116_F.json",
+    "sha256": "e0193a4a3108b2086f088b3eda98c68eafb5b229cb73c93cd67763708200c75c"
+  },
+  "F0_report": {
+    "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+    "path": "docs/audit/session116/continuation2/verificationF/SESSION116_VERIFICATION_F_REPORT.md",
+    "sha256": "3f799c473813d33797d2a62e64ffbbeb9bddf448e4c69bbbe4f8785b56e3f287"
+  },
+  "preparation_audit_reused_not_rerun": {
+    "workspace_path": "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION117_AUDIT_EVIDENCE.json",
+    "sha256": "88e7cd0a1eb6be58410db25d078b6f6a4bac8a1eb671f790376a9df8b2542aef",
+    "scope": "232 epoch-file checks were preparation evidence, not new runtime/math acceptance"
+  },
+  "source_authorities": [
+    {
+      "workspace_path": "uploads/Synthesis_v3_9_EN(3).docx",
+      "sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6"
+    },
+    {
+      "workspace_path": "uploads/CCDR_v7_10_EN(1).docx",
+      "sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb"
+    }
+  ],
+  "own_branch": "session117-sol61",
+  "own_worktree": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session117-sol61-owned",
+  "setup_interruptions": [
+    {
+      "event": "first worktree creation shell timeout120s; no live Git remained; own zero-byte index.lock removed only after inspection; selected sparse checkout resumed",
+      "acceptance_epoch": false
+    }
+  ],
+  "capacity": {
+    "nonhidden_nonapps_at_entry": 13916,
+    "hidden_worktree_inclusive_count": 62974,
+    "rule": "tool documentation excludes hidden directories/apps; no peer or historical folder removed/packed"
+  },
+  "toolchain": {
+    "java": "/tmp/ccdr-java-toolchain/jdk/bin/java Temurin17.0.21.1",
+    "maven": "/tmp/ccdr-java-toolchain/maven/bin/mvn Maven3.9.11",
+    "on_PATH": false
+  },
+  "runtime_scope_overlay": "F0 accepts its5methods/1086identities at printed scope; S117 final acceptance separate. No full-suite/CI/push."
+}

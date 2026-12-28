@@ -1,0 +1,2156 @@
+{
+  "schema": "S117_COMPACT_IMMUTABLE_PROVENANCE",
+  "historical_rows": [
+    {
+      "row_uid": "S113:01:N01",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/0",
+      "row_sha256": "c509708c45ca422822b29756764baed6107a20d206293e9bbb26f754dd52a548",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:02:N02",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/1",
+      "row_sha256": "a3d8edaf08dc11a38613bafc54516e8095a716f08ece5a972e86358c280c1382",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:01:N01"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:03:N03",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/2",
+      "row_sha256": "5fd0c4f80d5da620b7b7ff763dcc4ca7c6ec2cbe644efde334513b7ce46b0b59",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:02:N02"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:04:N04",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/3",
+      "row_sha256": "db9941c98fc9754bd22f7991315046369c8f0f00acf09084fb219260bdf4168d",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:03:N03"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:05:N05",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/4",
+      "row_sha256": "501810de269b18df1cc356983be2049be7d0dfe697419e3de1030a46ceb41361",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:03:N03"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:06:N06",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/5",
+      "row_sha256": "aee7275c14ec72cfda888083fdfdbef8661a39ecd5e71f9df3d65669062e88b6",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:05:N05"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:07:N07",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/6",
+      "row_sha256": "f58ada04a8f6dae1232a13116c5be4f5fa835ffcafe717427c09b71225c2c71d",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:05:N05"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:08:N08",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/7",
+      "row_sha256": "b461dadf29092a12d5c739b51ca078d91b7a33429b97a31e75214d88763165b1",
+      "class_unchanged": "Native fixed primitive",
+      "parent_uids": [
+        "S113:01:N01"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:09:E01",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/8",
+      "row_sha256": "a8655999e27a895193681d93f2eb79f12ed54645f83ccd4265fca3b3bb3e83b9",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:04:N04",
+        "S113:05:N05"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:10:E02",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/9",
+      "row_sha256": "fe68be63d1d090e43c4ff8638f1ae3339286067609d60e13f4ed11e69893963c",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:09:E01"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:11:L01",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/10",
+      "row_sha256": "0dc2cd9d165ba2eeb7c83b52e58714ec2d576f9aef6d15af1c97dd3b176e18c1",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:04:N04"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:12:L02",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/11",
+      "row_sha256": "cc616b45c99907560339a1f68b83902d4065960664b4841aaacaa308edaa1d01",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:09:E01",
+        "S113:03:N03"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:13:L03",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/12",
+      "row_sha256": "a005c389d43f63c69ea31ad80057f8a882b43cebe250cbd02d6b662ed3db81ab",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:09:E01",
+        "S113:03:N03"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:14:E03",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/13",
+      "row_sha256": "1eab990ed437bfa17f301ceae65c418473bf2a10365a3b4036c4005b8b15439a",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:04:N04"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:15:L04",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/14",
+      "row_sha256": "2b1e48387c617cf1fc547b8b5bb05df3ea83158d53c4fbf7e4803d79fc9091cd",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:09:E01",
+        "S113:10:E02",
+        "S113:03:N03",
+        "S113:04:N04"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:16:E04",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/15",
+      "row_sha256": "91aec82af69a7575425ff9344b44e6ff5bbacfb21a0a2fbd136749312d96ecde",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:09:E01",
+        "S113:03:N03"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:17:E05",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/16",
+      "row_sha256": "aba2d82c7dd1dcaf6e558bdec51d0deb2d25c411f3b2473a7bd218526af9078b",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:16:E04"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:18:E06",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/17",
+      "row_sha256": "c4b96c93e9e4b91d02ca0664a4636598d73b5e662b09b59ff70b2221e1f74652",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:17:E05",
+        "S113:06:N06"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:19:E07",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/18",
+      "row_sha256": "a19f905040c26bdb50506224187201e46657f4fdab55a96a36ba45c487c8f749",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:16:E04",
+        "S113:17:E05",
+        "S113:04:N04"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:20:E08",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/19",
+      "row_sha256": "390c98f8d79a964e939f00dc3104b2861ad2a861ec4bfcf1a596ffd946bda41d",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:04:N04"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:21:L05",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/20",
+      "row_sha256": "a09cac1404a1ba72b90dcd1993d51172b1a00d3e57d60f9e429013b7db854b7c",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:15:L04",
+        "S113:19:E07",
+        "S113:20:E08"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:22:L06",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/21",
+      "row_sha256": "71742f2e2100c26404ccbfa37dd096039c88adb535da5113d6cd6d2e997585f0",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:06:N06",
+        "S113:16:E04",
+        "S113:18:E06"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:23:L07",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/22",
+      "row_sha256": "380c2726a99f994da3aa7f2c47c3eb649c0d497ba751af3fd9d9d2ad692845cf",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:14:E03",
+        "S113:19:E07",
+        "S113:20:E08"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:24:L08",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/23",
+      "row_sha256": "e9448ae283dc6772523c820fd8ddbcdb1588a687bceb6920e0d5a9e28dde122d",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:20:E08",
+        "S113:17:E05"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:25:E09",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/24",
+      "row_sha256": "15bd5977134eafbe17f17005d8dbd72b69b7de2c955a72a35eeca4cf4211eeeb",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:02:N02",
+        "S113:17:E05",
+        "S113:19:E07",
+        "S113:20:E08"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:26:E10",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/25",
+      "row_sha256": "59fa5d605111bf926cea993205d9d2aa2a422a0a8ff4c11870a4e20d97c41fa3",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:25:E09"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:27:D01",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/26",
+      "row_sha256": "7b5c1957228e9039259a768845b86102c1892ddd8afd9e78b8c507ae2e32741e",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:23:L07"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:28:L09",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/27",
+      "row_sha256": "9e12b4438260ee1b64b2c0cb85fa7f45d7206e6568cf01a981ecfd17d0187789",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:24:L08"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:29:L10",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/28",
+      "row_sha256": "6cbb65ce9ff6ad329632cd6c399857423e04bdb314ba8549d37b53ac6264f315",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:25:E09",
+        "S113:21:L05"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:30:L11",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/29",
+      "row_sha256": "45546ba301f613f93d47323a6f4f96754bb31a0c93197d45b2ecf2b42be9b6c0",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:20:E08",
+        "S113:25:E09"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:31:E11",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/30",
+      "row_sha256": "faa13ca38ca71c61eba0133e05c1d11c9973406ba5bdfad176cb6b68118b5cb8",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:30:L11"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:32:E12",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/31",
+      "row_sha256": "083e5cf8a64975f6aa7deead2160226e5843f830a5a2fc981d5c0fbae82e970d",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:15:L04",
+        "S113:04:N04"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:33:L12",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/32",
+      "row_sha256": "e70c6d35e8f44f73229efd8005d87eba7d591692eac872c67117bf0fa0d82a2e",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:32:E12",
+        "S113:15:L04"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:34:L13",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/33",
+      "row_sha256": "b01e5e53d75b2e3f33d2a41c39726d0cf3536e0b38532352a5742ccedc4c875a",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:20:E08"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:35:L14",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/34",
+      "row_sha256": "52d51a9ee2d7ae1c1788dd77e121e1e480de82e00ab14be250d3b6df2bf98753",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:05:N05"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:36:E13",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/35",
+      "row_sha256": "17ec8e3b77e6fd2d1a5b5b3a400dbd10a80df03492b9dc0c8fd9b34fc5558d06",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:37:E14",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/36",
+      "row_sha256": "9f822e1472dcc01513fb5d56a646dfe5b75a26e96b0b04f8a901c25eb9142ce8",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:38:E15",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/37",
+      "row_sha256": "c46bcbf3f4ee73f3437e963f59db02c5e7f04e6f98ec51e75d606044c4e71338",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:39:E16",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/38",
+      "row_sha256": "f2db0d9af7f55d96ad7d024cb2a7f08a0be99719673b1d419e859a89fb0683c4",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:40:E17",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/39",
+      "row_sha256": "647535f86f1a99c90a6e2cc3b31844285526e1ea0b91efa294c2f6f7d2d4ea77",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:41:E18",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/40",
+      "row_sha256": "5a4d9ddaa3bae705c160ade5c7284f80b9966042361d7386d49f5c6b83905085",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:42:E19",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/41",
+      "row_sha256": "0a3d759baeaf75669b47fcc8ca26043d21b82405c74a2509187fa2d16e23d8fc",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:43:E20",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/42",
+      "row_sha256": "e78275cf93c5b3170468ba8de6603c203bcde003cab1e47a0b755cdc393ef7ba",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:44:E21",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/43",
+      "row_sha256": "cfb5c35644c164be5410578a97b16ef806022a1ad15e05041a3f51c1db273ab8",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:36:E13",
+        "S113:40:E17",
+        "S113:19:E07"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:45:E22",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/44",
+      "row_sha256": "9c4403a814d561dce7056ce677f5d2ce31b9860d398ce24703fa906026951ffd",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:17:E05",
+        "S113:20:E08",
+        "S113:44:E21"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:46:E23",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/45",
+      "row_sha256": "83e5b8b9161de130858d6a58bdb7400bdc381a3af77cf56785d018bc0a30d6e0",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:17:E05"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:47:E24",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/46",
+      "row_sha256": "877031d44a2b8ff21c3ad1228ae4a0f5bca8f9f667e2996fece139a74791c250",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:17:E05",
+        "S113:46:E23"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:48:L15",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/47",
+      "row_sha256": "156febd4cf593a41fb993817649476683b09690ca871a733537583540a794cfa",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:46:E23",
+        "S113:47:E24"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:49:L16",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/48",
+      "row_sha256": "e8b37f8714040aedf780b3b458245a1550e573135e2e2d713c8770f871715407",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:19:E07",
+        "S113:47:E24"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:50:L17",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/49",
+      "row_sha256": "2f6400be80e05b5cc7f8469dafd2dfa0074c963a69c9570fd7ae3c7e68b2f301",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:16:E04",
+        "S113:17:E05",
+        "S113:19:E07",
+        "S113:20:E08",
+        "S113:46:E23",
+        "S113:47:E24",
+        "S113:48:L15",
+        "S113:49:L16"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:51:E25",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/50",
+      "row_sha256": "d712cf6c282d644d840e459f5f0a5f4b7df49ccc09df469d6deb13bebf89097d",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:01:N01"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:52:E26",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/51",
+      "row_sha256": "296f0f85652fbe7a74771d481b9526ef017cd0df5705a20383c44e98a168aa0a",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:53:E27",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/52",
+      "row_sha256": "89a6aedee532d9f4aadfa3bf1e62067683e7d316c2d68b810e2213bc86d942dc",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:54:E28",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/53",
+      "row_sha256": "0b54a7e56c3e21371d8c1da940b8fa9d13780b000d6d88ed57cde85fbae74f4e",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:05:N05"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:55:D02",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/54",
+      "row_sha256": "8cf14012f39e2e05afe77cc883b945db26c5c24607993c1cceee24cd34707990",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:33:L12",
+        "S113:32:E12"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:56:D03",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/55",
+      "row_sha256": "8ebddee645b490d242a7cedc5fd185490c23373eff62f51acff6c1dfa250e891",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:55:D02",
+        "S113:09:E01",
+        "S113:10:E02"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:57:D04",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/56",
+      "row_sha256": "f56bc673d365bd3526d3d0b2b37e75ae27bc6db75ac09447e06158c42cd4fba2",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:06:N06",
+        "S113:56:D03"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:58:D05",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/57",
+      "row_sha256": "8fe16c0ac6210be3239ed228095b8e0c776292fab351be717807ea0eeba3a827",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:57:D04",
+        "S113:28:L09",
+        "S113:29:L10"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:59:D06",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/58",
+      "row_sha256": "8a72916d57e888acc47be9cf34a797320e3c4765dc75c79d8be214036c8c12a7",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:06:N06",
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:60:D07",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/59",
+      "row_sha256": "16494b7b24696f7c75a315b948531606ea6027b5ac4f55cacc7ef1b100dd6128",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:59:D06",
+        "S113:56:D03"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:61:D08",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/60",
+      "row_sha256": "8c1873fc0c850812fd4d54507298f73c3bb27bae8bf4cb969df71ce0c915d4b0",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:60:D07",
+        "S113:22:L06"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:62:D09",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/61",
+      "row_sha256": "5cfa1ed6e67ed04d43c922931e8b84fc41a57b209a2efc196b47fc6777572f05",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:61:D08",
+        "S113:18:E06"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:63:D10",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/62",
+      "row_sha256": "cc76c0943490335bdf94d5cf5a5ac77df9919444c0d4bf55328f2900dae165ad",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:56:D03",
+        "S113:58:D05",
+        "S113:59:D06",
+        "S113:61:D08",
+        "S113:62:D09",
+        "S113:35:L14"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:64:D11",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/63",
+      "row_sha256": "2141535c5fcf1b3c6e8ede078f2a4465cb705f255787e7c65889e64ad5f3af2e",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:56:D03",
+        "S113:59:D06",
+        "S113:61:D08"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:65:D12",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/64",
+      "row_sha256": "475dc6e0ffb779989a86308b5a1485f4ce910024b06fe39b5f127ddbe221a1d3",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:15:L04"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:66:D13",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/65",
+      "row_sha256": "dfb43dffd59ec95d94131a5faed2ded5534ba62cdaac1cde5829097524da480e",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:33:L12",
+        "S113:30:L11",
+        "S113:31:E11"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:67:D14",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/66",
+      "row_sha256": "600a554369eae05daa6e6c4d4a3e417894eadf2deea3f683729e40d21d5045b1",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:23:L07",
+        "S113:24:L08",
+        "S113:19:E07",
+        "S113:20:E08"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:68:D15",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/67",
+      "row_sha256": "09f0f55eb3e91e226c4b75d5557db2b86e3e158f45f573453964176a346f3046",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:25:E09",
+        "S113:29:L10"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:69:D16",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/68",
+      "row_sha256": "85bb61072bae859df766b88a220b6a5c30022a353b8389d6e00f051a846a536e",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17",
+        "S113:41:E18",
+        "S113:42:E19",
+        "S113:19:E07"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:70:D17",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/69",
+      "row_sha256": "c26ffd8d812da6e3459665e6ed1e319acafa158f60268dc313ee2bb793e02486",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:48:L15",
+        "S113:49:L16",
+        "S113:50:L17",
+        "S113:69:D16",
+        "S113:43:E20",
+        "S113:44:E21",
+        "S113:45:E22"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:71:D18",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/70",
+      "row_sha256": "80aed3d0066b4c8a20c3ec41e89e81c38d88ca94d9f0fc1e2518ad63c1c337eb",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:21:L05",
+        "S113:65:D12",
+        "S113:67:D14",
+        "S113:70:D17"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:72:T01",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/71",
+      "row_sha256": "3c911b3a5633973f4ce37ac681faf233ad47eb90fd880bc02172db9dfcc36335",
+      "class_unchanged": "Comparison target",
+      "parent_uids": [],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:73:T02",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/72",
+      "row_sha256": "b25a606dc56e840b5c0b1ba984eead57d54cf1f73ad3302831ac26ed67afad30",
+      "class_unchanged": "Comparison target",
+      "parent_uids": [],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:74:E25",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/73",
+      "row_sha256": "508c9d2ab0a684ff93188d6a414979b442a887f0d51541b51106281368b305a1",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:25:E09"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:75:D19",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/74",
+      "row_sha256": "a73023c629fdc3491abcd8653f9bbc3b86350b9579dfdc1e168d6179870e1ca8",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:15:L04",
+        "S113:10:E02",
+        "S113:31:E11"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:76:D20",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/75",
+      "row_sha256": "0deda97e687e6ffebc0d373fa05f55dfaddb7663b0ca49d1d929f85fbb7ce2e4",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:67:D14",
+        "S113:31:E11",
+        "S113:20:E08"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S113:77:D21",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/76",
+      "row_sha256": "ea558d0665be5beeb8272529566ca8ed2dbcb2e3c463c263810f07aa894f193d",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:67:D14",
+        "S113:74:E25",
+        "S113:29:L10"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114:L18",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/77",
+      "row_sha256": "e22f46b6f4194e6eadba006cd8bef562e4dfef9522f7be38ffd90c0c789b0ef8",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:04:N04",
+        "S113:09:E01",
+        "S113:15:L04"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114:E29",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/78",
+      "row_sha256": "1346c6aef625c3100630322c189b74ab8a690c6eb58166a4a5a210e6e15ef0bf",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:17:E05"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114:E30",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/79",
+      "row_sha256": "9ae2635f59336e21c14ca6ccbfea0e0531ba82a5c92152e47538f810932b96ce",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:09:E01",
+        "S113:10:E02"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114:D22",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/80",
+      "row_sha256": "3009ad5de53620f19195111605d35c1aa79c034971850852ce317a0b0f6a1372",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:03:N03",
+        "S113:04:N04",
+        "S113:09:E01",
+        "S113:15:L04",
+        "S114:L18"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114:D23",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/81",
+      "row_sha256": "0b8d3294b28cb6984dc0175b665b557b2077db0ae5acc000df1d3f64e56f4381",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D22",
+        "S113:21:L05",
+        "S113:29:L10",
+        "S113:17:E05",
+        "S113:19:E07",
+        "S113:20:E08",
+        "S113:25:E09",
+        "S114:E30"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114:D24",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/82",
+      "row_sha256": "ab085f8ec6b730681ebaf778120b5fc35648051094b6f4435a5d8ea8cdd9747f",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D22",
+        "S113:06:N06",
+        "S113:22:L06"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114:D25",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/83",
+      "row_sha256": "f71659cfbbacbd2a7c1861485aa3d5f9cb9c66efefa83fbb3a03751e704d1a45",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:29:L10",
+        "S113:19:E07",
+        "S113:20:E08"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114:D26",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/84",
+      "row_sha256": "f717522fb206645363a0caeaf19956fe3288efda6d660ca3e35f2fe66d2ee9b7",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D25",
+        "S113:77:D21"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114:D27",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/85",
+      "row_sha256": "ffb1df31caa3e3be89283b423f683a62a949f098fc89968152c8d382ceed945a",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D23",
+        "S114:E29"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114:D28",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/86",
+      "row_sha256": "9e7db2159b3cfe8dc08b36881be3463132f4a8822d79c58f3067494d28bcd8d8",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:06:N06",
+        "S113:59:D06",
+        "S113:60:D07",
+        "S113:61:D08",
+        "S113:62:D09"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114C:E31",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/87",
+      "row_sha256": "4b10ff21839c0fa99cf37fb84f55844e79c13f5c48322a7f3de40d2a5c53136b",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S114:D23",
+        "S114:E29"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114C:E32",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/88",
+      "row_sha256": "69cea01d016900b586cb4107fec4596ed34a3601ef5d24e96113bfb6dc68d4b0",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S114:D23"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114C:E33",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/89",
+      "row_sha256": "35d5b5e0a6649f4497bb9296d39c5e784e490be98bbf15854566b01410074a1d",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S114:D23",
+        "S114C:E31"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114C:E34",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/90",
+      "row_sha256": "9b14401be4efd1524eaea308e8670e19dbff2ef8ec4c5f15cabcf4c55d895f41",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:35:L14",
+        "S114:D22"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114C:D29",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/91",
+      "row_sha256": "85fe1372568b472b0d94f862ef8619d2878a2a598646983ae7950206b775d07d",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D26"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114C:D30",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/92",
+      "row_sha256": "1dfdac9f6ab0e2610e3123d06ceec4203caaf755b8f559c5522230a071d0024f",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:75:D19",
+        "S113:76:D20",
+        "S113:77:D21"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114C:D31",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/93",
+      "row_sha256": "852325f819c52e2a15190dc947c25447a6b17d0b6dfae37ae04d7c835cb09518",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D23",
+        "S114C:E31",
+        "S114C:E32",
+        "S114C:E33"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S114C:D32",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/94",
+      "row_sha256": "0cca5b3306a73e21c6f7743d151497bbeb43f6e856f62eac0cd3f95cd366519d",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D22",
+        "S114C:E34",
+        "S113:35:L14"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S115:D33",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/95",
+      "row_sha256": "839a82d684a3b72428b4b69e552f3e87255e1c35ea52dd38812e74458e26b75a",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S114:D22",
+        "S113:03:N03",
+        "S113:04:N04",
+        "S113:17:E05",
+        "S113:19:E07",
+        "S113:20:E08",
+        "S113:31:E11",
+        "S113:30:L11"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S115:D34",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/96",
+      "row_sha256": "57dc25d3101c5f43500eae52d3c6288eba2210d2efd8b4b45f036ff86a3206ae",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S115:D33",
+        "S114:D24",
+        "S113:05:N05",
+        "S113:06:N06"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S115:D35",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/97",
+      "row_sha256": "72f9b41955fce753cb32c8abee8d481a257f42ac24db6ba5a5b8d764dec3fc3f",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S113:49:L16",
+        "S114:D22",
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17",
+        "S113:44:E21",
+        "S113:47:E24"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S115C:D36",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/98",
+      "row_sha256": "09dd25a80957e5b389e27fdd3c036d80dadd2b6206796b93820dfde69c29df2e",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S115:D33",
+        "S114:D23",
+        "S114:D25",
+        "S114:D26"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S115C:D37",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/99",
+      "row_sha256": "fd36e4f8d243200cde68c454b18b0871e52d8a98186818c5892a14232f093d08",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S115C:D36",
+        "S114C:D32",
+        "S114C:E34"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S115D:D38",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/100",
+      "row_sha256": "fb413a7ab65e7d7c57bc6a7f3faaa840177721dd0f1fa7a0579459e6bbf42e10",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S115C:D36",
+        "S115C:D37",
+        "S115:D33"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S115D:D39",
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+      },
+      "json_pointer": "/rows/101",
+      "row_sha256": "1a7d8a41e39930b1927a05a9af08cb40a6c9b3844777cbdbcc69908a72a187cb",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S115C:D36",
+        "S115C:D37",
+        "S115D:D38"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; no promotion",
+      "current_runtime_overlay": "F0 only at printed implementation scope; not physical selection; see entry_binding/F0 and VERIFICATION_S117.json"
+    },
+    {
+      "row_uid": "S116:E36",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+        "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+      },
+      "json_pointer": "/new_rows/0",
+      "row_sha256": "e2372252f78c45d8f248df7dcd6ef177bf48533acfa4eae351d3a52b2914ae8d",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S113:01:N01"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:E37",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+        "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+      },
+      "json_pointer": "/new_rows/1",
+      "row_sha256": "0491d6bbb62c59724b85e1d6cb12df527b085c7ddf34d539e9a912878f56dd9b",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S116:E36"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:I19",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+        "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+      },
+      "json_pointer": "/new_rows/2",
+      "row_sha256": "af3f14b6f784c3c1e39fa5ddf082e215ffdbec39bcdce3251c0e394ad18c4d6f",
+      "class_unchanged": "Imported proved theorem",
+      "parent_uids": [
+        "S116:E36"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:D40",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+        "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+      },
+      "json_pointer": "/new_rows/3",
+      "row_sha256": "84356e9600e31f040c5a89b78859f458337ab37dc6cfcc026a80de750112b380",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:E36",
+        "S116:I19"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:D41",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+        "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+      },
+      "json_pointer": "/new_rows/4",
+      "row_sha256": "6ad345f4709eb3d1b1e5882b80bb485eb62e95f2fd1642e8f59381923abcc90f",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D40"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:D42",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+        "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+      },
+      "json_pointer": "/new_rows/5",
+      "row_sha256": "b267802e1a5e6eee4c3b6f55097ae61c9eec7324ef26e1eeffc1c14c4345ea74",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D40",
+        "S116:D41"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:D43",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+        "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+      },
+      "json_pointer": "/new_rows/6",
+      "row_sha256": "9c9736b443ae6f444051d6d290c79f717035591eb82c9ec7c90aea47c57b37e2",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D42",
+        "S116:E37"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:D44",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/continuation/SESSION116_INPUT_PROVENANCE_CONTINUATION.json",
+        "sha256": "5a565adc6ac98a820ba0dbf895ec4054f3383adb296bd69160ba033f04dc4687"
+      },
+      "json_pointer": "/new_rows/0",
+      "row_sha256": "517fd881c459aa16659fcc4059a32ffbeb10025778a8a594bc2b220d1126c383",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D40",
+        "S116:D41",
+        "S116:D42",
+        "S116:E36",
+        "S115:D33"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:D45",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/continuation/SESSION116_INPUT_PROVENANCE_CONTINUATION.json",
+        "sha256": "5a565adc6ac98a820ba0dbf895ec4054f3383adb296bd69160ba033f04dc4687"
+      },
+      "json_pointer": "/new_rows/1",
+      "row_sha256": "d790c504bb2c7aeceeff439e8b3e1e93e6ff238248dec71f7dadce0bbaee882f",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D44",
+        "S116:D42",
+        "S115C:D36",
+        "S115D:D38"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:D46",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/continuation/SESSION116_INPUT_PROVENANCE_CONTINUATION.json",
+        "sha256": "5a565adc6ac98a820ba0dbf895ec4054f3383adb296bd69160ba033f04dc4687"
+      },
+      "json_pointer": "/new_rows/2",
+      "row_sha256": "c0ae973952a1ef7909a6450a7da2846f405860b7ed32cb241bfe028d21b2631a",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D43",
+        "S116:D45",
+        "S116:E37",
+        "S115C:D36",
+        "S115D:D39"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:E38",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/continuation2/SESSION116_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "2355e052c6372f9e8194c7eb2bda09e1800538730a162d4ffe1e05d2738149c9"
+      },
+      "json_pointer": "/new_rows/0",
+      "row_sha256": "7e5ad580fa41f102c801ef95770a3b30cfe86abd597ff4f65092f8325af12a61",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S116:D40"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:E39",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/continuation2/SESSION116_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "2355e052c6372f9e8194c7eb2bda09e1800538730a162d4ffe1e05d2738149c9"
+      },
+      "json_pointer": "/new_rows/1",
+      "row_sha256": "7b57e624f25e1630c175804cd0f48864faa8a7e929ed8dfa0f8814817dc4cc81",
+      "class_unchanged": "Supplied equipment",
+      "parent_uids": [
+        "S116:E37",
+        "S116:D44"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:D47",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/continuation2/SESSION116_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "2355e052c6372f9e8194c7eb2bda09e1800538730a162d4ffe1e05d2738149c9"
+      },
+      "json_pointer": "/new_rows/2",
+      "row_sha256": "387f673dd1ec3bf52ac1a50f7b902e306e95f5fea101efb81dcf64204f073c5d",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D40",
+        "S116:E38"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:D48",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/continuation2/SESSION116_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "2355e052c6372f9e8194c7eb2bda09e1800538730a162d4ffe1e05d2738149c9"
+      },
+      "json_pointer": "/new_rows/3",
+      "row_sha256": "405a841b4d78fd059cdb8dd53eba54b3dc7ff5a5134d184153be3c2152bff4b9",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D43",
+        "S116:D45"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    },
+    {
+      "row_uid": "S116:D49",
+      "source": {
+        "commit": "022a12324d1ddc4c0661745eb8cc86b03f6fbc33",
+        "path": "docs/audit/session116/continuation2/SESSION116_INPUT_PROVENANCE_CONTINUATION2.json",
+        "sha256": "2355e052c6372f9e8194c7eb2bda09e1800538730a162d4ffe1e05d2738149c9"
+      },
+      "json_pointer": "/new_rows/4",
+      "row_sha256": "0db03f27cb09af7ff3a054a4a23e051305c3186cb44f8440d3a35b95d0646337",
+      "class_unchanged": "Derived object",
+      "parent_uids": [
+        "S116:D48",
+        "S116:D44",
+        "S116:E39"
+      ],
+      "equation_authority_and_historical_status": "UNCHANGED at exact referenced row; F0 overlay does not rewrite old status",
+      "current_runtime_overlay": "F0 scoped acceptance for D47-D49, D0/initial at their own scopes; historical equipment never Native"
+    }
+  ],
+  "historical_count": 117,
+  "historical_parent_resolution": {
+    "source": {
+      "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+      "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+      "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457"
+    },
+    "json_pointer": "/resolved_parent_uids"
+  },
+  "historical_class_totals": {
+    "Native fixed primitive": 8,
+    "Supplied equipment": 39,
+    "Imported proved theorem": 19,
+    "Derived object": 49,
+    "Comparison target": 2
+  },
+  "additions": [
+    {
+      "row_uid": "S117:D50",
+      "class": "Derived object",
+      "object_or_equation": "Fixed-Cartan support-stratum equivalence P_h=P_hprime iff supports equal; actual common-image/kernel maps",
+      "parent_uids": [
+        "S116:D40",
+        "S116:D47",
+        "S116:E38"
+      ],
+      "source_authority": "SESSION117_STRUCTURAL_SM_DERIVATION.md#SUP117",
+      "field_signature_category_domain": "Q(i) exact coordinates extended to C; actual E7(-25) real structure; supplied ordinarySpin4(+---), compact support where integrated; fixed-Cartan/supplied-bundle domains only",
+      "physical_selection_role": "NONE: no new physical law or native source identification",
+      "proof_status": "PROVED_AT_PRINTED_CONDITIONAL_OR_CHOICE_RELATIVE_SCOPE",
+      "implementation": "Session117CartanFamily",
+      "runtime_scope": "VERIFICATION_S117.json; analytic universal claims are not sample enumeration"
+    },
+    {
+      "row_uid": "S117:D51",
+      "class": "Derived object",
+      "object_or_equation": "Actual compact generation-torus action, complete neutral/ten/five-bar characters and18x9 Hom obstruction; separate associated choice-bundle construction",
+      "parent_uids": [
+        "S116:D40",
+        "S116:D41",
+        "S116:D42",
+        "S116:D44",
+        "S116:E36"
+      ],
+      "source_authority": "SESSION117_STRUCTURAL_SM_DERIVATION.md#CHAR117",
+      "field_signature_category_domain": "Q(i) exact coordinates extended to C; actual E7(-25) real structure; supplied ordinarySpin4(+---), compact support where integrated; fixed-Cartan/supplied-bundle domains only",
+      "physical_selection_role": "NONE: no new physical law or native source identification",
+      "proof_status": "PROVED_AT_PRINTED_CONDITIONAL_OR_CHOICE_RELATIVE_SCOPE",
+      "implementation": "Session117CartanFamily; associated-bundle statement analytic",
+      "runtime_scope": "VERIFICATION_S117.json; analytic universal claims are not sample enumeration"
+    },
+    {
+      "row_uid": "S117:D52",
+      "class": "Derived object",
+      "object_or_equation": "Original equipped metric ordinary4D kinetic pairing and actual gauge/source-real defects, no new metric adoption",
+      "parent_uids": [
+        "S116:D44",
+        "S116:D45",
+        "S116:D48",
+        "S116:D49"
+      ],
+      "source_authority": "SESSION117_STRUCTURAL_SM_DERIVATION.md#KIN117",
+      "field_signature_category_domain": "Q(i) exact coordinates extended to C; actual E7(-25) real structure; supplied ordinarySpin4(+---), compact support where integrated; fixed-Cartan/supplied-bundle domains only",
+      "physical_selection_role": "NONE: no new physical law or native source identification",
+      "proof_status": "PROVED_AT_PRINTED_CONDITIONAL_OR_CHOICE_RELATIVE_SCOPE",
+      "implementation": "Session117OrdinaryKinetics",
+      "runtime_scope": "VERIFICATION_S117.json; analytic universal claims are not sample enumeration"
+    },
+    {
+      "row_uid": "S117:D53",
+      "class": "Derived object",
+      "object_or_equation": "Actual finite inhomogeneous gauge Jet/Potential transformations, ordered derivative cocycle/inverse, SAME-tail vector/real20 unprojected operator covariance; supplied-bundle global differential-expression theorem",
+      "parent_uids": [
+        "S116:D44",
+        "S116:D45",
+        "S116:D46",
+        "S116:D49",
+        "S116:E39",
+        "S117:D52",
+        "S113:36:E13",
+        "S113:37:E14",
+        "S113:38:E15",
+        "S113:39:E16",
+        "S113:40:E17",
+        "S113:41:E18",
+        "S113:42:E19",
+        "S113:43:E20",
+        "S113:44:E21"
+      ],
+      "source_authority": "SESSION117_STRUCTURAL_SM_DERIVATION.md#FIN117",
+      "field_signature_category_domain": "Q(i) exact coordinates extended to C; actual E7(-25) real structure; supplied ordinarySpin4(+---), compact support where integrated; fixed-Cartan/supplied-bundle domains only",
+      "physical_selection_role": "NONE: no new physical law or native source identification",
+      "proof_status": "PROVED_AT_PRINTED_CONDITIONAL_OR_CHOICE_RELATIVE_SCOPE",
+      "implementation": "Session117OrdinaryKinetics; global associated-bundle theorem analytic",
+      "runtime_scope": "VERIFICATION_S117.json; analytic universal claims are not sample enumeration"
+    }
+  ],
+  "total_rows_including_additions": 121,
+  "EL114_v1": {
+    "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+    "path": "docs/audit/session114/PROOFS.md",
+    "sha256": "f2c408cb114e40854ad9cf86c1e683466bf11b127447c32040522005b58167eb"
+  },
+  "B_work": {
+    "native": "unchanged8 Native fixed primitives, assumptions not independent empirical theorems",
+    "equipment": "all39 historical equipment rows survive as rows; exact scopes/parents at references",
+    "new_physical_assumptions": []
+  },
+  "equipment_reduction": {
+    "proved": "numeric lambda removable from fixed-support image/projector-only theorem; actual Cartan/support remains",
+    "not_removed": [
+      "Cartan/A5/e1/pair/line choices",
+      "physical source-matter/domain/regularity interpretation",
+      "externalK3/commonB and full equipped C premises",
+      "source Weyl/mirror/scalar/global identification"
+    ],
+    "historical_rows_reclassified_or_deleted": []
+  },
+  "family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "full_S_proved": false
+}

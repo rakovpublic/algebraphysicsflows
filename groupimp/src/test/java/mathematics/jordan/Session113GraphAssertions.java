@@ -6,6 +6,9 @@ public final class Session113GraphAssertions {
  private Session113GraphAssertions(){}
  private static final Set<String> REQUIRED=Collections.unmodifiableSet(new TreeSet<>(Arrays.asList(
   "adapter",
+  "e7-cartan-family-descent-s117",
+  "ordinary-equipped-kinetics-s117",
+  "source-fold-mode-descent-s117",
   "all-point-colour-post-c3",
   "central-ad150-s109",
   "characters",

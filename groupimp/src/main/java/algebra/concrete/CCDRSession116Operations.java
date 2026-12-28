@@ -6,6 +6,7 @@ public final class CCDRSession116Operations {
  private CCDRSession116Operations(){}
  public static final class Structural {
   public final EquivariantLocalCarrierDescentAlgebra owner;
+  public CCDRSession117Operations.Structural session117;
   public final Algebra<Session116Adjoint.Request> adjointInputs;
   public final Algebra<Session116Adjoint.Result> adjoints;
   public final Algebra<Session116Fock.Request> fockInputs;
