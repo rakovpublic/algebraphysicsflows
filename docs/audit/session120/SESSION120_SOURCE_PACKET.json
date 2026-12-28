@@ -1,0 +1,90 @@
+{
+  "schema": "S120_SIX_PACKET_NO_PHYSICAL_PROMOTION",
+  "decision_task": "T12819",
+  "decision": "UNRESOLVED_ACTUAL_SIX_PACKET",
+  "packets": [
+    {
+      "packet": 1,
+      "name": "Geometric carrier",
+      "actual_physical_construction_identified": false,
+      "new_conditional_construction_or_proof": [
+        "E_va=I_va X_v; T_av=R_av X_v^-1; TE=1; n/r/q distinct"
+      ],
+      "unresolved_choice_or_identification": "Actual bulk/output geometry epoch, placement/rank/signature/spin/transport and P7 fibre relation",
+      "scope": "Equipped subclass or analytic conditional implication, not all authorized completions"
+    },
+    {
+      "packet": 2,
+      "name": "Overlap construction",
+      "actual_physical_construction_identified": false,
+      "new_conditional_construction_or_proof": [
+        "arbitrary finite nonlocal D block transfer; analytic zero-stratum GW/projector defects"
+      ],
+      "unresolved_choice_or_identification": "Actual hopping/weights/links/onsite/Wilson/mass/length/rho/sign-zero rule",
+      "scope": "Equipped subclass or analytic conditional implication, not all authorized completions"
+    },
+    {
+      "packet": 3,
+      "name": "Complete off-shell configuration space",
+      "actual_physical_construction_identified": false,
+      "new_conditional_construction_or_proof": [
+        "independent odd full coefficient action; analytic configuration functor"
+      ],
+      "unresolved_choice_or_identification": "Actual complete fields/constraints/regularity/boundary variables and physical V_phys",
+      "scope": "Equipped subclass or analytic conditional implication, not all authorized completions"
+    },
+    {
+      "packet": 4,
+      "name": "J/pairing/dual/normalization",
+      "actual_physical_construction_identified": false,
+      "new_conditional_construction_or_proof": [
+        "B_uv=M_u†G_uD_uv; H_uv=alpha(B_uv-B_vu^T); full block pullback and separate J/D leakage"
+      ],
+      "unresolved_choice_or_identification": "Actual represented physical M/G/normalization/spin/internal factorization and transpose/domain dictionary",
+      "scope": "Equipped subclass or analytic conditional implication, not all authorized completions"
+    },
+    {
+      "packet": 5,
+      "name": "Global realization",
+      "actual_physical_construction_identified": false,
+      "new_conditional_construction_or_proof": [
+        "analytic simultaneous finite action gluing and varying-normal Schur law; no actual global source recovered"
+      ],
+      "unresolved_choice_or_identification": "Both endpoint parities, spin/twist/holonomy, actual finite or analytic domain, Green form, boundary action and full normal modes",
+      "scope": "Equipped subclass or analytic conditional implication, not all authorized completions"
+    },
+    {
+      "packet": 6,
+      "name": "Authorized physical-source to P7 comparison",
+      "actual_physical_construction_identified": false,
+      "new_conditional_construction_or_proof": [
+        "existing generated-source parent bound exactly; no physical source identification"
+      ],
+      "unresolved_choice_or_identification": "Actual physical source parent, authorized map/inverse/image/kernel, all J/gauge/Clifford/fold/domain/line squares and full object/arrow coverage",
+      "scope": "Equipped subclass or analytic conditional implication, not all authorized completions"
+    }
+  ],
+  "finite_inputs": {
+    "source": "SAME Session119SourceDomain.Result",
+    "q": "positive coefficient dimension, not physically identified by dimension",
+    "epsilon": "±1 with represented M conjugate(M)=epsilon",
+    "alpha": "supplied complex action prefactor, zero stratum retained",
+    "M/G/X": "supplied local q×q matrices; G Hermitian possibly degenerate/indefinite; X invertible",
+    "D": "supplied arbitrary nonlocal finite q×q label blocks"
+  },
+  "domain": "full supplied finite coordinate space; optional candidate-profile image is not physical admission",
+  "implemented": [
+    "S120:D89",
+    "S120:D90"
+  ],
+  "analytic_only": [
+    "S120:D91",
+    "S120:D92",
+    "S120:D93",
+    "S120:D94",
+    "S120:D95"
+  ],
+  "physical_source_leakage": "NOT_COMPUTED",
+  "family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "full_S_proved": false
+}

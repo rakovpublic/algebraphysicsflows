@@ -1,0 +1,376 @@
+{
+  "schema": "S120_C1_APPEND_ONLY_TASK_OVERLAY",
+  "parent_commit": "42ed070e97cf4977afff9efeb013f8cdd7ddff36",
+  "original_ledger": {
+    "path": "docs/audit/session120/SESSION120_TASK_LEDGER.json",
+    "sha256": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1"
+  },
+  "workload": {
+    "path": "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION120_WORKLOAD.json",
+    "sha256": "9a14a7f4fda3748df3f89fb23c39587f6f3532e513bb997cf558ef02bd968082"
+  },
+  "initial_allocation": {
+    "first": "T11540",
+    "last": "T15635",
+    "count": 4096,
+    "unchanged": true
+  },
+  "inherited_original_ledger_rows": 2207,
+  "new_appended_obligations": [
+    {
+      "id": "T15636",
+      "target": "Construct full alternating singular normal reduction retaining multiplier fields and exact stationary kernel inverse",
+      "proof_rows": [
+        "S120:D96",
+        "S120:D97"
+      ],
+      "implementation": "Session120SingularFermionDescent.java",
+      "status": "IMPLEMENTED_STATIC_ONLY_UNVERIFIED",
+      "actual_physical_source_obligation_discharged": false
+    },
+    {
+      "id": "T15637",
+      "target": "Construct full native tensor-cochain source arrows with D/J/pairing/normalization/action defects and ordered composition",
+      "proof_rows": [
+        "S120:D98",
+        "S120:D99"
+      ],
+      "implementation": "Session120FullSourceArrow.java",
+      "status": "IMPLEMENTED_STATIC_ONLY_UNVERIFIED",
+      "actual_physical_source_obligation_discharged": false
+    },
+    {
+      "id": "T15638",
+      "target": "Construct maximal real arbitrary-local scalar radical and exact full specified finite-action quotient",
+      "proof_rows": [
+        "S120:D100",
+        "S120:D101"
+      ],
+      "implementation": "Session120ScalarActionRadical.java",
+      "status": "IMPLEMENTED_STATIC_ONLY_UNVERIFIED",
+      "actual_physical_source_obligation_discharged": false
+    }
+  ],
+  "full_original_physical_obligations_newly_discharged": 0,
+  "scoped_contributions_only": [
+    {
+      "program": "S22.P02",
+      "original_target": "distinguish counting complement from physical heavy space",
+      "original_task_ids": [
+        "T12888",
+        "T12889",
+        "T12890",
+        "T12891"
+      ],
+      "new_task": "T15636",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S22.P03",
+      "original_target": "construct actual four operator blocks",
+      "original_task_ids": [
+        "T12892",
+        "T12893",
+        "T12894",
+        "T12895"
+      ],
+      "new_task": "T15636",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S22.P04",
+      "original_target": "establish complement nondegeneracy scope",
+      "original_task_ids": [
+        "T12896",
+        "T12897",
+        "T12898",
+        "T12899"
+      ],
+      "new_task": "T15636",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S22.P06",
+      "original_target": "derive actual stationary lift",
+      "original_task_ids": [
+        "T12904",
+        "T12905",
+        "T12906",
+        "T12907"
+      ],
+      "new_task": "T15636",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S22.P07",
+      "original_target": "derive exact effective coefficient",
+      "original_task_ids": [
+        "T12908",
+        "T12909",
+        "T12910",
+        "T12911"
+      ],
+      "new_task": "T15636",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S22.P08",
+      "original_target": "prove full stationary-kernel correspondence",
+      "original_task_ids": [
+        "T12912",
+        "T12913",
+        "T12914",
+        "T12915"
+      ],
+      "new_task": "T15636",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S22.P12",
+      "original_target": "analyze singular complement strata",
+      "original_task_ids": [
+        "T12928",
+        "T12929",
+        "T12930",
+        "T12931"
+      ],
+      "new_task": "T15636",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S22.P15",
+      "original_target": "preserve original off-shell fields and EFT scope",
+      "original_task_ids": [
+        "T12940",
+        "T12941",
+        "T12942",
+        "T12943"
+      ],
+      "new_task": "T15636",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S19.P02",
+      "original_target": "derive map direction and variance",
+      "original_task_ids": [
+        "T12696",
+        "T12697",
+        "T12698",
+        "T12699"
+      ],
+      "new_task": "T15637",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S19.P08",
+      "original_target": "compare J and charge pairing",
+      "original_task_ids": [
+        "T12720",
+        "T12721",
+        "T12722",
+        "T12723"
+      ],
+      "new_task": "T15637",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S19.P09",
+      "original_target": "compare source and P7 operators",
+      "original_task_ids": [
+        "T12724",
+        "T12725",
+        "T12726",
+        "T12727"
+      ],
+      "new_task": "T15637",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S41.P14",
+      "original_target": "compare action normalization across charts",
+      "original_task_ids": [
+        "T14152",
+        "T14153",
+        "T14154",
+        "T14155"
+      ],
+      "new_task": "T15637",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S41.P15",
+      "original_target": "prove full action naturality",
+      "original_task_ids": [
+        "T14156",
+        "T14157",
+        "T14158",
+        "T14159"
+      ],
+      "new_task": "T15637",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S10.P12",
+      "original_target": "preserve independent invisible scalar directions",
+      "original_task_ids": [
+        "T12160",
+        "T12161",
+        "T12162",
+        "T12163"
+      ],
+      "new_task": "T15638",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S36.P06",
+      "original_target": "compute full invisible kernel",
+      "original_task_ids": [
+        "T13800",
+        "T13801",
+        "T13802",
+        "T13803"
+      ],
+      "new_task": "T15638",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S37.P06",
+      "original_target": "prove full action treatment of invisible kernel",
+      "original_task_ids": [
+        "T13864",
+        "T13865",
+        "T13866",
+        "T13867"
+      ],
+      "new_task": "T15638",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S37.P07",
+      "original_target": "retain scalar kinetic terms on kernel",
+      "original_task_ids": [
+        "T13868",
+        "T13869",
+        "T13870",
+        "T13871"
+      ],
+      "new_task": "T15638",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S37.P08",
+      "original_target": "retain scalar potential terms on kernel",
+      "original_task_ids": [
+        "T13872",
+        "T13873",
+        "T13874",
+        "T13875"
+      ],
+      "new_task": "T15638",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S37.P14",
+      "original_target": "derive actual scalar gauge or redundancy quotient",
+      "original_task_ids": [
+        "T13896",
+        "T13897",
+        "T13898",
+        "T13899"
+      ],
+      "new_task": "T15638",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S41.P05",
+      "original_target": "pull back actual scalar kinetic term",
+      "original_task_ids": [
+        "T14116",
+        "T14117",
+        "T14118",
+        "T14119"
+      ],
+      "new_task": "T15638",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    },
+    {
+      "program": "S42.P11",
+      "original_target": "compare invisible directions in potential",
+      "original_task_ids": [
+        "T14204",
+        "T14205",
+        "T14206",
+        "T14207"
+      ],
+      "new_task": "T15638",
+      "status": "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION",
+      "all_four_original_clauses_remain_at_actual_source_scope": true,
+      "physical_obligation_discharged": false,
+      "residual": "Only the exact specified finite action/native cochain subdiagram is constructed; actual physical fields/operator/geometry/P7 identification remains unproved"
+    }
+  ],
+  "next_unused": "T15639",
+  "next_unused_is_allocation_not_completion": true,
+  "not_a_new_task_ceiling": true,
+  "runtime_overlay": "VERIFICATION_S120_C1.json after final gate"
+}

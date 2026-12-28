@@ -363,6 +363,7 @@ public final class ConcreteMathematics implements IMathToolInitializer {
         CCDRSession117Operations.structural(this); // SAME owner/prerequisites, before snapshot and single registration
          CCDRSession118Operations.structural(this); // actual source-arrow constraints/interaction, no event hook
          CCDRSession119Operations.structural(this); // SAME actual generated-source parent, before single registration
+         CCDRSession120Operations.structural(this); // SAME S119 owner; full finite coefficient transfer, no event hook
         equivariantIndex=new EquivariantIndexAlgebra(this,equivariantBifurcation); values.add(equivariantIndex);
         constrainedEvolutionEvents=new ConstrainedEvolutionEventAlgebra(this); values.add(constrainedEvolutionEvents);
         nativeLocalDynamics=new NativeLocalDynamicsAlgebra(this); values.add(nativeLocalDynamics);

@@ -1,0 +1,26 @@
+# Session 120 — six-packet reconciliation
+
+**T12819: UNRESOLVED_ACTUAL_SIX_PACKET.** A nonempty equipped finite action-transfer family has been constructed; the actual physical source has not been identified with it. This is neither six missing-input validators nor a claim of a complete source-natural six-packet theorem.
+
+| Packet | Actual recovered source content | Positive new result | Exact remaining physical choice/identification |
+|---|---|---|---|
+| 1. Geometry/carrier | CDT/simplicial programme; inherited native labelled P7 cochains remain available | The SAME generated I/R now admits a factored finite q-coefficient carrier and transported local inclusion E_va=I_va X_v, TE=1, with q retained as equipment | Actual 5→4 epoch geometry, site/simplex versus spinor/cochain placement, signature, spin structure, incidence/spin transports, actual local rank and physical relation to P7 labels are not recovered |
+| 2. Hopping/overlap | Instruction to adapt overlap to simplicial geometry; prototype graph remains explicitly diagnostic | Arbitrary supplied finite nonlocal D_vw can be transferred without a local-first-order assumption; analytic D91 gives weighted overlap/GW/projector defects on zero strata | Actual adjacency, geometric weights, spin/gauge links, onsite/Wilson terms, mass/length/rho and sign-zero prescription remain unidentified; no actual D_CDT leakage computed |
+| 3. Complete off-shell fields | A fermion multiplet and local retained orbifold parity are named, not a full presentation | Full independent odd q-coefficient action/variation is retained; analytic D92 separates off-shell presentation from ker D and even seeds | Complete source fermion, gauge, scalar, auxiliary and boundary configuration functor, constraints, regularity and physical V_phys remain unresolved; no V_phys=U assertion |
+| 4. J/pairing/dual | Schematic <Jpsi,Dpsi>; J called charge conjugation | Implemented B_uv=M_u†G_uD_uv, H_uv=alpha(B_uv-B_vu^T), full block pullback, exact D/J leakages and nonunitary coordinate covariance | Physical M/G/measure/alpha, full spin/internal factorization, charge/grade/right-action relations, boundary transpose and normalization are not derived; supplied G may be degenerate/indefinite and is not promoted |
+| 5. Global realization | Local orbifold parity with unresolved sign; inherited C2 jets at their exact local scope | Analytic finite gluing and action congruence D95, varying-normal effective image D94 and complete polynomial invisibility criterion D93 | Both endpoint parities, twists/holonomy/spin, actual domain/Green form/boundary action, global normal operator and complete allowed modes remain unidentified |
+| 6. Physical-source→P7 | No authorized physical site/fermion-to-labelled-P7 map newly recovered | Full finite coefficient transfer is explicitly based on the existing native generated-source parent, with no dimension-based physical identification | Actual parent/target, map, variance, image/kernel/inverse, gauge/J/Clifford/polarization/fold/operator/domain/line compatibility and complete source-arrow coverage remain unproved |
+
+## Exactly what the finite constructor accepts and computes
+
+Inputs are a private-parent S119 domain result, positive coefficient dimension q, real-structure square epsilon=±1, action normalization alpha, local q×q M_v/G_v/X_v and nonlocal q×q D_vw. It checks M_v conjugate(M_v)=epsilon, G_v†=G_v, M_v†G_v M_v=conjugate(G_v), and invertibility of X_v. There is no family/Higgs/physical-success input. Supplied M/G/X/D/alpha remain equipment.
+
+For I:n×r and R:r×n it constructs E_va=I_va X_v and T_av=R_av X_v^{-1}. All q coefficient indices survive. The finite off-shell coordinate domain is the entire supplied C^(nq) before the optional candidate-profile comparison E:C^(rq)→C^(nq); this optional comparison does not assert physical exclusion of its complement.
+
+Outputs are the full block raw coefficient B, antisymmetric odd Hessian H, their pullbacks E^TBE/E^THE, the compressed D_red=TDE and J_red=T M conjugate(E), and separate nonlocal leakages. Coordinates/include are actual inverse maps on im E; restrict refuses nonzero operator leakage. Action pullback remains defined without operator invariance. The finite whole domain has no boundary integration-by-parts term; that absence at the finite coordinate scope is not a statement about a physical continuum domain.
+
+Under psi=U psi', all D/M/G/X transform together and reduced results are unchanged. This is presentation equivalence inside this equipped family, not equivalence of all source completions. The native spinor/family labels of other implementations are not inferred from q.
+
+## No new physical source implication
+
+Actual V_phys, sufficient nonempty physical eligibility, rank-three complete families/common [B], SAME-field ordinary Weyl/mirror deletion, one physical weak doublet, invisible scalar whole-action descent, source Yukawa/neutral/gauge/potential maps and simultaneous global assembly are not proved. D93 states exactly why a Yukawa-invisible scalar is not removed without every other action coefficient. D94 retains rational higher source interactions. The four original P7/AD150/AD229/equipment questions remain separate in the main derivation report.

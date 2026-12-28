@@ -9,6 +9,7 @@ public final class CCDRSession119Operations {
  private CCDRSession119Operations() {}
  public static final class Structural {
   public final EquivariantLocalCarrierDescentAlgebra owner;
+  public CCDRSession120Operations.Structural session120;
   public final Algebra<Session119SourceDomain.Result> domains;
   public final Algebra<Session119VariationalDescent.Result> variational;
   public final Algebra<Session119SourceFoldJets.Request> parityJetInputs;

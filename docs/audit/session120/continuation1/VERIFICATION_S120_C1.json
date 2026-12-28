@@ -1,0 +1,211 @@
+{
+  "schema": "S120_C1_FINAL_EXECUTION_OVERLAY_NO_PHYSICAL_PROMOTION",
+  "status": "PASS",
+  "parent_accepted_K0": "42ed070e97cf4977afff9efeb013f8cdd7ddff36",
+  "construction_commit": "86246f998c0fc9343969f9389a90b0e761992d0b",
+  "freeze_commit": "56ab5c04",
+  "as_used": {
+    "path": "docs/audit/session120/continuation1/AS_USED_S120_C1_K0.json",
+    "sha256": "340711fd99af04ea7a370fc6d0bafb80dec83a92a85c0aba25b4c6591bb26ace",
+    "files": 1683,
+    "authority_files": 6,
+    "preserved_K0_records": 13
+  },
+  "toolchain": {
+    "java": "Temurin17.0.21.1+2 cached toolchain from K0",
+    "javac": "17.0.21.1",
+    "maven": "3.9.11",
+    "java_home": "/tmp/ccdr-java-toolchain/jdk",
+    "maven_home": "/tmp/ccdr-java-toolchain/maven",
+    "offline_m2": "/tmp/ccdr-java-toolchain/m2"
+  },
+  "java": {
+    "selected_class": "mathematics.jordan.Session120ContinuationTest",
+    "methods_run": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "production_sources_compiled": 1190,
+    "test_sources_compiled": 435,
+    "compiled_test_sources_are_not_executed_test_count": true,
+    "maven_reported_wall_time": "06:30 min",
+    "test_class_reported_seconds": 3.646,
+    "Java_only_controls": [
+      "private result construction",
+      "strict identical full-action middle result",
+      "same owner / discovered algebra / typed graph transfer",
+      "nested defensive arrays",
+      "stationary-domain, source-parent, real kinetic and potential rejection"
+    ]
+  },
+  "independent": {
+    "schema": "S120C1K0_NEW_INDEPENDENT_EXACT_RECONSTRUCTION",
+    "status": "PASS",
+    "counts": {
+      "matrix_equalities": 488,
+      "matrix_entries": 22634,
+      "scalar_assertions": 67,
+      "polynomial_equalities": 14,
+      "binding_checks": 1689
+    },
+    "cases": {
+      "singular": 6,
+      "native_arrows": 7,
+      "scalar": 7
+    },
+    "as_used_sha256": "340711fd99af04ea7a370fc6d0bafb80dec83a92a85c0aba25b4c6591bb26ace",
+    "export_sha256": "41e34993ab157d54a82610bdd501901cf0dc1c2d5911702f9940dc96a4dd0836",
+    "predecessor_acceptance_called": false,
+    "scope": "NEW specified finite actions only. Native I/cochain maps are consumed inputs; private Java owner/identity/defensive controls remain Java-only. No actual physical source identification, full P7 repair, uniform three, one-Higgs, or full S.",
+    "ended_utc": "2026-12-28T21:53:52.415518+00:00"
+  },
+  "pair_receipt": {
+    "schema": "S120C1K0_ONE_NEW_FOCUSED_PAIR",
+    "started_utc": "2026-12-28T21:42:25.048250+00:00",
+    "pid": 16628,
+    "as_used_sha256": "340711fd99af04ea7a370fc6d0bafb80dec83a92a85c0aba25b4c6591bb26ace",
+    "commands": [
+      [
+        "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+        "-o",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-Ds101.build.directory=/tmp/s120-C1K0-build",
+        "-Dtest=Session120ContinuationTest",
+        "-Ds120.c1.exports=/tmp/s120-C1K0-evidence/exports",
+        "-DargLine=-Xmx1800m",
+        "test"
+      ],
+      [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session120-sol61-owned/tools/session120/independent120_c1.py",
+        "--worktree",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session120-sol61-owned",
+        "--freeze",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session120-sol61-owned/docs/audit/session120/continuation1/AS_USED_S120_C1_K0.json",
+        "--export",
+        "/tmp/s120-C1K0-evidence/exports/S120_C1_ACTIONS.json",
+        "--receipt",
+        "/tmp/s120-C1K0-evidence/INDEPENDENT_RECEIPT.json"
+      ]
+    ],
+    "launches": [
+      {
+        "label": "JAVA",
+        "started_utc": "2026-12-28T21:45:41.187354+00:00",
+        "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session120-sol61-owned/groupimp",
+        "command": [
+          "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+          "-o",
+          "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+          "-Ds101.build.directory=/tmp/s120-C1K0-build",
+          "-Dtest=Session120ContinuationTest",
+          "-Ds120.c1.exports=/tmp/s120-C1K0-evidence/exports",
+          "-DargLine=-Xmx1800m",
+          "test"
+        ],
+        "pid": 16899,
+        "returncode": 0,
+        "ended_utc": "2026-12-28T21:52:14.187749+00:00"
+      },
+      {
+        "label": "INDEPENDENT",
+        "started_utc": "2026-12-28T21:52:14.188109+00:00",
+        "cwd": "/home/sprite/workspace",
+        "command": [
+          "/opt/cos/kernel/bin/python3",
+          "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session120-sol61-owned/tools/session120/independent120_c1.py",
+          "--worktree",
+          "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session120-sol61-owned",
+          "--freeze",
+          "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session120-sol61-owned/docs/audit/session120/continuation1/AS_USED_S120_C1_K0.json",
+          "--export",
+          "/tmp/s120-C1K0-evidence/exports/S120_C1_ACTIONS.json",
+          "--receipt",
+          "/tmp/s120-C1K0-evidence/INDEPENDENT_RECEIPT.json"
+        ],
+        "pid": 17494,
+        "returncode": 0,
+        "ended_utc": "2026-12-28T21:53:52.427183+00:00"
+      }
+    ],
+    "predecessor_acceptance_called": false,
+    "automatic_retry": false,
+    "precompile_freeze_check": "PASS",
+    "status": "PASS",
+    "elapsed_seconds": 687.3653727000346,
+    "ended_utc": "2026-12-28T21:53:52.427568+00:00"
+  },
+  "repairs_used": 0,
+  "repair_allowance_used": false,
+  "old_acceptance_replayed": false,
+  "counts_not_pooled_with_K0_or_predecessors": true,
+  "source_input_scope": "Native I and cochain maps are consumed finite inputs, not independent physical geometry recovery. D97/general analytic covariance is not claimed as exhaustive finite coverage.",
+  "warnings": [
+    "Java 8 source/target compiled by Java17 without a Java8 bootstrap classpath: no Java8 runtime interoperability claim",
+    "Platform/default resource/source encoding warnings",
+    "Existing unchecked/deprecated source warnings",
+    "Existing Log4j2 missing implementation warning; SimpleLogger fallback, not repaired here"
+  ],
+  "exact_new_task_runtime_overlay": [
+    {
+      "id": "T15636",
+      "status": "SCOPED_FINITE_IMPLEMENTATION_VERIFIED",
+      "actual_physical_source_obligation_discharged": false
+    },
+    {
+      "id": "T15637",
+      "status": "SCOPED_FINITE_IMPLEMENTATION_VERIFIED",
+      "actual_physical_source_obligation_discharged": false
+    },
+    {
+      "id": "T15638",
+      "status": "SCOPED_FINITE_IMPLEMENTATION_VERIFIED",
+      "actual_physical_source_obligation_discharged": false
+    }
+  ],
+  "duration": {
+    "first_exact_clock_utc": "2026-12-28T21:16:32+00:00",
+    "overlay_written_utc": "2026-12-28T21:55:25.852185+00:00",
+    "elapsed_wall_seconds": 2333.852185,
+    "not_substantive_research_hours": true,
+    "requested_6_to_10_hour_mandate_met": false,
+    "not_combined_with_historical_sessions": true,
+    "no_invented_platform_runtime_cap": true
+  },
+  "physical_status": {
+    "T12819": "UNRESOLVED_ACTUAL_SIX_PACKET",
+    "T13331": "UNRESOLVED_FAMILY_SELECTION",
+    "T14995": "FULL_S_UNPROVED",
+    "full_P7": "UNREPAIRED 15:0/DNT",
+    "AD150": "n>0: 12n <= rank_C(L+R-LR) <= 24n < 32n",
+    "native_AD229": "UNPROVED",
+    "completed_S_equipment_elimination": "UNPROVED"
+  },
+  "authority": "Effective AD224\u2013237 unchanged; no AD238, physical adoption or manuscript change",
+  "evidence": {
+    "docs/audit/session120/continuation1/evidence/S120C1K0/INDEPENDENT.log": {
+      "bytes": 848,
+      "sha256": "eafec31fb18e8ece65757a148a73ae044291f2b84032298fb0452a5196ebf57a"
+    },
+    "docs/audit/session120/continuation1/evidence/S120C1K0/INDEPENDENT_RECEIPT.json": {
+      "bytes": 848,
+      "sha256": "eafec31fb18e8ece65757a148a73ae044291f2b84032298fb0452a5196ebf57a"
+    },
+    "docs/audit/session120/continuation1/evidence/S120C1K0/JAVA.log": {
+      "bytes": 4895,
+      "sha256": "9df7b015c7b6fac0ff38b9c8713703fc163d85d8c68f54bd089dd8130f588d16"
+    },
+    "docs/audit/session120/continuation1/evidence/S120C1K0/LAUNCHER.log": {
+      "bytes": 3910,
+      "sha256": "6b654f658fee300f0ffb3dddf4cea8198540d7c244824587f7f8115f94b13bca"
+    },
+    "docs/audit/session120/continuation1/evidence/S120C1K0/PAIR_RECEIPT.json": {
+      "bytes": 3910,
+      "sha256": "6b654f658fee300f0ffb3dddf4cea8198540d7c244824587f7f8115f94b13bca"
+    },
+    "docs/audit/session120/continuation1/evidence/S120C1K0/S120_C1_ACTIONS.json": {
+      "bytes": 105290,
+      "sha256": "41e34993ab157d54a82610bdd501901cf0dc1c2d5911702f9940dc96a4dd0836"
+    }
+  }
+}

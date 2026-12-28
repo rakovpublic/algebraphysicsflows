@@ -1,0 +1,87 @@
+{
+  "schema": "S120_C1_SIX_NEW_ROWS_NO_PHYSICAL_PROMOTION",
+  "parent_commit": "42ed070e97cf4977afff9efeb013f8cdd7ddff36",
+  "inherited_provenance": "Preserved through parent immutable S120 records; no literal inherited classes/hypotheses changed",
+  "rows": [
+    {
+      "id": "S120:D96",
+      "statement": "Full odd singular stationary reduction",
+      "classification": "DERIVED_EQUIPPED_FINITE_THEOREM",
+      "proof": "docs/audit/session120/continuation1/SESSION120_C1_DERIVATION.md",
+      "implementation": "groupimp/src/main/java/mathematics/jordan/Session120SingularFermionDescent.java",
+      "parents": [
+        "S120:D89",
+        "S120:D90",
+        "Session119VariationalDescent"
+      ],
+      "runtime": "PENDING_NEW_C1_PAIR_NOT_PRIOR_K0",
+      "physical_source_identification": false
+    },
+    {
+      "id": "S120:D97",
+      "statement": "Null-normal coordinate and stationary-kernel covariance",
+      "classification": "DERIVED_ANALYTIC_AT_PRINTED_HYPOTHESES",
+      "proof": "docs/audit/session120/continuation1/SESSION120_C1_DERIVATION.md",
+      "implementation": "groupimp/src/main/java/mathematics/jordan/Session120SingularFermionDescent.java",
+      "parents": [
+        "S120:D96",
+        "S120:D90"
+      ],
+      "runtime": "PENDING_NEW_C1_PAIR_NOT_PRIOR_K0",
+      "physical_source_identification": false
+    },
+    {
+      "id": "S120:D98",
+      "statement": "Existing native cochain arrow on the unchanged full coefficient factor",
+      "classification": "DERIVED_EQUIPPED_FINITE_THEOREM",
+      "proof": "docs/audit/session120/continuation1/SESSION120_C1_DERIVATION.md",
+      "implementation": "groupimp/src/main/java/mathematics/jordan/Session120FullSourceArrow.java",
+      "parents": [
+        "S120:D89",
+        "S120:D90",
+        "S109/S118/S119 actual native source arrows"
+      ],
+      "runtime": "PENDING_NEW_C1_PAIR_NOT_PRIOR_K0",
+      "physical_source_identification": false
+    },
+    {
+      "id": "S120:D99",
+      "statement": "D/J/pairing/normalization/action defects and composition",
+      "classification": "DERIVED_EQUIPPED_FINITE_THEOREM",
+      "proof": "docs/audit/session120/continuation1/SESSION120_C1_DERIVATION.md",
+      "implementation": "groupimp/src/main/java/mathematics/jordan/Session120FullSourceArrow.java",
+      "parents": [
+        "S120:D98",
+        "S120:D89"
+      ],
+      "runtime": "PENDING_NEW_C1_PAIR_NOT_PRIOR_K0",
+      "physical_source_identification": false
+    },
+    {
+      "id": "S120:D100",
+      "statement": "Maximal local scalar-field radical of the specified finite full action",
+      "classification": "DERIVED_EQUIPPED_FINITE_THEOREM",
+      "proof": "docs/audit/session120/continuation1/SESSION120_C1_DERIVATION.md",
+      "implementation": "groupimp/src/main/java/mathematics/jordan/Session120ScalarActionRadical.java",
+      "parents": [
+        "S120:D89",
+        "S120:D93"
+      ],
+      "runtime": "PENDING_NEW_C1_PAIR_NOT_PRIOR_K0",
+      "physical_source_identification": false
+    },
+    {
+      "id": "S120:D101",
+      "statement": "Exact scalar quotient action with original fields retained",
+      "classification": "DERIVED_EQUIPPED_FINITE_THEOREM",
+      "proof": "docs/audit/session120/continuation1/SESSION120_C1_DERIVATION.md",
+      "implementation": "groupimp/src/main/java/mathematics/jordan/Session120ScalarActionRadical.java",
+      "parents": [
+        "S120:D100"
+      ],
+      "runtime": "PENDING_NEW_C1_PAIR_NOT_PRIOR_K0",
+      "physical_source_identification": false
+    }
+  ],
+  "analytic_only_boundary": "D97 proves stationary presentation invariance; general all-frame/global/parameter theorems are not claimed as finite Java coverage"
+}
