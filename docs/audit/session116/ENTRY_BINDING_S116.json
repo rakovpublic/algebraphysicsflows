@@ -1,0 +1,1037 @@
+{
+  "publication_refreshes": 1,
+  "public_commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+  "tree": "d552f3d25597c8f3825e30ac0e2a831769aef975",
+  "accepted_predecessor": "33979d902cdadbe66b16cb62dc84025933734747",
+  "actual_own_branch": "session116-sol61",
+  "worktree": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned",
+  "source_delta": "NONE; publication equals accepted S115 full root",
+  "entry_nextunused": "T9818",
+  "assignment_ids": "T9818-T9961",
+  "collision_remapping": null,
+  "toolchain": {
+    "java": "17.0.21.1 Temurin",
+    "maven": "3.9.11",
+    "java_home": "/tmp/ccdr-java-toolchain/jdk",
+    "maven_home": "/tmp/ccdr-java-toolchain/maven",
+    "not_on_default_PATH": true
+  },
+  "capacity_nonhidden_nonapp": 13886,
+  "predecessor_epochs": [
+    {
+      "freeze": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/FREEZE_S115_C0.json",
+        "sha256": "d4fd26b2c1938cf00403f371d151dc1d47a041f7551af3751bd77ddbe0ef2cac"
+      },
+      "source_commit": "00d4949277da53d5468e156b816d6c58dd6c0450",
+      "count": 38
+    },
+    {
+      "freeze": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/FREEZE_S115_CONTINUATION_C0.json",
+        "sha256": "de0f4c3072a053cd85da0b9f7b0f73b727e74f4e0d336f1366eca724d959854f"
+      },
+      "source_commit": "1d3cfb9930cd9956622c8a9fe6de995ed1148a22",
+      "count": 54
+    },
+    {
+      "freeze": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/FREEZE_S115_COUPLED_C0.json",
+        "sha256": "4680537a625bc2900807095732ca9cee2d865bee5ac4225d44915aaa349853c4"
+      },
+      "source_commit": "6138f4b107900fc6dd9872fb29d14c0d56e0ea21",
+      "count": 65
+    }
+  ],
+  "historical_as_used_bindings": [
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session114/AUTHOR_DECISIONS_S114_CONTINUATION.json",
+      "sha256": "15341247621bac5c0c3f5357ac7c97c9afa814008203ae28773b2371ed364d17",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session114/CONTINUATION_PROOFS.md",
+      "sha256": "beca43bd88abec670e69274d57bae444f37c4ab9755f6f441dcd250c219aede5",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session114/PROOFS.md",
+      "sha256": "f2c408cb114e40854ad9cf86c1e683466bf11b127447c32040522005b58167eb",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session114/SESSION114_COVERAGE_CONTINUATION.json",
+      "sha256": "4e587100bf39694c82ad0127c6be6e2087c3f828f619c279d646176b6d875c14",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session114/SESSION114_INPUT_PROVENANCE_CONTINUATION.json",
+      "sha256": "3bf628d558ff0b0034a3ba5ae47b27a3b705545848180ecb476666ccef804c75",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session114/SESSION114_TASK_LEDGER_CONTINUATION.json",
+      "sha256": "cb5c5fdf32233252e03da3c031e2cca12e8cc0ab1fdec1a64cd24222a7218afc",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session114/VERIFICATION_S114.json",
+      "sha256": "5522896de291b5d532391773efdbdd3ebffaf0ce6110777b4d282e24622acbf5",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session114/VERIFICATION_S114_CONTINUATION.json",
+      "sha256": "c97270821e4bed499144e0c2684dd5ec282b017df32d8591ed5eac702a267ad3",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session115/AUTHOR_DECISIONS_S115_EXECUTION.json",
+      "sha256": "bc9c1d61ef46a4edaaa3b35751722398d142499e9109ca1515c5cd25bc2eb20a",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session115/CLAIM_STRENGTH_S115.json",
+      "sha256": "9a2431b91b8b2c5848e901ff24b8494063f8cbfe6754affaacdb038c5770e82e",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session115/ENTRY_BINDING_S115.json",
+      "sha256": "2fb2a1147318139dee7a6e2ebe0cf14c34d4dfd5c3eb55f3bd84e59576dd84dc",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session115/PROOFS.md",
+      "sha256": "cf04034e5272d58cd071126d77e2ad1d22ccdaaff8d960b3fa410a53d9524987",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session115/SESSION115_COVERAGE.json",
+      "sha256": "e5862d1ed5a1cf9d04fc9560929315520d5a83a51bb327b5845ba97f80d299ba",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session115/SESSION115_HANDOFF.md",
+      "sha256": "1f6ddd7c36c41ecb39ebb42dcb694ba1d0a79b07bf6e7c716e6c9348e3531dea",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE.json",
+      "sha256": "9935ee226659dc868116aae1ab63ecb8c65cf68529497099827d69bdef620b7d",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE.md",
+      "sha256": "8c41db13237f8a139ad020efa495394bd23a6b16db2b196a5292e8a3038156df",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session115/SESSION115_STRUCTURAL_SM_DERIVATION.md",
+      "sha256": "f27a622f37cf995736a75bd8e0449a3240a791a6755a8855e7eb89861fe1687f",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session115/SESSION115_TASK_LEDGER.json",
+      "sha256": "fb44ad47e5c9d714b9700d83dfd4fcbf517979c870f13353b9112725a745562f",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "docs/audit/session115/SOURCE_COVERAGE_43.json",
+      "sha256": "d0b36ea60486b5b29d01303b2998b206ad14404f80e98c13ff3304afeaf04902",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/pom.xml",
+      "sha256": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRSession115Operations.java",
+      "sha256": "b34423668a49d86fc6d1817f2fe86989371dd68212d08aca11bb5280e1850ca2",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java",
+      "sha256": "8e532dcde0ec5fce239e430d5b870cc64f70dc390e55794e472b24cac2dedb8f",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java",
+      "sha256": "7541b17b14970b429b36c61a9a45770ba91a227da916c1ef3649db4171668f12",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session105TypedGraph.java",
+      "sha256": "23517676ade934a632948b750720258bf8d1ae050309b03e919c53d9cf9287b1",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session107FluctuationMap.java",
+      "sha256": "6fc7a69ab44b450ded01462c4cbd5d584666eb1cfdf5b6034d91d14da2735c65",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session107GlobalAnomaly.java",
+      "sha256": "285d844cea4f16026c40a3470f8299b1d4507238f8b1288c7125f7df1fe9d18b",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java",
+      "sha256": "442d94a1d2d239c5ffa220b961570ae146a9175c691b1771587dc0b62718cf9b",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session109SourceMultiplicity.java",
+      "sha256": "c6a84b135c69bdba796c9bf341cae45b44d6acba3aeb70945c667ce47d39ff3d",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java",
+      "sha256": "0631563e0fc9909dd60d8f39945cb4e5dae8bac7f41f39b2dc2efff0412c0cc5",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java",
+      "sha256": "448591fc00cc8df122342c1ab12147d6e87d1bae391eac4d9c451b781624f9d8",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java",
+      "sha256": "bba1dea16fa8b35acf31142e97ef1b147cd2803f76b1a8092e4ba33f93452309",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session114SourcePairStandardModel.java",
+      "sha256": "c996fc5bc719a4b66a71c4dfb262884a2665b1a0c1a138fbb925be5f24040800",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session114SourceSections.java",
+      "sha256": "d795db47d0f5bcbe6bad63c47214d01ecd776aa9e7c4d3e66c8b1deb2e0c60b7",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session115PairTransport.java",
+      "sha256": "9e697823c877f8719bba527a49344ecdea477cebb15333e2116fc7aa17d8c1a0",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session115SourceSectionArrow.java",
+      "sha256": "5c33a021c3f45436acd79ffd39a86595c10cba3d6c564996a4b0577c74824fc7",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java",
+      "sha256": "3381f2ac14e4751ec22bace9d3f23fafe38d94a2824220bce48c09c5d7b5db04",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "groupimp/src/test/java/mathematics/jordan/Session115TransportTest.java",
+      "sha256": "f75f8cad8b8c9110a7b20cfb643f682b1b0049778785ad33d547ae0423c52855",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_C0.json",
+      "path": "tools/session115/independent115.py",
+      "sha256": "10eabc3f400ee590b45ba8576b7ae66df5b8bbc66c0ebbc17cb53e923c15076c",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session114/AUTHOR_DECISIONS_S114_CONTINUATION.json",
+      "sha256": "15341247621bac5c0c3f5357ac7c97c9afa814008203ae28773b2371ed364d17",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session114/CONTINUATION_PROOFS.md",
+      "sha256": "beca43bd88abec670e69274d57bae444f37c4ab9755f6f441dcd250c219aede5",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session114/PROOFS.md",
+      "sha256": "f2c408cb114e40854ad9cf86c1e683466bf11b127447c32040522005b58167eb",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session114/SESSION114_COVERAGE_CONTINUATION.json",
+      "sha256": "4e587100bf39694c82ad0127c6be6e2087c3f828f619c279d646176b6d875c14",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session114/SESSION114_INPUT_PROVENANCE_CONTINUATION.json",
+      "sha256": "3bf628d558ff0b0034a3ba5ae47b27a3b705545848180ecb476666ccef804c75",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session114/SESSION114_TASK_LEDGER_CONTINUATION.json",
+      "sha256": "cb5c5fdf32233252e03da3c031e2cca12e8cc0ab1fdec1a64cd24222a7218afc",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session114/VERIFICATION_S114.json",
+      "sha256": "5522896de291b5d532391773efdbdd3ebffaf0ce6110777b4d282e24622acbf5",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session114/VERIFICATION_S114_CONTINUATION.json",
+      "sha256": "c97270821e4bed499144e0c2684dd5ec282b017df32d8591ed5eac702a267ad3",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/AUTHOR_DECISIONS_S115_EXECUTION.json",
+      "sha256": "bc9c1d61ef46a4edaaa3b35751722398d142499e9109ca1515c5cd25bc2eb20a",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/AUTHOR_DECISIONS_S115_EXECUTION_CONTINUATION.json",
+      "sha256": "2dbaf486661a1f3aca9ccac2819de0ce9ace0be3b382b47f1bc96afa6b4d2b71",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/CLAIM_STRENGTH_S115.json",
+      "sha256": "9a2431b91b8b2c5848e901ff24b8494063f8cbfe6754affaacdb038c5770e82e",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/CONTINUATION_PROOFS.md",
+      "sha256": "450bb1b4612836c2d2fa7188b9c73fe283f13dcaff676712f5c0d9ebcf775bfd",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/ENTRY_BINDING_S115.json",
+      "sha256": "2fb2a1147318139dee7a6e2ebe0cf14c34d4dfd5c3eb55f3bd84e59576dd84dc",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/FREEZE_S115_C0.json",
+      "sha256": "d4fd26b2c1938cf00403f371d151dc1d47a041f7551af3751bd77ddbe0ef2cac",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/PROOFS.md",
+      "sha256": "cf04034e5272d58cd071126d77e2ad1d22ccdaaff8d960b3fa410a53d9524987",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/SESSION115_COVERAGE.json",
+      "sha256": "e5862d1ed5a1cf9d04fc9560929315520d5a83a51bb327b5845ba97f80d299ba",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/SESSION115_COVERAGE_CONTINUATION.json",
+      "sha256": "9296c72374337fcc38d83241f05c09094afb5c982799b6fcfb6d7826d1d3fe6b",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/SESSION115_HANDOFF.md",
+      "sha256": "1f6ddd7c36c41ecb39ebb42dcb694ba1d0a79b07bf6e7c716e6c9348e3531dea",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE.json",
+      "sha256": "9935ee226659dc868116aae1ab63ecb8c65cf68529497099827d69bdef620b7d",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE.md",
+      "sha256": "8c41db13237f8a139ad020efa495394bd23a6b16db2b196a5292e8a3038156df",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION.json",
+      "sha256": "48fc0f59b7dd6d1622b05c0de7ce06c8748c94d7d1b92b0c3c41aaa712d53a30",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/SESSION115_STRUCTURAL_SM_DERIVATION.md",
+      "sha256": "f27a622f37cf995736a75bd8e0449a3240a791a6755a8855e7eb89861fe1687f",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/SESSION115_TASK_LEDGER.json",
+      "sha256": "fb44ad47e5c9d714b9700d83dfd4fcbf517979c870f13353b9112725a745562f",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/SESSION115_TASK_LEDGER_CONTINUATION.json",
+      "sha256": "9e9c4902eb597763b711a37c4f6c272e14ec93ba94205c8544721c492fdb0232",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/SOURCE_COVERAGE_43.json",
+      "sha256": "d0b36ea60486b5b29d01303b2998b206ad14404f80e98c13ff3304afeaf04902",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "docs/audit/session115/VERIFICATION_S115.json",
+      "sha256": "850b5f0cbb486045a6091df2a5dc3a9066da59142a973400925c17825353fcb5",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/pom.xml",
+      "sha256": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRSession115Operations.java",
+      "sha256": "146276e9605b3481bab71fcd099080a32c0ac13287f250fcda2aa41f59425853",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java",
+      "sha256": "8e532dcde0ec5fce239e430d5b870cc64f70dc390e55794e472b24cac2dedb8f",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java",
+      "sha256": "7541b17b14970b429b36c61a9a45770ba91a227da916c1ef3649db4171668f12",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session105TypedGraph.java",
+      "sha256": "23517676ade934a632948b750720258bf8d1ae050309b03e919c53d9cf9287b1",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session107FluctuationMap.java",
+      "sha256": "6fc7a69ab44b450ded01462c4cbd5d584666eb1cfdf5b6034d91d14da2735c65",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session107GlobalAnomaly.java",
+      "sha256": "285d844cea4f16026c40a3470f8299b1d4507238f8b1288c7125f7df1fe9d18b",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java",
+      "sha256": "a696805176ba7f6d4d4bd3bfabc96908482b13c4b002676b5c4a44a36e24f97b",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session109SourceMultiplicity.java",
+      "sha256": "c6a84b135c69bdba796c9bf341cae45b44d6acba3aeb70945c667ce47d39ff3d",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java",
+      "sha256": "0631563e0fc9909dd60d8f39945cb4e5dae8bac7f41f39b2dc2efff0412c0cc5",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java",
+      "sha256": "448591fc00cc8df122342c1ab12147d6e87d1bae391eac4d9c451b781624f9d8",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session112Channels.java",
+      "sha256": "9f0022e6f6899274b9a44764a33df00392aa579e7298c68914aa8b8e65cff172",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java",
+      "sha256": "bba1dea16fa8b35acf31142e97ef1b147cd2803f76b1a8092e4ba33f93452309",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session114ExactField.java",
+      "sha256": "e06ef8cd5cb06f21116f2742cc083414d66e2086dfbcbf12acd9480e25789465",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session114SourcePairStandardModel.java",
+      "sha256": "c996fc5bc719a4b66a71c4dfb262884a2665b1a0c1a138fbb925be5f24040800",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session114SourceSections.java",
+      "sha256": "d795db47d0f5bcbe6bad63c47214d01ecd776aa9e7c4d3e66c8b1deb2e0c60b7",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session114VectorSumGeometry.java",
+      "sha256": "02f2c15c3965d3cda7ea5b0de32004a78a9490787c7d1a894ba42a105e065845",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session115EquippedPairTail.java",
+      "sha256": "e486cd8da90c73713d64a9d6276047a5b7a8e893428a4ed71530525eba6879c9",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session115PairScalarExtension.java",
+      "sha256": "c6481b356da38e7fa7ab69fe5b0ca531fe738e253ad6c80e52d3a06b89ace18e",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session115PairTransport.java",
+      "sha256": "9e697823c877f8719bba527a49344ecdea477cebb15333e2116fc7aa17d8c1a0",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session115SourceSectionArrow.java",
+      "sha256": "5c33a021c3f45436acd79ffd39a86595c10cba3d6c564996a4b0577c74824fc7",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session94Field.java",
+      "sha256": "0c07a3343892510108f5e66764c62a6b1b08b6ee329b6f6a32b186342ea17746",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/test/java/mathematics/jordan/Session111SourceInteractionTest.java",
+      "sha256": "095bedb3cafe485d04fb558f1fb7e1719a65b2c88e9564152ffef2c1dc87b820",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java",
+      "sha256": "4d94eb56b95de0e1b312006f01da5792e256c460a98674cf3717634baea13bab",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/test/java/mathematics/jordan/Session115ContinuationTest.java",
+      "sha256": "374a3253cb86f48c154dbad3ca4206eb83a234bc4ede594fee8e1a0b449b2e5e",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "groupimp/src/test/java/mathematics/jordan/Session115TransportTest.java",
+      "sha256": "f75f8cad8b8c9110a7b20cfb643f682b1b0049778785ad33d547ae0423c52855",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "tools/session115/independent115.py",
+      "sha256": "10eabc3f400ee590b45ba8576b7ae66df5b8bbc66c0ebbc17cb53e923c15076c",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_CONTINUATION_C0.json",
+      "path": "tools/session115/independent115_continuation.py",
+      "sha256": "3e80b62d6ee4abe702221d6a22571fda57777907e0e8a53e5cf35c9974302744",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session114/AUTHOR_DECISIONS_S114_CONTINUATION.json",
+      "sha256": "15341247621bac5c0c3f5357ac7c97c9afa814008203ae28773b2371ed364d17",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session114/CONTINUATION_PROOFS.md",
+      "sha256": "beca43bd88abec670e69274d57bae444f37c4ab9755f6f441dcd250c219aede5",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session114/PROOFS.md",
+      "sha256": "f2c408cb114e40854ad9cf86c1e683466bf11b127447c32040522005b58167eb",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session114/SESSION114_COVERAGE_CONTINUATION.json",
+      "sha256": "4e587100bf39694c82ad0127c6be6e2087c3f828f619c279d646176b6d875c14",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session114/SESSION114_INPUT_PROVENANCE_CONTINUATION.json",
+      "sha256": "3bf628d558ff0b0034a3ba5ae47b27a3b705545848180ecb476666ccef804c75",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session114/SESSION114_TASK_LEDGER_CONTINUATION.json",
+      "sha256": "cb5c5fdf32233252e03da3c031e2cca12e8cc0ab1fdec1a64cd24222a7218afc",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session114/VERIFICATION_S114.json",
+      "sha256": "5522896de291b5d532391773efdbdd3ebffaf0ce6110777b4d282e24622acbf5",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session114/VERIFICATION_S114_CONTINUATION.json",
+      "sha256": "c97270821e4bed499144e0c2684dd5ec282b017df32d8591ed5eac702a267ad3",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/AUTHOR_DECISIONS_S115_EXECUTION.json",
+      "sha256": "bc9c1d61ef46a4edaaa3b35751722398d142499e9109ca1515c5cd25bc2eb20a",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/AUTHOR_DECISIONS_S115_EXECUTION_CONTINUATION.json",
+      "sha256": "2dbaf486661a1f3aca9ccac2819de0ce9ace0be3b382b47f1bc96afa6b4d2b71",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/AUTHOR_DECISIONS_S115_EXECUTION_CONTINUATION2.json",
+      "sha256": "213a25c4d215c35b5ec10af944307fe6d4544a55137718227ef62236daa95cb6",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/CLAIM_STRENGTH_S115.json",
+      "sha256": "9a2431b91b8b2c5848e901ff24b8494063f8cbfe6754affaacdb038c5770e82e",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/CONTINUATION_PROOFS.md",
+      "sha256": "450bb1b4612836c2d2fa7188b9c73fe283f13dcaff676712f5c0d9ebcf775bfd",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/COUPLED_TRANSPORT_PROOFS.md",
+      "sha256": "cc84cc3f102c2180ce7a90ead63b7292c08f9197583f2cbe8f4554cca9fcb796",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/ENTRY_BINDING_S115.json",
+      "sha256": "2fb2a1147318139dee7a6e2ebe0cf14c34d4dfd5c3eb55f3bd84e59576dd84dc",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/FREEZE_S115_C0.json",
+      "sha256": "d4fd26b2c1938cf00403f371d151dc1d47a041f7551af3751bd77ddbe0ef2cac",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/FREEZE_S115_CONTINUATION_C0.json",
+      "sha256": "de0f4c3072a053cd85da0b9f7b0f73b727e74f4e0d336f1366eca724d959854f",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/POST_GATE_BINDING_S115_CONTINUATION.json",
+      "sha256": "2937b23def2225dc32ea575d374c141915941f7f6a4059c7cefef3863fa8680c",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/PROOFS.md",
+      "sha256": "cf04034e5272d58cd071126d77e2ad1d22ccdaaff8d960b3fa410a53d9524987",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SESSION115_COVERAGE.json",
+      "sha256": "e5862d1ed5a1cf9d04fc9560929315520d5a83a51bb327b5845ba97f80d299ba",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SESSION115_COVERAGE_CONTINUATION.json",
+      "sha256": "9296c72374337fcc38d83241f05c09094afb5c982799b6fcfb6d7826d1d3fe6b",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SESSION115_COVERAGE_CONTINUATION2.json",
+      "sha256": "daf437ce2128f8998a2c43f849f4092850b65ab938e6538040216cf5766c1188",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SESSION115_HANDOFF.md",
+      "sha256": "1f6ddd7c36c41ecb39ebb42dcb694ba1d0a79b07bf6e7c716e6c9348e3531dea",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE.json",
+      "sha256": "9935ee226659dc868116aae1ab63ecb8c65cf68529497099827d69bdef620b7d",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE.md",
+      "sha256": "8c41db13237f8a139ad020efa495394bd23a6b16db2b196a5292e8a3038156df",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION.json",
+      "sha256": "48fc0f59b7dd6d1622b05c0de7ce06c8748c94d7d1b92b0c3c41aaa712d53a30",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SESSION115_INPUT_PROVENANCE_CONTINUATION2.json",
+      "sha256": "6568e3adbec9052c12269d82aabb3153f01c4bd0ef24667863f012755ea4a457",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SESSION115_STRUCTURAL_SM_DERIVATION.md",
+      "sha256": "f27a622f37cf995736a75bd8e0449a3240a791a6755a8855e7eb89861fe1687f",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SESSION115_TASK_LEDGER.json",
+      "sha256": "fb44ad47e5c9d714b9700d83dfd4fcbf517979c870f13353b9112725a745562f",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SESSION115_TASK_LEDGER_CONTINUATION.json",
+      "sha256": "9e9c4902eb597763b711a37c4f6c272e14ec93ba94205c8544721c492fdb0232",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SESSION115_TASK_LEDGER_CONTINUATION2.json",
+      "sha256": "701e79c04c47d1c28a1e41b8a51d4c318606dcebca9e10c5168f219436feba43",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/SOURCE_COVERAGE_43.json",
+      "sha256": "d0b36ea60486b5b29d01303b2998b206ad14404f80e98c13ff3304afeaf04902",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/VERIFICATION_S115.json",
+      "sha256": "850b5f0cbb486045a6091df2a5dc3a9066da59142a973400925c17825353fcb5",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "docs/audit/session115/VERIFICATION_S115_CONTINUATION.json",
+      "sha256": "a11b4b2b73167fced83e5b22eddc53bd8caf2ade1075b11aa4bc9e426a8a7d20",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/pom.xml",
+      "sha256": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/algebra/concrete/CCDRSession115Operations.java",
+      "sha256": "4e273c127b53be28c1373508836c70da1bdc25d36df859b8a434ee87866f3346",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java",
+      "sha256": "8e532dcde0ec5fce239e430d5b870cc64f70dc390e55794e472b24cac2dedb8f",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java",
+      "sha256": "7541b17b14970b429b36c61a9a45770ba91a227da916c1ef3649db4171668f12",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session105TypedGraph.java",
+      "sha256": "23517676ade934a632948b750720258bf8d1ae050309b03e919c53d9cf9287b1",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session107FluctuationMap.java",
+      "sha256": "6fc7a69ab44b450ded01462c4cbd5d584666eb1cfdf5b6034d91d14da2735c65",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session107GlobalAnomaly.java",
+      "sha256": "285d844cea4f16026c40a3470f8299b1d4507238f8b1288c7125f7df1fe9d18b",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java",
+      "sha256": "13b97f6c15d98cffced560de955e12233c09da771cae3cf7f6ae5ad1d1a0eab1",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session109SourceMultiplicity.java",
+      "sha256": "c6a84b135c69bdba796c9bf341cae45b44d6acba3aeb70945c667ce47d39ff3d",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session110JordanBridge.java",
+      "sha256": "0631563e0fc9909dd60d8f39945cb4e5dae8bac7f41f39b2dc2efff0412c0cc5",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java",
+      "sha256": "4c0a469ef728a5b5d7bdb065a40f28489bf973e73a4c2af79857e4bc06fc13c9",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session112Channels.java",
+      "sha256": "9f0022e6f6899274b9a44764a33df00392aa579e7298c68914aa8b8e65cff172",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java",
+      "sha256": "bba1dea16fa8b35acf31142e97ef1b147cd2803f76b1a8092e4ba33f93452309",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session114ExactField.java",
+      "sha256": "e06ef8cd5cb06f21116f2742cc083414d66e2086dfbcbf12acd9480e25789465",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session114SourcePairStandardModel.java",
+      "sha256": "c996fc5bc719a4b66a71c4dfb262884a2665b1a0c1a138fbb925be5f24040800",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session114SourceSections.java",
+      "sha256": "d795db47d0f5bcbe6bad63c47214d01ecd776aa9e7c4d3e66c8b1deb2e0c60b7",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session114VectorSumGeometry.java",
+      "sha256": "02f2c15c3965d3cda7ea5b0de32004a78a9490787c7d1a894ba42a105e065845",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session115EquippedPairTail.java",
+      "sha256": "e486cd8da90c73713d64a9d6276047a5b7a8e893428a4ed71530525eba6879c9",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session115PairScalarExtension.java",
+      "sha256": "12c46ada7018f8ae4fc3563442ad0b5d60e3114997a1b62133e43066a9185f83",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session115PairTransport.java",
+      "sha256": "9e697823c877f8719bba527a49344ecdea477cebb15333e2116fc7aa17d8c1a0",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session115SemilinearTail.java",
+      "sha256": "f401d67ff3f5c37f1d49685369434ef8ff27c95a5b49626110755b8191a6480b",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session115SourceSectionArrow.java",
+      "sha256": "5c33a021c3f45436acd79ffd39a86595c10cba3d6c564996a4b0577c74824fc7",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/main/java/mathematics/jordan/Session94Field.java",
+      "sha256": "0c07a3343892510108f5e66764c62a6b1b08b6ee329b6f6a32b186342ea17746",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/test/java/mathematics/jordan/Session111SourceInteractionTest.java",
+      "sha256": "095bedb3cafe485d04fb558f1fb7e1719a65b2c88e9564152ffef2c1dc87b820",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java",
+      "sha256": "b4b427ba6aa6e3c6a9bce60d4ab86d455388b7338a7fef19257bb720193040ba",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/test/java/mathematics/jordan/Session115ContinuationTest.java",
+      "sha256": "374a3253cb86f48c154dbad3ca4206eb83a234bc4ede594fee8e1a0b449b2e5e",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/test/java/mathematics/jordan/Session115CoupledTransportTest.java",
+      "sha256": "66ab073c7279288d66d0cae98a8db73e827905c66300ccfe07f36293b7531de2",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "groupimp/src/test/java/mathematics/jordan/Session115TransportTest.java",
+      "sha256": "f75f8cad8b8c9110a7b20cfb643f682b1b0049778785ad33d547ae0423c52855",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "tools/session115/independent115.py",
+      "sha256": "10eabc3f400ee590b45ba8576b7ae66df5b8bbc66c0ebbc17cb53e923c15076c",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "tools/session115/independent115_continuation.py",
+      "sha256": "3e80b62d6ee4abe702221d6a22571fda57777907e0e8a53e5cf35c9974302744",
+      "matches": true
+    },
+    {
+      "epoch": "FREEZE_S115_COUPLED_C0.json",
+      "path": "tools/session115/independent115_coupled.py",
+      "sha256": "14627d4343c97355c2cd18b832d4da7a21d03dcd3dc51514e59476312c1467d6",
+      "matches": true
+    }
+  ],
+  "verification_epochs": [
+    {
+      "record": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/VERIFICATION_S115.json",
+        "sha256": "850b5f0cbb486045a6091df2a5dc3a9066da59142a973400925c17825353fcb5"
+      },
+      "status": "PASS_NEW_SUPPLIED_ARROW_MAP_SCOPE_NOT_FULL_STRUCTURAL_SM",
+      "maven_launches": 1,
+      "independent_launches": 1
+    },
+    {
+      "record": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/VERIFICATION_S115_CONTINUATION.json",
+        "sha256": "a11b4b2b73167fced83e5b22eddc53bd8caf2ade1075b11aa4bc9e426a8a7d20"
+      },
+      "status": "PASS_NEW_SAME_OBJECT_EQUIPPED_MAPS_AND_BOUNDED_SCALAR_EXTENSION_NOT_FULL_STRUCTURAL_SM",
+      "maven_launches": 1,
+      "independent_launches": 1
+    },
+    {
+      "record": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/VERIFICATION_S115_CONTINUATION2.json",
+        "sha256": "0349b295fb2754050b3643652afc49fbb6adf2fc532e117c22f7e3da35c6c464"
+      },
+      "status": "PASS_NEW_COUPLED_CONJUGATE_AWARE_MAPS_AND_REAL_FORM_LAWS_NOT_FULL_STRUCTURAL_SM",
+      "maven_launches": 1,
+      "independent_launches": 1
+    }
+  ],
+  "setup_interruptions": [
+    {
+      "kind": "worktree/index setup, NOT acceptance",
+      "detail": "initial120s timeout left own zero-byte index.lock; no live git; removed own lock only; read-tree HEAD/sparse reapply recovered own index without peer edits"
+    }
+  ],
+  "deleted_or_archived_folders": [],
+  "post_gate_operational_annotation": {
+    "preparation_diff_interruption": "Broad diff --check over source path interrupted before staging; exact-path add and cached diff succeeded; not acceptance.",
+    "C0_launcher_timeout": "Persistent child continued; exactly one C0 pair; no restart.",
+    "acceptance": "See VERIFICATION_S116.json; do not pool predecessor receipts."
+  }
+}

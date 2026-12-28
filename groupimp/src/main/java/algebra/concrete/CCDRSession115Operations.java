@@ -6,6 +6,8 @@ public final class CCDRSession115Operations {
  private CCDRSession115Operations(){}
  public static final class Structural {
   public final EquivariantLocalCarrierDescentAlgebra owner;
+  /** New concrete algebraic comparisons, initialized after this existing owner. */
+  public CCDRSession116Operations.Structural session116;
   public final Algebra<Session115PairTransport.Request> pairInputs;
   public final Algebra<Session115PairTransport.Arrow> pairArrows;
   public final Algebra<Session115PairTransport.CompositionRequest> compositionInputs;

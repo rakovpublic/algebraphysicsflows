@@ -1,0 +1,89 @@
+{
+  "epoch": "S116_C1_SOLE_GROUPED_REPAIR",
+  "source_commit": "901d340ac3be91d928b68fce2daff8e632b84543",
+  "source_tree": "e778a00751e30ca7eac06305df2061bbf6f152e8",
+  "files": {
+    "docs/audit/session116/AUTHOR_DECISIONS_S116_EXECUTION.json": "3e539e02eb14a6b95ebfb67cf6048292109bdb35dba011f06cef1210c20774f1",
+    "docs/audit/session116/C0/INDEPENDENT_LAUNCH.json": "e24811a980bf534f3eed66958c5aeab10488a5ccd73f9dd22e73e7ed46f9a216",
+    "docs/audit/session116/C0/INDEPENDENT_RECEIPT.json": "f22eef345cb2565b6952589b0c753d7c3eeefd42d66b982bc54770c1cd6cae9a",
+    "docs/audit/session116/C0/JAVA_FAILURE.log": "6ebdf6a1f288c3a9f4c1340a6845c539abd419491fddd0990d59b4957510f7bb",
+    "docs/audit/session116/C0/JAVA_RECEIPT.json": "702149cf0641f5603214bc329dec1ec051f79bf2b1bde045a80334ba75eee367",
+    "docs/audit/session116/C0/PAIR_COMPLETE.json": "54907d6a40af481dffaf7d295c5374ef7f77bf3897bd50bc1c1c1d2162eccd38",
+    "docs/audit/session116/ENTRY_BINDING_S116.json": "2b668d443dbff1a36a59cdf8c62b9659e80191d79d6a02cd42d526a8e135f490",
+    "docs/audit/session116/FREEZE_S116_C0.json": "43bcc7db1ac393d9f118da9cac77d7f0e3c2d110b83e775bfd0a5f3363aab843",
+    "docs/audit/session116/SESSION116_COVERAGE.json": "8462c1c0d4757da9d2342dbc953408957ff062c1047941473666835a237f5656",
+    "docs/audit/session116/SESSION116_HANDOFF.md": "311f789920e9752c58ac6c5a2a9ff3ed3915d21f0c4133298a609c1051578a37",
+    "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json": "d5b4602df0a702e97b6951c85ae77d139c0cc284e69a8f6f6827b7ff0167ea5e",
+    "docs/audit/session116/SESSION116_INPUT_PROVENANCE.md": "37858163d7f9b70c4aeb2445f34bad9fda9e8c3a89e8699208fad49f79832e36",
+    "docs/audit/session116/SESSION116_STRUCTURAL_SM_DERIVATION.md": "c7c597820777b2ee4650b2fb9e3f346628e116b3f7ec8dc55abe9096b4409727",
+    "docs/audit/session116/SESSION116_TASK_LEDGER.json": "8d2dc714c3a53b49eaeb2418208287a336b97a67141582cb566985ad1338e789",
+    "docs/audit/session116/VERIFICATION_S116.json": "a21a780051050538cb2584e915c55fc4b43f3c507f71792628edbaf0cb2313ee",
+    "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession115Operations.java": "be84ca40834622778d65f50ceb928f97bb6ee287602bd0652991fcb8df3b469c",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession116Operations.java": "29c73253a186d0c6191f9826c51433c61da2ccbcea200a3a5c304cf893bfd977",
+    "groupimp/src/main/java/algebra/concrete/ConcreteMathematics.java": "7dbb40ab06e1f1ff9276c65f2eaf85e8253d082675d74dc3091db30795c9c459",
+    "groupimp/src/main/java/mathematics/jordan/ExceptionalJordanPairs.java": "dc3e514d30fb5fdd16f13a10796c819bdf028286f27a555622b509c19645d76b",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "8b5864047b620d04868bd0370e3ba150d775ebd89200143526de6b977582c7b0",
+    "groupimp/src/main/java/mathematics/jordan/Session111SourceReduction.java": "4c0a469ef728a5b5d7bdb065a40f28489bf973e73a4c2af79857e4bc06fc13c9",
+    "groupimp/src/main/java/mathematics/jordan/Session113Lorentz.java": "fd2ed8fe81d40a4bf3af0ddceeb77c4946fe340f9b4275849c2d5ff7bb99c304",
+    "groupimp/src/main/java/mathematics/jordan/Session114SourcePairStandardModel.java": "c996fc5bc719a4b66a71c4dfb262884a2665b1a0c1a138fbb925be5f24040800",
+    "groupimp/src/main/java/mathematics/jordan/Session115EquippedPairTail.java": "e486cd8da90c73713d64a9d6276047a5b7a8e893428a4ed71530525eba6879c9",
+    "groupimp/src/main/java/mathematics/jordan/Session116Adjoint.java": "889b661bbce2f97aadb1f426db9d9d760753a16978136a499f9147ea09c655b9",
+    "groupimp/src/main/java/mathematics/jordan/Session116D7.java": "3e267d30003f562b54a19b0f78fbca7183617210c6ef0ada8b9d102dc9267c4f",
+    "groupimp/src/main/java/mathematics/jordan/Session116Fock.java": "ea05fff6d53419c877f71029427ac04e9c41393363b672ba4b5be032af695a72",
+    "groupimp/src/main/java/mathematics/jordan/Session70ExceptionalAlgebra.java": "79fd8991d4e8cf895c952df0d68c9ee01b2c9e2c2d7b3e440cabaa7f5c37c82f",
+    "groupimp/src/main/java/mathematics/jordan/Session71Families.java": "98c8203c86d9ef796aa0c364b616925a14727c12a5664f85139d7f9eb0a94b86",
+    "groupimp/src/main/java/mathematics/jordan/Session71Lie.java": "ba2979820a2b16503624b97b3c8c2bd3a26918e8d209d22a50926386d94ab4c4",
+    "groupimp/src/main/java/mathematics/numbers/RationalOctonion.java": "ebe17ef2dccfa0c14efb0fd3c736d67541777f04109b3eb540154d881fefa062",
+    "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "6127bc4ce564745731478b8af1810c3aac4ea0ddb6a2f27307b58deb7a838b22",
+    "groupimp/src/test/java/mathematics/jordan/Session116AdjointTest.java": "cd88f426d0399da5334e0cc535e5ec2e29b8234c8769bf9c1b27b271d5c3acc6",
+    "tools/session116/independent116.py": "1d4ebbb5511af70a98d2599885a850d51ceee09cdc637134f7a4ab30ce0cf1b6",
+    "tools/session116/launch116.py": "f67a727d4f4ee2a0c5cb30e840ac2e8f99883b67a9a9282e796d93c4e9e9f42b"
+  },
+  "authority_files": [
+    {
+      "path": "../../../../../uploads/Synthesis_v3_9_EN(3).docx",
+      "sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6"
+    },
+    {
+      "path": "../../../../../uploads/CCDR_v7_10_EN(1).docx",
+      "sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb"
+    },
+    {
+      "path": "../../../../CCDR Standard Model derivation audit/SESSION116_FINAL_PUSH_PROMPT_SOL61_V2.md",
+      "sha256": "daae644971440a237fde7c2afdc5b33cb9eaeecf877807794e4d03d9dc79cb69"
+    },
+    {
+      "path": "../../../../CCDR Standard Model derivation audit/AUTHOR_DECISIONS_S116.json",
+      "sha256": "012efbc16bfbcba5c7427bb06e00a9b82a8a6b39ddf56921aeaf6846170dc162"
+    }
+  ],
+  "roots": {
+    "groupimp/src/main/java": "fe0a2ee6ea62de8212881ca0f574a406a2ae99b7",
+    "groupimp/src/test/java": "1ea1aff987c7827a9014d84153300a2e27ac2259",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session116": "748e5698840bc136b862de7cfb7653ada2863f4e"
+  },
+  "selected_class": "Session116AdjointTest",
+  "selected_methods": [
+    "aActualFTSParentEmbeddingsAndFullBranching",
+    "bGeneratorActionsHomVarianceAndRootCartanObstructions",
+    "cSamePairFockParityD7AndConditionalReality",
+    "dNewParentRejectionsDiscoveryAndExport"
+  ],
+  "maven_launches_before_freeze": 1,
+  "independent_launches_before_freeze": 1,
+  "repair_budget": 0,
+  "static_review": "exact typed constructors/methods, same-owner registration and graph, private outputs, direct callers inspected; diff --cached --check passed; no compilation/class loading/tests",
+  "unrun_scopes": [
+    "predecessor/full suites",
+    "CI/push",
+    "physical U/eligibility/commonB/nativeWeyl/domain/exclusiveScalar/fullP7"
+  ],
+  "grouped_changes": [
+    "Use actual preceding Frozen lift via explicit cast, as existing S113 test does; no new parent",
+    "Resolve export output path against repo root before Maven changes user.dir to groupimp"
+  ],
+  "prior_failure": "C0: production compiled; test compilation type error before any test/FTS initialization; independent40 semantics,0 matrices, missing export",
+  "no_further_repair_authorized": true
+}

@@ -1,0 +1,31 @@
+{
+  "epoch": "F0",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "--no-transfer-progress",
+    "-f",
+    "groupimp/pom.xml",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/s116-verify-F0",
+    "-DargLine=-Xmx1800m",
+    "-Dtest=Session116SpectralCliffordTest",
+    "-Ds116e.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/docs/audit/session116/continuation2/verificationF/F0/exports",
+    "test"
+  ],
+  "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned",
+  "start": "2026-12-28T08:01:40.006293+00:00",
+  "status": "PASS",
+  "freeze_sha256": "c21e50ff82850ca37cded0ccf30703426782a43d4804d5b95f6c5648235147ea",
+  "exit_code": 0,
+  "end": "2026-12-28T08:07:46.939639+00:00",
+  "elapsed_seconds": 366.9209644794464,
+  "summary": [
+    "[INFO] Compiling 1174 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-verify-F0/classes",
+    "[INFO] Compiling 426 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-verify-F0/test-classes",
+    "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 44.54 s -- in mathematics.jordan.Session116SpectralCliffordTest",
+    "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0",
+    "[INFO] BUILD SUCCESS"
+  ]
+}

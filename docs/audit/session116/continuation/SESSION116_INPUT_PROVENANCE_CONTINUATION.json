@@ -1,0 +1,81 @@
+{
+  "schema": "S116_EXTENSION_COMPACT_PROVENANCE",
+  "unchanged109_row_prefix": {
+    "commit": "05a23dc7e80d8445b23b8012e816d01877f86abd",
+    "path": "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json",
+    "sha256": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f"
+  },
+  "unchanged102_historical_rows": "Retained transitively with original row_uids/ordinals/parents and exact immutable references; no class promotion",
+  "new_rows": [
+    {
+      "row_uid": "S116:D44",
+      "class": "Derived object",
+      "object": "actual source-real compactGSM chart/group and Cartan-real96 evaluation",
+      "parent_uids": [
+        "S116:D40",
+        "S116:D41",
+        "S116:D42",
+        "S116:E36",
+        "S115:D33"
+      ],
+      "implementation": "Session116RealGauge",
+      "hypotheses": "existing e1/A5/Cartan/pair, actual conformally orthonormal rooted reference with existing transported creator map; local determinant line",
+      "physical_selection_role": "none: not adjoint-matter identification/physicalU or selectedB",
+      "execution": "D0 Java4 plus independent new equations accepted",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "promoted_to_native": false
+    },
+    {
+      "row_uid": "S116:D45",
+      "class": "Derived object",
+      "object": "actual conjugate-typed equipped-tail Fock/source-real completions and actual-arrow square",
+      "parent_uids": [
+        "S116:D44",
+        "S116:D42",
+        "S115C:D36",
+        "S115D:D38"
+      ],
+      "implementation": "Session116EquippedBridge",
+      "hypotheses": "IDENTICAL actual targetPair/tail; source completion is forced by chosen even inclusion and actual conjugations",
+      "physical_selection_role": "none: supplied Frame comparison, not native physical/source category",
+      "execution": "D0 Java4 plus independent new equations accepted",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "promoted_to_native": false
+    },
+    {
+      "row_uid": "S116:D46",
+      "class": "Derived object",
+      "object": "same-family4D currents, source/D7 reality intersections and actual20-real operator pullbacks",
+      "parent_uids": [
+        "S116:D43",
+        "S116:D45",
+        "S116:E37",
+        "S115C:D36",
+        "S115D:D39"
+      ],
+      "implementation": "Session116FermionForms",
+      "hypotheses": "SAME D7/Fock/equipped parent, supplied ordinaryLorentzSpin and actual frame metric; existing vector-operator envelope",
+      "physical_selection_role": "none: comparison equations, no physical eligibility/statistics/scalar-copy law",
+      "execution": "D0 Java4 plus independent new equations accepted",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "promoted_to_native": false,
+      "domain_qualification": "20-real LINEAR SPAN of one-family amplitude columns, not source physical admission or independent copies"
+    }
+  ],
+  "new_native_inputs": [],
+  "new_equipment_adoptions": [],
+  "historical_equipment_removed": [],
+  "execution": "D0_PASS_AT_STATED_RELATIVE_AND_CONDITIONAL_SCOPE",
+  "physical_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "proof": "SESSION116_CONTINUATION_PROOFS.md",
+  "post_gate_annotation": true,
+  "total_provenance_rows": 112,
+  "class_totals": {
+    "Native fixed primitive": 8,
+    "Supplied equipment": 37,
+    "Imported proved theorem": 19,
+    "Derived object": 46,
+    "Comparison target": 2
+  },
+  "verification": "VERIFICATION_S116_CONTINUATION.json"
+}

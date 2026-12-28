@@ -1,0 +1,319 @@
+{
+  "schema": "S116_FINAL_AS_USED_ACCEPTANCE_AND_POST_GATE_ANNOTATIONS",
+  "status": "PASS_FOR_DECLARED_RELATIVE_ALGEBRAIC_SLICE_NOT_FULL_S116_CLOSURE",
+  "publication_commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+  "source_commit": "901d340ac3be91d928b68fce2daff8e632b84543",
+  "freeze_commit": "83e2997f",
+  "as_used_freeze": {
+    "path": "docs/audit/session116/FREEZE_S116_C1.json",
+    "sha256": "129dc1b222b2d3db2a8505f44a612ddc82eeb0942ae6786b49f75d034ede7b43"
+  },
+  "as_used_roots": {
+    "groupimp/src/main/java": "fe0a2ee6ea62de8212881ca0f574a406a2ae99b7",
+    "groupimp/src/test/java": "1ea1aff987c7827a9014d84153300a2e27ac2259",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session116": "748e5698840bc136b862de7cfb7653ada2863f4e"
+  },
+  "maven_launches": 2,
+  "independent_launches": 2,
+  "grouped_repairs": 1,
+  "remaining_repair_budget": 0,
+  "epochs": [
+    {
+      "epoch": "C0",
+      "freeze": "FREEZE_S116_C0.json",
+      "java": {
+        "epoch": "C0",
+        "kind": "selected Java",
+        "command": [
+          "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+          "-o",
+          "-B",
+          "--no-transfer-progress",
+          "-f",
+          "groupimp/pom.xml",
+          "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+          "-Ds101.build.directory=/tmp/s116-maven-C0",
+          "-DargLine=-Xmx1800m",
+          "-Dtest=Session116AdjointTest",
+          "-Ds116.exports=docs/audit/session116/C0/exports",
+          "test"
+        ],
+        "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned",
+        "start": "2026-12-28T00:48:38.679960+00:00",
+        "freeze_sha256": "43bcc7db1ac393d9f118da9cac77d7f0e3c2d110b83e775bfd0a5f3363aab843",
+        "status": "FAIL",
+        "no_predecessor_test_cohorts": true,
+        "exit_code": 1,
+        "end": "2026-12-28T00:54:16.686355+00:00",
+        "elapsed_seconds": 337.9519317150116,
+        "summary": [
+          "[INFO] Compiling 1169 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-maven-C0/classes",
+          "[INFO] Compiling 424 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-maven-C0/test-classes",
+          "[ERROR] COMPILATION ERROR : ",
+          "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/Session116AdjointTest.java:[40,141] incompatible types: mathematics.jordan.Session107Operator.Lift cannot be converted to mathematics.jordan.Session107Operator.Frozen",
+          "[INFO] BUILD FAILURE",
+          "[INFO] Total time:  05:36 min",
+          "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:testCompile (default-testCompile) on project groupimp: Compilation failure",
+          "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/Session116AdjointTest.java:[40,141] incompatible types: mathematics.jordan.Session107Operator.Lift cannot be converted to mathematics.jordan.Session107Operator.Frozen",
+          "[ERROR] -> [Help 1]",
+          "[ERROR] ",
+          "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+          "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+          "[ERROR] ",
+          "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
+          "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+        ],
+        "failure_excerpt": [
+          "[INFO] Scanning for projects...",
+          "[INFO] ",
+          "[INFO] ----------------------< com.rakovpublic:groupimp >----------------------",
+          "[INFO] Building groupimp 1.0-SNAPSHOT",
+          "[INFO]   from pom.xml",
+          "[INFO] --------------------------------[ jar ]---------------------------------",
+          "[INFO] ",
+          "[INFO] --- resources:3.3.1:resources (default-resources) @ groupimp ---",
+          "[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!",
+          "[INFO] Copying 7 resources from src/main/resources to ../../../../../../../../../tmp/s116-maven-C0/classes",
+          "[INFO] ",
+          "[INFO] --- compiler:3.13.0:compile (default-compile) @ groupimp ---",
+          "[INFO] Recompiling the module because of changed source code.",
+          "[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!",
+          "[INFO] Compiling 1169 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-maven-C0/classes",
+          "[WARNING] bootstrap class path not set in conjunction with -source 8",
+          "[INFO] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/main/java/algebra/imp/Algebra.java: Some input files use unchecked or unsafe operations.",
+          "[INFO] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/main/java/algebra/imp/Algebra.java: Recompile with -Xlint:unchecked for details.",
+          "[INFO] ",
+          "[INFO] --- resources:3.3.1:testResources (default-testResources) @ groupimp ---",
+          "[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!",
+          "[INFO] Copying 14 resources from src/test/resources to ../../../../../../../../../tmp/s116-maven-C0/test-classes",
+          "[INFO] ",
+          "[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ groupimp ---",
+          "[INFO] Recompiling the module because of changed dependency.",
+          "[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!",
+          "[INFO] Compiling 424 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-maven-C0/test-classes",
+          "[INFO] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/Session101TraceContractTest.java: Some input files use or override a deprecated API.",
+          "[INFO] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/Session101TraceContractTest.java: Recompile with -Xlint:deprecation for details.",
+          "[INFO] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/P7AddressedIntertwinerTest.java: Some input files use unchecked or unsafe operations.",
+          "[INFO] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/P7AddressedIntertwinerTest.java: Recompile with -Xlint:unchecked for details.",
+          "[INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output",
+          "[INFO] -------------------------------------------------------------",
+          "[WARNING] COMPILATION WARNING : ",
+          "[INFO] -------------------------------------------------------------",
+          "[WARNING] bootstrap class path not set in conjunction with -source 8",
+          "[INFO] 1 warning",
+          "[INFO] -------------------------------------------------------------",
+          "[INFO] -------------------------------------------------------------",
+          "[ERROR] COMPILATION ERROR : ",
+          "[INFO] -------------------------------------------------------------",
+          "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/Session116AdjointTest.java:[40,141] incompatible types: mathematics.jordan.Session107Operator.Lift cannot be converted to mathematics.jordan.Session107Operator.Frozen",
+          "[INFO] 1 error",
+          "[INFO] -------------------------------------------------------------",
+          "[INFO] ------------------------------------------------------------------------",
+          "[INFO] BUILD FAILURE",
+          "[INFO] ------------------------------------------------------------------------",
+          "[INFO] Total time:  05:36 min",
+          "[INFO] Finished at: 2026-12-28T00:54:16Z",
+          "[INFO] ------------------------------------------------------------------------",
+          "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:testCompile (default-testCompile) on project groupimp: Compilation failure",
+          "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/Session116AdjointTest.java:[40,141] incompatible types: mathematics.jordan.Session107Operator.Lift cannot be converted to mathematics.jordan.Session107Operator.Frozen",
+          "[ERROR] -> [Help 1]",
+          "[ERROR] ",
+          "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+          "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+          "[ERROR] ",
+          "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
+          "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+        ]
+      },
+      "independent": {
+        "status": "FAIL",
+        "error": "[Errno 2] No such file or directory: 'docs/audit/session116/C0/exports/S116_MAPS.json'",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/tools/session116/independent116.py\", line 142, in main\n    try:r=run(a)\n          ~~~^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/tools/session116/independent116.py\", line 65, in run\n    raw=json.loads(pathlib.Path(args.export).read_text());a5={k:unpack(v) for k,v in raw['a5'].items()};a2={k:unpack(v) for k,v in raw['a2'].items()};br={tuple(map(int,k.split(','))):unpack(v) for k,v in raw['branch'].items()}\n                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 788, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 772, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'docs/audit/session116/C0/exports/S116_MAPS.json'\n",
+        "counts": {
+          "matrix_identities": 0,
+          "entry_comparisons": 0,
+          "semantic_assertions": 40,
+          "private_parent_claims": 0
+        },
+        "elapsed_seconds": 2.8792123794555664,
+        "freeze_sha256": "43bcc7db1ac393d9f118da9cac77d7f0e3c2d110b83e775bfd0a5f3363aab843"
+      },
+      "selected_tests_executed": 0,
+      "FTS_initialized": false
+    },
+    {
+      "epoch": "C1_SOLE_GROUPED_REPAIR",
+      "freeze": "FREEZE_S116_C1.json",
+      "java": {
+        "epoch": "C1",
+        "kind": "selected Java",
+        "command": [
+          "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+          "-o",
+          "-B",
+          "--no-transfer-progress",
+          "-f",
+          "groupimp/pom.xml",
+          "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+          "-Ds101.build.directory=/tmp/s116-maven-C1",
+          "-DargLine=-Xmx1800m",
+          "-Dtest=Session116AdjointTest",
+          "-Ds116.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/docs/audit/session116/C1/exports",
+          "test"
+        ],
+        "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned",
+        "start": "2026-12-28T00:58:19.854510+00:00",
+        "freeze_sha256": "129dc1b222b2d3db2a8505f44a612ddc82eeb0942ae6786b49f75d034ede7b43",
+        "status": "PASS",
+        "no_predecessor_test_cohorts": true,
+        "exit_code": 0,
+        "end": "2026-12-28T01:04:44.036329+00:00",
+        "elapsed_seconds": 384.1454770565033,
+        "summary": [
+          "[INFO] Compiling 1169 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-maven-C1/classes",
+          "[INFO] Compiling 424 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-maven-C1/test-classes",
+          "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 72.43 s -- in mathematics.jordan.Session116AdjointTest",
+          "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0",
+          "[INFO] BUILD SUCCESS",
+          "[INFO] Total time:  06:13 min"
+        ]
+      },
+      "independent": {
+        "status": "PASS",
+        "counts": {
+          "matrix_identities": 1867,
+          "entry_comparisons": 5788624,
+          "semantic_assertions": 8239,
+          "private_parent_claims": 0
+        },
+        "scope": "NEW full56 embeddings/actions/trace retractions, root obstruction, actual Fock and D7 reality factors; source semantic bindings; no predecessor replay",
+        "not_checked": [
+          "private Java identity/discovery (Java only)",
+          "physical U/eligibility/commonB",
+          "native Weyl/mirror/scalar/domain or fullP7 selection",
+          "unimplemented global/flag source-arrow laws"
+        ],
+        "elapsed_seconds": 5.2132086753845215,
+        "freeze_sha256": "129dc1b222b2d3db2a8505f44a612ddc82eeb0942ae6786b49f75d034ede7b43"
+      },
+      "selected_tests_executed": 4,
+      "selected_methods": [
+        {
+          "method": "aActualFTSParentEmbeddingsAndFullBranching",
+          "seconds": "51.886"
+        },
+        {
+          "method": "bGeneratorActionsHomVarianceAndRootCartanObstructions",
+          "seconds": "3.33"
+        },
+        {
+          "method": "cSamePairFockParityD7AndConditionalReality",
+          "seconds": "16.844"
+        },
+        {
+          "method": "dNewParentRejectionsDiscoveryAndExport",
+          "seconds": "0.313"
+        }
+      ],
+      "FTS_initialized": true
+    }
+  ],
+  "grouped_repair_changes": [
+    "existing actual Frozen lift explicitly cast in new Lorentz test request",
+    "resolve export destination before Maven uses groupimp user.dir"
+  ],
+  "production_or_independent_math_code_changes_in_repair": false,
+  "accepted_counts": {
+    "Java_tests": 4,
+    "Java_failures": 0,
+    "Java_errors": 0,
+    "Java_skipped": 0,
+    "production_sources_compiled": 1169,
+    "test_sources_compiled_not_test_count": 424,
+    "independent_matrix_identities": 1867,
+    "matrix_entry_comparisons": 5788624,
+    "matrix_partition": {
+      "full56_source_embedding_action_real_form": 1838,
+      "Fock_and_internal_reality32": 24,
+      "Lorentz4": 5
+    },
+    "scalar_trace_equalities": 8100,
+    "nonzero_trace_denominators": 90,
+    "other_nonzero_obstruction_assertions": 2,
+    "binding_schema_scope_assertions": 46,
+    "export_cardinality_assertions": 1,
+    "independent_private_Java_parent_claims": 0
+  },
+  "raw_counter_classification_note": "The immutable driver calls all8239 nonmatrix assertions semantic_assertions. Post-gate classification separates8190 trace assertions,2 mathematical obstruction nonzeros,46 binding/schema/scope and1 export-cardinality. No rerun or alteration of the receipt. Entry count counts full square comparison domains, including zeros.",
+  "accepted_scope": [
+    "actual same FTS parent and faithful56 source embeddings",
+    "A5/A2 Lie generator actions, branch evaluation/retractions and full reconstruction",
+    "relative Hom_sl6(Lambda2W6,g7) dimension3, not physical family rank",
+    "Cartan32/37 maps and explicit full-generation-A2 instability",
+    "complex same-S114 Fock map, actual conventional compact-hypercharge source-real defect",
+    "same internal family factored D7 and explicitly equipped Spin11,3 real/chiral comparison"
+  ],
+  "Java_only_claims": [
+    "normal Session105 transfer of three registered operations",
+    "actual owner/discovery and private constructors",
+    "source-parent-bound matrices and defensive-copy/rejection checks"
+  ],
+  "normal_path_limitation": "Adjoint test uses its initial ConcreteMathematics instance; Fock/D7 consume the existing pair fixture instance. Explicit mathematical parents are preserved, but a single-instance end-to-end source-to-physical graph is not claimed.",
+  "full_scope_implementation_complete": false,
+  "finite_unfinished": [
+    "actual new bridge to S115 equipped-tail partnerInclude/partnerRetraction",
+    "full line/flag/change-of-choice/global source-arrow comparison functor",
+    "complete same-family D7 kinetic/domain/scalar/Yukawa reality squares",
+    "all requested explicit foreign-parent/S110-wrong-A2 and singlet/parity adversarial controls",
+    "source-real physical project embedding matching all GOOD REGULAR hypotheses"
+  ],
+  "physical_unproved": [
+    "authorized source-to-adjoint/matter map and sufficient pre-rank eligibility",
+    "actual U/t/physical rank3 and source-selected complete-family commonB",
+    "same-object physical gauge/Weyl/J/domain/mirror/scalar-copy/exclusivity/global descent",
+    "actual source-functional image/action"
+  ],
+  "family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "full_S_proved": false,
+  "eligibility_preserving_independence_proved": false,
+  "original_statuses": {
+    "AD150": "original fixed(A,J)12n<=rank<=24n<32n retained for n>0",
+    "fullP7": "NOT_REPAIRED;15:0/DNT preserved",
+    "AD229": "native induction unproved",
+    "completed_S_dependency_elimination": "unproved"
+  },
+  "failed_evidence_preserved": [
+    "C0/JAVA_RECEIPT.json",
+    "C0/JAVA_FAILURE.log",
+    "C0/INDEPENDENT_RECEIPT.json",
+    "C0/INDEPENDENT_LAUNCH.json",
+    "C0/PAIR_COMPLETE.json"
+  ],
+  "unrun_scopes": [
+    "predecessor/full suites and old census/checker drivers",
+    "new finite constructions explicitly listed unfinished",
+    "CI",
+    "push",
+    "any absent physical source law"
+  ],
+  "nonacceptance_interruptions": [
+    "initial owned worktree/index setup interruption, see ENTRY_BINDING",
+    "broad staged-work preparation diff hung/interrupted; exact-path staging and cached diff used instead",
+    "C0 launch shell timed out while its child continued persistently; no kill/restart or duplicate invocation"
+  ],
+  "post_gate_documentation": "Current derivation/provenance/ledger/coverage/author/verification/handoff are post-gate annotations. Their as-used versions are retrieved by commit901d340a (or their explicit freeze binding); do not compare post-gate bytes as though newly accepted. C0 failure log is retained by its freeze SHA and final commit. Source/tests/driver/runner unchanged after C1.",
+  "gate_output_bindings": {
+    "C0/INDEPENDENT_LAUNCH.json": "e24811a980bf534f3eed66958c5aeab10488a5ccd73f9dd22e73e7ed46f9a216",
+    "C0/INDEPENDENT_RECEIPT.json": "f22eef345cb2565b6952589b0c753d7c3eeefd42d66b982bc54770c1cd6cae9a",
+    "C0/JAVA_FAILURE.log": "6ebdf6a1f288c3a9f4c1340a6845c539abd419491fddd0990d59b4957510f7bb",
+    "C0/JAVA_RECEIPT.json": "702149cf0641f5603214bc329dec1ec051f79bf2b1bde045a80334ba75eee367",
+    "C0/PAIR_COMPLETE.json": "54907d6a40af481dffaf7d295c5374ef7f77bf3897bd50bc1c1c1d2162eccd38",
+    "C1/INDEPENDENT_LAUNCH.json": "4fa9e8d108fb269acce44151b5ac6c1a59cea198b029f962c3d2360a93586fc0",
+    "C1/INDEPENDENT_RECEIPT.json": "5d7f34132f5c95111901b59df582b4d5998ace6862aeae97b729e71dd1de6a69",
+    "C1/JAVA_RECEIPT.json": "c36b481f3fd5c1d62681f2e9a763cb70f3bfb6a4e270bedb8cf7199185a9682a",
+    "C1/PAIR_COMPLETE.json": "b16b1b2a7ddaf815871bc74c84ae00654ea70c7c6b34434dfcb650d99d3e4ed6",
+    "C1/exports/S116_MAPS.json": "03e048ec2576e78be83cba5c54862170a543eb06c8e515842b80eb00b5c7c43f"
+  },
+  "nextunused": "T9962"
+}

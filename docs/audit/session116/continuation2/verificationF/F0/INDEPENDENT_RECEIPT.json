@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "counts": {
+    "matrix_identities": 1086,
+    "matrix_entry_comparisons": 2919602,
+    "scalar_assertions": 107,
+    "semantic_binding_assertions": 59,
+    "independent_private_Java_claims": 0
+  },
+  "spectral_image_dimensions": [
+    96,
+    94,
+    66,
+    0,
+    94,
+    96
+  ],
+  "family_ranks": [
+    [
+      32,
+      32,
+      32
+    ],
+    [
+      32,
+      32,
+      30
+    ],
+    [
+      32,
+      32,
+      2
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      30,
+      32,
+      32
+    ],
+    [
+      32,
+      32,
+      32
+    ]
+  ],
+  "zero_polynomial_degrees": [
+    10,
+    6,
+    4,
+    0,
+    6,
+    12
+  ],
+  "nonzero_equipped_metric_defects": 10,
+  "actual_local_first_jet": true,
+  "physical_U_or_selector_proved": false,
+  "full_SM_proved": false,
+  "scope": "new ad(h) on complete133 matched basis plus full-support probes; changed Clifford comparison and factored conditional first-jet equations; no old Lie census or private Java identity claims",
+  "elapsed_seconds": 6.393578290939331,
+  "freeze_sha256": "c21e50ff82850ca37cded0ccf30703426782a43d4804d5b95f6c5648235147ea"
+}

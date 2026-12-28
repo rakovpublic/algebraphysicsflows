@@ -1,0 +1,13 @@
+{
+  "status": "FAIL",
+  "error": "[Errno 2] No such file or directory: 'docs/audit/session116/C0/exports/S116_MAPS.json'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/tools/session116/independent116.py\", line 142, in main\n    try:r=run(a)\n          ~~~^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/tools/session116/independent116.py\", line 65, in run\n    raw=json.loads(pathlib.Path(args.export).read_text());a5={k:unpack(v) for k,v in raw['a5'].items()};a2={k:unpack(v) for k,v in raw['a2'].items()};br={tuple(map(int,k.split(','))):unpack(v) for k,v in raw['branch'].items()}\n                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 788, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 772, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'docs/audit/session116/C0/exports/S116_MAPS.json'\n",
+  "counts": {
+    "matrix_identities": 0,
+    "entry_comparisons": 0,
+    "semantic_assertions": 40,
+    "private_parent_claims": 0
+  },
+  "elapsed_seconds": 2.8792123794555664,
+  "freeze_sha256": "43bcc7db1ac393d9f118da9cac77d7f0e3c2d110b83e775bfd0a5f3363aab843"
+}

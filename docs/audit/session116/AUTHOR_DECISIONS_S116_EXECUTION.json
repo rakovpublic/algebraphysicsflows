@@ -1,0 +1,29 @@
+{
+  "record_type": "IMMUTABLE_COMPLETE_EFFECTIVE_AUTHOR_PREFIX_PLUS_EXECUTION_INSTRUCTIONS",
+  "complete_effective_record": {
+    "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+    "path": "docs/audit/session115/AUTHOR_DECISIONS_S115_EXECUTION_CONTINUATION2.json",
+    "sha256": "213a25c4d215c35b5ec10af944307fe6d4544a55137718227ef62236daa95cb6"
+  },
+  "complete_preparation_record": {
+    "path": "co-scientist-outputs/CCDR Standard Model derivation audit/AUTHOR_DECISIONS_S116.json",
+    "sha256": "012efbc16bfbcba5c7427bb06e00a9b82a8a6b39ddf56921aeaf6846170dc162"
+  },
+  "execution_instructions": {
+    "date": "2026-12-28",
+    "route": "E7 priority, same-family D7 secondary; all144 obligations preserved",
+    "output_folder": "co-scientist-outputs/Session 116 E7 adjoint family-carrier and D7 derivation audit/",
+    "zip": "outer user request explicitly requests ZIP; use git archive",
+    "testing": "one final selected Maven/independent pair and sole grouped repair"
+  },
+  "new_author_answers": [],
+  "new_adoptions": [],
+  "AD238_used": false,
+  "source_physical_family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "post_gate_execution_annotation": {
+    "source_commit": "901d340ac3be91d928b68fce2daff8e632b84543",
+    "outcome": "relative algebraic slice accepted; family selection unresolved",
+    "epochs": "C0 failure preserved; C1 sole grouped repair passed",
+    "no_new_author_answer_or_adoption": true
+  }
+}

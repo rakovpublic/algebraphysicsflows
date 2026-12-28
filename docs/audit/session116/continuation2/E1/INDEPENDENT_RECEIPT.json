@@ -1,0 +1,14 @@
+{
+  "status": "FAIL",
+  "error": "[Errno 2] No such file or directory: 'docs/audit/session116/continuation2/E1/exports/S116_SPECTRAL_CLIFFORD_MAPS.json'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/tools/session116/independent116_spectral_clifford.py\", line 137, in main\n    try:r=run(a)\n          ~~~^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/tools/session116/independent116_spectral_clifford.py\", line 39, in run\n    x=json.loads(pathlib.Path(args.export).read_text());old=json.loads(pathlib.Path(f['previous_A5_export']).read_text());prior=json.loads(pathlib.Path(f['previous_D0_export']).read_text())\n                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 788, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 772, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'docs/audit/session116/continuation2/E1/exports/S116_SPECTRAL_CLIFFORD_MAPS.json'\n",
+  "counts": {
+    "matrix_identities": 0,
+    "matrix_entry_comparisons": 0,
+    "scalar_assertions": 0,
+    "semantic_binding_assertions": 48,
+    "independent_private_Java_claims": 0
+  },
+  "elapsed_seconds": 1.6611571311950684,
+  "freeze_sha256": "675c9580aea2f8b01093c2d0216e0117bcb9ad868a71da96f7f1e820b8f17f2e"
+}

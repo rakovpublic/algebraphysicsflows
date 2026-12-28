@@ -1,0 +1,9 @@
+# S116 continuation archive
+
+This archive is made with `git archive` from the final continuation delivery commit, recorded by its filename and ZIP comment. It contains all `groupimp` main/test sources and resources, its POM, S116 controls and the initial/continuation S116 proofs/receipts. It includes no build/target/cache/Surefire tree and no Git object history. The initial delivered ZIP and user-facing files are preserved separately.
+
+Start with `SESSION116_CONTINUATION_PROOFS.md`, `VERIFICATION_S116_CONTINUATION.json` and `SESSION116_HANDOFF_CONTINUATION.md`. The new scope is a choice-relative source-real GSM/family-type carrier and actual same-object equipped/current/operator comparisons, not full native SM derivation.
+
+Accepted extension source:809280621773ff5dac0433f1da3f6aa098037d86. D0 freeze committed ed088c3c. One Maven/independent pair passed, no repair. Initial C0/C1 receipts are immutable historical inputs, not extra new acceptance. Current continuation documentation is POST-GATE annotation and differs from its as-used80928062 version. Reproduction requires resolving the exact freeze inputs/authorities and their historical bytes first; opening this ZIP does not run anything and a driver run against annotated documents is not the frozen acceptance.
+
+The original workspace Git project retains all owned commits. Historical proof/provenance/author prefixes resolve by exact commit/path/SHA256 and stable row references, rather than recursive copies. The immutable public predecessor is https://github.com/rakovpublic/algebraphysicsflows/tree/8d36d174cffee0b76dcd87a9433ebd729d147506 . Source-authority uploads stay in the user's workspace and are not redistributed. The actual launch script records cached-toolchain/workspace paths; these are evidence of the run, not portable package-manager configuration.

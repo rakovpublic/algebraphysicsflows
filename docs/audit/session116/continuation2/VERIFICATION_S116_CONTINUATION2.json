@@ -1,0 +1,244 @@
+{
+  "schema": "S116_SECOND_EXTENSION_FINAL_FAILURE_RECORD",
+  "status": "FAILED_VERIFICATION_STATIC_FIX_UNVERIFIED",
+  "entry_commit": "f3e7336350e0a07522a06d4d47a4b8906f4c8b46",
+  "last_verified_extension_delivery": "f3e7336350e0a07522a06d4d47a4b8906f4c8b46",
+  "accepted_new_source_commit": null,
+  "production_compiled_initial_source": "51c97082ac2ba611fbd0eb04e9e63ba503a4d9c5",
+  "E1_source": "169d9a8693abd8ac428466e50bbcb1854d9dc04a",
+  "latest_unverified_static_fix_commit": "e89e1389ec85bac7a107f16d5c1fe8394bbe9047",
+  "production_roots_unchanged_since_compilation": {
+    "groupimp/src/main/java": "2a0fcac7c41fe873d4cde86e2b8670566265df11",
+    "tools/session116": "2c6342c1acd1d17dd59547c684719fa1aea0f100"
+  },
+  "current_test_root_after_unverified_declaration_fix": "107e5a967894400499f5958e81daf3629bd4b9ac",
+  "freeze_commits": {
+    "E0": "3b9dd8a2edcb0e1da78ca954fd8511bde7717009",
+    "E1": "bfb62a1544a42e4afceb5a59fc01a788f3d776ee"
+  },
+  "freezes": {
+    "E0": {
+      "file": "FREEZE_S116_SECOND_EXTENSION_E0.json",
+      "sha256": "8a7147c81acbed8aae6f3ade05c624eebb6cfc03def5c43197841cd821f12d65"
+    },
+    "E1": {
+      "file": "FREEZE_S116_SECOND_EXTENSION_E1.json",
+      "sha256": "675c9580aea2f8b01093c2d0216e0117bcb9ad868a71da96f7f1e820b8f17f2e"
+    }
+  },
+  "new_maven_launches": 2,
+  "new_independent_launches": 2,
+  "executed_grouped_repair_epochs": 1,
+  "test_only_corrections": {
+    "before_E1": "single-matrix Arrays.asList to Collections.singletonList",
+    "after_E1_unverified": "declare throws Exception on first test method for actual parent fixture"
+  },
+  "E2_invoked": false,
+  "epochs": {
+    "E0": {
+      "java": {
+        "epoch": "E0",
+        "command": [
+          "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+          "-o",
+          "-B",
+          "--no-transfer-progress",
+          "-f",
+          "groupimp/pom.xml",
+          "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+          "-Ds101.build.directory=/tmp/s116-spectral-E0",
+          "-DargLine=-Xmx1800m",
+          "-Dtest=Session116SpectralCliffordTest",
+          "-Ds116e.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/docs/audit/session116/continuation2/E0/exports",
+          "test"
+        ],
+        "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned",
+        "start": "2026-12-28T07:29:37.894760+00:00",
+        "status": "FAIL",
+        "freeze_sha256": "8a7147c81acbed8aae6f3ade05c624eebb6cfc03def5c43197841cd821f12d65",
+        "exit_code": 1,
+        "end": "2026-12-28T07:34:49.796371+00:00",
+        "elapsed_seconds": 311.8525559902191,
+        "summary": [
+          "[INFO] Compiling 1174 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-spectral-E0/classes",
+          "[INFO] Compiling 426 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-spectral-E0/test-classes",
+          "[ERROR] COMPILATION ERROR : ",
+          "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/Session116SpectralCliffordTest.java:[43,467] incompatible types: inference variable T has incompatible bounds",
+          "[INFO] BUILD FAILURE",
+          "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:testCompile (default-testCompile) on project groupimp: Compilation failure",
+          "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/Session116SpectralCliffordTest.java:[43,467] incompatible types: inference variable T has incompatible bounds",
+          "[ERROR]     equality constraints: mathematics.numbers.RationalComplex[][]",
+          "[ERROR]     lower bounds: mathematics.numbers.RationalComplex[]",
+          "[ERROR] -> [Help 1]",
+          "[ERROR] ",
+          "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+          "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+          "[ERROR] ",
+          "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
+          "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+        ]
+      },
+      "independent": {
+        "status": "FAIL",
+        "error": "[Errno 2] No such file or directory: 'docs/audit/session116/continuation2/E0/exports/S116_SPECTRAL_CLIFFORD_MAPS.json'",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/tools/session116/independent116_spectral_clifford.py\", line 137, in main\n    try:r=run(a)\n          ~~~^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/tools/session116/independent116_spectral_clifford.py\", line 39, in run\n    x=json.loads(pathlib.Path(args.export).read_text());old=json.loads(pathlib.Path(f['previous_A5_export']).read_text());prior=json.loads(pathlib.Path(f['previous_D0_export']).read_text())\n                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 788, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 772, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'docs/audit/session116/continuation2/E0/exports/S116_SPECTRAL_CLIFFORD_MAPS.json'\n",
+        "counts": {
+          "matrix_identities": 0,
+          "matrix_entry_comparisons": 0,
+          "scalar_assertions": 0,
+          "semantic_binding_assertions": 41,
+          "independent_private_Java_claims": 0
+        },
+        "elapsed_seconds": 2.3051908016204834,
+        "freeze_sha256": "8a7147c81acbed8aae6f3ade05c624eebb6cfc03def5c43197841cd821f12d65"
+      },
+      "pair": {
+        "epoch": "E0",
+        "java_exit": 1,
+        "independent_exit": 1,
+        "end": "2026-12-28T07:34:52.634068+00:00"
+      }
+    },
+    "E1": {
+      "java": {
+        "epoch": "E1",
+        "command": [
+          "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+          "-o",
+          "-B",
+          "--no-transfer-progress",
+          "-f",
+          "groupimp/pom.xml",
+          "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+          "-Ds101.build.directory=/tmp/s116-spectral-E1",
+          "-DargLine=-Xmx1800m",
+          "-Dtest=Session116SpectralCliffordTest",
+          "-Ds116e.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/docs/audit/session116/continuation2/E1/exports",
+          "test"
+        ],
+        "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned",
+        "start": "2026-12-28T07:37:36.361946+00:00",
+        "status": "FAIL",
+        "freeze_sha256": "675c9580aea2f8b01093c2d0216e0117bcb9ad868a71da96f7f1e820b8f17f2e",
+        "exit_code": 1,
+        "end": "2026-12-28T07:42:09.186498+00:00",
+        "elapsed_seconds": 272.6913757324219,
+        "summary": [
+          "[INFO] Compiling 1174 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-spectral-E1/classes",
+          "[INFO] Compiling 426 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-spectral-E1/test-classes",
+          "[ERROR] COMPILATION ERROR : ",
+          "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/Session116SpectralCliffordTest.java:[22,97] unreported exception java.lang.Exception; must be caught or declared to be thrown",
+          "[INFO] BUILD FAILURE",
+          "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:testCompile (default-testCompile) on project groupimp: Compilation failure",
+          "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/Session116SpectralCliffordTest.java:[22,97] unreported exception java.lang.Exception; must be caught or declared to be thrown",
+          "[ERROR] -> [Help 1]",
+          "[ERROR] ",
+          "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+          "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+          "[ERROR] ",
+          "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
+          "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+        ]
+      },
+      "independent": {
+        "status": "FAIL",
+        "error": "[Errno 2] No such file or directory: 'docs/audit/session116/continuation2/E1/exports/S116_SPECTRAL_CLIFFORD_MAPS.json'",
+        "traceback": "Traceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/tools/session116/independent116_spectral_clifford.py\", line 137, in main\n    try:r=run(a)\n          ~~~^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/tools/session116/independent116_spectral_clifford.py\", line 39, in run\n    x=json.loads(pathlib.Path(args.export).read_text());old=json.loads(pathlib.Path(f['previous_A5_export']).read_text());prior=json.loads(pathlib.Path(f['previous_D0_export']).read_text())\n                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 788, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.14/pathlib/__init__.py\", line 772, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'docs/audit/session116/continuation2/E1/exports/S116_SPECTRAL_CLIFFORD_MAPS.json'\n",
+        "counts": {
+          "matrix_identities": 0,
+          "matrix_entry_comparisons": 0,
+          "scalar_assertions": 0,
+          "semantic_binding_assertions": 48,
+          "independent_private_Java_claims": 0
+        },
+        "elapsed_seconds": 1.6611571311950684,
+        "freeze_sha256": "675c9580aea2f8b01093c2d0216e0117bcb9ad868a71da96f7f1e820b8f17f2e"
+      },
+      "pair": {
+        "epoch": "E1",
+        "java_exit": 1,
+        "independent_exit": 1,
+        "end": "2026-12-28T07:42:11.213209+00:00"
+      }
+    }
+  },
+  "new_counts": {
+    "production_sources_compiled_per_attempt": 1174,
+    "test_sources_attempted_per_attempt_not_completed": 426,
+    "Java_tests_executed": 0,
+    "mathematical_matrix_identities": 0,
+    "matrix_entries_compared": 0,
+    "mathematical_scalar_assertions": 0,
+    "semantic_binding_assertions_by_epoch": {
+      "E0": 41,
+      "E1": 48
+    },
+    "independent_private_Java_claims": 0
+  },
+  "failure_classification": {
+    "E0": "test compilation: Java matrix/row generic varargs inference; dependent missing-export I/O failure",
+    "E1": "test compilation: parent fixture declares checked Exception; dependent missing-export I/O failure",
+    "not_observed": "No mathematical counterexample or mathematical pass was observed because no new mathematical test executed."
+  },
+  "current_code_status": "IMPLEMENTED_UNVERIFIED; final test declaration fix not recompiled",
+  "analytic_results_not_runtime_outputs": [
+    "rank strata96/94/66/0 from matched prior E7 branching",
+    "polynomial orthogonal projection and partial inverse formulas",
+    "full-generation-SU3 six-singlet obstruction",
+    "explicit changed Clifford comparison and derived metric",
+    "conditional local first-jet Dirac/gauge-variation identities"
+  ],
+  "software_verification_goal_achieved": false,
+  "all_proposed_new_finite_maps_written": true,
+  "new_finite_slice_verified": false,
+  "new_operation_families": [
+    "e7-adjoint-spectral-image-s116",
+    "source-compatible-clifford-s116"
+  ],
+  "written_selected_methods": [
+    "aActualAdjointSpectralImagesAndAllStrata",
+    "bSourceCompatibleCliffordAndBothMetrics",
+    "cConditionalFirstJetDiracAndReality",
+    "dInhomogeneousLocalGaugeCovariance",
+    "eActualParentsPublicDiscoveryAndExport"
+  ],
+  "unexecuted": [
+    "all5 new tests and negative controls",
+    "all new mathematical independent reconstruction",
+    "test compilation after the last declaration correction",
+    "predecessor/full suites",
+    "global/native physical selectors and source action",
+    "CI",
+    "push"
+  ],
+  "raw_failure_logs": "Both byte-preserved in Git/archive, including original whitespace; source/non-log diff reviewed separately.",
+  "gate_output_bindings": {
+    "E0/INDEPENDENT_LAUNCH.json": "5896493508603ad4d876bfa9525b80b7d4d561b30f2263514bfee38f645e0d90",
+    "E0/INDEPENDENT_RECEIPT.json": "7ceff95052831de12fc28cb8a7d694a08cacd88102fb0bf1c1c0abaabbeb3194",
+    "E0/JAVA_FAILURE.log": "9578747230bc494c28dd925fb46e04c58e5556b0606d840d195251b024f79e0c",
+    "E0/JAVA_RECEIPT.json": "5b868e1d90310d332c275e6f86dff9cef56e01f12beb9f4b95f4531a6083f981",
+    "E0/PAIR_COMPLETE.json": "d45c55f0a9f4c913e1c94ddae6ea81646077d71ae93900831f84108d50eebd4e",
+    "E1/INDEPENDENT_LAUNCH.json": "99bd82b7ecc581abc33d34695f4a13eb88ba15f83188d32f5e7b7d3d2ab2e7b7",
+    "E1/INDEPENDENT_RECEIPT.json": "8fea548c92b6c1488031b9a3486257f8d68ebe82b7ea610f104a3ad4b2b92cf7",
+    "E1/JAVA_FAILURE.log": "2b3964a7dbe55d8455f1b81d7afb26822342e5e9bae4cec07e1ebce8def545b8",
+    "E1/JAVA_RECEIPT.json": "2879ef9e8c48c9ed21fe90727533de988e8a2fc871a738f99d1d893d26df0a7a",
+    "E1/PAIR_COMPLETE.json": "b3f840d6663d92a39686a19ea3daf3b6c486237dc61621e88bb5424cddd411dc"
+  },
+  "post_gate_annotation": "Current continuation2 documents are annotations, not as-used frozen document bytes. Recover E0/E1 versions at bound commits. New ZIP contains the later STATIC test declaration correction, not a passed acceptance snapshot.",
+  "physical_family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "physical_U_t_eligibility_or_commonB_proved": false,
+  "full_S_proved": false,
+  "new_complete_S_E_proved": false,
+  "new_native_inputs": [],
+  "new_equipment_classification": [
+    "E38 declared h, not source-selected",
+    "E39 supplied local jet/connection coefficients, not native fields/dynamics"
+  ],
+  "original_AD150_fullP7_AD229_elimination": "unchanged; fullP7 remains15:0/DNT; no physical independence theorem",
+  "capacity": {
+    "documented_nonhidden_nonapp": 13904,
+    "build": "/tmp",
+    "packed_or_deleted_user_folders": []
+  },
+  "nextunused": "T10008"
+}

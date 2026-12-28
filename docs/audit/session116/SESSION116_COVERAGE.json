@@ -1,0 +1,209 @@
+{
+  "schema": "S116_IMMUTABLE_PREFIX_CROSSWALK",
+  "predecessor": {
+    "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+    "path": "docs/audit/session115/SESSION115_COVERAGE_CONTINUATION2.json",
+    "sha256": "daf437ce2128f8998a2c43f849f4092850b65ab938e6538040216cf5766c1188"
+  },
+  "coverage_arrays": {
+    "P0_P9": {
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_COVERAGE_CONTINUATION2.json",
+        "sha256": "daf437ce2128f8998a2c43f849f4092850b65ab938e6538040216cf5766c1188"
+      },
+      "json_pointer": "/P0_P9",
+      "count": 10,
+      "current_delta": "new relative E7/D7 constructions do not close original physical assertions"
+    },
+    "nine_goals": {
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_COVERAGE_CONTINUATION2.json",
+        "sha256": "daf437ce2128f8998a2c43f849f4092850b65ab938e6538040216cf5766c1188"
+      },
+      "json_pointer": "/nine_goals",
+      "count": 9,
+      "current_delta": "new relative E7/D7 constructions do not close original physical assertions"
+    },
+    "all47_saved_suggestions": {
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_COVERAGE_CONTINUATION2.json",
+        "sha256": "daf437ce2128f8998a2c43f849f4092850b65ab938e6538040216cf5766c1188"
+      },
+      "json_pointer": "/all47_saved_suggestions",
+      "count": 47,
+      "current_delta": "new relative E7/D7 constructions do not close original physical assertions"
+    },
+    "all43_source_recovered_original_blind_spots": {
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_COVERAGE_CONTINUATION2.json",
+        "sha256": "daf437ce2128f8998a2c43f849f4092850b65ab938e6538040216cf5766c1188"
+      },
+      "json_pointer": "/all43_source_recovered_original_blind_spots",
+      "count": 43,
+      "current_delta": "new relative E7/D7 constructions do not close original physical assertions"
+    },
+    "all36_execution_blind_topics": {
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_COVERAGE_CONTINUATION2.json",
+        "sha256": "daf437ce2128f8998a2c43f849f4092850b65ab938e6538040216cf5766c1188"
+      },
+      "json_pointer": "/all36_execution_blind_topics",
+      "count": 36,
+      "current_delta": "new relative E7/D7 constructions do not close original physical assertions"
+    },
+    "six_inherited_risks": {
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_COVERAGE_CONTINUATION2.json",
+        "sha256": "daf437ce2128f8998a2c43f849f4092850b65ab938e6538040216cf5766c1188"
+      },
+      "json_pointer": "/six_inherited_risks",
+      "count": 6,
+      "current_delta": "new relative E7/D7 constructions do not close original physical assertions"
+    },
+    "new_S115_audit_issues": {
+      "source": {
+        "commit": "8d36d174cffee0b76dcd87a9433ebd729d147506",
+        "path": "docs/audit/session115/SESSION115_COVERAGE_CONTINUATION2.json",
+        "sha256": "daf437ce2128f8998a2c43f849f4092850b65ab938e6538040216cf5766c1188"
+      },
+      "json_pointer": "/new_S115_audit_issues",
+      "count": 11,
+      "current_delta": "new relative E7/D7 constructions do not close original physical assertions"
+    }
+  },
+  "original_assertions": "SESSION116_TASK_LEDGER.json compact exact references:137/168/180",
+  "new_S116_issues": [
+    {
+      "issue": "actualFTSparent/coldcost",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "notS110E8centralizer",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "actualA5A2branching/Hom",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "3versus3dual",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "root-singlets-not-triplet",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "fullA2-96-instability",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "37-extras-retained",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "complex-not-source-real-compact-gauge",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "local-line/determinant-sections",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "internal-parity-not-Weyl",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "Spin113-equipment-only",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "no4DLorentzMW",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "no-target-shaped-eligibility",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "no-selected-commonB",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    },
+    {
+      "issue": "no-fullP7-repair",
+      "proof": "SESSION116_STRUCTURAL_SM_DERIVATION.md",
+      "controls": "Session116AdjointTest; independent116.py where mathematical; semantic residual otherwise",
+      "outcome": "See derivation§11: accepted equation or explicit unresolved/incomplete scope; no aggregate closure"
+    }
+  ],
+  "shortcut_dispositions": {
+    "SC1": "reuse pair-core, no stronger equipment removal",
+    "SC2": "no new independence theorem",
+    "SC3": "relative E7 Hom constructed, physicalU missing",
+    "SC4": "actual source constraints missing",
+    "SC5": "conditional ordinarySpin assembly reused",
+    "SC6": "no new original-category factorization",
+    "SC7": "no actual physical domain to pull back",
+    "SC8": "reuse action/anomaly proofs, no census",
+    "SC9": "new constructive priority route and obstructions"
+  },
+  "optional_non_gates": [
+    "E8 extension",
+    "empirical cosmology",
+    "continuum emergence unless source action used",
+    "numerical couplings/masses/RG",
+    "vacuum choice"
+  ],
+  "full_structural_closure": false,
+  "post_gate_annotation": true,
+  "acceptance_scope": "C1 accepted algebraic slice, not exhaustive144-clause implementation",
+  "finite_unfinished": [
+    "actual new bridge to S115 equipped-tail partnerInclude/partnerRetraction",
+    "full line/flag/change-of-choice/global source-arrow comparison functor",
+    "complete same-family D7 kinetic/domain/scalar/Yukawa reality squares",
+    "all requested explicit foreign-parent/S110-wrong-A2 and singlet/parity adversarial controls",
+    "source-real physical project embedding matching all GOOD REGULAR hypotheses"
+  ],
+  "physical_unproved": [
+    "authorized source-to-adjoint/matter map and sufficient pre-rank eligibility",
+    "actual U/t/physical rank3 and source-selected complete-family commonB",
+    "same-object physical gauge/Weyl/J/domain/mirror/scalar-copy/exclusivity/global descent",
+    "actual source-functional image/action"
+  ],
+  "control_coverage_limitation": "Actual selected controls cover the implemented equations; requested foreign-parent/wrong-S110A2/singlet/parity controls are not exhaustive. No green aggregate closes these.",
+  "verification": "VERIFICATION_S116.json"
+}

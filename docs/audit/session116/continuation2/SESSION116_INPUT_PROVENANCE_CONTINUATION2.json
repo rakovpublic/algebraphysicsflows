@@ -1,0 +1,90 @@
+{
+  "schema": "S116_SECOND_EXTENSION_PROVENANCE",
+  "immutable112_row_prefix": {
+    "commit": "f3e7336350e0a07522a06d4d47a4b8906f4c8b46",
+    "path": "docs/audit/session116/continuation/SESSION116_INPUT_PROVENANCE_CONTINUATION.json",
+    "sha256": "5a565adc6ac98a820ba0dbf895ec4054f3383adb296bd69160ba033f04dc4687"
+  },
+  "new_rows": [
+    {
+      "row_uid": "S116:E38",
+      "class": "Supplied equipment",
+      "object": "Declared compact generation Cartan element h=i diag(lambda), all real trace-zero triples allowed",
+      "parents": [
+        "S116:D40"
+      ],
+      "native_or_physical_adoption": false,
+      "role": "parameter to an adjoint operator, never sufficient physical eligibility",
+      "runtime_accepted": false,
+      "scope_qualification": "Declared input or analytic/implemented formula; no new numerical verification or Native promotion."
+    },
+    {
+      "row_uid": "S116:E39",
+      "class": "Supplied equipment",
+      "object": "Local orthonormal-frame field first jet and compactGSM/Lorentz potential coefficients",
+      "parents": [
+        "S116:E37",
+        "S116:D44"
+      ],
+      "native_or_physical_adoption": false,
+      "role": "conditional local operator inputs, not native fields/connection/dynamics",
+      "runtime_accepted": false,
+      "scope_qualification": "Declared input or analytic/implemented formula; no new numerical verification or Native promotion."
+    },
+    {
+      "row_uid": "S116:D47",
+      "class": "Derived object",
+      "object": "Actual ad(h), all rank strata, polynomial HS projections, partial inverse and real generic Cartan96 image",
+      "parents": [
+        "S116:D40",
+        "S116:E38"
+      ],
+      "implementation": "Session116AdjointSpectral",
+      "physical_U": false,
+      "runtime_accepted": false,
+      "scope_qualification": "Declared input or analytic/implemented formula; no new numerical verification or Native promotion."
+    },
+    {
+      "row_uid": "S116:D48",
+      "class": "Derived object",
+      "object": "Actual source-compatible changed Clifford comparison and positive Gram metric, with original equipped metric retained separately",
+      "parents": [
+        "S116:D43",
+        "S116:D45"
+      ],
+      "implementation": "Session116SourceClifford",
+      "native_signature_or_metric_adoption": false,
+      "runtime_accepted": false,
+      "scope_qualification": "Declared input or analytic/implemented formula; no new numerical verification or Native promotion."
+    },
+    {
+      "row_uid": "S116:D49",
+      "class": "Derived object",
+      "object": "Parent-stamped local first-jet Dirac map, source reality, inhomogeneous gauge covariance and complex kinetic pairing",
+      "parents": [
+        "S116:D48",
+        "S116:D44",
+        "S116:E39"
+      ],
+      "implementation": "Session116SourceClifford",
+      "native_source_Dirac_action_or_domain": false,
+      "runtime_accepted": false,
+      "scope_qualification": "Declared input or analytic/implemented formula; no new numerical verification or Native promotion."
+    }
+  ],
+  "total_rows": 117,
+  "class_totals": {
+    "Native fixed primitive": 8,
+    "Supplied equipment": 39,
+    "Imported proved theorem": 19,
+    "Derived object": 49,
+    "Comparison target": 2
+  },
+  "new_native_inputs": [],
+  "new_adoptions": [],
+  "historical_equipment_eliminated": [],
+  "execution": "PRODUCTION_COMPILED_TEST_VERIFICATION_FAILED; CURRENT_STATIC_FIX_UNVERIFIED",
+  "source_physical_identification": "UNPROVED",
+  "post_gate_annotation": true,
+  "verification": "VERIFICATION_S116_CONTINUATION2.json"
+}

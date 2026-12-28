@@ -1,0 +1,40 @@
+{
+  "epoch": "E1",
+  "command": [
+    "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+    "-o",
+    "-B",
+    "--no-transfer-progress",
+    "-f",
+    "groupimp/pom.xml",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/s116-spectral-E1",
+    "-DargLine=-Xmx1800m",
+    "-Dtest=Session116SpectralCliffordTest",
+    "-Ds116e.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/docs/audit/session116/continuation2/E1/exports",
+    "test"
+  ],
+  "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned",
+  "start": "2026-12-28T07:37:36.361946+00:00",
+  "status": "FAIL",
+  "freeze_sha256": "675c9580aea2f8b01093c2d0216e0117bcb9ad868a71da96f7f1e820b8f17f2e",
+  "exit_code": 1,
+  "end": "2026-12-28T07:42:09.186498+00:00",
+  "elapsed_seconds": 272.6913757324219,
+  "summary": [
+    "[INFO] Compiling 1174 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-spectral-E1/classes",
+    "[INFO] Compiling 426 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-spectral-E1/test-classes",
+    "[ERROR] COMPILATION ERROR : ",
+    "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/Session116SpectralCliffordTest.java:[22,97] unreported exception java.lang.Exception; must be caught or declared to be thrown",
+    "[INFO] BUILD FAILURE",
+    "[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:testCompile (default-testCompile) on project groupimp: Compilation failure",
+    "[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/groupimp/src/test/java/mathematics/jordan/Session116SpectralCliffordTest.java:[22,97] unreported exception java.lang.Exception; must be caught or declared to be thrown",
+    "[ERROR] -> [Help 1]",
+    "[ERROR] ",
+    "[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.",
+    "[ERROR] Re-run Maven using the -X switch to enable full debug logging.",
+    "[ERROR] ",
+    "[ERROR] For more information about the errors and possible solutions, please read the following articles:",
+    "[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schema": "S116_EXTENSION_COVERAGE",
+  "unchanged_prefix": {
+    "commit": "05a23dc7e80d8445b23b8012e816d01877f86abd",
+    "path": "docs/audit/session116/SESSION116_COVERAGE.json",
+    "sha256": "1c697e700cdcd7b9883eb203fd31a28e923a515629db946a742ffa7d8a5b9772"
+  },
+  "all_original_assertions": "original144 + predecessor137/168/180 accessible through frozen prefix",
+  "new_task_range": [
+    "T9962",
+    "T9985"
+  ],
+  "new_issues": [
+    {
+      "issue": "realGSM-versus-compactSU5",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "Session116RealGauge",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    },
+    {
+      "issue": "actual-transported-Gram-not-orthonormal-target",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "Session116RealGauge",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    },
+    {
+      "issue": "full133-factored-group-and-Z6",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "Session116RealGauge",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    },
+    {
+      "issue": "source-real96-not-physicalU",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "Session116RealGauge",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    },
+    {
+      "issue": "local-volume-character",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "Session116RealGauge",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    },
+    {
+      "issue": "actual-conjugate-tail-parent",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "Session116EquippedBridge",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    },
+    {
+      "issue": "unique-real-versus-Fock-completion",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "Session116EquippedBridge",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    },
+    {
+      "issue": "actual-Frame-arrow-not-nativeP7",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "Session116EquippedBridge",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    },
+    {
+      "issue": "same-carrier-kinetic-current-not-sourceDirac",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "Session116FermionForms",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    },
+    {
+      "issue": "source-versus-D7-reality",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "Session116FermionForms",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    },
+    {
+      "issue": "exact-reality-intersection-no-prescribed-rank",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "Session116FermionForms",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    },
+    {
+      "issue": "tautological-J-real-pullback-not-selector",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "Session116FermionForms",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    },
+    {
+      "issue": "no-physicalB-mirror-scalar-global-promotion",
+      "proof": "SESSION116_CONTINUATION_PROOFS.md",
+      "implementation": "all",
+      "control": "Session116ContinuationTest and independent116_continuation.py",
+      "status": "D0_SCOPED_ACCEPTED_OR_EXPLICIT_BOUNDARY",
+      "result_reference": "SESSION116_CONTINUATION_PROOFS.md#8-d0-results-exact-obstructions-and-delivery-boundary"
+    }
+  ],
+  "shortcuts": {
+    "SC1": "compactSU5 bypassed for valid compactGSM; no new associative/E8 gate",
+    "SC2": "scoped no-new-selector lemma for an alreadyJ-real operator envelope, NOT physical independence",
+    "SC3": "real Cartan family-type evaluation, not source physicalU extraction",
+    "SC4": "actual compatibility kernels from two existing real structures/operators; no new authorized physical equation",
+    "SC5": "conditional same-carrier4D currents on supplied Spin background",
+    "SC6": "actual supplied-arrow linear squares telescope; NOT original-category coverage/fullP7",
+    "SC7": "actual derived source-reality pullback of old vector operators; not physical full-domain/mixed36 classification",
+    "SC8": "inherited action/anomaly theorem not replayed; no A_source",
+    "SC9": "real E7/GSM/family bridge continuation"
+  },
+  "full_S_proved": false,
+  "physical_family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "post_gate_annotation": true,
+  "verification": "VERIFICATION_S116_CONTINUATION.json",
+  "finite_extension_scope_accepted": true,
+  "complete_native_scope": false,
+  "original_subclaim_deltas": {
+    "T9937-T9938": "actual source-real compactGSM and group quotient now constructed; compactSU5 remains impossible in selectedA5",
+    "T9944-T9945": "actual S115 conjugate-tail completions and inverse bridge now constructed",
+    "T9947/T9954": "actual generated supplied-Frame linear real-arrow square; not canonical A5/Cartan or allP7",
+    "T9957": "conditional currents and exact reality/operator pullbacks now constructed; native physical domain remains open",
+    "T9959-T9960": "same-instance public path and focused new controls passed",
+    "T9837/T9840/T9843": "physical eligible-three/commonB remain unproved; decision UNRESOLVED_FAMILY_SELECTION"
+  }
+}

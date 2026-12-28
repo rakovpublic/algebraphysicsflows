@@ -1,0 +1,271 @@
+{
+  "schema": "S116_USER_REQUESTED_ARCHIVE_VERIFICATION_F",
+  "status": "PASS_FOCUSED_IMPLEMENTATION_NOT_FULL_SM_DERIVATION",
+  "user_authorization": "2026-12-28T07:55Z verify displayed unverified source ZIP",
+  "archive": {
+    "path": "../../../../Session 116 E7 adjoint family-carrier and D7 derivation audit/SESSION116_CONTINUATION2_UNVERIFIED_SOURCE_2cb71e5d.zip",
+    "sha256": "ef1378157e8e2316108bcfb612f30b24c1cc0ca648391f99de8ea9af79e0218f",
+    "matched_non_directory_files": 1715,
+    "crc_pass": true,
+    "commit": "2cb71e5d451a9f8a68246278fd4064298e09af64",
+    "statement": "All1715 non-directory archived files matched the clean owned working tree before any new verification-control/metadata additions; original ZIP unchanged."
+  },
+  "as_used_source_commit": "1203970605284b4607492d812eabcaf03995e9f6",
+  "freeze_commit": "a215aec0a6383023f86eafc3b38ec0db4e8bc59f",
+  "freeze_sha256": "c21e50ff82850ca37cded0ccf30703426782a43d4804d5b95f6c5648235147ea",
+  "as_used_roots": {
+    "groupimp/src/main/java": "2a0fcac7c41fe873d4cde86e2b8670566265df11",
+    "groupimp/src/test/java": "107e5a967894400499f5958e81daf3629bd4b9ac",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session116": "5e68e643b4fc11afa80403890a6e636466c9f3d4"
+  },
+  "current_request_counts": {
+    "Maven_invocations": 1,
+    "independent_invocations": 1,
+    "grouped_repairs": 0,
+    "F1_invoked": false,
+    "production_sources_compiled": 1174,
+    "test_sources_compiled": 426,
+    "Java_tests_executed": 5,
+    "Java_failures": 0,
+    "Java_errors": 0,
+    "Java_skips": 0,
+    "matrix_identities": 1086,
+    "matrix_entry_comparisons": 2919602,
+    "scalar_assertions": 107,
+    "semantic_binding_assertions": 59,
+    "independent_private_Java_claims": 0
+  },
+  "Java": {
+    "epoch": "F0",
+    "command": [
+      "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+      "-o",
+      "-B",
+      "--no-transfer-progress",
+      "-f",
+      "groupimp/pom.xml",
+      "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+      "-Ds101.build.directory=/tmp/s116-verify-F0",
+      "-DargLine=-Xmx1800m",
+      "-Dtest=Session116SpectralCliffordTest",
+      "-Ds116e.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/docs/audit/session116/continuation2/verificationF/F0/exports",
+      "test"
+    ],
+    "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned",
+    "start": "2026-12-28T08:01:40.006293+00:00",
+    "status": "PASS",
+    "freeze_sha256": "c21e50ff82850ca37cded0ccf30703426782a43d4804d5b95f6c5648235147ea",
+    "exit_code": 0,
+    "end": "2026-12-28T08:07:46.939639+00:00",
+    "elapsed_seconds": 366.9209644794464,
+    "summary": [
+      "[INFO] Compiling 1174 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-verify-F0/classes",
+      "[INFO] Compiling 426 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-verify-F0/test-classes",
+      "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 44.54 s -- in mathematics.jordan.Session116SpectralCliffordTest",
+      "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0",
+      "[INFO] BUILD SUCCESS"
+    ]
+  },
+  "independent": {
+    "status": "PASS",
+    "counts": {
+      "matrix_identities": 1086,
+      "matrix_entry_comparisons": 2919602,
+      "scalar_assertions": 107,
+      "semantic_binding_assertions": 59,
+      "independent_private_Java_claims": 0
+    },
+    "spectral_image_dimensions": [
+      96,
+      94,
+      66,
+      0,
+      94,
+      96
+    ],
+    "family_ranks": [
+      [
+        32,
+        32,
+        32
+      ],
+      [
+        32,
+        32,
+        30
+      ],
+      [
+        32,
+        32,
+        2
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        30,
+        32,
+        32
+      ],
+      [
+        32,
+        32,
+        32
+      ]
+    ],
+    "zero_polynomial_degrees": [
+      10,
+      6,
+      4,
+      0,
+      6,
+      12
+    ],
+    "nonzero_equipped_metric_defects": 10,
+    "actual_local_first_jet": true,
+    "physical_U_or_selector_proved": false,
+    "full_SM_proved": false,
+    "scope": "new ad(h) on complete133 matched basis plus full-support probes; changed Clifford comparison and factored conditional first-jet equations; no old Lie census or private Java identity claims",
+    "elapsed_seconds": 6.393578290939331,
+    "freeze_sha256": "c21e50ff82850ca37cded0ccf30703426782a43d4804d5b95f6c5648235147ea"
+  },
+  "selected_methods": [
+    {
+      "method": "aActualAdjointSpectralImagesAndAllStrata",
+      "seconds": "40.436"
+    },
+    {
+      "method": "bSourceCompatibleCliffordAndBothMetrics",
+      "seconds": "2.127"
+    },
+    {
+      "method": "cConditionalFirstJetDiracAndReality",
+      "seconds": "0.027"
+    },
+    {
+      "method": "dInhomogeneousLocalGaugeCovariance",
+      "seconds": "0.013"
+    },
+    {
+      "method": "eActualParentsPublicDiscoveryAndExport",
+      "seconds": "1.878"
+    }
+  ],
+  "verification_scope": [
+    "Actual ad(h) on all133 matched basis matrices at six Cartan representatives, with full-support probe images/polynomial projectors/partial inverses",
+    "Zero/regular/repeated/one-zero Cartan rank cases and frequency collisions; source reality/HS orthogonality and actual nontrivial Weyl covariance",
+    "Actual changed source-compatible Clifford comparison, complete internal Clifford equations and factored14D actions",
+    "Separate positive Gram metric/source antiunitarity/GSM invariance and retained original equipped-metric defects",
+    "Factored same-parent local first-jet Dirac output, source reality, inhomogeneous local infinitesimal gauge covariance and kinetic pairing",
+    "Java-only actual owner/graph/discovery, foreign-parent/malformed/chirality/defensive-copy controls"
+  ],
+  "confirmed_results": {
+    "spectral_image_dimensions": [
+      96,
+      94,
+      66,
+      0,
+      94,
+      96
+    ],
+    "family_ranks": [
+      [
+        32,
+        32,
+        32
+      ],
+      [
+        32,
+        32,
+        30
+      ],
+      [
+        32,
+        32,
+        2
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        30,
+        32,
+        32
+      ],
+      [
+        32,
+        32,
+        32
+      ]
+    ],
+    "zero_polynomial_degrees": [
+      10,
+      6,
+      4,
+      0,
+      6,
+      12
+    ],
+    "actual_local_first_jet": true,
+    "new_Gram_metric_Clifford_compatibility": "PASS",
+    "original_equipped_metric_Clifford_compatibility": false,
+    "nonzero_original_equipped_metric_defects": 10,
+    "metric_interpretation": "All10 defects are nonzero for the exact original equipped pullback and transported Clifford matrices. Tests check their faithful retention, NOT that they vanish. The distinct new positive Gram metric passes; no physical metric choice is adopted."
+  },
+  "private_identity_scope": {
+    "independent_private_Java_claims": 0,
+    "Java": "same-owner public flow/discovery and exact parent-negative assertions executed in selected cohort"
+  },
+  "implementation_test_math_driver_changes_from_archived_source": false,
+  "new_files_before_F0": "verification runner, authorization and freeze only",
+  "historical_failures": "Earlier E0/E1 test-compilation/missing-export failures remain immutable. They are not rewritten as passes or pooled into this request. PriorD0 counts are not credited.",
+  "post_gate_annotations": "Only metadata/ledger additions after F0. As-used file hashes and original document bytes resolve through12039706 plus freezea215aec0. No rerun against annotated ledger bytes.",
+  "new_software_obligations_accepted": "Existing T10006 verification plus stated T10004/T10005 controls; next task remainsT10008,190 S116 obligations",
+  "analytical_only_not_a_new_runtime_classification": [
+    "General rank-stratum theorem follows from matched decomposition and explicit polynomial; finite representative checks are not enumeration of all real lambda",
+    "Full-generation-SU3 six-singlet obstruction retains its analytic proof; no new global subgroup census"
+  ],
+  "not_run": [
+    "predecessor/full suites and old Lie/branching census cohorts",
+    "CI",
+    "push",
+    "native physical/domain/global/source-action conclusions not supplied by inputs"
+  ],
+  "new_native_inputs": [],
+  "new_author_adoptions": [],
+  "AD238_used": false,
+  "physical_family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "physical_U_t_eligibility_or_commonB_proved": false,
+  "full_SM_proved": false,
+  "new_complete_S_E_proved": false,
+  "original_AD150_fullP7_AD229_elimination": "unchanged; original fullP7 remains15:0/DNT",
+  "capacity": {
+    "documented_nonhidden_nonapp": 13913,
+    "build": "/tmp/s116-verify-F0",
+    "user_folders_packed_or_deleted": []
+  },
+  "certificate": {
+    "workspace_path": "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/docs/audit/session116/continuation2/verificationF/F0/exports/S116_SPECTRAL_CLIFFORD_MAPS.json",
+    "delivered_filename": "SESSION116_F0_MATRIX_CERTIFICATES.json",
+    "sha256": "e6346ea98ca0efa1b8215fb9d88e479e12fa67ef2af6fa0798f71b1205a29bd9",
+    "bytes": 921073
+  },
+  "receipt_bindings": {
+    "F0/INDEPENDENT_LAUNCH.json": "b32f73bc23b4d88f6b59df64132f5db62d1138645d8d7fe257e4fdbee056b4b2",
+    "F0/INDEPENDENT_RECEIPT.json": "f9642015255b3a493536ba3af1c4325c7c6e76f67975b04aa817cc35d8f5a59e",
+    "F0/JAVA_RECEIPT.json": "e47960ba1e32614b4a311f964e74abb512644cbe3a3f1ae01b7188ac82a53ad4",
+    "F0/PAIR_COMPLETE.json": "94bb2ee411fcab4d80337ce1a208c4558e1e063712feb5eb6d7c62627d3a8494",
+    "F0/exports/S116_SPECTRAL_CLIFFORD_MAPS.json": "e6346ea98ca0efa1b8215fb9d88e479e12fa67ef2af6fa0798f71b1205a29bd9"
+  },
+  "new_derived_provenance_runtime_update": {
+    "S116:D47": "accepted relative adjoint spectral maps/strata at stated scope",
+    "S116:D48": "accepted changed comparison/new Gram metric; original equipped-metric incompatibility retained",
+    "S116:D49": "accepted conditional local first-jet/gauge variation maps, not native D_CDT/action"
+  },
+  "nextunused": "T10008"
+}

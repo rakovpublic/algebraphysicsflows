@@ -1,0 +1,84 @@
+{
+  "epoch": "S116_EXTENSION_D0",
+  "new_mandate": "2026-12-28T06:06Z",
+  "source_commit": "809280621773ff5dac0433f1da3f6aa098037d86",
+  "source_tree": "d23f4bc18f25e044d363deee6563435c4d27e320",
+  "files": {
+    "docs/audit/session116/AUTHOR_DECISIONS_S116_EXECUTION.json": "1446f0a854a72889dc4d69242cab0a7b12b3fe6d773949504fe5595c2704f8c4",
+    "docs/audit/session116/C1/exports/S116_MAPS.json": "03e048ec2576e78be83cba5c54862170a543eb06c8e515842b80eb00b5c7c43f",
+    "docs/audit/session116/SESSION116_COVERAGE.json": "1c697e700cdcd7b9883eb203fd31a28e923a515629db946a742ffa7d8a5b9772",
+    "docs/audit/session116/SESSION116_INPUT_PROVENANCE.json": "292555bbbc511d523d35648373977f90101ba3aefe2c8f1d0f101aa5678a5e3f",
+    "docs/audit/session116/SESSION116_TASK_LEDGER.json": "6691001c6e067eba3dba01a00952c69a0f6d3cb541d4acf6bd309c4436677b4b",
+    "docs/audit/session116/VERIFICATION_S116.json": "35d028ac1c913c69ce48d56d15167435bc8c2e5f8897964492828ee85b03dcf2",
+    "docs/audit/session116/continuation/AUTHOR_DECISIONS_S116_CONTINUATION.json": "d9724bd0d65da13fdc8b968c644082db55e1aeb54a4637c127a711b01fc854ae",
+    "docs/audit/session116/continuation/SESSION116_CONTINUATION_PROOFS.md": "3564afd38c1b77a321d621af5f7f62841845281b9f457cb6e5ef28d99b3aa08d",
+    "docs/audit/session116/continuation/SESSION116_COVERAGE_CONTINUATION.json": "88794b8213cc111d3e8797901c80ceb29209c9f93e981f4090a636b11e2468af",
+    "docs/audit/session116/continuation/SESSION116_HANDOFF_CONTINUATION.md": "90c0e3e6bd31f7be614bccfea1e7f4a7a5d5df6d2e7eadd02207196a826aa5f5",
+    "docs/audit/session116/continuation/SESSION116_INPUT_PROVENANCE_CONTINUATION.json": "0973b22bfa9549204ac337a57b6ec7b844f8936a77c8f4ebb1624f2f11022938",
+    "docs/audit/session116/continuation/SESSION116_INPUT_PROVENANCE_CONTINUATION.md": "64e5d23f21f43f7d48590669e40296e3386ee77da5a011cefa49423d09f93201",
+    "docs/audit/session116/continuation/SESSION116_TASK_LEDGER_CONTINUATION.json": "cde91ce240e99241879bfa7f06ec859317945266dd770e818be34b8f9b0bcc18",
+    "docs/audit/session116/continuation/VERIFICATION_S116_CONTINUATION.json": "0a9f39ddc8a81b3aa36c522af5835808045927a559c845ad5a668ed2a6efe61a",
+    "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession116Operations.java": "31ce2b3bde2df537b9367e19a0a8f23a1f6bde33d6d85873682ad1d40d7eff1a",
+    "groupimp/src/main/java/mathematics/jordan/Qi.java": "71bc7ef7447ed1977e1e7ab765953940d13306e07c5eff302be79e2a95c11272",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "3c5dfa565afaebcbf2582726b5414f340260641ca4edb87f1a20df5ed21616fc",
+    "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java": "bba1dea16fa8b35acf31142e97ef1b147cd2803f76b1a8092e4ba33f93452309",
+    "groupimp/src/main/java/mathematics/jordan/Session113Lorentz.java": "fd2ed8fe81d40a4bf3af0ddceeb77c4946fe340f9b4275849c2d5ff7bb99c304",
+    "groupimp/src/main/java/mathematics/jordan/Session115EquippedPairTail.java": "e486cd8da90c73713d64a9d6276047a5b7a8e893428a4ed71530525eba6879c9",
+    "groupimp/src/main/java/mathematics/jordan/Session115PairTransport.java": "9e697823c877f8719bba527a49344ecdea477cebb15333e2116fc7aa17d8c1a0",
+    "groupimp/src/main/java/mathematics/jordan/Session116Adjoint.java": "889b661bbce2f97aadb1f426db9d9d760753a16978136a499f9147ea09c655b9",
+    "groupimp/src/main/java/mathematics/jordan/Session116D7.java": "3e267d30003f562b54a19b0f78fbca7183617210c6ef0ada8b9d102dc9267c4f",
+    "groupimp/src/main/java/mathematics/jordan/Session116EquippedBridge.java": "a3fb2b3594a8564a2f82ef025df779d0353a1b17dd3ddc151afc807e10c07d6f",
+    "groupimp/src/main/java/mathematics/jordan/Session116FermionForms.java": "20eb7e0172c2da5741a76b4dba1ae77812123d6fc1459a46a3ad2c688b1fb324",
+    "groupimp/src/main/java/mathematics/jordan/Session116Fock.java": "ea05fff6d53419c877f71029427ac04e9c41393363b672ba4b5be032af695a72",
+    "groupimp/src/main/java/mathematics/jordan/Session116RealGauge.java": "573ed34ecc0fef39393c5ed19d25f2d2d01e98da8262e6972b90554f71ecc1e5",
+    "groupimp/src/test/java/mathematics/jordan/Session111SourceInteractionTest.java": "095bedb3cafe485d04fb558f1fb7e1719a65b2c88e9564152ffef2c1dc87b820",
+    "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "a8e689f05bf8445946a068f16bc0cac474f5c46153529a3c978864060c35cc26",
+    "groupimp/src/test/java/mathematics/jordan/Session115ContinuationTest.java": "374a3253cb86f48c154dbad3ca4206eb83a234bc4ede594fee8e1a0b449b2e5e",
+    "groupimp/src/test/java/mathematics/jordan/Session116ContinuationTest.java": "6cc4ceaf39323c5be301923b21316b1819bedea8f1eea2392a62822dd2874c19",
+    "tools/session116/independent116_continuation.py": "521d77f636b70b425362328688a1ecae392bc09100be2e91f55824b9ee3e7345",
+    "tools/session116/launch116_continuation.py": "6742839b8416e6da59746126b9fb4799220c5d67d01aac5e6b8c93d232f68c27"
+  },
+  "authority_files": [
+    {
+      "path": "../../../../../uploads/Synthesis_v3_9_EN(3).docx",
+      "sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6"
+    },
+    {
+      "path": "../../../../../uploads/CCDR_v7_10_EN(1).docx",
+      "sha256": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb"
+    },
+    {
+      "path": "../../../../CCDR Standard Model derivation audit/SESSION116_FINAL_PUSH_PROMPT_SOL61_V2.md",
+      "sha256": "daae644971440a237fde7c2afdc5b33cb9eaeecf877807794e4d03d9dc79cb69"
+    },
+    {
+      "path": "../../../../CCDR Standard Model derivation audit/AUTHOR_DECISIONS_S116.json",
+      "sha256": "012efbc16bfbcba5c7427bb06e00a9b82a8a6b39ddf56921aeaf6846170dc162"
+    }
+  ],
+  "previous_A5_export": "docs/audit/session116/C1/exports/S116_MAPS.json",
+  "roots": {
+    "groupimp/src/main/java": "848ff568ed84347228a1751265bc6e638eab678d",
+    "groupimp/src/test/java": "67fe3b89dc5ac75fac565dd893cec5904811618c",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session116": "e9c5980e1b0e71b3dfba2a3e2ea423ded7243f67"
+  },
+  "selected_class": "Session116ContinuationTest",
+  "selected_methods": [
+    "aActualSourceRealGaugeAndCompleteRealCarrier",
+    "bActualConjugatePartnerBridgeAndSuppliedArrow",
+    "cSameFamilyCurrentsRealityAndActualOperatorPullbacks",
+    "dExactParentsSignsAndNormalDiscovery"
+  ],
+  "new_maven_launches_before_freeze": 0,
+  "new_independent_launches_before_freeze": 0,
+  "new_grouped_repair_allowance": 1,
+  "prior_C0_C1": "immutable exhausted previous assignment, not pooled as fresh acceptance",
+  "capacity_nonhidden_nonapp": 13895,
+  "capacity_tool_caveat": "workspace count truncated over hidden git entries; direct count pruned dot folders/apps according to documented rule",
+  "build_location": "/tmp/s116-extension-maven-D0",
+  "static_review": "exact declarations/callers/parents/variance/registration reviewed; cached diff checked; no compile/class loading or checker run during construction",
+  "new_native_inputs": [],
+  "physical_decision": "UNRESOLVED_FAMILY_SELECTION"
+}

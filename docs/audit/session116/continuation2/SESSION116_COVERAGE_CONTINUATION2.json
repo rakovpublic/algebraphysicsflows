@@ -1,0 +1,54 @@
+{
+  "immutable_prefix": {
+    "commit": "f3e7336350e0a07522a06d4d47a4b8906f4c8b46",
+    "path": "docs/audit/session116/continuation/SESSION116_COVERAGE_CONTINUATION.json",
+    "sha256": "fde6a3b2005e196a0b5a00cbea49cae2deacd746ab9a8e420f496a660f26807b"
+  },
+  "task_ids": [
+    "T9986",
+    "T9987",
+    "T9988",
+    "T9989",
+    "T9990",
+    "T9991",
+    "T9992",
+    "T9993",
+    "T9994",
+    "T9995",
+    "T9996",
+    "T9997",
+    "T9998",
+    "T9999",
+    "T10000",
+    "T10001",
+    "T10002",
+    "T10003",
+    "T10004",
+    "T10005",
+    "T10006",
+    "T10007"
+  ],
+  "new_finite_maps": [
+    "actual raw-adjoint ad(h)/image/kernel/pseudoinverse, not physical raw-source U",
+    "rank96/94/66/0 strata and frequency collision handling",
+    "actual source-compatible Clifford transport and both metrics",
+    "actual factored local first-jet covariant operator and inhomogeneous variation"
+  ],
+  "reconciled_earlier_gaps": {
+    "adjoint_operator_image": "implemented as choice-relative actual source-adjoint map, not raw cochain physical identification; written implementation/analytic scope ONLY, not runtime accepted",
+    "fixed_source_D7_comparison": "old zero intersection retained; new changed comparison explicitly implemented; written implementation/analytic scope ONLY, not runtime accepted",
+    "current_only_local_kinetic": "actual local first-jet operator now implemented; global D_CDT/domain unproved; written implementation/analytic scope ONLY, not runtime accepted"
+  },
+  "full_native_scope": false,
+  "family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "execution": "IMPLEMENTED_UNVERIFIED; E0/E1_TEST_COMPILATION_FAILURES",
+  "post_gate_annotation": true,
+  "new_finite_slice_verified": false,
+  "unexecuted_controls": [
+    "aActualAdjointSpectralImagesAndAllStrata",
+    "bSourceCompatibleCliffordAndBothMetrics",
+    "cConditionalFirstJetDiracAndReality",
+    "dInhomogeneousLocalGaugeCovariance",
+    "eActualParentsPublicDiscoveryAndExport"
+  ]
+}

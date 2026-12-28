@@ -1,0 +1,177 @@
+{
+  "schema": "S116_EXTENDED_MANDATE_FINAL_VERIFICATION",
+  "status": "PASS_FOR_NEW_REAL_GAUGE_BRIDGE_FORMS_SLICE_NOT_FULL_SM_DERIVATION",
+  "mandate_time": "2026-12-28T06:06Z",
+  "entry_commit": "05a23dc7e80d8445b23b8012e816d01877f86abd",
+  "as_used_source_commit": "809280621773ff5dac0433f1da3f6aa098037d86",
+  "freeze_commit": "ed088c3c",
+  "freeze": {
+    "path": "docs/audit/session116/continuation/FREEZE_S116_EXTENSION_D0.json",
+    "sha256": "77daf53c2dd866232fac48ca98958950ba3a39470ed1df022e01fb8f182cb954"
+  },
+  "as_used_roots": {
+    "groupimp/src/main/java": "848ff568ed84347228a1751265bc6e638eab678d",
+    "groupimp/src/test/java": "67fe3b89dc5ac75fac565dd893cec5904811618c",
+    "groupimp/src/test/resources": "3921f0f4c60db97530449731a1677e5f794c4dce",
+    "tools/session116": "e9c5980e1b0e71b3dfba2a3e2ea423ded7243f67"
+  },
+  "new_maven_launches": 1,
+  "new_independent_launches": 1,
+  "new_grouped_repairs": 0,
+  "D1_invoked": false,
+  "Java": {
+    "epoch": "D0",
+    "command": [
+      "/tmp/ccdr-java-toolchain/maven/bin/mvn",
+      "-o",
+      "-B",
+      "--no-transfer-progress",
+      "-f",
+      "groupimp/pom.xml",
+      "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+      "-Ds101.build.directory=/tmp/s116-extension-maven-D0",
+      "-DargLine=-Xmx1800m",
+      "-Dtest=Session116ContinuationTest",
+      "-Ds116c.exports=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned/docs/audit/session116/continuation/D0/exports",
+      "test"
+    ],
+    "cwd": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session116-sol61-owned",
+    "start": "2026-12-28T06:32:34.921943+00:00",
+    "status": "PASS",
+    "freeze_sha256": "77daf53c2dd866232fac48ca98958950ba3a39470ed1df022e01fb8f182cb954",
+    "exit_code": 0,
+    "end": "2026-12-28T06:41:57.763490+00:00",
+    "elapsed_seconds": 562.8046910762787,
+    "summary": [
+      "[INFO] Compiling 1172 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-extension-maven-D0/classes",
+      "[INFO] Compiling 425 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s116-extension-maven-D0/test-classes",
+      "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 49.19 s -- in mathematics.jordan.Session116ContinuationTest",
+      "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0",
+      "[INFO] BUILD SUCCESS"
+    ]
+  },
+  "independent": {
+    "status": "PASS",
+    "counts": {
+      "matrix_identities": 540,
+      "matrix_entry_comparisons": 1479810,
+      "scalar_assertions": 1056,
+      "semantic_binding_assertions": 41,
+      "independent_private_Java_claims": 0
+    },
+    "derived_dimensions": {
+      "source_real_family_carrier": 96,
+      "simultaneous_even_complex": 0,
+      "simultaneous_odd_complex": 0,
+      "simultaneous_total_half_real": 0,
+      "source_completion_real_coefficients": 20,
+      "fock_completion_real_coefficients": 0
+    },
+    "scope": "new real gauge/source32/equipped/arrow/current/reality/operator equations only; old A5 used as matched immutable input",
+    "not_proved": [
+      "physical eligibility/U/t/commonB",
+      "source-selected Cartan or compact SU5",
+      "native physical Weyl/statistics/mirrors/scalar exclusivity or allP7",
+      "private Java identity/discovery"
+    ],
+    "elapsed_seconds": 12.203608274459839,
+    "freeze_sha256": "77daf53c2dd866232fac48ca98958950ba3a39470ed1df022e01fb8f182cb954"
+  },
+  "selected_methods": [
+    {
+      "method": "aActualSourceRealGaugeAndCompleteRealCarrier",
+      "seconds": "43.686"
+    },
+    {
+      "method": "bActualConjugatePartnerBridgeAndSuppliedArrow",
+      "seconds": "2.042"
+    },
+    {
+      "method": "cSameFamilyCurrentsRealityAndActualOperatorPullbacks",
+      "seconds": "0.277"
+    },
+    {
+      "method": "dExactParentsSignsAndNormalDiscovery",
+      "seconds": "3.131"
+    }
+  ],
+  "counts": {
+    "production_sources_compiled": 1172,
+    "test_sources_compiled_not_executed_count": 425,
+    "Java_tests": 4,
+    "Java_failures": 0,
+    "Java_errors": 0,
+    "Java_skips": 0,
+    "matrix_identities": 540,
+    "matrix_entry_comparisons": 1479810,
+    "scalar_assertions": 1056,
+    "semantic_binding_assertions": 41,
+    "independent_private_Java_claims": 0
+  },
+  "mathematical_results": {
+    "source_real_compact_GSM_subgroup": true,
+    "exact_GSM_Z6_kernel": "matched group representation with explicit full133 factored action and proof",
+    "compact_SU5_in_selected_A5": "obstructed for matched5+1 restriction; does not obstruct the compact GSM subgroup",
+    "real_Cartan_family_type_carrier": "96real =3 copies of complex16, relative to A5/Cartan/pair/line choices",
+    "actual_S115_tail_bridge": "two distinct explicit Fock/source-real completions of the same even inclusion; unique source-real completion derived",
+    "generated_supplied_Frame_arrow_reality_square": true,
+    "conditional_4D_current_coefficients": true,
+    "fixed_comparison_dimensions": {
+      "source_real_family_carrier": 96,
+      "simultaneous_even_complex": 0,
+      "simultaneous_odd_complex": 0,
+      "simultaneous_total_half_real": 0,
+      "source_completion_real_coefficients": 20,
+      "fock_completion_real_coefficients": 0
+    },
+    "operator_coefficient_domain": "REAL LINEAR SPAN of20 existing one-family amplitude columns, not physical independent-field/copy admission",
+    "no_new_selector_lemma": "source-real completion carries the entire J-real20-dimensional envelope; new reality compatibility is automatic",
+    "fixed_obstruction_scope": "zero common source/D7 fixed space and zero Fock-completion coefficient kernel refer to the exact fixed maps/normalizations, not to all possible comparison isomorphisms"
+  },
+  "Java_only": [
+    "same-instance normal public discovery/transfer and owner checks",
+    "actual parent identity, private constructors, foreign-parent negatives and defensive copies"
+  ],
+  "independent_private_Java_identity_claims": 0,
+  "theorem_strength": "choice-relative source-real S_alg and conditional same-carrier forms/comparisons; inherited SP1/C/A_allowed unchanged, A_source unproved",
+  "planned_finite_extension_slice_implemented": true,
+  "complete_original_S116_scope_implemented": false,
+  "physical_family_decision": "UNRESOLVED_FAMILY_SELECTION",
+  "physical_U_t_eligibility_constructed": false,
+  "physical_eligible_rank_three_proved": false,
+  "source_selected_common_B_proved": false,
+  "physical_gauge_law_or_Weyl_mirror_scalar_global_selection_proved": false,
+  "eligibility_preserving_physical_independence_proved": false,
+  "full_S_proved": false,
+  "new_complete_S_E_proved": false,
+  "original_statuses": {
+    "AD150": "12n<=rank<=24n<32n retained for original fixed(A,J),n>0",
+    "fullP7": "NOT_REPAIRED;15:0/DNT retained",
+    "AD229": "native induction unproved",
+    "completed_S_elimination": "unproved"
+  },
+  "unrun_scopes": [
+    "predecessor/full suites and old checker/census drivers",
+    "all native physical laws explicitly missing",
+    "general e1/A5/Cartan canonicity and full global/source-category coverage",
+    "CI",
+    "push"
+  ],
+  "parent_initialization": "existing fixture parents only, no predecessor @Test invocation; one cold cached FTS; second parent-stamped view for negative test reuses the same cached FTS",
+  "prior_C0_C1_evidence": "unchanged immutable previous assignment, not pooled as new acceptance",
+  "post_gate_annotation": "Current continuation proof/provenance/ledger/coverage/author/verification/handoff are annotations after D0. Their as-used versions are bound at source80928062; production/tests/driver/runner unchanged after freeze. No rerun against final annotated document bytes.",
+  "gate_output_bindings": {
+    "D0/INDEPENDENT_LAUNCH.json": "a15e3f241fb8bcdcae55f504a7b6c90e04cb6fe79dc56164ee02276f6cc3774c",
+    "D0/INDEPENDENT_RECEIPT.json": "49d14560087342640fd5b9321f5e77da973b98ba6ae3552a1d2e06ab1a494305",
+    "D0/JAVA_RECEIPT.json": "b64a4c773f5e0b453bd2221082c003c141a71cbc6cb39b360aa19bb4b838ee7f",
+    "D0/PAIR_COMPLETE.json": "d8e22b0407db9f2c0666f36989e77b8b7d1e3e5763bc9e6ebdf8841f8b5a7c5e",
+    "D0/exports/S116_CONTINUATION_MAPS.json": "fd0dbee03ceeb44e865fb13a9747560ab906194b90fd04b5ff538b16d8526f01"
+  },
+  "capacity": {
+    "documented_nonhidden_nonapp_count": 13895,
+    "build": "isolated /tmp",
+    "packed_or_deleted_user_folders": []
+  },
+  "new_native_inputs": [],
+  "nextunused": "T9986"
+}
