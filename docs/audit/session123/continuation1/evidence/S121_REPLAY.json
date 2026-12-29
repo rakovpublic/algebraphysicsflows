@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "schema": "S121_INDEPENDENT_EXACT_SAME_OBJECT_RECONSTRUCTION",
+  "counts": {
+    "matrix_equalities": 243,
+    "matrix_entries": 204639,
+    "scalar_assertions": 1301
+  },
+  "symmetry_cases": 8,
+  "anomaly_cases": 3,
+  "dimensions": [
+    {
+      "label": "joint_yukawa_rotating_scalars",
+      "dimension": 1,
+      "action_dimension": 25,
+      "center_dimension": 1,
+      "derived_dimension": 0,
+      "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+    },
+    {
+      "label": "anisotropic_potential_removes_continuous_rotation",
+      "dimension": 0,
+      "action_dimension": 24,
+      "center_dimension": 0,
+      "derived_dimension": 0,
+      "compact_certificate": "ZERO_ALGEBRA"
+    },
+    {
+      "label": "nonlocal_operator_diagonal_orthogonal",
+      "dimension": 3,
+      "action_dimension": 72,
+      "center_dimension": 0,
+      "derived_dimension": 3,
+      "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+    },
+    {
+      "label": "independent_real_planes",
+      "dimension": 4,
+      "action_dimension": 32,
+      "center_dimension": 4,
+      "derived_dimension": 0,
+      "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+    },
+    {
+      "label": "degenerate_pairing_and_kinetic_dilations",
+      "dimension": 5,
+      "action_dimension": 9,
+      "center_dimension": 5,
+      "derived_dimension": 0,
+      "compact_certificate": "NOT_CERTIFIED_BY_TRACE_FORM"
+    },
+    {
+      "label": "no_nonzero_compatible_generator",
+      "dimension": 0,
+      "action_dimension": 8,
+      "center_dimension": 0,
+      "derived_dimension": 0,
+      "compact_certificate": "ZERO_ALGEBRA"
+    },
+    {
+      "label": "profile_preserving_nonlocal_plane",
+      "dimension": 1,
+      "action_dimension": 32,
+      "center_dimension": 1,
+      "derived_dimension": 0,
+      "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+    },
+    {
+      "label": "same_profile_in_nonunitary_complex_frames",
+      "dimension": 1,
+      "action_dimension": 32,
+      "center_dimension": 1,
+      "derived_dimension": 0,
+      "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+    }
+  ],
+  "export_sha256": "427cb9cd41c375867e6ebb0765fe20e508891d218cdd71dfa942fe8da6e11c5d",
+  "scope": "Specified finite actions only; physical source, gauging, chirality, families, Higgs and global consistency remain unproved",
+  "finished_utc": "2026-12-29T16:07:52.641554+00:00"
+}

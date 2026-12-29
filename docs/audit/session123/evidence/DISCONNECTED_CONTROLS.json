@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "scope": "Independent exact disconnected adverse controls; not part of original 16 native configurations and not a claim the private Java native-source constructor was exercised on these inputs.",
+  "controls": [
+    {
+      "provenance": "TRIVIAL_WITNESS",
+      "source_masks": [
+        0,
+        3
+      ],
+      "gram_components": 2,
+      "ray_dimension": 13,
+      "point_dimension": 11,
+      "linear_kernel_dimension": 12,
+      "kernel_cubic_zero": true,
+      "common_scalar_character_on_entire_ray_algebra": false,
+      "conclusion": "Connected-Gram hypothesis is essential: greatest full trace-free algebra strictly exceeds point stabilizer here."
+    },
+    {
+      "provenance": "TRIVIAL_WITNESS",
+      "source_masks": [
+        0,
+        3,
+        5
+      ],
+      "gram_components": 3,
+      "native_cartan_coefficients": [
+        "0",
+        "0",
+        "3/2",
+        "-1/2",
+        "0"
+      ],
+      "source_phases": [
+        "1",
+        "1",
+        "-2"
+      ],
+      "full_Hom_dimension": 48,
+      "linear_trace": [
+        "0",
+        "0"
+      ],
+      "symmetrized_cubic_trace": [
+        "0",
+        "-192"
+      ],
+      "conclusion": "Vanishing full linear trace does not force vanishing cubic trace for disconnected source characters."
+    }
+  ],
+  "recipe": "docs/audit/session123/DISCONNECTED_CONTROLS.md",
+  "script_sha256": "cc83a95e3f5884b15049125ca6b2bb653468a187cc89d5a184133b3a1cf7b006"
+}

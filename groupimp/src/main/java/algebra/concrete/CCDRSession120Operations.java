@@ -10,6 +10,8 @@ import mathematics.jordan.Session121GradedAnomalies;
 import mathematics.jordan.Session122OverlapSource;
 import mathematics.jordan.Session122ConnectionWilson;
 import mathematics.jordan.Session122NativeIsotropy;
+import mathematics.jordan.Session123NativeCharacter;
+import mathematics.jordan.Session123NativeActionCompatibility;
 
 /** Minimal S120 full-coefficient action extension of the SAME initialized owner. */
 public final class CCDRSession120Operations {
@@ -39,6 +41,12 @@ public final class CCDRSession120Operations {
   public final Algebra<Session122NativeIsotropy.Arrow> nativeIsotropyArrows;
   public final Algebra<Session122NativeIsotropy.EdgeRequest> nativeEdgeInputs;
   public final Algebra<Session122NativeIsotropy.EdgeComparison> nativeEdges;
+  public final Algebra<Session123NativeCharacter.Result> nativeCharacterTraces;
+  public final Algebra<Session123NativeCharacter.Untwist> nativeCharacterUntwists;
+  public final Algebra<Session123NativeCharacter.GlobalKernel> nativeGlobalKernels;
+  public final Algebra<Session123NativeActionCompatibility.Request> nativeActionInputs;
+  public final Algebra<Session123NativeActionCompatibility.Result> nativeActionCompatibilities;
+  public final Algebra<Session123NativeActionCompatibility.RealCompletion> nativeRealCompletions;
   private Structural(ConcreteMathematics m){
    owner=m.localCarrierDescent;
    if(owner==null||owner.session115==null||owner.session115.session116==null||owner.session115.session116.session117==null||owner.session115.session116.session117.session118==null||owner.session115.session116.session117.session118.session119==null||owner.session115.session116.session117.session118.session119.session120!=null)
@@ -82,6 +90,19 @@ public final class CCDRSession120Operations {
    nativeEdgeInputs=owner.carrier("NativeEdgeIsotropyInputS122C2",Session122NativeIsotropy.EdgeRequest.class,"Existing actual A1 edge address, not selected charges or a gauge algebra",x->x!=null&&x.valid());
    nativeEdges=owner.carrier("NativeEdgeIsotropyComparisonS122C2",Session122NativeIsotropy.EdgeComparison.class,"Raw native rays versus orthogonalized and existing Peirce-trace marked pair; actual common embedding and failure defects",x->x!=null&&x.valid());
    owner.unary("native-edge-isotropy-s122-c2",nativeEdgeInputs,nativeEdges,true,Session122NativeIsotropy::compare);
+   nativeCharacterTraces=owner.carrier("NativeSourceCharacterTracesS123",Session123NativeCharacter.Result.class,"Actual full native Hom linear/cubic tensors and maximal linear-trace kernel; uniform Weyl interpretation conditional, no field deletion",x->x!=null&&x.valid());
+   owner.unary("native-source-character-traces-s123",nativeIsotropies,nativeCharacterTraces,true,Session123NativeCharacter::construct);
+   nativeCharacterUntwists=owner.carrier("NativeSourceCharacterUntwistS123",Session123NativeCharacter.Untwist.class,"Canonical native common-ray character twist recovering old left-only action; changes representation, not coordinate transport or physical adoption",x->x!=null&&x.valid());
+   owner.unary("native-source-character-untwist-s123",nativeCharacterTraces,nativeCharacterUntwists,true,Session123NativeCharacter::untwist);
+   nativeGlobalKernels=owner.carrier("NativeSourceGlobalKernelS123",Session123NativeCharacter.GlobalKernel.class,"Actual Clifford-volume certificate for full Hom global kernel versus faithful left-only half-spin; not physical group selection",x->x!=null&&x.valid());
+   owner.unary("native-source-global-kernel-s123",nativeIsotropies,nativeGlobalKernels,true,Session123NativeCharacter::globalKernel);
+   nativeActionInputs=owner.carrier("NativeActionCompatibilityInputS123C1",Session123NativeActionCompatibility.Request.class,"Identical native source plus supplied full action and explicit coefficient isomorphism; equipment remains conditional",x->x!=null&&x.valid());
+   nativeActionCompatibilities=owner.carrier("NativeActionCompatibilityS123C1",Session123NativeActionCompatibility.Result.class,"Full native/scalar joint compatibility through SAME S121 laws, exact profile bridge and global left-only real obstruction; not physical selection",x->x!=null&&x.valid());
+   owner.unary("native-action-compatibility-s123-c1",nativeActionInputs,nativeActionCompatibilities,true,Session123NativeActionCompatibility::construct);
+   nativeRealCompletions=owner.carrier("NativeAuxiliaryRealCompletionS123C1",Session123NativeActionCompatibility.RealCompletion.class,"Minimal auxiliary conjugate representation completion with both J squares; not added physical matter or anomaly repair",x->x!=null&&x.valid());
+   owner.unary("native-auxiliary-real-completion-s123-c1",nativeIsotropies,nativeRealCompletions,true,Session123NativeActionCompatibility::realCompletion);
+   owner.law("S123C1 uses one extracted S121 nine-law evaluator for unrestricted and native-restricted calculations. All real scalar mixing is retained. With local invertible J, every strict Hom-compatible native generator fixes every source vector, even without Gram connectivity: the full joint Hom kernel equals the left-only joint kernel intersected with all phase kernels. The native primitive nonreal center forbids a commuting anti-linear J on the whole left-only group. Its minimal conjugate completion is auxiliary only; no physical doubling or chirality/adoption is inferred.");
+   owner.law("S123 computes complete ungraded linear/cubic trace tensors on the SAME source Hom module through the existing S121 engine. A connected native Gram graph makes the common ray character intrinsic: the full Hom mixed-trace kernel is exactly the native point stabilizer, and all cubic tensors vanish there. Tensoring by that character canonically recovers the distinct existing left-only action; this is not a basis change or physical adoption. The full conjugation representation kills precisely the native Spin center, certified by the actual Clifford volume, whereas the left-only half-spin action is faithful. None of these claims selects physical chirality, field content, gauge group or family count.");
    owner.law("S122C2 consumes only actual native S118 seed labels and the existing Spin(10) representation. Labelled-ray isotropy equals native annihilator-projector isotropy; point stabilizers are the kernel of the computed phase characters, constant on native Gram components. The induced Hom(W,S+) action X C-C X_W differs from the existing left-only action and has trace -16 tr(X_W). Actual native arrows intertwine this action. The marked-pair algebra is compared as an embedded representation with actual raw-source isotropy, never identified from a matching dimension. None of these finite background stabilizers is adopted as the physical gauge algebra.");
    owner.law("S122C1 assembles the finite coefficient operator from the actual retained graph plus explicit local links/odd edge equipment, not an input full Wilson matrix. Positive edge metrics prove ker(L)=ker(B), identified with transported common cycle-holonomy fixed vectors. Parallel endomorphisms are the complete cycle commutant, not the physical gauge group; J/coframe/action/profile constraints remain distinct. The general Hermitian kernel square retains the noncommuting r[L,Q] term. Moving all equipment gives coordinate naturality, not adoption of a native transporter or dynamics.");
    owner.law("S122 evaluates and verifies the unique rational spectral-sign certificate of the actual full weighted-Hermitian Wilson kernel, reusing exact Hermitian inertia. It constructs the overlap, checks GW, computes the modified grading and actual kernel index, and returns the SAME S120 odd action with M dagger G D. Local coordinate naturality is not physical gauging. The auxiliary self-adjoint spectral double does not add physical fields or remove mirrors. The derived finite grading is not source-selected physical chirality. No family count, gauge algebra or physical source is supplied by an index.");

@@ -1,0 +1,30 @@
+{
+  "schema": "S123_OBJECT_LEVEL_PROVENANCE",
+  "repository": "https://github.com/rakovpublic/algebraphysicsflows",
+  "source_branch": "ccdr-derivation-audit",
+  "fetched_head": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+  "tree": "aee3aa8b77c2cbf9224b9aea8a140cc2ffa67e5b",
+  "objects": [
+    {"object": "native nonzero pure-spinor labels p_v", "provenance": "NATIVE", "source": "Session85Complex/Session86Selection/Session91Base; actual existing 16-object catalog", "physical_status": "not identified as complete physical spacetime or field configuration"},
+    {"object": "S+=Lambda-even C^5 and compact Spin(10) action", "provenance": "NATIVE", "source": "Session88Clifford.kS first 45 products; Session109SourceMultiplicity.Spinor with exact brackets and scalar Schur commutant", "physical_status": "native mathematical representation; physical Weyl/particle identification not supplied"},
+    {"object": "W, E and R", "provenance": "DERIVED", "source": "SAME Session118GeneratedSource.Result labels/span/spanRetraction", "physical_status": "source-generated seed rank, not physical family multiplicity"},
+    {"object": "point/ray/span stabilizer algebras, phase characters and induced Hom action", "provenance": "DERIVED", "source": "SAME Session122NativeIsotropy.Result", "physical_status": "finite native background data, not a physical gauging axiom"},
+    {"object": "full Hom linear/cubic tensors", "provenance": "DERIVED", "source": "Session121GradedAnomalies.HomTraces and Session123NativeCharacter.Result", "physical_status": "ungraded representation invariants; four-dimensional uniform complex-Weyl interpretation is conditional"},
+    {"object": "uniform complex-Weyl anomaly interpretation", "provenance": "READING", "source": "explicit conditional hypothesis in DERIVATION.md, not an operation input or physical adoption", "physical_status": "no actual physical chirality, Pfaffian normalization, inflow or global anomaly is derived"},
+    {"object": "greatest local-trace-free subalgebra for Gram-connected input", "provenance": "DERIVED", "source": "DERIVATION.md Theorem 3; actual full linear kernel and cubic tensor", "physical_status": "does not select the physical gauge algebra or delete fields"},
+    {"object": "cubic-only greatest vanishing-subalgebra criterion", "provenance": "DERIVED", "source": "Native compact Hermitian norm plus the SAME implemented complete Hom cubic formula; DERIVATION.md Theorem 3 corollary", "physical_status": "Conditional local cubic anomaly exclusion; no gravitational-source identification or physical gauging is assumed"},
+    {"object": "disconnected two- and three-ray adverse controls", "provenance": "TRIVIAL_WITNESS", "source": "Existing independent BIT Clifford model with native pure-spinor masks [0,3] and [0,3,5]; DISCONNECTED_CONTROLS.md", "physical_status": "Not extra original catalog members, physical configurations or a Java disconnected-native-constructor execution claim"},
+    {"object": "canonical common ray character and untwist", "provenance": "DERIVED", "source": "actual native phases; DERIVATION.md Theorems 4-5; native-source-character-untwist-s123", "physical_status": "a distinct representation, not a transported coordinate frame or author-selected physical coupling rule"},
+    {"object": "ordered Clifford volume and finite central actions", "provenance": "DERIVED", "source": "actual five disjoint existing Clifford pair products; independently rebuilt from ten bit-Clifford matrices", "physical_status": "native global representation certificate, not a physical global-group adoption"},
+    {"object": "full Hom kernel equal to native Spin center and left-only faithfulness", "provenance": "DERIVED", "source": "DERIVATION.md Theorem 6; faithful native half-spin and elementary-Hom scalar lemma", "physical_status": "effective group of specified mathematical action only"},
+    {"object": "untwist global non-descent/lift condition", "provenance": "DERIVED", "source": "nontrivial canonical character on the computed global kernel; DERIVATION.md Corollary 7", "physical_status": "Native Spin-level character already global; quotient-bundle untwist requires a lift only in the stated case. No topological lift-nonexistence or global anomaly theorem is asserted."}
+  ],
+  "new_physical_premises": [],
+  "new_author_adoptions": [],
+  "core_dynamics_modified": false,
+  "physical_rates_or_target_SM_data_used_as_production_inputs": false,
+  "inherited_authority": "AD224-237 retain effective S103/S120 scopes; AD238 unused; STRICT/AD94 governs; AD85 separate clause pending; P6 frozen",
+  "source_recovery_evidence": "SOURCE_RECOVERY.json",
+  "current_executable_source_binding": "VERIFICATION.json",
+  "all_historical_blob_contents_read": false
+}

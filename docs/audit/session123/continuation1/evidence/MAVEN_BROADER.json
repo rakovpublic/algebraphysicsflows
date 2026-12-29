@@ -1,0 +1,219 @@
+{
+  "status": "PASS",
+  "command": [
+    "mvn",
+    "-o",
+    "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+    "-Ds101.build.directory=/tmp/s123-build",
+    "-Dmaven.compiler.useIncrementalCompilation=false",
+    "-Dtest=Session115*Test,Session116*Test,Session117*Test,Session118*Test,Session119*Test,Session120*Test,Session121*Test,Session122*Test,Session123*Test,Session99CriticalDerivationTest,Session103IntrinsicSymmetryTest",
+    "-Ds109.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds110.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds111.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds112.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds113.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds114.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds114c.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds115.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds115c.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds115d.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds116.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds116c.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds116e.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds117.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds117c1.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds118.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds118c1.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds119.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds119.c1.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds119.c2.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds120.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds120.c1.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds121.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds122.exports=/tmp/s123-c1-broader-B0/exports",
+    "-Ds103.inputs=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/docs/audit/session103/inputs",
+    "-DargLine=-Xmx1800m",
+    "-Ds123c1.exports=/tmp/s123-c1-broader-B0/exports",
+    "surefire:test"
+  ],
+  "started_utc": "2026-12-29T16:03:30.676532+00:00",
+  "goal": "surefire:test",
+  "compilation_provenance": "Completed default Maven test lifecycle, /tmp/s123-c1-M0/receipt.json; same retained /tmp/s123-build",
+  "complete_Java_POM_map_reused_from_focused_gate": true,
+  "source_map_sha256": "cb53ad0587ba8d5252b2d143355ca7167c28dbc37df4a05e4a9e553034e9a780",
+  "scope": "Broader affected suite only; overlapping focused tests, not full module/CI",
+  "returncode": 0,
+  "timed_out": false,
+  "completed_classes": [
+    {
+      "class": "mathematics.jordan.Session103IntrinsicSymmetryTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session115ContinuationTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session115CoupledTransportTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session115TransportTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session116AdjointTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session116ContinuationTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session116SpectralCliffordTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session117FoldDescentTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session117SourceSelectionTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session118GeneratedSourceTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session118SourceDescentTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session119SourceDomainTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session119SourceFoldJetsTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session119VariationalDescentTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session120ContinuationTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session120SourceFermionActionTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session121ActionSymmetryTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session122ConnectionWilsonTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session122NativeIsotropyTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session122OverlapSourceTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session123NativeActionCompatibilityTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session123NativeCharacterTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "mathematics.jordan.Session99CriticalDerivationTest",
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "completed_totals": {
+    "tests": 137,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "elapsed_seconds": 455.10499161999905,
+  "finished_utc": "2026-12-29T16:11:05.789546+00:00",
+  "log_sha256": "5b008a53247ffae140a698503a66f73df72588287d9268ca4875ffac2c7accc9"
+}

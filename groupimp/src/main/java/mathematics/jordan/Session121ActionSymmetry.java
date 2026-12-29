@@ -23,21 +23,12 @@ public final class Session121ActionSymmetry {
   public final String compactTypeCertificate;
   private final RationalComplex[][] actionEquations,equations,actionBasis,basis,gram,center,derived;
   private final Map<String,RationalComplex[][]> laws;
-  private final List<RationalComplex[][]> hs,ds;
-  private final RationalComplex[][] real,metric,embedding,projector;
+  private final Session121ActionLaws evaluator;
   private final List<List<Integer>> potentialMonomials;
-  private final MultivariatePolynomial[][] potentialVariations;
   private final RationalComplex[][][] brackets;
   private Result(Session120ScalarActionRadical.Request p){
    parents=p;labels=p.base.labels;coefficientDimension=p.base.coefficientDimension;fieldDimension=labels*coefficientDimension;scalars=p.scalars;ambientDimension=2*labels*coefficientDimension*coefficientDimension+scalars*scalars;
-   hs=new ArrayList<>();ds=new ArrayList<>();List<Session120SourceFermionAction.Result> all=new ArrayList<>();all.add(p.base);all.addAll(p.interactions);
-   for(Session120SourceFermionAction.Result a:all){hs.add(Session120SingularFermionDescent.full(a,1));RationalComplex[][] d=Qi.zero(fieldDimension,fieldDimension);for(int v=0;v<labels;v++)for(int w=0;w<labels;w++)Session120SingularFermionDescent.put(d,v*coefficientDimension,w*coefficientDimension,a.parents.operator(v,w));ds.add(d);}
-   real=Qi.zero(fieldDimension,fieldDimension);metric=Qi.zero(fieldDimension,fieldDimension);embedding=Qi.zero(fieldDimension,p.base.profiles*coefficientDimension);RationalComplex[][] t=Qi.zero(p.base.profiles*coefficientDimension,fieldDimension),i=p.base.parents.source.parent.inclusion(),r=p.base.parents.source.parent.retraction();
-   for(int v=0;v<labels;v++){Session120SingularFermionDescent.put(real,v*coefficientDimension,v*coefficientDimension,p.base.parents.real(v));Session120SingularFermionDescent.put(metric,v*coefficientDimension,v*coefficientDimension,p.base.parents.metric(v));for(int a=0;a<p.base.profiles;a++){Session120SingularFermionDescent.put(embedding,v*coefficientDimension,a*coefficientDimension,Qi.scale(p.base.parents.frame(v),i[v][a]));Session120SingularFermionDescent.put(t,a*coefficientDimension,v*coefficientDimension,Qi.scale(Session107Effective.inverse(p.base.parents.frame(v)),r[a][v]));}}
-   projector=Qi.mul(embedding,t);
-   potentialVariations=new MultivariatePolynomial[scalars][scalars];TreeSet<List<Integer>> powers=new TreeSet<>((a,b)->{for(int j=0;j<a.size();j++){int c=Integer.compare(a.get(j),b.get(j));if(c!=0)return c;}return 0;});
-   for(int a=0;a<scalars;a++)for(int b=0;b<scalars;b++){potentialVariations[a][b]=p.potential.partials().get(a).multiply(MultivariatePolynomial.variable(scalars,b));powers.addAll(potentialVariations[a][b].coefficients().keySet());}
-   List<List<Integer>> mons=new ArrayList<>();for(List<Integer> key:powers)mons.add(Collections.unmodifiableList(new ArrayList<>(key)));potentialMonomials=Collections.unmodifiableList(mons);
+   evaluator=new Session121ActionLaws(p);potentialMonomials=evaluator.potentialMonomials();
    Map<String,RationalComplex[][]> raw=new LinkedHashMap<>();
    for(int c=0;c<ambientDimension;c++){
     RationalComplex[] u=Qi.unit(ambientDimension,c);Map<String,RationalComplex[]> defects=defects(unpackFields(u),unpackScalars(u));
@@ -65,14 +56,8 @@ public final class Session121ActionSymmetry {
   /** Ambient real coordinates: Re/Im of each local X entry, then real S. */
   public RationalComplex[][] unpackFields(RationalComplex[] u){need(u!=null&&u.length==ambientDimension,"all ambient real coordinates required");for(RationalComplex z:u)need(z!=null&&z.imaginary.signum()==0,"real Lie coordinates, not complexification");RationalComplex[][] x=Qi.zero(fieldDimension,fieldDimension);int k=0;for(int v=0;v<labels;v++)for(int i=0;i<coefficientDimension;i++)for(int j=0;j<coefficientDimension;j++){x[v*coefficientDimension+i][v*coefficientDimension+j]=new RationalComplex(u[k].real,u[k+1].real);k+=2;}return x;}
   public RationalComplex[][] unpackScalars(RationalComplex[] u){unpackFields(u);RationalComplex[][] s=Qi.zero(scalars,scalars);int k=2*labels*coefficientDimension*coefficientDimension;for(int i=0;i<scalars;i++)for(int j=0;j<scalars;j++)s[i][j]=u[k++];return s;}
-  public RationalComplex[] pack(RationalComplex[][] x,RationalComplex[][] s){Session107TensorLaws.shape(x,fieldDimension,fieldDimension);Session107TensorLaws.shape(s,scalars,scalars);need(Qi.isRational(s),"real scalar generators");for(int i=0;i<fieldDimension;i++)for(int j=0;j<fieldDimension;j++)need(i/coefficientDimension==j/coefficientDimension||Qi.isZero(x[i][j]),"actual block-local field generator, no off-block projection");RationalComplex[] u=Qi.zeros(ambientDimension);int k=0;for(int v=0;v<labels;v++)for(int i=0;i<coefficientDimension;i++)for(int j=0;j<coefficientDimension;j++){RationalComplex z=x[v*coefficientDimension+i][v*coefficientDimension+j];u[k++]=Qi.of(z.real);u[k++]=Qi.of(z.imaginary);}for(int i=0;i<scalars;i++)for(int j=0;j<scalars;j++)u[k++]=s[i][j];return u;}
-  public Map<String,RationalComplex[]> defects(RationalComplex[][] x,RationalComplex[][] s){pack(x,s);Map<String,RationalComplex[]> out=new LinkedHashMap<>();
-   out.put("odd-base",flat(Qi.add(Qi.mul(Qi.transpose(x),hs.get(0)),Qi.mul(hs.get(0),x))));List<RationalComplex[]> affine=new ArrayList<>(),ops=new ArrayList<>();
-   for(int b=0;b<scalars;b++){RationalComplex[][] h=Qi.add(Qi.mul(Qi.transpose(x),hs.get(b+1)),Qi.mul(hs.get(b+1),x)),d=Qi.commutator(ds.get(b+1),x);for(int a=0;a<scalars;a++){h=Qi.add(h,Qi.scale(hs.get(a+1),s[a][b]));d=Qi.add(d,Qi.scale(ds.get(a+1),s[a][b]));}affine.add(flat(h));ops.add(flat(d));}
-   out.put("odd-affine",concat(affine));out.put("scalar-kinetic",flat(Qi.add(Qi.mul(Qi.transpose(s),parents.kinetic()),Qi.mul(parents.kinetic(),s))));
-   RationalComplex[] pv=Qi.zeros(potentialMonomials.size());for(int i=0;i<potentialMonomials.size();i++)for(int a=0;a<scalars;a++)for(int b=0;b<scalars;b++)pv[i]=pv[i].add(s[a][b].multiply(Qi.of(potentialVariations[a][b].coefficients().getOrDefault(potentialMonomials.get(i),Rational.ZERO))));out.put("scalar-potential",pv);
-   out.put("operator-base",flat(Qi.commutator(ds.get(0),x)));out.put("operator-affine",concat(ops));out.put("real-structure",flat(Qi.sub(Qi.mul(real,Qi.conj(x)),Qi.mul(x,real))));out.put("pairing",flat(Qi.add(Qi.mul(Qi.adjoint(x),metric),Qi.mul(metric,x))));out.put("profile",flat(Qi.mul(Qi.sub(Qi.identity(fieldDimension),projector),Qi.mul(x,embedding))));return Collections.unmodifiableMap(out);
-  }
+  public RationalComplex[] pack(RationalComplex[][] x,RationalComplex[][] s){return evaluator.pack(x,s);}
+  public Map<String,RationalComplex[]> defects(RationalComplex[][] x,RationalComplex[][] s){return evaluator.defects(x,s);}
   public RationalComplex[][] fieldGenerator(int a){need(a>=0&&a<dimension,"actual derived basis index");return unpackFields(Qi.column(basis,a));}
   public RationalComplex[][] scalarGenerator(int a){need(a>=0&&a<dimension,"actual derived basis index");return unpackScalars(Qi.column(basis,a));}
   public RationalComplex[][] equations(){return Qi.copy(equations);}public RationalComplex[][] actionEquations(){return Qi.copy(actionEquations);}public RationalComplex[][] basis(){return Qi.copy(basis);}public RationalComplex[][] actionBasis(){return Qi.copy(actionBasis);}public RationalComplex[][] traceGram(){return Qi.copy(gram);}public RationalComplex[][] center(){return Qi.copy(center);}public RationalComplex[][] derived(){return Qi.copy(derived);}

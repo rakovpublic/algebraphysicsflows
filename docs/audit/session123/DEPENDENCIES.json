@@ -1,0 +1,36 @@
+{
+  "schema": "S123_ADAPTIVE_DEPENDENCY_GRAPH",
+  "physical_terminal_status": "UNRESOLVED_ACTUAL_SOURCE[PHYSICAL_GEOMETRY_WILSON_DOMAIN_FIELDS_J_GLOBAL_SOURCE_COMPARISON]",
+  "nodes": [
+    {"id": "native_labels_spin_seed", "state": "INHERITED_NATIVE_STRUCTURAL", "evidence": "Session109SourceMultiplicity/Session118GeneratedSource/Session122NativeIsotropy"},
+    {"id": "full_Hom_trace_filter", "state": "VERIFIED_NATIVE_STRUCTURAL", "task": "T15648", "depends_on": ["native_labels_spin_seed"], "scope": "All ungraded linear/cubic tensors; connected-Gram greatest CUBIC-only vanishing algebra by compactness, also greatest joint trace-free algebra; not physical Weyl selection"},
+    {"id": "canonical_common_character", "state": "VERIFIED_NATIVE_STRUCTURAL", "task": "T15649", "depends_on": ["native_labels_spin_seed", "full_Hom_trace_filter"], "scope": "Exact old-left-action recovery by character twist, not coordinate equivalence"},
+    {"id": "full_global_Hom_kernel", "state": "VERIFIED_NATIVE_STRUCTURAL", "task": "T15649", "depends_on": ["native_labels_spin_seed"], "scope": "G_ray divided by native Spin center; left action faithful; no physical group adoption"},
+    {"id": "global_untwist_lift", "state": "DERIVED_OBSTRUCTION_WITH_PRECISE_SCOPE", "task": "T15649", "depends_on": ["canonical_common_character", "full_global_Hom_kernel"], "scope": "Character is already global on the native Spin-level stabilizer. It does not descend through the effective Hom quotient. No theorem of bundle-lift nonexistence or missing supplied Spin-arrow lifts is asserted."},
+    {"id": "native_local_update", "state": "SOURCE_LAW_UNRESOLVED", "evidence": "UpdateLaw.nativeLaw=false; TransitionState.nativeTransition=false; CascadeState.nativeState=false; historical S90 BASE+COMM U0/U1 comparison", "scope": "Existing exact comparators and conditional spectral flags do not select the actual state/update type, native transition carrier or physical time; the core local sequential saturation invariant is unchanged"},
+    {"id": "physical_source_functor", "state": "UNRESOLVED", "depends_on": ["native_local_update"], "scope": "Actual geometry/carrier/physical fields/domain/J and source comparison; core remains assumed, not subjected to independent physics tests"},
+    {"id": "physical_representation_selection", "state": "UNRESOLVED", "depends_on": ["physical_source_functor", "full_Hom_trace_filter", "canonical_common_character"], "scope": "Which native action, background object and physical chirality; no automatic choice from local trace cancellation"},
+    {"id": "physical_global_realization", "state": "UNRESOLVED", "depends_on": ["physical_representation_selection", "global_untwist_lift"], "scope": "Selected physical global form, bundle/domain and global anomaly. A lift is additionally needed only if one keeps effective-Hom quotient bundles while using the untwist; native Spin-level realization is already global."},
+    {"id": "physical_family_scalar_Yukawa", "state": "UNRESOLVED", "depends_on": ["physical_source_functor", "physical_representation_selection"], "scope": "Eligibility and multiplicity, scalar/coupling image, neutrino masses; no finite-rank or trace substitution"},
+    {"id": "physical_operator_action_continuum", "state": "UNRESOLVED", "depends_on": ["physical_source_functor", "physical_global_realization", "physical_family_scalar_Yukawa"], "scope": "Existing finite S122 overlap/action remain conditional on equipment; no physical self-adjoint spectral action or continuum claim"},
+    {"id": "original_P7_atlas", "state": "UNREPAIRED 15:0 / DNT", "scope": "No component deletion or chart-copy repair"},
+    {"id": "original_AD150", "state": "NO_GO_SCOPED", "scope": "Original fixed-(A,J), n>0 proper central union projector; no D-inclusive or changed-carrier substitution"},
+    {"id": "native_AD229", "state": "UNPROVED", "scope": "No imported E8 base/successor/closure theorem"},
+    {"id": "completed_S_only_equipment", "state": "UNPROVED", "scope": "Native character normalization does not reconstruct physical metric/J/Wilson data"}
+  ],
+  "strategy_changes": [
+    {"discovery": "S122 already proves local native isotropy and marked/raw inequivalence", "change": "Do not rediscover a preferred gauge basis or charge table; attack the remaining source-action relation."},
+    {"discovery": "Connected Gram graph forces one common source character", "change": "Compute full Hom traces and prove the greatest trace-free algebra rather than check isolated anomaly samples. Compactness then strengthens this to the cubic-only criterion without a gravitational-source identification."},
+    {"discovery": "Unique trace-cancelling character twist recovers old left-only action", "change": "Classify it as a distinct native representation; do not call it coordinate transport or adopt it physically."},
+    {"discovery": "Conjugation kills the native Spin center while left-only is faithful", "change": "Promote the global lift condition; local trace repair cannot be called global consistency."},
+    {"discovery": "Current update/evolution classes explicitly retain comparator-only/native-input-missing states", "change": "Preserve these boundaries instead of fabricating a numerical local law; no repeated old transporter or AD150 escape experiment."}
+  ],
+  "smallest_common_remaining_source_questions": [
+    "Actual source/update-to-physical-field/domain functor with the authorized local sequential saturation mechanism.",
+    "Native physical representation/chirality selection and its relation to the proved conjugation/character-twisted alternatives.",
+    "Physical global realization/bundle/admissibility data for the selected action; quotient-bundle untwist needs a lift only in the specified non-descent case."
+  ],
+  "original_P7_specific_gates_preserved_separately": ["original_P7_atlas", "original_AD150", "native_AD229", "completed_S_only_equipment"],
+  "new_adoptions": [],
+  "P6_reopened": false
+}

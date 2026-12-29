@@ -1,0 +1,100 @@
+{
+  "status": "PASS_SCOPED_CONDITIONAL_STRUCTURAL_CONTINUATION",
+  "utc": "2026-12-29T16:11:45.663416+00:00",
+  "implementation_commit": "733a250cb0bab8a778ef065b7cf706c59b2f447c",
+  "tested_source_binding": "evidence/GIT_SOURCE_BINDING.json",
+  "toolchain": {
+    "Java": "Temurin17.0.21.1+2",
+    "Maven": "3.9.11",
+    "compiler_target": "1.8",
+    "Java8_runtime_tested": false
+  },
+  "Maven": {
+    "focused_default_lifecycle": {
+      "tests": {
+        "tests": 18,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "classes": 3,
+      "build_reuse_explicit": true,
+      "receipt": "evidence/MAVEN_FOCUSED.json"
+    },
+    "broader_standard_Surefire": {
+      "tests": {
+        "tests": 137,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "classes": 23,
+      "receipt": "evidence/MAVEN_BROADER.json"
+    },
+    "overlap_not_unique_sum": true,
+    "production_or_test_source_repairs": 0
+  },
+  "independent_new": {
+    "receipt": "evidence/INDEPENDENT_EXACT.json",
+    "execution": "evidence/INDEPENDENT_RUN.json",
+    "bridge_cases": 4,
+    "Fock_completions": 16,
+    "Spin_generator_squares_per_completion": 45,
+    "scalar_compensation_controls": 1,
+    "negative_controls_rejected": 12,
+    "legitimate_basis_changes_accepted": 1,
+    "dimensions": [
+      {
+        "label": "native_0",
+        "Hom_strict": 4,
+        "left_strict": 4,
+        "Hom_native": 4,
+        "left_native": 4
+      },
+      {
+        "label": "native_7",
+        "Hom_strict": 0,
+        "left_strict": 0,
+        "Hom_native": 0,
+        "left_native": 0
+      },
+      {
+        "label": "native_0_moving_frames",
+        "Hom_strict": 4,
+        "left_strict": 4,
+        "Hom_native": 4,
+        "left_native": 4
+      },
+      {
+        "label": "native_0_explicit_other_identification",
+        "Hom_strict": 4,
+        "left_strict": 4,
+        "Hom_native": 4,
+        "left_native": 4
+      }
+    ],
+    "failed_verifier_epochs": []
+  },
+  "shared_S121_replay": {
+    "symmetry_cases": 8,
+    "anomaly_cases": 3,
+    "receipt": "evidence/S121_REPLAY.json"
+  },
+  "prior_native_geometry_reuse": "Exact SHA-bound equality to previously independently verified complete source objects, not a fresh source-isotropy re-solve",
+  "original_obligations": 4096,
+  "inherited_references": 2207,
+  "new_full_original_physical_closures": 0,
+  "full_structural_SM_derived": false,
+  "explicit_exclusions": [
+    "native physical source/equipment selection",
+    "physical identification U derivation",
+    "physical chirality/family selection",
+    "physical fermion doubling or anomaly repair",
+    "minimal completion after forgetting global center",
+    "all original obligations executed",
+    "full-module/CI/Lean verification",
+    "clean-build or Java8-runtime validation",
+    "new author adoption",
+    "push"
+  ]
+}

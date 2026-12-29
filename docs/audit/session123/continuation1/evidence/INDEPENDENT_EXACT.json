@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "scope": "Full supplied-equipment native joint compatibility, exact same-parent bridge, global J obstruction and auxiliary minimal conjugate completion; no physical SM selection or field doubling",
+  "bridge_cases": 4,
+  "native_Fock_completions": 16,
+  "full_native_Fock_generator_squares_per_completion": 45,
+  "scalar_compensation_controls": 1,
+  "corruption_controls_rejected": [
+    "wrong_Hom_generator",
+    "wrong_left_generator",
+    "missing_J_law",
+    "wrong_J_equations",
+    "wrong_Hom_kernel",
+    "wrong_action_kernel",
+    "wrong_point_intersection",
+    "hide_global_J_obstruction",
+    "fake_no_extra_completion",
+    "wrong_real_square_matrix",
+    "dimension_only_Fock_identification",
+    "wrong_native_charge_conjugation"
+  ],
+  "legitimate_basis_changes_accepted": 1,
+  "positive_counts": {
+    "assertions": 1698,
+    "matrix_equalities": 1547,
+    "matrix_entries": 1828201
+  },
+  "previous_S121_control_counts": {
+    "matrix_equalities": 18,
+    "matrix_entries": 60372,
+    "scalar_assertions": 7
+  },
+  "prior_native_geometry_reuse": "Exact SHA-bound equality to previously independently verified complete source objects, not a fresh source-isotropy re-solve",
+  "prior_native_export_sha256": "5932bcd3e2db92e385fad01710dac8f4b30a6549096f572588a57a151405797b",
+  "export_sha256": "c710933fdf714a78cc8fe761d7bf6f4a43ec5d4ca2e3451a5a6f4458112d630a",
+  "universal_proof": "docs/audit/session123/continuation1/DERIVATION.md",
+  "utc": "2026-12-29T16:08:38.937406+00:00",
+  "dimensions": [
+    {
+      "label": "native_0",
+      "Hom_strict": 4,
+      "left_strict": 4,
+      "Hom_native": 4,
+      "left_native": 4
+    },
+    {
+      "label": "native_7",
+      "Hom_strict": 0,
+      "left_strict": 0,
+      "Hom_native": 0,
+      "left_native": 0
+    },
+    {
+      "label": "native_0_moving_frames",
+      "Hom_strict": 4,
+      "left_strict": 4,
+      "Hom_native": 4,
+      "left_native": 4
+    },
+    {
+      "label": "native_0_explicit_other_identification",
+      "Hom_strict": 4,
+      "left_strict": 4,
+      "Hom_native": 4,
+      "left_native": 4
+    }
+  ]
+}

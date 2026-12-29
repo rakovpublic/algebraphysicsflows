@@ -1,0 +1,1152 @@
+{
+  "schema": "S123_EXECUTED_SCOPED_VERIFICATION_WITH_COMPLETE_COMMITTED_SOURCE_BINDING",
+  "status": "PASS_SCOPED_COMPONENT_GATES",
+  "code_commit": "a24854b5c248c1853c7f026a8a32b83f9bd2f113",
+  "starting_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+  "utc": "2026-12-29T15:05:44.112502+00:00",
+  "acceptance": "Actual focused Maven PASS AND broader Maven Surefire PASS AND repaired exact native gate PASS AND S121 replay PASS AND independent adverse/compactness controls PASS AND complete committed-source binding PASS. No complete all-source workspace-wrapper PASS is claimed.",
+  "environment": {
+    "JAVA_HOME": "/tmp/ccdr-java-toolchain/jdk",
+    "Maven_bin": "/tmp/ccdr-java-toolchain/maven/bin",
+    "Maven_cache": "/tmp/ccdr-java-toolchain/m2",
+    "MAVEN_OPTS": "-Xmx768m",
+    "test_fork_heap": "-Xmx1800m",
+    "PYTHONPYCACHEPREFIX": "/tmp/s123-pycache",
+    "toolchain_observed": "Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)\nMaven home: /tmp/ccdr-java-toolchain/maven\nJava version: 17.0.21.1, vendor: Eclipse Adoptium, runtime: /tmp/ccdr-java-toolchain/jdk\nDefault locale: en, platform encoding: UTF-8\nOS name: \"linux\", version: \"6.12.122-fly\", arch: \"amd64\", family: \"unix\"\nopenjdk version \"17.0.21.1\" 2026-11-17\nOpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)\nOpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)\n\nLean: not on PATH; not run\n",
+    "source_target": "1.8 under Java17; not Java8-runtime validation"
+  },
+  "accepted_maven": {
+    "focused_default_lifecycle": {
+      "status": "PASS",
+      "started_utc": "2026-12-29T14:13:36.190374+00:00",
+      "worktree": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned",
+      "head_at_launch": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+      "inputs": {
+        "groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java": "0539d288e0c37e0f9d9297d0cf8bfbba57118d52e0f21a2e9b25a157a13662a2",
+        "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java": "7587b0409256a3f3024ab41da62ef6386418df7b486f34883fa8eb5939ca6a47",
+        "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "5c933a6f0f4e0fb6e3c2ede192266939f4fc9e7041fe8da23d864f22346aaa30",
+        "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java": "8369e76d545bc52715bc92a8f1f69d8cf1baa7f740257f2f6bd9152e21b9fa31",
+        "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "edc7bf5b7b02b5d1ccc95b9e4630ef6a16a54088626a3ba1943572640f6bc909",
+        "groupimp/src/test/java/mathematics/jordan/Session99CriticalDerivationTest.java": "26669c2397ef3163340f4d1952adbec0565caed85a606c55a42c56f4c9fede1d",
+        "groupimp/src/main/java/mathematics/jordan/Session121ActionSymmetry.java": "3723e8793dcfbc6e273048bbe1e7cd36ac41a1ab98259601ec32a20c8e3aa9aa",
+        "groupimp/src/main/java/mathematics/jordan/Session121GradedAnomalies.java": "cb2084083f09b55c4b790647253b4129a9eed7ae46e42fbb75564490192e1118",
+        "groupimp/src/main/java/mathematics/jordan/Session120SourceFermionAction.java": "7cb0a486a8f664d4b5760515743c4b1ca7b48724bfc879c32d08fbcd0c7973fe",
+        "tools/session122/independent122.py": "4b0f2a664b39b25501c74429c7b53357b378f9a6450e63a947b35c54b2714057",
+        "tools/session122/verify122.py": "2a066fdbdeb4393cb9c335de365b5c18157b61a98cd6472974573af5ce075c95",
+        "tools/session120/independent120_c1.py": "2929f642c48b28d6bf5182e8d778577afc8852ca5b3a2fed5584a75325bb7b11",
+        "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342"
+      },
+      "commands": [
+        [
+          "mvn",
+          "-o",
+          "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+          "-Ds101.build.directory=/tmp/s123-build",
+          "-Dmaven.compiler.useIncrementalCompilation=false",
+          "-Dtest=Session123NativeCharacterTest,Session121ActionSymmetryTest",
+          "-Ds109.exports=/tmp/s123-focused-E1/exports",
+          "-Ds110.exports=/tmp/s123-focused-E1/exports",
+          "-Ds111.exports=/tmp/s123-focused-E1/exports",
+          "-Ds112.exports=/tmp/s123-focused-E1/exports",
+          "-Ds113.exports=/tmp/s123-focused-E1/exports",
+          "-Ds114.exports=/tmp/s123-focused-E1/exports",
+          "-Ds114c.exports=/tmp/s123-focused-E1/exports",
+          "-Ds115.exports=/tmp/s123-focused-E1/exports",
+          "-Ds115c.exports=/tmp/s123-focused-E1/exports",
+          "-Ds115d.exports=/tmp/s123-focused-E1/exports",
+          "-Ds116.exports=/tmp/s123-focused-E1/exports",
+          "-Ds116c.exports=/tmp/s123-focused-E1/exports",
+          "-Ds116e.exports=/tmp/s123-focused-E1/exports",
+          "-Ds117.exports=/tmp/s123-focused-E1/exports",
+          "-Ds117c1.exports=/tmp/s123-focused-E1/exports",
+          "-Ds118.exports=/tmp/s123-focused-E1/exports",
+          "-Ds118c1.exports=/tmp/s123-focused-E1/exports",
+          "-Ds119.exports=/tmp/s123-focused-E1/exports",
+          "-Ds119.c1.exports=/tmp/s123-focused-E1/exports",
+          "-Ds119.c2.exports=/tmp/s123-focused-E1/exports",
+          "-Ds120.exports=/tmp/s123-focused-E1/exports",
+          "-Ds120.c1.exports=/tmp/s123-focused-E1/exports",
+          "-Ds121.exports=/tmp/s123-focused-E1/exports",
+          "-Ds122.exports=/tmp/s123-focused-E1/exports",
+          "-Ds103.inputs=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/docs/audit/session103/inputs",
+          "-DargLine=-Xmx1800m",
+          "test"
+        ]
+      ],
+      "runs": [
+        {
+          "command_index": 0,
+          "returncode": 0,
+          "timed_out": false,
+          "log_sha256": "df6abd70f3dc61ae523bfda839700b493e929e28de321e59d9984b6ea5ab1b04"
+        }
+      ],
+      "build_reuse_explicit": true,
+      "tests_selector": "Session123NativeCharacterTest,Session121ActionSymmetryTest",
+      "timeout_seconds": 2400,
+      "input_hashes_unchanged": true,
+      "completed_classes": [
+        {
+          "class": "mathematics.jordan.Session121ActionSymmetryTest",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session123NativeCharacterTest",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      ],
+      "completed_totals": {
+        "tests": 13,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "elapsed_seconds": 477.7495093399775,
+      "finished_utc": "2026-12-29T14:21:35.699398+00:00"
+    },
+    "broader_standard_surefire": {
+      "status": "PASS",
+      "command": [
+        "mvn",
+        "-o",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-Ds101.build.directory=/tmp/s123-build",
+        "-Dmaven.compiler.useIncrementalCompilation=false",
+        "-Dtest=Session115*Test,Session116*Test,Session117*Test,Session118*Test,Session119*Test,Session120*Test,Session121*Test,Session122*Test,Session123*Test,Session99CriticalDerivationTest,Session103IntrinsicSymmetryTest",
+        "-Ds109.exports=/tmp/s123-affected-E0/exports",
+        "-Ds110.exports=/tmp/s123-affected-E0/exports",
+        "-Ds111.exports=/tmp/s123-affected-E0/exports",
+        "-Ds112.exports=/tmp/s123-affected-E0/exports",
+        "-Ds113.exports=/tmp/s123-affected-E0/exports",
+        "-Ds114.exports=/tmp/s123-affected-E0/exports",
+        "-Ds114c.exports=/tmp/s123-affected-E0/exports",
+        "-Ds115.exports=/tmp/s123-affected-E0/exports",
+        "-Ds115c.exports=/tmp/s123-affected-E0/exports",
+        "-Ds115d.exports=/tmp/s123-affected-E0/exports",
+        "-Ds116.exports=/tmp/s123-affected-E0/exports",
+        "-Ds116c.exports=/tmp/s123-affected-E0/exports",
+        "-Ds116e.exports=/tmp/s123-affected-E0/exports",
+        "-Ds117.exports=/tmp/s123-affected-E0/exports",
+        "-Ds117c1.exports=/tmp/s123-affected-E0/exports",
+        "-Ds118.exports=/tmp/s123-affected-E0/exports",
+        "-Ds118c1.exports=/tmp/s123-affected-E0/exports",
+        "-Ds119.exports=/tmp/s123-affected-E0/exports",
+        "-Ds119.c1.exports=/tmp/s123-affected-E0/exports",
+        "-Ds119.c2.exports=/tmp/s123-affected-E0/exports",
+        "-Ds120.exports=/tmp/s123-affected-E0/exports",
+        "-Ds120.c1.exports=/tmp/s123-affected-E0/exports",
+        "-Ds121.exports=/tmp/s123-affected-E0/exports",
+        "-Ds122.exports=/tmp/s123-affected-E0/exports",
+        "-Ds103.inputs=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/docs/audit/session103/inputs",
+        "-DargLine=-Xmx1800m",
+        "surefire:test"
+      ],
+      "tests_selector": "Session115*Test,Session116*Test,Session117*Test,Session118*Test,Session119*Test,Session120*Test,Session121*Test,Session122*Test,Session123*Test,Session99CriticalDerivationTest,Session103IntrinsicSymmetryTest",
+      "started_utc": "2026-12-29T14:22:17.097451+00:00",
+      "build_reuse_explicit": true,
+      "build": "/tmp/s123-build",
+      "goal": "surefire:test",
+      "compilation_provenance": "/tmp/s123-focused-E1/receipt.json; completed default test lifecycle after E0 production compilation",
+      "source_inputs_of_interest": {
+        "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+        "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java": "7587b0409256a3f3024ab41da62ef6386418df7b486f34883fa8eb5939ca6a47",
+        "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "5c933a6f0f4e0fb6e3c2ede192266939f4fc9e7041fe8da23d864f22346aaa30",
+        "groupimp/src/main/java/mathematics/jordan/Session121GradedAnomalies.java": "cb2084083f09b55c4b790647253b4129a9eed7ae46e42fbb75564490192e1118",
+        "groupimp/src/main/java/mathematics/jordan/Session123NativeCharacter.java": "1b3064192bc1e96887deabfad79cc75699c1d2697eb661ac1963925ddabf96c1",
+        "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "edc7bf5b7b02b5d1ccc95b9e4630ef6a16a54088626a3ba1943572640f6bc909",
+        "groupimp/src/test/java/mathematics/jordan/Session123NativeCharacterTest.java": "1ed579c2bd11417ef3ab314cc768d52b7ac2356d4844662b5396e8923831d562",
+        "tools/session123/independent123.py": "a1bdcab3e1c418e28f4f93dbf97c745f5565187bb1b1961a276ed42ae1ea1a4a",
+        "tools/session123/verify123.py": "26ba434c491b8672c21c979ffd66997de5bb425724a1311f9d5f580ac085dd28"
+      },
+      "full_source_binding": "/tmp/s123-E0/receipt.json and final Git source-byte equality",
+      "scope": "broader affected Maven test selection, NOT full module or CI",
+      "timed_out": false,
+      "returncode": 0,
+      "source_inputs_unchanged": true,
+      "completed_classes": [
+        {
+          "class": "mathematics.jordan.Session115ContinuationTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session119SourceFoldJetsTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session103IntrinsicSymmetryTest",
+          "tests": 14,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session122OverlapSourceTest",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session119VariationalDescentTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session115CoupledTransportTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session120ContinuationTest",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session116ContinuationTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session115TransportTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session120SourceFermionActionTest",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session122ConnectionWilsonTest",
+          "tests": 8,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session99CriticalDerivationTest",
+          "tests": 23,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session118SourceDescentTest",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session122NativeIsotropyTest",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session117FoldDescentTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session119SourceDomainTest",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session121ActionSymmetryTest",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session123NativeCharacterTest",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session118GeneratedSourceTest",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session116SpectralCliffordTest",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session116AdjointTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "class": "mathematics.jordan.Session117SourceSelectionTest",
+          "tests": 4,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      ],
+      "completed_totals": {
+        "tests": 132,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "log_sha256": "304ee5e4921dddd3be3549fd7a8f150c16f060c33eabeda192084578df04da7e",
+      "finished_utc": "2026-12-29T14:28:54.682891+00:00",
+      "elapsed_seconds": 397.58568024635315
+    },
+    "verbatim_summary_lines": {
+      "focused": [
+        "[INFO] Compiling 113 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s123-build/test-classes",
+        "[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.533 s -- in mathematics.jordan.Session123NativeCharacterTest",
+        "[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.463 s -- in mathematics.jordan.Session121ActionSymmetryTest",
+        "[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0",
+        "[INFO] BUILD SUCCESS"
+      ],
+      "affected": [
+        "[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.874 s -- in mathematics.jordan.Session119SourceDomainTest",
+        "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 48.33 s -- in mathematics.jordan.Session115TransportTest",
+        "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.20 s -- in mathematics.jordan.Session115CoupledTransportTest",
+        "[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.55 s -- in mathematics.jordan.Session118GeneratedSourceTest",
+        "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 37.37 s -- in mathematics.jordan.Session116SpectralCliffordTest",
+        "[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.154 s -- in mathematics.jordan.Session122ConnectionWilsonTest",
+        "[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 28.70 s -- in mathematics.jordan.Session99CriticalDerivationTest",
+        "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 32.99 s -- in mathematics.jordan.Session116ContinuationTest",
+        "[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.124 s -- in mathematics.jordan.Session103IntrinsicSymmetryTest",
+        "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.87 s -- in mathematics.jordan.Session117FoldDescentTest",
+        "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.081 s -- in mathematics.jordan.Session119SourceFoldJetsTest",
+        "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.81 s -- in mathematics.jordan.Session118SourceDescentTest",
+        "[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.586 s -- in mathematics.jordan.Session123NativeCharacterTest",
+        "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 39.66 s -- in mathematics.jordan.Session115ContinuationTest",
+        "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 82.69 s -- in mathematics.jordan.Session116AdjointTest",
+        "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.146 s -- in mathematics.jordan.Session119VariationalDescentTest",
+        "[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.477 s -- in mathematics.jordan.Session121ActionSymmetryTest",
+        "[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.749 s -- in mathematics.jordan.Session122NativeIsotropyTest",
+        "[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.135 s -- in mathematics.jordan.Session120SourceFermionActionTest",
+        "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.189 s -- in mathematics.jordan.Session120ContinuationTest",
+        "[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.165 s -- in mathematics.jordan.Session122OverlapSourceTest",
+        "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 54.55 s -- in mathematics.jordan.Session117SourceSelectionTest",
+        "[INFO] Tests run: 132, Failures: 0, Errors: 0, Skipped: 0",
+        "[INFO] BUILD SUCCESS"
+      ]
+    },
+    "scope": "Broader run reuses the SAME complete Maven compilation. The 13- and 132-test sets overlap and must NOT be added as unique tests."
+  },
+  "accepted_independent_native": {
+    "command": [
+      "python3",
+      "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123.py",
+      "--export",
+      "/tmp/s123-focused-E1/exports/S123_NATIVE_CHARACTERS.json",
+      "--receipt",
+      "/tmp/s123-independent-E3.json"
+    ],
+    "receipt": {
+      "status": "PASS",
+      "scope": "native finite representation trace/character/global-kernel certificates; no physical chirality, group selection or author adoption",
+      "export_sha256": "5932bcd3e2db92e385fad01710dac8f4b30a6549096f572588a57a151405797b",
+      "positive_counts": {
+        "assertions": 48692,
+        "matrix_equalities": 6642,
+        "matrix_entries": 403957
+      },
+      "configurations": [
+        {
+          "complex": 0,
+          "seed_rank": 2,
+          "gram_components": 1,
+          "ray_dimension": 12,
+          "point_dimension": 11,
+          "linear_kernel_dimension": 11,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 1,
+          "seed_rank": 3,
+          "gram_components": 1,
+          "ray_dimension": 5,
+          "point_dimension": 4,
+          "linear_kernel_dimension": 4,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 2,
+          "seed_rank": 3,
+          "gram_components": 1,
+          "ray_dimension": 7,
+          "point_dimension": 6,
+          "linear_kernel_dimension": 6,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 3,
+          "seed_rank": 4,
+          "gram_components": 1,
+          "ray_dimension": 7,
+          "point_dimension": 6,
+          "linear_kernel_dimension": 6,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 4,
+          "seed_rank": 6,
+          "gram_components": 1,
+          "ray_dimension": 4,
+          "point_dimension": 3,
+          "linear_kernel_dimension": 3,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 5,
+          "seed_rank": 4,
+          "gram_components": 1,
+          "ray_dimension": 7,
+          "point_dimension": 6,
+          "linear_kernel_dimension": 6,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 6,
+          "seed_rank": 2,
+          "gram_components": 1,
+          "ray_dimension": 12,
+          "point_dimension": 11,
+          "linear_kernel_dimension": 11,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 7,
+          "seed_rank": 4,
+          "gram_components": 1,
+          "ray_dimension": 2,
+          "point_dimension": 1,
+          "linear_kernel_dimension": 1,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 8,
+          "seed_rank": 5,
+          "gram_components": 1,
+          "ray_dimension": 4,
+          "point_dimension": 3,
+          "linear_kernel_dimension": 3,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 9,
+          "seed_rank": 4,
+          "gram_components": 1,
+          "ray_dimension": 4,
+          "point_dimension": 3,
+          "linear_kernel_dimension": 3,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 10,
+          "seed_rank": 4,
+          "gram_components": 1,
+          "ray_dimension": 1,
+          "point_dimension": 0,
+          "linear_kernel_dimension": 0,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 11,
+          "seed_rank": 3,
+          "gram_components": 1,
+          "ray_dimension": 7,
+          "point_dimension": 6,
+          "linear_kernel_dimension": 6,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 12,
+          "seed_rank": 2,
+          "gram_components": 1,
+          "ray_dimension": 12,
+          "point_dimension": 11,
+          "linear_kernel_dimension": 11,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 13,
+          "seed_rank": 3,
+          "gram_components": 1,
+          "ray_dimension": 7,
+          "point_dimension": 6,
+          "linear_kernel_dimension": 6,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 14,
+          "seed_rank": 4,
+          "gram_components": 1,
+          "ray_dimension": 4,
+          "point_dimension": 3,
+          "linear_kernel_dimension": 3,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        },
+        {
+          "complex": 15,
+          "seed_rank": 5,
+          "gram_components": 1,
+          "ray_dimension": 1,
+          "point_dimension": 0,
+          "linear_kernel_dimension": 0,
+          "linear_zero": false,
+          "cubic_zero": false,
+          "greatest_local_trace_free_ideal": true,
+          "canonical_untwist": true,
+          "global_hom_kernel_order": 4,
+          "left_central_kernel_order": 1
+        }
+      ],
+      "java_rejections": 8,
+      "corruption_controls_rejected": [
+        "wrong_full_Hom_linear_trace",
+        "wrong_full_Hom_cubic_tensor",
+        "left_only_trace_substituted_for_Hom",
+        "corrupt_trace_kernel",
+        "corrupt_embedded_trace_kernel",
+        "false_Gram_connectivity",
+        "false_maximality_status",
+        "wrong_common_character",
+        "wrong_untwisted_cubic",
+        "fake_volume",
+        "omit_nontrivial_center",
+        "wrong_center_order",
+        "conjugation_kernel_claimed_faithful",
+        "left_only_kernel_claimed_equal_to_Hom",
+        "corrupt_native_chart"
+      ],
+      "legitimate_basis_changes_accepted": [
+        "consistent_invertible_kernel_rebasing_in_coordinate_and_native_exports"
+      ],
+      "universal_proof": "docs/audit/session123/DERIVATION.md; computation is finite verification, not a substitute for proof",
+      "utc": "2026-12-29T14:55:37.792237+00:00"
+    },
+    "log_sha256": "52b27cecb2be31b9fd458ea19356d907a7150e680715fa3adfeda23afcc57c6b",
+    "repaired_source_bytes_pinned": {
+      "tools/session123/independent123.py": "3b7a0f64e2624ba1df51297939984eb740f2afbb5630841f944eb2960e6376ca",
+      "tools/session123/verify123.py": "6a880424f8b75e856f614712a028251e652f8ff999983e7225509648104357ed"
+    }
+  },
+  "accepted_S121_exact_replay": {
+    "status": "PASS",
+    "schema": "S121_INDEPENDENT_EXACT_SAME_OBJECT_RECONSTRUCTION",
+    "counts": {
+      "matrix_equalities": 243,
+      "matrix_entries": 204639,
+      "scalar_assertions": 1301
+    },
+    "symmetry_cases": 8,
+    "anomaly_cases": 3,
+    "dimensions": [
+      {
+        "label": "joint_yukawa_rotating_scalars",
+        "dimension": 1,
+        "action_dimension": 25,
+        "center_dimension": 1,
+        "derived_dimension": 0,
+        "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+      },
+      {
+        "label": "anisotropic_potential_removes_continuous_rotation",
+        "dimension": 0,
+        "action_dimension": 24,
+        "center_dimension": 0,
+        "derived_dimension": 0,
+        "compact_certificate": "ZERO_ALGEBRA"
+      },
+      {
+        "label": "nonlocal_operator_diagonal_orthogonal",
+        "dimension": 3,
+        "action_dimension": 72,
+        "center_dimension": 0,
+        "derived_dimension": 3,
+        "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+      },
+      {
+        "label": "independent_real_planes",
+        "dimension": 4,
+        "action_dimension": 32,
+        "center_dimension": 4,
+        "derived_dimension": 0,
+        "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+      },
+      {
+        "label": "degenerate_pairing_and_kinetic_dilations",
+        "dimension": 5,
+        "action_dimension": 9,
+        "center_dimension": 5,
+        "derived_dimension": 0,
+        "compact_certificate": "NOT_CERTIFIED_BY_TRACE_FORM"
+      },
+      {
+        "label": "no_nonzero_compatible_generator",
+        "dimension": 0,
+        "action_dimension": 8,
+        "center_dimension": 0,
+        "derived_dimension": 0,
+        "compact_certificate": "ZERO_ALGEBRA"
+      },
+      {
+        "label": "profile_preserving_nonlocal_plane",
+        "dimension": 1,
+        "action_dimension": 32,
+        "center_dimension": 1,
+        "derived_dimension": 0,
+        "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+      },
+      {
+        "label": "same_profile_in_nonunitary_complex_frames",
+        "dimension": 1,
+        "action_dimension": 32,
+        "center_dimension": 1,
+        "derived_dimension": 0,
+        "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+      }
+    ],
+    "export_sha256": "427cb9cd41c375867e6ebb0765fe20e508891d218cdd71dfa942fe8da6e11c5d",
+    "scope": "Specified finite actions only; physical source, gauging, chirality, families, Higgs and global consistency remain unproved",
+    "finished_utc": "2026-12-29T14:35:36.012864+00:00"
+  },
+  "accepted_disconnected_controls": {
+    "status": "PASS",
+    "scope": "Independent exact disconnected adverse controls; not part of original 16 native configurations and not a claim the private Java native-source constructor was exercised on these inputs.",
+    "controls": [
+      {
+        "provenance": "TRIVIAL_WITNESS",
+        "source_masks": [
+          0,
+          3
+        ],
+        "gram_components": 2,
+        "ray_dimension": 13,
+        "point_dimension": 11,
+        "linear_kernel_dimension": 12,
+        "kernel_cubic_zero": true,
+        "common_scalar_character_on_entire_ray_algebra": false,
+        "conclusion": "Connected-Gram hypothesis is essential: greatest full trace-free algebra strictly exceeds point stabilizer here."
+      },
+      {
+        "provenance": "TRIVIAL_WITNESS",
+        "source_masks": [
+          0,
+          3,
+          5
+        ],
+        "gram_components": 3,
+        "native_cartan_coefficients": [
+          "0",
+          "0",
+          "3/2",
+          "-1/2",
+          "0"
+        ],
+        "source_phases": [
+          "1",
+          "1",
+          "-2"
+        ],
+        "full_Hom_dimension": 48,
+        "linear_trace": [
+          "0",
+          "0"
+        ],
+        "symmetrized_cubic_trace": [
+          "0",
+          "-192"
+        ],
+        "conclusion": "Vanishing full linear trace does not force vanishing cubic trace for disconnected source characters."
+      }
+    ],
+    "recipe": "docs/audit/session123/DISCONNECTED_CONTROLS.md",
+    "script_sha256": "cc83a95e3f5884b15049125ca6b2bb653468a187cc89d5a184133b3a1cf7b006"
+  },
+  "accepted_disconnected_versioned_recipe": {
+    "status": "PASS",
+    "recipe_sha256": "f12502b79d246ae10b56ac9f2f2da2c289024dc6dcd69ff5873e7967ffd69801",
+    "document_sha256": "dadcf2cd6710acd389cce78b44f53afc60b2e2ea9e0f5fd8ddd51d1922a92b64"
+  },
+  "accepted_cubic_compactness_controls": {
+    "status": "PASS",
+    "provenance": "DERIVED_COROLLARY_OF_IMPLEMENTED_TRACE_FORMULA",
+    "scope": "Universal proof plus exact finite compactness controls; no physical chirality/gauging adoption.",
+    "export_sha256": "5932bcd3e2db92e385fad01710dac8f4b30a6549096f572588a57a151405797b",
+    "basis_checks": 96,
+    "mixed_direction_checks": 14,
+    "configurations": [
+      {
+        "configuration": 0,
+        "ray_dimension": 12,
+        "nonzero_phase_basis_directions": 3,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 1,
+        "ray_dimension": 5,
+        "nonzero_phase_basis_directions": 3,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 2,
+        "ray_dimension": 7,
+        "nonzero_phase_basis_directions": 1,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 3,
+        "ray_dimension": 7,
+        "nonzero_phase_basis_directions": 1,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 4,
+        "ray_dimension": 4,
+        "nonzero_phase_basis_directions": 1,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 5,
+        "ray_dimension": 7,
+        "nonzero_phase_basis_directions": 1,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 6,
+        "ray_dimension": 12,
+        "nonzero_phase_basis_directions": 3,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 7,
+        "ray_dimension": 2,
+        "nonzero_phase_basis_directions": 2,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 8,
+        "ray_dimension": 4,
+        "nonzero_phase_basis_directions": 1,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 9,
+        "ray_dimension": 4,
+        "nonzero_phase_basis_directions": 1,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 10,
+        "ray_dimension": 1,
+        "nonzero_phase_basis_directions": 1,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 11,
+        "ray_dimension": 7,
+        "nonzero_phase_basis_directions": 1,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 12,
+        "ray_dimension": 12,
+        "nonzero_phase_basis_directions": 3,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 13,
+        "ray_dimension": 7,
+        "nonzero_phase_basis_directions": 1,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 14,
+        "ray_dimension": 4,
+        "nonzero_phase_basis_directions": 2,
+        "full_ray_cubic_tensor_nonzero": true
+      },
+      {
+        "configuration": 15,
+        "ray_dimension": 1,
+        "nonzero_phase_basis_directions": 1,
+        "full_ray_cubic_tensor_nonzero": true
+      }
+    ]
+  },
+  "accepted_cubic_versioned_recipe": {
+    "status": "PASS",
+    "recipe_sha256": "b20ecef6b200dcc314bc3d41c6a616084c34779a1ab540d17f9fb5e3346560da",
+    "document_sha256": "7b625ba944835092f0cba7ffad2fae9da4e63f7d1ec43ef9bc8411774ff771c6"
+  },
+  "complete_committed_source_binding": {
+    "status": "PASS",
+    "certificate": "evidence/GIT_SOURCE_BINDING.json",
+    "certificate_sha256": "a8f7756e8ed0e458f284d98325bb181a92b44b46fd67207acc21eac5f11b178f",
+    "source_files": 2233,
+    "source_counts": {
+      "pom": 1,
+      "java": 1636,
+      "python": 596
+    },
+    "source_map_sha256": "f048808f91a2e6a2665dd2ca72ed6d1e5510309744d73feda5396d8e86be0a18",
+    "all_Java_and_POM_match_complete_pre_Maven_launch": true,
+    "explicit_verification_only_repairs": {
+      "tools/session123/independent123.py": {
+        "previous_sha256": "a1bdcab3e1c418e28f4f93dbf97c745f5565187bb1b1961a276ed42ae1ea1a4a",
+        "new_sha256": "3b7a0f64e2624ba1df51297939984eb740f2afbb5630841f944eb2960e6376ca"
+      },
+      "tools/session123/verify123.py": {
+        "previous_sha256": "26ba434c491b8672c21c979ffd66997de5bb425724a1311f9d5f580ac085dd28",
+        "new_sha256": "6a880424f8b75e856f614712a028251e652f8ff999983e7225509648104357ed"
+      }
+    },
+    "versioned_recipe": {
+      "status": "PASS",
+      "document_sha256": "7941c45b017cb90123e9f57159626a3d2ef3cdeab2647a8854da1be635edcc8f",
+      "code_sha256": "3ba985707846e4e6dcdb7b410e295cbd2276c1a45f59e0ecdda7c54ff829e585",
+      "source_files": 2233
+    },
+    "not_claimed": "Cancelled actual workspace posthashes did not complete. Binding is immutable committed-source/blob equality plus clean working-source Git check and final ZIP equality."
+  },
+  "coverage": {
+    "native_configuration_count": 16,
+    "all_actual_Gram_components": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "actual_ray_dimensions": [
+      12,
+      5,
+      7,
+      7,
+      4,
+      7,
+      12,
+      2,
+      4,
+      4,
+      1,
+      7,
+      12,
+      7,
+      4,
+      1
+    ],
+    "actual_point_dimensions": [
+      11,
+      4,
+      6,
+      6,
+      3,
+      6,
+      11,
+      1,
+      3,
+      3,
+      0,
+      6,
+      11,
+      6,
+      3,
+      0
+    ],
+    "generic_zero_generator_Hom_test_executed": true,
+    "native_zero_ray_stratum_present": false,
+    "Java_disconnected_native_constructor_exercised": false,
+    "independent_disconnected_witnesses": 2,
+    "original_catalog_expanded": false,
+    "Java_invalid_input_rejections": 8,
+    "Python_corruptions_rejected": 15,
+    "consistent_rebasing_positive_controls": 1,
+    "compactness_basis_checks": 96,
+    "compactness_mixed_direction_checks": 14,
+    "universal_proof": "DERIVATION.md; finite checks are not a proof by enumeration"
+  },
+  "failed_cancelled_or_partial_epochs": [
+    {
+      "epoch": "FOCUSED_E0",
+      "receipt": {
+        "status": "PARTIAL_TIMEOUT",
+        "started_utc": "2026-12-29T13:53:17.344753+00:00",
+        "worktree": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned",
+        "head_at_launch": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+        "inputs": {
+          "groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java": "0539d288e0c37e0f9d9297d0cf8bfbba57118d52e0f21a2e9b25a157a13662a2",
+          "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java": "7587b0409256a3f3024ab41da62ef6386418df7b486f34883fa8eb5939ca6a47",
+          "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "5c933a6f0f4e0fb6e3c2ede192266939f4fc9e7041fe8da23d864f22346aaa30",
+          "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java": "8369e76d545bc52715bc92a8f1f69d8cf1baa7f740257f2f6bd9152e21b9fa31",
+          "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "edc7bf5b7b02b5d1ccc95b9e4630ef6a16a54088626a3ba1943572640f6bc909",
+          "groupimp/src/test/java/mathematics/jordan/Session99CriticalDerivationTest.java": "26669c2397ef3163340f4d1952adbec0565caed85a606c55a42c56f4c9fede1d",
+          "groupimp/src/main/java/mathematics/jordan/Session121ActionSymmetry.java": "3723e8793dcfbc6e273048bbe1e7cd36ac41a1ab98259601ec32a20c8e3aa9aa",
+          "groupimp/src/main/java/mathematics/jordan/Session121GradedAnomalies.java": "cb2084083f09b55c4b790647253b4129a9eed7ae46e42fbb75564490192e1118",
+          "groupimp/src/main/java/mathematics/jordan/Session120SourceFermionAction.java": "7cb0a486a8f664d4b5760515743c4b1ca7b48724bfc879c32d08fbcd0c7973fe",
+          "tools/session122/independent122.py": "4b0f2a664b39b25501c74429c7b53357b378f9a6450e63a947b35c54b2714057",
+          "tools/session122/verify122.py": "2a066fdbdeb4393cb9c335de365b5c18157b61a98cd6472974573af5ce075c95",
+          "tools/session120/independent120_c1.py": "2929f642c48b28d6bf5182e8d778577afc8852ca5b3a2fed5584a75325bb7b11",
+          "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342"
+        },
+        "commands": [
+          [
+            "mvn",
+            "-o",
+            "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+            "-Ds101.build.directory=/tmp/s123-build",
+            "-Dmaven.compiler.useIncrementalCompilation=false",
+            "-Dtest=Session123NativeCharacterTest,Session121ActionSymmetryTest",
+            "-Ds109.exports=/tmp/s123-E0/maven/exports",
+            "-Ds110.exports=/tmp/s123-E0/maven/exports",
+            "-Ds111.exports=/tmp/s123-E0/maven/exports",
+            "-Ds112.exports=/tmp/s123-E0/maven/exports",
+            "-Ds113.exports=/tmp/s123-E0/maven/exports",
+            "-Ds114.exports=/tmp/s123-E0/maven/exports",
+            "-Ds114c.exports=/tmp/s123-E0/maven/exports",
+            "-Ds115.exports=/tmp/s123-E0/maven/exports",
+            "-Ds115c.exports=/tmp/s123-E0/maven/exports",
+            "-Ds115d.exports=/tmp/s123-E0/maven/exports",
+            "-Ds116.exports=/tmp/s123-E0/maven/exports",
+            "-Ds116c.exports=/tmp/s123-E0/maven/exports",
+            "-Ds116e.exports=/tmp/s123-E0/maven/exports",
+            "-Ds117.exports=/tmp/s123-E0/maven/exports",
+            "-Ds117c1.exports=/tmp/s123-E0/maven/exports",
+            "-Ds118.exports=/tmp/s123-E0/maven/exports",
+            "-Ds118c1.exports=/tmp/s123-E0/maven/exports",
+            "-Ds119.exports=/tmp/s123-E0/maven/exports",
+            "-Ds119.c1.exports=/tmp/s123-E0/maven/exports",
+            "-Ds119.c2.exports=/tmp/s123-E0/maven/exports",
+            "-Ds120.exports=/tmp/s123-E0/maven/exports",
+            "-Ds120.c1.exports=/tmp/s123-E0/maven/exports",
+            "-Ds121.exports=/tmp/s123-E0/maven/exports",
+            "-Ds122.exports=/tmp/s123-E0/maven/exports",
+            "-Ds103.inputs=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/docs/audit/session103/inputs",
+            "-DargLine=-Xmx1800m",
+            "test"
+          ]
+        ],
+        "runs": [
+          {
+            "command_index": 0,
+            "returncode": 143,
+            "timed_out": true,
+            "log_sha256": "39283d4d5f5cd74fbfd843956ae1a231e4d616bfba1224ba02b523d55e88381d"
+          }
+        ],
+        "build_reuse_explicit": false,
+        "tests_selector": "Session123NativeCharacterTest,Session121ActionSymmetryTest",
+        "timeout_seconds": 1200,
+        "input_hashes_unchanged": true,
+        "completed_classes": [],
+        "completed_totals": {
+          "tests": 0,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "elapsed_seconds": 1204.115289170004,
+        "finished_utc": "2026-12-29T14:13:21.771529+00:00"
+      },
+      "acceptance": false,
+      "note": "Production compilation completed; test compilation timed out before tests; successful incremental E1 completes the lifecycle."
+    },
+    {
+      "epoch": "WRAPPER_E0_POSTHASH",
+      "receipt": {
+        "status": "CANCELLED_RESOURCE_LIMIT_POSTHASH",
+        "pid": 9827,
+        "signal": "SIGTERM",
+        "utc": "2026-12-29T14:38:00.192574+00:00",
+        "reason": "Initial Maven epoch timed out before tests; serial posthash exceeded 25 minutes. Preserve its last receipt, replace it with a fresh complete parallel-byte-bound epoch after targeted verifier repair.",
+        "maven_receipt": "/tmp/s123-E0/maven/receipt.json",
+        "source_guard_completion_claim": false
+      },
+      "acceptance": false,
+      "last_original_wrapper_receipt_status": "RUNNING"
+    },
+    {
+      "epoch": "INDEPENDENT_E1",
+      "status": "FAIL_CORRUPTION_SURVIVED",
+      "control": "corrupt_trace_kernel",
+      "native_positives_completed_before_control": 16,
+      "log_sha256": "f84fcd185c8fdd30783112856e9105c8da5507178b00fc185070b33a3871b684",
+      "repair": "Require exact rayBasis*coordinateKernel=exportedNativeKernel, not independent basis-image equality alone; accept consistently rebased positive control. No Java change.",
+      "acceptance": false
+    },
+    {
+      "epoch": "WRAPPER_E2_PREFLIGHT",
+      "receipt": {
+        "status": "CANCELLED_RESOURCE_LIMIT_PREFLIGHT",
+        "pid": 29812,
+        "signal": "SIGTERM",
+        "utc": "2026-12-29T14:46:24.254731+00:00",
+        "reason": "All-file workspace byte re-reading remains dominated by remote filesystem I/O even with concurrent reads. Preserve original frozen map and bind every final committed/archive source blob to it, allowing only the two recorded verification-only repairs; run repaired mathematical verifier directly.",
+        "maven_child_started": false,
+        "complete_preflight_claim": false
+      },
+      "acceptance": false
+    },
+    {
+      "epoch": "DIRECT_INDEPENDENT_E2_LAUNCH",
+      "status": "INTERRUPTED_WITHOUT_RECEIPT",
+      "observed": "Auxiliary source hashing in launcher exceeded tool timeout; child disappeared after configuration0, no success receipt. Replaced by clean E3 launch.",
+      "log_sha256": "a2a4e500f7e4308f0124a0899148bea6aaf876eb96bf62ac71f4a1ba4df490b8",
+      "acceptance": false
+    },
+    {
+      "epoch": "DISCONNECTED_RECIPE_WRAPPER_INITIAL",
+      "status": "AUXILIARY_RECEIPT_HARNESS_ERROR",
+      "error": "AttributeError: function object has no attribute read_bytes; executed recipe function p shadowed outer path variable. Isolated-namespace replay PASS.",
+      "log_sha256": "3446a01ec3b7a7f819b0ef0a0c29ca8374c36925341ab32c82c6dec018524900",
+      "acceptance": false
+    }
+  ],
+  "explicit_exclusions": {
+    "unfiltered_full_module": "NOT_RUN; selected focused/affected suites only",
+    "CI": "CI_NOT_RUN",
+    "Lean": "NOT_RUN; not available on PATH",
+    "Java8_runtime": "NOT_RUN; Java17 source/target1.8 only",
+    "global_anomaly_or_physical_bundle_consistency": "NOT_DERIVED",
+    "physical_SM_source_selection_or_predictions": "NOT_DERIVED",
+    "antiunitary_Pin_label_permuting_global_enlargements": "NOT_ANALYSED_BY_THE_GLOBAL_KERNEL_THEOREM",
+    "complete_workspace_before_after_all_source_posthash": "NOT_COMPLETED; do not confuse with complete committed-source/ZIP mapping"
+  },
+  "original_accounting": {
+    "obligations": 4096,
+    "exact_inherited_references": 2207,
+    "partial": 192,
+    "scientific_decision_original_unproved": 3,
+    "not_executed": 3901,
+    "new_full_physical_closures": 0
+  },
+  "remote_head_final_check": {"certificate": "REMOTE_HEAD_CHECK.json", "head": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711", "advanced_since_start": false, "push_performed": false},
+  "build_artifacts_policy": "No target/build/JUnit-report directories or raw build-output copies are delivered. JSON mathematical certificates and consolidated receipts preserve the requested verification evidence."
+}

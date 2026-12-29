@@ -1,0 +1,85 @@
+{
+  "schema": "S123_APPEND_ONLY_NATIVE_CHARACTER_KERNEL_OVERLAY",
+  "session": 123,
+  "starting_commit": "b5a6450dc4cd123c876fe92e3cc0b2163e0c4711",
+  "starting_tree": "aee3aa8b77c2cbf9224b9aea8a140cc2ffa67e5b",
+  "branch": "session123-sol61",
+  "parent_overlay": "docs/audit/session122/continuation2/TASK_LEDGER.json",
+  "verified_starting_pointer": "T15648",
+  "inherited_original_obligations": 4096,
+  "inherited_exact_references": 2207,
+  "full_original_physical_obligations_discharged_here": 0,
+  "original_ledgers_preserved": true,
+  "code_commit": "a24854b5c248c1853c7f026a8a32b83f9bd2f113",
+  "original_accounting_unchanged": {"partial": 192, "scientific_decision_original_unproved": 3, "not_executed": 3901, "total": 4096},
+  "structural_support_only_not_original_status_rewrites": {"T11968-T11971": "Canonical representation comparison, not physical equipment elimination", "T12208-T12211": "Native global kernel/quotient comparison, not physical global group", "T14228-T14231": "Full actual native Hom anomaly tensors, not physical Weyl selection"},
+  "tasks": [
+    {
+      "id": "T15648",
+      "title": "Full native Hom trace tensors and greatest trace-free subalgebra theorem",
+      "status": "VERIFIED_NATIVE_STRUCTURAL",
+      "proof": "DERIVATION.md Propositions 1-2 and Theorem 3",
+      "production": "Session121GradedAnomalies.HomTraces and Session123NativeCharacter.Result; native-source-character-traces-s123",
+      "positive_result": "Complete linear/cubic trace tensors on the SAME full native Hom carrier, actual maximal real trace kernel and connected-Gram equality with the point stabilizer. Compactness proves the stronger greatest CUBIC-only vanishing subalgebra criterion; no charge or grading input.",
+      "boundary": "Uniform complex-Weyl anomaly interpretation is conditional; no physical chirality, field removal or gauge selection. Disconnected cases retain full cubic tests."
+    },
+    {
+      "id": "T15649",
+      "title": "Canonical source-character untwist and full global representation kernel comparison",
+      "status": "VERIFIED_NATIVE_STRUCTURAL",
+      "proof": "DERIVATION.md Theorems 4-6 and Corollary 7",
+      "production": "Session123NativeCharacter.Untwist/GlobalKernel; native-source-character-untwist-s123 and native-source-global-kernel-s123",
+      "positive_result": "Common native ray character exactly recovers old left-only action; full conjugation kernel is the native Spin center, whereas left-only is faithful. Ordered Clifford volume is constructed and its actual central action checked.",
+      "boundary": "Character twist is not coordinate equivalence or author adoption; its global use does not descend to the effective conjugation quotient without a lift. No physical global SM group or global anomaly cancellation is derived."
+    },
+    {
+      "id": "T15650",
+      "title": "Registered-flow implementation and complete independent native-catalog verification",
+      "status": "VERIFIED_SCOPED_IMPLEMENTATION",
+      "production": "CCDRSession120Operations, Session107TypedGraph, Session113GraphAssertions, Session123NativeCharacterTest, tools/session123",
+      "positive_result": "Three typed operations on the SAME owner/MathTool/flow pipeline; generic noncommuting Hom controls, complete original native catalog, direct independent elementary-Hom products, 15 corrupted input/output rejections, one consistently rebased positive control and complete committed-source/ZIP binding.",
+      "boundary": "VERIFICATION.json records actual Maven 13 and 132-test passes, exact independent replay and complete source mapping. Cancelled all-file workspace wrappers are not PASS; selected runs are not full-module, CI, Lean or Java8-runtime passes."
+    }
+  ],
+  "state_history": [
+    {
+      "epoch": "IMPLEMENTATION",
+      "status": "PROOF_WRITTEN_IMPLEMENTED_NOT_YET_EXECUTION_ACCEPTED",
+      "verification_epoch": "/tmp/s123-E0",
+      "note": "Focused Maven plus independent gate launched; no acceptance inferred from launch."
+    },
+    {
+      "epoch": "FOCUSED_E0",
+      "status": "PARTIAL_TIMEOUT",
+      "evidence": "/tmp/s123-E0/maven/receipt.json",
+      "tests_executed": 0,
+      "timeout_seconds": 1200,
+      "returncode": 143,
+      "note": "All 1196 production sources compiled; timeout during the 440-source test compilation, before test execution. No production or verification source changed."
+    },
+    {
+      "epoch": "FOCUSED_E1",
+      "status": "RUNNING_EXPLICIT_BUILD_REUSE",
+      "evidence": "/tmp/s123-focused-E1/receipt.json",
+      "timeout_seconds": 2400,
+      "note": "Inherited Maven-only runner invoked directly to reuse the completed production build and avoid repeating the slow full-source preflight. The full E0 source-byte freeze still checks the unchanged source; final release binding must match the tested bytes."
+    }
+    ,
+    {"epoch": "FOCUSED_E1_COMPLETED", "status": "PASS", "tests": 13, "failures": 0, "errors": 0, "skipped": 0, "note": "Default Maven test lifecycle completed incrementally after E0 partial compilation; no Java/POM edits."},
+    {"epoch": "AFFECTED_E0", "status": "PASS", "tests": 132, "classes": 22, "failures": 0, "errors": 0, "skipped": 0, "note": "Standard Maven Surefire goal on the same fully compiled source, not a fresh compile/full-module run."},
+    {"epoch": "INDEPENDENT_E1", "status": "FAIL_CORRUPTION_SURVIVED", "note": "All 16 native positives completed; missing exact linkage between coordinate and embedded kernel matrices allowed independently rebased cross-field data. Strengthened verifier, no Java change."},
+    {"epoch": "RESOURCE_WRAPPERS", "status": "CANCELLED_NOT_ACCEPTED", "note": "E0 serial posthash cancelled after excessive I/O; E2 concurrent preflight cancelled before Maven; direct E2 launcher interrupted during auxiliary hashing. None is a complete wrapper PASS."},
+    {"epoch": "INDEPENDENT_E3", "status": "PASS", "native_configurations": 16, "corruption_controls_rejected": 15, "consistent_rebasing_controls_accepted": 1, "java_rejections": 8, "note": "Exact embedding relation enforced; production Java unchanged."},
+    {"epoch": "SUPPLEMENTAL_EXACT_CONTROLS", "status": "PASS", "S121_symmetry_cases": 8, "S121_anomaly_cases": 3, "disconnected_witnesses": 2, "cubic_basis_checks": 96, "cubic_mixed_direction_checks": 14},
+    {"epoch": "COMMITTED_SOURCE_BINDING", "status": "PASS", "source_files": 2233, "java": 1636, "python": 596, "pom": 1, "note": "Every committed source equals the complete pre-Maven manifest except exactly two explicitly pinned verification-only repairs; no cancelled workspace posthash claimed complete."}
+  ],
+  "next_unused_task_id": "T15651",
+  "physical_terminal_status": "UNRESOLVED_ACTUAL_SOURCE[PHYSICAL_GEOMETRY_WILSON_DOMAIN_FIELDS_J_GLOBAL_SOURCE_COMPARISON]",
+  "unchanged_gates": {
+    "P7": "UNREPAIRED 15:0 / DNT",
+    "AD150": "fixed (A,J), n>0: 12n <= rank_C(L+R-LR) <= 24n < 32n",
+    "native_AD229_induction": "UNPROVED",
+    "completed_S_only_equipment_elimination": "UNPROVED"
+  },
+  "adoption": "NONE; AD224-237 effective scopes preserved; AD238 unused"
+}

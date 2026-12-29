@@ -40,4 +40,48 @@ public final class Session121GradedAnomalies {
   public boolean localTracesVanish(){return mixedGravitationalZero&&cubicZero;}
  }
  public static Result construct(Request p){need(p!=null&&p.valid(),"actual same representation and commuting grading");return new Result(p);}
+
+ /** Factored evaluation of the SAME linear/cubic trace functionals on
+  * Hom(B,A), L_a(C)=X_a C-C Y_a. This is not a new Lie/anomaly engine or
+  * a physical grading choice. No dense dim(A)*dim(B) matrix is required. */
+ public static final class HomTraces implements java.io.Serializable {
+  public final int generators,targetDimension,sourceDimension;
+  public final boolean linearZero,cubicZero,leftLinearZero,leftCubicZero;
+  private final RationalComplex[] linear,leftLinear;
+  private final RationalComplex[][][] cubic,leftCubic;
+  private HomTraces(int n,int r,java.util.List<RationalComplex[][]> x,java.util.List<RationalComplex[][]> y){
+   targetDimension=n;sourceDimension=r;generators=x.size();int d=generators;
+   linear=Qi.zeros(d);leftLinear=Qi.zeros(d);cubic=new RationalComplex[d][d][d];leftCubic=new RationalComplex[d][d][d];
+   RationalComplex[] tx=Qi.zeros(d),ty=Qi.zeros(d);RationalComplex[][] qx=Qi.zero(d,d),qy=Qi.zero(d,d);
+   RationalComplex[][][][] xx=new RationalComplex[d][d][][],yy=new RationalComplex[d][d][][];
+   for(int a=0;a<d;a++){tx[a]=Qi.trace(x.get(a));ty[a]=Qi.trace(y.get(a));leftLinear[a]=tx[a];linear[a]=tx[a].multiply(Qi.of(r,0)).subtract(ty[a].multiply(Qi.of(n,0)));}
+   for(int a=0;a<d;a++)for(int b=a;b<d;b++){
+    xx[a][b]=Qi.add(Qi.mul(x.get(a),x.get(b)),Qi.mul(x.get(b),x.get(a)));xx[b][a]=xx[a][b];
+    yy[a][b]=Qi.add(Qi.mul(y.get(a),y.get(b)),Qi.mul(y.get(b),y.get(a)));yy[b][a]=yy[a][b];
+    qx[a][b]=qx[b][a]=Qi.trace(xx[a][b]).divide(Qi.of(2,0));qy[a][b]=qy[b][a]=Qi.trace(yy[a][b]).divide(Qi.of(2,0));
+   }
+   boolean lz=true,cz=true,lxz=true,cxz=true;
+   for(int a=0;a<d;a++){lz&=Qi.isZero(linear[a]);lxz&=Qi.isZero(leftLinear[a]);
+    for(int b=0;b<d;b++)for(int c=0;c<d;c++){
+     RationalComplex sx=tracePair(x.get(a),xx[b][c]),sy=tracePair(y.get(a),yy[b][c]);leftCubic[a][b][c]=sx;
+     RationalComplex minus=qx[a][b].multiply(ty[c]).add(qx[a][c].multiply(ty[b])).add(qx[b][c].multiply(ty[a]));
+     RationalComplex plus=tx[a].multiply(qy[b][c]).add(tx[b].multiply(qy[a][c])).add(tx[c].multiply(qy[a][b]));
+     cubic[a][b][c]=sx.multiply(Qi.of(r,0)).subtract(sy.multiply(Qi.of(n,0))).add(plus.subtract(minus).multiply(Qi.of(2,0)));
+     cz&=Qi.isZero(cubic[a][b][c]);cxz&=Qi.isZero(sx);
+    }
+   }
+   linearZero=lz;cubicZero=cz;leftLinearZero=lxz;leftCubicZero=cxz;
+  }
+  public RationalComplex[] linear(){return linear.clone();}public RationalComplex[] leftLinear(){return leftLinear.clone();}
+  public RationalComplex cubic(int a,int b,int c){indices(a,b,c);return cubic[a][b][c];}
+  public RationalComplex leftCubic(int a,int b,int c){indices(a,b,c);return leftCubic[a][b][c];}
+  private void indices(int a,int b,int c){need(a>=0&&b>=0&&c>=0&&a<generators&&b<generators&&c<generators,"actual trace tensor coordinates");}
+ }
+ private static RationalComplex tracePair(RationalComplex[][] a,RationalComplex[][] b){RationalComplex s=Qi.ZERO;for(int i=0;i<a.length;i++)for(int j=0;j<a.length;j++)if(!Qi.isZero(a[i][j])&&!Qi.isZero(b[j][i]))s=s.add(a[i][j].multiply(b[j][i]));return s;}
+ public static HomTraces homTraces(int targetDimension,int sourceDimension,java.util.List<RationalComplex[][]> left,java.util.List<RationalComplex[][]> right){
+  need(targetDimension>0&&sourceDimension>0&&left!=null&&right!=null&&left.size()==right.size(),"actual equal generator tuples and positive Hom dimensions");
+  for(RationalComplex[][] a:left)Session107TensorLaws.shape(a,targetDimension,targetDimension);
+  for(RationalComplex[][] a:right)Session107TensorLaws.shape(a,sourceDimension,sourceDimension);
+  return new HomTraces(targetDimension,sourceDimension,left,right);
+ }
 }
