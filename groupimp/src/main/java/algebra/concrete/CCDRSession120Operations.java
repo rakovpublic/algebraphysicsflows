@@ -7,6 +7,9 @@ import mathematics.jordan.Session120FullSourceArrow;
 import mathematics.jordan.Session120ScalarActionRadical;
 import mathematics.jordan.Session121ActionSymmetry;
 import mathematics.jordan.Session121GradedAnomalies;
+import mathematics.jordan.Session122OverlapSource;
+import mathematics.jordan.Session122ConnectionWilson;
+import mathematics.jordan.Session122NativeIsotropy;
 
 /** Minimal S120 full-coefficient action extension of the SAME initialized owner. */
 public final class CCDRSession120Operations {
@@ -23,6 +26,19 @@ public final class CCDRSession120Operations {
   public final Algebra<Session121ActionSymmetry.Result> actionSymmetries;
   public final Algebra<Session121GradedAnomalies.Request> anomalyInputs;
   public final Algebra<Session121GradedAnomalies.Result> gradedAnomalies;
+  public final Algebra<Session122OverlapSource.Request> overlapInputs;
+  public final Algebra<Session122OverlapSource.Result> overlaps;
+  public final Algebra<Session122OverlapSource.TransportRequest> overlapTransports;
+  public final Algebra<Session122OverlapSource.AnomalyRequest> overlapAnomalyInputs;
+  public final Algebra<Session122ConnectionWilson.Request> connectionInputs;
+  public final Algebra<Session122ConnectionWilson.Result> connections;
+  public final Algebra<Session122ConnectionWilson.TransportRequest> connectionTransports;
+  public final Algebra<Session122ConnectionWilson.OverlapRequest> connectionOverlapInputs;
+  public final Algebra<Session122NativeIsotropy.Result> nativeIsotropies;
+  public final Algebra<Session122NativeIsotropy.ArrowRequest> nativeIsotropyArrowInputs;
+  public final Algebra<Session122NativeIsotropy.Arrow> nativeIsotropyArrows;
+  public final Algebra<Session122NativeIsotropy.EdgeRequest> nativeEdgeInputs;
+  public final Algebra<Session122NativeIsotropy.EdgeComparison> nativeEdges;
   private Structural(ConcreteMathematics m){
    owner=m.localCarrierDescent;
    if(owner==null||owner.session115==null||owner.session115.session116==null||owner.session115.session116.session117==null||owner.session115.session116.session117.session118==null||owner.session115.session116.session117.session118.session119==null||owner.session115.session116.session117.session118.session119.session120!=null)
@@ -43,6 +59,32 @@ public final class CCDRSession120Operations {
    anomalyInputs=owner.carrier("SameObjectGradedAnomalyInputS121",Session121GradedAnomalies.Request.class,"Actual derived representation and supplied full commuting involution; not derived physical chirality",x->x!=null&&x.valid());
    gradedAnomalies=owner.carrier("SameObjectGradedAnomalyS121",Session121GradedAnomalies.Result.class,"Computed linear/cubic local complex-Weyl trace tensors and Ward identities, conditional grading; no global anomaly claim",x->x!=null&&x.valid());
    owner.unary("same-object-graded-anomalies-s121",anomalyInputs,gradedAnomalies,true,Session121GradedAnomalies::construct);
+   overlapInputs=owner.carrier("CertifiedSourceOverlapInputS122",Session122OverlapSource.Request.class,"Actual full source Wilson blocks, grading and checked rational sign certificate; no physical adoption",x->x!=null&&x.valid());
+   overlaps=owner.carrier("CertifiedSourceOverlapS122",Session122OverlapSource.Result.class,"Full equipped overlap, derived finite grading/index and same-object odd action; not physical families or SM",x->x!=null&&x.valid());
+   owner.unary("certified-source-overlap-s122",overlapInputs,overlaps,true,Session122OverlapSource::construct);
+   owner.unary("certified-overlap-fermion-action-s122",overlaps,actions,true,x->x.action);
+   overlapTransports=owner.carrier("CertifiedOverlapFrameInputS122",Session122OverlapSource.TransportRequest.class,"Actual previous overlap and invertible block-local coordinates; not a universal physical transporter",x->x!=null&&x.valid());
+   owner.unary("certified-overlap-frame-s122",overlapTransports,overlaps,true,Session122OverlapSource::transport);
+   overlapAnomalyInputs=owner.carrier("CertifiedOverlapAnomalyInputS122",Session122OverlapSource.AnomalyRequest.class,"Same actual overlap action and computed S121 symmetry; derived finite grading must commute",x->x!=null&&x.valid());
+   owner.unary("certified-overlap-anomaly-input-s122",overlapAnomalyInputs,anomalyInputs,true,Session122OverlapSource::anomalyInput);
+   connectionInputs=owner.carrier("SourceEdgeConnectionInputS122C1",Session122ConnectionWilson.Request.class,"Actual retained source graph, supplied metric-compatible graded links and odd edge coefficients; no full D input or native connection adoption",x->x!=null&&x.valid());
+   connections=owner.carrier("SourceEdgeConnectionWilsonS122C1",Session122ConnectionWilson.Result.class,"Assembled covariant incidence/Laplacian/Wilson-type blocks; complete parallel kernel and cycle-centralizer endomorphisms, not physical families or a gauge group",x->x!=null&&x.valid());
+   owner.unary("source-edge-wilson-s122-c1",connectionInputs,connections,true,Session122ConnectionWilson::construct);
+   connectionTransports=owner.carrier("SourceEdgeConnectionFrameS122C1",Session122ConnectionWilson.TransportRequest.class,"Actual assembled parent and invertible local frames moving all equipment",x->x!=null&&x.valid());
+   owner.unary("source-edge-wilson-frame-s122-c1",connectionTransports,connections,true,Session122ConnectionWilson::transport);
+   connectionOverlapInputs=owner.carrier("SourceEdgeOverlapInputS122C1",Session122ConnectionWilson.OverlapRequest.class,"Actual assembled Wilson parent, mass/spacing and checked-by-existing-engine sign certificate",x->x!=null&&x.valid());
+   owner.unary("source-edge-overlap-input-s122-c1",connectionOverlapInputs,overlapInputs,true,Session122ConnectionWilson::overlapInput);
+   nativeIsotropies=owner.carrier("NativeConfigurationIsotropyS122C2",Session122NativeIsotropy.Result.class,"Actual native pure-spinor configuration ray/vector/span stabilizers, phase characters and distinct induced Hom action; not physical gauge selection",x->x!=null&&x.valid());
+   owner.unary("native-source-isotropy-s122-c2",owner.session115.session116.session117.session118.generated,nativeIsotropies,true,Session122NativeIsotropy::construct);
+   nativeIsotropyArrowInputs=owner.carrier("NativeIsotropyArrowInputS122C2",Session122NativeIsotropy.ArrowRequest.class,"Identical actual S118 source-arrow endpoints and native isotropy results",x->x!=null&&x.valid());
+   nativeIsotropyArrows=owner.carrier("NativeIsotropyArrowS122C2",Session122NativeIsotropy.Arrow.class,"Actual isotropy inclusion, phase-character square and induced Hom module restriction",x->x!=null&&x.valid());
+   owner.unary("native-isotropy-restriction-s122-c2",nativeIsotropyArrowInputs,nativeIsotropyArrows,true,Session122NativeIsotropy::restrict);
+   nativeEdgeInputs=owner.carrier("NativeEdgeIsotropyInputS122C2",Session122NativeIsotropy.EdgeRequest.class,"Existing actual A1 edge address, not selected charges or a gauge algebra",x->x!=null&&x.valid());
+   nativeEdges=owner.carrier("NativeEdgeIsotropyComparisonS122C2",Session122NativeIsotropy.EdgeComparison.class,"Raw native rays versus orthogonalized and existing Peirce-trace marked pair; actual common embedding and failure defects",x->x!=null&&x.valid());
+   owner.unary("native-edge-isotropy-s122-c2",nativeEdgeInputs,nativeEdges,true,Session122NativeIsotropy::compare);
+   owner.law("S122C2 consumes only actual native S118 seed labels and the existing Spin(10) representation. Labelled-ray isotropy equals native annihilator-projector isotropy; point stabilizers are the kernel of the computed phase characters, constant on native Gram components. The induced Hom(W,S+) action X C-C X_W differs from the existing left-only action and has trace -16 tr(X_W). Actual native arrows intertwine this action. The marked-pair algebra is compared as an embedded representation with actual raw-source isotropy, never identified from a matching dimension. None of these finite background stabilizers is adopted as the physical gauge algebra.");
+   owner.law("S122C1 assembles the finite coefficient operator from the actual retained graph plus explicit local links/odd edge equipment, not an input full Wilson matrix. Positive edge metrics prove ker(L)=ker(B), identified with transported common cycle-holonomy fixed vectors. Parallel endomorphisms are the complete cycle commutant, not the physical gauge group; J/coframe/action/profile constraints remain distinct. The general Hermitian kernel square retains the noncommuting r[L,Q] term. Moving all equipment gives coordinate naturality, not adoption of a native transporter or dynamics.");
+   owner.law("S122 evaluates and verifies the unique rational spectral-sign certificate of the actual full weighted-Hermitian Wilson kernel, reusing exact Hermitian inertia. It constructs the overlap, checks GW, computes the modified grading and actual kernel index, and returns the SAME S120 odd action with M dagger G D. Local coordinate naturality is not physical gauging. The auxiliary self-adjoint spectral double does not add physical fields or remove mirrors. The derived finite grading is not source-selected physical chirality. No family count, gauge algebra or physical source is supplied by an index.");
    owner.law("S121 jointly computes local full-carrier fermion and real scalar linear actions from all supplied affine odd Hessians, complete polynomial potential and kinetic coefficients. The strict kernel also preserves D, J, pairing and the candidate profile. Failed generators are rejected, never projected. Exact bracket reconstruction, Jacobi and trace-form invariance are checked; a positive trace form certifies compact TYPE, not a global group. Graded local anomaly tensors require a supplied commuting involution and do not establish physical chirality or global consistency.");
    owner.law("S120C1 singular normal directions remain independent multiplier fields; compatibility constraints and the full saddle Euler matrix are retained. Native tensor-cochain arrows carry computed D/J/pairing/action defects, never a success flag. Yukawa invisibility is intersected with actual kinetic and polynomial-potential equations before a finite action quotient is constructed; no physical scalar species is removed without source authority.");
    owner.law("S120 B_uv=M_u^dagger G_u D_uv; the independent-odd-field Hessian is alpha(B_uv-B_vu^T). Full block pullback exists without D/J invariance. Operator restriction and real-structure restriction require their separate computed leakage to vanish. Local coordinate changes transport the inclusion too. No metric, J, physical source, family count or scalar field is adopted.");

@@ -1,0 +1,644 @@
+{
+  "schema": "S122_C1_CANONICAL_VERIFICATION",
+  "overall_scope": "SCOPED_CONDITIONAL_STRUCTURAL_PASS; FULL_MODULE_NOT_RUN; PHYSICAL_SM_UNRESOLVED",
+  "parent_commit": "9e3a0cdf078dc290dab8a4de0e510000f9771db9",
+  "current_epoch": {
+    "status": "PASS",
+    "started_utc": "2026-12-29T09:12:06.154419+00:00",
+    "head_at_launch": "9e3a0cdf078dc290dab8a4de0e510000f9771db9",
+    "source_sha256": {
+      "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+      "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java": "483fc061917e84130fd0d7031750edd0e45c29fe8ccc9d39845206d63a06393c",
+      "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "382e53229b22d2b459bb0c02d49258d700d3d8c9995f879de276161c6ead0907",
+      "groupimp/src/main/java/mathematics/jordan/Session109SourceIncidence.java": "d9e490812c6b8230856d3c324ae211c90310f24f9b4c1fd7ca97db1f4358a95b",
+      "groupimp/src/main/java/mathematics/jordan/Session109SourceMultiplicity.java": "c6a84b135c69bdba796c9bf341cae45b44d6acba3aeb70945c667ce47d39ff3d",
+      "groupimp/src/main/java/mathematics/jordan/Session118GeneratedSource.java": "231f47ace45610430c42fa851b432d1b5dcad9192a43fea63f5d4fa32dd97bdd",
+      "groupimp/src/main/java/mathematics/jordan/Session119SourceDomain.java": "5e2755c846ceff236b59cfaa7a7fafb3d7122c93a1126270af6ecdfd99adda09",
+      "groupimp/src/main/java/mathematics/jordan/Session120SourceFermionAction.java": "7cb0a486a8f664d4b5760515743c4b1ca7b48724bfc879c32d08fbcd0c7973fe",
+      "groupimp/src/main/java/mathematics/jordan/Session120SingularFermionDescent.java": "da621991dfa48207c364767ee6a6fcd102e31bc214da79729a1862226e0203df",
+      "groupimp/src/main/java/mathematics/jordan/Session120ScalarActionRadical.java": "6a19831ac9d040311e31263b016b57adb57d647e729ccec83248c4fe3f938451",
+      "groupimp/src/main/java/mathematics/jordan/Session121ActionSymmetry.java": "3723e8793dcfbc6e273048bbe1e7cd36ac41a1ab98259601ec32a20c8e3aa9aa",
+      "groupimp/src/main/java/mathematics/jordan/Session121GradedAnomalies.java": "a2747dbcaeeb3cc68ad66fd0450e57911c8c3af2ef2a044165891098c2f72787",
+      "groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java": "0539d288e0c37e0f9d9297d0cf8bfbba57118d52e0f21a2e9b25a157a13662a2",
+      "groupimp/src/main/java/mathematics/jordan/Session122ConnectionWilson.java": "9531e227b9c5ad0ef526a3d14af29edcbec9f32eee92b290e768d5625ddee211",
+      "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "6e3c3deea7c398da2c534e54c1b79cc9b43b3eb4e0269f7002da4d8bcfae25e8",
+      "groupimp/src/test/java/mathematics/jordan/Session120SourceFermionActionTest.java": "837d24823da852e9a3f07c49e8e75348a05c1d408cc16a3af2f80fc6a14fbef8",
+      "groupimp/src/test/java/mathematics/jordan/Session120ContinuationTest.java": "b2a7bbf218975f7fc7f989c61849832d4a31c3c563537732500f632c7a2193bc",
+      "groupimp/src/test/java/mathematics/jordan/Session121ActionSymmetryTest.java": "4fbcde13d44f23747cef1419be71bcb026aaa1cbadadd0c449eae74aa7ecfe30",
+      "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java": "8369e76d545bc52715bc92a8f1f69d8cf1baa7f740257f2f6bd9152e21b9fa31",
+      "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java": "71d6d266f1a0b8116164a4e67abc3563d1401757dfd8156783c1dd47467ead67",
+      "tools/session120/independent120.py": "55c6a83e9a1cd8a56e004dd25e224b263d7ca836c60cbdd5f63f86ddb441e73e",
+      "tools/session120/independent120_c1.py": "2929f642c48b28d6bf5182e8d778577afc8852ca5b3a2fed5584a75325bb7b11",
+      "tools/session121/independent121.py": "f19614c029a05698b260d64a989a774ba182f0e346757678fad31b274be03584",
+      "tools/session122/independent122.py": "4b0f2a664b39b25501c74429c7b53357b378f9a6450e63a947b35c54b2714057",
+      "tools/session122/verify122.py": "2a066fdbdeb4393cb9c335de365b5c18157b61a98cd6472974573af5ce075c95",
+      "tools/session122/independent122_c1.py": "bdff14fc60e9b6c256dfa9966dedbab91c956af6e5a881f422d78a9845abb880",
+      "tools/session122/verify122_c1.py": "9f66f592a4748f9e5a2a1b1abc8e7418ab5511551abade608b41cb7085a996e5"
+    },
+    "commands": [
+      [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session122/verify122.py",
+        "--evidence",
+        "/tmp/s122-c1-E0/maven",
+        "--build",
+        "/tmp/s122-baseline-build",
+        "--m2",
+        "/tmp/ccdr-java-toolchain/m2",
+        "--tests",
+        "Session120SourceFermionActionTest,Session120ContinuationTest,Session121ActionSymmetryTest,Session122OverlapSourceTest,Session122ConnectionWilsonTest",
+        "--timeout",
+        "1200",
+        "--no-independent"
+      ],
+      [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session122/independent122_c1.py",
+        "--export",
+        "/tmp/s122-c1-E0/maven/exports/S122_CONNECTIONS.json",
+        "--receipt",
+        "/tmp/s122-c1-E0/independent_c1.json"
+      ],
+      [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session122/independent122_c1.py",
+        "--export",
+        "/tmp/s122-c1-E0/maven/exports/S122_CONNECTIONS.json",
+        "--receipt",
+        "/tmp/s122-c1-E0/adversarial_c1.json",
+        "--adversarial"
+      ],
+      [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session122/independent122.py",
+        "--export",
+        "/tmp/s122-c1-E0/maven/exports/S122_OVERLAPS.json",
+        "--receipt",
+        "/tmp/s122-c1-E0/independent122.json"
+      ],
+      [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session121/independent121.py",
+        "--export",
+        "/tmp/s122-c1-E0/maven/exports/S121_ACTION_SYMMETRIES.json",
+        "--receipt",
+        "/tmp/s122-c1-E0/independent121.json"
+      ],
+      [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session120/independent120.py",
+        "--worktree",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned",
+        "--freeze",
+        "/tmp/s122-c1-E0/freeze.json",
+        "--export",
+        "/tmp/s122-c1-E0/maven/exports/S120_ACTIONS.json",
+        "--receipt",
+        "/tmp/s122-c1-E0/independent120.json"
+      ],
+      [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session120/independent120_c1.py",
+        "--worktree",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned",
+        "--freeze",
+        "/tmp/s122-c1-E0/freeze.json",
+        "--export",
+        "/tmp/s122-c1-E0/maven/exports/S120_C1_ACTIONS.json",
+        "--receipt",
+        "/tmp/s122-c1-E0/independent120c1.json"
+      ]
+    ],
+    "runs": [
+      {
+        "index": 0,
+        "returncode": 0,
+        "log_sha256": "b3b5b9bb0bb10578d9cd01374e7e72934917733b71091e3e4eb12e64c09f25f5"
+      },
+      {
+        "index": 1,
+        "returncode": 0,
+        "log_sha256": "c3641e39f1f086049cec3b4acfb6dae5b8393720e248f60acfa30a278d27dd4d"
+      },
+      {
+        "index": 2,
+        "returncode": 0,
+        "log_sha256": "dc5098d5756487f649c30165dacd7365fb4a5f40d8fbb46a103994d0098e21f2"
+      },
+      {
+        "index": 3,
+        "returncode": 0,
+        "log_sha256": "62e5321e8840187a55baf77dcf89777d6b16e5a42bf5c1352f0fe6dda5b2138c"
+      },
+      {
+        "index": 4,
+        "returncode": 0,
+        "log_sha256": "fa764c1c67da6019b433479bcdefcbf3012f752e4cc0f28416547c554fa8d2a0"
+      },
+      {
+        "index": 5,
+        "returncode": 0,
+        "log_sha256": "20ae57ced875af901af6d9bd639ecc8392a42d7a32a19539d14ae225d9a9a05f"
+      },
+      {
+        "index": 6,
+        "returncode": 0,
+        "log_sha256": "4b1b0714511872a1065a671d0156ef68330e46fbf737ac1703eb5cfc39b7d8a0"
+      }
+    ],
+    "inherited_full_module_not_verified": true,
+    "source_hashes_unchanged": true,
+    "elapsed_seconds": 901.8308743099915,
+    "finished_utc": "2026-12-29T09:27:08.410488+00:00"
+  },
+  "maven": {
+    "status": "PASS",
+    "started_utc": "2026-12-29T09:12:07.882225+00:00",
+    "worktree": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned",
+    "head_at_launch": "9e3a0cdf078dc290dab8a4de0e510000f9771db9",
+    "inputs": {
+      "groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java": "0539d288e0c37e0f9d9297d0cf8bfbba57118d52e0f21a2e9b25a157a13662a2",
+      "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java": "483fc061917e84130fd0d7031750edd0e45c29fe8ccc9d39845206d63a06393c",
+      "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "382e53229b22d2b459bb0c02d49258d700d3d8c9995f879de276161c6ead0907",
+      "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java": "8369e76d545bc52715bc92a8f1f69d8cf1baa7f740257f2f6bd9152e21b9fa31",
+      "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "6e3c3deea7c398da2c534e54c1b79cc9b43b3eb4e0269f7002da4d8bcfae25e8",
+      "groupimp/src/test/java/mathematics/jordan/Session99CriticalDerivationTest.java": "26669c2397ef3163340f4d1952adbec0565caed85a606c55a42c56f4c9fede1d",
+      "groupimp/src/main/java/mathematics/jordan/Session121ActionSymmetry.java": "3723e8793dcfbc6e273048bbe1e7cd36ac41a1ab98259601ec32a20c8e3aa9aa",
+      "groupimp/src/main/java/mathematics/jordan/Session121GradedAnomalies.java": "a2747dbcaeeb3cc68ad66fd0450e57911c8c3af2ef2a044165891098c2f72787",
+      "groupimp/src/main/java/mathematics/jordan/Session120SourceFermionAction.java": "7cb0a486a8f664d4b5760515743c4b1ca7b48724bfc879c32d08fbcd0c7973fe",
+      "tools/session122/independent122.py": "4b0f2a664b39b25501c74429c7b53357b378f9a6450e63a947b35c54b2714057",
+      "tools/session122/verify122.py": "2a066fdbdeb4393cb9c335de365b5c18157b61a98cd6472974573af5ce075c95",
+      "tools/session120/independent120_c1.py": "2929f642c48b28d6bf5182e8d778577afc8852ca5b3a2fed5584a75325bb7b11",
+      "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342"
+    },
+    "commands": [
+      [
+        "mvn",
+        "-o",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-Ds101.build.directory=/tmp/s122-baseline-build",
+        "-Dmaven.compiler.useIncrementalCompilation=false",
+        "-Dtest=Session120SourceFermionActionTest,Session120ContinuationTest,Session121ActionSymmetryTest,Session122OverlapSourceTest,Session122ConnectionWilsonTest",
+        "-Ds109.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds110.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds111.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds112.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds113.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds114.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds114c.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds115.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds115c.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds115d.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds116.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds116c.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds116e.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds117.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds117c1.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds118.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds118c1.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds119.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds119.c1.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds119.c2.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds120.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds120.c1.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds121.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds122.exports=/tmp/s122-c1-E0/maven/exports",
+        "-Ds103.inputs=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/docs/audit/session103/inputs",
+        "-DargLine=-Xmx1800m",
+        "test"
+      ]
+    ],
+    "runs": [
+      {
+        "command_index": 0,
+        "returncode": 0,
+        "timed_out": false,
+        "log_sha256": "be4b2303952085b352b1560d598c9dfa679158d2ec2494a2df31573ede0e5745"
+      }
+    ],
+    "build_reuse_explicit": true,
+    "tests_selector": "Session120SourceFermionActionTest,Session120ContinuationTest,Session121ActionSymmetryTest,Session122OverlapSourceTest,Session122ConnectionWilsonTest",
+    "timeout_seconds": 1200,
+    "input_hashes_unchanged": true,
+    "completed_classes": [
+      {
+        "class": "mathematics.jordan.Session122OverlapSourceTest",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "class": "mathematics.jordan.Session120ContinuationTest",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "class": "mathematics.jordan.Session120SourceFermionActionTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "class": "mathematics.jordan.Session122ConnectionWilsonTest",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "class": "mathematics.jordan.Session121ActionSymmetryTest",
+        "tests": 6,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ],
+    "completed_totals": {
+      "tests": 29,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "elapsed_seconds": 473.46857513999566,
+    "finished_utc": "2026-12-29T09:20:01.421044+00:00"
+  },
+  "independent_c1": {
+    "status": "PASS",
+    "counts": {
+      "assertions": 1442,
+      "matrix_equalities": 967,
+      "matrix_entries": 19232
+    },
+    "connections": [
+      {
+        "label": "flat_noncommuting",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 2,
+        "endomorphism_dimension": 4,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "one_fixed_direction",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 1,
+        "endomorphism_dimension": 2,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "no_fixed_vector_central_holonomy",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 0,
+        "endomorphism_dimension": 4,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "complex_link_real_defect",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 1,
+        "endomorphism_dimension": 2,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "frame_parent",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 1,
+        "endomorphism_dimension": 2,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "nonunitary_frame",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 1,
+        "endomorphism_dimension": 2,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "weight_parent",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 1,
+        "endomorphism_dimension": 2,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "changed_positive_weights",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 1,
+        "endomorphism_dimension": 2,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "assembled_overlap_parent",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 2,
+        "endomorphism_dimension": 4,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "disconnected_actual_source",
+        "dimension": 8,
+        "components": 2,
+        "parallel_dimension": 4,
+        "endomorphism_dimension": 8,
+        "noncommuting_L_Q": true
+      }
+    ],
+    "overlap_cases": 1,
+    "scope": "Structural finite source-edge/equipped holonomy and same-parent overlap only; no native link, family or physical SM selection",
+    "export_sha256": "717d6aa535050cf6f27762d4193390bc9a2cd608feff293f775d72e6ac541da6",
+    "utc": "2026-12-29T09:20:04.927916+00:00"
+  },
+  "adversarial_c1": {
+    "status": "PASS",
+    "rejected": 17,
+    "controls": [
+      "B",
+      "L",
+      "Q",
+      "D_W",
+      "cycle_equations",
+      "parallel_basis",
+      "endomorphism_equations",
+      "H2_at_half",
+      "incomplete_endomorphism_basis",
+      "zero_edge_weight",
+      "nonisometric_link",
+      "even_edge_coefficient",
+      "forged_parallel_dimension",
+      "forged_endomorphism_dimension",
+      "false_real_defect",
+      "wrong_frame",
+      "detached_overlap"
+    ],
+    "export_sha256": "717d6aa535050cf6f27762d4193390bc9a2cd608feff293f775d72e6ac541da6",
+    "utc": "2026-12-29T09:20:13.784459+00:00"
+  },
+  "fresh_inherited": {
+    "independent122": {
+      "status": "PASS",
+      "scope": "Specified equipped finite source certificates only; no physical source/family/chirality/gauge/global adoption",
+      "export_sha256": "24a34314895ec990a8ef3e0bc7b4bb43dc49af870d7ff9d50dad58800e18e38f",
+      "counts": {
+        "assertions": 585,
+        "matrix_equalities": 287,
+        "matrix_entries": 25760
+      },
+      "cases": [
+        {
+          "label": "nonlocal_two_absolute_eigenvalues",
+          "dimension": 8,
+          "index": "0",
+          "zero_modes": 0,
+          "nonselfadjoint_operator": true
+        },
+        {
+          "label": "different_valid_certificate_same_operator",
+          "dimension": 8,
+          "index": "0",
+          "zero_modes": 0,
+          "nonselfadjoint_operator": true
+        },
+        {
+          "label": "frame_parent",
+          "dimension": 8,
+          "index": "0",
+          "zero_modes": 0,
+          "nonselfadjoint_operator": true
+        },
+        {
+          "label": "nonunitary_complex_frame",
+          "dimension": 8,
+          "index": "0",
+          "zero_modes": 0,
+          "nonselfadjoint_operator": true
+        },
+        {
+          "label": "composed_nonunitary_frames",
+          "dimension": 8,
+          "index": "0",
+          "zero_modes": 0,
+          "nonselfadjoint_operator": true
+        },
+        {
+          "label": "index_control_0",
+          "dimension": 8,
+          "index": "0",
+          "zero_modes": 0,
+          "nonselfadjoint_operator": false
+        },
+        {
+          "label": "index_control_1",
+          "dimension": 8,
+          "index": "2",
+          "zero_modes": 2,
+          "nonselfadjoint_operator": false
+        },
+        {
+          "label": "index_control_2",
+          "dimension": 8,
+          "index": "4",
+          "zero_modes": 4,
+          "nonselfadjoint_operator": false
+        },
+        {
+          "label": "finite_graded_anomaly_parent",
+          "dimension": 8,
+          "index": "8",
+          "zero_modes": 8,
+          "nonselfadjoint_operator": false
+        },
+        {
+          "label": "local_frame_orbit_parent",
+          "dimension": 8,
+          "index": "4",
+          "zero_modes": 4,
+          "nonselfadjoint_operator": false
+        },
+        {
+          "label": "local_frame_orbit_changed_operator",
+          "dimension": 8,
+          "index": "4",
+          "zero_modes": 4,
+          "nonselfadjoint_operator": false
+        }
+      ],
+      "utc": "2026-12-29T09:20:18.287963+00:00"
+    },
+    "independent121": {
+      "status": "PASS",
+      "schema": "S121_INDEPENDENT_EXACT_SAME_OBJECT_RECONSTRUCTION",
+      "counts": {
+        "matrix_equalities": 243,
+        "matrix_entries": 204639,
+        "scalar_assertions": 1301
+      },
+      "symmetry_cases": 8,
+      "anomaly_cases": 3,
+      "dimensions": [
+        {
+          "label": "joint_yukawa_rotating_scalars",
+          "dimension": 1,
+          "action_dimension": 25,
+          "center_dimension": 1,
+          "derived_dimension": 0,
+          "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+        },
+        {
+          "label": "anisotropic_potential_removes_continuous_rotation",
+          "dimension": 0,
+          "action_dimension": 24,
+          "center_dimension": 0,
+          "derived_dimension": 0,
+          "compact_certificate": "ZERO_ALGEBRA"
+        },
+        {
+          "label": "nonlocal_operator_diagonal_orthogonal",
+          "dimension": 3,
+          "action_dimension": 72,
+          "center_dimension": 0,
+          "derived_dimension": 3,
+          "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+        },
+        {
+          "label": "independent_real_planes",
+          "dimension": 4,
+          "action_dimension": 32,
+          "center_dimension": 4,
+          "derived_dimension": 0,
+          "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+        },
+        {
+          "label": "degenerate_pairing_and_kinetic_dilations",
+          "dimension": 5,
+          "action_dimension": 9,
+          "center_dimension": 5,
+          "derived_dimension": 0,
+          "compact_certificate": "NOT_CERTIFIED_BY_TRACE_FORM"
+        },
+        {
+          "label": "no_nonzero_compatible_generator",
+          "dimension": 0,
+          "action_dimension": 8,
+          "center_dimension": 0,
+          "derived_dimension": 0,
+          "compact_certificate": "ZERO_ALGEBRA"
+        },
+        {
+          "label": "profile_preserving_nonlocal_plane",
+          "dimension": 1,
+          "action_dimension": 32,
+          "center_dimension": 1,
+          "derived_dimension": 0,
+          "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+        },
+        {
+          "label": "same_profile_in_nonunitary_complex_frames",
+          "dimension": 1,
+          "action_dimension": 32,
+          "center_dimension": 1,
+          "derived_dimension": 0,
+          "compact_certificate": "POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM"
+        }
+      ],
+      "export_sha256": "427cb9cd41c375867e6ebb0765fe20e508891d218cdd71dfa942fe8da6e11c5d",
+      "scope": "Specified finite actions only; physical source, gauging, chirality, families, Higgs and global consistency remain unproved",
+      "finished_utc": "2026-12-29T09:26:43.859811+00:00"
+    },
+    "independent120": {
+      "schema": "S120K0_INDEPENDENT_EXACT_RECONSTRUCTION",
+      "status": "PASS",
+      "counts": {
+        "matrix_equalities": 230,
+        "matrix_entries": 4172,
+        "scalar_assertions": 215,
+        "exterior_coefficients": 210,
+        "binding_checks": 33
+      },
+      "cases": 5,
+      "as_used_sha256": "75ad7f683ed4039fb96ee6b9f371335ea5eb087bcd2c456010e3869838926aa9",
+      "export_sha256": "d3cfdb8d42a07b897295d22cb1220352839d8b32c115f8d3e0cc7f4f79dc9b31",
+      "scope": "Finite exported equipped action/leakage plus explicit overlap defect controls; analytic proofs are separate, private Java identity not claimed; no physical source/family/SM acceptance",
+      "ended_utc": "2026-12-29T09:26:59.683949+00:00"
+    },
+    "independent120c1": {
+      "schema": "S120C1K0_NEW_INDEPENDENT_EXACT_RECONSTRUCTION",
+      "status": "PASS",
+      "counts": {
+        "matrix_equalities": 488,
+        "matrix_entries": 22634,
+        "scalar_assertions": 67,
+        "polynomial_equalities": 14,
+        "binding_checks": 33
+      },
+      "cases": {
+        "singular": 6,
+        "native_arrows": 7,
+        "scalar": 7
+      },
+      "as_used_sha256": "75ad7f683ed4039fb96ee6b9f371335ea5eb087bcd2c456010e3869838926aa9",
+      "export_sha256": "41e34993ab157d54a82610bdd501901cf0dc1c2d5911702f9940dc96a4dd0836",
+      "predecessor_acceptance_called": false,
+      "scope": "NEW specified finite actions only. Native I/cochain maps are consumed inputs; private Java owner/identity/defensive controls remain Java-only. No actual physical source identification, full P7 repair, uniform three, one-Higgs, or full S.",
+      "ended_utc": "2026-12-29T09:27:04.974348+00:00"
+    }
+  },
+  "fresh_native_equivalence": {
+    "S120_ACTIONS.json": {
+      "sha256": "d3cfdb8d42a07b897295d22cb1220352839d8b32c115f8d3e0cc7f4f79dc9b31",
+      "bytes": 36862,
+      "byte_identical_to_parent_committed_native_packet": true
+    },
+    "S120_C1_ACTIONS.json": {
+      "sha256": "41e34993ab157d54a82610bdd501901cf0dc1c2d5911702f9940dc96a4dd0836",
+      "bytes": 105290,
+      "byte_identical_to_parent_committed_native_packet": true
+    },
+    "S121_ACTION_SYMMETRIES.json": {
+      "sha256": "427cb9cd41c375867e6ebb0765fe20e508891d218cdd71dfa942fe8da6e11c5d",
+      "bytes": 124915,
+      "byte_identical_to_parent_committed_native_packet": true
+    },
+    "S122_OVERLAPS.json": {
+      "sha256": "24a34314895ec990a8ef3e0bc7b4bb43dc49af870d7ff9d50dad58800e18e38f",
+      "bytes": 34049,
+      "byte_identical_to_parent_committed_native_packet": true
+    }
+  },
+  "source_binding": {
+    "path": "FRESH_SOURCE_BINDING.json",
+    "files": 1697,
+    "authority_pins": 6,
+    "runtime_binding_identical_subset": 27,
+    "sha256": "8803345badff631f9e530e142c390cdec2a3dd5f6dbdfff384c9df8cc74e1be1",
+    "committed_blob_byte_check": "Performed after commit; receipt in external continuation release verification, avoiding circular self-identification"
+  },
+  "logs": {
+    "0.log": "{\n  \"status\": \"PASS\",\n  \"started_utc\": \"2026-12-29T09:12:07.882225+00:00\",\n  \"worktree\": \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned\",\n  \"head_at_launch\": \"9e3a0cdf078dc290dab8a4de0e510000f9771db9\",\n  \"inputs\": {\n    \"groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java\": \"0539d288e0c37e0f9d9297d0cf8bfbba57118d52e0f21a2e9b25a157a13662a2\",\n    \"groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java\": \"483fc061917e84130fd0d7031750edd0e45c29fe8ccc9d39845206d63a06393c\",\n    \"groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java\": \"382e53229b22d2b459bb0c02d49258d700d3d8c9995f879de276161c6ead0907\",\n    \"groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java\": \"8369e76d545bc52715bc92a8f1f69d8cf1baa7f740257f2f6bd9152e21b9fa31\",\n    \"groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java\": \"6e3c3deea7c398da2c534e54c1b79cc9b43b3eb4e0269f7002da4d8bcfae25e8\",\n    \"groupimp/src/test/java/mathematics/jordan/Session99CriticalDerivationTest.java\": \"26669c2397ef3163340f4d1952adbec0565caed85a606c55a42c56f4c9fede1d\",\n    \"groupimp/src/main/java/mathematics/jordan/Session121ActionSymmetry.java\": \"3723e8793dcfbc6e273048bbe1e7cd36ac41a1ab98259601ec32a20c8e3aa9aa\",\n    \"groupimp/src/main/java/mathematics/jordan/Session121GradedAnomalies.java\": \"a2747dbcaeeb3cc68ad66fd0450e57911c8c3af2ef2a044165891098c2f72787\",\n    \"groupimp/src/main/java/mathematics/jordan/Session120SourceFermionAction.java\": \"7cb0a486a8f664d4b5760515743c4b1ca7b48724bfc879c32d08fbcd0c7973fe\",\n    \"tools/session122/independent122.py\": \"4b0f2a664b39b25501c74429c7b53357b378f9a6450e63a947b35c54b2714057\",\n    \"tools/session122/verify122.py\": \"2a066fdbdeb4393cb9c335de365b5c18157b61a98cd6472974573af5ce075c95\",\n    \"tools/session120/independent120_c1.py\": \"2929f642c48b28d6bf5182e8d778577afc8852ca5b3a2fed5584a75325bb7b11\",\n    \"groupimp/pom.xml\": \"223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342\"\n  },\n  \"commands\": [\n    [\n      \"mvn\",\n      \"-o\",\n      \"-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2\",\n      \"-Ds101.build.directory=/tmp/s122-baseline-build\",\n      \"-Dmaven.compiler.useIncrementalCompilation=false\",\n      \"-Dtest=Session120SourceFermionActionTest,Session120ContinuationTest,Session121ActionSymmetryTest,Session122OverlapSourceTest,Session122ConnectionWilsonTest\",\n      \"-Ds109.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds110.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds111.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds112.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds113.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds114.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds114c.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds115.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds115c.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds115d.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds116.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds116c.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds116e.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds117.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds117c1.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds118.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds118c1.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds119.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds119.c1.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds119.c2.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds120.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds120.c1.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds121.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds122.exports=/tmp/s122-c1-E0/maven/exports\",\n      \"-Ds103.inputs=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/docs/audit/session103/inputs\",\n      \"-DargLine=-Xmx1800m\",\n      \"test\"\n    ]\n  ],\n  \"runs\": [\n    {\n      \"command_index\": 0,\n      \"returncode\": 0,\n      \"timed_out\": false,\n      \"log_sha256\": \"be4b2303952085b352b1560d598c9dfa679158d2ec2494a2df31573ede0e5745\"\n    }\n  ],\n  \"build_reuse_explicit\": true,\n  \"tests_selector\": \"Session120SourceFermionActionTest,Session120ContinuationTest,Session121ActionSymmetryTest,Session122OverlapSourceTest,Session122ConnectionWilsonTest\",\n  \"timeout_seconds\": 1200,\n  \"input_hashes_unchanged\": true,\n  \"completed_classes\": [\n    {\n      \"class\": \"mathematics.jordan.Session122OverlapSourceTest\",\n      \"tests\": 7,\n      \"failures\": 0,\n      \"errors\": 0,\n      \"skipped\": 0\n    },\n    {\n      \"class\": \"mathematics.jordan.Session120ContinuationTest\",\n      \"tests\": 5,\n      \"failures\": 0,\n      \"errors\": 0,\n      \"skipped\": 0\n    },\n    {\n      \"class\": \"mathematics.jordan.Session120SourceFermionActionTest\",\n      \"tests\": 3,\n      \"failures\": 0,\n      \"errors\": 0,\n      \"skipped\": 0\n    },\n    {\n      \"class\": \"mathematics.jordan.Session122ConnectionWilsonTest\",\n      \"tests\": 8,\n      \"failures\": 0,\n      \"errors\": 0,\n      \"skipped\": 0\n    },\n    {\n      \"class\": \"mathematics.jordan.Session121ActionSymmetryTest\",\n      \"tests\": 6,\n      \"failures\": 0,\n      \"errors\": 0,\n      \"skipped\": 0\n    }\n  ],\n  \"completed_totals\": {\n    \"tests\": 29,\n    \"failures\": 0,\n    \"errors\": 0,\n    \"skipped\": 0\n  },\n  \"elapsed_seconds\": 473.46857513999566,\n  \"finished_utc\": \"2026-12-29T09:20:01.421044+00:00\"\n}\n",
+    "1.log": "{\n  \"status\": \"PASS\",\n  \"counts\": {\n    \"assertions\": 1442,\n    \"matrix_equalities\": 967,\n    \"matrix_entries\": 19232\n  },\n  \"connections\": [\n    {\n      \"label\": \"flat_noncommuting\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 2,\n      \"endomorphism_dimension\": 4,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"one_fixed_direction\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 1,\n      \"endomorphism_dimension\": 2,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"no_fixed_vector_central_holonomy\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 0,\n      \"endomorphism_dimension\": 4,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"complex_link_real_defect\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 1,\n      \"endomorphism_dimension\": 2,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"frame_parent\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 1,\n      \"endomorphism_dimension\": 2,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"nonunitary_frame\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 1,\n      \"endomorphism_dimension\": 2,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"weight_parent\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 1,\n      \"endomorphism_dimension\": 2,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"changed_positive_weights\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 1,\n      \"endomorphism_dimension\": 2,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"assembled_overlap_parent\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 2,\n      \"endomorphism_dimension\": 4,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"disconnected_actual_source\",\n      \"dimension\": 8,\n      \"components\": 2,\n      \"parallel_dimension\": 4,\n      \"endomorphism_dimension\": 8,\n      \"noncommuting_L_Q\": true\n    }\n  ],\n  \"overlap_cases\": 1,\n  \"scope\": \"Structural finite source-edge/equipped holonomy and same-parent overlap only; no native link, family or physical SM selection\",\n  \"export_sha256\": \"717d6aa535050cf6f27762d4193390bc9a2cd608feff293f775d72e6ac541da6\",\n  \"utc\": \"2026-12-29T09:20:04.927916+00:00\"\n}\n",
+    "2.log": "{\n  \"status\": \"PASS\",\n  \"rejected\": 17,\n  \"controls\": [\n    \"B\",\n    \"L\",\n    \"Q\",\n    \"D_W\",\n    \"cycle_equations\",\n    \"parallel_basis\",\n    \"endomorphism_equations\",\n    \"H2_at_half\",\n    \"incomplete_endomorphism_basis\",\n    \"zero_edge_weight\",\n    \"nonisometric_link\",\n    \"even_edge_coefficient\",\n    \"forged_parallel_dimension\",\n    \"forged_endomorphism_dimension\",\n    \"false_real_defect\",\n    \"wrong_frame\",\n    \"detached_overlap\"\n  ],\n  \"export_sha256\": \"717d6aa535050cf6f27762d4193390bc9a2cd608feff293f775d72e6ac541da6\",\n  \"utc\": \"2026-12-29T09:20:13.784459+00:00\"\n}\n",
+    "3.log": "{\n  \"status\": \"PASS\",\n  \"scope\": \"Specified equipped finite source certificates only; no physical source/family/chirality/gauge/global adoption\",\n  \"export_sha256\": \"24a34314895ec990a8ef3e0bc7b4bb43dc49af870d7ff9d50dad58800e18e38f\",\n  \"counts\": {\n    \"assertions\": 585,\n    \"matrix_equalities\": 287,\n    \"matrix_entries\": 25760\n  },\n  \"cases\": [\n    {\n      \"label\": \"nonlocal_two_absolute_eigenvalues\",\n      \"dimension\": 8,\n      \"index\": \"0\",\n      \"zero_modes\": 0,\n      \"nonselfadjoint_operator\": true\n    },\n    {\n      \"label\": \"different_valid_certificate_same_operator\",\n      \"dimension\": 8,\n      \"index\": \"0\",\n      \"zero_modes\": 0,\n      \"nonselfadjoint_operator\": true\n    },\n    {\n      \"label\": \"frame_parent\",\n      \"dimension\": 8,\n      \"index\": \"0\",\n      \"zero_modes\": 0,\n      \"nonselfadjoint_operator\": true\n    },\n    {\n      \"label\": \"nonunitary_complex_frame\",\n      \"dimension\": 8,\n      \"index\": \"0\",\n      \"zero_modes\": 0,\n      \"nonselfadjoint_operator\": true\n    },\n    {\n      \"label\": \"composed_nonunitary_frames\",\n      \"dimension\": 8,\n      \"index\": \"0\",\n      \"zero_modes\": 0,\n      \"nonselfadjoint_operator\": true\n    },\n    {\n      \"label\": \"index_control_0\",\n      \"dimension\": 8,\n      \"index\": \"0\",\n      \"zero_modes\": 0,\n      \"nonselfadjoint_operator\": false\n    },\n    {\n      \"label\": \"index_control_1\",\n      \"dimension\": 8,\n      \"index\": \"2\",\n      \"zero_modes\": 2,\n      \"nonselfadjoint_operator\": false\n    },\n    {\n      \"label\": \"index_control_2\",\n      \"dimension\": 8,\n      \"index\": \"4\",\n      \"zero_modes\": 4,\n      \"nonselfadjoint_operator\": false\n    },\n    {\n      \"label\": \"finite_graded_anomaly_parent\",\n      \"dimension\": 8,\n      \"index\": \"8\",\n      \"zero_modes\": 8,\n      \"nonselfadjoint_operator\": false\n    },\n    {\n      \"label\": \"local_frame_orbit_parent\",\n      \"dimension\": 8,\n      \"index\": \"4\",\n      \"zero_modes\": 4,\n      \"nonselfadjoint_operator\": false\n    },\n    {\n      \"label\": \"local_frame_orbit_changed_operator\",\n      \"dimension\": 8,\n      \"index\": \"4\",\n      \"zero_modes\": 4,\n      \"nonselfadjoint_operator\": false\n    }\n  ],\n  \"utc\": \"2026-12-29T09:20:18.287963+00:00\"\n}\n",
+    "4.log": "{\n  \"status\": \"PASS\",\n  \"schema\": \"S121_INDEPENDENT_EXACT_SAME_OBJECT_RECONSTRUCTION\",\n  \"counts\": {\n    \"matrix_equalities\": 243,\n    \"matrix_entries\": 204639,\n    \"scalar_assertions\": 1301\n  },\n  \"symmetry_cases\": 8,\n  \"anomaly_cases\": 3,\n  \"dimensions\": [\n    {\n      \"label\": \"joint_yukawa_rotating_scalars\",\n      \"dimension\": 1,\n      \"action_dimension\": 25,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 0,\n      \"compact_certificate\": \"POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM\"\n    },\n    {\n      \"label\": \"anisotropic_potential_removes_continuous_rotation\",\n      \"dimension\": 0,\n      \"action_dimension\": 24,\n      \"center_dimension\": 0,\n      \"derived_dimension\": 0,\n      \"compact_certificate\": \"ZERO_ALGEBRA\"\n    },\n    {\n      \"label\": \"nonlocal_operator_diagonal_orthogonal\",\n      \"dimension\": 3,\n      \"action_dimension\": 72,\n      \"center_dimension\": 0,\n      \"derived_dimension\": 3,\n      \"compact_certificate\": \"POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM\"\n    },\n    {\n      \"label\": \"independent_real_planes\",\n      \"dimension\": 4,\n      \"action_dimension\": 32,\n      \"center_dimension\": 4,\n      \"derived_dimension\": 0,\n      \"compact_certificate\": \"POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM\"\n    },\n    {\n      \"label\": \"degenerate_pairing_and_kinetic_dilations\",\n      \"dimension\": 5,\n      \"action_dimension\": 9,\n      \"center_dimension\": 5,\n      \"derived_dimension\": 0,\n      \"compact_certificate\": \"NOT_CERTIFIED_BY_TRACE_FORM\"\n    },\n    {\n      \"label\": \"no_nonzero_compatible_generator\",\n      \"dimension\": 0,\n      \"action_dimension\": 8,\n      \"center_dimension\": 0,\n      \"derived_dimension\": 0,\n      \"compact_certificate\": \"ZERO_ALGEBRA\"\n    },\n    {\n      \"label\": \"profile_preserving_nonlocal_plane\",\n      \"dimension\": 1,\n      \"action_dimension\": 32,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 0,\n      \"compact_certificate\": \"POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM\"\n    },\n    {\n      \"label\": \"same_profile_in_nonunitary_complex_frames\",\n      \"dimension\": 1,\n      \"action_dimension\": 32,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 0,\n      \"compact_certificate\": \"POSITIVE_DEFINITE_AD_INVARIANT_TRACE_FORM\"\n    }\n  ],\n  \"export_sha256\": \"427cb9cd41c375867e6ebb0765fe20e508891d218cdd71dfa942fe8da6e11c5d\",\n  \"scope\": \"Specified finite actions only; physical source, gauging, chirality, families, Higgs and global consistency remain unproved\",\n  \"finished_utc\": \"2026-12-29T09:26:43.859811+00:00\"\n}\n",
+    "5.log": "{\n  \"schema\": \"S120K0_INDEPENDENT_EXACT_RECONSTRUCTION\",\n  \"status\": \"PASS\",\n  \"counts\": {\n    \"matrix_equalities\": 230,\n    \"matrix_entries\": 4172,\n    \"scalar_assertions\": 215,\n    \"exterior_coefficients\": 210,\n    \"binding_checks\": 33\n  },\n  \"cases\": 5,\n  \"as_used_sha256\": \"75ad7f683ed4039fb96ee6b9f371335ea5eb087bcd2c456010e3869838926aa9\",\n  \"export_sha256\": \"d3cfdb8d42a07b897295d22cb1220352839d8b32c115f8d3e0cc7f4f79dc9b31\",\n  \"scope\": \"Finite exported equipped action/leakage plus explicit overlap defect controls; analytic proofs are separate, private Java identity not claimed; no physical source/family/SM acceptance\",\n  \"ended_utc\": \"2026-12-29T09:26:59.683949+00:00\"\n}\n",
+    "6.log": "{\n  \"schema\": \"S120C1K0_NEW_INDEPENDENT_EXACT_RECONSTRUCTION\",\n  \"status\": \"PASS\",\n  \"counts\": {\n    \"matrix_equalities\": 488,\n    \"matrix_entries\": 22634,\n    \"scalar_assertions\": 67,\n    \"polynomial_equalities\": 14,\n    \"binding_checks\": 33\n  },\n  \"cases\": {\n    \"singular\": 6,\n    \"native_arrows\": 7,\n    \"scalar\": 7\n  },\n  \"as_used_sha256\": \"75ad7f683ed4039fb96ee6b9f371335ea5eb087bcd2c456010e3869838926aa9\",\n  \"export_sha256\": \"41e34993ab157d54a82610bdd501901cf0dc1c2d5911702f9940dc96a4dd0836\",\n  \"predecessor_acceptance_called\": false,\n  \"scope\": \"NEW specified finite actions only. Native I/cochain maps are consumed inputs; private Java owner/identity/defensive controls remain Java-only. No actual physical source identification, full P7 repair, uniform three, one-Higgs, or full S.\",\n  \"ended_utc\": \"2026-12-29T09:27:04.974348+00:00\"\n}\n"
+  },
+  "maven_log": "[INFO] Scanning for projects...\n[INFO] \n[INFO] ----------------------< com.rakovpublic:groupimp >----------------------\n[INFO] Building groupimp 1.0-SNAPSHOT\n[INFO]   from pom.xml\n[INFO] --------------------------------[ jar ]---------------------------------\n[INFO] \n[INFO] --- resources:3.3.1:resources (default-resources) @ groupimp ---\n[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!\n[INFO] Copying 7 resources from src/main/resources to ../../../../../../../../../tmp/s122-baseline-build/classes\n[INFO] \n[INFO] --- compiler:3.13.0:compile (default-compile) @ groupimp ---\n[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!\n[INFO] Compiling 3 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s122-baseline-build/classes\n[WARNING] bootstrap class path not set in conjunction with -source 8\n[INFO] \n[INFO] --- resources:3.3.1:testResources (default-testResources) @ groupimp ---\n[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!\n[INFO] Copying 14 resources from src/test/resources to ../../../../../../../../../tmp/s122-baseline-build/test-classes\n[INFO] \n[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ groupimp ---\n[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!\n[INFO] Compiling 2 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s122-baseline-build/test-classes\n[WARNING] bootstrap class path not set in conjunction with -source 8\n[INFO] \n[INFO] --- surefire:3.2.5:test (default-test) @ groupimp ---\n[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider\n[INFO] \n[INFO] -------------------------------------------------------\n[INFO]  T E S T S\n[INFO] -------------------------------------------------------\n[INFO] Running mathematics.jordan.Session122ConnectionWilsonTest\nERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...\n[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.536 s -- in mathematics.jordan.Session122ConnectionWilsonTest\n[INFO] Running mathematics.jordan.Session121ActionSymmetryTest\n[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.556 s -- in mathematics.jordan.Session121ActionSymmetryTest\n[INFO] Running mathematics.jordan.Session120SourceFermionActionTest\n[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.227 s -- in mathematics.jordan.Session120SourceFermionActionTest\n[INFO] Running mathematics.jordan.Session120ContinuationTest\n[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.221 s -- in mathematics.jordan.Session120ContinuationTest\n[INFO] Running mathematics.jordan.Session122OverlapSourceTest\n[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.169 s -- in mathematics.jordan.Session122OverlapSourceTest\n[INFO] \n[INFO] Results:\n[INFO] \n[INFO] Tests run: 29, Failures: 0, Errors: 0, Skipped: 0\n[INFO] \n[INFO] ------------------------------------------------------------------------\n[INFO] BUILD SUCCESS\n[INFO] ------------------------------------------------------------------------\n[INFO] Total time:  07:49 min\n[INFO] Finished at: 2026-12-29T09:19:59Z\n[INFO] ------------------------------------------------------------------------\n",
+  "current_failed_or_repaired_epochs": [],
+  "inherited_module_note": "Earlier S122 full-module run timed out with a legacy heap error; isolated S80 passed then. Neither is current continuation full-module acceptance; the full module was not rerun.",
+  "build_note": "Reused baseline build explicitly; Maven recompiled three main and two test sources. No clean-build, standalone javac, CI, Lean or Java 8 runtime execution claimed.",
+  "physical_terminal_status": "UNRESOLVED_ACTUAL_SOURCE[PHYSICAL_GEOMETRY_WILSON_DOMAIN_FIELDS_J_GLOBAL_SOURCE_COMPARISON]",
+  "full_original_physical_closures": 0,
+  "next_unused_task_id_on_branch": "T15645",
+  "created_utc": "2026-12-29T09:34:16.501932+00:00"
+}

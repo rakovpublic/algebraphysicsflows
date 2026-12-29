@@ -1,0 +1,19 @@
+{
+  "schema": "S122_C2_APPEND_ONLY_NATIVE_STRUCTURAL_OVERLAY",
+  "starting_commit": "72fbca6cd0900a270db8313e8c61be34c3b7b9ef",
+  "branch": "session122-sol61",
+  "parent_overlay": "docs/audit/session122/continuation1/TASK_LEDGER.json",
+  "inherited_original_obligations": 4096,
+  "inherited_exact_references": 2207,
+  "full_original_physical_obligations_discharged_here": 0,
+  "tasks": [
+    {"id":"T15645","title":"Actual native configuration isotropy and infinitesimal phase quotient","status":"VERIFIED_SCOPED_STRUCTURAL","proof":"DERIVATION.md Theorems 1-2","positive_result":"Complete point/ray/span stabilizers from original pure spinors in the existing compact D5 action; independent actual annihilator-projector equations; complete phase kernel, Gram bound and derived-annihilation identities; no supplied gauge or links.","boundary":"Finite background isotropy is not adopted as the physical gauge-selection law or an all-P7 result."},
+    {"id":"T15646","title":"Induced source Hom representation and actual native-arrow naturality","status":"VERIFIED_SCOPED_STRUCTURAL","proof":"DERIVATION.md Theorems 3-4","positive_result":"Full Hom(W,S+) conjugation representation, fixed seed, exact trace and compatible restrictions using identical old S118 family maps; original left-only action retained separately.","boundary":"No quotient, physical family interpretation or replacement of the old source action is adopted."},
+    {"id":"T15647","title":"Actual raw-versus-marked native edge embedding and central representation invariant","status":"VERIFIED_SCOPED_STRUCTURAL","proof":"DERIVATION.md native reference calculation and central moment invariant","positive_result":"Consume original Peirce-trace chain and compare same native matrix embeddings; compute full intersection/failure maps and normalization-independent fourth/second central trace moments. Same dimension is not a representation identification.","boundary":"A finite distinction between two readings, not a physical no-go theorem or an author phase/background adoption."}
+  ],
+  "next_unused_task_id_on_branch": "T15648",
+  "physical_terminal_status": "UNRESOLVED_ACTUAL_SOURCE[PHYSICAL_GEOMETRY_WILSON_DOMAIN_FIELDS_J_GLOBAL_SOURCE_COMPARISON]",
+  "unchanged_gates": {"P7":"UNREPAIRED 15:0 / DNT","AD150":"fixed (A,J), n>0: 12n <= rank_C(L+R-LR) <= 24n < 32n","native_AD229_induction":"UNPROVED","completed_S_only_equipment_elimination":"UNPROVED"},
+  "adoption": "NONE; effective AD224-237 unchanged, AD238 unused; original ledgers and prior releases preserved",
+  "verification": {"accepted_epoch":"E1","maven":{"tests":18,"failures":0,"errors":0,"skipped":0},"independent_native":{"configurations":16,"native_arrows":2,"matrix_equalities":1781,"matrix_entries":74111,"assertions":34764,"corruption_controls_rejected":9},"fresh_C1_positive_replay":"PASS on byte-identical fresh native packet","current_source_bindings":1701,"authority_pins_unchanged":6,"failed_epoch_preserved":"E0 compilation name-hiding errors; no tests ran; two static helper calls qualified in sole grouped repair","scope_exclusions":"Full module, CI, Lean and Java8 runtime not run; no new physical adoption or full original physical closures."}
+}

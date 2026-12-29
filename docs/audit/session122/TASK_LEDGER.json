@@ -1,0 +1,55 @@
+{
+  "schema": "S122_APPEND_ONLY_SCOPED_TASK_OVERLAY",
+  "session": 122,
+  "starting_commit": "d1dd91b36927ae159f0ba1cca4fdd12b22aef04c",
+  "branch": "session122-sol61",
+  "inherited_original_obligations": 4096,
+  "inherited_exact_references": 2207,
+  "full_original_physical_obligations_discharged_before": 0,
+  "full_original_physical_obligations_discharged_here": 0,
+  "full_original_physical_obligations_discharged_total": 0,
+  "inherited_ledgers_unchanged": {
+    "docs/audit/session120/SESSION120_TASK_LEDGER.json": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1",
+    "docs/audit/session120/continuation1/SESSION120_C1_TASKS.json": "d31b9fcc72e58174f24b9704cbdeceb64d3fd902d9a02be05863293eb50d7e4c",
+    "docs/audit/session120/continuation1/SESSION120_C1_EXECUTION_OVERLAY.json": "0210f5e53f6039315abb96e3aa31d863bb867dfb74cbfc62cd8c00c2922eca6c"
+  },
+  "pointer_reconciliation": "T15636–T15638 were allocated in the tracked S120 continuation1 records, not inferred from the S121 report. No task ID is reused. Allocation is not completion.",
+  "tasks": [
+    {
+      "id": "T15639",
+      "title": "Certified full-source Wilson functional calculus and finite overlap theorem",
+      "status": "VERIFIED_SCOPED_FINITE_THEOREM",
+      "construction": "Checked rational polynomial of the actual weighted-Hermitian H; positivity proves unique sign and excludes zero strata; full nonlocal overlap, GW, weighted gamma-Hermiticity, derived domain grading and actual kernel index.",
+      "production": "Session122OverlapSource.Request/Result and certified-source-overlap-s122 on the existing S120 owner",
+      "proof": "DERIVATION.md sections 1–2",
+      "physical_boundary": "Wilson/geometric/J/metric/grading inputs supplied; no physical source, Weyl structure or family count derived. Rational-certificate class only."
+    },
+    {
+      "id": "T15640",
+      "title": "Same-object action and anomaly composition with covariant auxiliary spectral realization",
+      "status": "VERIFIED_SCOPED_FINITE_THEOREM",
+      "construction": "Existing actual S120 coefficient M dagger G D and odd Hessian; nonunitary block-local coordinate naturality/composition; checked derived finite grading adapter to S121; independently proved auxiliary weighted-self-adjoint double and polynomial spectral-square moments.",
+      "production": "certified-overlap-fermion-action-s122, certified-overlap-frame-s122, certified-overlap-anomaly-input-s122; existing registry/MathTool/typed-flow path",
+      "proof": "DERIVATION.md sections 3–5",
+      "physical_boundary": "Coordinate covariance is not a local gauge-field theory or universal transport. Auxiliary doubling is not physical mirror removal or an adopted spectral action. Finite anomaly traces are not physical/global anomaly cancellation."
+    },
+    {
+      "id": "T15641",
+      "title": "Independent exact source reconstruction and adversarial operation verification",
+      "status": "VERIFIED_SCOPED_FINITE_RECONSTRUCTION",
+      "construction": "Independent Q(i) reconstruction of Wilson kernel, unique sign, overlap, raw B and Hessian, spectral double, actual kernel and integer index; independent LDL positivity; corrupted input/export rejection and inherited owner-chain regressions.",
+      "verification": "Seven focused tests and 110 affected/historical tests passed with zero failures/errors/skips; eleven native controls independently replayed with 287 matrix equalities, 25,760 entries and 585 assertions; fourteen corruptions rejected. See VERIFICATION.json for all epochs and the distinct unfiltered module result.",
+      "physical_boundary": "Verification of specified finite inputs, not proof those inputs are the authorized complete physical source."
+    }
+  ],
+  "new_substantive_tasks": 3,
+  "next_unused_task_id": "T15642",
+  "original_obligations_and_historical_proof_references_preserved": true,
+  "physical_terminal_status": "UNRESOLVED_ACTUAL_SOURCE[PHYSICAL_GEOMETRY_WILSON_DOMAIN_FIELDS_J_GLOBAL_SOURCE_COMPARISON]",
+  "unchanged_gates": {
+    "P7": "UNREPAIRED 15:0 / DNT",
+    "AD150": "fixed (A,J), n>0: 12n <= rank_C(L+R-LR) <= 24n < 32n",
+    "AD229_native_induction": "UNPROVED; no imported E8 induction",
+    "completed_S_only_equipment_elimination": "UNPROVED"
+  }
+}

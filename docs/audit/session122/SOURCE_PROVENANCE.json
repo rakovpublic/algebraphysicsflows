@@ -1,0 +1,70 @@
+{
+  "schema": "S122_SOURCE_PROVENANCE",
+  "production_reconciliation": {
+    "utc": "2026-12-29T01:37:28.536425+00:00",
+    "trees": {
+      "c31bd9f69fd765a7fc2228a7a803d7d68f66da1a": "44e5c70bba3914f223c4b0eef59137f5222978ae",
+      "d1dd91b36927ae159f0ba1cca4fdd12b22aef04c": "44e5c70bba3914f223c4b0eef59137f5222978ae"
+    },
+    "tree_equal": true,
+    "local_s121_archive_sha256": "1769b6d5f0412a0703b3b6d9a47670be60e9e993fc369b104b2404e522343341",
+    "all_archived_blob_bytes_match_both_commits": true,
+    "verified_blobs": 19715,
+    "archive_bytes": 75670101,
+    "remote_refs": [
+      "d1dd91b36927ae159f0ba1cca4fdd12b22aef04c\trefs/heads/ccdr-derivation-audit",
+      "a2672fbd7c1f80091056f1e96a089fb91515732a\trefs/heads/codex/ccdr-v710-synthesis-v39-pipeline",
+      "72d278f66a78068d48c672f7cbe7910eab97bf37\trefs/heads/codex/universal-mathematics-mapping",
+      "df7334594674843f4e7f754d8a3678aad52cd712\trefs/heads/dependabot/maven/groupimp/org.apache.logging.log4j-log4j-api-2.25.5",
+      "2dda921ef8324f10713d09d0fb89acd56a2f3aef\trefs/heads/master",
+      "6944c90248c33b0d1f11276f4910dab082c7e6cf\trefs/heads/new-branch"
+    ]
+  },
+  "authority_repository": "https://github.com/rakovpublic/CCDR",
+  "authority_master": "1f8f97f1b5c89d5d915ea157be382336b7720f2e",
+  "authority_tree_entries": 5893,
+  "public_branch_trees": 7,
+  "default_branch_commits_enumerated": 101,
+  "fetched_history_union_commits": 112,
+  "unique_historical_paths": 7006,
+  "all_historical_blob_contents_read": false,
+  "selected_documents": [
+    {
+      "path": "Synthesis_v3_9_EN.docx",
+      "blob": "9ac4bba1e0c8b232d6a36d9da9ac549035c9b199",
+      "sha256": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+      "paragraphs": 852
+    },
+    {
+      "path": "sm_derivation_en (1).docx",
+      "blob": "ade51d8df8f9bf6247952560cc6fcb4e9fe7dd25",
+      "sha256": "7989f2deb52b4d2ec46124e9d3f2e036f9bd5bd271090e59755f8f13b6d71258",
+      "paragraphs": 145
+    },
+    {
+      "path": "sm_derivation_en.docx",
+      "blob": "570c57d777912e606c6dda80fabbf4c5d1080eb3",
+      "sha256": "7cc90b2643b1c1c9f16db2c3b5887ca37d77f8b68d8511b706949962363f136e",
+      "paragraphs": 163
+    },
+    {
+      "path": "sm_gaps_lgt_as_ssm_rvm_aqn_cdt_tn_ccdr_en.docx",
+      "blob": "774f4a0c7b7a152770426e606d605bc120eaa720",
+      "sha256": "6bd8b0d82982411b8263d2defddeca492c9f145c15a2279c362b1a666bfda76c",
+      "paragraphs": 142
+    }
+  ],
+  "osf": {
+    "endpoint": "https://api.osf.io/v2/preprints/7zn3x/",
+    "resolved_id": "7zn3x_v2",
+    "listed_file": "CCDR_v7_10_EN.docx",
+    "file_id": "6a3ca8679936e0db4adfe0c7",
+    "bytes": 122254,
+    "listing_count": 1,
+    "next": null,
+    "scope": "Endpoint listing only; not universal companion absence proof"
+  },
+  "companion_identity": "Strong candidate recovered and read; unique identity with the synthesis cross-reference not proved",
+  "effective_author_decisions": "AD224\u2013237 retained; AD230\u2013237 effective S103 record supersedes old pending labels; AD238 unused",
+  "physical_source_selection_established": false
+}

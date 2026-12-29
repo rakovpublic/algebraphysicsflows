@@ -1,0 +1,760 @@
+{
+  "schema": "S122_C2_CANONICAL_VERIFICATION",
+  "overall_scope": "SCOPED_NATIVE_FINITE_STRUCTURAL_PASS; PHYSICAL_SM_UNRESOLVED; FULL_MODULE_NOT_RUN",
+  "parent_commit": "72fbca6cd0900a270db8313e8c61be34c3b7b9ef",
+  "accepted_epoch": "E1",
+  "current_epoch": {
+    "status": "PASS",
+    "started_utc": "2026-12-29T10:25:19.784799+00:00",
+    "head_at_launch": "72fbca6cd0900a270db8313e8c61be34c3b7b9ef",
+    "source_sha256": {
+      "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+      "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java": "c205044807d0d621fa90e66646d98f7aee7c1c55a7bb55da2bbeb3b823d37124",
+      "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "6b4fa16aeb268cc18b66f9d65afd14a9421d6243ce845567faf2d4aca33205f8",
+      "groupimp/src/main/java/mathematics/jordan/Session118GeneratedSource.java": "231f47ace45610430c42fa851b432d1b5dcad9192a43fea63f5d4fa32dd97bdd",
+      "groupimp/src/main/java/mathematics/jordan/Session109SourceMultiplicity.java": "c6a84b135c69bdba796c9bf341cae45b44d6acba3aeb70945c667ce47d39ff3d",
+      "groupimp/src/main/java/mathematics/jordan/Session109SourceIncidence.java": "d9e490812c6b8230856d3c324ae211c90310f24f9b4c1fd7ca97db1f4358a95b",
+      "groupimp/src/main/java/mathematics/jordan/Session85Complex.java": "ff2c7e8f92476772b3731fc69210e06e7720e698d1e45297a64dc9f24ca8a6ec",
+      "groupimp/src/main/java/mathematics/jordan/Session86Selection.java": "d72e9403845072b3cb7e936f78e230a58bb5708d96091d3928b6a30879a557ec",
+      "groupimp/src/main/java/mathematics/jordan/Session84Base.java": "4e070d813abe9a723aea8a8589ecf6ce23f215f926d7581f77efb59b5368c289",
+      "groupimp/src/main/java/mathematics/jordan/Session88Clifford.java": "bc1c571daa9643bd145a09114b6cb85818b5db83d1134a377d4f97dacc517e67",
+      "groupimp/src/main/java/mathematics/jordan/Session91Base.java": "f2a577734e37ba7c373a3e2182a9c2c3bf888e0bdd67d25b230b915b6c22325a",
+      "groupimp/src/main/java/mathematics/jordan/Session94Kato.java": "b163b58a1671183493433512f6d1908f3776b346cfae7478f2336aed4e0523e8",
+      "groupimp/src/main/java/mathematics/jordan/BiCayleyStandardModelChain.java": "d26dc36d68cb93f8d3239f36d352088dcf5f12cf82577bdd1f28a1e5b21e1d52",
+      "groupimp/src/main/java/mathematics/jordan/ExactLieAlgebra.java": "482ac82a28e8e43c5f488d39d8fe98956c6089c7b8a4ea25fd18e1f4b53d27e2",
+      "groupimp/src/main/java/mathematics/jordan/Qi.java": "71bc7ef7447ed1977e1e7ab765953940d13306e07c5eff302be79e2a95c11272",
+      "groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java": "c096a9e31b876214d3ba6380a1f9f6b15640cb0a5d0726012f2a42dc3dcc8053",
+      "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java": "07def36332fc81853b9a929d5ce9d835a3258cba81c7f698eefec91e6db1b6ec",
+      "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "30d30a0440fb8a4d31088f3628ba6bd46cbbf4e2baa344d222d75e09db382405",
+      "groupimp/src/test/java/mathematics/jordan/Session118GeneratedSourceTest.java": "1627bdc75a093bc44b1f41380ce9fbf7094e0b326cd8870a4af2318e76c71c4a",
+      "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java": "71d6d266f1a0b8116164a4e67abc3563d1401757dfd8156783c1dd47467ead67",
+      "tools/session122/independent122_c2.py": "0c48ebb08a7d92fab56b801e9e087798159460e7c756dfa2f74e87e8c6df53e6",
+      "tools/session122/verify122_c2.py": "8cb16cef153b773f13b7de04999ede60c4b1962098e377f6fdb9af39f043e4a0",
+      "tools/session122/verify122.py": "2a066fdbdeb4393cb9c335de365b5c18157b61a98cd6472974573af5ce075c95",
+      "tools/session122/independent122_c1.py": "bdff14fc60e9b6c256dfa9966dedbab91c956af6e5a881f422d78a9845abb880",
+      "tools/session122/independent122.py": "4b0f2a664b39b25501c74429c7b53357b378f9a6450e63a947b35c54b2714057",
+      "tools/session120/independent120_c1.py": "2929f642c48b28d6bf5182e8d778577afc8852ca5b3a2fed5584a75325bb7b11"
+    },
+    "authority_files": {
+      "uploads/SESSION120_FINAL_PUSH_PROMPT_SOL61.md": "2ed2767591d6ce31ad6141bc065200e1f26ee19929c5b87d89ccf165c7be8807",
+      "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION120_WORKLOAD.json": "9a14a7f4fda3748df3f89fb23c39587f6f3532e513bb997cf558ef02bd968082",
+      "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION120_AUDIT_EVIDENCE.json": "ee865b6d8fb2d8968c10c18775a58e1688741f06d2bc5ab9e39ae3797a834d01",
+      "co-scientist-outputs/CCDR Standard Model derivation audit/AUTHOR_DECISIONS_S120.json": "ad4b86a2073f9d4a0903326043dc6b8247660e2a650d1da41cdab8c5dc0dba84",
+      "uploads/Synthesis_v3_9_EN(3).docx": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+      "uploads/CCDR_v7_10_EN(1).docx": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb"
+    },
+    "commands": [
+      [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session122/verify122.py",
+        "--evidence",
+        "/tmp/s122-c2-E1/maven",
+        "--build",
+        "/tmp/s122-baseline-build",
+        "--m2",
+        "/tmp/ccdr-java-toolchain/m2",
+        "--tests",
+        "Session122NativeIsotropyTest,Session122ConnectionWilsonTest,Session118GeneratedSourceTest",
+        "--timeout",
+        "1200",
+        "--no-independent"
+      ],
+      [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session122/independent122_c2.py",
+        "--export",
+        "/tmp/s122-c2-E1/maven/exports/S122_NATIVE_ISOTROPY.json",
+        "--receipt",
+        "/tmp/s122-c2-E1/independent_c2.json"
+      ],
+      [
+        "/opt/cos/kernel/bin/python3",
+        "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session122/independent122_c1.py",
+        "--export",
+        "/tmp/s122-c2-E1/maven/exports/S122_CONNECTIONS.json",
+        "--receipt",
+        "/tmp/s122-c2-E1/independent_c1.json"
+      ]
+    ],
+    "runs": [
+      {
+        "index": 0,
+        "returncode": 0,
+        "log_sha256": "071b776adc1d3750b4b68497c7b7253c14225f2b9346fed6d1d48e9449ab8b67"
+      },
+      {
+        "index": 1,
+        "returncode": 0,
+        "log_sha256": "d5443a8f8fe5c60894fa1ed507819afbac6bb90f00c16f391582631e238a5687"
+      },
+      {
+        "index": 2,
+        "returncode": 0,
+        "log_sha256": "3b088127b9ed0aea29e15187a1935cb0f67260cb04e84db7637adc60abcb471f"
+      }
+    ],
+    "scope": "Native finite geometry and actual source-module action; physical gauge selection and full SM remain unproved; no full module/CI/Lean/Java8 runtime run",
+    "source_hashes_unchanged": true,
+    "elapsed_seconds": 836.6784959999495,
+    "finished_utc": "2026-12-29T10:39:18.832355+00:00"
+  },
+  "maven": {
+    "status": "PASS",
+    "started_utc": "2026-12-29T10:25:23.556556+00:00",
+    "worktree": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned",
+    "head_at_launch": "72fbca6cd0900a270db8313e8c61be34c3b7b9ef",
+    "inputs": {
+      "groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java": "0539d288e0c37e0f9d9297d0cf8bfbba57118d52e0f21a2e9b25a157a13662a2",
+      "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java": "c205044807d0d621fa90e66646d98f7aee7c1c55a7bb55da2bbeb3b823d37124",
+      "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "6b4fa16aeb268cc18b66f9d65afd14a9421d6243ce845567faf2d4aca33205f8",
+      "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java": "8369e76d545bc52715bc92a8f1f69d8cf1baa7f740257f2f6bd9152e21b9fa31",
+      "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "30d30a0440fb8a4d31088f3628ba6bd46cbbf4e2baa344d222d75e09db382405",
+      "groupimp/src/test/java/mathematics/jordan/Session99CriticalDerivationTest.java": "26669c2397ef3163340f4d1952adbec0565caed85a606c55a42c56f4c9fede1d",
+      "groupimp/src/main/java/mathematics/jordan/Session121ActionSymmetry.java": "3723e8793dcfbc6e273048bbe1e7cd36ac41a1ab98259601ec32a20c8e3aa9aa",
+      "groupimp/src/main/java/mathematics/jordan/Session121GradedAnomalies.java": "a2747dbcaeeb3cc68ad66fd0450e57911c8c3af2ef2a044165891098c2f72787",
+      "groupimp/src/main/java/mathematics/jordan/Session120SourceFermionAction.java": "7cb0a486a8f664d4b5760515743c4b1ca7b48724bfc879c32d08fbcd0c7973fe",
+      "tools/session122/independent122.py": "4b0f2a664b39b25501c74429c7b53357b378f9a6450e63a947b35c54b2714057",
+      "tools/session122/verify122.py": "2a066fdbdeb4393cb9c335de365b5c18157b61a98cd6472974573af5ce075c95",
+      "tools/session120/independent120_c1.py": "2929f642c48b28d6bf5182e8d778577afc8852ca5b3a2fed5584a75325bb7b11",
+      "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342"
+    },
+    "commands": [
+      [
+        "mvn",
+        "-o",
+        "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+        "-Ds101.build.directory=/tmp/s122-baseline-build",
+        "-Dmaven.compiler.useIncrementalCompilation=false",
+        "-Dtest=Session122NativeIsotropyTest,Session122ConnectionWilsonTest,Session118GeneratedSourceTest",
+        "-Ds109.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds110.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds111.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds112.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds113.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds114.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds114c.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds115.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds115c.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds115d.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds116.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds116c.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds116e.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds117.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds117c1.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds118.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds118c1.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds119.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds119.c1.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds119.c2.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds120.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds120.c1.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds121.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds122.exports=/tmp/s122-c2-E1/maven/exports",
+        "-Ds103.inputs=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/docs/audit/session103/inputs",
+        "-DargLine=-Xmx1800m",
+        "test"
+      ]
+    ],
+    "runs": [
+      {
+        "command_index": 0,
+        "returncode": 0,
+        "timed_out": false,
+        "log_sha256": "51d8bde931a66f351ac98e06feb81e0af69ed45b01a5c8ace041e0ccc8e6ff2a"
+      }
+    ],
+    "build_reuse_explicit": true,
+    "tests_selector": "Session122NativeIsotropyTest,Session122ConnectionWilsonTest,Session118GeneratedSourceTest",
+    "timeout_seconds": 1200,
+    "input_hashes_unchanged": true,
+    "completed_classes": [
+      {
+        "class": "mathematics.jordan.Session122ConnectionWilsonTest",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "class": "mathematics.jordan.Session122NativeIsotropyTest",
+        "tests": 7,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      {
+        "class": "mathematics.jordan.Session118GeneratedSourceTest",
+        "tests": 3,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    ],
+    "completed_totals": {
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "elapsed_seconds": 558.3539704600116,
+    "finished_utc": "2026-12-29T10:34:41.930515+00:00"
+  },
+  "independent_c2": {
+    "status": "PASS",
+    "scope": "actual finite native configuration, phase and source Hom representation; no physical gauge/background/phase adoption",
+    "export_sha256": "1ed18fe55e75021e6bc86155c8842af22b1d7a7ff18c286438cf7c470348a042",
+    "positive_counts": {
+      "assertions": 34764,
+      "matrix_equalities": 1781,
+      "matrix_entries": 74111
+    },
+    "configurations": [
+      {
+        "complex": 0,
+        "source_id": "CX-LINE4",
+        "seed_rank": 2,
+        "ray_dimension": 12,
+        "point_dimension": 11,
+        "span_dimension": 15,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 11
+      },
+      {
+        "complex": 1,
+        "source_id": "CX-PLANE",
+        "seed_rank": 3,
+        "ray_dimension": 5,
+        "point_dimension": 4,
+        "span_dimension": 13,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 2,
+        "derived_dimension": 3
+      },
+      {
+        "complex": 2,
+        "source_id": "CX-TWOLINE",
+        "seed_rank": 3,
+        "ray_dimension": 7,
+        "point_dimension": 6,
+        "span_dimension": 9,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 6
+      },
+      {
+        "complex": 3,
+        "source_id": "CX-C4",
+        "seed_rank": 4,
+        "ray_dimension": 7,
+        "point_dimension": 6,
+        "span_dimension": 13,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 6
+      },
+      {
+        "complex": 4,
+        "source_id": "CX-C6",
+        "seed_rank": 6,
+        "ray_dimension": 4,
+        "point_dimension": 3,
+        "span_dimension": 15,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 3
+      },
+      {
+        "complex": 5,
+        "source_id": "CX-C4-REF",
+        "seed_rank": 4,
+        "ray_dimension": 7,
+        "point_dimension": 6,
+        "span_dimension": 13,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 6
+      },
+      {
+        "complex": 6,
+        "source_id": "CX-LINE4-REF",
+        "seed_rank": 2,
+        "ray_dimension": 12,
+        "point_dimension": 11,
+        "span_dimension": 15,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 11
+      },
+      {
+        "complex": 7,
+        "source_id": "CX-PL",
+        "seed_rank": 4,
+        "ray_dimension": 2,
+        "point_dimension": 1,
+        "span_dimension": 17,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 2,
+        "derived_dimension": 0
+      },
+      {
+        "complex": 8,
+        "source_id": "CX-2CH",
+        "seed_rank": 5,
+        "ray_dimension": 4,
+        "point_dimension": 3,
+        "span_dimension": 9,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 3
+      },
+      {
+        "complex": 9,
+        "source_id": "CX-MIX",
+        "seed_rank": 4,
+        "ray_dimension": 4,
+        "point_dimension": 3,
+        "span_dimension": 9,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 3
+      },
+      {
+        "complex": 10,
+        "source_id": "CX86-2COMP",
+        "seed_rank": 4,
+        "ray_dimension": 1,
+        "point_dimension": 0,
+        "span_dimension": 3,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 0
+      },
+      {
+        "complex": 11,
+        "source_id": "CX86-PROP",
+        "seed_rank": 3,
+        "ray_dimension": 7,
+        "point_dimension": 6,
+        "span_dimension": 9,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 6
+      },
+      {
+        "complex": 12,
+        "source_id": "CX86-TRI",
+        "seed_rank": 2,
+        "ray_dimension": 12,
+        "point_dimension": 11,
+        "span_dimension": 15,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 11
+      },
+      {
+        "complex": 13,
+        "source_id": "CX86-PROP-REF",
+        "seed_rank": 3,
+        "ray_dimension": 7,
+        "point_dimension": 6,
+        "span_dimension": 9,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 6
+      },
+      {
+        "complex": 14,
+        "source_id": "CX86-PLANE3",
+        "seed_rank": 4,
+        "ray_dimension": 4,
+        "point_dimension": 3,
+        "span_dimension": 19,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 3
+      },
+      {
+        "complex": 15,
+        "source_id": "CX86-PENCIL",
+        "seed_rank": 5,
+        "ray_dimension": 1,
+        "point_dimension": 0,
+        "span_dimension": 25,
+        "phase_rank": 1,
+        "gram_components": 1,
+        "center_dimension": 1,
+        "derived_dimension": 0
+      }
+    ],
+    "edge_comparisons": [
+      {
+        "complex": 0,
+        "edge": [
+          0,
+          1
+        ],
+        "raw": 12,
+        "orthogonal": 13,
+        "marked": 12,
+        "intersection": 11,
+        "raw_center_moment": "7/48",
+        "marked_center_moment": "19/120"
+      },
+      {
+        "complex": 8,
+        "edge": [
+          0,
+          4
+        ],
+        "raw": 13,
+        "orthogonal": 13,
+        "marked": 12,
+        "intersection": 12,
+        "raw_center_moment": null,
+        "marked_center_moment": "19/120"
+      },
+      {
+        "complex": 0,
+        "edge": [
+          0,
+          1
+        ],
+        "raw": 12,
+        "orthogonal": 13,
+        "marked": 12,
+        "intersection": 11,
+        "raw_center_moment": "7/48",
+        "marked_center_moment": "19/120"
+      },
+      {
+        "complex": 0,
+        "edge": [
+          1,
+          0
+        ],
+        "raw": 12,
+        "orthogonal": 13,
+        "marked": 12,
+        "intersection": 11,
+        "raw_center_moment": "7/48",
+        "marked_center_moment": "19/120"
+      }
+    ],
+    "native_arrows": 2,
+    "corruption_controls_rejected": [
+      "corrupt_labels",
+      "corrupt_native_projectors",
+      "corrupt_phases",
+      "corrupt_module_trace",
+      "corrupt_probe_actions",
+      "marked_equals_raw_same_dimension",
+      "forged_equal_central_representation_moment",
+      "wrong_native_seed_arrow",
+      "wrong_native_lie_arrow"
+    ],
+    "utc": "2026-12-29T10:39:06.503019+00:00"
+  },
+  "fresh_c1_positive_replay": {
+    "status": "PASS",
+    "counts": {
+      "assertions": 1442,
+      "matrix_equalities": 967,
+      "matrix_entries": 19232
+    },
+    "connections": [
+      {
+        "label": "flat_noncommuting",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 2,
+        "endomorphism_dimension": 4,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "one_fixed_direction",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 1,
+        "endomorphism_dimension": 2,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "no_fixed_vector_central_holonomy",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 0,
+        "endomorphism_dimension": 4,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "complex_link_real_defect",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 1,
+        "endomorphism_dimension": 2,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "frame_parent",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 1,
+        "endomorphism_dimension": 2,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "nonunitary_frame",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 1,
+        "endomorphism_dimension": 2,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "weight_parent",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 1,
+        "endomorphism_dimension": 2,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "changed_positive_weights",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 1,
+        "endomorphism_dimension": 2,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "assembled_overlap_parent",
+        "dimension": 8,
+        "components": 1,
+        "parallel_dimension": 2,
+        "endomorphism_dimension": 4,
+        "noncommuting_L_Q": true
+      },
+      {
+        "label": "disconnected_actual_source",
+        "dimension": 8,
+        "components": 2,
+        "parallel_dimension": 4,
+        "endomorphism_dimension": 8,
+        "noncommuting_L_Q": true
+      }
+    ],
+    "overlap_cases": 1,
+    "scope": "Structural finite source-edge/equipped holonomy and same-parent overlap only; no native link, family or physical SM selection",
+    "export_sha256": "717d6aa535050cf6f27762d4193390bc9a2cd608feff293f775d72e6ac541da6",
+    "utc": "2026-12-29T10:39:11.228776+00:00"
+  },
+  "c1_packet_byte_identical_to_parent": true,
+  "c1_packet_sha256": "717d6aa535050cf6f27762d4193390bc9a2cd608feff293f775d72e6ac541da6",
+  "failed_epochs": [
+    {
+      "epoch": "E0",
+      "receipt": {
+        "status": "FAIL",
+        "started_utc": "2026-12-29T10:18:24.672756+00:00",
+        "head_at_launch": "72fbca6cd0900a270db8313e8c61be34c3b7b9ef",
+        "source_sha256": {
+          "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+          "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java": "c205044807d0d621fa90e66646d98f7aee7c1c55a7bb55da2bbeb3b823d37124",
+          "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "6b4fa16aeb268cc18b66f9d65afd14a9421d6243ce845567faf2d4aca33205f8",
+          "groupimp/src/main/java/mathematics/jordan/Session118GeneratedSource.java": "231f47ace45610430c42fa851b432d1b5dcad9192a43fea63f5d4fa32dd97bdd",
+          "groupimp/src/main/java/mathematics/jordan/Session109SourceMultiplicity.java": "c6a84b135c69bdba796c9bf341cae45b44d6acba3aeb70945c667ce47d39ff3d",
+          "groupimp/src/main/java/mathematics/jordan/Session109SourceIncidence.java": "d9e490812c6b8230856d3c324ae211c90310f24f9b4c1fd7ca97db1f4358a95b",
+          "groupimp/src/main/java/mathematics/jordan/Session85Complex.java": "ff2c7e8f92476772b3731fc69210e06e7720e698d1e45297a64dc9f24ca8a6ec",
+          "groupimp/src/main/java/mathematics/jordan/Session86Selection.java": "d72e9403845072b3cb7e936f78e230a58bb5708d96091d3928b6a30879a557ec",
+          "groupimp/src/main/java/mathematics/jordan/Session84Base.java": "4e070d813abe9a723aea8a8589ecf6ce23f215f926d7581f77efb59b5368c289",
+          "groupimp/src/main/java/mathematics/jordan/Session88Clifford.java": "bc1c571daa9643bd145a09114b6cb85818b5db83d1134a377d4f97dacc517e67",
+          "groupimp/src/main/java/mathematics/jordan/Session91Base.java": "f2a577734e37ba7c373a3e2182a9c2c3bf888e0bdd67d25b230b915b6c22325a",
+          "groupimp/src/main/java/mathematics/jordan/Session94Kato.java": "b163b58a1671183493433512f6d1908f3776b346cfae7478f2336aed4e0523e8",
+          "groupimp/src/main/java/mathematics/jordan/BiCayleyStandardModelChain.java": "d26dc36d68cb93f8d3239f36d352088dcf5f12cf82577bdd1f28a1e5b21e1d52",
+          "groupimp/src/main/java/mathematics/jordan/ExactLieAlgebra.java": "482ac82a28e8e43c5f488d39d8fe98956c6089c7b8a4ea25fd18e1f4b53d27e2",
+          "groupimp/src/main/java/mathematics/jordan/Qi.java": "71bc7ef7447ed1977e1e7ab765953940d13306e07c5eff302be79e2a95c11272",
+          "groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java": "6dbdaab3257fe4135a62e73476208e2de3800142b4fdefd9403cdbd3276cf81c",
+          "groupimp/src/test/java/mathematics/jordan/Session122NativeIsotropyTest.java": "07def36332fc81853b9a929d5ce9d835a3258cba81c7f698eefec91e6db1b6ec",
+          "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "30d30a0440fb8a4d31088f3628ba6bd46cbbf4e2baa344d222d75e09db382405",
+          "groupimp/src/test/java/mathematics/jordan/Session118GeneratedSourceTest.java": "1627bdc75a093bc44b1f41380ce9fbf7094e0b326cd8870a4af2318e76c71c4a",
+          "groupimp/src/test/java/mathematics/jordan/Session122ConnectionWilsonTest.java": "71d6d266f1a0b8116164a4e67abc3563d1401757dfd8156783c1dd47467ead67",
+          "tools/session122/independent122_c2.py": "0c48ebb08a7d92fab56b801e9e087798159460e7c756dfa2f74e87e8c6df53e6",
+          "tools/session122/verify122_c2.py": "8cb16cef153b773f13b7de04999ede60c4b1962098e377f6fdb9af39f043e4a0",
+          "tools/session122/verify122.py": "2a066fdbdeb4393cb9c335de365b5c18157b61a98cd6472974573af5ce075c95",
+          "tools/session122/independent122_c1.py": "bdff14fc60e9b6c256dfa9966dedbab91c956af6e5a881f422d78a9845abb880",
+          "tools/session122/independent122.py": "4b0f2a664b39b25501c74429c7b53357b378f9a6450e63a947b35c54b2714057",
+          "tools/session120/independent120_c1.py": "2929f642c48b28d6bf5182e8d778577afc8852ca5b3a2fed5584a75325bb7b11"
+        },
+        "authority_files": {
+          "uploads/SESSION120_FINAL_PUSH_PROMPT_SOL61.md": "2ed2767591d6ce31ad6141bc065200e1f26ee19929c5b87d89ccf165c7be8807",
+          "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION120_WORKLOAD.json": "9a14a7f4fda3748df3f89fb23c39587f6f3532e513bb997cf558ef02bd968082",
+          "co-scientist-outputs/CCDR Standard Model derivation audit/SESSION120_AUDIT_EVIDENCE.json": "ee865b6d8fb2d8968c10c18775a58e1688741f06d2bc5ab9e39ae3797a834d01",
+          "co-scientist-outputs/CCDR Standard Model derivation audit/AUTHOR_DECISIONS_S120.json": "ad4b86a2073f9d4a0903326043dc6b8247660e2a650d1da41cdab8c5dc0dba84",
+          "uploads/Synthesis_v3_9_EN(3).docx": "b43628060d0424a3b23e2f2ab3dbef61764e1f04440d269044b3b79e385108a6",
+          "uploads/CCDR_v7_10_EN(1).docx": "05dd5f3569c885081d1551796230becc92326ac17eb03e27a04f8df7ef489bdb"
+        },
+        "commands": [
+          [
+            "/opt/cos/kernel/bin/python3",
+            "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session122/verify122.py",
+            "--evidence",
+            "/tmp/s122-c2-E0/maven",
+            "--build",
+            "/tmp/s122-baseline-build",
+            "--m2",
+            "/tmp/ccdr-java-toolchain/m2",
+            "--tests",
+            "Session122NativeIsotropyTest,Session122ConnectionWilsonTest,Session118GeneratedSourceTest",
+            "--timeout",
+            "1200",
+            "--no-independent"
+          ],
+          [
+            "/opt/cos/kernel/bin/python3",
+            "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session122/independent122_c2.py",
+            "--export",
+            "/tmp/s122-c2-E0/maven/exports/S122_NATIVE_ISOTROPY.json",
+            "--receipt",
+            "/tmp/s122-c2-E0/independent_c2.json"
+          ],
+          [
+            "/opt/cos/kernel/bin/python3",
+            "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/tools/session122/independent122_c1.py",
+            "--export",
+            "/tmp/s122-c2-E0/maven/exports/S122_CONNECTIONS.json",
+            "--receipt",
+            "/tmp/s122-c2-E0/independent_c1.json"
+          ]
+        ],
+        "runs": [
+          {
+            "index": 0,
+            "returncode": 1,
+            "log_sha256": "55d3f1f0a9f6ae0b596915baf5fa1ae4190605f98002156ddae019202494f2ab"
+          }
+        ],
+        "scope": "Native finite geometry and actual source-module action; physical gauge selection and full SM remain unproved; no full module/CI/Lean/Java8 runtime run",
+        "source_hashes_unchanged": true,
+        "elapsed_seconds": 314.30268584005535,
+        "finished_utc": "2026-12-29T10:23:39.402573+00:00"
+      },
+      "maven": {
+        "status": "FAIL",
+        "started_utc": "2026-12-29T10:18:25.525595+00:00",
+        "worktree": "/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned",
+        "head_at_launch": "72fbca6cd0900a270db8313e8c61be34c3b7b9ef",
+        "inputs": {
+          "groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java": "0539d288e0c37e0f9d9297d0cf8bfbba57118d52e0f21a2e9b25a157a13662a2",
+          "groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java": "c205044807d0d621fa90e66646d98f7aee7c1c55a7bb55da2bbeb3b823d37124",
+          "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "6b4fa16aeb268cc18b66f9d65afd14a9421d6243ce845567faf2d4aca33205f8",
+          "groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java": "8369e76d545bc52715bc92a8f1f69d8cf1baa7f740257f2f6bd9152e21b9fa31",
+          "groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java": "30d30a0440fb8a4d31088f3628ba6bd46cbbf4e2baa344d222d75e09db382405",
+          "groupimp/src/test/java/mathematics/jordan/Session99CriticalDerivationTest.java": "26669c2397ef3163340f4d1952adbec0565caed85a606c55a42c56f4c9fede1d",
+          "groupimp/src/main/java/mathematics/jordan/Session121ActionSymmetry.java": "3723e8793dcfbc6e273048bbe1e7cd36ac41a1ab98259601ec32a20c8e3aa9aa",
+          "groupimp/src/main/java/mathematics/jordan/Session121GradedAnomalies.java": "a2747dbcaeeb3cc68ad66fd0450e57911c8c3af2ef2a044165891098c2f72787",
+          "groupimp/src/main/java/mathematics/jordan/Session120SourceFermionAction.java": "7cb0a486a8f664d4b5760515743c4b1ca7b48724bfc879c32d08fbcd0c7973fe",
+          "tools/session122/independent122.py": "4b0f2a664b39b25501c74429c7b53357b378f9a6450e63a947b35c54b2714057",
+          "tools/session122/verify122.py": "2a066fdbdeb4393cb9c335de365b5c18157b61a98cd6472974573af5ce075c95",
+          "tools/session120/independent120_c1.py": "2929f642c48b28d6bf5182e8d778577afc8852ca5b3a2fed5584a75325bb7b11",
+          "groupimp/pom.xml": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342"
+        },
+        "commands": [
+          [
+            "mvn",
+            "-o",
+            "-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2",
+            "-Ds101.build.directory=/tmp/s122-baseline-build",
+            "-Dmaven.compiler.useIncrementalCompilation=false",
+            "-Dtest=Session122NativeIsotropyTest,Session122ConnectionWilsonTest,Session118GeneratedSourceTest",
+            "-Ds109.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds110.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds111.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds112.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds113.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds114.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds114c.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds115.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds115c.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds115d.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds116.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds116c.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds116e.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds117.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds117c1.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds118.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds118c1.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds119.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds119.c1.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds119.c2.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds120.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds120.c1.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds121.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds122.exports=/tmp/s122-c2-E0/maven/exports",
+            "-Ds103.inputs=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/docs/audit/session103/inputs",
+            "-DargLine=-Xmx1800m",
+            "test"
+          ]
+        ],
+        "runs": [
+          {
+            "command_index": 0,
+            "returncode": 1,
+            "timed_out": false,
+            "log_sha256": "18215eaef9e97ee63594fd595df22b2c36f431c2a6eab9da9035ceb426a19560"
+          }
+        ],
+        "build_reuse_explicit": true,
+        "tests_selector": "Session122NativeIsotropyTest,Session122ConnectionWilsonTest,Session118GeneratedSourceTest",
+        "timeout_seconds": 1200,
+        "input_hashes_unchanged": true,
+        "completed_classes": [],
+        "completed_totals": {
+          "tests": 0,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "elapsed_seconds": 306.2158026800025,
+        "finished_utc": "2026-12-29T10:23:31.757958+00:00"
+      },
+      "maven_log": "[INFO] Scanning for projects...\n[INFO] \n[INFO] ----------------------< com.rakovpublic:groupimp >----------------------\n[INFO] Building groupimp 1.0-SNAPSHOT\n[INFO]   from pom.xml\n[INFO] --------------------------------[ jar ]---------------------------------\n[INFO] \n[INFO] --- resources:3.3.1:resources (default-resources) @ groupimp ---\n[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!\n[INFO] Copying 7 resources from src/main/resources to ../../../../../../../../../tmp/s122-baseline-build/classes\n[INFO] \n[INFO] --- compiler:3.13.0:compile (default-compile) @ groupimp ---\n[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!\n[INFO] Compiling 3 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s122-baseline-build/classes\n[INFO] -------------------------------------------------------------\n[WARNING] COMPILATION WARNING : \n[INFO] -------------------------------------------------------------\n[WARNING] bootstrap class path not set in conjunction with -source 8\n[INFO] 1 warning\n[INFO] -------------------------------------------------------------\n[INFO] -------------------------------------------------------------\n[ERROR] COMPILATION ERROR : \n[INFO] -------------------------------------------------------------\n[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java:[34,373] method spanEquations in class mathematics.jordan.Session122NativeIsotropy.Result cannot be applied to given types;\n  required: no arguments\n  found:    mathematics.numbers.RationalComplex[][],mathematics.numbers.RationalComplex[][]\n  reason: actual and formal argument lists differ in length\n[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java:[34,427] method fibreEquations in class mathematics.jordan.Session122NativeIsotropy.Result cannot be applied to given types;\n  required: no arguments\n  found:    java.util.List<mathematics.numbers.RationalComplex[][]>\n  reason: actual and formal argument lists differ in length\n[INFO] 2 errors \n[INFO] -------------------------------------------------------------\n[INFO] ------------------------------------------------------------------------\n[INFO] BUILD FAILURE\n[INFO] ------------------------------------------------------------------------\n[INFO] Total time:  04:55 min\n[INFO] Finished at: 2026-12-29T10:23:22Z\n[INFO] ------------------------------------------------------------------------\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project groupimp: Compilation failure: Compilation failure: \n[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java:[34,373] method spanEquations in class mathematics.jordan.Session122NativeIsotropy.Result cannot be applied to given types;\n[ERROR]   required: no arguments\n[ERROR]   found:    mathematics.numbers.RationalComplex[][],mathematics.numbers.RationalComplex[][]\n[ERROR]   reason: actual and formal argument lists differ in length\n[ERROR] /home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/groupimp/src/main/java/mathematics/jordan/Session122NativeIsotropy.java:[34,427] method fibreEquations in class mathematics.jordan.Session122NativeIsotropy.Result cannot be applied to given types;\n[ERROR]   required: no arguments\n[ERROR]   found:    java.util.List<mathematics.numbers.RationalComplex[][]>\n[ERROR]   reason: actual and formal argument lists differ in length\n[ERROR] -> [Help 1]\n[ERROR] \n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\n[ERROR] \n[ERROR] For more information about the errors and possible solutions, please read the following articles:\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException\n",
+      "repair": "Qualify two outer static helper calls hidden by same-named no-argument Result getters: Session122NativeIsotropy.spanEquations and .fibreEquations. No mathematical equations or premises changed; no tests ran in E0."
+    }
+  ],
+  "source_binding": {
+    "path": "FRESH_SOURCE_BINDING.json",
+    "files": 1701,
+    "authority_pins": 6,
+    "runtime_identical_subset": 26,
+    "sha256": "7e025a460447070b5ba37abe3f20020da8770330ec37d28727515acdc72a69eb",
+    "committed_blob_byte_check": "Performed after commit; receipt in external release verification avoids circular self-identification"
+  },
+  "logs": {
+    "0.log": "{\n  \"status\": \"PASS\",\n  \"started_utc\": \"2026-12-29T10:25:23.556556+00:00\",\n  \"worktree\": \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned\",\n  \"head_at_launch\": \"72fbca6cd0900a270db8313e8c61be34c3b7b9ef\",\n  \"inputs\": {\n    \"groupimp/src/main/java/mathematics/jordan/Session122OverlapSource.java\": \"0539d288e0c37e0f9d9297d0cf8bfbba57118d52e0f21a2e9b25a157a13662a2\",\n    \"groupimp/src/main/java/algebra/concrete/CCDRSession120Operations.java\": \"c205044807d0d621fa90e66646d98f7aee7c1c55a7bb55da2bbeb3b823d37124\",\n    \"groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java\": \"6b4fa16aeb268cc18b66f9d65afd14a9421d6243ce845567faf2d4aca33205f8\",\n    \"groupimp/src/test/java/mathematics/jordan/Session122OverlapSourceTest.java\": \"8369e76d545bc52715bc92a8f1f69d8cf1baa7f740257f2f6bd9152e21b9fa31\",\n    \"groupimp/src/test/java/mathematics/jordan/Session113GraphAssertions.java\": \"30d30a0440fb8a4d31088f3628ba6bd46cbbf4e2baa344d222d75e09db382405\",\n    \"groupimp/src/test/java/mathematics/jordan/Session99CriticalDerivationTest.java\": \"26669c2397ef3163340f4d1952adbec0565caed85a606c55a42c56f4c9fede1d\",\n    \"groupimp/src/main/java/mathematics/jordan/Session121ActionSymmetry.java\": \"3723e8793dcfbc6e273048bbe1e7cd36ac41a1ab98259601ec32a20c8e3aa9aa\",\n    \"groupimp/src/main/java/mathematics/jordan/Session121GradedAnomalies.java\": \"a2747dbcaeeb3cc68ad66fd0450e57911c8c3af2ef2a044165891098c2f72787\",\n    \"groupimp/src/main/java/mathematics/jordan/Session120SourceFermionAction.java\": \"7cb0a486a8f664d4b5760515743c4b1ca7b48724bfc879c32d08fbcd0c7973fe\",\n    \"tools/session122/independent122.py\": \"4b0f2a664b39b25501c74429c7b53357b378f9a6450e63a947b35c54b2714057\",\n    \"tools/session122/verify122.py\": \"2a066fdbdeb4393cb9c335de365b5c18157b61a98cd6472974573af5ce075c95\",\n    \"tools/session120/independent120_c1.py\": \"2929f642c48b28d6bf5182e8d778577afc8852ca5b3a2fed5584a75325bb7b11\",\n    \"groupimp/pom.xml\": \"223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342\"\n  },\n  \"commands\": [\n    [\n      \"mvn\",\n      \"-o\",\n      \"-Dmaven.repo.local=/tmp/ccdr-java-toolchain/m2\",\n      \"-Ds101.build.directory=/tmp/s122-baseline-build\",\n      \"-Dmaven.compiler.useIncrementalCompilation=false\",\n      \"-Dtest=Session122NativeIsotropyTest,Session122ConnectionWilsonTest,Session118GeneratedSourceTest\",\n      \"-Ds109.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds110.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds111.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds112.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds113.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds114.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds114c.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds115.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds115c.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds115d.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds116.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds116c.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds116e.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds117.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds117c1.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds118.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds118c1.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds119.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds119.c1.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds119.c2.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds120.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds120.c1.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds121.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds122.exports=/tmp/s122-c2-E1/maven/exports\",\n      \"-Ds103.inputs=/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session122-sol61-owned/docs/audit/session103/inputs\",\n      \"-DargLine=-Xmx1800m\",\n      \"test\"\n    ]\n  ],\n  \"runs\": [\n    {\n      \"command_index\": 0,\n      \"returncode\": 0,\n      \"timed_out\": false,\n      \"log_sha256\": \"51d8bde931a66f351ac98e06feb81e0af69ed45b01a5c8ace041e0ccc8e6ff2a\"\n    }\n  ],\n  \"build_reuse_explicit\": true,\n  \"tests_selector\": \"Session122NativeIsotropyTest,Session122ConnectionWilsonTest,Session118GeneratedSourceTest\",\n  \"timeout_seconds\": 1200,\n  \"input_hashes_unchanged\": true,\n  \"completed_classes\": [\n    {\n      \"class\": \"mathematics.jordan.Session122ConnectionWilsonTest\",\n      \"tests\": 8,\n      \"failures\": 0,\n      \"errors\": 0,\n      \"skipped\": 0\n    },\n    {\n      \"class\": \"mathematics.jordan.Session122NativeIsotropyTest\",\n      \"tests\": 7,\n      \"failures\": 0,\n      \"errors\": 0,\n      \"skipped\": 0\n    },\n    {\n      \"class\": \"mathematics.jordan.Session118GeneratedSourceTest\",\n      \"tests\": 3,\n      \"failures\": 0,\n      \"errors\": 0,\n      \"skipped\": 0\n    }\n  ],\n  \"completed_totals\": {\n    \"tests\": 18,\n    \"failures\": 0,\n    \"errors\": 0,\n    \"skipped\": 0\n  },\n  \"elapsed_seconds\": 558.3539704600116,\n  \"finished_utc\": \"2026-12-29T10:34:41.930515+00:00\"\n}\n",
+    "1.log": "native configuration 0 CX-LINE4\nnative configuration 1 CX-PLANE\nnative configuration 2 CX-TWOLINE\nnative configuration 3 CX-C4\nnative configuration 4 CX-C6\nnative configuration 5 CX-C4-REF\nnative configuration 6 CX-LINE4-REF\nnative configuration 7 CX-PL\nnative configuration 8 CX-2CH\nnative configuration 9 CX-MIX\nnative configuration 10 CX86-2COMP\nnative configuration 11 CX86-PROP\nnative configuration 12 CX86-TRI\nnative configuration 13 CX86-PROP-REF\nnative configuration 14 CX86-PLANE3\nnative configuration 15 CX86-PENCIL\n{\n  \"status\": \"PASS\",\n  \"scope\": \"actual finite native configuration, phase and source Hom representation; no physical gauge/background/phase adoption\",\n  \"export_sha256\": \"1ed18fe55e75021e6bc86155c8842af22b1d7a7ff18c286438cf7c470348a042\",\n  \"positive_counts\": {\n    \"assertions\": 34764,\n    \"matrix_equalities\": 1781,\n    \"matrix_entries\": 74111\n  },\n  \"configurations\": [\n    {\n      \"complex\": 0,\n      \"source_id\": \"CX-LINE4\",\n      \"seed_rank\": 2,\n      \"ray_dimension\": 12,\n      \"point_dimension\": 11,\n      \"span_dimension\": 15,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 11\n    },\n    {\n      \"complex\": 1,\n      \"source_id\": \"CX-PLANE\",\n      \"seed_rank\": 3,\n      \"ray_dimension\": 5,\n      \"point_dimension\": 4,\n      \"span_dimension\": 13,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 2,\n      \"derived_dimension\": 3\n    },\n    {\n      \"complex\": 2,\n      \"source_id\": \"CX-TWOLINE\",\n      \"seed_rank\": 3,\n      \"ray_dimension\": 7,\n      \"point_dimension\": 6,\n      \"span_dimension\": 9,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 6\n    },\n    {\n      \"complex\": 3,\n      \"source_id\": \"CX-C4\",\n      \"seed_rank\": 4,\n      \"ray_dimension\": 7,\n      \"point_dimension\": 6,\n      \"span_dimension\": 13,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 6\n    },\n    {\n      \"complex\": 4,\n      \"source_id\": \"CX-C6\",\n      \"seed_rank\": 6,\n      \"ray_dimension\": 4,\n      \"point_dimension\": 3,\n      \"span_dimension\": 15,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 3\n    },\n    {\n      \"complex\": 5,\n      \"source_id\": \"CX-C4-REF\",\n      \"seed_rank\": 4,\n      \"ray_dimension\": 7,\n      \"point_dimension\": 6,\n      \"span_dimension\": 13,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 6\n    },\n    {\n      \"complex\": 6,\n      \"source_id\": \"CX-LINE4-REF\",\n      \"seed_rank\": 2,\n      \"ray_dimension\": 12,\n      \"point_dimension\": 11,\n      \"span_dimension\": 15,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 11\n    },\n    {\n      \"complex\": 7,\n      \"source_id\": \"CX-PL\",\n      \"seed_rank\": 4,\n      \"ray_dimension\": 2,\n      \"point_dimension\": 1,\n      \"span_dimension\": 17,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 2,\n      \"derived_dimension\": 0\n    },\n    {\n      \"complex\": 8,\n      \"source_id\": \"CX-2CH\",\n      \"seed_rank\": 5,\n      \"ray_dimension\": 4,\n      \"point_dimension\": 3,\n      \"span_dimension\": 9,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 3\n    },\n    {\n      \"complex\": 9,\n      \"source_id\": \"CX-MIX\",\n      \"seed_rank\": 4,\n      \"ray_dimension\": 4,\n      \"point_dimension\": 3,\n      \"span_dimension\": 9,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 3\n    },\n    {\n      \"complex\": 10,\n      \"source_id\": \"CX86-2COMP\",\n      \"seed_rank\": 4,\n      \"ray_dimension\": 1,\n      \"point_dimension\": 0,\n      \"span_dimension\": 3,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 0\n    },\n    {\n      \"complex\": 11,\n      \"source_id\": \"CX86-PROP\",\n      \"seed_rank\": 3,\n      \"ray_dimension\": 7,\n      \"point_dimension\": 6,\n      \"span_dimension\": 9,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 6\n    },\n    {\n      \"complex\": 12,\n      \"source_id\": \"CX86-TRI\",\n      \"seed_rank\": 2,\n      \"ray_dimension\": 12,\n      \"point_dimension\": 11,\n      \"span_dimension\": 15,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 11\n    },\n    {\n      \"complex\": 13,\n      \"source_id\": \"CX86-PROP-REF\",\n      \"seed_rank\": 3,\n      \"ray_dimension\": 7,\n      \"point_dimension\": 6,\n      \"span_dimension\": 9,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 6\n    },\n    {\n      \"complex\": 14,\n      \"source_id\": \"CX86-PLANE3\",\n      \"seed_rank\": 4,\n      \"ray_dimension\": 4,\n      \"point_dimension\": 3,\n      \"span_dimension\": 19,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 3\n    },\n    {\n      \"complex\": 15,\n      \"source_id\": \"CX86-PENCIL\",\n      \"seed_rank\": 5,\n      \"ray_dimension\": 1,\n      \"point_dimension\": 0,\n      \"span_dimension\": 25,\n      \"phase_rank\": 1,\n      \"gram_components\": 1,\n      \"center_dimension\": 1,\n      \"derived_dimension\": 0\n    }\n  ],\n  \"edge_comparisons\": [\n    {\n      \"complex\": 0,\n      \"edge\": [\n        0,\n        1\n      ],\n      \"raw\": 12,\n      \"orthogonal\": 13,\n      \"marked\": 12,\n      \"intersection\": 11,\n      \"raw_center_moment\": \"7/48\",\n      \"marked_center_moment\": \"19/120\"\n    },\n    {\n      \"complex\": 8,\n      \"edge\": [\n        0,\n        4\n      ],\n      \"raw\": 13,\n      \"orthogonal\": 13,\n      \"marked\": 12,\n      \"intersection\": 12,\n      \"raw_center_moment\": null,\n      \"marked_center_moment\": \"19/120\"\n    },\n    {\n      \"complex\": 0,\n      \"edge\": [\n        0,\n        1\n      ],\n      \"raw\": 12,\n      \"orthogonal\": 13,\n      \"marked\": 12,\n      \"intersection\": 11,\n      \"raw_center_moment\": \"7/48\",\n      \"marked_center_moment\": \"19/120\"\n    },\n    {\n      \"complex\": 0,\n      \"edge\": [\n        1,\n        0\n      ],\n      \"raw\": 12,\n      \"orthogonal\": 13,\n      \"marked\": 12,\n      \"intersection\": 11,\n      \"raw_center_moment\": \"7/48\",\n      \"marked_center_moment\": \"19/120\"\n    }\n  ],\n  \"native_arrows\": 2,\n  \"corruption_controls_rejected\": [\n    \"corrupt_labels\",\n    \"corrupt_native_projectors\",\n    \"corrupt_phases\",\n    \"corrupt_module_trace\",\n    \"corrupt_probe_actions\",\n    \"marked_equals_raw_same_dimension\",\n    \"forged_equal_central_representation_moment\",\n    \"wrong_native_seed_arrow\",\n    \"wrong_native_lie_arrow\"\n  ],\n  \"utc\": \"2026-12-29T10:39:06.503019+00:00\"\n}\n",
+    "2.log": "{\n  \"status\": \"PASS\",\n  \"counts\": {\n    \"assertions\": 1442,\n    \"matrix_equalities\": 967,\n    \"matrix_entries\": 19232\n  },\n  \"connections\": [\n    {\n      \"label\": \"flat_noncommuting\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 2,\n      \"endomorphism_dimension\": 4,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"one_fixed_direction\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 1,\n      \"endomorphism_dimension\": 2,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"no_fixed_vector_central_holonomy\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 0,\n      \"endomorphism_dimension\": 4,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"complex_link_real_defect\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 1,\n      \"endomorphism_dimension\": 2,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"frame_parent\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 1,\n      \"endomorphism_dimension\": 2,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"nonunitary_frame\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 1,\n      \"endomorphism_dimension\": 2,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"weight_parent\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 1,\n      \"endomorphism_dimension\": 2,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"changed_positive_weights\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 1,\n      \"endomorphism_dimension\": 2,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"assembled_overlap_parent\",\n      \"dimension\": 8,\n      \"components\": 1,\n      \"parallel_dimension\": 2,\n      \"endomorphism_dimension\": 4,\n      \"noncommuting_L_Q\": true\n    },\n    {\n      \"label\": \"disconnected_actual_source\",\n      \"dimension\": 8,\n      \"components\": 2,\n      \"parallel_dimension\": 4,\n      \"endomorphism_dimension\": 8,\n      \"noncommuting_L_Q\": true\n    }\n  ],\n  \"overlap_cases\": 1,\n  \"scope\": \"Structural finite source-edge/equipped holonomy and same-parent overlap only; no native link, family or physical SM selection\",\n  \"export_sha256\": \"717d6aa535050cf6f27762d4193390bc9a2cd608feff293f775d72e6ac541da6\",\n  \"utc\": \"2026-12-29T10:39:11.228776+00:00\"\n}\n"
+  },
+  "maven_log": "[INFO] Scanning for projects...\n[INFO] \n[INFO] ----------------------< com.rakovpublic:groupimp >----------------------\n[INFO] Building groupimp 1.0-SNAPSHOT\n[INFO]   from pom.xml\n[INFO] --------------------------------[ jar ]---------------------------------\n[INFO] \n[INFO] --- resources:3.3.1:resources (default-resources) @ groupimp ---\n[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!\n[INFO] Copying 7 resources from src/main/resources to ../../../../../../../../../tmp/s122-baseline-build/classes\n[INFO] \n[INFO] --- compiler:3.13.0:compile (default-compile) @ groupimp ---\n[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!\n[INFO] Compiling 2 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s122-baseline-build/classes\n[WARNING] bootstrap class path not set in conjunction with -source 8\n[INFO] \n[INFO] --- resources:3.3.1:testResources (default-testResources) @ groupimp ---\n[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!\n[INFO] Copying 14 resources from src/test/resources to ../../../../../../../../../tmp/s122-baseline-build/test-classes\n[INFO] \n[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ groupimp ---\n[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!\n[INFO] Compiling 2 source files with javac [debug target 1.8] to ../../../../../../../../../tmp/s122-baseline-build/test-classes\n[WARNING] bootstrap class path not set in conjunction with -source 8\n[INFO] \n[INFO] --- surefire:3.2.5:test (default-test) @ groupimp ---\n[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider\n[INFO] \n[INFO] -------------------------------------------------------\n[INFO]  T E S T S\n[INFO] -------------------------------------------------------\n[INFO] Running mathematics.jordan.Session118GeneratedSourceTest\nERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...\n[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 19.02 s -- in mathematics.jordan.Session118GeneratedSourceTest\n[INFO] Running mathematics.jordan.Session122ConnectionWilsonTest\n[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.157 s -- in mathematics.jordan.Session122ConnectionWilsonTest\n[INFO] Running mathematics.jordan.Session122NativeIsotropyTest\n[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.825 s -- in mathematics.jordan.Session122NativeIsotropyTest\n[INFO] \n[INFO] Results:\n[INFO] \n[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0\n[INFO] \n[INFO] ------------------------------------------------------------------------\n[INFO] BUILD SUCCESS\n[INFO] ------------------------------------------------------------------------\n[INFO] Total time:  09:08 min\n[INFO] Finished at: 2026-12-29T10:34:33Z\n[INFO] ------------------------------------------------------------------------\n",
+  "build_note": "Explicit incremental baseline reuse. E1 compiled two main and two test source files; E0 failed compilation and ran zero tests. Not a clean/full build, CI, Lean or Java8 runtime pass.",
+  "inherited_note": "Earlier S122 full-module timeout/heap error remains historical, not current module acceptance. Old suites were not rerun except the selected S118/C1 tests and positive C1 independent reconstruction.",
+  "physical_terminal_status": "UNRESOLVED_ACTUAL_SOURCE[PHYSICAL_GEOMETRY_WILSON_DOMAIN_FIELDS_J_GLOBAL_SOURCE_COMPARISON]",
+  "full_original_physical_closures": 0,
+  "next_unused_task_id_on_branch": "T15648",
+  "created_utc": "2026-12-29T10:39:51.454588+00:00"
+}

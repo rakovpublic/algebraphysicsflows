@@ -199,7 +199,13 @@ public class Session99CriticalDerivationTest {
         rejects("null cascade", () -> FoldEventRankAnalysis.fromCascade(7, new Rational[6], new Rational[3], null)); }
     @Test public void ad205RejectsBadInput() { rejects("D out of range", () -> ccdr("fold-avalanche", vr(Rational.of(4), Rational.ONE, Rational.ONE, Rational.ONE, Rational.of(3), r(1, 10), r(1, 2)))); }
     @Test public void ad205BytecodeHasNoDirectAvalancheCall() throws IOException { // the S97 registrar no longer references the FoldEventRankAnalysis.avalanche(int, Rational[], Rational[]) builder (its descriptor is absent from the constant pool)
-        File f = new File("target/classes/algebra/concrete/CCDRFinitePathSession97Operations.class"); assertTrue(f.exists()); String pool = new String(Files.readAllBytes(f.toPath()), StandardCharsets.ISO_8859_1);
+        byte[] bytes;
+        try (java.io.InputStream in = Session99CriticalDerivationTest.class.getResourceAsStream("/algebra/concrete/CCDRFinitePathSession97Operations.class")) {
+            assertNotNull("inspect the actual runtime class, independent of Maven build directory", in);
+            java.io.ByteArrayOutputStream out = new java.io.ByteArrayOutputStream(); byte[] buffer = new byte[8192]; int count;
+            while ((count = in.read(buffer)) != -1) out.write(buffer, 0, count); bytes = out.toByteArray();
+        }
+        String pool = new String(bytes, StandardCharsets.ISO_8859_1);
         assertFalse(pool.contains("(I[Lmathematics/numbers/Rational;[Lmathematics/numbers/Rational;)Lmathematics/topology/AvalancheResult;"));
         assertTrue("reroute through the adapter", pool.contains("fromCascade")); assertTrue("cascade executed through MathTool", pool.contains("CCDRFinitePath.fold-cascade-recurrence")); }
     // ------------------------------------------------------------------------------------------------ repairs E23 / E24
