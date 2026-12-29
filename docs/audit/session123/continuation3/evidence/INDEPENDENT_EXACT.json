@@ -1,0 +1,148 @@
+{
+  "status": "PASS",
+  "geometry_cases": 16,
+  "pencil_cases": 2,
+  "native_arrows": 3,
+  "positive_counts": {
+    "constraint_rows_before": 44813,
+    "constraint_rows_after": 7449,
+    "matrix_equalities": 478,
+    "matrix_entries": 1945132,
+    "assertions": 886,
+    "constraint_normalization_primitive_crosschecks": 5
+  },
+  "corruptions_rejected": [
+    "wrong_projector",
+    "wrong_aggregate",
+    "wrong_Gram",
+    "wrong_tuple_equation",
+    "wrong_aggregate_kernel",
+    "hide_weight_counts",
+    "hide_unweighted_defect",
+    "hide_full_operator_defect",
+    "hide_profile_operator_defect",
+    "wrong_profile_arrow",
+    "wrong_complete_ambient_kernel",
+    "false_ray_equality"
+  ],
+  "legitimate_rebasings_accepted": 1,
+  "exact_zero_primitive_crosschecks": 8,
+  "constraint_normalization_primitive_crosschecks": 5,
+  "constraint_normalization": "Existing standalone monic/proportional real-row deduplication before UNCHANGED legacy Gaussian kernel; complex rows use unchanged path. All nine law defects and every scalar variable remain.",
+  "export_sha256": "bf150bb054bd37eea9edb1f50bd7fdc4ca805e5ca290626371f91ece110f64cc",
+  "pencil_dimensions": [
+    {
+      "label": "radial_identity_frames",
+      "dimension": 12,
+      "native_image": 12,
+      "fixed_scalar": 12
+    },
+    {
+      "label": "label_quartic_complex_frames",
+      "dimension": 12,
+      "native_image": 12,
+      "fixed_scalar": 12
+    }
+  ],
+  "aggregate_dimensions": [
+    {
+      "complex": 0,
+      "tuple": 12,
+      "aggregate": 13,
+      "projector_span": 3
+    },
+    {
+      "complex": 1,
+      "tuple": 5,
+      "aggregate": 7,
+      "projector_span": 4
+    },
+    {
+      "complex": 2,
+      "tuple": 7,
+      "aggregate": 7,
+      "projector_span": 4
+    },
+    {
+      "complex": 3,
+      "tuple": 7,
+      "aggregate": 9,
+      "projector_span": 4
+    },
+    {
+      "complex": 4,
+      "tuple": 4,
+      "aggregate": 5,
+      "projector_span": 6
+    },
+    {
+      "complex": 5,
+      "tuple": 7,
+      "aggregate": 7,
+      "projector_span": 8
+    },
+    {
+      "complex": 6,
+      "tuple": 12,
+      "aggregate": 13,
+      "projector_span": 3
+    },
+    {
+      "complex": 7,
+      "tuple": 2,
+      "aggregate": 7,
+      "projector_span": 4
+    },
+    {
+      "complex": 8,
+      "tuple": 4,
+      "aggregate": 4,
+      "projector_span": 7
+    },
+    {
+      "complex": 9,
+      "tuple": 4,
+      "aggregate": 4,
+      "projector_span": 6
+    },
+    {
+      "complex": 10,
+      "tuple": 1,
+      "aggregate": 1,
+      "projector_span": 4
+    },
+    {
+      "complex": 11,
+      "tuple": 7,
+      "aggregate": 7,
+      "projector_span": 4
+    },
+    {
+      "complex": 12,
+      "tuple": 12,
+      "aggregate": 13,
+      "projector_span": 3
+    },
+    {
+      "complex": 13,
+      "tuple": 7,
+      "aggregate": 7,
+      "projector_span": 5
+    },
+    {
+      "complex": 14,
+      "tuple": 4,
+      "aggregate": 9,
+      "projector_span": 4
+    },
+    {
+      "complex": 15,
+      "tuple": 1,
+      "aggregate": 11,
+      "projector_span": 5
+    }
+  ],
+  "method": "Fresh full ambient projector solves; all equipment checked in full field coordinates; independent nine-law full-ambient coefficient solve using proved faithful repeated-block/profile reduction, all scalar mixing retained; no Java equations/verdict as premise",
+  "native_input_reuse": "Full-object/SHA prior geometry pin; fresh projector centralizer solve, not a fresh original-ray/pure-spinor geometry solve",
+  "utc": "2026-12-29T19:35:24.691083+00:00"
+}

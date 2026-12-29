@@ -48,6 +48,9 @@ public final class Session122NativeIsotropy {
   public RationalComplex[] coordinates(RationalComplex[] v){need(v!=null&&v.length==45,"full native D5 coordinate vector");real(v);need(Qi.isZero(Qi.apply(rayEquations,v)),"failed native stabilizers reject, never project");return rayDimension==0?Qi.zeros(0):Qi.solve(ray,v);}
   public RationalComplex[][] labels(){return Qi.copy(labels);}public RationalComplex[][] rayEquations(){return Qi.copy(rayEquations);}public RationalComplex[][] pointEquations(){return Qi.copy(pointEquations);}public RationalComplex[][] spanEquations(){return Qi.copy(spanEquations);}public RationalComplex[][] fibreEquations(){return Qi.copy(fibreEquations);}public RationalComplex[][] rayBasis(){return Qi.copy(ray);}public RationalComplex[][] pointBasis(){return Qi.copy(point);}public RationalComplex[][] spanBasis(){return Qi.copy(span);}public RationalComplex[][] phases(){return Qi.copy(phase);}public RationalComplex[][] center(){return Qi.copy(center);}public RationalComplex[][] derived(){return Qi.copy(derived);}public RationalComplex[][] moduleTrace(){return Qi.copy(moduleTrace);}
  }
+ /** Existing full compact ambient action, exposed for source-generated operator tests; no target subalgebra input. */
+ public static ExactLieAlgebra ambientLie(Result n){need(n!=null&&n.valid(),"actual native ambient parent");return nativeLie(n.parents.parents.source.spinor);}
+ public static List<RationalComplex[][]> ambientGenerators(Result n){need(n!=null&&n.valid(),"actual native ambient parent");return Session107Operator.copy(spin());}
  public static Result construct(Session118GeneratedSource.Result p){need(p!=null&&p.valid(),"actual native S118 source-generated parent");return new Result(p);}
  public static final class ArrowRequest implements java.io.Serializable {
   public final Result from,to;public final Session118GeneratedSource.Arrow arrow;

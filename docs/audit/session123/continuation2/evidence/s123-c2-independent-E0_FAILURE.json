@@ -1,0 +1,25 @@
+{
+  "execution": {
+    "status": "FAIL",
+    "command": [
+      "python3",
+      "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123_c2.py",
+      "--export",
+      "/tmp/s123-c2-M1/exports/S123_COMPLETED_SOURCE_ACTIONS.json",
+      "--receipt",
+      "/tmp/s123-c2-independent-E0.json"
+    ],
+    "source_commit": "beba02aab82632de125da683f7205a0b9e7f3142",
+    "verifier_path": "tools/session123/independent123_c2.py",
+    "verifier_sha256": "89222b0e93325d4cdfb6d27f1da7ff481f7d8689eec2f973ad326bf8f5a64fbf",
+    "export_sha256": "fd4b3d623b748f3e5637b2cede0555a6f19d21f00e97f9975e13c72053d093f5",
+    "started_utc": "2026-12-29T17:09:33.429359+00:00",
+    "returncode": 1,
+    "timed_out": false,
+    "elapsed_seconds": 362.58438610995654,
+    "source_unchanged": true,
+    "log_sha256": "3bf98e61241e068b9dc5f3047f3f1d01b8712f4e0ff2ca470a537b09ae4a3e94",
+    "finished_utc": "2026-12-29T17:15:36.022105+00:00"
+  },
+  "diagnostic_tail": "S123C2 operator_minus_identity\n  reconstruct maximal Hom\n  reconstruct maximal left\n  compare exact original/reduced kernels\nS123C2 operator_plus_complex_frames\n  reconstruct maximal Hom\n  reconstruct maximal left\n  compare exact original/reduced kernels\nTraceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123_c2.py\", line 144, in <module>\n    if __name__=='__main__':main()\n                            ~~~~^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123_c2.py\", line 132, in main\n    for z in data['cases']:print('S123C2',z['label'],flush=True);e=expected(z,prior);check(z,e);es.append(e)\n                                                                                     ~~~~~^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123_c2.py\", line 126, in check\n    for k in ['profile_J','naive_profile_J_defect','left_volume','hom_volume','naive_volume','naive_global_J_defect']:eq(dec(z[k]),e[k],'actual '+k)\n                                                                                                                      ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123_c2.py\", line 17, in eq\n    counts['matrix_equalities']+=1;counts['matrix_entries']+=a.r*a.c;ck(a==b,label)\n                                                                     ~~^^^^^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123_c2.py\", line 15, in ck\n    if not ok:raise AssertionError(label)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: actual naive_profile_J_defect\n"
+}

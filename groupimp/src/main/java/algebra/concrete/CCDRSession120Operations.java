@@ -11,6 +11,8 @@ import mathematics.jordan.Session122OverlapSource;
 import mathematics.jordan.Session122ConnectionWilson;
 import mathematics.jordan.Session122NativeIsotropy;
 import mathematics.jordan.Session123NativeCharacter;
+import mathematics.jordan.Session123CompletedSourceAction;
+import mathematics.jordan.Session123SourceProjectorOperators;
 import mathematics.jordan.Session123NativeActionCompatibility;
 
 /** Minimal S120 full-coefficient action extension of the SAME initialized owner. */
@@ -47,6 +49,13 @@ public final class CCDRSession120Operations {
   public final Algebra<Session123NativeActionCompatibility.Request> nativeActionInputs;
   public final Algebra<Session123NativeActionCompatibility.Result> nativeActionCompatibilities;
   public final Algebra<Session123NativeActionCompatibility.RealCompletion> nativeRealCompletions;
+  public final Algebra<Session123CompletedSourceAction.Request> completedSourceInputs;
+  public final Algebra<Session123CompletedSourceAction.Result> completedSourceActions;
+  public final Algebra<Session123SourceProjectorOperators.Result> sourceProjectors;
+  public final Algebra<Session123SourceProjectorOperators.PencilRequest> sourceProjectorPencilInputs;
+  public final Algebra<Session123SourceProjectorOperators.Pencil> sourceProjectorPencils;
+  public final Algebra<Session123SourceProjectorOperators.ArrowRequest> sourceProjectorArrowInputs;
+  public final Algebra<Session123SourceProjectorOperators.Arrow> sourceProjectorArrows;
   private Structural(ConcreteMathematics m){
    owner=m.localCarrierDescent;
    if(owner==null||owner.session115==null||owner.session115.session116==null||owner.session115.session116.session117==null||owner.session115.session116.session117.session118==null||owner.session115.session116.session117.session118.session119==null||owner.session115.session116.session117.session118.session119.session120!=null)
@@ -101,6 +110,19 @@ public final class CCDRSession120Operations {
    owner.unary("native-action-compatibility-s123-c1",nativeActionInputs,nativeActionCompatibilities,true,Session123NativeActionCompatibility::construct);
    nativeRealCompletions=owner.carrier("NativeAuxiliaryRealCompletionS123C1",Session123NativeActionCompatibility.RealCompletion.class,"Minimal auxiliary conjugate representation completion with both J squares; not added physical matter or anomaly repair",x->x!=null&&x.valid());
    owner.unary("native-auxiliary-real-completion-s123-c1",nativeIsotropies,nativeRealCompletions,true,Session123NativeActionCompatibility::realCompletion);
+   completedSourceInputs=owner.carrier("NativeCompletedSourceInputS123C2",Session123CompletedSourceAction.Request.class,"Actual native/action parent, explicit operator or odd-action lift and real-square sign; no physical selection",x->x!=null&&x.valid());
+   completedSourceActions=owner.carrier("NativeCompletedSourceActionS123C2",Session123CompletedSourceAction.Result.class,"Conjugate profile/J/operator transport and SAME nine-law maximal joint kernels; not merely a module or full SM derivation",x->x!=null&&x.valid());
+   owner.unary("native-completed-source-action-s123-c2",completedSourceInputs,completedSourceActions,true,Session123CompletedSourceAction::construct);
+   sourceProjectors=owner.carrier("SourceProjectorOperatorsS123C3",Session123SourceProjectorOperators.Result.class,"Actual normalized source spin projectors; full ambient tuple/aggregate centralizers, not chosen gauge/physical D",x->x!=null&&x.valid());
+   owner.unary("source-projector-operators-s123-c3",nativeIsotropies,sourceProjectors,true,Session123SourceProjectorOperators::construct);
+   sourceProjectorPencilInputs=owner.carrier("SourceProjectorPencilInputS123C3",Session123SourceProjectorOperators.PencilRequest.class,"Same native parent, coordinate donor and explicit scalar-potential/J-sign comparison policy",x->x!=null&&x.valid());
+   sourceProjectorPencils=owner.carrier("SourceProjectorPencilS123C3",Session123SourceProjectorOperators.Pencil.class,"Actual completed source-generated affine operators; maximal full-Spin/scalar six-law kernel by shared S121 theorem",x->x!=null&&x.valid());
+   owner.unary("source-projector-pencil-s123-c3",sourceProjectorPencilInputs,sourceProjectorPencils,true,Session123SourceProjectorOperators::pencil);
+   sourceProjectorArrowInputs=owner.carrier("SourceProjectorArrowInputS123C3",Session123SourceProjectorOperators.ArrowRequest.class,"Actual identical source-arrow endpoints; no invented P7 arrows",x->x!=null&&x.valid());
+   sourceProjectorArrows=owner.carrier("SourceProjectorArrowS123C3",Session123SourceProjectorOperators.Arrow.class,"Weighted moment/profile squares and unweighted operator/scalar-kinetic defects on native cochain maps",x->x!=null&&x.valid());
+   owner.unary("source-projector-arrow-s123-c3",sourceProjectorArrowInputs,sourceProjectorArrows,true,Session123SourceProjectorOperators::transport);
+   owner.law("S123C3 derives normalized spin projectors from actual native labels and solves their stabilizer in the complete ambient Spin algebra, not a target SM candidate. The sum is coarser than the labelled tuple. Source-generated affine pencils retain every scalar generator; their six-law kernels use the same S121 engine and the proved operator-completion theorem. Scalar policies and J signs are comparison equipment only. Native source maps transport weighted moments; unweighted moments and scalar kinetic forms have actual retained defects. No physical source/Dirac/Higgs/gauge/family selection is inferred.");
+   owner.law("S123C2 conjugates the entire profile and right source action. Operator-preserving and odd-action-preserving lifts are distinct; all scalar mixing and the same S121 evaluator are retained. No physical selection or full SM.");
    owner.law("S123C1 uses one extracted S121 nine-law evaluator for unrestricted and native-restricted calculations. All real scalar mixing is retained. With local invertible J, every strict Hom-compatible native generator fixes every source vector, even without Gram connectivity: the full joint Hom kernel equals the left-only joint kernel intersected with all phase kernels. The native primitive nonreal center forbids a commuting anti-linear J on the whole left-only group. Its minimal conjugate completion is auxiliary only; no physical doubling or chirality/adoption is inferred.");
    owner.law("S123 computes complete ungraded linear/cubic trace tensors on the SAME source Hom module through the existing S121 engine. A connected native Gram graph makes the common ray character intrinsic: the full Hom mixed-trace kernel is exactly the native point stabilizer, and all cubic tensors vanish there. Tensoring by that character canonically recovers the distinct existing left-only action; this is not a basis change or physical adoption. The full conjugation representation kills precisely the native Spin center, certified by the actual Clifford volume, whereas the left-only half-spin action is faithful. None of these claims selects physical chirality, field content, gauge group or family count.");
    owner.law("S122C2 consumes only actual native S118 seed labels and the existing Spin(10) representation. Labelled-ray isotropy equals native annihilator-projector isotropy; point stabilizers are the kernel of the computed phase characters, constant on native Gram components. The induced Hom(W,S+) action X C-C X_W differs from the existing left-only action and has trace -16 tr(X_W). Actual native arrows intertwine this action. The marked-pair algebra is compared as an embedded representation with actual raw-source isotropy, never identified from a matching dimension. None of these finite background stabilizers is adopted as the physical gauge algebra.");

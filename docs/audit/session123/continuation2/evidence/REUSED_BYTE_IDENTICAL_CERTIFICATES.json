@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "method": "Exact freshly generated Java export SHA256 equality plus unchanged independent verifier source; explicitly inherited validation, not fresh execution",
+  "certificates": [
+    {
+      "kind": "C1",
+      "prior_receipt": "docs/audit/session123/continuation1/evidence/INDEPENDENT_EXACT.json",
+      "fresh_export": "/tmp/s123-c2-M1/exports/S123_NATIVE_ACTIONS.json",
+      "fresh_export_sha256": "c710933fdf714a78cc8fe761d7bf6f4a43ec5d4ca2e3451a5a6f4458112d630a",
+      "prior_certified_export_sha256": "c710933fdf714a78cc8fe761d7bf6f4a43ec5d4ca2e3451a5a6f4458112d630a",
+      "export_byte_identity": true,
+      "verifier_source_unchanged": true,
+      "fresh_independent_execution": false
+    },
+    {
+      "kind": "S121",
+      "prior_receipt": "docs/audit/session123/continuation1/evidence/S121_REPLAY.json",
+      "fresh_export": "/tmp/s123-c2-M1/exports/S121_ACTION_SYMMETRIES.json",
+      "fresh_export_sha256": "427cb9cd41c375867e6ebb0765fe20e508891d218cdd71dfa942fe8da6e11c5d",
+      "prior_certified_export_sha256": "427cb9cd41c375867e6ebb0765fe20e508891d218cdd71dfa942fe8da6e11c5d",
+      "export_byte_identity": true,
+      "verifier_source_unchanged": true,
+      "fresh_independent_execution": false
+    }
+  ]
+}

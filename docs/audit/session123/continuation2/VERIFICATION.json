@@ -1,0 +1,125 @@
+{
+  "status": "PASS_SCOPED_CONDITIONAL_STRUCTURAL_CONTINUATION",
+  "utc": "2026-12-29T17:26:52.572676+00:00",
+  "initial_implementation_commit": "b71e25048d80d568b254d9eb3af84db3453f993c",
+  "owner_import_correction_commit": "beba02aa",
+  "source_binding": "evidence/GIT_SOURCE_BINDING.json",
+  "Maven": {
+    "focused_M1": {
+      "totals": {
+        "tests": 23,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "classes": 4,
+      "receipt": "evidence/MAVEN_FOCUSED_M1.json"
+    },
+    "broader_Surefire": {
+      "totals": {
+        "tests": 142,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "classes": 24,
+      "receipt": "evidence/MAVEN_BROADER.json"
+    },
+    "overlap_not_unique_sum": true,
+    "build_reuse_explicit": true,
+    "failed_M0_preserved": "evidence/MAVEN_M0_FAILED.json",
+    "repair": "one owner import; no mathematical/test-assertion repair"
+  },
+  "independent_new": {
+    "receipt": "evidence/INDEPENDENT_EXACT.json",
+    "run": "evidence/INDEPENDENT_RUN.json",
+    "cases": 4,
+    "corruptions_rejected": 12,
+    "legitimate_basis_changes_accepted": 1,
+    "exact_zero_primitive_crosschecks": 8,
+    "verifier_only_repair": "E0 omitted conjugation in J*conjugate(naive profile) for its complex-frame diagnostic. Corrected in 42bd4579; Java and test assertions unchanged; E0 preserved below.",
+    "exact_zero_optimization": "M construction/addition/scaling/conjugation reuse immutable frozen Z zeros and exact zero identities; eight comparisons against the original standalone primitives passed. Z field arithmetic and elimination are unchanged.",
+    "dimensions": [
+      {
+        "label": "operator_minus_identity",
+        "Hom": 12,
+        "left": 12,
+        "native_ray": 12,
+        "operator_preserves": true
+      },
+      {
+        "label": "operator_plus_complex_frames",
+        "Hom": 12,
+        "left": 12,
+        "native_ray": 12,
+        "operator_preserves": true
+      },
+      {
+        "label": "odd_plus_real_alpha",
+        "Hom": 4,
+        "left": 4,
+        "native_ray": 12,
+        "operator_preserves": false
+      },
+      {
+        "label": "odd_minus_imaginary_alpha",
+        "Hom": 4,
+        "left": 4,
+        "native_ray": 12,
+        "operator_preserves": false
+      }
+    ],
+    "failed_epochs": [
+      {
+        "execution": {
+          "status": "FAIL",
+          "command": [
+            "python3",
+            "co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123_c2.py",
+            "--export",
+            "/tmp/s123-c2-M1/exports/S123_COMPLETED_SOURCE_ACTIONS.json",
+            "--receipt",
+            "/tmp/s123-c2-independent-E0.json"
+          ],
+          "source_commit": "beba02aab82632de125da683f7205a0b9e7f3142",
+          "verifier_path": "tools/session123/independent123_c2.py",
+          "verifier_sha256": "89222b0e93325d4cdfb6d27f1da7ff481f7d8689eec2f973ad326bf8f5a64fbf",
+          "export_sha256": "fd4b3d623b748f3e5637b2cede0555a6f19d21f00e97f9975e13c72053d093f5",
+          "started_utc": "2026-12-29T17:09:33.429359+00:00",
+          "returncode": 1,
+          "timed_out": false,
+          "elapsed_seconds": 362.58438610995654,
+          "source_unchanged": true,
+          "log_sha256": "3bf98e61241e068b9dc5f3047f3f1d01b8712f4e0ff2ca470a537b09ae4a3e94",
+          "finished_utc": "2026-12-29T17:15:36.022105+00:00"
+        },
+        "diagnostic_tail": "S123C2 operator_minus_identity\n  reconstruct maximal Hom\n  reconstruct maximal left\n  compare exact original/reduced kernels\nS123C2 operator_plus_complex_frames\n  reconstruct maximal Hom\n  reconstruct maximal left\n  compare exact original/reduced kernels\nTraceback (most recent call last):\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123_c2.py\", line 144, in <module>\n    if __name__=='__main__':main()\n                            ~~~~^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123_c2.py\", line 132, in main\n    for z in data['cases']:print('S123C2',z['label'],flush=True);e=expected(z,prior);check(z,e);es.append(e)\n                                                                                     ~~~~~^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123_c2.py\", line 126, in check\n    for k in ['profile_J','naive_profile_J_defect','left_volume','hom_volume','naive_volume','naive_global_J_defect']:eq(dec(z[k]),e[k],'actual '+k)\n                                                                                                                      ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123_c2.py\", line 17, in eq\n    counts['matrix_equalities']+=1;counts['matrix_entries']+=a.r*a.c;ck(a==b,label)\n                                                                     ~~^^^^^^^^^^^^\n  File \"/home/sprite/workspace/co-scientist-outputs/session 56 check maven and java on tool chain implement prompt and provide zip as deliverable pull latest ccdr derivation/algebraphysicsflows/.worktrees/session123-sol61-owned/tools/session123/independent123_c2.py\", line 15, in ck\n    if not ok:raise AssertionError(label)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: actual naive_profile_J_defect\n"
+      }
+    ]
+  },
+  "inherited_certificates": {
+    "method": "Fresh Java exports byte-identical to previous independently certified exports and unchanged Python sources; NOT fresh independent execution",
+    "record": "evidence/REUSED_BYTE_IDENTICAL_CERTIFICATES.json"
+  },
+  "native_geometry_reuse": "Full-object and SHA equality to prior independent geometry; no fresh isotropy re-solve",
+  "toolchain": {
+    "Java": "Temurin17.0.21.1+2",
+    "Maven": "3.9.11",
+    "compiler_target": "1.8",
+    "Java8_runtime_tested": false
+  },
+  "original_obligations": 4096,
+  "inherited_references": 2207,
+  "new_full_original_physical_closures": 0,
+  "full_structural_SM_derived": false,
+  "explicit_exclusions": [
+    "native physical source/equipment or lift/sign selection",
+    "physical chirality/family/interactions selection",
+    "physical field doubling or anomaly repair",
+    "finite isotropy relabelled physical gauging",
+    "all original obligations executed",
+    "full-module/CI/Lean/clean-build/Java8-runtime validation",
+    "new author adoption",
+    "push or fresh remote-head observation"
+  ]
+}

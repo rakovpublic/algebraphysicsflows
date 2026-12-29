@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "cases": 4,
+  "positive_counts": {
+    "matrix_equalities": 348,
+    "matrix_entries": 4030500,
+    "assertions": 388,
+    "exact_zero_primitive_crosschecks": 8
+  },
+  "corruptions_rejected": [
+    "wrong_conjugate_profile",
+    "wrong_profile_retraction",
+    "wrong_J_sign",
+    "wrong_metric",
+    "wrong_operator_lift",
+    "wrong_full_Hessian",
+    "wrong_Hom_kernel",
+    "missing_profile_law",
+    "naive_right_source",
+    "hide_profile_conjugation_defect",
+    "hide_operator_leakage",
+    "hide_global_right_phase"
+  ],
+  "legitimate_basis_changes_accepted": 1,
+  "export_sha256": "fd4b3d623b748f3e5637b2cede0555a6f19d21f00e97f9975e13c72053d093f5",
+  "prior_native_geometry_reuse": "Full-object and SHA equality to prior independent geometry; no fresh isotropy re-solve",
+  "dimensions": [
+    {
+      "label": "operator_minus_identity",
+      "Hom": 12,
+      "left": 12,
+      "native_ray": 12,
+      "operator_preserves": true
+    },
+    {
+      "label": "operator_plus_complex_frames",
+      "Hom": 12,
+      "left": 12,
+      "native_ray": 12,
+      "operator_preserves": true
+    },
+    {
+      "label": "odd_plus_real_alpha",
+      "Hom": 4,
+      "left": 4,
+      "native_ray": 12,
+      "operator_preserves": false
+    },
+    {
+      "label": "odd_minus_imaginary_alpha",
+      "Hom": 4,
+      "left": 4,
+      "native_ray": 12,
+      "operator_preserves": false
+    }
+  ],
+  "scope": "Actual conjugate profile and equipped lifts with maximal joint native/scalar compatibility; supplied equipment, not full structural SM or physical species selection",
+  "utc": "2026-12-29T17:25:02.678519+00:00"
+}
