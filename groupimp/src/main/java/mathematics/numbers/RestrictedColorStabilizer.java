@@ -281,20 +281,13 @@ public final class RestrictedColorStabilizer implements Serializable {
         return commutantWith(generators,null,size);
     }
     private static int commutantWith(List<RationalMatrix> generators,RationalMatrix extra,int size){
-        int variables=size*size;
-        List<Rational[]> rows=new ArrayList<Rational[]>();
+        // Both paths impose [X,g]_ij=0 in the same row-major variables, including
+        // overlapping coefficients on the diagonal. Use the existing exact sparse
+        // solver instead of materialising the densely zero commutator matrix.
+        if(extra==null) return commutant52(generators,size);
         List<RationalMatrix> all=new ArrayList<RationalMatrix>(generators);
-        if(extra!=null) all.add(extra);
-        for(RationalMatrix generator:all) for(int row=0;row<size;row++) for(int column=0;column<size;column++){
-            Rational[] equation=new Rational[variables];
-            Arrays.fill(equation,Rational.ZERO);
-            for(int k=0;k<size;k++){
-                equation[row*size+k]=equation[row*size+k].add(generator.get(k,column));
-                equation[k*size+column]=equation[k*size+column].subtract(generator.get(row,k));
-            }
-            rows.add(equation);
-        }
-        return variables-new RationalMatrix(rows.toArray(new Rational[0][])).rank();
+        all.add(extra);
+        return commutant52(all,size);
     }
     private static boolean cubicAnomalyVanishes(List<RationalMatrix> generators){
         for(int a=0;a<generators.size();a++) for(int b=0;b<generators.size();b++) for(int c=0;c<generators.size();c++){

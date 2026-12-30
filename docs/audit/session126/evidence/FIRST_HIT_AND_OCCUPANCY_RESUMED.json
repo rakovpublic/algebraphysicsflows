@@ -1,0 +1,57 @@
+{
+  "cases": [
+    {
+      "chosen_coefficient": "4/3",
+      "controls": [
+        "wrong-time coefficient",
+        "wrong initial jet"
+      ],
+      "first_hit_time": "1/2",
+      "initial_chi": "1/3",
+      "jet_order": 0
+    },
+    {
+      "chosen_coefficient": "1/3",
+      "controls": [
+        "wrong-time coefficient",
+        "wrong initial jet"
+      ],
+      "first_hit_time": "3/2",
+      "initial_chi": "7/10",
+      "jet_order": 1
+    },
+    {
+      "chosen_coefficient": "1875/64",
+      "controls": [
+        "wrong-time coefficient",
+        "wrong initial jet"
+      ],
+      "first_hit_time": "2/3",
+      "initial_chi": "1/2",
+      "jet_order": 4
+    },
+    {
+      "chosen_coefficient": "11529602/1953125",
+      "controls": [
+        "wrong-time coefficient",
+        "wrong initial jet"
+      ],
+      "first_hit_time": "5/2",
+      "initial_chi": "0",
+      "jet_order": 8
+    }
+  ],
+  "cases_passed": 4,
+  "checker_sha256": "0ea2987748e7ea5f7dc5bf79b3e5293409997ee0d28dbcb24f5b04480a4cbdca",
+  "corruption_controls": 8,
+  "inputs_sha256": {
+    "docs/audit/evidence/session99/preregistration/SOURCE_QUOTES_S99.json": "54d106577c7285adb7044310fc14c39c39d7bcc7c4410f0c4f61c19f717aab74",
+    "docs/audit/session126/DERIVATION.md": "55e035e92f56f257491e08533cb5b4f2c27a3774c7be6856ea4b74fc97418bfe",
+    "groupimp/src/main/java/mathematics/topology/FoldEventTheory.java": "97a5ec64a064f59b024096d7b4a16df1c161234724d5569aed251ba7e5e97df8",
+    "groupimp/src/main/java/mathematics/topology/SourceMechanismCertificate.java": "ee3b1a9a98ee3cd4fdc940660cf01e2bf89e9ff3a3b6391c03e17d2ee8cc8f97"
+  },
+  "occupancy_quote": "Q99-3.7.2a",
+  "occupancy_quote_line_sha256": "dc8d917cdfb75d771f6b8ff39bd3724f17992a64aaab14d8bd40de46ba1e5b19",
+  "occupancy_scope": "quoted density verified; declared two-site reversal only",
+  "scope": "rational controls for reduced balance only; not native solutions"
+}

@@ -47,6 +47,30 @@ public class Session102MechanismTest {
     @Test public void firstHitBoundRequiresEveryTrajectoryHypothesis()throws Exception{ObservableIdentifiabilityCertificate p=chi();SourceMechanismCertificate.FirstHit good=run(M.nativeLocalDynamics.hitInputs(),new SourceMechanismCertificate.HitRequest(Rational.of(1,2),Rational.of(1,4),EnumSet.allOf(SourceMechanismCertificate.HitHypothesis.class),p),SourceMechanismCertificate.FirstHit.OP);assertEquals(q(2),good.q("time_bound"));assertFalse(good.z("native_first_hit"));emit("first-hit-conditional",good);
         for(SourceMechanismCertificate.HitHypothesis h:SourceMechanismCertificate.HitHypothesis.values()){EnumSet<SourceMechanismCertificate.HitHypothesis> set=EnumSet.allOf(SourceMechanismCertificate.HitHypothesis.class);set.remove(h);SourceMechanismCertificate.FirstHit bad=run(M.nativeLocalDynamics.hitInputs(),new SourceMechanismCertificate.HitRequest(q(0),q(1),set,p),SourceMechanismCertificate.FirstHit.OP);assertEquals("FIRST_HIT_PREMISES_MISSING",bad.status());assertNull(bad.certificate().get("time_bound"));}rejects(()->new SourceMechanismCertificate.HitRequest(q(1),q(1),EnumSet.allOf(SourceMechanismCertificate.HitHypothesis.class),p));}
     @Test public void sourceOccupancyAbsenceReachesOlderSelectorWithoutGeometryFallback()throws Exception{SourceMechanismCertificate r=mechanism(false);assertEquals("OCCUPANCY_FUNCTIONAL_NOT_COMPUTABLE",r.status());assertNull(FoldEventTheory.sourceLeastOccupancy(state(),r));assertFalse(r.z("geometric_substitution_permitted"));assertNull(r.certificate().get("minimizing_axes"));assertEquals(-1,FoldEventTheory.select(CascadeRecurrence.Selection.LEAST_OCCUPANCY,state(),null,0)[0]);}
+    @Test public void carrierInventoryDistinguishesFixtureFieldsFromNativeProducers() {
+        ConstrainedEvolutionSystem s = state();
+        SourceMechanismCertificate.Request input = new SourceMechanismCertificate.Request(s, null, null);
+        for (String op : new String[]{SourceMechanismCertificate.OP, SourceMechanismCertificate.RESET}) {
+            SourceMechanismCertificate cut = run(M.nativeLocalDynamics.mechanismInputs(), input, op);
+            java.util.Map<String, Object> facts = cut.sourceCarrierInventory();
+            assertTrue(cut.valid());
+            assertTrue(cut.forState(s));
+            assertFalse(cut.forState(FoldEventTheory.ccdrI3(s.d, s.basePoint, Rational.ONE)));
+            assertEquals(s.variables, facts.get("state_variables"));
+            assertTrue(facts.get("scalar_saturation_part").toString().startsWith("FIXTURE:"));
+            assertTrue(facts.get("state_evolution_part").toString().startsWith("ABSENT["));
+            assertEquals("NONE", facts.get("state_time_form"));
+            assertEquals(s.d - 1, facts.get("reset_candidate_count"));
+            assertEquals(false, facts.get("native_reset_spatial_jacobian_present"));
+            assertNull(facts.get("content_transport_slot"));
+            assertEquals(false, facts.get("state_to_balance_projection_admitted"));
+            assertEquals(false, facts.get("physical_leaf_admitted"));
+            assertEquals("Q99-3.7.2a", facts.get("occupancy_source_quote"));
+            assertEquals("rho_matter", facts.get("occupancy_quoted_density"));
+            assertEquals("rho_entropy", facts.get("legacy_occupancy_rendering_density"));
+            assertEquals(false, facts.get("matter_to_entropy_identification_admitted"));
+        }
+    }
     @Test public void sourceParentRegionRebindingRejects(){ObservableIdentifiabilityCertificate alien=observable(balance(a(new long[]{1}),v(0),Domain.AFFINE),v(1));rejects(()->new SourceMechanismCertificate.Request(state(),alien,null));rejects(()->new SourceMechanismCertificate.Request(state(),chi(),reset(ResetDifferentialInput.absent("alien"))));}
     @Test public void leastOccupancyTiesAndIsoperimetricDisagreementRemainSeparate()throws Exception{SelectionRuleComparison r=OccupancySelectionTheory.compare("S102.declared-ordinary-moment",OccupancySelectionTheory.uniformBox(v(1,1,1,3)));assertTrue(r.valid());assertEquals(Arrays.asList(0,1,2),r.certificate().get("selected_axes"));assertFalse(r.z("all_rules_agree"));assertFalse(r.z("geometric_override_adopted"));emit("ordinary-moment-comparator",r);}
     @Test public void generalBlockSpatialKernelIgnoresAuxiliaryTopRight()throws Exception{List<Object> raw=new ArrayList<>();for(int aux:new int[]{-2,0,3})for(int coupling:new int[]{0,1}){Rational[][] j=a(new long[]{0,0,aux},new long[]{0,1,2},new long[]{coupling,0,4}),i=a(new long[]{1,0},new long[]{0,1},new long[]{0,0});ResetDifferentialCertificate r=reset(ResetDifferentialInput.linear("R",j,i));assertEquals(Integer.valueOf(coupling==0?1:0),r.spatialNullity);Map<String,Object> row=new LinkedHashMap<>();row.put("J",j);row.put("I",i);row.put("q_diff",r.spatialNullity);row.put("q_fullJac",r.fullNullity);raw.add(row);}String out=System.getProperty("s102.output");if(out!=null){Files.createDirectories(Paths.get(out));StringBuilder b=new StringBuilder("[");for(Object x:raw){Map<?,?> row=(Map<?,?>)x;if(b.length()>1)b.append(',');b.append("{\"J\":").append(matrixJson((Rational[][])row.get("J"))).append(",\"I\":").append(matrixJson((Rational[][])row.get("I"))).append(",\"q_diff\":").append(row.get("q_diff")).append(",\"q_fullJac\":").append(row.get("q_fullJac")).append('}');}Files.write(Paths.get(out,"block-raw.json"),b.append(']').toString().getBytes(StandardCharsets.UTF_8));}}

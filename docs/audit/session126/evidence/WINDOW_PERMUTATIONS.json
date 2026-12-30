@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "centre": "4",
+      "mass": "48",
+      "minimizers_over_permutations": [
+        0,
+        1,
+        2
+      ],
+      "raw_trace": "14/3",
+      "scores": [
+        "24/7",
+        "96/7",
+        "216/7"
+      ],
+      "widths": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "centre": "5",
+      "mass": "384",
+      "minimizers_over_permutations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "raw_trace": "10",
+      "scores": [
+        "64/5",
+        "256/5",
+        "576/5",
+        "1024/5"
+      ],
+      "widths": [
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "centre": "5/2",
+      "mass": "8",
+      "minimizers_over_permutations": [
+        0,
+        1,
+        2
+      ],
+      "raw_trace": "7/4",
+      "scores": [
+        "8/21",
+        "32/21",
+        "128/21"
+      ],
+      "widths": [
+        1,
+        2,
+        4
+      ]
+    }
+  ],
+  "checker_sha256": "f6e6ea9d2a437a017f3827f43108192dfaa4264cd12ef46a58b6ec0e0d839f1c",
+  "controls": [
+    "isotropic tie",
+    "wrong centre with unchanged central scores",
+    "zero-volume rejected"
+  ],
+  "inputs": {
+    "docs/audit/evidence/session99/preregistration/SOURCE_QUOTES_S99.json": "54d106577c7285adb7044310fc14c39c39d7bcc7c4410f0c4f61c19f717aab74",
+    "groupimp/src/main/java/mathematics/topology/OccupancySelectionTheory.java": "b38fd4ee594a185ad9b6b616ceac8e615ace23d156d99c2fc9f9f2692db2ef17",
+    "groupimp/src/test/java/mathematics/jordan/OccupancyFirewallClassificationTest.java": "7a283f6d39a903445c5c79116888539a0bea94027299934ca617f10efbb1d833"
+  },
+  "permutations_checked": 36,
+  "scope": "declared uniform windows; not a native selection or an admissibility result"
+}

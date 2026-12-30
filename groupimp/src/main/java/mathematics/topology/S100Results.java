@@ -1,5 +1,8 @@
 package mathematics.topology;
 
+import mathematics.linear.RationalMatrix;
+import mathematics.linear.RationalVector;
+import mathematics.numbers.Rational;
 import java.util.*;
 
 /**
@@ -69,7 +72,35 @@ public final class S100Results {
     /** NR1 metric projection completion (SINGLE / PROJECTOR). */
     public static final class MetricResetResult extends R { private static final long serialVersionUID = 1L;
         public MetricResetResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }
-        protected boolean check() { try{return has("completion") && has("q_metric") && s("q_event_native").startsWith("NOT_COMPUTABLE") && i("q_metric") == i("kernel_dimension") && has("choice_space") && provenance()==DerivationProvenance.SOURCE_CONDITIONAL && "AD-228".equals(s("author_decision")) && !z("completion_adopted");}catch(RuntimeException x){return false;} } }
+        protected boolean check() { try{return has("completion") && has("q_metric") && s("q_event_native").startsWith("NOT_COMPUTABLE") && i("q_metric") == i("kernel_dimension") && has("choice_space") && provenance()==DerivationProvenance.SOURCE_CONDITIONAL && "AD-228".equals(s("author_decision")) && !z("completion_adopted");}catch(RuntimeException x){return false;} }
+
+        /** T15744: relative orientation of the linear quotient by ker(h), conditional on a
+         * supplied signed generator and ambient chart sign. Columns are ordered lifts of a
+         * quotient basis. This selects neither a fold sign nor an embedded physical leaf.
+         */
+        public int declaredQuotientOrientationSign(RationalVector signedNormal, RationalMatrix lifts, int ambientChartSign) {
+            Object payload = certificate().get("h");
+            if (!valid() || i("q_metric") != 1 || !(payload instanceof Rational[][])
+                    || signedNormal == null || lifts == null || Math.abs(ambientChartSign) != 1)
+                throw new IllegalArgumentException("exact rank-one metric cut and supplied orientation data required");
+            RationalMatrix h = new RationalMatrix((Rational[][]) payload);
+            int n = h.rows();
+            if (n < 2 || h.columns() != n || signedNormal.dimension() != n
+                    || lifts.rows() != n || lifts.columns() != n - 1 || h.rank() != n - 1)
+                throw new IllegalArgumentException("incompatible quotient dimensions");
+            RationalVector residual = h.multiply(signedNormal);
+            Rational[][] columns = new Rational[n][n];
+            for (int j = 0; j < n; j++) {
+                if (residual.get(j).signum() != 0)
+                    throw new IllegalArgumentException("normal must generate the metric kernel");
+                columns[j][0] = signedNormal.get(j);
+                for (int k = 1; k < n; k++) columns[j][k] = lifts.get(j, k - 1);
+            }
+            int sign = new RationalMatrix(columns).determinant().signum();
+            if (sign == 0) throw new IllegalArgumentException("normal and lifts must form an ambient basis");
+            return ambientChartSign * sign;
+        }
+    }
     /** First hit of Sigma from an initial datum. */
     public static final class FirstHitResult extends R { private static final long serialVersionUID = 1L;
         public FirstHitResult(String op, DerivationProvenance p, String s, List<String> a, List<String> q, Map<String, Object> c, Map<String, String> h) { super(op, p, s, a, q, c, h); }

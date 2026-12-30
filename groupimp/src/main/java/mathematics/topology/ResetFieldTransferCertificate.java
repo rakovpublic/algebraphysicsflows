@@ -12,6 +12,43 @@ public final class ResetFieldTransferCertificate extends CertifiedResult {
     public ResetFieldTransferCertificate(String operation,DerivationProvenance provenance,String status,List<String> assumptions,List<String> quotes,Map<String,Object> certificate,Map<String,String> hypotheses,ResetStateCertificate parent){super(operation,provenance,status,assumptions,quotes,immutableCertificate(certificate),hypotheses);this.parent=parent;}
     public ResetStateCertificate stateParent(){return parent;}
     public boolean fullDeclaredIdentity(){return valid()&&z("all_five_named_fields_supplied")&&z("all_declared_field_identities_verified");}
+
+    /** T15745: verify a supplied polynomial identity for one addressed field on the
+     * declared pre-constraint locus. This is not the ambient coordinate identity,
+     * nor a native field-transfer or physical-leaf producer. No witness is selected.
+     */
+    public boolean verifyDeclaredFieldIdentityModuloPreConstraints(String address, ResetMapDefinition.Field field,
+            List<ResetMapDefinition.Polynomial> multipliers) {
+        if (!valid() || !parent.eventConstraintTransportVerified() || address == null || field == null
+                || multipliers == null || parent.input.reset.input.kind != ResetDifferentialInput.Kind.DECLARED_POLYNOMIAL_MAP)
+            return false;
+        ResetMapDefinition map = parent.input.reset.input.mapDefinition;
+        ResetStateRequest.ConstraintModule constraints = parent.input.constraints;
+        int source = -1, target = -1, n = map.domainDimension();
+        for (int i = 0; i < n; i++) {
+            ResetMapDefinition.Component c = map.domain().get(i);
+            if (c.field == field && c.address.equals(address)) source = i;
+        }
+        for (int i = 0; i < map.codomainDimension(); i++) {
+            ResetMapDefinition.Component c = map.codomain().get(i);
+            if (c.field == field && c.address.equals(address)) target = i;
+        }
+        if (source < 0 || target < 0 || multipliers.size() != constraints.preGenerators.rows()) return false;
+        Rational[] minusCoordinate = new Rational[n];
+        Arrays.fill(minusCoordinate, Rational.ZERO);
+        minusCoordinate[source] = Rational.of(-1);
+        ResetMapDefinition.Polynomial residual = map.outputs().get(target).add(
+                ResetMapDefinition.Polynomial.affine(minusCoordinate, Rational.ZERO));
+        int terms = 0;
+        for (int i = 0; i < multipliers.size(); i++) {
+            ResetMapDefinition.Polynomial p = multipliers.get(i);
+            if (p == null || p.variables != n || p.degree() > 7 || (terms += p.terms().size()) > 256) return false;
+            Rational[] row = new Rational[n];
+            for (int j = 0; j < n; j++) row[j] = constraints.preGenerators.get(i, j);
+            residual = residual.add(p.multiplyAffine(row, constraints.preConstants.get(i).negate()).scale(Rational.of(-1)));
+        }
+        return residual.isZero();
+    }
     private static void domain(ResetStateCertificate r){if(r==null||!r.isValid()||!Arrays.asList("NativeResetDifferential.apply-reset","NativeResetDifferential.constraint-transport").contains(r.identity.operationId))throw new IllegalArgumentException("Actual registered reset-state producer required");}
     static List<Object> terms(ResetMapDefinition.Polynomial p){List<Object> out=new ArrayList<>();for(ResetMapDefinition.Term t:p.terms())out.add(c().put("powers",t.powers()).put("coefficient",t.coefficient.toString()).map());return out;}
     private static List<String> values(mathematics.linear.RationalVector v){if(v==null)return null;List<String> out=new ArrayList<>();for(int i=0;i<v.dimension();i++)out.add(v.get(i).toString());return out;}

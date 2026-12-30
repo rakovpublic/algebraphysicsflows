@@ -1,0 +1,53 @@
+{
+  "cases": [
+    {
+      "chosen_coefficient": "4/3",
+      "controls": [
+        "wrong-time coefficient",
+        "wrong initial jet"
+      ],
+      "first_hit_time": "1/2",
+      "initial_chi": "1/3",
+      "jet_order": 0
+    },
+    {
+      "chosen_coefficient": "1/3",
+      "controls": [
+        "wrong-time coefficient",
+        "wrong initial jet"
+      ],
+      "first_hit_time": "3/2",
+      "initial_chi": "7/10",
+      "jet_order": 1
+    },
+    {
+      "chosen_coefficient": "1875/64",
+      "controls": [
+        "wrong-time coefficient",
+        "wrong initial jet"
+      ],
+      "first_hit_time": "2/3",
+      "initial_chi": "1/2",
+      "jet_order": 4
+    },
+    {
+      "chosen_coefficient": "11529602/1953125",
+      "controls": [
+        "wrong-time coefficient",
+        "wrong initial jet"
+      ],
+      "first_hit_time": "5/2",
+      "initial_chi": "0",
+      "jet_order": 8
+    }
+  ],
+  "cases_passed": 4,
+  "checker_sha256": "4998afd765f75665b14f669979ec4139a769daa9c76218c174f92fe77ecac5ac",
+  "corruption_controls": 8,
+  "inputs_sha256": {
+    "docs/audit/session126/DERIVATION.md": "04e2b0c19ef17aa01ee47de2add01d904509278be3465a1a43300e8b1c079098",
+    "groupimp/src/main/java/mathematics/topology/FoldEventTheory.java": "97a5ec64a064f59b024096d7b4a16df1c161234724d5569aed251ba7e5e97df8",
+    "groupimp/src/main/java/mathematics/topology/SourceMechanismCertificate.java": "3e6910f625470615c8f5f30dc3508a2c260c7a51ea3b0846873cddc92563006b"
+  },
+  "scope": "rational controls for reduced balance only; not native solutions"
+}

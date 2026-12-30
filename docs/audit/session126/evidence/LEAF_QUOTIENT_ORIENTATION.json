@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "controls": 4,
+      "metric_diagonal": [
+        1,
+        7
+      ],
+      "normal": [
+        2,
+        1
+      ],
+      "sign": 1
+    },
+    {
+      "controls": 4,
+      "metric_diagonal": [
+        2,
+        3,
+        5
+      ],
+      "normal": [
+        2,
+        -1,
+        3
+      ],
+      "sign": 1
+    },
+    {
+      "controls": 4,
+      "metric_diagonal": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "normal": [
+        1,
+        2,
+        0,
+        -3
+      ],
+      "sign": 1
+    }
+  ],
+  "checker_sha256": "541b9c7346deae6458c331a2d031fb3fca9b221275ef187e359e0b2f0fdb8089",
+  "corruption_controls": 12,
+  "inputs_sha256": {
+    "docs/audit/evidence/session99/preregistration/SOURCE_QUOTES_S99.json": "54d106577c7285adb7044310fc14c39c39d7bcc7c4410f0c4f61c19f717aab74",
+    "groupimp/src/main/java/mathematics/topology/S100Results.java": "59722187e5a2d129c0d6e53e2706d229f8d82572483f36ed07d877efc238ed37",
+    "groupimp/src/test/java/mathematics/jordan/Session100CriticalDerivationTest.java": "ee7192c3fee76446464d2e54e9cb3a1642a2a58df5454f0534c64dfb04faaca2"
+  },
+  "scope": "declared rank-one quotient orientation only"
+}

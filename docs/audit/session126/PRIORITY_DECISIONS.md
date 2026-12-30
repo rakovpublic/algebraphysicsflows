@@ -1,0 +1,9 @@
+# Priority decisions
+
+1. T15740 remained first: it distinguishes an executable fixture carrier from missing native evolution and full reset. The reduced scalar first-hit result rules out substituting finite saturation jet data for a trajectory-domain/rate premise. The mathematical proof does not establish failure of the full source theory.
+2. Switch to T15741 (occupancy provenance) before attempting a labelled endpoint: Q99-3.7.2a and the synthesis extract quote matter density, but the legacy `source_U` uses entropy. AD-224 retains least occupancy; treating entropy as occupancy would change that comparison without a source equation. Related original rows T13540–T13543 receive no closure. The read-only inventory preserves receipt/serialization compatibility.
+3. T15742: resolve the window/centre/measure before evaluating source occupancy. Same-centre, same-mass controls reverse the selected declared axis; OP19 remains conditional and cannot provide the missing selector.
+4. T15743 opportunistic build-gate repair: a sampled JVM was spending time in dense commutator rank. Exact sparse reuse is independently ready and does not change physical priorities or original-obligation statuses.
+5. Next T15744: pivot to native reset/leaf orientation and addresses while the window remains blocked. The field-transfer audit works on declared polynomials; it does not supply physical transport. Preserve P7 as the strongest scoped route; no cross-route transfer was proved, and P6 remains frozen.
+
+6. T15744 and T15745 scoped results establish what the projector and declared constraint witness can verify. They do not unlock any native downstream gate. T15746 prioritises source-parent identity for the spatial origin and actual constraint evolution, before any additional declared leaf/field templates.

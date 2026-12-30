@@ -2,6 +2,7 @@ package mathematics.jordan;
 
 import algebra.concrete.ConcreteMathematics;
 import algebraflow.imp.DAOModuleFlow;
+import mathematics.linear.RationalMatrix;
 import mathematics.linear.RationalVector;
 import mathematics.numbers.Rational;
 import mathematics.topology.*;
@@ -66,6 +67,28 @@ public class Session100CriticalDerivationTest {
         assertTrue("neither adopted (AD-220)", s.assumptions().get(0).contains("not adopted") && p.assumptions().get(0).contains("not adopted"));
         assertTrue(s.s("q_event_native").startsWith("NOT_COMPUTABLE"));
         rejects("completion code", () -> op("fold-metric-reset", Session100Pipeline.cat(CUBE3, v(2))));
+    }
+    @Test public void rankOneMetricDoesNotChooseAQuotientOrientation() {
+        MetricResetResult cut = ev(op("fold-metric-reset", Session100Pipeline.cat(v(3,0,1,2,3,0), v(0))));
+        Rational z = Rational.ZERO, u = Rational.ONE;
+        RationalMatrix lifts = new RationalMatrix(new Rational[][]{{z,z},{u,z},{z,u}});
+        RationalMatrix sheared = new RationalMatrix(new Rational[][]{{r(3,2),r(-5,3)},{u,z},{z,u}});
+        RationalMatrix reversed = new RationalMatrix(new Rational[][]{{z,z},{z,u},{u,z}});
+        String before = cut.json();
+        assertEquals(1, cut.declaredQuotientOrientationSign(v(1,0,0), lifts, 1));
+        assertEquals(-1, cut.declaredQuotientOrientationSign(v(-2,0,0), lifts, 1));
+        assertEquals(-1, cut.declaredQuotientOrientationSign(v(1,0,0), lifts, -1));
+        assertEquals(1, cut.declaredQuotientOrientationSign(v(2,0,0), sheared, 1));
+        assertEquals(-1, cut.declaredQuotientOrientationSign(v(1,0,0), reversed, 1));
+        rejects("foreign normal", () -> cut.declaredQuotientOrientationSign(v(0,1,0), lifts, 1));
+        rejects("zero normal", () -> cut.declaredQuotientOrientationSign(v(0,0,0), lifts, 1));
+        rejects("invalid ambient sign", () -> cut.declaredQuotientOrientationSign(v(1,0,0), lifts, 0));
+        RationalMatrix dependent = new RationalMatrix(new Rational[][]{{u,z},{z,u},{z,z}});
+        rejects("dependent quotient lifts", () -> cut.declaredQuotientOrientationSign(v(1,0,0), dependent, 1));
+        MetricResetResult higher = ev(op("fold-metric-reset", Session100Pipeline.cat(CUBE3, v(1))));
+        rejects("higher-rank cut", () -> higher.declaredQuotientOrientationSign(v(1,0,0), lifts, 1));
+        assertEquals(before, cut.json());
+        assertTrue(cut.s("q_event_native").startsWith("NOT_COMPUTABLE"));
     }
     @Test public void firstHitAndTrigger() {
         FirstHitResult t = ev(op("fold-trigger-reached", Session99Pipeline.i3())); assertTrue(t.status().startsWith("VECTOR_FIELD_ABSENT")); assertFalse(t.has("first_hit"));

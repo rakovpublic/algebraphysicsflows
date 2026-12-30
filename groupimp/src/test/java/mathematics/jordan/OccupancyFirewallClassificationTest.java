@@ -84,6 +84,26 @@ public class OccupancyFirewallClassificationTest {
     }
     private static RationalVector nonuniform(){return new RationalVector(q(3),q(0),q(1),q(2),q(3),q(1),q(10),q(0),q(0),q(0),q(1),Rational.of(1,10),q(3));}
     @Test public void exactNonuniformWitnessAndCapacityMismatchRemainInProduction(){S100Results.OccupancyTensorResult o=occupancy(nonuniform());Rational[][] u=(Rational[][])o.certificate().get("U");assertEquals(Rational.of(300,1001),u[0][0]);assertEquals(Rational.of(3,1001),u[1][1]);assertEquals(Rational.of(2700,1001),u[2][2]);assertEquals(q(3),o.q("trace"));ProductRegionResult a=old("fold-product-region",v(3,1,2,3,0)),b=old("fold-product-region",v(3,1,2,3,1));assertEquals(Rational.of(6,11),a.q("phi"));assertEquals(Rational.of(3,11),b.q("phi"));}
+    @Test public void sameCentreAndVolumeDoNotSelectAWindowOrAnAxis(){
+        // Equal-volume centrally symmetric windows inside the same declared cube.
+        RationalVector a=v(3,0,8,8,8,1,1,3,2,1,5,6,7);
+        RationalVector b=v(3,0,8,8,8,1,1,2,3,1,6,5,7);
+        S100Results.OccupancyTensorResult ua=occupancy(a),ub=occupancy(b);
+        assertTrue(ua.valid());assertTrue(ub.valid());
+        assertEquals(q(48),ua.q("trace"));assertEquals(ua.q("trace"),ub.q("trace"));
+        RationalMatrix ma=new RationalMatrix((Rational[][])ua.certificate().get("U"));
+        RationalMatrix mb=new RationalMatrix((Rational[][])ub.certificate().get("U"));
+        assertArrayEquals(new Rational[]{Rational.of(24,7),Rational.of(96,7),Rational.of(216,7)},frame(diag(1,1,1),ma,diag(1,1,1)).rats("frame_values"));
+        assertEquals(Collections.singletonList(0),frame(diag(1,1,1),ma,diag(1,1,1)).list("argmin_frame_axes"));
+        assertEquals(Collections.singletonList(1),frame(diag(1,1,1),mb,diag(1,1,1)).list("argmin_frame_axes"));
+        for(RationalVector input:Arrays.asList(v(3,1,8,8,8,1,1,3,2,1,5,6,7),v(3,1,8,8,8,1,1,2,3,1,6,5,7))){
+            S100Results.OccupancyTensorResult unresolved=occupancy(input);
+            assertTrue(unresolved.valid());assertFalse(unresolved.has("U"));
+            assertEquals(SelectionClassification.UNDERDETERMINED,selection(input).classification());
+        }
+        S100Results.OccupancyTensorResult isotropic=occupancy(v(3,2,8,8,8,1,1,3,2,1,5,6,7));
+        assertEquals(Arrays.asList(0,1,2),frame(diag(1,1,1),new RationalMatrix((Rational[][])isotropic.certificate().get("U")),diag(1,1,1)).list("argmin_frame_axes"));
+    }
     @Test public void signedAndZeroTraceAreNotRenormalized(){for(int kernel=0;kernel<3;kernel++)for(int rho:new int[]{-1,0}){S100Results.OccupancyTensorResult o=occupancy(v(2,kernel,1,2,1,rho,0,0,1,2));assertTrue(o.valid());assertEquals(q(2*rho),o.q("S_total"));if(kernel!=1)assertEquals(q(2*rho),o.q("trace"));else assertFalse(o.has("U"));}S100Results.OccupancyTensorResult zero=occupancy(v(2,0,1,2,1,1,0,0,0,2));assertTrue(zero.valid());assertEquals(Arrays.asList(0),zero.list("excluded_zero_measure_pieces"));assertEquals(Rational.ZERO,zero.q("trace"));SourceFrameSelectionResult r=frame(diag(1,1),diag(-1,1),diag(1,1));assertEquals(q(-1),r.q("frame_min"));assertTrue(r.valid());}
     @SuppressWarnings("unchecked") private static <T>T copy(T x)throws Exception{ByteArrayOutputStream b=new ByteArrayOutputStream();try(ObjectOutputStream out=new ObjectOutputStream(b)){out.writeObject(x);}try(ObjectInputStream in=new ObjectInputStream(new ByteArrayInputStream(b.toByteArray()))){return (T)in.readObject();}}
     @Test public void serializableRequestAndMathToolKeepNewOperationUsable()throws Exception{SourceFrameSelectionRequest r=copy(new SourceFrameSelectionRequest("r",diag(1,1),diag(1,4),diag(1,1),"DECLARED"));assertTrue(r.isValid());ConcreteMathematics other=copy(M);SourceFrameSelectionResult f=(SourceFrameSelectionResult)other.flow(other.nativeLocalDynamics.sourceFrameInputs(),Collections.singletonList(r)).performAlgebraTransfer("NativeLocalDynamics.source-frame-selection").collectAlgebraItems().get(0).getResult();assertTrue(f.valid());assertEquals(SelectionClassification.EIGENFRAME_CASE,f.classification());}

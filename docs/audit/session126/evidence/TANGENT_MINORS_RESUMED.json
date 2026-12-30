@@ -1,0 +1,86 @@
+{
+  "epoch": "9b474723077e9dcd131a447fe7e19155bae79a34",
+  "checker_sha256": "8882adbb1cae37bf2f6792ef943dc892c58a9390a8bc8c0588135ddc43b293ba",
+  "scope": "exact affine transport and obstruction ranks from explicit fixtures, not a native model",
+  "vector_fields": [
+    "pre_dim",
+    "post_dim",
+    "reach_rank",
+    "reset_nullity",
+    "reset_cokernel",
+    "obstruction_capacity",
+    "obstruction_rank"
+  ],
+  "case_count": 7,
+  "deletion_rank_census_count": 105,
+  "results": {
+    "ZERO_MODULE_DELETION": [
+      3,
+      2,
+      2,
+      1,
+      0,
+      2,
+      1
+    ],
+    "SYNTHETIC_CONTROL_RETAINED": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "SYNTHETIC_CONTROL_BASIS_CHANGE": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "SYNTHETIC_CONTROL_DELETED": [
+      2,
+      2,
+      2,
+      0,
+      0,
+      2,
+      1
+    ],
+    "SYNTHETIC_CONTROL_TRANSLATED_AFFINE": [
+      2,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "SYNTHETIC_CONTROL_ZERO_IMAGE": [
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      0
+    ],
+    "SYNTHETIC_CONTROL_PINNED": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "controls_rejected": [
+    "bad multiplier",
+    "bad affine offset",
+    "reachable nonliftable derivative"
+  ]
+}

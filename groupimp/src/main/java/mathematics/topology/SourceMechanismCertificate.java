@@ -26,6 +26,36 @@ public final class SourceMechanismCertificate extends CertifiedResult {
     public boolean nativeSelection(){return false;}public boolean nativeEvent(){return false;}
     /** The historical state key is reproducibility metadata, not an ownership token. */
     public boolean forState(ConstrainedEvolutionSystem s){return s!=null&&s==request.state;}
+
+    /** T15740: facts read from the actual parent, not evidence that a producer exists.
+     * In particular a time-form tag is not a state-to-balance clock conversion, and a
+     * spatial reset Jacobian is not complete field transport. This view adds no persisted data.
+     */
+    public Map<String, Object> sourceCarrierInventory() {
+        ConstrainedEvolutionSystem s = request.state;
+        Map<String, Object> facts = new LinkedHashMap<>();
+        facts.put("state_variables", s.variables);
+        facts.put("spatial_part", s.spatial.label());
+        facts.put("scalar_saturation_part", s.chiPart.label());
+        facts.put("state_evolution_part", s.fieldPart.label());
+        facts.put("state_time_form", s.timeForm.name());
+        facts.put("directional_data_part", s.directionalPart.label());
+        facts.put("constraint_count", s.constraints.size());
+        facts.put("native_reset_slot", s.nativeReset == null ? null : s.nativeReset.part.label());
+        facts.put("native_reset_spatial_jacobian_present", s.nativeReset != null && s.nativeReset.present());
+        facts.put("reset_candidate_count", s.resets.size());
+        facts.put("content_transport_slot", s.contentTransportPart == null ? null : s.contentTransportPart.label());
+        facts.put("state_to_balance_projection_admitted", false);
+        facts.put("physical_leaf_admitted", false);
+        facts.put("occupancy_source_quote", "Q99-3.7.2a");
+        facts.put("occupancy_quoted_density", "rho_matter");
+        facts.put("occupancy_quoted_integrand", "(rho_matter+(c_W/G_k)W_k)*omega_a");
+        // Keep old certificate bytes reproducible; the quoted density is authoritative for source audits.
+        facts.put("legacy_occupancy_rendering_density", "rho_entropy");
+        facts.put("matter_to_entropy_identification_admitted", false);
+        return Collections.unmodifiableMap(facts);
+    }
+
     private static Map<String,Object> data(String op,Request r){C c=c().put("state_key",stateKey(r.state)).put("state_sha256",sha256(stateKey(r.state))).put("spacetime_D",r.state.d).put("spatial_dimension",r.state.extents.length).put("source_dimension_notation","section1.1 k-spatial/G_spacetime versus section3.1 d^(k-1)x dt and section3.7 k-spacetime;not silently identified").put("observable_parent",r.observable==null?null:r.observable.json()).put("observable_parent_hash",r.observable==null?null:r.observable.resultHash()).put("reset_parent_hash",r.reset==null?null:r.reset.identity.outputHash).put("reset_parent_run",r.reset==null?null:r.reset.identity.runId).put("native_event",false).put("native_selection",false).put("native_arrow_closed",false).put("historical_native_arrow_denominator",10).put("comparator_closes_native",false).put("STRICT_and_SPLIT_ALL_merged",false);
         c.put("chi_derivative","4G/A * dotS + chi*(dotG/G-dotA/A)").put("moving_domain_content","For a chosen Riemannian spatial measure: dotS=integral_V(partial_tau s + s partial_tau log sqrt(det g)) dmu + integral_boundary s v_boundary.n dA; if partial_tau(s dmu)+div(j)dmu=sigma dmu, then dotS=integral sigma dmu + integral_boundary(s v_boundary-j).n dA").put("transport_scope","Conditional Reynolds identity;source measure,window,flux,entropy production and tau/time conversion unprovided").put("source_energy_is_entropy",false).put("static_functional_is_kinetic_law",false).put("stationarity_scope","delta F=0,delta^2 F>0 on stated constraints selects a local stable extremum;no velocity,mobility or symplectic form");
         if(OP.equals(op))return c.put("first_missing_physical_producer","NATIVE_STATE_TO_BALANCE_PROJECTION_AND_ENTROPY_AREA_EVOLUTION").put("native_first_hit","NOT_DERIVED: existence,invariant forward domain and uniform positive derivative bound absent").put("occupancy_status","OCCUPANCY_FUNCTIONAL_NOT_COMPUTABLE").put("primary_criterion","ARGMIN_U;AD-224").put("source_U","U_a=integral_V (rho_entropy+(c_W/G)W) omega_a dmu").put("missing_occupancy_data",Arrays.asList("local content averaging/window","centering point and dependence on x","normalisation convention and zero-trace treatment","source measure,time window and actual source-adapted frame")).put("kernel_independent","Symmetry;conditional PSD for nonnegative content measure;trace U=S only if trace-normalisation holds on content support").put("minimizing_axes",null).put("q_frame",null).put("q_sel",null).put("q_sat",null).put("argmin_invariance_proved",false).put("geometric_substitution_permitted",false).put("source_admissible_kernel_family_characterized",false).map();

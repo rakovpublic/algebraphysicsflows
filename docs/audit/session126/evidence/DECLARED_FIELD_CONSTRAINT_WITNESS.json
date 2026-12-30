@@ -1,0 +1,30 @@
+{
+  "checker_sha256": "890a9a7b498f8f6adbc0634042bb5a7480dc29db728d77b69e85da5a3378979b",
+  "controls": [
+    "wrong multiplier",
+    "wrong affine constraint constant",
+    "point-only coincidence"
+  ],
+  "inputs_sha256": {
+    "groupimp/src/main/java/mathematics/topology/ResetFieldTransferCertificate.java": "cbb98e34fc87dba476e6567c46de57a06756d3c454a4bfe0a9cfb0d71de93e9d",
+    "groupimp/src/test/java/mathematics/jordan/ResetFieldRankRecordTest.java": "38fb902c0ca1c8ec2e348dc5b23c304b94a4a8c8ba9210bffe6ed283e86b7b3f"
+  },
+  "rows": [
+    {
+      "ambient_field_residual": "15/4",
+      "pre_constraint_residual": "-5/2",
+      "x": "-3/2"
+    },
+    {
+      "ambient_field_residual": "0",
+      "pre_constraint_residual": "0",
+      "x": "1"
+    },
+    {
+      "ambient_field_residual": "15/4",
+      "pre_constraint_residual": "3/2",
+      "x": "5/2"
+    }
+  ],
+  "scope": "degree-two declared coordinate fixture only, not native transport"
+}
