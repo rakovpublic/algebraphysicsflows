@@ -127,10 +127,16 @@ public final class RationalMatrix implements Serializable {
     public RationalMatrix multiply(RationalMatrix b) {
         if(columns!=b.rows) throw MathFailure.invalid("Incompatible matrix product");
         Rational[][] result=new Rational[rows][b.columns];
-        for(int r=0;r<rows;r++) for(int c=0;c<b.columns;c++) {
-            Rational sum=Rational.ZERO;
-            for(int k=0;k<columns;k++) sum=sum.add(get(r,k).multiply(b.get(k,c)));
-            result[r][c]=sum;
+        for(int r=0;r<rows;r++) {
+            java.util.Arrays.fill(result[r],Rational.ZERO);
+            for(int k=0;k<columns;k++) {
+                Rational left=entries[r][k];
+                if(left.signum()==0) continue;
+                for(int c=0;c<b.columns;c++) {
+                    Rational right=b.entries[k][c];
+                    if(right.signum()!=0) result[r][c]=result[r][c].add(left.multiply(right));
+                }
+            }
         }
         return new RationalMatrix(result);
     }

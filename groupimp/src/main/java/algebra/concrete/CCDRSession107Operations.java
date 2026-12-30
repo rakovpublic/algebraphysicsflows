@@ -6,7 +6,8 @@ import mathematics.topology.Session107SourceGeometry;
 /** Post-S106 registration into existing owners, exactly once. */
 public final class CCDRSession107Operations {
  private CCDRSession107Operations(){}
- public static final class Carriers {
+ public static final class Carriers implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final EquivariantLocalCarrierDescentAlgebra owner;public final CCDRSession106Operations.Carriers previous;
   public final Algebra<Session107TensorLaws.Request> lawInputs;public final Algebra<Session107TensorLaws.Result> laws;
   public final Algebra<Session107Characters.Result> characters;

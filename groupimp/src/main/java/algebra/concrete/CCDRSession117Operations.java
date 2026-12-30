@@ -4,7 +4,8 @@ import mathematics.jordan.*;
 /** Concrete proof-derived comparisons on the SAME structural owner. */
 public final class CCDRSession117Operations {
  private CCDRSession117Operations(){}
- public static final class Structural {
+ public static final class Structural implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final EquivariantLocalCarrierDescentAlgebra owner;
   public CCDRSession118Operations.Structural session118;
   public final Algebra<Session117CartanFamily.Request> cartanInputs;

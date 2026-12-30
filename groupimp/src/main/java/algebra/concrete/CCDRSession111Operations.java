@@ -9,7 +9,8 @@ import mathematics.jordan.Session111SourceReduction;
  * graded solver remains Session110Graded. No event hook or parallel dispatcher. */
 public final class CCDRSession111Operations {
  private CCDRSession111Operations(){}
- public static final class Structural {
+ public static final class Structural implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final EquivariantLocalCarrierDescentAlgebra owner;
   public final Algebra<Session111TargetGrades.Result> targetGrades;
   public final Algebra<Session111TargetGrades.MixingRequest> mixingInputs;

@@ -4,7 +4,8 @@ import mathematics.jordan.*;
 /** Actual pair, equipped interaction and scalar-extension maps on the SAME owner. */
 public final class CCDRSession115Operations {
  private CCDRSession115Operations(){}
- public static final class Structural {
+ public static final class Structural implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final EquivariantLocalCarrierDescentAlgebra owner;
   /** New concrete algebraic comparisons, initialized after this existing owner. */
   public CCDRSession116Operations.Structural session116;

@@ -7,7 +7,8 @@ import mathematics.topology.FiniteAlgebraFieldAction;
 /** Lightweight registration in existing owner; no algebra, solver or registry. */
 public final class CCDRSession105Operations {
  private CCDRSession105Operations(){}
- public static final class Carriers {
+ public static final class Carriers implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final Algebra<FiniteAlgebraFieldAction.FoldPairInput> geometryInputs;
   public final Algebra<FiniteAlgebraFieldAction.FoldPairResult> geometry;
   public final Algebra<ExteriorModuleFamily.SingletForms> forms;

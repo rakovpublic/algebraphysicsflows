@@ -1,0 +1,15 @@
+{
+  "code_epoch":"1240171144662d408ef70cabd8302f6beb404672",
+  "baseline_public":"45fe8123bea423135417cd716b530eda8fa17b6e",
+  "toolchain":{"python":"3.14.4","platform":"Linux x86_64","java_lookup_exit":1,"mvn_lookup_exit":1,"maven_compiler_source_target":"1.8/1.8 in POM, no compile or runtime claim"},
+  "maven":{"status":"BLOCKED_TOOLCHAIN","command":"mvn -f groupimp/pom.xml -Ds101.build.directory=/tmp/s124-c1-build '-Dtest=Session124ConfigurationJetsTest' -DargLine=-Xmx1800m test","exit":127,"location":"shell: mvn not found, repeated at exact code epoch","tests_run":0,"compiled":false},
+  "independent":[
+    {"stage":"E0","status":"PASS_PRELIMINARY","exit":0,"command":"PYTHONDONTWRITEBYTECODE=1 python3 -u tools/session124/independent124_c1.py --receipt /tmp/s124c1-e0.json","receipt_sha256":"932b2f81a76df77b5d7a8d7667f2f9bfb0460acea1545723fbaebcdf60e905db","scope":"Initial exact geometry and arrows before quotient action; not counted a second time"},
+    {"stage":"E1","status":"PASS","exit":0,"command":"PYTHONDONTWRITEBYTECODE=1 python3 -u tools/session124/independent124_c1.py --receipt /tmp/s124c1-e1.json","verifier_sha256":"e803cdbc4e38e7800fa854fd0897c8254b2d09496ce8a8e228383cc1df4bef52","receipt":"evidence/INDEPENDENT_EXACT.json","receipt_sha256":"8e62176fa53dc40ca392c3735ec22a1f9e649b94ed26be659300adff740063d7","scope":"81 native spinor sites and 129 edges; actual profile and incidence; 28 arrows and 42 compositions; actual nonzero quotient Lie matrices/brackets; 1797 counted checks and 3 rejected corruption controls. Source charts reconstructed; no Java success flag, quoted dimensions, or target group used as input."},
+    {"stage":"E2","status":"PASS","exit":0,"command":"PYTHONDONTWRITEBYTECODE=1 python3 tools/session124/verify124_c1_circles.py --e1 /tmp/s124c1-e1.json --receipt /tmp/s124c1-circles.json","verifier_sha256":"659070f8ebf13330e0f7b3fd1e2762911461de0eb9eab40f8084460f9d3d72fc","receipt":"evidence/SPIN_CIRCLES.json","receipt_sha256":"6be6e190c53aa1cd0cbb2418cc3609bf1cfe69f97e1205d23f8bbe9aa0746efa","scope":"Exact spectra, primitive periods and quotient character kernels of the two displayed actual circles, consuming the independently reconstructed E1 generators and quotient actions."}
+  ],
+  "ci":"CI_NOT_RUN",
+  "lean":"NOT_RUN",
+  "not_claimed":["Java compilation or bytecode identity","Maven affected/full/clean suite","fresh Java and Python cross-comparison","physical source, reset or gauge reduction","full structural SM"],
+  "release":"External continuation1 binding records final Git commit and archive/patch/mode/hashes. Previous delivery is immutable."
+}

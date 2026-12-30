@@ -6,7 +6,8 @@ import mathematics.jordan.Session118GeneratedSource;
 /** Actual source-arrow and pure-tangent comparisons on the existing S115/116/117 owner. */
 public final class CCDRSession118Operations {
  private CCDRSession118Operations(){}
- public static final class Structural {
+ public static final class Structural implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final EquivariantLocalCarrierDescentAlgebra owner;
   public CCDRSession119Operations.Structural session119;
   public final Algebra<Session118SourceDescent.Request> inputs;

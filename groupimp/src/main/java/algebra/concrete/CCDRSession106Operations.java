@@ -6,7 +6,8 @@ import mathematics.topology.FiniteAlgebraFieldAction;
 /** Post-E8 lightweight registrar into the EXISTING local carrier owner. */
 public final class CCDRSession106Operations {
  private CCDRSession106Operations(){}
- public static final class Carriers {
+ public static final class Carriers implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final EquivariantLocalCarrierDescentAlgebra owner;
   public final ExceptionalLieRepresentationAlgebra exceptionalOwner;
   public final Algebra<Session106Parabolic.Result> parabolics;

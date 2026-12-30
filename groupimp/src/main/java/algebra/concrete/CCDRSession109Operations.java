@@ -6,7 +6,8 @@ import mathematics.topology.CompositeSpatialRankCertificate;
 /** Two construction phases on existing owners; one normal MathTool registration pass. */
 public final class CCDRSession109Operations {
  private CCDRSession109Operations(){}
- public static final class Structural {
+ public static final class Structural implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final EquivariantLocalCarrierDescentAlgebra owner;
   public final Algebra<Session109Selection.Decomposition> decompositions;
   public final Algebra<Session109Selection.Request> selectionInputs;public final Algebra<Session109Selection.Result> selections;
@@ -45,7 +46,8 @@ public final class CCDRSession109Operations {
    o.law("S109: intrinsic weak rank is not full scalar support; source diagnostic is not physical D or R_med. Variable-n operator extension is not full-core family independence. Central-rank properness preserves original AD150 stage, including nonfactorized J under exact hypotheses.");
   }
  }
- public static final class Events {
+ public static final class Events implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final ConstrainedEvolutionEventAlgebra evolution;public final NativeLocalDynamicsAlgebra dynamics;public final NativeResetDifferentialAlgebra resetOwner;public final CompactificationCascadeAlgebra cascadeOwner;
   public final Algebra<CompositeSpatialRankCertificate.SerialRequest> inputs;public final Algebra<CompositeSpatialRankCertificate.Serial> results;
   public final Algebra<CompositeSpatialRankCertificate.DerivativeRequest> derivativeInputs;public final Algebra<CompositeSpatialRankCertificate.DerivativeSerial> derivatives;

@@ -1,0 +1,42 @@
+{
+  "scope": "Exact independent reconstruction of finite source tangents and label-arrow category; not full structural SM",
+  "baseline": {
+    "remote": "https://github.com/rakovpublic/algebraphysicsflows.git",
+    "ref": "refs/heads/ccdr-derivation-audit",
+    "head": "45fe8123bea423135417cd716b530eda8fa17b6e",
+    "parent": "b22d8aa11a97f80f6e6d96967e075de860fe5d60",
+    "public_observation": {"combined_status_total":0,"check_runs_total":0,"workflow_runs_for_head_sha":0},
+    "repository_state": "No previous workspace project; cloned the fetched public branch as the one owned worktree. No remote writes.",
+    "continuation3_source_identity": {"listed_sha256_checked_against_public_blobs":2243,"mismatches":0,"historical_code_epoch":"e546f960f31a124b15e502f47ca79e9d9b2cc865","private_object_available":false,"external_release_binding_available":false,"external_zip_and_patch_verified":false}
+  },
+  "code_epoch":"1e5eb3b065204616a9f7398907d147079b0ea615",
+  "toolchain":{"platform":"Linux x86_64","python":"3.14.4","git":"2.53.0","java_version":null,"java_vendor":null,"maven_version":null,"declared_maven_compiler_source":"1.8","declared_maven_compiler_target":"1.8"},
+  "maven":{
+    "status":"BLOCKED_TOOLCHAIN",
+    "executable_checks":{"command -v java":1,"java -version":127,"command -v mvn":1},
+    "epoch":"1e5eb3b065204616a9f7398907d147079b0ea615",
+    "command":"mvn -f groupimp/pom.xml -Ds101.build.directory=/tmp/s124-build -Ds124.exports=/tmp/s124-exports '-Dtest=Session124SourceTangentTest' -DargLine=-Xmx1800m test",
+    "exit":127,"failure":"mvn: command not found; process not started",
+    "compiled":false,"tests_run":0,"classes_run":0,"failures":null,"errors":null,"skipped":null,"build_mode":null,
+    "repair":"None available in sandbox; no manual javac, no substituted build system. Inherited, full-module and clean Maven gates not run."
+  },
+  "independent":{
+    "status":"PASS","epoch":"E1; exact verifier bytes in code_epoch",
+    "command":"PYTHONDONTWRITEBYTECODE=1 python3 -u tools/session124/independent124.py --receipt /tmp/independent124-e1.json",
+    "exit":0,
+    "receipt":"evidence/INDEPENDENT_EXACT.json",
+    "receipt_sha256":"7aeeab8c547b2c314ff8a097d327cd471af23499da30ec595df29a499ffd47f4",
+    "executed_verifier_sha256":"6740fc208274c7964cef179177c443c8adc19727434ba2e9b2b23e5eb16d269c",
+    "counts":{"source_configurations":16,"labelled_fibres":81,"label_edge_maps":28,"composition_pairs":42,"strict_support_witnesses":7,"checks_including_controls":3771,"rejected_corruptions":6,"legacy_sparse_crosschecks":18,"legitimate_complex_label_rebases":81,"nonunitary_metric_covariance_comparisons":81},
+    "scope":"Fresh original chart labels, bit Clifford generators, complete tuple ray solve, pure chart derivatives, full and generated-profile tangent kernels, fixed parts, bracket/arrow/marked checks, positive moment support witnesses. No comparison to a fresh Java export, no new equipped nine-law solve.",
+    "extra_witness":"Reconstructed first two source0 chart spinors p,q and verified exact ranks rank(P_p)=1 and rank(P_p+P_q)=2; classes supported at both vertices in E1 weight-cone receipt."
+  },
+  "retained_nonpassing_epochs":[
+    {"epoch":"M0 precommit and repeat at code_epoch","status":"BLOCKED_TOOLCHAIN","exit":127,"command":"same focused Maven command above","location":"shell executable lookup before compilation or tests","repair":"No available Java/Maven; final repeat identical launch failure."},
+    {"epoch":"E0 initial working-tree verifier on public baseline with uncommitted S124 changes","status":"CANCELLED_SUPERSEDED","command":"PYTHONDONTWRITEBYTECODE=1 python3 -u tools/session124/independent124.py --receipt /tmp/independent124-e0.json","exit":143,"location":"source progress reached index 8 of 0–15; no accepted receipt","repair":"Final E1 adds sparse exact elimination crosschecks, complex trace and coherent weight checks. E0 was stopped after E1 passed, not an assertion failure or a test pass. Initial draft was not committed; no checksum-identity claim for E0 bytes."}
+  ],
+  "ci":"CI_NOT_RUN",
+  "lean":"NOT_RUN",
+  "not_claimed":["Java compilation","Java 8 runtime","Maven clean or inherited/affected/full module suite","fresh Java/Python cross-binding","CI success","Lean pass","full equipped action","full SM","new original physical closures"],
+  "release_identity":"See external Session124_RELEASE_BINDING.json and Session124_SOURCE_BINDING.json for final commit, tree, archive and patch hashes, Maven file identity and Git modes. No hash of the enclosing archive is assumed by this internal record."
+}

@@ -1,0 +1,13 @@
+{
+  "production_route":"Algebra -> existing CCDRSession120Operations.Structural -> MathTool -> Session107TypedGraph",
+  "production_class":"groupimp/src/main/java/mathematics/jordan/Session124SourceTangent.java",
+  "operations":[
+    {"name":"source-tangents-s124","input":"Session123SourceProjectorOperators.Result","output":"Session124SourceTangent.Result","actual_parents":["S123c3 normalized spin projector tuple","S122 raw isotropy, generator/phase","S118 split profile","S110 normal/Peirce bundle built from that profile's polarization object"],"construction":"Pure Peirce half-space horizontalized and compared with actual orbit image; full projective fibre; exact S118 profile equations; derived action and marked orbit velocity"},
+    {"name":"source-tangent-arrow-s124","input":"Session124SourceTangent.ArrowRequest","output":"Session124SourceTangent.Arrow","actual_parents":["exact same native endpoint object identities","actual Session122NativeIsotropy.Arrow and S109 restriction"],"construction":"Exact label pullback and profile square; coefficient push and fixed-base support witness"}
+  ],
+  "shared_engines":["Qi exact matrix arithmetic and kernel/image","S122 generator action from existing native ExactLieAlgebra infrastructure","S110Normal Peirce quotient","S123c3 projector tuple"],
+  "not_invoked":["S121 nine-law evaluator: no specified tangent equipped action is claimed","Lean checker","physical transport or dynamics simulator"],
+  "preserved_contrasts":["ambient projective vs pure tangent vs affine cone vs normal quotient","full tangent vs W-valued vs generated-profile tangent","bundle action vs fixed-base isotropy","raw vs marked","tangent restriction vs moment push vs physical P7 transport","Spin centre kernel vs physical gauge quotient"],
+  "non_derived_or_retained_inputs":["finite label catalogue and metric from actual spinor setup, not physical source selection","AD-92 explicit local orientation in inherited marked claims","no new physical premise","no supplied SM target","strictly positive target weights only as scoped no-go hypothesis","fixed identity-base recipe for moment theorem","no kinetic law, physical grade, potential, or new J sign"],
+  "source_verification":"Baseline 2243 listed S123c3 source SHA256 hashes verified against public Git blobs. Local Java/POM bytes bound by release manifest, not to a Maven execution. Independent verifier reconstructs from historical raw chart payload, not from its exported Java kernels."
+}

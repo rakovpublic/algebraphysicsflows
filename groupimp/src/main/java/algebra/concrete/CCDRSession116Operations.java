@@ -4,7 +4,8 @@ import mathematics.jordan.*;
 /** Concrete new maps on the SAME initialized session115 structural owner. */
 public final class CCDRSession116Operations {
  private CCDRSession116Operations(){}
- public static final class Structural {
+ public static final class Structural implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final EquivariantLocalCarrierDescentAlgebra owner;
   public CCDRSession117Operations.Structural session117;
   public final Algebra<Session116Adjoint.Request> adjointInputs;

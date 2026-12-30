@@ -14,6 +14,8 @@ public class Session123SourceProjectorOperatorsTest {
  static void reject(Runnable r){try{r.run();fail("invalid source-generated operator request must reject");}catch(mathematics.core.MathFailure|IllegalArgumentException expected){rejections++;}}
  @BeforeClass public static void init(){Session123CompletedSourceActionTest.init();math=Session123CompletedSourceActionTest.math;owner=Session123CompletedSourceActionTest.owner;}
  @Test public void aRecoverAllAmbientTupleAndAggregateStabilizers(){
+  // Later Session124 tests invoke this fixture again, with a freshly initialized owner.
+  objects.clear();geometry.clear();
   for(int ci=0;ci<Session91Base.cxs().size();ci++){
    Session122NativeIsotropy.Result n=ci==0?Session123CompletedSourceActionTest.nativeSource:run(math.localCarrierDescent.session115.session116.session117.session118.generated,Session122ConnectionWilsonTest.source(ci).parent,"native-source-isotropy-s122-c2",Session122NativeIsotropy.Result.class);
    Session123SourceProjectorOperators.Result r=run(owner.nativeIsotropies,n,"source-projector-operators-s123-c3",Session123SourceProjectorOperators.Result.class);objects.put(ci,r);assertSame(n,r.parents);assertTrue(Session122NativeIsotropy.same(r.tupleBasis(),n.rayBasis()));assertTrue(r.aggregateDimension>=r.tupleDimension);assertTrue(Qi.isZero(Qi.mul(r.aggregateEquations(),r.tupleBasis())));geometry.add(data(ci,r));

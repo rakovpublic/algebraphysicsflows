@@ -84,9 +84,28 @@ public final class Session71Lie {
     public interface VectorMap { RationalComplex[] apply(RationalComplex[][] a); }
     /** Real coefficient vectors c (relative to basis) with f(sum c_m basis_m) = 0, f complex-valued and real-linear. */
     public static List<Rational[]> realKernel(List<RationalComplex[][]> basis, VectorMap f) {
-        int d = basis.size(); List<RationalComplex[]> vals = new ArrayList<>(); for (RationalComplex[][] a : basis) vals.add(f.apply(a)); int len = vals.get(0).length; List<Rational[]> rows = new ArrayList<>();
-        for (int i = 0; i < len; i++) { Rational[] re = new Rational[d], im = new Rational[d]; boolean a1 = false, a2 = false; for (int m = 0; m < d; m++) { re[m] = vals.get(m)[i].real; im[m] = vals.get(m)[i].imaginary; a1 |= re[m].signum() != 0; a2 |= im[m].signum() != 0; } if (a1) rows.add(re); if (a2) rows.add(im); }
-        return RationalEchelon.nullspace(rows, d);
+        RationalEchelon equations = new RationalEchelon(basis.size());
+        addRealKernelEquations(equations, basis, f);
+        return equations.nullspace();
+    }
+    static void addRealKernelEquations(RationalEchelon equations, List<RationalComplex[][]> basis, VectorMap f) {
+        int d = basis.size();
+        if (equations.rank() == d) return;
+        List<RationalComplex[]> vals = new ArrayList<>();
+        for (RationalComplex[][] a : basis) vals.add(f.apply(a));
+        Rational[] re = new Rational[d], im = new Rational[d];
+        for (int i = 0; i < vals.get(0).length && equations.rank() != d; i++) {
+            boolean nonzeroRe = false, nonzeroIm = false;
+            for (int m = 0; m < d; m++) {
+                RationalComplex value = vals.get(m)[i];
+                re[m] = value.real;
+                im[m] = value.imaginary;
+                nonzeroRe |= re[m].signum() != 0;
+                nonzeroIm |= im[m].signum() != 0;
+            }
+            if (nonzeroRe) equations.add(re);
+            if (nonzeroIm) equations.add(im);
+        }
     }
     public static List<RationalComplex[][]> combine(List<RationalComplex[][]> basis, List<Rational[]> cs) { List<RationalComplex[][]> o = new ArrayList<>(); for (Rational[] c : cs) o.add(Session70ExceptionalAlgebra.combo(basis, c)); return o; }
     /** Sub-list {A in span basis : A x = 0}. */

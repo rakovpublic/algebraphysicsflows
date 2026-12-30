@@ -4,6 +4,7 @@ import algebra.concrete.ConcreteMathematics;
 import algebraflow.imp.DAOModuleFlow;
 import mathematics.linear.RationalMatrix;
 import mathematics.numbers.Rational;
+import mathematics.numbers.RationalComplex;
 import mathematics.topology.Session71StructGate;
 import mathematics.topology.Session71TypedGraph;
 import mathematics.topology.Session78StructGate;
@@ -23,6 +24,38 @@ import static org.junit.Assert.*;
  */
 public class Session78CriticalDerivationTest {
     static final ConcreteMathematics M = math();
+
+    @Test public void streamedCentraliserIntersectsRealAndImaginaryEquationsExactly() {
+        mathematics.numbers.RationalComplex[][] diagonal = {{Qi.ONE, Qi.ZERO}, {Qi.ZERO, Qi.ZERO}};
+        mathematics.numbers.RationalComplex[][] upper = {{Qi.ZERO, Qi.ONE}, {Qi.ZERO, Qi.ZERO}};
+        mathematics.numbers.RationalComplex[][] imaginaryUpper = {{Qi.ZERO, Qi.I}, {Qi.ZERO, Qi.ZERO}};
+        List<mathematics.numbers.RationalComplex[][]> basis = Arrays.asList(Qi.identity(2), diagonal, upper, imaginaryUpper);
+        List<Rational[]> onlyDiagonal = Session77Spine.coeffCentraliser(basis, Collections.singletonList(diagonal));
+        assertEquals(2, onlyDiagonal.size());
+        assertArrayEquals(new Rational[]{Rational.ONE, Rational.ZERO, Rational.ZERO, Rational.ZERO}, onlyDiagonal.get(0));
+        assertArrayEquals(new Rational[]{Rational.ZERO, Rational.ONE, Rational.ZERO, Rational.ZERO}, onlyDiagonal.get(1));
+        for (List<mathematics.numbers.RationalComplex[][]> of : Arrays.asList(Arrays.asList(diagonal, upper), Arrays.asList(upper, diagonal))) {
+            List<Rational[]> intersection = Session77Spine.coeffCentraliser(basis, of);
+            assertEquals(1, intersection.size());
+            assertArrayEquals(onlyDiagonal.get(0), intersection.get(0));
+        }
+    }
+
+    @Test public void sparseCommutantMatchesDirectDenseEquations() {
+        RationalComplex[][] a = {{Qi.ONE, Qi.I}, {Qi.ZERO, Qi.ZERO}};
+        RationalComplex[][] b = {{Qi.ZERO, Qi.ZERO}, {Qi.ONE, Qi.I}};
+        assertEquals(4, Session77Spine.commutantDim(Collections.emptyList(), 2));
+        for (List<RationalComplex[][]> ops : Arrays.asList(Collections.singletonList(a), Arrays.asList(a, b), Arrays.asList(b, a))) {
+            RationalComplex[][] direct = Qi.zero(4 * ops.size(), 4);
+            for (int k = 0; k < ops.size(); k++) for (int i = 0; i < 2; i++) for (int j = 0; j < 2; j++) {
+                RationalComplex[][] basis = Qi.zero(2, 2);
+                basis[i][j] = Qi.ONE;
+                RationalComplex[][] image = Qi.commutator(basis, ops.get(k));
+                for (int r = 0; r < 2; r++) for (int s = 0; s < 2; s++) direct[4 * k + 2 * r + s][2 * i + j] = image[r][s];
+            }
+            assertEquals(4 - Qi.rank(direct), Session77Spine.commutantDim(ops, 2));
+        }
+    }
 
     @Test public void blockALineConstancy() {                                                    // T4336, T4337, T4349, T4350
         RationalMatrix c = get(DAOModuleFlow.lineConstancy78(M, v(0)));

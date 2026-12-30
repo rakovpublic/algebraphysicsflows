@@ -1,0 +1,20 @@
+{
+  "code_epoch":"62a91e081fb4da107d6ac5c7ad4dde63748a9b9b","baseline_public":"45fe8123bea423135417cd716b530eda8fa17b6e",
+  "tools":{"python":"3.14.4","git":"2.53.0","java_lookup":1,"maven_lookup":1,"java_version_exit":127,"maven_version_exit":127,"declared_java_target":"1.8; not compiled or executed"},
+  "maven":{"status":"BLOCKED_TOOLCHAIN","termination":"shell mvn: command not found","tests_executed":0,"all_commands_attempted_at_code_epoch":[
+    {"scope":"focused","command":"mvn -f groupimp/pom.xml -Ds101.build.directory=/tmp/s124-c2-focused '-Dtest=Session124ResetJetRelationTest' -DargLine=-Xmx1800m test","exit":127},
+    {"scope":"affected regression","command":"mvn -f groupimp/pom.xml -Ds101.build.directory=/tmp/s124-c2-regression '-Dtest=Session110ContinuationTest,Session123*Test,Session124*Test' -DargLine=-Xmx1800m test","exit":127},
+    {"scope":"full clean groupimp module, no test selection","command":"mvn -f groupimp/pom.xml -Ds101.build.directory=/tmp/s124-c2-full -DargLine=-Xmx1800m clean test","exit":127}
+  ]},
+  "new_independent":[
+    {"scope":"preliminary source-wide relation matrix before bounded production-shape fixture checks were added; not added to final count","status":"PASS_PRELIMINARY","exit":0,"receipt_sha256":"472513b37d7f8770349ecc81080e6979864c7d142949ba5ed72421d8e938914f"},
+    {"scope":"exact 16 source reconstruction, 90 comparator cases, 2 relational composition controls, 2506 counted exact checks and 1 wrong-base control; general matrix stress tests distinguished from bounded actual comparator fixtures","status":"PASS","exit":0,"command":"PYTHONDONTWRITEBYTECODE=1 python3 -u tools/session124/independent124_c2.py --receipt /tmp/s124c2-final.json","source_sha256":"8d18270d0c2106305789793ca126907ee57ae84d711daaeb84a4d3fca454125a","receipt":"evidence/RESET_RELATIONS_EXACT.json","sha256":"48ceb8ed5f1693f022e87e892ee07f128aa0872047d67f3834697f8414a745f9"},
+    {"scope":"2 distinct bounded unitary source-circle cases; exact actual spinor/action and resulting quotient checks","status":"PASS","exit":0,"command":"PYTHONDONTWRITEBYTECODE=1 python3 tools/session124/verify124_c2_unitaries.py --receipt /tmp/s124c2-unitaries.json","source_sha256":"51e2a24cc5e71f050120748d6fcfe7e02c30bcb9490f6db747255b84d4c1a7d3","receipt":"evidence/UNITARY_COMPARATORS.json","sha256":"0e0848e9a4686f7d9e3f0d4c5a9d984d05bed09a24364d23ae950f35452409ab"}
+  ],
+  "independent_regression":[
+    {"command":"PYTHONDONTWRITEBYTECODE=1 python3 -u tools/session124/independent124.py --receipt /tmp/s124c2-reg-s124.json","exit":0,"byte_identical_to":"../evidence/INDEPENDENT_EXACT.json","sha256":"7aeeab8c547b2c314ff8a097d327cd471af23499da30ec595df29a499ffd47f4"},
+    {"command":"PYTHONDONTWRITEBYTECODE=1 python3 -u tools/session124/independent124_c1.py --receipt /tmp/s124c2-reg-c1.json","exit":0,"byte_identical_to":"../continuation1/evidence/INDEPENDENT_EXACT.json","sha256":"8e62176fa53dc40ca392c3735ec22a1f9e649b94ed26be659300adff740063d7"},
+    {"command":"PYTHONDONTWRITEBYTECODE=1 python3 tools/session124/verify124_c1_circles.py --e1 /tmp/s124c2-reg-c1.json --receipt /tmp/s124c2-reg-circles.json","exit":0,"byte_identical_to":"../continuation1/evidence/SPIN_CIRCLES.json","sha256":"6be6e190c53aa1cd0cbb2418cc3609bf1cfe69f97e1205d23f8bbe9aa0746efa"}
+  ],
+  "ci":"CI_NOT_RUN","lean":"NOT_RUN","no_compiled_java_cross_comparison":true,"full_sm":"NOT_DERIVED"
+}

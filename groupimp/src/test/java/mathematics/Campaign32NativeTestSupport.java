@@ -127,6 +127,8 @@ public final class Campaign32NativeTestSupport {
                 if(n.equals("square-root-in")||n.equals("contains-square-root"))b=q(8);
                 if(n.equals("is-embedding")||n.equals("embed"))b=sample(NumberFieldElement.class);}
             if(owner==m.rootSystems){
+                if(n.equals("kac-coordinates"))a=v(2);
+                if(n.equals("grading-by-labels"))a=v(0,1,0,0,0,0,0,0,0);
                 if(n.equals("reflect-weight"))b=v(1,0,0);
                 if(n.equals("dominant-conjugate"))b=v(1,-2);
                 if(n.equals("weight-multiplicity"))b=matrix(new long[][]{{1,1},{0,0}});

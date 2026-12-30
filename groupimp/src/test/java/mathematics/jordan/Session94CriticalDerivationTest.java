@@ -3,7 +3,10 @@ package mathematics.jordan;
 import algebra.concrete.ConcreteMathematics;
 import algebraflow.imp.DAOModuleFlow;
 import mathematics.linear.RationalMatrix;
+import mathematics.numbers.RationalComplex;
 import org.junit.Test;
+
+import java.util.*;
 
 import static mathematics.jordan.Session69Rows.*;
 import static org.junit.Assert.*;
@@ -17,6 +20,33 @@ import static org.junit.Assert.*;
 public class Session94CriticalDerivationTest {
     static final ConcreteMathematics M = math();
     static final String Z = "takes []";
+
+    @Test public void sparseOrbitRankMatchesFullMatrixInBothRealStructures() {
+        List<Map<Long, RationalComplex>> sparse = new ArrayList<>();
+        List<RationalComplex[][]> dense = new ArrayList<>();
+        for (int[] ij : new int[][]{{0,0},{0,16},{16,0},{16,16},{1,0},{1,16},{17,0},{17,16}}) {
+            for (RationalComplex scalar : Arrays.asList(Qi.ONE, Qi.I)) {
+                sparse.add(Collections.singletonMap(ij[0] * 32L + ij[1], scalar));
+                RationalComplex[][] x = Qi.zero(32, 32);
+                x[ij[0]][ij[1]] = scalar;
+                dense.add(x);
+            }
+        }
+        for (int eps : new int[]{1, -1}) {
+            RationalComplex[][] j = Session94Spectral.Jm(eps);
+            int reference = Session71Lie.realKernel(dense, d -> {
+                RationalComplex[][] h = Qi.sub(d, Qi.adjoint(d));
+                RationalComplex[][] jd = Qi.sub(Qi.mul(j, Qi.conj(d)), Qi.mul(d, j));
+                RationalComplex[] image = new RationalComplex[2048];
+                for (int i = 0; i < 32; i++) {
+                    System.arraycopy(h[i], 0, image, 32 * i, 32);
+                    System.arraycopy(jd[i], 0, image, 1024 + 32 * i, 32);
+                }
+                return image;
+            }).size();
+            assertEquals(reference, Session94Spectral.realOrbitKernel(sparse, eps));
+        }
+    }
 
     @Test public void blockBConnection() {                                                              // T7056-T7080
         RationalMatrix pr = get(DAOModuleFlow.projectors94(M, v())); row(pr, 7056, 1, 1); row(pr, 27056, 81, 81);

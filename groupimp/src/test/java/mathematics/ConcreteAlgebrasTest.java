@@ -72,7 +72,7 @@ public class ConcreteAlgebrasTest {
     /** Operations added to legacy algebras by the Session 100 extension hooks (CCDRFinitePathSession100Operations.extend*); excluded from the legacy expected-value table. */
     private static final java.util.Set<String> SESSION100_EXTENSION_OPS=java.util.Set.of("invariant-plane-variety","q-fibre-product","kac-coordinates","grading-by-labels",
             "graded-constituents","fold-fibre-spin-lift","anomaly-descent","jgammad-constructor-input");
-    @Test public void all1880RegisteredOperationsReturnIndependentExpectedValues() {
+    @Test public void legacyGoldenOperationsReturnIndependentExpectedValues() {
         ConcreteMathematics math=new ConcreteMathematics();
         Map<String,String> expected=new HashMap<>();
         String discrete="Complex[[0], [1]]",emptyComplex="Complex[]";
@@ -487,56 +487,40 @@ public class ConcreteAlgebrasTest {
         expected.put("RationalMatrixAlgebra",expected.get("RationalMatrixAlgebra")+"|"+spectral+"|false");
         expected.put("RationalMatrixFamily",expected.get("RationalMatrixFamily")+"|"+spectral+"|[[0, -1], [1, -2]]|[[2, 0], [0, 3]]|true");
         expected.put("RationalPolynomialRing",expected.get("RationalPolynomialRing")+"|[-1]|0");
-        int count=0;
+        Set<String> exercisedGoldenBuilders=new TreeSet<>();
         for(ConcreteAlgebra<?> algebra : math.algebras()) {
             if(AdvancedNativeTestSupport.owns(algebra)) {
                 AdvancedNativeTestSupport.exerciseBuilder(math,algebra);
-                count+=algebra.operations().size();
-                continue; // Every new registration is executed through AlgebraFlow; laws have independent focused tests.
+                continue;
             }
-            if(algebra==math.dixonZ2) {
-                count+=algebra.operations().size();
-                continue; // Crossed-product, idempotent, matrix and gauge operations have focused tests.
+            if(algebra==math.dixonZ2 || algebra==math.twistedHahnMalcevNeumann || algebra==math.daoModules || algebra==math.twoTierOperators || algebra==math.ccdrFinitePaths
+                || algebra==math.constrainedEvolutionEvents || algebra==math.equivariantBifurcation || algebra==math.spectralTripleDeformation || algebra==math.exceptionalLieRepresentation
+                || algebra==math.equivariantIndex || algebra==math.crystalLattices || algebra==math.crystalSymmetry || algebra==math.crystalPhysics || algebra==math.octonions
+                || algebra==math.quaternions || algebra==math.twistedLattice || algebra==math.cyclotomics) {
+                continue; // These builders have focused tests rather than legacy value-oracle fixtures.
             }
-            if(algebra==math.twistedHahnMalcevNeumann) {
-                count+=algebra.operations().size();
-                continue; // The skew fraction field has focused twist, valuation, inverse, and transition tests.
-            }
-            if(algebra==math.daoModules || algebra==math.twoTierOperators || algebra==math.ccdrFinitePaths) {
-                count+=algebra.operations().size();
-                continue; // Focused complete examples: DAOJointModuleExactTest, TwoTierAssociatorExactTest,
-                // FiniteSpacetimeExactTest, MandateFiniteDynamicsExactTest, CFSConstrainedExactTest,
-                // FiniteAlgebraFieldActionExactTest. Every added operation has native item/flow coverage.
-            }
-            if(algebra==math.constrainedEvolutionEvents) {
-                count+=algebra.operations().size();
-                continue; // Session 99 mandatory algebra: every operation is dispatched through AlgebraFlow in Session99CriticalDerivationTest.
-            }
-            if(algebra==math.equivariantBifurcation || algebra==math.spectralTripleDeformation || algebra==math.exceptionalLieRepresentation || algebra==math.equivariantIndex) {
-                count+=algebra.operations().size();
-                continue; // Session 98 algebras: every operation is dispatched through AlgebraFlow in Session98CriticalDerivationTest.
-            }
-            if(algebra==math.crystalLattices || algebra==math.crystalSymmetry || algebra==math.crystalPhysics) {
-                count+=algebra.operations().size();
-                continue; // Crystallography operations: CrystallographyExactTest and CrystallographyNativeTest (every operation natively dispatched).
-            }
-            if(algebra==math.octonions || algebra==math.quaternions || algebra==math.twistedLattice || algebra==math.cyclotomics) {
-                count+=algebra.operations().size();
-                continue; // These newer derivation, lattice and cyclotomic operations have focused tests.
-            }
+            String builder=algebra.getClass().getSimpleName();
+            String golden=expected.get(builder);
+            // This frozen value oracle has no input/output specimens for later builders.
+            // The separate runtime manifest test checks registration for every builder.
+            if(golden==null) continue;
+            assertTrue("duplicate legacy fixture builder: "+builder,exercisedGoldenBuilders.add(builder));
             Map<String,OperationRegistration> legacy=new java.util.LinkedHashMap<>();
             for(Map.Entry<String,OperationRegistration> entry : algebra.operations().entrySet()) {
-                if(SESSION100_EXTENSION_OPS.contains(entry.getKey())) { count++; continue; } // Session 100 extension hook: dispatched through AlgebraFlow in Session100CriticalDerivationTest.
+                if(SESSION100_EXTENSION_OPS.contains(entry.getKey())) continue; // Dispatched in Session100CriticalDerivationTest.
                 legacy.put(entry.getKey(),entry.getValue());
             }
-            String[] values=expected.get(algebra.getClass().getSimpleName()).split("\\|",-1);
-            assertEquals(legacy.size(),values.length);
+            String[] values=golden.split("\\|",-1);
+            assertEquals(builder,legacy.size(),values.length);
             int i=0;
             for(Map.Entry<String,OperationRegistration> entry : legacy.entrySet())
                 assertEquals(entry.getValue().id,values[i++],invokeRegistered(math,algebra,entry.getKey(),entry.getValue()));
-            count+=i;
         }
-        assertEquals(math.operations().size(),count);
+        Set<String> legacyFixtureBuilders=new TreeSet<>(expected.keySet());
+        // Keep the two pre-existing migrations to the dedicated quaternion and octonion suites explicit.
+        legacyFixtureBuilders.remove("RationalQuaternionAlgebra");
+        legacyFixtureBuilders.remove("RationalOctonionAlgebra");
+        assertEquals("all active independently specified legacy fixtures must run",legacyFixtureBuilders,exercisedGoldenBuilders);
     }
     private static String homString(String source,String target,String matrix) { return "AbelianHom(source="+source+", target="+target+", smith="+matrix+")"; }
     private static String simplicialString(String source,String target,String vertices) { return "SimplicialMap(source="+source+", target="+target+", vertices="+vertices+")"; }

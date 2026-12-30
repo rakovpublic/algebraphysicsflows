@@ -4,7 +4,8 @@ import mathematics.jordan.*;
 /** Delegates only to the SAME initialized structural owner, no event extension. */
 public final class CCDRSession114Operations {
  private CCDRSession114Operations(){}
- public static final class Structural {
+ public static final class Structural implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final EquivariantLocalCarrierDescentAlgebra owner;
   public final Algebra<Session114SourcePairStandardModel.PairInput> pairInputs;
   public final Algebra<Session114SourcePairStandardModel.PairCore> pairs;

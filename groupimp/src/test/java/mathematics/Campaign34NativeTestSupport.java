@@ -72,6 +72,7 @@ public final class Campaign34NativeTestSupport {
                 if(n.equals("reducibility-witness"))a=h.directSum(h);
             }
             if(owner==m.matrixLie){
+                if(n.equals("graded-constituents"))a=v(0,0,0,0,0,0,0,0,1);
                 if(n.equals("closure"))a=stack(so3().subList(0,2));
                 if(n.equals("closure-with-metric")){a=stack(so3().subList(0,2));b=RationalMatrix.identity(3);}
                 if(n.equals("casimir-spectrum"))b=n(0);
@@ -87,15 +88,17 @@ public final class Campaign34NativeTestSupport {
             }
             if(owner==m.cliffordIdeals){
                 if(n.equals("commuting-blades"))a=CliffordMinimalIdeal.compute(1,1);
+                if(n.equals("h-iso-test")||n.equals("ec-splitting"))a=matrix(new long[][]{{1,0,0,0,0,0,0,0,0,0}});
             }
             if(owner==m.diracModuli){
                 if(n.equals("solve-odd-plus")||n.equals("solve-odd-minus")){a=toyAlgebra();b=toyU();}
                 if(n.equals("solve-graded-plus")||n.equals("solve-graded-minus")){a=toyAlgebra();b=toyUGamma();}
                 if(n.equals("epsilon-double-prime"))a=toyGraded();
                 if(n.equals("basis-element"))b=n(0);
-                if(n.equals("derived-carrier-constraints"))a=new RationalVector(new Rational[0]); // Session 98 extension: argument []
+                if(n.equals("derived-carrier-constraints")||n.equals("jgammad-constructor-input"))a=new RationalVector(new Rational[0]);
             }
             if(owner==m.localBRST){
+                if(n.equals("anomaly-descent"))a=v(0,0,0,0,0,0,0,0,1);
                 if(n.equals("abelian")){a=n(2);b=v(1,2);}
                 if(n.equals("su2")){a=n(2);b=n(2);}
                 if(n.equals("from-lie-algebra")){a=so3Lie();b=v(2,2);}

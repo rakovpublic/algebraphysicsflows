@@ -4,7 +4,8 @@ import mathematics.jordan.*;
 /** Specialized delegated extension of existing owners, never a second registry/dispatcher. */
 public final class CCDRSession110Operations {
  private CCDRSession110Operations(){}
- public static final class Structural {
+ public static final class Structural implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final EquivariantLocalCarrierDescentAlgebra owner;
   public final Algebra<Session110Polarization.Result> polarizations;
   public final Algebra<Session110Normal.Request> normalInputs;public final Algebra<Session110Normal.Result> normals;
@@ -39,7 +40,8 @@ public final class CCDRSession110Operations {
    owner.law("S110: beta has pure diagonal and A1-edge zero; its nonzero normal quotient is not an admissible tangent fluctuation or physical D morphism. Determinantal incidence is imposed in addition to polarization. No selected B, physical family-three, graded completion or AD150 repair follows by relabelling.");
   }
  }
- public static final class Events {
+ public static final class Events implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final ConstrainedEvolutionEventAlgebra evolution;public final NativeLocalDynamicsAlgebra dynamics;public final NativeResetDifferentialAlgebra resetOwner;public final CompactificationCascadeAlgebra cascadeOwner;
   public final Algebra<Session110Velocity.Request> inputs;public final Algebra<Session110Velocity.Result> results;
   public final Algebra<Session110Maps.ResetRequest> derivativeInputs;public final Algebra<Session110Maps.ResetDerivative> derivatives;

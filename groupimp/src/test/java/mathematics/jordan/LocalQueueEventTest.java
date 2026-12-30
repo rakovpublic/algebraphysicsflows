@@ -42,6 +42,24 @@ public class LocalQueueEventTest {
         CascadeState s=step(request("a",0,lengths(2,3,4),Rational.ONE,policy()));assertTrue(s.isValid());assertTrue(s.currentEventEnabled);assertEquals(s.input.reset.input.reset.spatialNullity,s.spatialRank);assertEquals(s.geometricDimensionDrop,s.spatialRank);assertNull(s.nativeEventRank());assertFalse(s.nativeState());
         CascadeHistory h=history(s);assertTrue(h.isValid());CascadeHistory.Event e=h.events.get(0);assertEquals(s.spatialRank.intValue(),e.rank);assertEquals(e.fromD-e.toD,e.rank);assertEquals(s.input.transition.identity.outputHash,e.transitionHash);assertEquals(s.input.reset.input.reset.identity.outputHash,e.spatialRankHash);assertEquals(Integer.valueOf(1),e.qSourcePrescribed);assertEquals(DerivationProvenance.HARD_CORE,e.qSourceProvenance);assertNull(h.nativeQEff());
     }
+    static CascadeState session124ComparatorEvent(){return step(request("a",0,lengths(2,3,4),Rational.ONE,policy()));}
+    @Test public void session124BridgeInspectsActualQueueParentsWithoutPromotingThem(){
+        CascadeStepRequest request=request("a",0,lengths(2,3,4),Rational.ONE,policy());
+        CascadeState s=step(request);CascadeHistory h=history(s);
+        Session124EventBridgeAudit.Result r=Session124EventBridgeAudit.construct(new Session124EventBridgeAudit.Request(s,h,0,null));
+        assertTrue(r.valid());assertTrue(r.representedComparatorStep);assertTrue(r.actualQueueTransitionToResetPoint);
+        assertFalse(r.nativeEventLiftDerived());assertFalse(r.chartSourceChanges);
+        assertFalse(r.gaps.contains(Session124EventBridgeAudit.Gap.ACTUAL_ONE_DIMENSION_DROP_NOT_VERIFIED));
+        assertTrue(r.gaps.contains(Session124EventBridgeAudit.Gap.NATIVE_SPATIAL_RANK_NOT_VERIFIED));
+        assertTrue(r.gaps.contains(Session124EventBridgeAudit.Gap.EVENT_TO_LABEL_ENDPOINT_MARKING_ABSENT));
+        CascadeState duplicate=step(request);assertEquals(s.identity.outputHash,duplicate.identity.outputHash);assertNotSame(s,duplicate);
+        reject(()->new Session124EventBridgeAudit.Request(duplicate,h,0,null));
+        reject(()->new Session124EventBridgeAudit.Request(s,h,1,null));
+        Session124EventBridgeAudit.Result absent=Session124EventBridgeAudit.construct(new Session124EventBridgeAudit.Request(step(copy(request,null,null,null,null)),null));
+        assertFalse(absent.representedComparatorStep);assertFalse(absent.actualQueueTransitionToResetPoint);
+        assertTrue(absent.gaps.contains(Session124EventBridgeAudit.Gap.TRANSITION_POST_STATE_ABSENT));
+        assertTrue(absent.gaps.contains(Session124EventBridgeAudit.Gap.RESET_POST_STATE_ABSENT));
+    }
     @Test public void absentPolicyOrProducerCannotMakeAnEvent(){
         CascadeStepRequest r=request("a",0,lengths(2,3),Rational.ONE,policy());
         CascadeState none=step(copy(r,null,r.transition,r.reset,r.transfer));assertEquals(CascadeState.Status.QUEUE_SEMANTICS_ABSENT,none.status);reject(()->history(none));

@@ -7,7 +7,8 @@ import mathematics.jordan.Session119SourceFoldJets;
 /** One actual source-domain theorem family, on the existing initialized owner. */
 public final class CCDRSession119Operations {
  private CCDRSession119Operations() {}
- public static final class Structural {
+ public static final class Structural implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final EquivariantLocalCarrierDescentAlgebra owner;
   public CCDRSession120Operations.Structural session120;
   public final Algebra<Session119SourceDomain.Result> domains;

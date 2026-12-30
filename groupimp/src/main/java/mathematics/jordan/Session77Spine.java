@@ -212,12 +212,53 @@ public final class Session77Spine {
 
     // ------------------------------------------------------------------------------------------------ T4169, T4170, T4174
     /** Real coefficient vectors over a basis whose elements commute with every element of the list (Lie centraliser inside the span of basis). */
-    static List<Rational[]> coeffCentraliser(List<RationalComplex[][]> basis, List<RationalComplex[][]> of) { return Session71Lie.realKernel(basis, x -> { List<RationalComplex> o = new ArrayList<>(); for (RationalComplex[][] y : of) for (RationalComplex[] rr : Qi.commutator(x, y)) o.addAll(Arrays.asList(rr)); return o.toArray(new RationalComplex[0]); }); }
-    /** Complex dimension of the commutant of a list of operators on C^n (n small) by direct linear algebra on the n^2 entries. */
-    static int commutantDim(List<RationalComplex[][]> ops, int n) { List<RationalComplex[]> rows = new ArrayList<>();
-        for (RationalComplex[][] X : ops) for (int i = 0; i < n; i++) for (int j = 0; j < n; j++) { RationalComplex[] r = Qi.zeros(n * n); boolean any = false;
-            for (int m = 0; m < n; m++) { if (!Qi.isZero(X[m][j])) { r[i * n + m] = r[i * n + m].add(X[m][j]); any = true; } if (!Qi.isZero(X[i][m])) { r[m * n + j] = r[m * n + j].subtract(X[i][m]); any = true; } } if (any) rows.add(r); }
-        return n * n - Qi.rank(rows.toArray(new RationalComplex[0][])); }
+    static List<Rational[]> coeffCentraliser(List<RationalComplex[][]> basis, List<RationalComplex[][]> of) {
+        RationalEchelon equations = new RationalEchelon(basis.size());
+        for (RationalComplex[][] y : of) {
+            if (equations.rank() == basis.size()) break;
+            // One operator at a time, in the same row order as the concatenated system.
+            Session71Lie.addRealKernelEquations(equations, basis, x -> {
+                RationalComplex[][] matrix = Qi.commutator(x, y);
+                int rowLength = matrix[0].length;
+                RationalComplex[] flat = new RationalComplex[matrix.length * rowLength];
+                for (int i = 0; i < matrix.length; i++) System.arraycopy(matrix[i], 0, flat, i * rowLength, rowLength);
+                return flat;
+            });
+        }
+        return equations.nullspace();
+    }
+    /** Exact complex commutant dimension, retaining only sparse independent rows. */
+    static int commutantDim(List<RationalComplex[][]> ops, int n) {
+        int width = n * n, rank = 0;
+        List<Map<Integer, RationalComplex>> pivots = new ArrayList<>(Collections.nCopies(width, null));
+        for (RationalComplex[][] x : ops) for (int i = 0; i < n; i++) for (int j = 0; j < n; j++) {
+            TreeMap<Integer, RationalComplex> row = new TreeMap<>();
+            for (int m = 0; m < n; m++) {
+                if (!Qi.isZero(x[m][j])) addCommutantCoefficient(row, i * n + m, x[m][j]);
+                if (!Qi.isZero(x[i][m])) addCommutantCoefficient(row, m * n + j, x[i][m].negate());
+            }
+            while (!row.isEmpty()) {
+                int lead = row.firstKey();
+                RationalComplex coefficient = row.get(lead);
+                Map<Integer, RationalComplex> pivot = pivots.get(lead);
+                if (pivot == null) {
+                    row.replaceAll((k, value) -> k == lead ? Qi.ONE : value.divide(coefficient));
+                    pivots.set(lead, row);
+                    if (++rank == width - 1) return 1; // The identity always commutes.
+                    break;
+                }
+                row.pollFirstEntry();
+                for (Map.Entry<Integer, RationalComplex> e : pivot.entrySet())
+                    if (e.getKey() != lead) addCommutantCoefficient(row, e.getKey(), coefficient.multiply(e.getValue()).negate());
+            }
+        }
+        return width - rank;
+    }
+    private static void addCommutantCoefficient(Map<Integer, RationalComplex> row, int key, RationalComplex value) {
+        RationalComplex old = row.get(key);
+        RationalComplex sum = old == null ? value : old.add(value);
+        if (Qi.isZero(sum)) row.remove(key); else row.put(key, sum);
+    }
     /** Commutant of ops on W restricted to operators diagonal in the multiplicity-one weight basis (contains the full commutant of k). */
     static int commutantW(List<RationalComplex[][]> ops) { Session70ExceptionalAlgebra.Cartan c = Session70ExceptionalAlgebra.cartan(); List<RationalComplex[]> rows = new ArrayList<>();
         for (RationalComplex[][] X : ops) { RationalComplex[][] Y = Qi.mul(Qi.mul(c.Pinv, X), c.P); for (int i = 0; i < 16; i++) for (int j = 0; j < 16; j++) if (i != j && !Qi.isZero(Y[i][j])) { RationalComplex[] r = Qi.zeros(16); r[i] = Y[i][j].negate(); r[j] = Y[i][j]; rows.add(r); } }

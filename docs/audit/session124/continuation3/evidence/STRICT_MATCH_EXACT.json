@@ -1,0 +1,962 @@
+{
+  "bounded": {
+    "10": {
+      "bar>bar": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 8,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      },
+      "bar>double": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 10,
+        "strict_parameters": 76
+      },
+      "bar>half": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 10,
+        "strict_parameters": 76
+      },
+      "bar>id": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 8,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      },
+      "bar>real": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 8,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      },
+      "double>bar": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 10,
+        "strict_parameters": 76
+      },
+      "double>double": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 10,
+        "strict_parameters": 76
+      },
+      "double>half": {
+        "defect": 2,
+        "invisible_gap": 66,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      },
+      "double>id": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 10,
+        "strict_parameters": 76
+      },
+      "double>real": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 9,
+        "relaxed_parameters": 144,
+        "strict_graph": 9,
+        "strict_parameters": 76
+      },
+      "half>bar": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 10,
+        "strict_parameters": 76
+      },
+      "half>double": {
+        "defect": 2,
+        "invisible_gap": 66,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      },
+      "half>half": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 10,
+        "strict_parameters": 76
+      },
+      "half>id": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 10,
+        "strict_parameters": 76
+      },
+      "half>real": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 9,
+        "relaxed_parameters": 144,
+        "strict_graph": 9,
+        "strict_parameters": 76
+      },
+      "id>bar": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 8,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      },
+      "id>double": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 10,
+        "strict_parameters": 76
+      },
+      "id>half": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 10,
+        "strict_parameters": 76
+      },
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 8,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      },
+      "id>real": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 8,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      },
+      "real>bar": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 8,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      },
+      "real>double": {
+        "defect": 1,
+        "invisible_gap": 67,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 9,
+        "strict_parameters": 76
+      },
+      "real>half": {
+        "defect": 1,
+        "invisible_gap": 67,
+        "middle_gap": 68,
+        "relaxed_graph": 10,
+        "relaxed_parameters": 144,
+        "strict_graph": 9,
+        "strict_parameters": 76
+      },
+      "real>id": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 8,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      },
+      "real>real": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 8,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      }
+    },
+    "4": {
+      "bar>bar": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 2,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      },
+      "bar>double": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 4,
+        "strict_parameters": 88
+      },
+      "bar>half": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 4,
+        "strict_parameters": 88
+      },
+      "bar>id": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 2,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      },
+      "bar>real": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 2,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      },
+      "double>bar": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 4,
+        "strict_parameters": 88
+      },
+      "double>double": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 4,
+        "strict_parameters": 88
+      },
+      "double>half": {
+        "defect": 2,
+        "invisible_gap": 84,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      },
+      "double>id": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 4,
+        "strict_parameters": 88
+      },
+      "double>real": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 3,
+        "relaxed_parameters": 174,
+        "strict_graph": 3,
+        "strict_parameters": 88
+      },
+      "half>bar": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 4,
+        "strict_parameters": 88
+      },
+      "half>double": {
+        "defect": 2,
+        "invisible_gap": 84,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      },
+      "half>half": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 4,
+        "strict_parameters": 88
+      },
+      "half>id": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 4,
+        "strict_parameters": 88
+      },
+      "half>real": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 3,
+        "relaxed_parameters": 174,
+        "strict_graph": 3,
+        "strict_parameters": 88
+      },
+      "id>bar": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 2,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      },
+      "id>double": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 4,
+        "strict_parameters": 88
+      },
+      "id>half": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 4,
+        "strict_parameters": 88
+      },
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 2,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      },
+      "id>real": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 2,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      },
+      "real>bar": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 2,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      },
+      "real>double": {
+        "defect": 1,
+        "invisible_gap": 85,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 3,
+        "strict_parameters": 88
+      },
+      "real>half": {
+        "defect": 1,
+        "invisible_gap": 85,
+        "middle_gap": 86,
+        "relaxed_graph": 4,
+        "relaxed_parameters": 174,
+        "strict_graph": 3,
+        "strict_parameters": 88
+      },
+      "real>id": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 2,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      },
+      "real>real": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 2,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      }
+    }
+  },
+  "bounded_block_paths": 50,
+  "counts": {
+    "actual edge mixed zero and rank seven": 129,
+    "actual middle lift mismatch can occur without changing either endpoint": 50,
+    "actual stabilizer bracket in computed basis": 6,
+    "all complexified Spin orbit velocities satisfy actual affine edge equations": 16,
+    "all unrestricted label radials in affine incidence kernel": 16,
+    "common Spin orbit belongs to pre-quotient generated profile": 16,
+    "common compact ray character": 96,
+    "endpoint obstruction quotient exactly equals visible middle gap dimension": 98,
+    "exact base on each registered-shape fixture or named stress probe": 214,
+    "exact differentiated Clifford annihilation": 891,
+    "exact induced quotient bracket": 6,
+    "full exact quotient action reconstruction": 5,
+    "inverse bounded pairs give exactly two spurious real endpoint dimensions": 4,
+    "label radials satisfy all actual affine incidence equations and quotient to zero": 16,
+    "middle difference by itself is not an endpoint obstruction": 2,
+    "projectivized domain, strict domain and orbit are invariant": 288,
+    "pure nonzero point and maximal annihilator": 81,
+    "quotient has a generated projective representative": 140,
+    "radial projection stress probe and identity have no endpoint-visible gap": 48,
+    "radial quotient lands in actual horizontal incidence tangent": 16,
+    "raw chart labels": 16,
+    "strict coefficient pullback is isomorphic to directly admitted input lifts": 98,
+    "strict endpoint graph is contained in relaxed graph": 98,
+    "strict endpoints equal direct sequential admission plus chain rule": 98,
+    "strict horizontal subspace lies in projectivized generated profile": 16,
+    "strict matching is the kernel of the middle gap on relaxed lifts": 98
+  },
+  "identity_or_radial_stress_paths": 48,
+  "identity_radial_stress": {
+    "0": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 38,
+        "middle_gap": 38,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 76,
+        "strict_graph": 0,
+        "strict_parameters": 38
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 38,
+        "middle_gap": 38,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 72,
+        "strict_graph": 0,
+        "strict_parameters": 34
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 38,
+        "middle_gap": 38,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 72,
+        "strict_graph": 0,
+        "strict_parameters": 34
+      }
+    },
+    "1": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 50,
+        "middle_gap": 50,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 100,
+        "strict_graph": 0,
+        "strict_parameters": 50
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 50,
+        "middle_gap": 50,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 94,
+        "strict_graph": 0,
+        "strict_parameters": 44
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 50,
+        "middle_gap": 50,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 94,
+        "strict_graph": 0,
+        "strict_parameters": 44
+      }
+    },
+    "10": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 8,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 8,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 68,
+        "middle_gap": 68,
+        "relaxed_graph": 8,
+        "relaxed_parameters": 144,
+        "strict_graph": 8,
+        "strict_parameters": 76
+      }
+    },
+    "11": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 54,
+        "middle_gap": 54,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 108,
+        "strict_graph": 0,
+        "strict_parameters": 54
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 54,
+        "middle_gap": 54,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 104,
+        "strict_graph": 0,
+        "strict_parameters": 50
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 54,
+        "middle_gap": 54,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 104,
+        "strict_graph": 0,
+        "strict_parameters": 50
+      }
+    },
+    "12": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 38,
+        "middle_gap": 38,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 76,
+        "strict_graph": 0,
+        "strict_parameters": 38
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 38,
+        "middle_gap": 38,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 72,
+        "strict_graph": 0,
+        "strict_parameters": 34
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 38,
+        "middle_gap": 38,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 72,
+        "strict_graph": 0,
+        "strict_parameters": 34
+      }
+    },
+    "13": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 54,
+        "middle_gap": 54,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 108,
+        "strict_graph": 0,
+        "strict_parameters": 54
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 54,
+        "middle_gap": 54,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 100,
+        "strict_graph": 0,
+        "strict_parameters": 46
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 54,
+        "middle_gap": 54,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 100,
+        "strict_graph": 0,
+        "strict_parameters": 46
+      }
+    },
+    "14": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 58,
+        "middle_gap": 58,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 116,
+        "strict_graph": 0,
+        "strict_parameters": 58
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 58,
+        "middle_gap": 58,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 116,
+        "strict_graph": 0,
+        "strict_parameters": 58
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 58,
+        "middle_gap": 58,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 116,
+        "strict_graph": 0,
+        "strict_parameters": 58
+      }
+    },
+    "15": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 70,
+        "middle_gap": 70,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 140,
+        "strict_graph": 0,
+        "strict_parameters": 70
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 70,
+        "middle_gap": 70,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 140,
+        "strict_graph": 0,
+        "strict_parameters": 70
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 70,
+        "middle_gap": 70,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 140,
+        "strict_graph": 0,
+        "strict_parameters": 70
+      }
+    },
+    "2": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 54,
+        "middle_gap": 54,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 108,
+        "strict_graph": 0,
+        "strict_parameters": 54
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 54,
+        "middle_gap": 54,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 104,
+        "strict_graph": 0,
+        "strict_parameters": 50
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 54,
+        "middle_gap": 54,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 104,
+        "strict_graph": 0,
+        "strict_parameters": 50
+      }
+    },
+    "3": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 64,
+        "middle_gap": 64,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 128,
+        "strict_graph": 0,
+        "strict_parameters": 64
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 64,
+        "middle_gap": 64,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 128,
+        "strict_graph": 0,
+        "strict_parameters": 64
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 64,
+        "middle_gap": 64,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 128,
+        "strict_graph": 0,
+        "strict_parameters": 64
+      }
+    },
+    "4": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 2,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 2,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 86,
+        "middle_gap": 86,
+        "relaxed_graph": 2,
+        "relaxed_parameters": 174,
+        "strict_graph": 2,
+        "strict_parameters": 88
+      }
+    },
+    "5": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 62,
+        "middle_gap": 62,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 124,
+        "strict_graph": 0,
+        "strict_parameters": 62
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 62,
+        "middle_gap": 62,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 116,
+        "strict_graph": 0,
+        "strict_parameters": 54
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 62,
+        "middle_gap": 62,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 116,
+        "strict_graph": 0,
+        "strict_parameters": 54
+      }
+    },
+    "6": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 38,
+        "middle_gap": 38,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 76,
+        "strict_graph": 0,
+        "strict_parameters": 38
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 38,
+        "middle_gap": 38,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 72,
+        "strict_graph": 0,
+        "strict_parameters": 34
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 38,
+        "middle_gap": 38,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 72,
+        "strict_graph": 0,
+        "strict_parameters": 34
+      }
+    },
+    "7": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 60,
+        "middle_gap": 60,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 120,
+        "strict_graph": 0,
+        "strict_parameters": 60
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 60,
+        "middle_gap": 60,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 120,
+        "strict_graph": 0,
+        "strict_parameters": 60
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 60,
+        "middle_gap": 60,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 120,
+        "strict_graph": 0,
+        "strict_parameters": 60
+      }
+    },
+    "8": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 74,
+        "middle_gap": 74,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 148,
+        "strict_graph": 0,
+        "strict_parameters": 74
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 74,
+        "middle_gap": 74,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 144,
+        "strict_graph": 0,
+        "strict_parameters": 70
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 74,
+        "middle_gap": 74,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 144,
+        "strict_graph": 0,
+        "strict_parameters": 70
+      }
+    },
+    "9": {
+      "id>id": {
+        "defect": 0,
+        "invisible_gap": 66,
+        "middle_gap": 66,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 132,
+        "strict_graph": 0,
+        "strict_parameters": 66
+      },
+      "id>radial0": {
+        "defect": 0,
+        "invisible_gap": 66,
+        "middle_gap": 66,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 124,
+        "strict_graph": 0,
+        "strict_parameters": 58
+      },
+      "radial0>id": {
+        "defect": 0,
+        "invisible_gap": 66,
+        "middle_gap": 66,
+        "relaxed_graph": 0,
+        "relaxed_parameters": 124,
+        "strict_graph": 0,
+        "strict_parameters": 58
+      }
+    }
+  },
+  "raw_sha256": "5932bcd3e2db92e385fad01710dac8f4b30a6549096f572588a57a151405797b",
+  "rejected_bad_base_sources": [
+    4,
+    10
+  ],
+  "sources": 16,
+  "status": "PASS",
+  "verifier_sha256": "2e55ad9238aa4e0d01d460edb7ed63e1edc390447a904aaa1a3e661bd9a23042"
+}

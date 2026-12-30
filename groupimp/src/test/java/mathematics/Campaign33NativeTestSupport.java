@@ -36,6 +36,7 @@ public final class Campaign33NativeTestSupport {
         for(Map.Entry<String,OperationRegistration> row:owner.operations().entrySet()){
             String n=row.getKey();OperationRegistration e=row.getValue();Object a=sample(e.first.getParamClass()),b=e.second==null?null:sample(e.second.getParamClass());
             if(owner==m.spinAtlases){
+                if(n.equals("fold-fibre-spin-lift"))a=v(1);
                 if(n.equals("flat-torus"))a=v(1,-1);
                 if(n.equals("scalar-curvature-at")||n.equals("heat-densities-at"))b=v(0,1,2);
                 if(n.equals("chart-area-over-pi"))b=BigInteger.ZERO;

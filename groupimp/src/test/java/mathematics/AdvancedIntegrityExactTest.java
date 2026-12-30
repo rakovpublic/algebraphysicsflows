@@ -52,6 +52,14 @@ public class AdvancedIntegrityExactTest {
             .performAlgebraTransfer("coordinates").collect();
         assertEquals(Collections.singletonList("[0, 0]"),zero);
     }
+    @Test public void sparseExactMatrixProductRetainsCancellationAndZeroRows() {
+        Rational z=Rational.ZERO, a=Rational.of(1,2), b=Rational.of(-1,3), c=Rational.of(2), d=Rational.of(3);
+        mathematics.linear.RationalMatrix x=new mathematics.linear.RationalMatrix(new Rational[][]{{a,z,b},{z,z,z}});
+        mathematics.linear.RationalMatrix y=new mathematics.linear.RationalMatrix(new Rational[][]{{c,z},{d,c},{d,b}});
+        mathematics.linear.RationalMatrix xy=x.multiply(y);
+        assertEquals(z,xy.get(0,0)); assertEquals(Rational.of(1,9),xy.get(0,1));
+        assertEquals(z,xy.get(1,0)); assertEquals(z,xy.get(1,1));
+    }
     @Test public void nativeCliffordFlowSerializesAndReexecutesWithoutASecondEngine() throws Exception {
         ConcreteMathematics m=new ConcreteMathematics(); RationalClifford e=RationalClifford.basis(v(1,-1),2);
         Object flow=m.flow(m.clifford,Collections.singletonList(e)).performOperation("multiply",e).performAlgebraTransfer("coordinates");

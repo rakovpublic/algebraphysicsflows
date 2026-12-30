@@ -84,12 +84,17 @@ public final class RationalEchelon implements Serializable {
     public static List<Rational[]> nullspace(List<Rational[]> equations, int unknowns) {
         RationalEchelon e = new RationalEchelon(unknowns);
         for (Rational[] row : equations) e.add(row);
-        Set<Integer> piv = new HashSet<>(e.pivots);
+        return e.nullspace();
+    }
+
+    /** Exact nullspace of the equations added so far, in increasing free-column order. */
+    public List<Rational[]> nullspace() {
+        Set<Integer> piv = new HashSet<>(pivots);
         List<Rational[]> out = new ArrayList<>();
-        for (int f = 0; f < unknowns; f++) {
+        for (int f = 0; f < length; f++) {
             if (piv.contains(f)) continue;
-            Rational[] x = new Rational[unknowns]; Arrays.fill(x, Rational.ZERO); x[f] = Rational.ONE;
-            for (int k = 0; k < e.rows.size(); k++) { Rational c = e.rows.get(k).get(f); if (c != null) x[e.pivots.get(k)] = c.negate(); }
+            Rational[] x = new Rational[length]; Arrays.fill(x, Rational.ZERO); x[f] = Rational.ONE;
+            for (int k = 0; k < rows.size(); k++) { Rational c = rows.get(k).get(f); if (c != null) x[pivots.get(k)] = c.negate(); }
             out.add(x);
         }
         return out;

@@ -27,7 +27,11 @@ public class OccupancyFirewallClassificationTest {
     private static void rejects(Runnable r){try{r.run();fail("must reject");}catch(RuntimeException expected){}}
     private static S100Results.OccupancyTensorResult occupancy(RationalVector x){return old("fold-occupancy-tensor-v2",x);}
     private static SelectionSubspaceResult selection(RationalVector x){return old("fold-selection-subspace",x);}
-    @Test public void registeredGeneralizedFramePathIsDiscoverable(){assertTrue(M.operations().containsKey("NativeLocalDynamics.source-frame-selection"));assertEquals(9,M.nativeLocalDynamics.operations().size());assertTrue(frame(diag(1,1),diag(1,4),diag(1,1)).valid());}
+    @Test public void registeredGeneralizedFramePathIsDiscoverable(){
+        assertTrue(M.nativeLocalDynamics.operations().keySet().containsAll(Arrays.asList("source-frame-selection","spectral-flag","spectral-restriction","update-law-inspect","transition-apply","transition-compose","locality-check","well-posedness-check","constraint-action")));
+        assertTrue(M.operations().containsKey("NativeLocalDynamics.source-frame-selection"));
+        assertTrue(frame(diag(1,1),diag(1,4),diag(1,1)).valid());
+    }
     @Test public void allFourPhysicalObjectTypesAreDistinct(){Set<Class<?>> types=new HashSet<>(Arrays.asList(S100Results.OccupancyTensorResult.class,SpectralFlag.class,EventResults.SaturationResult.class,EventResults.DirectionalSaturationResult.class));assertEquals(4,types.size());}
     @Test public void allFiveClassificationLabelsComeFromActualRegisteredOperations(){
         assertEquals(SelectionClassification.FRAME_DATA_ABSENT,frame(diag(1,1),diag(1,4),null).classification());

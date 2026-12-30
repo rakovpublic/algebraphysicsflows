@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "all other calibration points retain value and zero derivative": 8,
+    "before calibration is pullback along comparator deletion, independent of dropped coordinate": 1,
+    "finite output labels stay pure": 8,
+    "global positivity as an exact sum of squares": 4,
+    "linear retained-label restriction commutes with finite common scaling": 8,
+    "mixed polarization and rank seven retained exactly": 100,
+    "prescribed post derivative at calibrated value": 4
+  },
+  "examples": [
+    {
+      "covector": [
+        "0",
+        "0"
+      ],
+      "monomials": 1,
+      "scale_at_probe": "1"
+    },
+    {
+      "covector": [
+        "1",
+        "0"
+      ],
+      "monomials": 35,
+      "scale_at_probe": "10748569/9765625"
+    },
+    {
+      "covector": [
+        "0",
+        "1"
+      ],
+      "monomials": 35,
+      "scale_at_probe": "8948569/9765625"
+    },
+    {
+      "covector": [
+        "2",
+        "-3"
+      ],
+      "monomials": 46,
+      "scale_at_probe": "653569/390625"
+    }
+  ],
+  "native_marking_adopted": false,
+  "raw_sha256": "5932bcd3e2db92e385fad01710dac8f4b30a6549096f572588a57a151405797b",
+  "status": "PASS",
+  "verifier_sha256": "0fd9bb56426800edaf99beee588d9d3d79f9f9498ccdb09cde22bdb0ead38f25"
+}

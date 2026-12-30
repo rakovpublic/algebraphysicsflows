@@ -4,7 +4,8 @@ import mathematics.jordan.*;
 /** Same initialized owner; no event hook, solver, dispatcher or transfer wrapper. */
 public final class CCDRSession113Operations {
  private CCDRSession113Operations(){}
- public static final class Structural {
+ public static final class Structural implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
   public final EquivariantLocalCarrierDescentAlgebra owner;
   public final Algebra<Session112SourceFlag.Reversal> reversals;
   public final Algebra<Session112SourceAlgebra.ArrowRequest> algebraArrowInputs;public final Algebra<Session112SourceAlgebra.Arrow> algebraArrows;

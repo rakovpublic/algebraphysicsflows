@@ -106,16 +106,35 @@ public final class Session94Spectral {
         StringBuilder key = new StringBuilder(eps + ";"); for (int[] b : bl) key.append(bkey(b[0], codes, bar)).append("|").append(bkey(b[1], codes, bar)).append("@").append(b[0]).append(",").append(b[1]).append(";");
         return memo(ORBIT, key.toString(), () -> { List<Map<Long, RationalComplex>> basis = new ArrayList<>(); for (int[] b : bl) for (RationalComplex[][] X : kernelST(b[0], b[1], codes, bar)) { int[] ri = blockIdx(b[0]), ci = blockIdx(b[1]); Map<Long, RationalComplex> m = new HashMap<>();
                     for (int u = 0; u < ri.length; u++) for (int v = 0; v < ci.length; v++) if (!Qi.isZero(X[u][v])) m.put(ri[u] * 32L + ci[v], X[u][v]); basis.add(m); basis.add(scaleMap(m, Qi.I)); }
-            if (basis.isEmpty()) return 0; Set<Long> ent = new TreeSet<>(); for (long e = 0; e < 1024; e++) ent.add(e);
-            // constraints per entry (i, j): D_ij - conj(D_ji) = 0 and (Jm conj(D))_ij - (D Jm)_ij = 0 with Jm e_j = e_{j +- 16} (sign eps on the lower-left block)
-            List<RationalComplex[]> rows = new ArrayList<>(); int n = basis.size();
-            for (long e : ent) { int i = (int) (e / 32), j = (int) (e % 32); RationalComplex[] h = new RationalComplex[n], jr = new RationalComplex[n], hi = new RationalComplex[n], ji = new RationalComplex[n];
-                int pi = i < 16 ? i + 16 : i - 16; RationalComplex si = Qi.of(i < 16 ? 1 : eps, 0); int pj = j < 16 ? j + 16 : j - 16; RationalComplex sj = Qi.of(j >= 16 ? 1 : eps, 0);
-                for (int k2 = 0; k2 < n; k2++) { Map<Long, RationalComplex> m = basis.get(k2); RationalComplex dij = m.getOrDefault(i * 32L + j, Qi.ZERO), dji = m.getOrDefault(j * 32L + i, Qi.ZERO);
-                    RationalComplex hv = dij.subtract(dji.conjugate()); RationalComplex jc = si.multiply(m.getOrDefault((long) pi * 32L + j, Qi.ZERO).conjugate()).subtract(m.getOrDefault(i * 32L + pj, Qi.ZERO).multiply(sj));
-                    h[k2] = Qi.of(hv.real); hi[k2] = Qi.of(hv.imaginary); jr[k2] = Qi.of(jc.real); ji[k2] = Qi.of(jc.imaginary); }
-                for (RationalComplex[] rr : new RationalComplex[][]{h, hi, jr, ji}) if (!Qi.isZero(rr)) rows.add(rr); }
-            int rk = rows.isEmpty() ? 0 : Qi.rank(rows.toArray(new RationalComplex[0][])); return n - rk; }); }
+            return realOrbitKernel(basis, eps); }); }
+    static int realOrbitKernel(List<Map<Long, RationalComplex>> basis, int eps) {
+        Set<Long> entries = new TreeSet<>();
+        // Outside the union of these four supports both constraint equations vanish identically.
+        for (Map<Long, RationalComplex> m : basis) for (long e : m.keySet()) {
+            long i = e / 32, j = e % 32;
+            entries.add(e); entries.add(j * 32 + i); entries.add((i ^ 16) * 32 + j); entries.add(i * 32 + (j ^ 16));
+        }
+        int n = basis.size();
+        RationalEchelon rows = new RationalEchelon(n);
+        Rational[] h = new Rational[n], hi = new Rational[n], jr = new Rational[n], ji = new Rational[n];
+        for (long e : entries) {
+            long i = e / 32, j = e % 32;
+            int si = i < 16 ? 1 : eps, sj = j >= 16 ? 1 : eps;
+            for (int k = 0; k < n; k++) {
+                Map<Long, RationalComplex> m = basis.get(k);
+                RationalComplex a = m.getOrDefault(e, Qi.ZERO), b = m.getOrDefault(j * 32 + i, Qi.ZERO);
+                RationalComplex l = m.getOrDefault((i ^ 16) * 32 + j, Qi.ZERO), r = m.getOrDefault(i * 32 + (j ^ 16), Qi.ZERO);
+                h[k] = a.real.subtract(b.real);
+                hi[k] = a.imaginary.add(b.imaginary);
+                jr[k] = signed(l.real, si).subtract(signed(r.real, sj));
+                ji[k] = signed(l.imaginary, -si).subtract(signed(r.imaginary, sj));
+            }
+            rows.add(h); rows.add(hi); rows.add(jr); rows.add(ji);
+            if (rows.rank() == n) break;
+        }
+        return n - rows.rank();
+    }
+    private static Rational signed(Rational x, int s) { return s == 1 || x.signum() == 0 ? x : x.negate(); }
     static Map<Long, RationalComplex> scaleMap(Map<Long, RationalComplex> m, RationalComplex s) { Map<Long, RationalComplex> o = new HashMap<>(); for (Map.Entry<Long, RationalComplex> e : m.entrySet()) o.put(e.getKey(), e.getValue().multiply(s)); return o; }
     static Branch solve(int[] codes, int bar, int gam, int eps) { Branch br = new Branch(); br.codes = codes; br.bar = bar; br.gam = gam; br.eps = eps;
         br.order0 = true; for (int blk = 0; blk < 12; blk++) if (!order0(blk, codes[blk % 6], bar)) br.order0 = false; if (!br.order0) return br;

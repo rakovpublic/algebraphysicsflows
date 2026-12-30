@@ -1,0 +1,729 @@
+{
+  "counts": {
+    "actual branching obstruction witnessed": 1,
+    "actual edge mixed zero and rank seven": 129,
+    "actual first-branch derivative lifts but its coarse radial gap cannot be removed by either fine branch": 1,
+    "actual radial correction subspace has two explicit generators": 1,
+    "actual stabilizer bracket in computed basis": 6,
+    "all complexified Spin orbit velocities satisfy actual affine edge equations": 16,
+    "all unrestricted label radials in affine incidence kernel": 16,
+    "coarse-zero compatible ray fork has nonzero first refined ray velocity and zero other branch": 1,
+    "common Spin orbit belongs to pre-quotient generated profile": 16,
+    "common compact ray character": 96,
+    "exact differentiated Clifford annihilation": 891,
+    "exact induced quotient bracket": 6,
+    "explicit radial gap spans the entire actual fork obstruction": 1,
+    "fine radial adjustments are contained in possible mismatches": 16,
+    "full exact quotient action reconstruction": 5,
+    "label radials satisfy all actual affine incidence equations and quotient to zero": 16,
+    "obstruction equals difference of coherent ray and horizontalized coherent affine dimensions": 16,
+    "projectivized domain, strict domain and orbit are invariant": 288,
+    "pure nonzero point and maximal annihilator": 81,
+    "radial quotient lands in actual horizontal incidence tangent": 16,
+    "raw chart labels": 16,
+    "strict horizontal subspace lies in projectivized generated profile": 16
+  },
+  "fork_cases": 16,
+  "raw_sha256": "5932bcd3e2db92e385fad01710dac8f4b30a6549096f572588a57a151405797b",
+  "sources": [
+    {
+      "affine_pairs": 37,
+      "coarse": 3,
+      "first": 5,
+      "gap": 3,
+      "obstruction": 1,
+      "projective_pairs": 36,
+      "radial_adjustment": 2,
+      "second": 8
+    },
+    {
+      "affine_pairs": 27,
+      "coarse": 12,
+      "first": 0,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 25,
+      "radial_adjustment": 1,
+      "second": 2
+    },
+    {
+      "affine_pairs": 19,
+      "coarse": 12,
+      "first": 0,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 18,
+      "radial_adjustment": 1,
+      "second": 6
+    },
+    {
+      "affine_pairs": 33,
+      "coarse": 12,
+      "first": 0,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 31,
+      "radial_adjustment": 1,
+      "second": 9
+    },
+    {
+      "affine_pairs": 27,
+      "coarse": 12,
+      "first": 0,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 25,
+      "radial_adjustment": 1,
+      "second": 11
+    },
+    {
+      "affine_pairs": 27,
+      "coarse": 12,
+      "first": 0,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 26,
+      "radial_adjustment": 1,
+      "second": 13
+    },
+    {
+      "affine_pairs": 27,
+      "coarse": 12,
+      "first": 2,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 25,
+      "radial_adjustment": 1,
+      "second": 6
+    },
+    {
+      "affine_pairs": 41,
+      "coarse": 12,
+      "first": 2,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 38,
+      "radial_adjustment": 1,
+      "second": 9
+    },
+    {
+      "affine_pairs": 35,
+      "coarse": 12,
+      "first": 2,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 32,
+      "radial_adjustment": 1,
+      "second": 11
+    },
+    {
+      "affine_pairs": 35,
+      "coarse": 12,
+      "first": 2,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 33,
+      "radial_adjustment": 1,
+      "second": 13
+    },
+    {
+      "affine_pairs": 33,
+      "coarse": 12,
+      "first": 6,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 31,
+      "radial_adjustment": 1,
+      "second": 9
+    },
+    {
+      "affine_pairs": 27,
+      "coarse": 12,
+      "first": 6,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 25,
+      "radial_adjustment": 1,
+      "second": 11
+    },
+    {
+      "affine_pairs": 27,
+      "coarse": 12,
+      "first": 6,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 26,
+      "radial_adjustment": 1,
+      "second": 13
+    },
+    {
+      "affine_pairs": 41,
+      "coarse": 12,
+      "first": 9,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 38,
+      "radial_adjustment": 1,
+      "second": 11
+    },
+    {
+      "affine_pairs": 41,
+      "coarse": 12,
+      "first": 9,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 39,
+      "radial_adjustment": 1,
+      "second": 13
+    },
+    {
+      "affine_pairs": 35,
+      "coarse": 12,
+      "first": 11,
+      "gap": 1,
+      "obstruction": 0,
+      "projective_pairs": 33,
+      "radial_adjustment": 1,
+      "second": 13
+    }
+  ],
+  "status": "PASS",
+  "verifier_sha256": "8b0871c08faa7f9b091461466d81e3ef782739d77e505de7a13ec65375c40576",
+  "witness": {
+    "adjustment_complements": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "coarse_radial_coefficients": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "fine5_ray": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1/10",
+        "0"
+      ],
+      [
+        "-1/5",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1/10",
+        "0"
+      ],
+      [
+        "-1/5",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "1/10",
+        "0"
+      ],
+      [
+        "-1/5",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "fine8_ray_is_zero": true
+  }
+}
