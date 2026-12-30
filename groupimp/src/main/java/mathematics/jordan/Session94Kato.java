@@ -28,7 +28,10 @@ final class Session94Kato {
         if (!E.singular && !E.lam.equals(Rational.ONE)) return E.ttOK && !Qi.equal(Qi.mul(Qi.adjoint(E.T), E.T), E.PiQx); } } return false; }
 
     /** A finite native transport graph: fibres L (10-dim ambient), optional pure spinors p (for line-bundle phases), edges, triangles. */
-    static final class Graph { String id; List<Sp> L = new ArrayList<>(); List<RationalComplex[]> p = new ArrayList<>(); List<int[]> edges = new ArrayList<>(), tri = new ArrayList<>(); }
+    static final class Graph implements java.io.Serializable {
+        private static final long serialVersionUID = 1L;
+        String id; List<Sp> L = new ArrayList<>(); List<RationalComplex[]> p = new ArrayList<>(); List<int[]> edges = new ArrayList<>(), tri = new ArrayList<>();
+    }
 
     static Graph complexGraph(int ci) { Graph g = new Graph(); Session85Complex.Cx c = Session91Base.cxs().get(ci); g.id = c.id; for (int x = 0; x < c.V.size(); x++) { g.L.add(Session91Base.L(ci, x)); g.p.add(c.V.get(x).p); }
         for (int[] e : c.edges) g.edges.add(new int[]{Math.min(e[0], e[1]), Math.max(e[0], e[1])}); for (int[] t : c.tri) g.tri.add(t.clone()); return g; }

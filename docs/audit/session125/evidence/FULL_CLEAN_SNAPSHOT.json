@@ -1,0 +1,16 @@
+{
+  "code_epoch": "ef1baac174d52cf1afd6dfad29bf8c72352073e8",
+  "observed_at_utc": "2026-12-30T17:17:41+00:00",
+  "status": "IN_PROGRESS_NO_TERMINAL_RESULT",
+  "exit": null,
+  "completed_class_reports": 35,
+  "partial_per_class_totals": {
+    "tests": 178,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "last_running": "mathematics.Campaign34SpectralKOExactTest",
+  "log": "/tmp/session125-full-final.log",
+  "command": "MAVEN_OPTS=-Xmx700m mvn -B -f groupimp/pom.xml -Ds101.build.directory=/tmp/session125-full-final -DargLine=-Xmx2400m clean test"
+}

@@ -1,0 +1,21 @@
+{
+  "physical_standard_model": "NOT_DERIVED",
+  "production": {
+    "T15738": {
+      "operation": "LocalCarrierAtlas.constrained-jet-square-s125",
+      "parents": ["CascadeHistory.queue-step", "NativeResetDifferential.constraint-transport", "LocalCarrierAtlas.event-bridge-audit-s124-c6", "LocalCarrierAtlas.source-jet-extension-s124-c5"],
+      "supplied_input": "Coarse derivative on the displayed post constraint tangent in a selected jet domain",
+      "scope": "Declared affine comparison only; no native-parent fabrication or selection"
+    }
+  },
+  "native_critical_path": [
+    {"stage":"balance_entropy_area", "status":"BLOCKED_DEPENDENCY", "producer":"NativeLocalDynamics.source-trigger-selection-audit", "missing":"source-derived measure, entropy/content evolution, flux/window and local time; forward invariant domain and first-hit premises"},
+    {"stage":"local_selection", "status":"BLOCKED_DEPENDENCY", "depends_on":["balance_entropy_area"], "missing":"source-defined occupancy/normalization and exact admissibility"},
+    {"stage":"complete_reset_leaf", "status":"BLOCKED_DEPENDENCY", "producer":"NativeResetDifferential.source-reset-h1-audit", "missing":"full addressed geometry/matter/Weyl/gauge/content/constraint/orientation/field transport and physical spatial embedding"},
+    {"stage":"native_queue_event", "status":"BLOCKED_DEPENDENCY", "producer":"CascadeHistory.source-event-admission", "depends_on":["balance_entropy_area","local_selection","complete_reset_leaf"], "missing":"field/content transfer and native event policy"},
+    {"stage":"native_label_endpoints", "status":"BLOCKED_DEPENDENCY", "depends_on":["native_queue_event"], "missing":"state-to-labelled-spinor/source evaluation with matching event parents"},
+    {"stage":"native_selected_jet_pairing_operator", "status":"BLOCKED_DEPENDENCY", "depends_on":["native_label_endpoints"], "missing":"selection not supplied by T15738 or existing calibration"},
+    {"stage":"physical_SM_components", "status":"NOT_DERIVED", "depends_on":["native_selected_jet_pairing_operator"], "missing":"marked carrier/gauge group and charges, chirality/matter, history/families, Higgs/interactions, anomaly and Lorentz/continuum structure"}
+  ],
+  "separate_P7_gates": {"fixed_atlas":"UNREPAIRED 15:0 / DNT", "AD150":"Original fixed-A,J n>0 bound preserved; equipment not eliminated", "AD229":"UNPROVED", "completed_S_only":"UNPROVED"}
+}

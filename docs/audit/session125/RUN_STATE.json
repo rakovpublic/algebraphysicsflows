@@ -1,0 +1,66 @@
+{
+  "session": 125,
+  "repository": "rakovpublic/algebraphysicsflows",
+  "branch": "ccdr-derivation-audit",
+  "run_started_at_utc": "2026-12-30T16:46:29Z",
+  "run_deadline_at_utc": "2026-12-31T08:46:29Z",
+  "starting_head": "c419ed7a6cbf236bf37e72cb27bceaa680a54e02",
+  "current_head": "ef1baac174d52cf1afd6dfad29bf8c72352073e8",
+  "original_prompt_path": "docs/audit/session125/MASTER_PROMPT_ORIGINAL.md",
+  "original_prompt_sha256": "530197f00e7b97d99f6e387e8ba22227a337f42a553ba67ecc159b4e92eed081",
+  "last_fully_implemented_task_id": "T15739",
+  "in_progress_task_id": null,
+  "in_progress_task_status": "CHECKPOINT_AFTER_VERIFIED_SCOPED_T15738_T15739",
+  "last_checkpoint_at_utc": "2026-12-30T17:17:41+00:00",
+  "active_priority_frontier": [
+    "T15738",
+    "T15739",
+    "T15740"
+  ],
+  "blocked_tasks": [
+    {
+      "id": "T15740: native event marking",
+      "reason": "Balance/entropy-area projection and complete reset/leaf producers are missing",
+      "evidence": "DEPENDENCIES.json"
+    }
+  ],
+  "uncommitted_changes": [],
+  "last_verified_code_epoch": "ef1baac174d52cf1afd6dfad29bf8c72352073e8",
+  "last_focused_maven_result": "exit 0, 69 tests, 0 failures/errors/skips",
+  "last_full_maven_result": {
+    "code_epoch": "ef1baac174d52cf1afd6dfad29bf8c72352073e8",
+    "observed_at_utc": "2026-12-30T17:17:41+00:00",
+    "status": "IN_PROGRESS_NO_TERMINAL_RESULT",
+    "exit": null,
+    "completed_class_reports": 35,
+    "partial_per_class_totals": {
+      "tests": 178,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "last_running": "mathematics.Campaign34SpectralKOExactTest",
+    "log": "/tmp/session125-full-final.log",
+    "command": "MAVEN_OPTS=-Xmx700m mvn -B -f groupimp/pom.xml -Ds101.build.directory=/tmp/session125-full-final -DargLine=-Xmx2400m clean test"
+  },
+  "last_independent_receipts": [
+    "evidence/REPLAY_SUMMARY.json",
+    "evidence/TANGENT_MINORS.json"
+  ],
+  "next_exact_action": "T15740: follow HANDOFF.md; collect/reproduce the clean full-module gate before claiming full verification.",
+  "original_obligations": {
+    "total": 4096,
+    "references": 2207,
+    "partial": 192,
+    "scientific_or_original_unproved": 3,
+    "not_executed": 3901,
+    "new_full_original_physical_closures": 0
+  },
+  "historical_materialized_continuations": 99,
+  "physical_standard_model": "NOT_DERIVED",
+  "original_queue": "RECOVERED_STATIC_4096; 2207 inherited references hash and pointer confirmed",
+  "original_closures_this_run": 0,
+  "end_of_active_run_checkpoint_utc": "2026-12-30T17:17:41+00:00",
+  "elapsed_at_checkpoint_seconds": 1872,
+  "requested_16h_completed": false
+}

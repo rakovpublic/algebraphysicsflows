@@ -1,0 +1,54 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.rakovpublic:groupimp >----------------------
+[INFO] Building groupimp 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ groupimp ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 7 resources from src/main/resources to ../../../../../../../tmp/session125-c5/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ groupimp ---
+[INFO] Recompiling the module because of changed source code.
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Compiling 1220 source files with javac [debug target 1.8] to ../../../../../../../tmp/session125-c5/classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[INFO] /home/sprite/workspace/co-scientist-outputs/SESSION124 structural SM derivation via Java, Maven, and independent verifier/algebraphysicsflows/groupimp/src/main/java/algebra/imp/Algebra.java: Some input files use unchecked or unsafe operations.
+[INFO] /home/sprite/workspace/co-scientist-outputs/SESSION124 structural SM derivation via Java, Maven, and independent verifier/algebraphysicsflows/groupimp/src/main/java/algebra/imp/Algebra.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ groupimp ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 14 resources from src/test/resources to ../../../../../../../tmp/session125-c5/test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ groupimp ---
+[INFO] Recompiling the module because of changed dependency.
+[WARNING] File encoding has not been set, using platform encoding UTF-8, i.e. build is platform dependent!
+[INFO] Compiling 448 source files with javac [debug target 1.8] to ../../../../../../../tmp/session125-c5/test-classes
+[WARNING] bootstrap class path not set in conjunction with -source 8
+[INFO] /home/sprite/workspace/co-scientist-outputs/SESSION124 structural SM derivation via Java, Maven, and independent verifier/algebraphysicsflows/groupimp/src/test/java/mathematics/jordan/Session101TraceContractTest.java: Some input files use or override a deprecated API.
+[INFO] /home/sprite/workspace/co-scientist-outputs/SESSION124 structural SM derivation via Java, Maven, and independent verifier/algebraphysicsflows/groupimp/src/test/java/mathematics/jordan/Session101TraceContractTest.java: Recompile with -Xlint:deprecation for details.
+[INFO] /home/sprite/workspace/co-scientist-outputs/SESSION124 structural SM derivation via Java, Maven, and independent verifier/algebraphysicsflows/groupimp/src/test/java/mathematics/jordan/P7AddressedIntertwinerTest.java: Some input files use unchecked or unsafe operations.
+[INFO] /home/sprite/workspace/co-scientist-outputs/SESSION124 structural SM derivation via Java, Maven, and independent verifier/algebraphysicsflows/groupimp/src/test/java/mathematics/jordan/P7AddressedIntertwinerTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ groupimp ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running mathematics.jordan.Session124SourceExtensionsTest
+ERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 24.13 s -- in mathematics.jordan.Session124SourceExtensionsTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  05:47 min
+[INFO] Finished at: 2026-12-30T16:58:37Z
+[INFO] ------------------------------------------------------------------------
+MAVEN_EXIT=0

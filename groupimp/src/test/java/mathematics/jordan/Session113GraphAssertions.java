@@ -79,6 +79,7 @@ public final class Session113GraphAssertions {
   "independent-isotropy-s124-c6",
   "endpoint-calibration-s124-c7",
   "comparator-jet-square-s124-c7",
+  "constrained-jet-square-s125",
   "source-jet-diagram-s124-c5",
   "source-jet-reduction-s124-c5",
   "reset-jet-common-carrier-s124-c3",

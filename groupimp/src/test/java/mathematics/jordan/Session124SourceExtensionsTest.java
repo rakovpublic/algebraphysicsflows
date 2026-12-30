@@ -30,6 +30,34 @@ public final class Session124SourceExtensionsTest {
    assertEquals(x.obstructionRank(Session124SourceExtensions.Stage.MIXED),x.obstructionRank(Session124SourceExtensions.Stage.RANK_SEVEN));
    assertEquals(x.fibreDimension(Session124SourceExtensions.Stage.MIXED),x.fibreDimension(Session124SourceExtensions.Stage.RANK_SEVEN));
   }
+  for(Map.Entry<Integer,Session124ConfigurationJets.Result> j:jets.entrySet()){
+   Session124ConfigurationJets.Result x=j.getValue();int n=x.tangent.source.vertices;int[] id=new int[n];for(int i=0;i<n;i++)id[i]=i;
+   Session124ConfigurationJets.Arrow a=Session124ConfigurationJetsTest.arrow(o,x,x,id);arrows.add(a);
+   Session124SourceExtensions.Result same=Session123SourceProjectorOperatorsTest.run(o.configurationJetArrows,a,"source-jet-extension-s124-c5",Session124SourceExtensions.Result.class);
+   e.put(j.getKey()+":"+j.getKey(),same);
+   for(Session124ConfigurationJets.Domain domain:Session124ConfigurationJets.Domain.values()){
+    Session124SourceExtensions.Lift lift=same.domain(domain);
+    assertTrue(Qi.equal(Qi.identity(lift.smallDimension),lift.mapInCoordinates()));assertEquals(0,lift.freeDimension);
+   }
+  }
+  assertEquals(28,arrows.size());
+  int compositions=0,forks=0;
+  for(int a:jets.keySet())for(int b:jets.keySet()){
+   Session124SourceExtensions.Result f=e.get(a+":"+b);if(f==null)continue;
+   for(int c:jets.keySet()){
+    Session124SourceExtensions.Result g=e.get(b+":"+c);
+    if(g!=null){
+     Session124SourceExtensions.Result h=e.get(a+":"+c);assertNotNull(h);compositions++;
+     assertTrue(Qi.equal(h.parent.fieldMap(),Qi.mul(f.parent.fieldMap(),g.parent.fieldMap())));
+    }
+    Session124SourceExtensions.Result s=e.get(a+":"+c);
+    if(a!=b&&a!=c&&b<c&&s!=null){
+     Session124ForkJetLifts.Result fork=Session124ForkJetLifts.construct(new Session124ForkJetLifts.Request(f,s));forks++;
+     assertEquals(a==3&&b==5&&c==8?1:0,fork.obstructionDimension);
+    }
+   }
+  }
+  assertEquals(42,compositions);assertEquals(16,forks);
   Session124SourceExtensions.Result a35=e.get("3:5"),a38=e.get("3:8");RationalComplex[][] p=jets.get(3).tangent.source.parents.labels();
   mathematics.topology.CascadeState event=LocalQueueEventTest.session124ComparatorEvent();
   Session124EventBridgeAudit.Result previous=null;
@@ -66,6 +94,10 @@ public final class Session124SourceExtensionsTest {
   Session124FiniteRadialExtension.Result no=finite(o,a35,new RationalComplex[]{threeHalves,Qi.ONE,half,Qi.ONE});
   assertFalse(no.admitted);assertEquals(-1,no.firstBadVertex);assertTrue(no.failures.contains(Session124FiniteRadialExtension.Failure.MIXED_POLARIZATION));rejects(no::admittedLabels);
   assertTrue(finite(o,a35,new RationalComplex[]{threeHalves,Qi.ONE,twoThirds,Qi.ONE}).admitted);
+  // At t=-1/3 both paths are nonzero and have the same first derivative at t=0.
+  assertFalse(finite(o,a35,new RationalComplex[]{Qi.of(Rational.of(2,3)),Qi.ONE,Qi.of(Rational.of(4,3)),Qi.ONE}).admitted);
+  assertTrue(finite(o,a35,new RationalComplex[]{Qi.of(Rational.of(2,3)),Qi.ONE,threeHalves,Qi.ONE}).admitted);
+  rejects(()->new Session124FiniteRadialExtension.Request(a35,new RationalComplex[]{Qi.ONE,Qi.ONE,Qi.ONE}));
   Session124ForkJetLifts.Result fork=Session123SourceProjectorOperatorsTest.run(o.sourceJetForkInputs,new Session124ForkJetLifts.Request(a35,a38),"source-jet-fork-s124-c5",Session124ForkJetLifts.Result.class);
   assertEquals(36,fork.projectivePairDimension);assertEquals(37,fork.affinePairDimension);assertEquals(2,fork.radialAdjustmentRank);assertEquals(3,fork.possibleGapRank);assertEquals(1,fork.obstructionDimension);
   RationalComplex[] d0=Qi.zeros(64);for(int j=0;j<16;j++){d0[j]=p[j][0];d0[48+j]=p[j][3];}
@@ -82,6 +114,10 @@ public final class Session124SourceExtensionsTest {
   Session124SourceDiagram.Result A=diagram(o,objs,arrows,Session124SourceDiagram.Mode.AFFINE),B=diagram(o,objs,arrows,Session124SourceDiagram.Mode.PROJECTIVE),O=diagram(o,objs,arrows,Session124SourceDiagram.Mode.COMMON_SPIN_ORBIT),Q=diagram(o,objs,arrows,Session124SourceDiagram.Mode.ORBIT_QUOTIENT);
   assertEquals(6,Q.connectedComponents);assertEquals(5,Q.dimension);
   assertEquals(232,A.dimension);assertEquals(209,B.dimension);assertEquals(204,O.dimension);
+  assertEquals(198,diagram(o,objs,arrows,Session124SourceDiagram.Mode.STRICT_HORIZONTAL).dimension);
+  // A subdiagram is legal on its own, but cannot replace one mode of the full diagram reduction.
+  Session124SourceDiagram.Result omitted=diagram(o,objs,arrows.subList(1,arrows.size()),Session124SourceDiagram.Mode.PROJECTIVE);
+  assertThrows(mathematics.core.MathFailure.class,()->new Session124DiagramReduction.Request(A,omitted,O,Q));
   Session124DiagramReduction.Result d=Session123SourceProjectorOperatorsTest.run(o.sourceJetReductionInputs,new Session124DiagramReduction.Request(A,B,O,Q),"source-jet-reduction-s124-c5",Session124DiagramReduction.Result.class);
   assertEquals(0,d.quotientObstruction);assertEquals(5,d.quotientRank);assertEquals(159,d.orbitCoherenceExcess);
   assertEquals(45,d.diagonalOrbitDimension);assertEquals(0,d.diagonalRawRayLieDimension);

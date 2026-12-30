@@ -43,6 +43,20 @@ public class LocalQueueEventTest {
         CascadeHistory h=history(s);assertTrue(h.isValid());CascadeHistory.Event e=h.events.get(0);assertEquals(s.spatialRank.intValue(),e.rank);assertEquals(e.fromD-e.toD,e.rank);assertEquals(s.input.transition.identity.outputHash,e.transitionHash);assertEquals(s.input.reset.input.reset.identity.outputHash,e.spatialRankHash);assertEquals(Integer.valueOf(1),e.qSourcePrescribed);assertEquals(DerivationProvenance.HARD_CORE,e.qSourceProvenance);assertNull(h.nativeQEff());
     }
     static CascadeState session124ComparatorEvent(){return step(request("a",0,lengths(2,3,4),Rational.ONE,policy()));}
+    static ResetStateCertificate session125SyntheticReset(Rational[][] j,Rational[][] a,Rational[][] b,Rational[][] multiplier,RationalVector x){
+        RationalMatrix A=new RationalMatrix(a),B=new RationalMatrix(b),J=new RationalMatrix(j);
+        ResetDifferentialCertificate d=run(M.nativeResetDifferentials.inputs(),ResetDifferentialInput.linear("r",j,array(RationalMatrix.identity(x.dimension()))),"NativeResetDifferential.differentiate");
+        ResetStateRequest.ConstraintModule module=new ResetStateRequest.ConstraintModule(A,A.multiply(x),B,B.multiply(J.multiply(x)),new RationalMatrix(multiplier));
+        return run(M.nativeResetDifferentials.stateInputs(),new ResetStateRequest(d,x,module),"NativeResetDifferential.constraint-transport");
+    }
+    static CascadeState session125SyntheticControl(Rational[][] a,Rational[][] b,Rational[][] multiplier){
+        CascadeStepRequest base=request("a",0,lengths(2,3,4),Rational.ONE,policy());
+        RationalVector x=point(3);
+        ResetStateCertificate reset=session125SyntheticReset(drop(3,2),a,b,multiplier,x);
+        Rational[] constants=new Rational[a.length];for(int i=0;i<a.length;i++)constants[i]=reset.input.constraints.preConstants.get(i);
+        TransitionState t=run(M.nativeLocalDynamics.requests(),new LocalTransitionRequest(UpdateLaw.translation("r",new RationalVector(lengths(0,0,0))),"r",x,Rational.ZERO,a,constants),"NativeLocalDynamics.transition-apply");
+        return step(copy(base,base.policy,t,reset,base.transfer));
+    }
     @Test public void session124BridgeInspectsActualQueueParentsWithoutPromotingThem(){
         CascadeStepRequest request=request("a",0,lengths(2,3,4),Rational.ONE,policy());
         CascadeState s=step(request);CascadeHistory h=history(s);

@@ -1,0 +1,429 @@
+[
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/independent124.py",
+      "--receipt",
+      "/tmp/session125-receipts/independent124.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/evidence/INDEPENDENT_EXACT.json",
+    "checker_sha256": "6740fc208274c7964cef179177c443c8adc19727434ba2e9b2b23e5eb16d269c",
+    "committed_sha256": "7aeeab8c547b2c314ff8a097d327cd471af23499da30ec595df29a499ffd47f4",
+    "fresh_sha256": "7aeeab8c547b2c314ff8a097d327cd471af23499da30ec595df29a499ffd47f4",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/independent124_c1.py",
+      "--receipt",
+      "/tmp/session125-receipts/independent124_c1.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation1/evidence/INDEPENDENT_EXACT.json",
+    "checker_sha256": "e803cdbc4e38e7800fa854fd0897c8254b2d09496ce8a8e228383cc1df4bef52",
+    "committed_sha256": "8e62176fa53dc40ca392c3735ec22a1f9e649b94ed26be659300adff740063d7",
+    "fresh_sha256": "8e62176fa53dc40ca392c3735ec22a1f9e649b94ed26be659300adff740063d7",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c1_circles.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c1_circles.json",
+      "--e1",
+      "/tmp/session125-receipts/independent124_c1.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation1/evidence/SPIN_CIRCLES.json",
+    "checker_sha256": "659070f8ebf13330e0f7b3fd1e2762911461de0eb9eab40f8084460f9d3d72fc",
+    "committed_sha256": "6be6e190c53aa1cd0cbb2418cc3609bf1cfe69f97e1205d23f8bbe9aa0746efa",
+    "fresh_sha256": "6be6e190c53aa1cd0cbb2418cc3609bf1cfe69f97e1205d23f8bbe9aa0746efa",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/independent124_c2.py",
+      "--receipt",
+      "/tmp/session125-receipts/independent124_c2.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation2/evidence/RESET_RELATIONS_EXACT.json",
+    "checker_sha256": "8d18270d0c2106305789793ca126907ee57ae84d711daaeb84a4d3fca454125a",
+    "committed_sha256": "48ceb8ed5f1693f022e87e892ee07f128aa0872047d67f3834697f8414a745f9",
+    "fresh_sha256": "48ceb8ed5f1693f022e87e892ee07f128aa0872047d67f3834697f8414a745f9",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c2_unitaries.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c2_unitaries.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation2/evidence/UNITARY_COMPARATORS.json",
+    "checker_sha256": "51e2a24cc5e71f050120748d6fcfe7e02c30bcb9490f6db747255b84d4c1a7d3",
+    "committed_sha256": "0e0848e9a4686f7d9e3f0d4c5a9d984d05bed09a24364d23ae950f35452409ab",
+    "fresh_sha256": "0e0848e9a4686f7d9e3f0d4c5a9d984d05bed09a24364d23ae950f35452409ab",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/independent124_c3.py",
+      "--receipt",
+      "/tmp/session125-receipts/independent124_c3.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation3/evidence/STRICT_MATCH_EXACT.json",
+    "checker_sha256": "2e55ad9238aa4e0d01d460edb7ed63e1edc390447a904aaa1a3e661bd9a23042",
+    "committed_sha256": "c97253defdb42306555039cdcfba668bafd3209cb560c4764f113b4dbbf915ff",
+    "fresh_sha256": "c97253defdb42306555039cdcfba668bafd3209cb560c4764f113b4dbbf915ff",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c3_common_carrier.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c3_common_carrier.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation3/evidence/COMMON_CARRIER_EXACT.json",
+    "checker_sha256": "285ec9b087611a772da0ab5d9fce73654048f1aafa057072c5338b5cbd9ffc45",
+    "committed_sha256": "c6c1f567e48a326554ca178fa03029e4662d0097589929093e98d71c9415fc54",
+    "fresh_sha256": "c6c1f567e48a326554ca178fa03029e4662d0097589929093e98d71c9415fc54",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c3_paths.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c3_paths.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation3/evidence/SERIAL_PATHS_EXACT.json",
+    "checker_sha256": "0f66e73b0d2971b147543a00052dc92df75c37be0df871380ee2a30e1686df94",
+    "committed_sha256": "726d9644f880c878bae56a52e0a806e6016bab00f7ab16fb735a2ca60211cf87",
+    "fresh_sha256": "726d9644f880c878bae56a52e0a806e6016bab00f7ab16fb735a2ca60211cf87",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/independent124_c4_support.py",
+      "--receipt",
+      "/tmp/session125-receipts/independent124_c4_support.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation4/evidence/SUPPORT_EXACT.json",
+    "checker_sha256": "9fe3083becd75a01b922b4d6790cc9848f00fba6052c0045c8c3537c740585dd",
+    "committed_sha256": "94cc5d07fdd43286c59424bcd7ad5d09aa48c9773ac5defb784eaf09e87b0312",
+    "fresh_sha256": "94cc5d07fdd43286c59424bcd7ad5d09aa48c9773ac5defb784eaf09e87b0312",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c4_support_arrows.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c4_support_arrows.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation4/evidence/ARROW_SUPPORT_EXACT.json",
+    "checker_sha256": "0b9085d61a79f3a90e4e2a0b5f90b1063747f96637e2b25eb099ae4b79980fc8",
+    "committed_sha256": "e050a45f283c8c6aed5c90b992dbfd60f0f0e85fbbf7273b9447856b58f83d00",
+    "fresh_sha256": "e050a45f283c8c6aed5c90b992dbfd60f0f0e85fbbf7273b9447856b58f83d00",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c4_local_blocks.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c4_local_blocks.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation4/evidence/SINGLE_BLOCKS_EXACT.json",
+    "checker_sha256": "a582c7e9dbeda529bca3acdca7da3343bafe964e3c182a433baf0118aa4e6dcf",
+    "committed_sha256": "1e65ea5613dc5eeb318ffd2289d2a2a0ffe08821fe1846bd496b0ab873e3420f",
+    "fresh_sha256": "1e65ea5613dc5eeb318ffd2289d2a2a0ffe08821fe1846bd496b0ab873e3420f",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c4_straight.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c4_straight.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation4/evidence/STRAIGHT_JETS_EXACT.json",
+    "checker_sha256": "c2bc7f10fbc06d67527af85b5419d7863a15bdc129e27f86d303e05fd7cbdd83",
+    "committed_sha256": "92be67cc91896271860b5c0c07d94bcb4529fa3455bafe4c9b4ad08387e6386d",
+    "fresh_sha256": "92be67cc91896271860b5c0c07d94bcb4529fa3455bafe4c9b4ad08387e6386d",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c4_observability.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c4_observability.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation4/evidence/OBSERVABILITY_EXACT.json",
+    "checker_sha256": "70933915a3c12d38499794756c96cb382df865cbd6846756618f20f04e9d8bc7",
+    "committed_sha256": "912b9b62d4f64de75f237c6063cad7f6c36c8bd2fcef810b31fbad3bfa4066b5",
+    "fresh_sha256": "912b9b62d4f64de75f237c6063cad7f6c36c8bd2fcef810b31fbad3bfa4066b5",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c4_joint_blocks.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c4_joint_blocks.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation4/evidence/JOINT_BLOCKS_EXACT.json",
+    "checker_sha256": "02f024ab337761a885ffd1517c149355c3fb5fe5065d2e311118f4f50c385b58",
+    "committed_sha256": "c1534140146a585a6dc3a5bde56004cad8597f124f0da58ff1b78baedf59feef",
+    "fresh_sha256": "c1534140146a585a6dc3a5bde56004cad8597f124f0da58ff1b78baedf59feef",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c4_fock_edge.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c4_fock_edge.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation4/evidence/FOCK_EDGE_EXACT.json",
+    "checker_sha256": "4840e7ae61ad7604f00d5ff57480774c8c25779e51b50983902b06ee145ca18f",
+    "committed_sha256": "52ab9637cdfb14dc0c84d0db083a8e91e52763fd5061c9768db4cfb64bffd8f1",
+    "fresh_sha256": "52ab9637cdfb14dc0c84d0db083a8e91e52763fd5061c9768db4cfb64bffd8f1",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/independent124_c5_extensions.py",
+      "--receipt",
+      "/tmp/session125-receipts/independent124_c5_extensions.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation5/evidence/EXTENSION_EXACT.json",
+    "checker_sha256": "6b8d987ef57d01a013578e01d7c714124411f817f6ddf1026f7cc5ccb7cacb64",
+    "committed_sha256": "a7bd16c3030a0b5b35657b1bb59a53bc0259d8a33bdcb5e5ff299169c96bb867",
+    "fresh_sha256": "a7bd16c3030a0b5b35657b1bb59a53bc0259d8a33bdcb5e5ff299169c96bb867",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c5_diagram.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c5_diagram.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation5/evidence/DIAGRAM_EXACT.json",
+    "checker_sha256": "7fd40c0ce6c3e175b6dc3b3e55fb66faeed38e326166fc75b4a59a1ec8826b76",
+    "committed_sha256": "9ad52c667b5bc959a2af87a320e5b66c720396653476f03be3316a8649ed874e",
+    "fresh_sha256": "9ad52c667b5bc959a2af87a320e5b66c720396653476f03be3316a8649ed874e",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c5_forks.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c5_forks.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation5/evidence/FORK_EXACT.json",
+    "checker_sha256": "8b0871c08faa7f9b091461466d81e3ef782739d77e505de7a13ec65375c40576",
+    "committed_sha256": "02bdf40a9718e49cd5e637967a5d7c937500685f084e169ebb3fbf425d5fbfc2",
+    "fresh_sha256": "02bdf40a9718e49cd5e637967a5d7c937500685f084e169ebb3fbf425d5fbfc2",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c5_radials.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c5_radials.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation5/evidence/FINITE_RADIAL_EXACT.json",
+    "checker_sha256": "5c0903f1472b37efb6f89be274ebcb37549aaefc871dae28735c55cca1dffa9e",
+    "committed_sha256": "0b3ddf1990066ab9d641fc88c164b57c4851d87d4318d2c57239b2efb5e9a4dd",
+    "fresh_sha256": "0b3ddf1990066ab9d641fc88c164b57c4851d87d4318d2c57239b2efb5e9a4dd",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c5_stabilizers.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c5_stabilizers.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation5/evidence/STABILIZER_EXACT.json",
+    "checker_sha256": "a8fd37d289eba96bfac277ced1b6350f80daf2eecedae7b073ac44d852585d7b",
+    "committed_sha256": "e7afd70630f8bcbd540263a6cd075ac93d515c5c6941f3aab17ae2d4af24df68",
+    "fresh_sha256": "e7afd70630f8bcbd540263a6cd075ac93d515c5c6941f3aab17ae2d4af24df68",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c6_mixture.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c6_mixture.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation6/evidence/MIXTURE_EXACT.json",
+    "checker_sha256": "62b476c2a24d68d40880d8c541ccc7c32976c0ba0eb242483437d03cf5beeead",
+    "committed_sha256": "8547bcb485a9f24d75d9adfc14f19de5dc057a9a887c20c7734ec629c3d301c4",
+    "fresh_sha256": "8547bcb485a9f24d75d9adfc14f19de5dc057a9a887c20c7734ec629c3d301c4",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c6_isotropy.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c6_isotropy.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation6/evidence/ISOTROPY_EXACT.json",
+    "checker_sha256": "dc770dab9550c5402951247447b2ecd0a61e7d4c3b931f55112077ec891b294f",
+    "committed_sha256": "37cde95dba2a56629dc281d741ff7ade1512f8069ff0cf2bb9333d5d18884154",
+    "fresh_sha256": "37cde95dba2a56629dc281d741ff7ade1512f8069ff0cf2bb9333d5d18884154",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c7_calibration.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c7_calibration.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation7/evidence/CALIBRATION_EXACT.json",
+    "checker_sha256": "0fd9bb56426800edaf99beee588d9d3d79f9f9498ccdb09cde22bdb0ead38f25",
+    "committed_sha256": "f0a4ecc96db3ac737657f4ad5b0c79e5e214500587837363008e7df80222309d",
+    "fresh_sha256": "f0a4ecc96db3ac737657f4ad5b0c79e5e214500587837363008e7df80222309d",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c7_square.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c7_square.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation7/evidence/SQUARE_EXACT.json",
+    "checker_sha256": "71c2836de072d5d2b992ee911ae7fc20570b60ee683666689ec17434658f0fd2",
+    "committed_sha256": "94b90bc3163c8222e9f5d1280f5228bdf476d7785b233a96dc795768554cb086",
+    "fresh_sha256": "94b90bc3163c8222e9f5d1280f5228bdf476d7785b233a96dc795768554cb086",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  },
+  {
+    "epoch": "a36bf3ccf0e7d33ea67dfb9e75defa6d4d9e7b17",
+    "command": [
+      "/opt/cos/kernel/bin/python3",
+      "-u",
+      "tools/session124/verify124_c7_tangent_prototype.py",
+      "--receipt",
+      "/tmp/session125-receipts/verify124_c7_tangent_prototype.json"
+    ],
+    "exit": 0,
+    "scope": "docs/audit/session124/continuation7/evidence/TANGENT_PROTOTYPE_EXACT.json",
+    "checker_sha256": "c880d3ee1de8c8561fd60dae4af5edf21af95cefa09ca15477e5c75caa2f7e60",
+    "committed_sha256": "3b457c0b4765e94fd855ed2fd4e69870677b22d72443854b4ebc8735bf8c79f8",
+    "fresh_sha256": "3b457c0b4765e94fd855ed2fd4e69870677b22d72443854b4ebc8735bf8c79f8",
+    "cmp_exit": 0,
+    "byte_flip_rejected": true
+  }
+]

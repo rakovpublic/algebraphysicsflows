@@ -30,6 +30,7 @@ import mathematics.jordan.Session124ComparatorMixture;
 import mathematics.jordan.Session124IndependentIsotropy;
 import mathematics.jordan.Session124EndpointCalibration;
 import mathematics.jordan.Session124ComparatorJetSquare;
+import mathematics.jordan.Session125ConstrainedJetSquare;
 import mathematics.jordan.Session124SourceDiagram;
 import mathematics.jordan.Session124DiagramReduction;
 import mathematics.jordan.Session124ResetCommonCarrier;
@@ -120,6 +121,8 @@ public final class CCDRSession120Operations {
   public final Algebra<Session124EndpointCalibration.Result> endpointCalibrations;
   public final Algebra<Session124ComparatorJetSquare.Request> comparatorJetSquareInputs;
   public final Algebra<Session124ComparatorJetSquare.Result> comparatorJetSquares;
+  public final Algebra<Session125ConstrainedJetSquare.Request> constrainedJetSquareInputs;
+  public final Algebra<Session125ConstrainedJetSquare.Result> constrainedJetSquares;
   public final Algebra<Session124SourceDiagram.Request> sourceJetDiagramInputs;
   public final Algebra<Session124SourceDiagram.Result> sourceJetDiagrams;
   public final Algebra<Session124DiagramReduction.Request> sourceJetReductionInputs;
@@ -258,6 +261,9 @@ public final class CCDRSession120Operations {
    comparatorJetSquareInputs=owner.carrier("ComparatorJetSquareInputS124C7",Session124ComparatorJetSquare.Request.class,"Actual common chart and coordinate deletion with explicit derivative",x->x!=null&&x.valid());
    comparatorJetSquares=owner.carrier("ComparatorJetSquareS124C7",Session124ComparatorJetSquare.Result.class,"Conditional relative lift and obstruction for a supplied jet square",x->x!=null&&x.valid());
    owner.unary("comparator-jet-square-s124-c7",comparatorJetSquareInputs,comparatorJetSquares,true,Session124ComparatorJetSquare::construct);
+   constrainedJetSquareInputs=owner.carrier("ConstrainedJetSquareInputS125",Session125ConstrainedJetSquare.Request.class,"Identical declared affine reset and chart parents with a supplied coarse tangent derivative",x->x!=null&&x.valid());
+   constrainedJetSquares=owner.carrier("ConstrainedJetSquareS125",Session125ConstrainedJetSquare.Result.class,"Exact conditional constraint-tangent square and obstruction",x->x!=null&&x.valid());
+   owner.unary("constrained-jet-square-s125",constrainedJetSquareInputs,constrainedJetSquares,true,Session125ConstrainedJetSquare::construct);
    sourceJetDiagramInputs=owner.carrier("SourceJetDiagramInputS124C5",Session124SourceDiagram.Request.class,"Explicit object and arrow list with actual parents, and exact selected domain",x->x!=null&&x.valid());
    sourceJetDiagrams=owner.carrier("SourceJetDiagramS124C5",Session124SourceDiagram.Result.class,"Compatible-section space and object marginals, not a physical section",x->x!=null&&x.valid());
    owner.unary("source-jet-diagram-s124-c5",sourceJetDiagramInputs,sourceJetDiagrams,true,Session124SourceDiagram::construct);

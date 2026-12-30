@@ -17,7 +17,9 @@ final class Session86Base {
 
     // ------------------------------------------------------------------ canonical subspaces
     /** A subspace of Q(i)^n with its reduced row echelon basis (canonical). */
-    static final class Sp { final int n; final RationalComplex[][] b; final String key; Sp(int n, RationalComplex[][] b) { this.n = n; this.b = b; this.key = n + ":" + Arrays.deepToString(b); }
+    static final class Sp implements java.io.Serializable {
+        private static final long serialVersionUID = 1L;
+        final int n; final RationalComplex[][] b; final String key; Sp(int n, RationalComplex[][] b) { this.n = n; this.b = b; this.key = n + ":" + Arrays.deepToString(b); }
         int dim() { return b.length; } List<RationalComplex[]> vecs() { return Arrays.asList(b); }
         @Override public boolean equals(Object o) { return o instanceof Sp && ((Sp) o).key.equals(key); } @Override public int hashCode() { return key.hashCode(); } }
     static Sp span(int n, List<RationalComplex[]> v) { if (v.isEmpty()) return new Sp(n, new RationalComplex[0][]); RationalComplex[][] m = new RationalComplex[v.size()][]; for (int i = 0; i < m.length; i++) { need(v.get(i).length == n, "vector length"); m[i] = v.get(i).clone(); }
