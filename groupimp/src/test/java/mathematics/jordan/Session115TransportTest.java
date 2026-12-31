@@ -35,12 +35,18 @@ public class Session115TransportTest {
    assertTrue(Qi.equal(Qi.mul(a.target.fock(),a.adaptedSpin()),Qi.mul(a.spin(),a.source.fock())));
    assertTrue(Qi.equal(Qi.mul(a.nativeSpin(),a.source.nativeFock()),Qi.mul(a.target.nativeFock(),a.adaptedSpin())));
    assertTrue(Qi.equal(Qi.mul(a.target.centralSpin(),a.spin()),Qi.mul(a.spin(),a.source.centralSpin())));
-   for(int k=0;k<6;k++)assertTrue(Qi.equal(Qi.mul(a.inverseSectors().get(k),a.sectors().get(k)),Qi.identity(a.source.branches.get(k).dimension)));
+   List<RationalComplex[][]> covectors=a.covectorSectors();
+   for(int k=0;k<6;k++){
+    assertTrue(Qi.equal(Qi.mul(a.inverseSectors().get(k),a.sectors().get(k)),Qi.identity(a.source.branches.get(k).dimension)));
+    assertTrue(Qi.equal(covectors.get(k),Qi.transpose(a.inverseSectors().get(k))));
+   }
   }
  }
  @Test public void bNoncommutingOrderedCompositionAndInverseHistory(){
   composite=run(m.localCarrierDescent.session115.compositionInputs,new Session115PairTransport.CompositionRequest(first,second),"source-pair-composition-s115",Session115PairTransport.Composition.class);
   assertFalse(Qi.equal(Qi.mul(first.spin(),second.spin()),composite.spin()));
+  List<RationalComplex[][]> left=first.covectorSectors(),right=second.covectorSectors(),both=composite.covectorSectors();
+  for(int k=0;k<both.size();k++)assertTrue(Qi.equal(both.get(k),Qi.mul(right.get(k),left.get(k))));
   Session111SourceReduction.Result back=reduction(new Session111SourceReduction.Request(second.parents.sourceArrow,Arrays.asList(new Session111SourceReduction.Step(4,6,Rational.of(-1,2)),new Session111SourceReduction.Step(0,4,Rational.of(-1,3)))));
   inverse=arrow(second.target,back);
   closed=run(m.localCarrierDescent.session115.compositionInputs,new Session115PairTransport.CompositionRequest(second,inverse),"source-pair-composition-s115",Session115PairTransport.Composition.class);

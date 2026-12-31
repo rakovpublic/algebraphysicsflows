@@ -1,0 +1,41 @@
+{
+  "mode": "overlay; inherited original rows, references and historical pointers remain in immutable inputs",
+  "source_ledger": "docs/audit/session120/SESSION120_TASK_LEDGER.json",
+  "source_ledger_sha256": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1",
+  "base_queue": "docs/audit/session127/TASK_QUEUE_RUN.json",
+  "base_queue_sha256": "b48d73dab2fd58df84ab9d450272154934a48408f77e9510693792225127301d",
+  "recovery_overlay": "docs/audit/session127/RECOVERY_QUEUE_OVERLAY.json",
+  "recovery_overlay_sha256": "ee5e9d66185b70a269096aa14cf744b1e6d467c0b3de303537e48278b59fa6a4",
+  "original_rows": 4096,
+  "historical_records_replayed": 99,
+  "inherited_references_separate": 2207,
+  "new_original_rows_individually_classified": 0,
+  "previously_classified_original_rows_updated": 1,
+  "total_original_rows_individually_classified": 7,
+  "remaining_original_rows_untriaged": 4089,
+  "original_closed": 0,
+  "new_delta": [
+    {
+      "source_pointer": "/initial_obligations/2002",
+      "id": "T13542",
+      "original_row": {
+        "id": "T13542",
+        "program": "S32.P05",
+        "target": "compare geometric occupancy and area criteria at scope",
+        "stream_scope": "Resolve the actual A1flag,folded direction and internal right-action identification without spending an unrelated Lorentz factor.",
+        "clause": {
+          "clause": "III",
+          "meaning": "Required comparisons",
+          "contract": "Prove actual source/gauge/frame/J/line/boundary/operator-domain/semilinear compatibility and composition required by the target, with correct parents, endpoints and variance. If a comparison is not indispensable, justify that exact scope; do not invent an arrow or framework."
+        },
+        "status": "NOT_EXECUTED_NO_COMPLETION_CLAIM",
+        "new_proof_references": [],
+        "full_actual_source_obligation_discharged": false,
+        "residual": "No new execution of this specific original clause is claimed"
+      },
+      "triage": "BLOCKED_MISSING_NATIVE_EVENT_TO_MARKING_MAP",
+      "evidence": "DERIVATION.md",
+      "crosswalk": "T15749 scopes the comparison only; event/axis-to-marked A1 and physical right-action requirements remain unproved"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# T15751 — determinant-line covectors on the actual S115 pair arrows
+
+**Scope:** T13545-II (theorem) and T13546-III (comparisons) receive scoped results only. T13544-I still lacks an authenticated source-to-equipped algebra/primal map; T15747 still lacks the native event producer. Nothing is identified with a physical Standard Model field or native physical right action.
+
+## Exact theorem
+
+On the already supplied S115 pair history, the invertible creator arrow `U` preserves the ordered splitting `E⊕N`, of ranks `2,3`, and the actual even pair sector `X_ab=Λ^a E⊗Λ^b N`, where `a+b` is even. The complementary sector `Y_ab=Λ^(2−a) E⊗Λ^(3−b) N` is **odd** in rank five. Wedge pairs `X_ab×Y_ab` perfectly into `det(E⊕N)`. In the ordered monomial coordinates, its matrix `H` is a signed permutation: each monomial has exactly one disjoint complement and the entry is the sign of the combined ordering. This holds also in degree zero and complementary top degree; the zero covector maps to zero. There is no metric, Hermitian conjugation, or signature requirement for this bilinear duality.
+
+Let `M` be the actual even-sector matrix, `C` the complementary exterior matrix of the same `U`, and `d=det(U)`. Naturality of wedge gives `Mᵀ H C=d H`. Since `H Hᵀ=I` and `d≠0`, this gives exactly
+
+```
+D = d⁻¹ H C Hᵀ = M⁻ᵀ .
+```
+
+The evaluation law `Mᵀ D=I` uniquely characterizes the forward covector transport. Equivalently, the canonical representation of the dual is the complementary sector **tensored with the inverse determinant line**, not the bare odd sector. The bare complement with these coordinate volume choices gives the dual precisely when the determinant character in those coordinates is `1`; that is not a physical premise or an adopted trivialization. For a singular creator map, these inverse-determinant formulas are not defined; the original wedge naturality still holds, and ordinary covector pullback `Mᵀ` remains defined in the reverse direction without invertibility. No rejected singular comparator is a physical countermodel.
+
+For actual consecutive arrows the forward dual composes in the **same** path order, `D₂D₁`, because `(M₂M₁)⁻ᵀ=M₂⁻ᵀM₁⁻ᵀ`. Reverse-direction pullback instead uses the transposes in reverse path order. If the second arrow is `η₂`-semilinear, the correct forward composite is `D₂ η₂(D₁)`, by applying `η₂` to the preceding evaluation square. Exterior minors and `det` commute with the entrywise embedding. This last algebraic statement is conditional and does not add a covector carrier to the existing S115 semilinear suite.
+
+## Parent and endpoint trace
+
+- `CCDRSession115Operations` already registers `source-pair-arrow-s115` and `source-pair-composition-s115`; the typed nodes return the existing `Session115PairTransport.Arrow` and `.Composition`. Their result objects now expose `covectorSectors()`; no new algebra or fake source parent was introduced. The source/target branch list, actual creator matrix and actual transported sectors come from those receipts. Each result checks the wedge-derived covector against the actual branch evaluation, and the composition checks the identical-middle-parent ordered squares. It creates fresh matrices on every accessor call.
+- `Session112SourceAlgebra.ArrowRequest` requires the actual preceding flag identity. Its matrix acts on the **annihilator** frame and checks metric, star, `E/N` and determinant lines. S115's `creatorFrame` is the `sigma`-conjugate of its own annihilator frame. For one identical compact-real ambient arrow on identical flag endpoints, uniqueness of coordinates gives the conjugate creator matrix; this does not allow separately constructed flags to be replaced by equal arrays. The Java output uses only the actual S115 creator/sector data; it does not require an independently forged S112 arrow.
+- `Session115EquippedPairTail` checks the actual supplied frame and a distinct, conjugate `J`-bookkeeping sector: the partner inclusion squares use `conj(adaptedSpin)`. A bilinear covector transform is an inverse transpose, **not** entrywise conjugation in arbitrary frames. For a primal metric isometry `A† G_t A=G_s` the two coordinate transports can be compared by `A⁻ᵀ = G_tᵀ conj(A) (G_sᵀ)⁻¹`. This is metric-dependent and is not a substitute for the absent equivariant identification of source operators with the equipped opposite action. In particular the auxiliary odd complement above is not asserted to be the equipped `J` partner; no Lorentz factor is used.
+- `Session115SemilinearTail` checks actual previous tail/suite and source/target field-parent identity, uses existing semilinear maps, and distinguishes canonical and equipped carriers. It supplies neither event-to-marking identity nor the missing algebra/primal map from T15750. The scalar-extension formula above is not a new registered physical arrow.
+
+The independent checker derives signed complements and minors without Java flags and compares against all archived S115 arrow and composite matrices. Its declared adversaries remove the determinant inverse, erase wedge signs, reverse path order, and omit a demonstrative field automorphism. The Java tests separately check arbitrary nonunitary input, singular and mixed input rejection, malformed parity, wrong sector data, and (through the existing registered path when the integration run completes) actual parent-bound covector compositions.
+
+## Disposition
+
+T13545-II: scoped exact theorem, original condition blocked by the native source/identity clauses. T13546-III: scoped parent-bound transported-pair comparisons and conditional scalar/metric formulas; the physical source-gauge/frame/J and operator-domain comparison is still absent. Both original rows stay open. Next bounded target: T13547-IV (`/initial_obligations/2007`), tracing whether the actual equipped source and dual arrows have a bridge on the same physical object; distinguish failure of a candidate α/P from physical independence. Do not add an unadopted determinant-one, phase, family or native selection premise.

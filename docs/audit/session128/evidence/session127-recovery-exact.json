@@ -1,0 +1,67 @@
+{
+  "scope": "DECLARED moving window; not a CCDR or RVM solution",
+  "cases": [
+    {
+      "speed": "1/4",
+      "initial_entropy": "1/2",
+      "total_entropy": "2",
+      "outward_boundary_rate": "1/2",
+      "first_hit": "1"
+    },
+    {
+      "speed": "1/8",
+      "initial_entropy": "1/2",
+      "total_entropy": "2",
+      "outward_boundary_rate": "1/4",
+      "first_hit": "2"
+    }
+  ],
+  "stagnant_rejected": true,
+  "box_comparison": {
+    "scope": "DECLARED positive orthogonal boxes",
+    "comparisons": 11976,
+    "witnesses": {
+      "(1, 2, 4)": {
+        "scale_invariant": [
+          0,
+          2
+        ],
+        "literal": [
+          0
+        ]
+      },
+      "(1, 2, 5)": {
+        "scale_invariant": [
+          2
+        ],
+        "literal": [
+          0
+        ]
+      },
+      "(1, 1, 1)": {
+        "scale_invariant": [
+          0,
+          1,
+          2
+        ],
+        "literal": [
+          0,
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "crosswalk": {
+    "T13540": "/initial_obligations/2000",
+    "T13541": "/initial_obligations/2001",
+    "T13542": "/initial_obligations/2002",
+    "T13552": "/initial_obligations/2012"
+  },
+  "recovery_triage_counts": {
+    "BLOCKED_DEPENDENCY": 2,
+    "BLOCKED_MISSING_SOURCE_EQUATION": 5,
+    "NOT_YET_TRIAGED": 4089
+  },
+  "original_closures": 0
+}

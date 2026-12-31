@@ -1,0 +1,17 @@
+{
+  "inherited_ledger": "docs/audit/session127/TASK_LEDGER.json",
+  "session_updates": [
+    {
+      "id": "T15747",
+      "status": "OPEN_NATIVE_PRODUCER; CONDITIONAL_RECLOCK_RESULT_VERIFIED",
+      "evidence": "DERIVATION.md#t15747-remains-open-a-clock-law-is-not-just-an-event-ordering"
+    },
+    {
+      "id": "T15749",
+      "status": "VERIFIED_SCOPED_COMPARISON_NOT_NATIVE",
+      "original_id": "T13542",
+      "evidence": "DERIVATION.md#t15749--t13542-iii-raw-marking-is-not-the-orthogonalized-marking"
+    }
+  ],
+  "next_unused_continuation_id": "T15750"
+}

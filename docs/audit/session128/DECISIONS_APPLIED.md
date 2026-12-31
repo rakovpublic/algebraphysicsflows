@@ -1,0 +1,3 @@
+# Decisions applied
+
+No new author decision adopted or proposed as adopted. Carry forward the tracked S120 execution register and the S127 decision record. In particular, AD-224 least occupancy remains governing; AD-225/226 do not license native reset rank or execution; AD-227 keeps the fixed atlas; AD-237 disallows promoting a metric/tensor without provenance. Neither re-clocking a declared curve nor preserving an orthogonalized pencil mark supplies a physical selector. P7 fixed atlas remains `UNREPAIRED 15:0 / DNT`, fixed `(A,J)` AD-150 remains unaltered, AD-229 induction and completed-S-only equipment elimination remain unproved. No result changes P6 (frozen), Stream T, or the STRICT/SPLIT_ALL distinction.

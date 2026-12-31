@@ -1,0 +1,3 @@
+# Recovery record
+
+Read `RUN_STATE.json`, `RUN_CHECKPOINT.md`, the immutable prompt and `START_CONTEXT_MANIFEST.json`. Check the base code tree and compare module trees before reusing test evidence. The checkout temporarily became inaccessible during parallel work; the onset and duration were not measured independently. After return, the S127 recovery commit, tree, fetched head, and absence of tracked modifications were revalidated. The pre-existing untracked JVM attach markers were left untouched. The initial full Maven run produced no terminal receipt and was not credited. Do not continue an allegedly active background reasoning job: none was running when packaged. Resume the exact investigation in `HANDOFF.md` as a new bounded continuation if needed.

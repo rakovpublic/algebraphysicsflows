@@ -1,0 +1,25 @@
+{
+  "inherited": "docs/audit/session127/DEPENDENCIES.json",
+  "edges": [
+    {
+      "upstream": "T15747 actual local balance/clock",
+      "downstream": "native event admission",
+      "why": "source-trigger cut explicitly requires a native state-to-balance projection"
+    },
+    {
+      "upstream": "native event and actual addressed reset/leaf",
+      "downstream": "T13542-III event-to-marked A1 comparison",
+      "why": "required source and target must share an authenticated event/edge map; declared axis is inadmissible"
+    },
+    {
+      "upstream": "marked A1 comparison and actual source arrow",
+      "downstream": "native right-action transport",
+      "why": "inspected declared dual action and equipped J-conjugate action do not themselves share an authenticated event parent"
+    }
+  ],
+  "next": {
+    "id": "T13544",
+    "pointer": "/initial_obligations/2004",
+    "substep": "Trace the specified internal right-action construction through Session112SourceAlgebra and compare its actual parent, anti-representation convention and endpoint with Session94Spectral. Audit the scoped construction without assuming it is a native event arrow."
+  }
+}

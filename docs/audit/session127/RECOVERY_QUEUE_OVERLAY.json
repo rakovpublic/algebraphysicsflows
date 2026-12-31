@@ -1,0 +1,24 @@
+{
+  "base_queue": "docs/audit/session127/TASK_QUEUE_RUN.json",
+  "base_sha256": "b48d73dab2fd58df84ab9d450272154934a48408f77e9510693792225127301d",
+  "run_id": "SESSION127-20261230T221241Z",
+  "original_rows": 4096,
+  "inherited_references_separate": 2207,
+  "original_closed": 0,
+  "original_source_status_counts_unchanged": true,
+  "effective_triage_counts": {
+    "BLOCKED_DEPENDENCY": 2,
+    "BLOCKED_MISSING_SOURCE_EQUATION": 5,
+    "NOT_YET_TRIAGED": 4089
+  },
+  "original_triage_delta": {
+    "T13540": {"source_pointer": "/initial_obligations/2000", "triage_status": "BLOCKED_MISSING_SOURCE_EQUATION", "related": "T15748", "residual": "The declared box construction is not an actual source occupancy/area construction for the marked A1flag. The native weighting/window is absent."},
+    "T13541": {"source_pointer": "/initial_obligations/2001", "triage_status": "BLOCKED_MISSING_SOURCE_EQUATION", "related": "T15748", "residual": "The endpoint theorem is complete on declared boxes, not for the full actual source target."},
+    "T13542": {"source_pointer": "/initial_obligations/2002", "triage_status": "BLOCKED_DEPENDENCY", "related": "T15748", "residual": "No compatible map from a source-selected axis to the marked A1flag and internal right action. The next scoped provenance check can proceed without claiming the original contract."}
+  },
+  "continuation_updates": {
+    "T15747": "SOURCE_AUDIT_OPEN; RVM/CDT bounded search and moving-boundary control verified, source-native balance not located.",
+    "T15748": "VERIFIED_SCOPED_DECLARED_COMPARATOR; exact endpoint theorem for the box area score; not an original closure."
+  },
+  "next_unused_continuation_id": "T15749"
+}

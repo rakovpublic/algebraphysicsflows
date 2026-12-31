@@ -1,0 +1,73 @@
+{
+  "status": "BOUNDED_CONTINUATION_NOT_16_HOUR_COMPLETE",
+  "original_run_id": "SESSION128-20261231T100515Z",
+  "original_deadline_utc": "2027-01-01T02:05:15Z",
+  "same_turn_continuity": false,
+  "unattended_run_active": false,
+  "first_clock_this_turn": "2026-12-31T10:51:36+00:00",
+  "checkpoint_utc": "2026-12-31T10:57:22+00:00",
+  "elapsed_seconds_from_first_observation": 346,
+  "independently_timed_active_seconds": null,
+  "mount_outage_seconds": null,
+  "public_head": "8fb47f7076646066ee80703988c39f6dc3367fe8",
+  "input_commit": "dd600fb333c42a57b506882d312910e093a1c17b",
+  "scope": "T15751; supplied pair dual transport, not physical identification",
+  "maven": {
+    "final_focused": {
+      "exit": 0,
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "integration_earlier": {
+      "exit": 0,
+      "tests": 4,
+      "not_additive": true
+    },
+    "initial_focused_negative_harness": {
+      "exit": 1,
+      "cause": "Expected IllegalArgumentException instead of established MathFailure"
+    },
+    "full": {
+      "exit": 124,
+      "status": "TIMED_OUT_NO_SUITE_RESULT",
+      "harness": "pre-correction negative fixture; same production code"
+    },
+    "testjson": {
+      "exit": 0,
+      "status": "NO_TESTS"
+    }
+  },
+  "ci": "NOT_RUN",
+  "lean": "NOT_RUN",
+  "native_local_balance": "OPEN_T15747",
+  "native_right_action": "NOT_DERIVED",
+  "physical_standard_model": "NOT_DERIVED",
+  "original_closed": 0,
+  "premises_adopted": [],
+  "push": "NOT_PERFORMED",
+  "next_task": "T13547-IV",
+  "input_sha256": {
+    "groupimp/src/main/java/mathematics/jordan/Session115PairTransport.java": "3c1f55124c295d2d4428d2438db8e7c54f8a918f1ee9d51273422835517b0d7f",
+    "groupimp/src/test/java/mathematics/jordan/Session115TransportTest.java": "a428d5a7fc18be10c23c33f277df6dff17662380327dc6e97d342dcafc998460",
+    "groupimp/src/test/java/mathematics/jordan/Session128OppositeSectorTest.java": "14ac20e305504b0643f0941dc92a3db7caf09ff70817e880b9362bc897163360",
+    "groupimp/pom.xml": "e0560be5f49a71dadcab74ca5ea6662723a8239ac40dcc721b0b5cda0e95da00",
+    "testjson/pom.xml": "9ec87d6ea994ef9b5f92abf80c8b1975f3707fcbfc85f86935a96a523b4444f9",
+    "docs/audit/session128/RUN_STATE.json": "ac29de6a6072d7d7a53f6c766d32756f52c98e0c38305dc455f2e8820df05e8f",
+    "docs/audit/session128/MASTER_PROMPT_ORIGINAL.md": "9791f46d9fb9f2c53cabd2bb86d01c0e1d7537a01f356799fbfe8dae751df1c1",
+    "docs/audit/session120/SESSION120_TASK_LEDGER.json": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1",
+    "docs/audit/session115/C0/S115_MAPS.json": "7bf8e21300256884eb282505127931d791f37e104c3901c1705b675c74082319",
+    "tools/verify_session128_covectors.py": "5933b9e56a7057a78fb5a40d6818df2bd2864c308dcc173c2952b56576f7a943"
+  },
+  "receipt_sha256": {
+    "covectors-fresh.json": "ef8c20fba4a47e44437408d07e79556d074383450870a327578572537782a4ad",
+    "covectors-historical.json": "ef8c20fba4a47e44437408d07e79556d074383450870a327578572537782a4ad",
+    "final-focused.log": "6d0657eccc1526f174014f7a824b6c567c5a8c054a5bd710b3ae806c7b00eaa7",
+    "full.log": "3a3387fdf4123c4170b6a1bd0a31a077a00a6ef5d8779c270ee6fd9e1ab79823",
+    "integration.log": "fff91732a848027ca9cb5233ce545f28c21c7656a0e8270990cd82b5db7848db",
+    "right-action-replay.json": "ada18fb8e7a8ca517c5185774938b46fee3cb368427af22c35b4346c00567651",
+    "testjson.log": "6341c0dcdd1ecfc3e663797a88fa29d1214120a09bfcb3216e5f62c6632ba62c",
+    "toolchain.log": "4619745594d4cd336bfe6cf243fc6c4adc6556b24d345b1c02095c52dfea4339"
+  }
+}

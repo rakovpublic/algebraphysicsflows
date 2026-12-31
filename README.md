@@ -99,10 +99,11 @@
 ```bash
 bash tools/bootstrap-java.sh  # checksum-pinned Temurin17.0.21.1+2 and Maven3.9.11
 source tools/java-env.sh      # sets JAVA_HOME and PATH explicitly
-mvn -B -f groupimp/pom.xml -DargLine=-Xmx2g clean verify
+mvn -B -ntp -f groupimp/pom.xml -DargLine=-Xmx2g clean verify
+mvn -B -ntp -f testjson/pom.xml clean test
 ```
 
-The source ZIP includes the bootstrap, source patch, verified built JAR and evidence, not downloaded JDK/Maven binaries. Default executable runtime location is `/tmp/ccdr-java-toolchain`; override CCDR_TOOLCHAIN_HOME if needed. Network access is needed only to provision missing tools/dependencies. Java8 bytecode target is retained; runtime testing used JDK17. Historical scientific completion claims in older reports are explicitly withdrawn/superseded by the current NOT COMPLETE synthesis.
+Both modules require JDK 17 or newer to build and compile against the Java 17 standard library (`--release 17`, class-file major version 61); Java 8 and 11 runtimes are no longer supported. The second module has no tests at this revision. The bootstrap's default toolchain location is `/tmp/ccdr-java-toolchain`; override `CCDR_TOOLCHAIN_HOME` if needed. Network access is needed to provision missing tools or Maven dependencies. Historical scientific completion claims in older reports are explicitly withdrawn/superseded by the current NOT COMPLETE synthesis.
 
 This framework designed for math modelling and analysis. It's based on group theory (https://en.wikipedia.org/wiki/Group_theory) and my expirience with big data tools. You can read about key concepts and how to use in manual.
 

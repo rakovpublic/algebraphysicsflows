@@ -1,0 +1,142 @@
+{
+  "base_head": "40bb60c1d18b0a7d7ece6ee7e60bcd0b67718012",
+  "base_tree": "adb1f0c21123cd26ed27ba9b2d2e8c4f70d34716",
+  "remote_head": "8fb47f7076646066ee80703988c39f6dc3367fe8",
+  "remote_tree": "2ab059c8d039f0cdcb07c1e30d977382fe7a8f01",
+  "merge_base": "8fb47f7076646066ee80703988c39f6dc3367fe8",
+  "branch": "ccdr-derivation-audit",
+  "ahead": 42,
+  "behind": 0,
+  "tracked_changes_at_start": [],
+  "preexisting_untracked": [
+    "groupimp/.attach_pid13668",
+    "groupimp/.attach_pid13705"
+  ],
+  "prompt_sha256": "9791f46d9fb9f2c53cabd2bb86d01c0e1d7537a01f356799fbfe8dae751df1c1",
+  "module_trees": {
+    "groupimp": "f84cddbd1a8b15b0ad202db52fa40d87ea71cc56",
+    "testjson": "f300739f113c66105598a86cee24774d6c54cc59"
+  },
+  "sources": {
+    "docs/audit/session120/SESSION120_TASK_LEDGER.json": {
+      "sha256": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1",
+      "git_blob": "fc6af411ec5cb4c548b4f713b8c4f4de75d62c8f"
+    },
+    "docs/audit/session120/SESSION120_SOURCE_PACKET.md": {
+      "sha256": "28c35b958bee8204876c526a6ce33791668b9ac97e70a37cf5182631b49b5c7f",
+      "git_blob": "190b8a86afae7094105de9dc792fadfdaf9550b5"
+    },
+    "docs/audit/session120/AUTHOR_DECISIONS_S120_EXECUTION.json": {
+      "sha256": "327625d895e68fb4e86de3b2bf6d4a77ab3fc812482bbc73b9865e1983391f11",
+      "git_blob": "3adc71dec71b189b106830055fc284068c4261e5"
+    },
+    "docs/audit/session127/TASK_QUEUE_RUN.json": {
+      "sha256": "b48d73dab2fd58df84ab9d450272154934a48408f77e9510693792225127301d",
+      "git_blob": "b4533c5ac4b923ed747b3af0351cd729839b8673"
+    },
+    "docs/audit/session127/RECOVERY_QUEUE_OVERLAY.json": {
+      "sha256": "ee5e9d66185b70a269096aa14cf744b1e6d467c0b3de303537e48278b59fa6a4",
+      "git_blob": "a717b91a0e8fbc2d3ac6ab82e9d2adc4b9d53323"
+    },
+    "docs/audit/session127/RUN_STATE.json": {
+      "sha256": "ecb4dfbf6c104000d6d0bdb569a9e910967954803d9852999788e3cf03691e78",
+      "git_blob": "212fc55677620081d22d7d02ede444d6e447b19b"
+    },
+    "docs/audit/session127/HANDOFF.md": {
+      "sha256": "50b621dbe6694e97a049d8763527e81d4128608331cbee72eb465a7ef75f6e07",
+      "git_blob": "8d43d2538466b615a751c7b8c86215e12c2cc874"
+    },
+    "docs/audit/session127/DERIVATION.md": {
+      "sha256": "1225590dd53ce19b026f3d2fc3093f62aada175a648f435342ce1d187d515e66",
+      "git_blob": "8126f2950b413f7176ed3b725914d1a3e56bc570"
+    },
+    "docs/audit/session127/COMPACTION_RECOVERY.md": {
+      "sha256": "f5e002dbb98fddfeb053d48092b4fd485269b23ec5e241b99cdd021762fb51e6",
+      "git_blob": "6dc778a9edb5b23d92e9f5eaf17b1d9110ce66e4"
+    },
+    "docs/audit/session127/CONTINUATION_T15747_RECOVERY.md": {
+      "sha256": "947d73535c4e91d0641d50daa2c5eabe961d97f04beb90dadcfb6de126c59bd1",
+      "git_blob": "26682c0c13f1c726fa378e0c4a5e44bfd4dde5b4"
+    },
+    "docs/audit/session127/T15748_OCCUPANCY_AREA.md": {
+      "sha256": "7f4f57010efddbbf9447d3875fde370490064915e97155933f6b4c54d3a318e7",
+      "git_blob": "21785d0a32ee512c03eb4a863beb2f753ebe5570"
+    },
+    "docs/audit/session127/DEPENDENCIES.json": {
+      "sha256": "90bde0b69cfc245e5f8d3068a16d858753430d96608e395e7cc2fe499e8e4fbe",
+      "git_blob": "46cb29f6771e8ba88671f9e7d94d53d1083df20e"
+    },
+    "docs/audit/session127/VERIFICATION_RESUMED.md": {
+      "sha256": "1e326d91645747f452c6cafbda1e1aaaef53157387a1589665f1bd98392abbb0",
+      "git_blob": "d6d4e16b7fe7006ff8b2f7584f87a1f758b91f9a"
+    },
+    "groupimp/src/main/java/mathematics/topology/SourceMechanismCertificate.java": {
+      "sha256": "d073f71eac737bd20d552f6f6b7783b7e3c08d0eaaf36c0553783050538de4a4",
+      "git_blob": "bdfe589e9c4faf8b0ef68e9ed2db865db5b602c1"
+    },
+    "groupimp/src/main/java/mathematics/topology/TriggerCascadeAdmission.java": {
+      "sha256": "2ee9ff9d233ea638d7e46c0d31eee6db96965bb1a2f966903087f066d17521c2",
+      "git_blob": "3a1348be6fd0b795ce057b7853bc0de5b28a2306"
+    },
+    "groupimp/src/main/java/mathematics/jordan/Session89Local.java": {
+      "sha256": "b88ba2d682d686ef2ff4fa469a28de8f23de67c034f12422e4fdd264a0b510ad",
+      "git_blob": "ba49eab0671fae68f12b011d74b84a2ebcea5879"
+    },
+    "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java": {
+      "sha256": "bba1dea16fa8b35acf31142e97ef1b147cd2803f76b1a8092e4ba33f93452309",
+      "git_blob": "8b07cbeb3af5e99fb59ce87da45a472391320263"
+    },
+    "groupimp/src/main/java/mathematics/jordan/Session112SourceAlgebra.java": {
+      "sha256": "5431c6da410a35bda4d892a683e845793a7875962c08ab2dc150eeb500519138",
+      "git_blob": "04309cd7277018b5466b11f29cbbb071bfb52a2f"
+    },
+    "groupimp/src/main/java/mathematics/jordan/Session94Spectral.java": {
+      "sha256": "bbbebf61881f0904dcc96c1d90059fb0448f5f7c02d88d25fffb52ea021dde85",
+      "git_blob": "745595819119c2247665bd0207c09323f0114073"
+    },
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": {
+      "sha256": "9b0362d83f99812fafbff61debde0cf139193d42096ed4a1c7696e2b1c3572de",
+      "git_blob": "9eb18faf1f6347684bc058d1a75e5c5b775468e9"
+    },
+    "groupimp/src/main/java/algebra/concrete/CCDRSession112Operations.java": {
+      "sha256": "3a32061f14f46aa72c421e176fbdeb9aca4b012c0c91db81c56603397b5b6c63",
+      "git_blob": "27cac0a3f6c08963c689ce7d0a25b275b151376a"
+    },
+    "groupimp/src/main/java/algebra/concrete/EquivariantLocalCarrierDescentAlgebra.java": {
+      "sha256": "7541b17b14970b429b36c61a9a45770ba91a227da916c1ef3649db4171668f12",
+      "git_blob": "67e79baecf48a307b88748a7a2b0f6558990ca50"
+    },
+    "groupimp/src/main/java/algebra/concrete/NativeLocalDynamicsAlgebra.java": {
+      "sha256": "bdd73fa4f4b16fc3327a71eda8cb323dc6e9a2624924bf2e3be4d8a105eb230d",
+      "git_blob": "d5a3478d5e068d41d8b436d5112e1038457b5e6c"
+    },
+    "groupimp/src/main/java/algebra/concrete/NativeResetDifferentialAlgebra.java": {
+      "sha256": "0780238d57300e474829e19860c715abbfe340a85700d7313ebee791beef9c03",
+      "git_blob": "f57a068f5ec1b8f60d3dfcd8003e884222b8edb2"
+    },
+    "groupimp/src/main/java/algebra/concrete/CompactificationCascadeAlgebra.java": {
+      "sha256": "a41419d58175e4fab91187b0b4794d190a496c0948bf65fd4e7bfba5e08a196a",
+      "git_blob": "1a834e260c94c8bad9387881a0315217404479da"
+    },
+    "groupimp/pom.xml": {
+      "sha256": "223a1de906702eac352841d2a3984dcf4f14729511d2266d93002af897a04342",
+      "git_blob": "eec9291c9b77d14125935a9bdcbc80b37009e9cc"
+    },
+    "testjson/pom.xml": {
+      "sha256": "c9934e9c62c2085eae740ee49357f78a50a535b9855ef1ffdc0bbeef235f8008",
+      "git_blob": "d87c7ff6ee0ac12c56d69966f06f96c5aeda8c66"
+    },
+    "tools/java-env.sh": {
+      "sha256": "2b7651be70023ea80097bad5168fd0630f70a70fffcdfab1cb94ac4a5f852eba",
+      "git_blob": "54f0ffe6b87ea84aeaee9c0e329b6f320b39ff36"
+    },
+    "tools/verify_session127.py": {
+      "sha256": "2c5294d03fbd984ec115862618c5ca35bf06002437aed6a1addb1e9b9951ffa4",
+      "git_blob": "b8e50f7a6c2ec4dd8d75233b60d8f1f6631384f7"
+    },
+    "tools/verify_session127_recovery.py": {
+      "sha256": "f3ce272347db91f897445a75dbb1956f4ca31de3dee06b0e67f51f901926db96",
+      "git_blob": "21f387480a7a10ebedfa5b0357f691d5dbff03c5"
+    }
+  }
+}

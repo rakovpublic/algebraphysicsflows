@@ -8,13 +8,19 @@
     <artifactId>groupimp</artifactId>
     <version>1.0-SNAPSHOT</version>
     <properties>
-        <maven.compiler.source>1.8</maven.compiler.source>
-        <maven.compiler.target>1.8</maven.compiler.target>
+        <maven.compiler.release>17</maven.compiler.release>
         <!-- The v2 wrapper supplies its private build path; ordinary external builds retain target/. -->
         <s101.build.directory>${project.basedir}/target</s101.build.directory>
     </properties>
     <build>
         <directory>${s101.build.directory}</directory>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.13.0</version>
+            </plugin>
+        </plugins>
     </build>
     <dependencies>
         <dependency>
@@ -27,11 +33,6 @@
             <groupId>org.apache.logging.log4j</groupId>
             <artifactId>log4j-api</artifactId>
             <version>2.17.1</version>
-        </dependency>
-        <dependency>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-compiler-plugin</artifactId>
-            <version>3.8.1</version>
         </dependency>
         <dependency>
             <groupId>org.apache.logging.log4j</groupId>

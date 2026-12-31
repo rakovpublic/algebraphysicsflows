@@ -29,7 +29,8 @@
       "status": "BLOCKED_DEPENDENCY",
       "producer": "NativeLocalDynamics.source-trigger-selection-audit",
       "missing": "source-derived measure, entropy/content evolution, flux/window and local time; forward invariant domain and first-hit premises",
-      "T15747": "Reviewed source gives a density integral, a spacetime integration element and an order sign, but no joint producer. Even a known total entropy history with nonnegative production and zero flux does not select subwindow history in the declared control."
+      "T15747": "Reviewed source gives a density integral, a spacetime integration element and an order sign, but no joint producer. Even a known total entropy history with nonnegative production and zero flux does not select subwindow history in the declared control.",
+      "T15747_recovery": "The reviewed bulk RVM and CDT edges do not bind the actual I3 clock, measure, local entropy balance and addressed window. A separate exact control keeps the full local entropy balance and initial window fixed but varies outward boundary speed. No dependency is unblocked; see CONTINUATION_T15747_RECOVERY.md."
     },
     {
       "stage": "local_selection",
@@ -82,6 +83,11 @@
       "missing": "marked carrier/gauge group and charges, chirality/matter, history/families, Higgs/interactions, anomaly and Lorentz/continuum structure"
     }
   ],
+  "recovery_frontier": {
+    "T15748": "Exact endpoint comparison proved for area scores on declared boxes; no native occupancy, axis choice, or A1flag/right-action compatibility. See T15748_OCCUPANCY_AREA.md.",
+    "next_scoped_comparison": "T13542-III, /initial_obligations/2002: trace actual event axis/line parent against the registered P7 A1 candidate and locate or exclude an existing source-marking map.",
+    "T13552": "Still blocked upstream; no actual coupled-fold intertwiner supplied."
+  },
   "separate_P7_gates": {
     "fixed_atlas": "UNREPAIRED 15:0 / DNT",
     "AD150": "Original fixed-A,J n>0 bound preserved; equipment not eliminated",

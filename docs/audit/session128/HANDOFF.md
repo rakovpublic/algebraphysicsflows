@@ -1,0 +1,7 @@
+# Session 128 handoff — incomplete, not running unattended
+
+- **T15747 remains open.** The locus of the native source blocker is still the same-parent state-to-balance/window/clock map. Reopen specific candidates only with a source equation or a typed parent supplying more than order, extents, an energy-exchange row or a conditional formula.
+- **T15749 verified only at the declared scope; T13542-III remains blocked.** Do not conflate raw and orthogonalized marks, or infer physical right-action transport from the dual-coordinate calculation.
+- **Next exact independent task:** open T13544 at `docs/audit/session120/SESSION120_TASK_LEDGER.json#/initial_obligations/2004`; inspect the `Session112SourceAlgebra.Result.right` and `Session94Spectral` `Jπ(b)*J⁻¹` producers and operation registrations. Trace the candidate map on actual parent identity, action order, and endpoint transport before testing any equality. Prioritize this over adding a declared event adapter.
+- The first clean full Maven invocation lacked a terminal receipt after mount recovery. See `VERIFICATION.md` for the second attempt and normal/Java-8 API focused outcomes. Do not infer Java 8 runtime support from class-file major 52. No Java production sources or Maven POMs changed.
+- The platform did not offer a verified persistent 16-hour reasoning turn or automatic resumer. Starting a new turn cannot retroactively satisfy the one-turn requirement. Preserve the original prompt hash and separate S127 clock.

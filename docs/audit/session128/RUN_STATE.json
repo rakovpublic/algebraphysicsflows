@@ -1,0 +1,83 @@
+{
+  "session": 128,
+  "run_id": "SESSION128-20261231T100515Z",
+  "run_started_at_utc": "2026-12-31T10:05:15Z",
+  "run_started_at_local": "2026-12-31T10:05:15+00:00",
+  "launch_clock_note": "First host UTC clock observation during launch checks; monotonic origin not captured.",
+  "run_deadline_at_utc": "2027-01-01T02:05:15Z",
+  "checkpoint_utc": "2026-12-31T10:18:34Z",
+  "required_wall_clock_seconds": 57600,
+  "wall_clock_elapsed_seconds_at_checkpoint": 799,
+  "research_active_seconds_independently_credited": 0,
+  "research_active_seconds_note": "Not independently segmented; zero is an auditable lower bound, not a claim of no work.",
+  "mount_outage_seconds": null,
+  "mount_outage_note": "Observed; exact duration not independently measured.",
+  "same_chat_turn_required": true,
+  "requested_16h_completed": false,
+  "run_status": "INCOMPLETE_PLATFORM_CONTINUATION_UNAVAILABLE",
+  "terminal": false,
+  "continuation_required": true,
+  "unattended_reasoning_active": false,
+  "repository": "rakovpublic/algebraphysicsflows",
+  "branch": "ccdr-derivation-audit",
+  "starting_local_head": "40bb60c1d18b0a7d7ece6ee7e60bcd0b67718012",
+  "starting_remote_head": "8fb47f7076646066ee80703988c39f6dc3367fe8",
+  "verified_code_tree": "adb1f0c21123cd26ed27ba9b2d2e8c4f70d34716",
+  "module_trees": {
+    "groupimp": "f84cddbd1a8b15b0ad202db52fa40d87ea71cc56",
+    "testjson": "f300739f113c66105598a86cee24774d6c54cc59"
+  },
+  "last_fully_verified_implementation_task_id": "T15746 (declared scope; inherited record)",
+  "last_scoped_verified_task_id": "T15749",
+  "in_progress_task_id": "T15747",
+  "next_ready_original_id": "T13544",
+  "physical_standard_model": "NOT_DERIVED",
+  "prompt_sha256": "9791f46d9fb9f2c53cabd2bb86d01c0e1d7537a01f356799fbfe8dae751df1c1",
+  "manifest_sha256": "5c4ca2d5e91eb72ad76411202ce7c49298251c42848e0088af4f24451f05ab53",
+  "maven": {
+    "focused": {
+      "status": "PASS",
+      "exit": 0,
+      "tests": 73,
+      "failures": 0,
+      "errors": 0,
+      "skips": 0
+    },
+    "java8_api": {
+      "status": "COMPILE_FAILURE",
+      "exit": 1,
+      "diagnostics": 59,
+      "source_files": 29
+    },
+    "java8_runtime": "NOT_RUN",
+    "major": 52,
+    "full_initial": {
+      "status": "NO_TERMINAL_RESULT",
+      "exit": null
+    },
+    "full_bounded": {
+      "status": "TIMED_OUT_NO_FULL_SUITE_RESULT",
+      "wrapper_exit": 124
+    },
+    "testjson": {
+      "status": "NO_TESTS",
+      "exit": 0
+    }
+  },
+  "ci": "CI_NOT_RUN",
+  "lean": "LEAN_NOT_RUN",
+  "push": "NOT_PERFORMED",
+  "evidence_sha256": {
+    "SOURCE_TRACE.txt": "95585e5a0347d94f9ab4ad7b3b42c045686b206feb7b3320be48798f699b3219",
+    "groupimp-focused-normal.log": "d4dfa9e50dd998cb08a6c3b5b8765bcf52e04bd7b2ad852d62654a913bb64be6",
+    "groupimp-full-bounded.log": "4553f3e786f98bd0b0bd7d105efb1f2f7455847c64d6600152be5c7d62bba708",
+    "groupimp-full-initial.log": "7ede7d866dd52b9bddc31e630497fe8b0093ef33dfb9720a0f56277087fe6d7a",
+    "groupimp-java8-api.log": "c03ee9aa7b678e0027bbc293e62b09513a365c53b3a2dcc4edf143c27aedd04e",
+    "groupimp-java8-initial-plugin-error.log": "4ec2bffeed7e85d3e5b752d287d95da3ff753c82dedd6edd16b1fcbc494a4500",
+    "session127-exact.json": "52103ab8baae4020539db1fe9585b439d482d3a9b89c7ba6dbf335f5913e7a67",
+    "session127-recovery-exact.json": "0c1943e5ff7ba80f267098201a4de8489aef68055b325c60b27ceb761111784b",
+    "session128-exact.json": "62af53c0fa071ce31d707586f557cfa44561e2190ee8f159508226c48f2aa07c",
+    "testjson.log": "19374cb5fcdea657292ea85f6100ca82a08bcf4060a5a16bc26b252835ae192d",
+    "toolchain.log": "554ab93485aee0586c48a89bda1acdbae8d1d11e597049682258dc3d0dbe37cc"
+  }
+}

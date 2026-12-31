@@ -68,6 +68,10 @@ public final class Session115PairTransport {
   public RationalComplex[][] adaptedSpin(){return Qi.copy(adaptedSpin);}public RationalComplex[][] nativeSpin(){return Qi.copy(nativeSpin);}
   public List<RationalComplex[][]> sectors(){return Session107Operator.copy(sectors);}
   public List<RationalComplex[][]> inverseSectors(){return Session107Operator.copy(inverseSectors);}
+  /** Forward transport of covectors on the actual even sectors, constructed via
+   * complementary exterior powers and the inverse determinant-line character.
+   * This is not the equipped J partner or a source-native right action. */
+  public List<RationalComplex[][]> covectorSectors(){return covectors(creatorCoordinates,source.branches,sectors);}
   /** Conjugates an actual factor action, without declaring it physically gauged. */
   public RationalComplex[][] transportAction(RationalComplex[][] a,RationalComplex[][] b){
    Session107TensorLaws.shape(a,2,2);Session107TensorLaws.shape(b,3,3);
@@ -79,6 +83,40 @@ public final class Session115PairTransport {
   }
  }
  public static Arrow construct(Request q){need(q!=null&&q.valid(),"actual parent-bound pair transport request");return new Arrow(q);}
+ private static List<RationalComplex[][]> covectors(RationalComplex[][] u,List<Session114SourcePairStandardModel.Branch> branches,List<RationalComplex[][]> forward){
+  List<RationalComplex[][]> dual=new ArrayList<>();
+  for(int k=0;k<branches.size();k++){
+   Session114SourcePairStandardModel.Branch b=branches.get(k);
+   dual.add(complementaryCovector(u,b.eDegree,b.nDegree,forward.get(k)));
+  }
+  return Collections.unmodifiableList(dual);
+ }
+ /** In E-before-N mask coordinates, H pairs a monomial with its wedge complement.
+  * If M is the even-sector arrow and C the complementary odd-sector arrow,
+  * then M^t H C = det(u) H; det(u)^-1 H C H^t is the forward dual. */
+ static RationalComplex[][] complementaryCovector(RationalComplex[][] u,int e,int n,RationalComplex[][] forward){
+  Session107TensorLaws.shape(u,5,5);
+  need(e>=0&&e<=2&&n>=0&&n<=3&&((e+n)&1)==0,"actual even exterior bidegree");
+  for(int i=0;i<5;i++)for(int j=0;j<5;j++)if((i<2)!=(j<2))need(Qi.isZero(u[i][j]),"E/N splitting for complementary covectors");
+  RationalComplex det=Session88Clifford.det(u);
+  need(!Qi.isZero(det),"invertible creator arrow for determinant-line dualization");
+  List<Integer> left=new ArrayList<>(),right=Session112SourceAlgebra.masks(5,5-e-n),positions=new ArrayList<>();
+  for(int mask:Session84Base.EVEN)if(Integer.bitCount(mask&3)==e&&Integer.bitCount(mask>>2)==n)left.add(mask);
+  for(int j=0;j<right.size();j++)if(Integer.bitCount(right.get(j)&3)==2-e&&Integer.bitCount(right.get(j)>>2)==3-n)positions.add(j);
+  int dim=left.size();Session107TensorLaws.shape(forward,dim,dim);
+  need(positions.size()==dim,"perfect complementary exterior pairing");
+  RationalComplex[][] wedge=Qi.zero(dim,dim),odd=Qi.zero(dim,dim),full=Session112SourceAlgebra.exterior(u,5-e-n);
+  for(int i=0;i<dim;i++)for(int j=0;j<dim;j++){
+   int a=left.get(i),b=right.get(positions.get(j));
+   if((a&b)==0){int inversions=0;for(int bit=0;bit<5;bit++)if((a&(1<<bit))!=0)inversions+=Integer.bitCount(b&((1<<bit)-1));wedge[i][j]=Qi.of((inversions&1)==0?1:-1,0);}
+   odd[i][j]=full[positions.get(i)][positions.get(j)];
+  }
+  RationalComplex[][] wt=Qi.transpose(wedge);
+  need(Qi.equal(Qi.mul(wedge,wt),Qi.identity(dim)),"nondegenerate signed complement identification");
+  RationalComplex[][] dual=Qi.scale(Qi.mul(wedge,Qi.mul(odd,wt)),Qi.ONE.divide(det));
+  need(Qi.equal(Qi.mul(Qi.transpose(forward),dual),Qi.identity(dim)),"actual sector/determinant-line covector evaluation square");
+  return dual;
+ }
  public static final class CompositionRequest implements java.io.Serializable {
   public final Arrow first,second;
   public CompositionRequest(Arrow a,Arrow b){need(a!=null&&a.valid()&&b!=null&&b.valid()&&a.target==b.source,"identical actual middle pair, not coordinate equality");first=a;second=b;}
@@ -109,6 +147,11 @@ public final class Session115PairTransport {
   public RationalComplex[][] spin(){return Qi.copy(spin);}public RationalMatrix vector(){return vector;}
   public RationalComplex[][] creatorCoordinates(){return Qi.copy(creatorCoordinates);}public RationalComplex[][] adaptedSpin(){return Qi.copy(adaptedSpin);}
   public List<RationalComplex[][]> sectors(){return Session107Operator.copy(sectors);}
+  public List<RationalComplex[][]> covectorSectors(){
+   List<RationalComplex[][]> a=parents.first.covectorSectors(),b=parents.second.covectorSectors(),out=covectors(creatorCoordinates,parents.first.source.branches,sectors);
+   for(int k=0;k<out.size();k++)need(Qi.equal(out.get(k),Qi.mul(b.get(k),a.get(k))),"ordered covector composition on the actual middle pair");
+   return out;
+  }
  }
  public static Composition compose(CompositionRequest q){need(q!=null&&q.valid(),"actual composable pair comparisons");return new Composition(q);}
 }

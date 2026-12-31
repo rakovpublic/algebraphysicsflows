@@ -1,0 +1,14 @@
+# Session 127 recovery supervisor (local adapter)
+
+This adapter has been fault-tested with a fake worker only. It is not installed as a service. The Academia Co-scientist sandbox exposed no supported local reasoning CLI or unattended model-restart facility. `tmux` does not supply a reasoning process or guarantee sandbox persistence. The status remains `UNAVAILABLE_FOR_AUTONOMOUS_AGENT_RESTART`.
+
+For a compatible Unix host, an operator must supply a documented, authorized **reasoning-agent adapter** as a JSON array of command arguments, with an absolute executable path as its first item. Use a single canonical, private `--control` directory for this run, on storage independent of the checkout mount. The lock excludes competing supervisor launches sharing that directory; it is not a distributed lock and does not exclude direct edits or supervisors pointed at another control directory. The worker reads `CCDR_RECOVERY_PROMPT`, `CCDR_STATE`, `CCDR_HANDOFF`, `CCDR_REPO`, `CCDR_RUN_ID`, `CCDR_INVOCATION_ID` and `CCDR_STATE_SHA256`; it must honor the checkpoint protocol and preserve the run identity. The adapter is responsible for any supported model session/resume ID. Review and authorize any external data transfer before installing a provider adapter; this code performs none itself.
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -v -s tools/session127_supervisor
+python3 tools/session127_supervisor/supervise.py --repo . \
+  --control "$HOME/.local/state/ccdr-session127" --worker-argv /operator/worker.json \
+  --verifier-argv /operator/final-verifier.json
+```
+
+Use the host's supported service facility **only after** a non-production end-to-end real-agent restart test. Observe `events.jsonl`, `last_valid_state.json`, and per-invocation logs in the control directory. SIGINT/SIGTERM for an operator-requested stop terminate the worker group; they do not mark the research run complete. Worker crashes and timeouts restart from the last valid checkpoint. A malformed checkpoint on an available mount fails closed: inspect the log and retained validated snapshot, reconcile it with the append-only activity log, and recover manually rather than allowing the controller to roll back production state automatically. Mount loss or replacement triggers process-group termination at the next poll and revalidation before another block; this is not a sandbox, so the worker must also avoid writing to an unavailable or replaced mount and must keep its subprocesses in its process group. A service restart after supervisor-level host failure must be supplied by the host. The controller does not audit or award active work. A `COMPLETE` marker needs both clocks, terminal flags, and a successful independent final verifier authorized by the operator; no production final verifier was installed or exercised here.

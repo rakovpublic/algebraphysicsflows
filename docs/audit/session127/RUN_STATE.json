@@ -4,10 +4,10 @@
   "required_active_work_seconds": 57600,
   "active_work_seconds_completed": 0,
   "active_work_seconds_remaining": 57600,
-  "wall_clock_elapsed_seconds": 5603,
+  "wall_clock_elapsed_seconds": 41784,
   "mount_outage_seconds": null,
   "context_recovery_seconds": null,
-  "last_clock_checkpoint_utc": "2026-12-30T23:46:04.881078+00:00",
+  "last_clock_checkpoint_utc": "2026-12-31T09:49:05Z",
   "active_accounting_method": "Only independently time-verified active seconds can be credited. Mixed tool/model/idle wall time was not independently segmented; zero credited is a conservative lower bound, not a claim that no work occurred.",
   "requested_16h_completed": false,
   "uninterrupted_run_guaranteed": false,
@@ -79,13 +79,17 @@
   "run_id_note": "Recovered identifier keyed to the preserved original launch time; prior state did not store a run_id.",
   "run_deadline_at_utc": "2026-12-31T14:12:41Z",
   "verified_active_work_seconds": 0,
-  "wall_elapsed_seconds": 5603,
+  "wall_elapsed_seconds": 41784,
   "master_prompt_path": "docs/audit/session127/MASTER_PROMPT_ORIGINAL.md",
   "master_prompt_sha256": "827d1310b784879778ecb165d75ee365bd1e36dcd85203ce2f1535a9bbb2d697",
   "controlling_addenda": [
     {
       "path": "docs/audit/session127/CONTROLLING_ADDENDUM_BEHAVIOUR_FIXED.md",
       "sha256": "4dea56085663ebd48ef13a194cc416406a1560c610439892bca91342d4ab26c9"
+    },
+    {
+      "path": "docs/audit/session127/SESSION127_RECOVERY_MASTER_PROMPT_16H_SUPERVISED_CONTINUATION.md",
+      "sha256": "efe14cd9832b60b0935f758d79cf88d8a82bd470fe8d048b985695a8b503c449"
     }
   ],
   "resume_base": "50074217d83c6a651b31cf99e5fb22bee33d2413",
@@ -98,8 +102,77 @@
   "continuation_required": true,
   "supervisor_status": "UNAVAILABLE_FOR_AUTONOMOUS_AGENT_RESTART",
   "active_log_entries": 0,
-  "in_progress_substep": "Trace actual clock-to-slice/window mappings and whether a source state supplies local flux, entropy production and boundary motion.",
-  "last_scoped_verified_task_id": "T15747",
+  "in_progress_substep": "T15747 source balance remains open after scoped RVM/CDT and moving-window cut. Next scoped comparison: T13542-III source-marking provenance from actual I3 event axis to registered Session112 LocalAction/A1flag and right action.",
+  "last_scoped_verified_task_id": "T15748",
   "queue_sha256": "b48d73dab2fd58df84ab9d450272154934a48408f77e9510693792225127301d",
-  "exact_receipt_sha256": "5bd42b498d48b69aeec2dea45553c14181315e14b26c61c2f3842edba0d599fe"
+  "exact_receipt_sha256": "5bd42b498d48b69aeec2dea45553c14181315e14b26c61c2f3842edba0d599fe",
+  "effective_completion_not_before_utc": "2027-01-01T01:49:05Z",
+  "interruption_intervals": [
+    {
+      "start_utc": null,
+      "end_utc": null,
+      "duration_seconds": null,
+      "note": "Historical continuity interrupted; exact mount and reasoning-worker endpoints are not independently evidenced. No interval credit inferred."
+    }
+  ],
+  "recovery_checkpoint": {
+    "previous_state_git_object": "3cb32d55802901af5dcb056f942599a7f1ab86f3",
+    "previous_state_sha256": "847c4383b2046b1772b668f7c777fd1c0e9c3b9703c7bff99ad535f4de22a91c",
+    "remote_head": "8fb47f7076646066ee80703988c39f6dc3367fe8",
+    "last_implementation_head_before_state_commit": "a76df1322c364a06362b18417016e18a45c86a93",
+    "tracked_tree_before_state_commit": "e093bd686e6d338492dafdc2fbe301101c371843",
+    "groupimp_tree": "f84cddbd1a8b15b0ad202db52fa40d87ea71cc56",
+    "testjson_tree": "f300739f113c66105598a86cee24774d6c54cc59",
+    "mount_status": "AVAILABLE_AT_CHECKPOINT",
+    "supervisor_mode": "UNIX_ADAPTER_FAKE_WORKER_ONLY",
+    "supervisor_active": false,
+    "real_worker_restart_verified": false,
+    "supervisor_tests_passed": 8,
+    "active_accounting": "No independently admissible activity intervals; no credit.",
+    "java": "Temurin 17.0.21.1+2",
+    "maven": "3.9.11",
+    "java_class_major": 52,
+    "maven_focused": {
+      "result": "PASS",
+      "exit": 0,
+      "reports": 4,
+      "tests": 73,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "maven_full": {
+      "result": "INTERRUPTED_NO_FULL_RESULT",
+      "wrapper_exit": 143,
+      "reports": 0,
+      "last_test_class": "algebra.concrete.Session97AdapterHashTest",
+      "diagnostic": "RUNNABLE exact rational bracket calculation; no completed class report; not a test failure or pass."
+    },
+    "testjson": {
+      "result": "EXIT_0_NO_TESTS",
+      "exit": 0
+    },
+    "ci": "CI_NOT_RUN",
+    "lean": "LEAN_NOT_RUN",
+    "exact_prior_replay_sha256": "5bd42b498d48b69aeec2dea45553c14181315e14b26c61c2f3842edba0d599fe",
+    "exact_recovery_replay_sha256": "0c1943e5ff7ba80f267098201a4de8489aef68055b325c60b27ceb761111784b",
+    "queue_overlay_sha256": "ee5e9d66185b70a269096aa14cf744b1e6d467c0b3de303537e48278b59fa6a4",
+    "scope_evidence_sha256": {
+      "CONTINUATION_T15747_RECOVERY.md": "947d73535c4e91d0641d50daa2c5eabe961d97f04beb90dadcfb6de126c59bd1",
+      "T15748_OCCUPANCY_AREA.md": "7f4f57010efddbbf9447d3875fde370490064915e97155933f6b4c54d3a318e7",
+      "HANDOFF.md": "50b621dbe6694e97a049d8763527e81d4128608331cbee72eb465a7ef75f6e07",
+      "DEPENDENCIES.json": "90bde0b69cfc245e5f8d3068a16d858753430d96608e395e7cc2fe499e8e4fbe"
+    },
+    "scratch_log_hashes": {
+      "staged-focused.log": "f69d11463eb00ee4c494e085d09a2f9bb46cfc5220593d588181f60ec54a01f3",
+      "staged-full.log": "0e610b7bcf2f6353d68b6b506a19a49786d6fcd39fb074be9a9ecebc7b5a693a",
+      "full-thread.log": "c396eaedfceac39453dbe9221a9aeb8063ecf0649dd60344158897f6b387b0a4",
+      "testjson-direct.log": "fe8f94e2c340271c483ce040359d17a40bf9954b581a2f63d22712404103f9d7",
+      "supervisor-tests.log": "8eedb866083b9e0d9955ba1a3b162cdc6f0d43df49cb112c687d9d5df8a8944a"
+    },
+    "next_ready": [
+      "T13542-III scoped marking trace",
+      "Independent ready queue review after source-marking cut"
+    ]
+  }
 }

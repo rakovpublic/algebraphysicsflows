@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Source this file: source tools/java-env.sh
-# JDK17 runtime, Java8 bytecode target; Maven remains authoritative.
+# JDK 17 runtime and Java 17 release target; Maven remains authoritative.
 export CCDR_TOOLCHAIN_HOME="${CCDR_TOOLCHAIN_HOME:-/tmp/ccdr-java-toolchain}"
 if [[ -x "$CCDR_TOOLCHAIN_HOME/jdk/bin/java" && -x "$CCDR_TOOLCHAIN_HOME/maven/bin/mvn" ]]; then
   export JAVA_HOME="$CCDR_TOOLCHAIN_HOME/jdk"
