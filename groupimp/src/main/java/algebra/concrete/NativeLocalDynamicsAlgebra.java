@@ -19,6 +19,8 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
     public final Algebra<DeclaredWindowMomentBalance.WeightedClockSquare> weightedClockSquares;
     public final Algebra<DeclaredWindowMomentBalance.SpatialAffineRequest> spatialAffineInputs;
     public final Algebra<DeclaredWindowMomentBalance.SpatialAffineSquare> spatialAffineSquares;
+    public final Algebra<DeclaredWindowMomentBalance.UniformMarginalRequest> uniformMarginalInputs;
+    public final Algebra<DeclaredWindowMomentBalance.UniformMarginalComparison> uniformMarginals;
     private final Algebra<ObservableIdentifiabilityCertificate.BalanceInput> balanceInputs;
     private final Algebra<ObservableIdentifiabilityCertificate.Balance> balances;
     private final Algebra<ObservableIdentifiabilityCertificate.Request> observableInputs;
@@ -98,6 +100,11 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
         spatialAffineSquares=carrier("DeclaredWindowSpatialAffineS132",DeclaredWindowMomentBalance.SpatialAffineSquare.class,
                 "Exact measure, flux, moving endpoints and moment covariance under the supplied chart",x->x!=null&&x.valid());
         unary("declared-window-spatial-affine-s132",spatialAffineInputs,spatialAffineSquares,true,DeclaredWindowMomentBalance::compareSpatialAffine);
+        uniformMarginalInputs=carrier("DeclaredUniformMarginalInputS132",DeclaredWindowMomentBalance.UniformMarginalRequest.class,
+                "Independent declared weighted window and box refinement with explicit axis chart",x->x!=null&&x.valid());
+        uniformMarginals=carrier("DeclaredUniformMarginalS132",DeclaredWindowMomentBalance.UniformMarginalComparison.class,
+                "Static extent, raw moment and polynomial density comparisons; no provenance transfer",x->x!=null&&x.valid());
+        unary("declared-uniform-marginal-s132",uniformMarginalInputs,uniformMarginals,true,DeclaredWindowMomentBalance::compareUniformMarginal);
         laws=carrier("LocalUpdateLawInput",UpdateLaw.class,"Source-law evidence or declared comparator translation",x->x!=null&&x.isValid());
         requests=carrier("LocalTransitionInput",LocalTransitionRequest.class,"Local pre-state, law, parameter and linear constraints",x->x!=null&&x.isValid());
         spectralInputs=carrier("SpatialSpectralInput",SpectralFlagRequest.class,"Explicit spatial metric, covariant tensor and cut",x->x!=null&&x.isValid());

@@ -62,6 +62,8 @@ public final class OccupancySelectionTheory {
         public final List<BigInteger> minimumSingleAxisCutsForStrictSelection;
         public final String scope = "DECLARED_UNIFORM_PIECE_MOMENT_ONLY; no source window, native OP19 selector or event";
         private final Rational[][] coarse, refined, withinCellMoment, betweenCellMoment, globalNormalized;
+        private final Rational[] extents;
+        private final int[] partitions;
         private UniformRefinement(Rational[] lengths, Rational rho, int[] counts) {
             int n = lengths.length;
             if (n < 2 || counts.length != n || rho == null || rho.signum() <= 0) throw MathFailure.invalid("positive homogeneous box with at least two axes and matching refinement counts");
@@ -70,7 +72,9 @@ public final class OccupancySelectionTheory {
                 if (lengths[i] == null || lengths[i].signum() <= 0 || counts[i] <= 0) throw MathFailure.invalid("positive extents and refinement counts");
                 refinedLengths[i] = lengths[i].divide(Rational.of(counts[i]));
             }
-            content = rho.multiply(volume(lengths));
+            extents = lengths.clone();
+            partitions = counts.clone();
+            content = rho.multiply(volume(extents));
             boundaryArea = boxArea(lengths);
             // Each cell has the same normalized tensor. Its mass is not reused once per cell.
             coarse = SymmetricTensorSelection.add(SymmetricTensorSelection.zero(n,n),mhat(0,lengths),content);
@@ -106,6 +110,10 @@ public final class OccupancySelectionTheory {
             for (int i = 0; i < m.length; i++) if (min.equals(m[i][i])) axes.add(i);
             return List.copyOf(axes);
         }
+        public int dimension() { return extents.length; }
+        public Rational extent(int axis) { return extents[axis]; }
+        public int partitions(int axis) { return partitions[axis]; }
+        public Rational pooledAxisMoment(int axis) { return withinCellMoment[axis][axis].add(betweenCellMoment[axis][axis]); }
         public Rational[][] coarseTensor() { return SymmetricTensorSelection.copy(coarse); }
         public Rational[][] refinedTensor() { return SymmetricTensorSelection.copy(refined); }
         public Rational[][] withinCellMoment() { return SymmetricTensorSelection.copy(withinCellMoment); }
@@ -113,7 +121,8 @@ public final class OccupancySelectionTheory {
         /** Separate comparison: keep the original window, pool raw moments, then normalize once. */
         public Rational[][] globallyNormalizedTensor() { return SymmetricTensorSelection.copy(globalNormalized); }
         public boolean valid() {
-            return content.signum() > 0 && boundaryArea.signum() > 0
+            return extents != null && partitions != null && extents.length == partitions.length
+                    && content.signum() > 0 && boundaryArea.signum() > 0
                     && SymmetricTensorSelection.trace(coarse).equals(content) && SymmetricTensorSelection.trace(refined).equals(content)
                     && Arrays.deepEquals(globalNormalized,coarse);
         }

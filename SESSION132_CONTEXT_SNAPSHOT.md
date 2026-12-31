@@ -11,3 +11,7 @@ Latest partial source snapshot `2026-12-31T16:39:53Z`, HEAD `c2dcc7e3426d9dc08b5
 Latest partial source snapshot `2026-12-31T16:41:31Z`, HEAD `842eedc33a4b420fec36d9c07b60ad4342543982`. T15845: inspect the actual CascadeHistory trace-to-S111/S112 parent projection, testing event identity by reference and explicit obstruction at the source gate. Retain T15747 and T13584-I as blocked unless an authenticated producer is found.
 
 Partial source snapshot `2026-12-31T17:41:59Z`, HEAD `f78dcbe125e96bd0dfd5fecb231b0144beff6bc2`. T15860: compare the supplied weighted budget with the exact occupancy-refinement parents; test which dependencies survive actual parent binding without inferring a source occupancy kernel.
+
+Partial snapshot `2026-12-31T17:53:30Z`, head `ffd941837ff2e60aeab1e4fa69c95062bd3cc578`. T15864 next: Compare a fixed box density split into disjoint supports against the uniform full-box comparator, separating pooled statistics from the Q99 piece kernel and unsupported native selection.
+
+Partial snapshot `2026-12-31T17:54:46Z`, head `f364d6d27897043dab6806f9be2acb3cfa54ad65`. T15865: Review the independently executable ordinary/lattice chirality clauses and isolate a concrete comparison not requiring the native event-to-marking map.

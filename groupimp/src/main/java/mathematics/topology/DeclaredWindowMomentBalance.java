@@ -343,6 +343,45 @@ public final class DeclaredWindowMomentBalance implements Serializable {
         if(r==null||!r.valid())throw new IllegalArgumentException("valid declared spatial affine square required");
         return new SpatialAffineSquare(r);
     }
+    /** Compares two independently declared objects in an explicitly supplied axis chart. */
+    public record UniformMarginalRequest(Weighted window,OccupancySelectionTheory.UniformRefinement refinement,
+                                         int axis,Rational origin) implements Serializable {
+        public UniformMarginalRequest {
+            if(!admissible(window,refinement,axis,origin))throw new IllegalArgumentException("positive weighted window, actual box refinement and declared axis origin required");
+        }
+        private static boolean admissible(Weighted w,OccupancySelectionTheory.UniformRefinement u,int i,Rational x){
+            return w!=null&&w.valid()&&w.weighted!=null&&u!=null&&u.valid()&&i>=0&&i<u.dimension()&&x!=null;
+        }
+        public boolean valid(){return admissible(window,refinement,axis,origin);}
+    }
+    public static final class UniformMarginalComparison implements Serializable {
+        private static final long serialVersionUID=1L;
+        public enum Status { WINDOW_MISMATCH, RAW_MOMENT_MISMATCH, MOMENTS_MATCH_DENSITY_DIFFERS, STATIC_MARGINAL_MATCH }
+        public final UniformMarginalRequest parents;
+        public final Status status;
+        public final Rational marginalDensity;
+        public final String scope="DECLARED STATIC MARGINAL COMPARISON; no source ancestry, rate, or selector";
+        private final Rational[] boxMoments;
+        private UniformMarginalComparison(UniformMarginalRequest r){
+            parents=r;
+            var u=r.refinement();var w=r.window().weighted;var length=u.extent(r.axis());
+            var l=r.origin();var h=l.add(length);var m=u.content;
+            marginalDensity=m.divide(length);
+            var center=l.add(h).divide(Rational.of(2));
+            boxMoments=new Rational[]{m,m.multiply(center),u.pooledAxisMoment(r.axis()).add(m.multiply(center).multiply(center))};
+            if(!l.equals(w.parents.left)||!h.equals(w.parents.right)){status=Status.WINDOW_MISMATCH;return;}
+            for(int k=0;k<3;k++)if(!boxMoments[k].equals(w.moment(k).value())){status=Status.RAW_MOMENT_MISMATCH;return;}
+            var p=w.parents.density;
+            status=p[0].equals(marginalDensity)&&Arrays.stream(p).skip(1).allMatch(x->x.signum()==0)
+                ?Status.STATIC_MARGINAL_MATCH:Status.MOMENTS_MATCH_DENSITY_DIFFERS;
+        }
+        public Rational boxMoment(int k){return boxMoments[k];}
+        public boolean valid(){return parents.valid();}
+    }
+    public static UniformMarginalComparison compareUniformMarginal(UniformMarginalRequest r){
+        if(r==null||!r.valid())throw new IllegalArgumentException("valid declared marginal comparison required");
+        return new UniformMarginalComparison(r);
+    }
     public Moment moment(int k){return moments[k];}
     public boolean valid(){return parents.valid();}
     public static DeclaredWindowMomentBalance compute(Request p){

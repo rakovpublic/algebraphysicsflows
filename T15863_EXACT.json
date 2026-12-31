@@ -1,0 +1,41 @@
+{
+  "arithmetic": "exact Fraction Simpson quadrature; degree at most three per variable",
+  "cases": [
+    {
+      "amplitude": "-3/4",
+      "mixed_moment": "-1/48",
+      "minimum": "diagonal"
+    },
+    {
+      "amplitude": "-1/2",
+      "mixed_moment": "-1/72",
+      "minimum": "diagonal"
+    },
+    {
+      "amplitude": "-1/4",
+      "mixed_moment": "-1/144",
+      "minimum": "diagonal"
+    },
+    {
+      "amplitude": "0",
+      "mixed_moment": "0",
+      "minimum": "tie"
+    },
+    {
+      "amplitude": "1/4",
+      "mixed_moment": "1/144",
+      "minimum": "anti-diagonal"
+    },
+    {
+      "amplitude": "1/2",
+      "mixed_moment": "1/72",
+      "minimum": "anti-diagonal"
+    },
+    {
+      "amplitude": "3/4",
+      "mixed_moment": "1/48",
+      "minimum": "anti-diagonal"
+    }
+  ],
+  "scope": "declared globally pooled centered tensor only; not a native occupancy selector"
+}

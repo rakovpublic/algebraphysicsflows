@@ -16,6 +16,27 @@ public class Session132OccupancyRefinementTest {
         return new RationalVector(Arrays.stream(values).mapToObj(Rational::of).toArray(Rational[]::new));
     }
 
+    @Test public void pieceKernelCannotSeeThePooledCheckerboardCrossMoment() {
+        var m = new ConcreteMathematics();var carrier = m.finiteVectors.algebra();
+        var op = "CCDRFinitePath.fold-occupancy-tensor-v2";
+        for(int sign : new int[]{1,-1}) {
+            int high=2+sign, low=2-sign;
+            var declared=Session105TypedGraph.transfer(m,carrier,
+                v(2,0,2,2,4, high,0,0,1,1, low,0,1,1,2, low,1,0,2,1, high,1,1,2,2),op,S100Results.OccupancyTensorResult.class);
+            var unprovided=Session105TypedGraph.transfer(m,carrier,
+                v(2,1,2,2,4, high,0,0,1,1, low,0,1,1,2, low,1,0,2,1, high,1,1,2,2),op,S100Results.OccupancyTensorResult.class);
+            var u=(Rational[][])declared.certificate().get("U");
+            assertArrayEquals(new Rational[]{Rational.of(4),Rational.ZERO},u[0]);
+            assertArrayEquals(new Rational[]{Rational.ZERO,Rational.of(4)},u[1]);
+            assertNull(unprovided.certificate().get("U"));
+            assertEquals(Rational.of(4),Rational.of(high+low)); // both half-interval marginals have density 4
+            var pooledCross=Rational.of(high,4).subtract(Rational.of(low,4))
+                .subtract(Rational.of(low,4)).add(Rational.of(high,4));
+            assertEquals(Rational.of(sign),pooledCross);
+            assertNotEquals(pooledCross,u[0][1]);
+        }
+    }
+
     @Test public void homogeneousPartitionCanReverseTheUniqueDeclaredOccupancyAxis() {
         var m = new ConcreteMathematics();
         var carrier = m.finiteVectors.algebra();

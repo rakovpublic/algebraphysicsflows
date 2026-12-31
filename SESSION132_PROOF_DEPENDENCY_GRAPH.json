@@ -900,6 +900,56 @@
       "status": "SOURCE_GATE_BLOCK_CONFIRMED",
       "result": "Actual clock/spatial comparator routes commute on identical I3 audit parent; source event and marking remain unavailable.",
       "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15860",
+      "operation": "NativeLocalDynamics.declared-uniform-marginal-s132",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Exact static marginal comparison retains both actual parents and distinguishes agreement of raw moments from equality as polynomials.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15861",
+      "operation": "verify_session132_uniform_marginal.py",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "status": "INDEPENDENT_EXACT_VERIFICATION",
+      "result": "Independent exact quadrature distinguishes half-cell masses despite identical first three raw moments.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15862",
+      "operation": "NativeLocalDynamics.declared-uniform-marginal-s132",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Pointwise matching static marginals on the same audit and box permit distinct exact balance tangents.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15863",
+      "operation": "verify_session132_transverse_occupancy.py",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "status": "INDEPENDENT_EXACT_VERIFICATION",
+      "result": "All coordinate marginals can agree while the pooled mixed moment and minimum eigenspace differ.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15864",
+      "operation": "CCDRFinitePath.fold-occupancy-tensor-v2",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Registered checkerboards have equal axis marginals and normalized piece tensor but opposite pooled cross moments; source-faithful branch remains undefined.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
     }
   ],
   "remaining_native_cuts": [
@@ -909,6 +959,6 @@
     "native source orientation, represented primal and physical gauge",
     "actual field/domain/family/SEL_B/Lorentz"
   ],
-  "next_continuation": "T15860",
+  "next_continuation": "T15865",
   "path_order_changed": false
 }

@@ -240,6 +240,57 @@ public class Session132WindowMomentTest {
         assertThrows(IllegalArgumentException.class,()->new DeclaredWindowMomentBalance.SpatialAffineRequest(baseline,a.negate(),b));
     }
 
+    @Test public void identicalRawMomentsDoNotIdentifyTheUniformMarginal(){
+        var alg=math.nativeLocalDynamics;
+        var s=state();var z=Rational.ZERO;var o=Rational.ONE;
+        var audit=Session105TypedGraph.transfer(math,alg.mechanismInputs(),new SourceMechanismCertificate.Request(s,null,null),
+            SourceMechanismCertificate.OP,SourceMechanismCertificate.class);
+        var box=Session105TypedGraph.transfer(math,math.finiteVectors.algebra(),
+            new mathematics.linear.RationalVector(q(2,1,2,1,2,1)),Session107TypedGraph.NODES.get("fold-uniform-occupancy-refinement-s132").algebra,
+            mathematics.topology.OccupancySelectionTheory.UniformRefinement.class);
+        var uniform=new DeclaredWindowMomentBalance.Request(s,audit,z,o,z,z,q(2),q(0),q(0),q(0));
+        // 2+P3(2x-1), positive throughout [0,1] and orthogonal perturbation to 1,x,x².
+        var perturbed=new DeclaredWindowMomentBalance.Request(s,audit,z,o,z,z,q(1,12,-30,20),q(0),q(0),q(0));
+        var key=Session107TypedGraph.NODES.get("declared-uniform-marginal-s132").algebra;
+        var expected=new Rational[]{Rational.of(2),o,Rational.of(2,3)};
+        for(var input:java.util.List.of(uniform,perturbed)){
+            var w=Session105TypedGraph.transfer(math,alg.weightedWindowInputs,new DeclaredWindowMomentBalance.WeightedRequest(input,q(1),q(0)),
+                Session107TypedGraph.NODES.get("declared-weighted-window-moments-s132").algebra,DeclaredWindowMomentBalance.Weighted.class);
+            var cmp=Session105TypedGraph.transfer(math,alg.uniformMarginalInputs,new DeclaredWindowMomentBalance.UniformMarginalRequest(w,box,0,z),
+                key,DeclaredWindowMomentBalance.UniformMarginalComparison.class);
+            assertSame(w,cmp.parents.window());assertSame(box,cmp.parents.refinement());assertSame(audit,w.parents.scalar.audit);
+            for(int k=0;k<3;k++){assertEquals(expected[k],cmp.boxMoment(k));assertEquals(expected[k],w.weighted.moment(k).value());}
+            assertEquals(input==uniform?"STATIC_MARGINAL_MATCH":"MOMENTS_MATCH_DENSITY_DIFFERS",cmp.status.name());
+            var shifted=Session105TypedGraph.transfer(math,alg.uniformMarginalInputs,new DeclaredWindowMomentBalance.UniformMarginalRequest(w,box,0,o),
+                key,DeclaredWindowMomentBalance.UniformMarginalComparison.class);
+            assertEquals("WINDOW_MISMATCH",shifted.status.name());
+        }
+    }
+
+    @Test public void exactStaticMarginalDoesNotIdentifyTheLocalTangent(){
+        var alg=math.nativeLocalDynamics;
+        var s=state();var z=Rational.ZERO;var o=Rational.ONE;
+        var audit=Session105TypedGraph.transfer(math,alg.mechanismInputs(),new SourceMechanismCertificate.Request(s,null,null),
+            SourceMechanismCertificate.OP,SourceMechanismCertificate.class);
+        var box=Session105TypedGraph.transfer(math,math.finiteVectors.algebra(),
+            new mathematics.linear.RationalVector(q(2,1,2,1,2,1)),Session107TypedGraph.NODES.get("fold-uniform-occupancy-refinement-s132").algebra,
+            mathematics.topology.OccupancySelectionTheory.UniformRefinement.class);
+        var tangents=java.util.List.of(q(0),q(0,0,1));
+        for(int i=0;i<tangents.size();i++){
+            var t=tangents.get(i);
+            var input=new DeclaredWindowMomentBalance.Request(s,audit,z,o,z,z,q(2),t,q(0),t);
+            var w=Session105TypedGraph.transfer(math,alg.weightedWindowInputs,new DeclaredWindowMomentBalance.WeightedRequest(input,q(1),q(0)),
+                Session107TypedGraph.NODES.get("declared-weighted-window-moments-s132").algebra,DeclaredWindowMomentBalance.Weighted.class);
+            var cmp=Session105TypedGraph.transfer(math,alg.uniformMarginalInputs,new DeclaredWindowMomentBalance.UniformMarginalRequest(w,box,0,z),
+                Session107TypedGraph.NODES.get("declared-uniform-marginal-s132").algebra,DeclaredWindowMomentBalance.UniformMarginalComparison.class);
+            assertSame(box,cmp.parents.refinement());assertSame(audit,cmp.parents.window().parents.scalar.audit);
+            assertEquals("STATIC_MARGINAL_MATCH",cmp.status.name());
+            assertEquals(DeclaredWindowMomentBalance.Status.DECLARED_LOCAL_IDENTITY,w.weighted.status);
+            assertEquals(i==0?z:Rational.of(1,3),w.weighted.moment(0).directRate());
+            assertEquals(i==0?z:Rational.of(1,360),w.weighted.centered.centeredSecondRate());
+        }
+    }
+
     private DeclaredWindowMomentBalance.WeightedClockSquare clockSquare(DeclaredWindowMomentBalance.Weighted baseline,Rational rate){
         return Session105TypedGraph.transfer(math,math.nativeLocalDynamics.weightedClockInputs,new DeclaredWindowMomentBalance.WeightedClockRequest(baseline,rate),
             Session107TypedGraph.NODES.get("declared-weighted-clock-square-s132").algebra,DeclaredWindowMomentBalance.WeightedClockSquare.class);

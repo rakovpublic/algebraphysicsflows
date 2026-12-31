@@ -2,19 +2,19 @@
   "session": "SESSION132",
   "status": "PARTIAL_VERIFIED_NOT_FINAL",
   "start_utc": "2026-12-31T15:29:43Z",
-  "checkpoint_utc": "2026-12-31T17:41:59Z",
+  "checkpoint_utc": "2026-12-31T17:54:46Z",
   "target_end_utc": "2027-01-01T07:29:43Z",
-  "elapsed_seconds": 7936,
+  "elapsed_seconds": 8703,
   "required_wall_clock_seconds": 57600,
   "deadline_reached": false,
   "host_interruption_observed": false,
   "initial_commit": "48b5a3a9bc4204b9ba15b21751cb54d408dab5d2",
   "reconciliation_commit": "760ffcc2ebf65036ed1eed329b73244504d77410",
-  "last_verified_commit": "f78dcbe125e96bd0dfd5fecb231b0144beff6bc2",
-  "last_completed": "T15859",
-  "current_task": "T15860 next at package freeze",
-  "next_continuation": "T15860",
-  "next_executable_operation": "T15860: compare the supplied weighted budget with the exact occupancy-refinement parents; test which dependencies survive actual parent binding without inferring a source occupancy kernel.",
+  "last_verified_commit": "f364d6d27897043dab6806f9be2acb3cfa54ad65",
+  "last_completed": "T15864",
+  "current_task": "T15865 next at snapshot",
+  "next_continuation": "T15865",
+  "next_executable_operation": "Review the independently executable ordinary/lattice chirality clauses and isolate a concrete comparison not requiring the native event-to-marking map.",
   "tracked_source_status": [
     "changed tracked paths match HEAD; pre-existing .attach_pid files not touched"
   ],
@@ -459,6 +459,56 @@
       ],
       "result": "Actual clock/spatial comparator routes commute on identical I3 audit parent; source event and marking remain unavailable.",
       "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15860",
+      "source_commit": "cc9e5fe902ce18833271366c5e32359a0f254eec",
+      "operation": "NativeLocalDynamics.declared-uniform-marginal-s132",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "result": "Exact static marginal comparison retains both actual parents and distinguishes agreement of raw moments from equality as polynomials.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15861",
+      "source_commit": "64a1235c89e60c6d222506e9f2bde2b76f082c52",
+      "operation": "verify_session132_uniform_marginal.py",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "result": "Independent exact quadrature distinguishes half-cell masses despite identical first three raw moments.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15862",
+      "source_commit": "5ea24fa133779a5b6b54d2627b633870c3fbbb2b",
+      "operation": "NativeLocalDynamics.declared-uniform-marginal-s132",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "result": "Pointwise matching static marginals on the same audit and box permit distinct exact balance tangents.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15863",
+      "source_commit": "ffd941837ff2e60aeab1e4fa69c95062bd3cc578",
+      "operation": "verify_session132_transverse_occupancy.py",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "result": "All coordinate marginals can agree while the pooled mixed moment and minimum eigenspace differ.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15864",
+      "source_commit": "f364d6d27897043dab6806f9be2acb3cfa54ad65",
+      "operation": "CCDRFinitePath.fold-occupancy-tensor-v2",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "result": "Registered checkerboards have equal axis marginals and normalized piece tensor but opposite pooled cross moments; source-faithful branch remains undefined.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
     }
   ],
   "remaining_native_blockers": [
@@ -479,11 +529,11 @@
   },
   "affected_javac_release_17": "PASS",
   "focused_junit": {
-    "distinct_methods_passed": 31,
-    "successful_single_method_invocations": 41,
-    "resumption_successful_single_method_invocations": 37,
-    "resumption_distinct_methods_passed": 28,
-    "verification": "Retained receipts through T15859; excludes negative before-fix receipt and other troubleshooting. Affected Java 17 compilation used cached predecessor reactor classes."
+    "distinct_methods_passed": 34,
+    "successful_single_method_invocations": 45,
+    "resumption_successful_single_method_invocations": 41,
+    "resumption_distinct_methods_passed": 31,
+    "verification": "Retained through T15864; targeted Java 17 compilation and focused JUnit ran on cached predecessor reactor classes; no full Maven."
   },
   "full_maven": {
     "status": "NOT_RUN",
@@ -496,22 +546,22 @@
   "launch_manifest_sha256": "a319ff027414d0daba2da0b31f708db75afe581104884a9254f35c06c4811f4e",
   "source_file_sha256": {
     "docs/audit/session132/DERIVATION.md": "9c6eb3cf5ae3494dc0f4a664fee41f8e016a1820d4da8c125c2c054ffb4e3a3d",
-    "docs/audit/session132/RESUMPTION_DERIVATION.md": "e7cbcc2362035c2b27161899a0f06855e0d6cd164c0c33a795737e4f00cbed4a",
+    "docs/audit/session132/RESUMPTION_DERIVATION.md": "88ce06914c64d6e752ba675e427cb19c7ae2e57a6de5a5e8c1d8c079e262cbae",
     "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession100Operations.java": "5fcb8cc04912123be14845e3de034c7b2785a5a9ddc493b1cebf7068fe3c67e2",
     "groupimp/src/main/java/algebra/concrete/CCDRSession112Operations.java": "fdd45489373086a4b1717304cc6203a664319e2ab06fad1247ed2e81a78658c1",
     "groupimp/src/main/java/algebra/concrete/CCDRSession119Operations.java": "75e55914806a3a74549d3a76f66c75bf79ca315527366eb9c06c36bacf0552f6",
     "groupimp/src/main/java/algebra/concrete/CompactificationCascadeAlgebra.java": "4f5ac1cdad93db030c2022b715ac59b94bc06f583275610e7e6fdd8abf6d801b",
     "groupimp/src/main/java/algebra/concrete/ConstrainedEvolutionEventAlgebra.java": "06b94901c50fb691e00cab8f92bc98fc52db969cb26f0a61deaa8050a7430a10",
-    "groupimp/src/main/java/algebra/concrete/NativeLocalDynamicsAlgebra.java": "bb25bc17e626496fd841ae081efe42964e46137ab54c004fb3d17d62878ef9aa",
+    "groupimp/src/main/java/algebra/concrete/NativeLocalDynamicsAlgebra.java": "affc115983273c48f9ab7c00d3d91464e689c529be6798822fa4567a5b2d84d7",
     "groupimp/src/main/java/mathematics/jordan/Session101CurrentFlow.java": "7c1357be4cdbb52d1eb7a60e284399f6055808dc0af68c99600bf32040d3fb86",
-    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "b6c7a5a8a8c1f0276be1b2b4c9be527f2623203130ae39f9b5f4fb26d8dff9fc",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "3ad4df79244defcc6f5cdee7b7d30a69df44621b23da2893655344bf0427cbe4",
     "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java": "05fd58806284039af4a559c56c1df37b1655bcacbc040013dc9805873a01e612",
     "groupimp/src/main/java/mathematics/jordan/Session124EventBridgeAudit.java": "83eeeb1b4f7e41e544c2f2d0ef3c9a902f3980a8a5255910234b3882a266d933",
     "groupimp/src/main/java/mathematics/jordan/Session131LorentzJetAction.java": "37fb51f54c6257d347dbc66e632baa8ae384fc7258ffc87c548b0bda2f6e4085",
     "groupimp/src/main/java/mathematics/jordan/Session131NormalJetOperator.java": "ff48db57c4827c5c6340cabb19d19827b8c1fbb5c1b5c4a43d2f5691952ba22f",
     "groupimp/src/main/java/mathematics/topology/ConstrainedEvolutionTheory.java": "1ef7c2c62c6c2735bebb91689ac38289de0ffb1bebe04a41c1cada85c9330ca4",
-    "groupimp/src/main/java/mathematics/topology/DeclaredWindowMomentBalance.java": "424af8527021f844f2cf00bb7f3d4945bab09f5cb6e6aa9f554f0a19fb6142d7",
-    "groupimp/src/main/java/mathematics/topology/OccupancySelectionTheory.java": "303aeadc48f32b208ac4443a4a057c2cbe75725a1352b764c7ff875529c04149",
+    "groupimp/src/main/java/mathematics/topology/DeclaredWindowMomentBalance.java": "8ab2d14008a5c160b8b7b80b8d1000b704c94dd5f23b64a6a2fcaf33f5e86256",
+    "groupimp/src/main/java/mathematics/topology/OccupancySelectionTheory.java": "f2715f6ee3abdf191af2ba2fc3fba02425ca0080a0a38b631525b376b11d6e38",
     "groupimp/src/main/java/mathematics/topology/SpectralFlag.java": "f0d8cfb2e4337068f115a7040daf74243f9e324c410e2cb223c2792152daac48",
     "groupimp/src/main/java/mathematics/topology/TriggerCascadeAdmission.java": "079aef4f1690435188d5367d082e833592b46562141e40ed4e71a36f567ea9a6",
     "groupimp/src/test/java/mathematics/jordan/LocalQueueEventTest.java": "53626ed0f0c20eacb8968d6171886b384e2ef80d41a66042987c3fc8c8690f3e",
@@ -523,16 +573,18 @@
     "groupimp/src/test/java/mathematics/jordan/Session131OppositeLorentzTraceTest.java": "4ed3d70595248ad8e22934f283abbfc7fcf0586a16f979c12521cd748c42bc74",
     "groupimp/src/test/java/mathematics/jordan/Session132GapDerivativeTest.java": "f4397390e3bb2a4c0d46f9d9385a2c98c3044e3e6bd1075d7f970ba880b3c2d5",
     "groupimp/src/test/java/mathematics/jordan/Session132HitTangentTest.java": "a82978b3da7e5fc5df8fcebcf7fdf325a70a1c517db3a28df0f573882f52924a",
-    "groupimp/src/test/java/mathematics/jordan/Session132OccupancyRefinementTest.java": "50463709fec6d32b29e162573343b98d31746b6236c30b3a9e58225e307758b1",
+    "groupimp/src/test/java/mathematics/jordan/Session132OccupancyRefinementTest.java": "47f962e3817bac473e4352a1649ad46586e923c3e58846f0354de8e1cc4bc45e",
     "groupimp/src/test/java/mathematics/jordan/Session132PencilReadingTest.java": "573b3008e1f6144fb394c066e33241afb18340b4410c07c5d89035bfade25172",
-    "groupimp/src/test/java/mathematics/jordan/Session132WindowMomentTest.java": "b504009c90635a1bb42a59fae084c4d8481c64f9cb3ac5b8dfcdc29f465fd6ef",
+    "groupimp/src/test/java/mathematics/jordan/Session132WindowMomentTest.java": "875ec96b0198101203ee6a6e9497749ec8158712fedc7cb1e11354b8ef018a1f",
+    "tools/verify_session132_transverse_occupancy.py": "8902248dcdb2900c5dd971669ed16cd96d2024b8f44b9938c0fd85374bb9770c",
+    "tools/verify_session132_uniform_marginal.py": "056446ff72518c45a4bf61025e86ad091763006c4941c1db6bbb3122be8925e4",
     "tools/verify_session132_weighted_clock.py": "c036270085b036b82fe93b6817f4e12f15bcaa6ad7080a925798b66fa5dbd165"
   },
   "no_push": true,
   "resumed_utc": "2026-12-31T16:06:24Z",
   "resumed_elapsed_seconds": 2107,
   "recorded_prior_gap_seconds": 942,
-  "observed_execution_intervals_seconds": 4701,
+  "observed_execution_intervals_seconds": 5045,
   "resumption_changed_production_files": 16,
   "resumption_changed_test_files": 10,
   "new_independent_exact": [
@@ -540,11 +592,16 @@
     "T15838_EXACT.json",
     "T15841_EXACT.json",
     "T15852_EXACT.json",
-    "T15857_EXACT.json"
+    "T15857_EXACT.json",
+    "T15861_EXACT.json",
+    "T15863_EXACT.json"
   ],
   "merge_state": "Fetched public commit remains an ancestor; production changes are local.",
   "baseline_replay_sha256": "d258ec92fa4d4ed408066bc1aec738670a7b3262de602d5c2187d9f446115a73",
   "second_restart_utc": "2026-12-31T17:19:44Z",
   "second_restart_elapsed_seconds": 1335,
-  "uncredited_seconds_from_previous_snapshot_to_second_restart": 2293
+  "uncredited_seconds_from_previous_snapshot_to_second_restart": 2293,
+  "third_restart_utc": "2026-12-31T17:49:02+00:00",
+  "third_restart_elapsed_seconds": 344,
+  "uncredited_seconds_from_previous_snapshot_to_third_restart": 423
 }

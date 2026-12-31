@@ -163,3 +163,23 @@ For the fixed oriented chart `x′=a x+b`, `a>0`, scalar data compose with the i
 ## T15859 — T13540-I/T13541-II/T13584-I: composition of declared clock and spatial comparisons does not cross the source gate
 
 A focused integration test runs both registered paths from the same weighted snapshot: time conversion followed by a fixed affine spatial change, and the reverse order. The three moment budgets and normalized results match; the centered tangent gains the expected `a² f`. Both routes retain the exact I3 audit parent. Executing source event admission on that same object still yields no native event. The separate trace-to-marking control was rerun on the current owner registrations and still distinguishes the declared event from the missing projection. These are actual comparator evaluations, not a closed native gate.
+
+## T15860 — OP19 / T15747 dependency: a static uniform marginal is stronger than matching moments
+
+For a uniform box of mass `M` and axis length `L`, the marginal density in a supplied chart `[a,a+L]` is `M/L`. Its raw second moment is the pooled within-plus-between diagonal plus `M(a+L/2)^2`. The registered comparison keeps the actual box and weighted window as separate parents. It distinguishes a window mismatch, a raw-moment mismatch, moment equality with unequal polynomial densities, and exact static equality. None gives a clock, event, or provenance transfer. The exact controls compare `2` and `2+P₃(2x−1)` on `[0,1]`, both positive with moments `2,1,2/3`, against the true marginal of a `1×2` box. The translated-origin rejection and previous occupancy-axis reversal regression passed.
+
+## T15861 — Independent exact cell-mass control
+
+On a declared axis of length `L`, the positive perturbed marginal `d(1+ε P₃(2(x−a)/L−1))`, `0<|ε|<1`, has the same first three raw moments as the uniform density `d`, but its left and right half masses shift by `±dLε/16`. Exact five-point Newton–Cotes quadrature uses evaluations rather than the Java coefficient antiderivative. It verified 243 raw equalities, 162 unequal cell masses, and 324 distinct uniform pooling checks across 81 snapshots. The result isolates the loss of cell information even when the whole-window second moment agrees.
+
+## T15862 — Exact static marginal equality does not determine an admissible tangent
+
+At density `2` on `[0,1]` with stationary endpoints and zero flux, both supplied pairs `ρ_t=σ=0` and `ρ_t=σ=x²` satisfy the local balance and match the identical box marginal pointwise. Their mass rates are respectively `0` and `1/3`; their normalized centered second-moment rates are `0` and `1/360`. The focused registered control checks the same actual I3 audit and box in both comparisons. Even pointwise static equality cannot replace the missing same-source evolution law.
+
+## T15863 — Exact transverse ambiguity despite both coordinate marginals
+
+On `[0,1]²`, the positive density `1+ε(2x−1)(2y−1)`, `|ε|<1`, has both coordinate marginals exactly equal to `1`. Yet its centered tensor has diagonal entries `1/12` and off-diagonal entries `ε/36`. The strict minimum swaps between the diagonal and anti-diagonal as the sign changes; at zero the whole plane is the minimum eigenspace. Exact tensor-product Simpson quadrature verified seven cases. This is a pooled geometric moment comparison, not the normalized piece kernel of Q99 or an admissible native selection.
+
+## T15864 — Registered checkerboard control separates the two moment constructions
+
+On `[0,2]²`, the four unit cells have densities `2±1` in opposite checkerboard arrangements. Both axis marginals are constant `4`; the exact pooled mixed moments are opposite, `±1`. By contrast each within-cell normalized second moment is `I/2`, so the registered declared piece kernel returns `4I` in both cases. Selecting the source-faithful branch for those same declared inputs returns no tensor. Q99-3.7.2w names a local normalized moment but supplies no authenticated I3 window, and the Q99-3.7.2a matter-plus-Weyl weight is not established by an entropy budget. The focused registered control passed; no gate changed.

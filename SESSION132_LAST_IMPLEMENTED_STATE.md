@@ -1,5 +1,5 @@
 # Last implemented operation
 
-T15859 `f78dcbe125e96bd0dfd5fecb231b0144beff6bc2`: exact combined weighted clock/spatial comparison and source-gate control.
+T15864 `f364d6d27897043dab6806f9be2acb3cfa54ad65`: registered checkerboard scope control.
 
-Next: T15860: compare the supplied weighted budget with the exact occupancy-refinement parents; test which dependencies survive actual parent binding without inferring a source occupancy kernel.
+T15865: Review the independently executable ordinary/lattice chirality clauses and isolate a concrete comparison not requiring the native event-to-marking map.
