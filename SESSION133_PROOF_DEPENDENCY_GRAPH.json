@@ -16,6 +16,22 @@
       "upstream": ["OccupancySelectionTheory", "TriggerCascadeAdmission", "AD-224", "AD-226"],
       "downstream": ["OP19 axis selection", "Cascade admission at degenerate stratum", "Hard Core Tension (AD-228)"],
       "status": "PROVED_CONDITIONAL_OBSTRUCTION"
+    },
+    {
+      "id": "T15867",
+      "type": "CONTINUATION",
+      "description": "Zero-Mode Preservation and Non-Zero Mode Chiral Pairing",
+      "upstream": ["T15865", "Session122OverlapSource"],
+      "downstream": ["Index theorem on Ginsparg-Wilson lattice", "Cutoff fermion decoupling", "Neuberger chiral gauge obstruction"],
+      "status": "PROVED_CONDITIONAL"
+    },
+    {
+      "id": "T15868",
+      "type": "CONTINUATION",
+      "description": "Locality Bounds and Invariant Component Preservation",
+      "upstream": ["T15867", "Session122OverlapSource"],
+      "downstream": ["Nielsen-Ninomiya evasion", "Continuum fermion action limit", "Boundary overlap extensions"],
+      "status": "PROVED_CONDITIONAL"
     }
   ],
   "open_native_cut": [

@@ -32,5 +32,43 @@
     "test_class": "mathematics.topology.Session133OccupancyTransverseSplittingTest",
     "exact_verifier": "tools/verify_session133_transverse_splitting.py",
     "verification_artifact": "T15866_EXACT.json"
+  },
+  {
+    "task_id": "T15867",
+    "description": "Prove exact zero-mode preservation and non-zero chiral mode pairing under Ginsparg-Wilson spectral decomposition",
+    "original_obligations": [
+      "/initial_obligations/476",
+      "/initial_obligations/477",
+      "/initial_obligations/478",
+      "/initial_obligations/479",
+      "/initial_obligations/480",
+      "/initial_obligations/481",
+      "/initial_obligations/482",
+      "/initial_obligations/483"
+    ],
+    "status": "IMPLEMENTED_AND_VERIFIED",
+    "evidence_category": "DERIVED_ON_SUPPLIED_PARENTS",
+    "java_class": "mathematics.jordan.Session133GinspargWilsonSpectralPairing",
+    "registered_op": "ginsparg-wilson-spectral-pairing-s133",
+    "test_class": "mathematics.jordan.Session133GinspargWilsonSpectralPairingTest",
+    "exact_verifier": "tools/verify_session133_spectral_pairing.py",
+    "verification_artifact": "T15867_EXACT.json"
+  },
+  {
+    "task_id": "T15868",
+    "description": "Prove exact locality bounds, component preservation, and Nielsen-Ninomiya evasion for Ginsparg-Wilson Dirac operators",
+    "original_obligations": [
+      "/initial_obligations/484",
+      "/initial_obligations/485",
+      "/initial_obligations/486",
+      "/initial_obligations/487"
+    ],
+    "status": "IMPLEMENTED_AND_VERIFIED",
+    "evidence_category": "DERIVED_ON_SUPPLIED_PARENTS",
+    "java_class": "mathematics.jordan.Session133OverlapLocalityBound",
+    "registered_op": "overlap-locality-bound-s133",
+    "test_class": "mathematics.jordan.Session133OverlapLocalityBoundTest",
+    "exact_verifier": "tools/verify_session133_overlap_locality.py",
+    "verification_artifact": "T15868_EXACT.json"
   }
 ]

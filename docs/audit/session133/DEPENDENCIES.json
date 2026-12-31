@@ -27,6 +27,36 @@
       "prerequisites": ["T13540-T13543", "AD-224", "AD-226"],
       "removes_dependencies": ["Transversal splitting of degenerate occupancy minimizers"],
       "unresolved_upstream": "Native occupancy tie-breaking and continuous symmetry breaking"
+    },
+    {
+      "task_id": "T15867",
+      "original_obligations": [
+        "/initial_obligations/476",
+        "/initial_obligations/477",
+        "/initial_obligations/478",
+        "/initial_obligations/479",
+        "/initial_obligations/480",
+        "/initial_obligations/481",
+        "/initial_obligations/482",
+        "/initial_obligations/483"
+      ],
+      "status": "IMPLEMENTED_AND_VERIFIED",
+      "prerequisites": ["T15865", "Session122OverlapSource"],
+      "removes_dependencies": ["Zero-mode chiral preservation", "Non-zero mode Ginsparg-Wilson spectral pairing"],
+      "unresolved_upstream": "Non-perturbative 4D chiral gauge measure (Neuberger obstruction)"
+    },
+    {
+      "task_id": "T15868",
+      "original_obligations": [
+        "/initial_obligations/484",
+        "/initial_obligations/485",
+        "/initial_obligations/486",
+        "/initial_obligations/487"
+      ],
+      "status": "IMPLEMENTED_AND_VERIFIED",
+      "prerequisites": ["T15867", "Session122OverlapSource"],
+      "removes_dependencies": ["Locality range bounds", "Component preservation", "Nielsen-Ninomiya evasion"],
+      "unresolved_upstream": "Continuum infinite-volume limit"
     }
   ]
 }

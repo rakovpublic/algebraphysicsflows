@@ -20,3 +20,11 @@ SESSION 133 resumed autonomous completion of the Standard Model derivation in `r
    - Proved transversal crossing of occupancy eigenvalues on codimension-1 degenerate stratum with positive derivative $\Delta'(0) = \frac{2 L_0 V(0)}{S(0)} > 0$.
    - Proved symmetry-reversing selection and demonstrated strict failure of `TriggerCascadeAdmission` (`DECLARED_OCCUPANCY_TIE_UNRESOLVED`) under AD-224 / AD-226.
    - Verified with JUnit (`Session133OccupancyTransverseSplittingTest`) and independent Python verifier (`T15866_EXACT.json`, 50 cases).
+5. **Continuation T15867 (Zero-Mode Preservation and Non-Zero Mode Chiral Pairing)**:
+   - Advanced original obligations `/initial_obligations/476..483` (T12016-T12023).
+   - Proved that zero modes are identically preserved with equal continuum and lattice chiralities, while non-zero modes pair up into doublets under $D \hat{\gamma} + \gamma D = 0$, cancelling identically in $\text{Tr}_{(\ker D)^\perp}(\gamma + \hat{\gamma}) = 0$.
+   - Verified with JUnit (`Session133GinspargWilsonSpectralPairingTest`) and independent Python verifier (`T15867_EXACT.json`, 12 certified overlap instances).
+6. **Continuation T15868 (Locality Bounds, Component Preservation, and Nielsen-Ninomiya Evasion)**:
+   - Advanced original obligations `/initial_obligations/484..487` (T12024-T12027).
+   - Proved range boundedness $\text{dist}(v, w) > \deg(P) \implies D(v, w) = 0$, exact invariant component preservation with zero cross-component leakage, and evasion of the Nielsen-Ninomiya obstruction.
+   - Verified with JUnit (`Session133OverlapLocalityBoundTest`) and independent Python verifier (`T15868_EXACT.json`, 12 certified overlap instances).

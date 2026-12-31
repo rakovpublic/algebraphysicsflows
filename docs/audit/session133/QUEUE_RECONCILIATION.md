@@ -16,6 +16,8 @@
 - Advanced in Session 133:
   - `/initial_obligations/472..475` (T12012-T12015) advanced by continuation T15865 with scoped conditional results on Ginsparg-Wilson chirality.
   - `/initial_obligations/2000..2003` (T13540-T13543) advanced by continuation T15866 with scoped conditional results on transversal splitting and degenerate occupancy tie obstruction.
-- Current untriaged count: 4,013
-- Scoped conditional results (native target open): 74
+  - `/initial_obligations/476..483` (T12016-T12023) advanced by continuation T15867 with scoped conditional results on zero-mode preservation and non-zero mode chiral pairing.
+  - `/initial_obligations/484..487` (T12024-T12027) advanced by continuation T15868 with scoped conditional results on locality bounds, component preservation, and Nielsen-Ninomiya evasion.
+- Current untriaged count: 4,001 (reduced by 20 obligations across T15865, T15866, T15867, T15868)
+- Scoped conditional results (native target open): 86 (increased by 20 from Session 132 baseline 66)
 - Blocked obligations across categories: 9
