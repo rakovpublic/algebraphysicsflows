@@ -82,4 +82,44 @@ public final class SourceMechanismCertificate extends CertifiedResult {
         protected boolean check(){try{return request.isValid()&&executionValid()&&request.canonical().equals(((Map<?,?>)certificate().get("execution")).get("input_canonical"))&&jsonWithoutCertificateField("execution").equals(new FirstHit(request,hitData(request)).json());}catch(RuntimeException e){return false;}}
         private static Map<String,Object> hitData(HitRequest r){List<String> missing=new ArrayList<>(),supplied=new ArrayList<>();for(HitHypothesis x:HitHypothesis.values())(r.assumptions.contains(x)?supplied:missing).add(x.name());return c().put("chi0",r.chi0).put("c0",r.c0).put("supplied_hypotheses",supplied).put("missing_hypotheses",missing).put("time_bound",missing.isEmpty()?Rational.ONE.subtract(r.chi0).divide(r.c0):null).put("parent_hash",r.parent.resultHash()).put("parent_payload",r.parent.json()).put("uniform_bound_from_pointwise_parent",false).put("native_first_hit",false).map();}
     }
+
+    /** Compare a conditional first-hit envelope with a DECLARED regular invariant-boundary envelope. */
+    public static final class RegularityComparison implements Serializable {
+        private static final long serialVersionUID=1L;
+        public static final class Request implements Serializable {
+            private static final long serialVersionUID=1L;
+            public final FirstHit parent;
+            /** Assumed on the identical supplied absolutely continuous local trajectory, from the same initial value through its pre-hit interval: chi' <= K(1-chi). */
+            public final Rational upperRate;
+            public Request(FirstHit parent,Rational upperRate){
+                this.parent=parent;this.upperRate=upperRate;
+                if(!valid())throw new IllegalArgumentException("actual conditional first-hit parent and declared nonnegative regularity coefficient");
+            }
+            public boolean valid(){return parent!=null&&parent.valid()&&upperRate!=null&&upperRate.signum()>=0;}
+        }
+        public enum Status { INCOMPATIBLE_DECLARED_ENVELOPES, LOWER_HIT_PREMISES_MISSING }
+        public final Request parents;
+        public final Status status;
+        public final Rational initialGap, lowerHitHorizon, conflictAfter;
+        public final String scope="SUPPLIED_SAME_LOCAL_TRAJECTORY_ENVELOPES_ONLY; no native evolution, clock, law or first hit";
+        private RegularityComparison(Request p){
+            parents=p;
+            var request=p.parent.request;
+            initialGap=Rational.ONE.subtract(request.chi0);
+            if(!request.assumptions.containsAll(EnumSet.allOf(HitHypothesis.class))){
+                status=Status.LOWER_HIT_PREMISES_MISSING;lowerHitHorizon=null;conflictAfter=null;
+            }else{
+                status=Status.INCOMPATIBLE_DECLARED_ENVELOPES;
+                lowerHitHorizon=initialGap.divide(request.c0);
+                Rational start=p.upperRate.signum()==0?Rational.ZERO:lowerHitHorizon.subtract(Rational.ONE.divide(p.upperRate));
+                conflictAfter=start.signum()<0?Rational.ZERO:start;
+                if(conflictAfter.compareTo(lowerHitHorizon)>=0)throw new IllegalStateException("the open contradiction interval must be nonempty");
+            }
+        }
+        public boolean valid(){return parents.valid();}
+        public static RegularityComparison compute(Request p){
+            if(p==null||!p.valid())throw new IllegalArgumentException("actual supplied regularity comparison request");
+            return new RegularityComparison(p);
+        }
+    }
 }

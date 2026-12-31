@@ -1,0 +1,45 @@
+{
+  "overlay_order": [
+    {
+      "path": "docs/audit/session120/SESSION120_TASK_LEDGER.json",
+      "sha256": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1"
+    },
+    {
+      "path": "docs/audit/session127/TASK_QUEUE_RUN.json",
+      "sha256": "b48d73dab2fd58df84ab9d450272154934a48408f77e9510693792225127301d"
+    },
+    {
+      "path": "docs/audit/session127/RECOVERY_QUEUE_OVERLAY.json",
+      "sha256": "ee5e9d66185b70a269096aa14cf744b1e6d467c0b3de303537e48278b59fa6a4"
+    },
+    {
+      "path": "docs/audit/session128/TASK_QUEUE_RUN.json",
+      "sha256": "faa789e9d8086aa5990ae38c94e26d21afafdc071f2585ef0164a6e7f675acea"
+    },
+    {
+      "path": "docs/audit/session128/java17-continuation/QUEUE_DELTA.json",
+      "sha256": "bb873841915040093989e55379dbc5518c4a77e602841a385d1e03bf338fee8d"
+    },
+    {
+      "path": "docs/audit/session128/covector-continuation/QUEUE_DELTA.json",
+      "sha256": "744959ee9f4d4eace119b42e5045ace73ad02fe64e265fa2c87f46e628065697"
+    }
+  ],
+  "verified_original_pointers": 4096,
+  "inherited_references_separate": 2207,
+  "newly_triaged": 10,
+  "original_closed": 0,
+  "status_counts": {
+    "BLOCKED_DEPENDENCY": 2,
+    "BLOCKED_MISSING_NATIVE_EVENT_TO_MARKING_MAP": 1,
+    "BLOCKED_MISSING_SOURCE_EQUATION": 5,
+    "BLOCKED_MISSING_SOURCE_PARITY_MAP": 1,
+    "NOT_YET_TRIAGED": 4076,
+    "SCOPED_CONDITIONAL_RESULT_NATIVE_TARGET_OPEN": 11
+  },
+  "next_task": {
+    "id": "T13560",
+    "pointer": "/initial_obligations/2020",
+    "rationale": "Compare constructed left and right SU2 actions on authenticated equipment without assuming independent physical gauging."
+  }
+}

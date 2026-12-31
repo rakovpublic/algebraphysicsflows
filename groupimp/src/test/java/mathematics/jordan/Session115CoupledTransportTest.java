@@ -60,6 +60,65 @@ public class Session115CoupledTransportTest {
   rejects(()->t.realStructure(alpha.apply(vec(s,CLIFFORD_SPINOR,1))),"same ACTUAL typed module");rejects(()->s.realVectorPart(vec(s,EQUIPPED,1)),"same ACTUAL typed module");rejects(()->s.partnerInclude(vec(s,ADAPTED_EVEN,1)),"same ACTUAL typed module");assertTrue(s.equal(s.partner(vec(s,ADAPTED_EVEN,1)),s.partnerInclude(s.toConjugate(s.conjugate(vec(s,ADAPTED_EVEN,1))))));RationalComplex[][] cp=alpha.map(EQUIPPED);cp[0][0]=Qi.of(999,0);assertFalse(Qi.equal(cp,alpha.map(EQUIPPED)));RationalComplex[][] full=two.parents.pairArrow.parents.sourceArrow.incomingCliffordSpin();full[0][0]=Qi.of(999,0);assertFalse(Qi.equal(full,two.parents.pairArrow.parents.sourceArrow.incomingCliffordSpin()));
   rejects(()->run(m.localCarrierDescent.session115.coupledInputs,alpha.parents,"coupled-tail-arrow-s115",Session113Action.Form.class),"wrong typed output");assertEquals(0,Session115SemilinearTail.Arrow.class.getConstructors().length);assertEquals(0,Session115SemilinearTail.Path.class.getConstructors().length);
  }
+ @Test public void eAlgebraicDualInActualEquippedPartner() throws Exception {
+  List<Object> evidence=new ArrayList<>();
+  for(Session115EquippedPairTail.Result current:Arrays.asList(two,three)){
+   Session115EquippedPairTail.Result previous=current.parents.previous;
+   RationalComplex[][] M=current.parents.pairArrow.adaptedSpin(), D=Qi.transpose(Session107Effective.inverse(M));
+   RationalComplex[][] P=current.parents.pairArrow.parents.sourceArrow.incomingPhysical();
+   RationalComplex[][] I=current.inclusion(), F=current.equippedCovectorInclusion();
+   RationalComplex[][] h=Qi.mul(Qi.adjoint(I),Qi.mul(current.frame.metric(),I));
+   assertSame(previous.targetPair,current.parents.pairArrow.source);
+   assertTrue(Qi.equal(Qi.mul(F,D),Qi.mul(P,previous.equippedCovectorInclusion())));
+   assertTrue(Qi.equal(Qi.mul(current.partnerProjection(),Qi.mul(F,Qi.transpose(h))),Qi.identity(h.length)));
+   List<RationalComplex[][]> left=current.frame.left(),right=current.frame.right(),restrictions=new ArrayList<>();
+   for(int k=0;k<left.size();k++){
+    RationalComplex[][] onPair=Qi.mul(current.projection(),Qi.mul(left.get(k),I));
+    assertTrue(Qi.equal(Qi.mul(left.get(k),I),Qi.mul(I,onPair)));
+    assertTrue(Qi.equal(Qi.mul(right.get(k),F),Qi.mul(F,Qi.transpose(onPair))));
+    restrictions.add(onPair);
+   }
+   Map<String,Object> row=new LinkedHashMap<>();row.put("G",complex(current.frame.metric()));row.put("I",complex(I));
+   row.put("J",complex(current.frame.realStructure()));row.put("F",complex(F));row.put("oldF",complex(previous.equippedCovectorInclusion()));
+   row.put("P",complex(P));row.put("M",complex(M));row.put("A",mats(restrictions));row.put("R",mats(right));evidence.add(row);
+  }
+  String output=System.getProperty("s129.export");
+  if(output!=null)Files.writeString(Paths.get(output),Session111TargetGradesTest.json(evidence),StandardCharsets.UTF_8);
+ }
+ @Test public void fDistinguishRepresentedWeakLeftAndOpposite() throws Exception {
+  List<Object> evidence=new ArrayList<>();Session115EquippedPairTail.WeakActions previous=null;
+  var weak=Session115ContinuationTest.cert.interaction.audit.target.parent.lift().exterior().parents.weak.action;
+  var field=Session94Field.fromRadicands(weak.radicands());
+  List<RationalComplex[][]> generators=new ArrayList<>();for(var x:weak.matrices())generators.add(Session107Operator.gaussian(field,x));
+  var basis=new mathematics.representation.Echelon(2*weak.dimension*weak.dimension);
+  for(var x:generators)assertTrue(basis.add(Qi.flattenRealified(x)));
+  for(var endpoint:Arrays.asList(one,two,three)){
+   var w=endpoint.weakActions();assertSame(endpoint,w.parent);
+   var l=w.left();var r=w.opposite();var g=w.jFixed();var J=endpoint.frame.realStructure();
+   var P=endpoint.parents.pairArrow.parents.sourceArrow.incomingPhysical();
+   for(int i=0;i<l.size();i++){
+    assertFalse(Qi.isZero(l.get(i)));assertFalse(Qi.isZero(r.get(i)));
+    assertTrue(Qi.equal(Session107Operator.realConjugate(J,g.get(i)),g.get(i)));
+    assertFalse(Qi.equal(Session107Operator.realConjugate(J,Qi.add(l.get(i),r.get(i))),Qi.add(l.get(i),r.get(i))));
+    for(int j=0;j<l.size();j++){
+     assertTrue(Qi.isZero(Qi.mul(l.get(i),r.get(j))));
+     Rational[] c=basis.coordinates(Qi.flattenRealified(Qi.commutator(generators.get(i),generators.get(j))));assertNotNull(c);
+     var v=new mathematics.linear.RationalVector(c);
+     assertTrue(Qi.equal(Qi.commutator(l.get(i),l.get(j)),Session111SourceInteraction.linear(l,v)));
+     assertTrue(Qi.equal(Qi.commutator(r.get(i),r.get(j)),Qi.scale(Session111SourceInteraction.linear(r,v),Qi.of(-1,0))));
+     assertTrue(Qi.equal(Qi.commutator(g.get(i),g.get(j)),Session111SourceInteraction.linear(g,v)));
+    }
+    if(previous!=null){
+     assertTrue(Qi.equal(Qi.mul(l.get(i),P),Qi.mul(P,previous.left().get(i))));
+     assertTrue(Qi.equal(Qi.mul(r.get(i),P),Qi.mul(P,previous.opposite().get(i))));
+    }
+   }
+   Map<String,Object> e=new LinkedHashMap<>();e.put("small",mats(generators));e.put("left",mats(l));e.put("opposite",mats(r));e.put("fixed",mats(g));
+   e.put("J",complex(J));e.put("P",complex(P));e.put("leftSupport",complex(w.leftSupport()));e.put("rightSupport",complex(w.rightSupport()));evidence.add(e);previous=w;
+  }
+  String output=System.getProperty("s129.weakExport");
+  if(output!=null)Files.writeString(Paths.get(output),Session111TargetGradesTest.json(evidence),StandardCharsets.UTF_8);
+ }
  static Object mats(List<RationalComplex[][]> x){return Session113StructuralTest.matList(x);}
  static Object suite(Session115PairScalarExtension.Suite q){Map<String,Object> o=new LinkedHashMap<>();o.put("pair",Session115TransportTest.pair(q.tail.targetPair));o.put("G",complex(q.tail.frame.metric()));o.put("J",complex(q.tail.frame.realStructure()));o.put("Gamma",complex(q.tail.frame.grading()));o.put("M",complex(q.tail.projection()));o.put("R",complex(q.tail.inclusion()));o.put("MR",complex(q.tail.partnerProjection()));o.put("RR",complex(q.tail.partnerInclusion()));o.put("beta",mats(q.tail.polarizations()));o.put("amplitudes",mats(q.tail.amplitudes()));o.put("Q",matrix(q.tail.sourceQuotient()));o.put("h",complex(q.tail.hMap()));o.put("generators",q.field.generators());return o;}
  static Object arrowData(Session115SemilinearTail.Arrow a){Map<String,Object> o=new LinkedHashMap<>();o.put("source",suite(a.parents.source));o.put("target",suite(a.parents.target));Map<String,Object> maps=new LinkedHashMap<>();for(Session115PairScalarExtension.Kind k:Session115PairScalarExtension.Kind.values())maps.put(k.name(),complex(a.map(k)));o.put("maps",maps);List<Object> steps=new ArrayList<>();for(Session111SourceReduction.Step z:a.parents.target.tail.parents.pairArrow.parents.sourceArrow.parents.steps)steps.add(Arrays.asList(z.a,z.b,z.parameter.toString()));o.put("steps",steps);List<Object> images=new ArrayList<>();for(Session114ExactField.Scalar z:a.parents.embedding.basisImages())images.add(complex(new RationalComplex[][]{z.coefficients()}));o.put("embedding_images",images);return o;}

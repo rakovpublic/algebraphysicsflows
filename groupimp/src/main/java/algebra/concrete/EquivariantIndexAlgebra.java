@@ -5,6 +5,8 @@ import mathematics.linear.*;
 import mathematics.numbers.Rational;
 import mathematics.topology.EquivariantIndexTheory;
 import mathematics.topology.IndexProblem;
+import mathematics.topology.IndexLocalCoefficients;
+import algebra.imp.Algebra;
 
 import java.math.BigInteger;
 import java.util.*;
@@ -15,6 +17,8 @@ import java.util.*;
  * equivariant index with Lefschetz localisation at actual fixed cells and the free-action regular-representation theorem, eta / boundary correction, spectral-flow index.
  */
 public final class EquivariantIndexAlgebra extends ConcreteAlgebra<IndexProblem> {
+    public final Algebra<IndexLocalCoefficients.Request> localCoefficientInputs;
+    public final Algebra<IndexLocalCoefficients.Result> localCoefficientIndices;
     public EquivariantIndexAlgebra(ConcreteMathematics m, EquivariantBifurcationAlgebra bifurcation) {
         super(carrier("EquivariantIndex(Q)", IndexProblem.class, "Finite spectral geometry (oriented cell complex, D = d + d^T, chirality) with optional certified finite action and declared boundary", IndexProblem::isValid), m.unit);
         CCDRFinitePathSession98Operations.Carriers c = m.ccdrFinitePaths.session98;
@@ -27,6 +31,9 @@ public final class EquivariantIndexAlgebra extends ConcreteAlgebra<IndexProblem>
             return IndexProblem.withBoundary("declared graph with boundary", "DECLARED_TEST_GEOMETRY", (Integer) g[0], cast(g[1]), B); });
         unary("dirac-index", algebra(), c.index, true, p -> EquivariantIndexTheory.diracIndex("dirac-index", p));
         unary("equivariant-index", algebra(), c.index, true, p -> EquivariantIndexTheory.equivariantIndex("equivariant-index", p));
+        localCoefficientInputs=carrier("IndexLocalCoefficientInputS131",IndexLocalCoefficients.Request.class,"Actual certified graph action and explicit positive-metric coefficient links and fibre lifts",x->x!=null&&x.valid());
+        localCoefficientIndices=carrier("IndexLocalCoefficientsS131",IndexLocalCoefficients.Result.class,"Actual local-coefficient kernel characters and weighted fixed-cell formula; no physical family",x->x!=null&&x.valid());
+        unary("equivariant-index-local-coefficients-s131",localCoefficientInputs,localCoefficientIndices,true,IndexLocalCoefficients::construct);
         binary("eta-boundary", algebra(), m.finiteVectors.algebra(), c.index, true, (p, v) -> { int b = p.boundaryVertices().size(); if (b == 0) return EquivariantIndexTheory.etaBoundary("eta-boundary", p, null); if (v.dimension() != b * b) throw MathFailure.invalid("boundary operator " + b + " x " + b);
             Rational[][] A = new Rational[b][b]; for (int i = 0; i < b; i++) for (int j = 0; j < b; j++) A[i][j] = v.get(i * b + j); return EquivariantIndexTheory.etaBoundary("eta-boundary", p, A); });
         binary("spectral-flow-index", bifurcation.algebra(), m.finiteVectors.algebra(), c.index, true, (f, v) -> { if (v.dimension() != 2) throw MathFailure.invalid("argument [a, b]"); return EquivariantIndexTheory.spectralFlowIndex("spectral-flow-index", f, v.get(0), v.get(1)); });

@@ -13,6 +13,8 @@ public final class CCDRSession115Operations {
   public final Algebra<Session115PairTransport.Arrow> pairArrows;
   public final Algebra<Session115PairTransport.CompositionRequest> compositionInputs;
   public final Algebra<Session115PairTransport.Composition> compositions;
+  public final Algebra<Session131PairComparison.Request> relativePairInputs;
+  public final Algebra<Session131PairComparison.Result> relativePairs;
   public final Algebra<Session115SourceSectionArrow.Request> sectionInputs;
   public final Algebra<Session115SourceSectionArrow.Arrow> sectionArrows;
   public final Algebra<Session115EquippedPairTail.Request> tailInputs;
@@ -51,6 +53,9 @@ public final class CCDRSession115Operations {
    owner.unary("pair-map-scalar-extension-s115",scalarInputs,scalarExtensions,true,Session115PairScalarExtension::construct);
    owner.unary("source-pair-arrow-s115",pairInputs,pairArrows,true,Session115PairTransport::construct);
    owner.unary("source-pair-composition-s115",compositionInputs,compositions,true,Session115PairTransport::compose);
+   relativePairInputs=owner.carrier("RelativePairInputS131",Session131PairComparison.Request.class,"Two supplied S115 paths on the same actual root pair and source interaction",x->x!=null&&x.valid());
+   relativePairs=owner.carrier("RelativePairS131",Session131PairComparison.Result.class,"Relative marking, Fock, determinant-line and forward dual comparison; not a physical boundary arrow",x->x!=null&&x.valid());
+   owner.unary("source-pair-relative-s131",relativePairInputs,relativePairs,true,Session131PairComparison::compare);
    owner.unary("raw-source-pair-pullback-s115",sectionInputs,sectionArrows,true,Session115SourceSectionArrow::construct);
    owner.law("S115 pair transport retains the actual supplied Frame/Spin history. Raw section transport selects neither physical U/t nor family-three/common B and does not repair original fullP7.");
   }

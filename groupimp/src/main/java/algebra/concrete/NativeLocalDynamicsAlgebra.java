@@ -21,6 +21,8 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
     public Algebra<SourceMechanismCertificate> mechanismResults(){return mechanismResults;}
     public Algebra<SourceMechanismCertificate.HitRequest> hitInputs(){return hitInputs;}
     public Algebra<SourceMechanismCertificate.FirstHit> hitResults(){return hitResults;}
+    public final Algebra<SourceMechanismCertificate.RegularityComparison.Request> regularityInputs;
+    public final Algebra<SourceMechanismCertificate.RegularityComparison> regularityComparisons;
     private final Algebra<UpdateLaw> laws;
     private final Algebra<LocalTransitionRequest> requests;
     private final Algebra<SpectralFlagRequest> spectralInputs;
@@ -41,6 +43,9 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
         unary("balance-system",balanceInputs,balances,true,ObservableIdentifiabilityCertificate.Balance::compute);
         unary("observable-identifiability",observableInputs,observables,true,ObservableIdentifiabilityCertificate::compute);
         unary("conditional-first-hit-bound",hitInputs,hitResults,true,SourceMechanismCertificate.FirstHit::compute);
+        regularityInputs=carrier("FirstHitRegularityInputS131",SourceMechanismCertificate.RegularityComparison.Request.class,"Identical conditional first-hit parent and declared invariant-boundary upper derivative envelope",x->x!=null&&x.valid());
+        regularityComparisons=carrier("FirstHitRegularityComparisonS131",SourceMechanismCertificate.RegularityComparison.class,"Exact contradiction interval or missing lower-bound premises; no native event",x->x!=null&&x.valid());
+        unary("conditional-first-hit-regularity-s131",regularityInputs,regularityComparisons,true,SourceMechanismCertificate.RegularityComparison::compute);
         unary("source-trigger-selection-audit",mechanismInputs,mechanismResults,true,SourceMechanismCertificate::trigger);
         laws=carrier("LocalUpdateLawInput",UpdateLaw.class,"Source-law evidence or declared comparator translation",x->x!=null&&x.isValid());
         requests=carrier("LocalTransitionInput",LocalTransitionRequest.class,"Local pre-state, law, parameter and linear constraints",x->x!=null&&x.isValid());

@@ -73,12 +73,60 @@ public final class Session115EquippedPairTail {
   public boolean valid(){return parents.valid()&&frame.valid()&&targetPair.valid();}
   public RationalComplex[][] projection(){return Qi.copy(projection);}public RationalComplex[][] inclusion(){return Qi.copy(inclusion);}
   public RationalComplex[][] partnerInclusion(){return Qi.copy(partnerInclusion);}public RationalComplex[][] partnerProjection(){return Qi.copy(partnerProjection);}
+  /** Linear embedding of algebraic dual columns into the actual equipped J partner.
+   * Uses the induced metric; the unweighted partner inclusion acts on conjugate
+   * primal coordinates instead. No S112/S94 or physical-source identification. */
+  public RationalComplex[][] equippedCovectorInclusion(){
+   RationalComplex[][] h=Qi.mul(Qi.adjoint(inclusion),Qi.mul(frame.metric(),inclusion));
+   return Qi.mul(partnerInclusion,Session107Effective.inverse(Qi.transpose(h)));
+  }
+  public WeakActions weakActions(){return new WeakActions(this);}
   public RationalMatrix admittedBasis(){return admittedBasis;}public RationalMatrix sourceQuotient(){return sourceQuotient;}
   public RationalComplex[][] hMap(){return Qi.copy(hMap);}public RationalComplex[][] coefficientMap(){return Qi.copy(coefficientMap);}
   public List<RationalComplex[][]> amplitudes(){return Session107Operator.copy(amplitudes);}public List<RationalComplex[][]> polarizations(){return Session107Operator.copy(polarizations);}
   public boolean admitsVector(RationalVector x){need(x!=null&&x.dimension()==10,"actual real ten-vector domain");return Session111SourceInteraction.zero(sourceQuotient.multiply(x));}
  }
  public static Result construct(Request q){need(q!=null&&q.valid(),"actual matched equipped pair-tail request");return new Result(q);}
+ /** Weak quaternion labels on an existing Frame. The right operators are an
+  * opposite action; negate their infinitesimal generators for the ordinary
+  * Lie convention. Neither slot is a selection of a native gauged factor. */
+ public static final class WeakActions implements java.io.Serializable {
+  public final Result parent;
+  private final List<RationalComplex[][]> left,opposite,jFixed;
+  private final RationalComplex[][] leftSupport,rightSupport;
+  private WeakActions(Result p){
+   parent=p;
+   Session107Operator.Lift lift=p.parents.root.interaction.audit.target.parent.lift();
+   var weak=lift.exterior().parents.weak.action;
+   Session94Field field=Session94Field.fromRadicands(weak.radicands());
+   var initial=lift.left();var ls=p.frame.left();var rs=p.frame.right();
+   RationalComplex[][] j=p.frame.realStructure();
+   int id=label(initial,Session107Operator.representation(1,Qi.identity(weak.dimension)));
+   leftSupport=ls.get(id);rightSupport=rs.get(id);
+   need(Qi.equal(Qi.mul(leftSupport,leftSupport),leftSupport)&&Qi.equal(Qi.mul(rightSupport,rightSupport),rightSupport)
+        &&Qi.isZero(Qi.mul(leftSupport,rightSupport))&&Qi.isZero(Qi.mul(rightSupport,leftSupport))
+        &&Qi.equal(Session107Operator.realConjugate(j,leftSupport),rightSupport),"distinct actual weak supports exchanged by equipped J");
+   List<RationalComplex[][]> l=new ArrayList<>(),r=new ArrayList<>(),g=new ArrayList<>();
+   for(RationalComplex[][][] x:weak.matrices()){
+    int k=label(initial,Session107Operator.representation(1,Session107Operator.gaussian(field,x)));
+    var a=ls.get(k);var b=rs.get(k);var mate=Session107Operator.realConjugate(j,a);
+    need(Qi.equal(mate,Qi.scale(b,Qi.of(-1,0)))&&Qi.equal(Qi.mul(leftSupport,a),a)&&Qi.equal(Qi.mul(a,leftSupport),a)
+         &&Qi.equal(Qi.mul(rightSupport,b),b)&&Qi.equal(Qi.mul(b,rightSupport),b),"actual opposite weak Lie sign and support");
+    l.add(a);r.add(b);g.add(Qi.add(a,mate));
+   }
+   left=Session107Operator.copy(l);opposite=Session107Operator.copy(r);jFixed=Session107Operator.copy(g);
+  }
+  private static int label(List<RationalComplex[][]> actions,RationalComplex[][] value){
+   int result=-1;
+   for(int k=0;k<actions.size();k++)if(Qi.equal(actions.get(k),value)){need(result<0,"unique represented weak label");result=k;}
+   need(result>=0,"actual weak label on the root lift");return result;
+  }
+  public List<RationalComplex[][]> left(){return Session107Operator.copy(left);}
+  public List<RationalComplex[][]> opposite(){return Session107Operator.copy(opposite);}
+  public List<RationalComplex[][]> jFixed(){return Session107Operator.copy(jFixed);}
+  public RationalComplex[][] leftSupport(){return Qi.copy(leftSupport);}
+  public RationalComplex[][] rightSupport(){return Qi.copy(rightSupport);}
+ }
  public static final class PointRequest implements java.io.Serializable {
   public final Result parent;private final RationalVector vector;private final RationalComplex[][] family;
   public PointRequest(Result p,RationalVector x,RationalComplex[][] y){need(p!=null&&p.valid()&&x!=null&&x.dimension()==10,"actual transported tail and real ten-vector");Session107TensorLaws.shape(y,3,3);need(Qi.equal(y,Qi.transpose(y)),"same supplied symmetric family coefficient channel");parent=p;vector=new RationalVector(Session107FluctuationMap.values(x));family=Qi.copy(y);}

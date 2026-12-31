@@ -34,6 +34,18 @@ public final class Session112SourceAlgebra {
    List<RationalComplex[][]> ce=new ArrayList<>();for(Rational[] x:RationalEchelon.nullspace(centralRows,realDimension))ce.add(Session111SourceInteraction.linear(bs,new mathematics.linear.RationalVector(x)));centre=Session107Operator.copy(ce);realCentreDimension=ce.size();products=Collections.unmodifiableList(ps);stars=Collections.unmodifiableList(ss);
   }
   public boolean valid(){return parents.valid();}public List<RationalComplex[][]> basis(){return Session107Operator.copy(basis);}public List<RationalComplex[][]> centre(){return Session107Operator.copy(centre);}public RationalComplex[][] metric(){return Qi.copy(metric);}public RationalComplex[][] epsilon(){return Qi.copy(epsilon);}public RationalComplex[][] localPseudoreality(){return Qi.copy(j);}public List<mathematics.linear.RationalVector> products(){return products;}public List<mathematics.linear.RationalVector> stars(){return stars;}
+  /** Coordinate antireal structure for a nonzero, supplied orientation/section
+   * coefficient on the actual det(E) line. Does not choose such a section. */
+  public RationalComplex[][] localPseudoreality(RationalComplex section){
+   need(section!=null&&!Qi.isZero(section),"nonzero supplied determinant-line section");
+   return Qi.scale(j,section);
+  }
+  /** Tests the real quaternion commutant in the same E coordinates. */
+  public boolean commutesWithLocalPseudoreality(RationalComplex[][] x,RationalComplex section){
+   Session107TensorLaws.shape(x,j.length,j.length);
+   RationalComplex[][] k=localPseudoreality(section);
+   return Qi.equal(Qi.mul(x,k),Qi.mul(k,Qi.conj(x)));
+  }
   /** Actual associative defining action. The natural dual is a RIGHT action. */
   public RationalComplex[][] left(RationalComplex[][] a,RationalComplex[][] x){return Qi.mul(a,x);}
   public RationalComplex[][] right(RationalComplex[][] x,RationalComplex[][] b){return Qi.mul(x,b);}
@@ -73,6 +85,15 @@ public final class Session112SourceAlgebra {
   public boolean valid(){return parents.valid();}public RationalComplex[][] map(){return Qi.copy(map);}public RationalComplex[][] inverse(){return Qi.copy(inverse);}public List<mathematics.linear.RationalVector> coordinates(){return coordinates;}
   public RationalComplex[][] apply(RationalComplex[][] x){Session107TensorLaws.shape(x,5,5);return Qi.mul(map,Qi.mul(x,inverse));}
   public RationalComplex[][] pieceMap(Piece p){return part(map,p);}
+  /** Unique target section coefficient making the actual E-arrow intertwine
+   * the two conjugate-linear local operators. This is not a new marking. */
+  public RationalComplex intertwiningWeakSection(RationalComplex sourceSection){
+   RationalComplex[][] before=parents.from.localPseudoreality(sourceSection),u=pieceMap(Piece.E);
+   RationalComplex targetSection=sourceSection.divide(determinantCharacter.conjugate());
+   RationalComplex[][] after=parents.to.localPseudoreality(targetSection);
+   need(Qi.equal(Qi.mul(after,Qi.conj(u)),Qi.mul(u,before)),"same-source determinant-twisted pseudoreality square");
+   return targetSection;
+  }
   public LineValue transfer(LineValue x){need(x!=null&&x.parent==sourceTensors,"actual source determinant/conjugate line parent");RationalComplex d=Session88Clifford.det(pieceMap(x.piece));return new LineValue(targetTensors,x.piece,x.conjugated,x.value.multiply(x.conjugated?d.conjugate():d));}
  }
  public static Arrow arrow(ArrowRequest q){need(q!=null&&q.valid(),"actual algebra arrow request");return new Arrow(q);}

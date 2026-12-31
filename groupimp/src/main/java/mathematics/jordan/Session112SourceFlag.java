@@ -105,5 +105,12 @@ public final class Session112SourceFlag {
   public ArrowRequest(Flag f,Session111SourceReduction.Result a){need(f!=null&&f.valid()&&a!=null&&a.valid(),"actual source flag and accepted Frame/Spin arrow");need(f.parents.edge==a.parents.source.audit.target.parent.lift().generated().parents.comparison.parents.edge,"same native edge/Frame owner");need(f.sourceArrow==a.parents.previous,"actual previous transported flag parent, no identity-filled arrows");previous=f;arrow=a;}
   public boolean valid(){return previous.valid()&&arrow.valid();}
  }
- public static Flag transport(ArrowRequest r){need(r!=null&&r.valid(),"actual source flag arrow request");RationalComplex[][] s=r.arrow.incomingSpin();Flag out=new Flag(r.previous.parents,r.previous,r.arrow,Session89Local.s105Full(Qi.apply(s,Session88Clifford.even(r.previous.p))),Session89Local.s105Full(Qi.apply(s,Session88Clifford.even(r.previous.q))));RationalMatrix mapped=r.arrow.incomingVector().multiply(r.previous.compactBasis());need(mapped.columnProjector().equals(out.compactBasis().columnProjector()),"new target-free flag/actual source Spin square");return out;}
+ public static Flag transport(ArrowRequest r){
+  need(r!=null&&r.valid(),"actual source flag arrow request");
+  RationalComplex[][] s=r.arrow.incomingSpin();Flag before=r.previous;
+  Flag out=new Flag(before.parents,before,r.arrow,Session89Local.s105Full(Qi.apply(s,Session88Clifford.even(before.p))),Session89Local.s105Full(Qi.apply(s,Session88Clifford.even(before.q))));
+  need(Qi.equal(Qi.apply(s,Session88Clifford.even(before.orth)),Session88Clifford.even(out.orth)),"actual orthogonalized representative transported, not merely its ray");
+  RationalMatrix mapped=r.arrow.incomingVector().multiply(before.compactBasis());
+  need(mapped.columnProjector().equals(out.compactBasis().columnProjector()),"new target-free flag/actual source Spin square");return out;
+ }
 }

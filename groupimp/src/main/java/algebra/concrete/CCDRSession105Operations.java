@@ -14,6 +14,7 @@ public final class CCDRSession105Operations {
   public final Algebra<ExteriorModuleFamily.SingletForms> forms;
   public final Algebra<ExteriorModuleFamily.NeutralBranches> neutralBranches;
   public final Algebra<Session89Local.KrasnovPair> krasnov;
+  public final Algebra<Session131A1PhasePeriods.Result> a1PhasePeriods;
   public final Algebra<ExteriorModuleFamily.ScalarYukawa> scalars;
   public final Algebra<ExteriorModuleFamily.CommonFamilyRequest> familyInputs;
   public final Algebra<ExteriorModuleFamily.CommonFamily> families;
@@ -38,6 +39,8 @@ public final class CCDRSession105Operations {
    o.unary("actual-singlet-symmetric-forms",m.tannakianReconstruction.exteriorFamilies(),forms,true,ExteriorModuleFamily::singletForms);
    o.unary("both-neutral-character-branches",forms,neutralBranches,true,ExteriorModuleFamily::neutralBranches);
    o.unary("krasnov-endpoint-pair",o.a1Comparisons(),krasnov,true,Session89Local::krasnovPair);
+   a1PhasePeriods=o.carrier("A1PhasePeriodsS131",Session131A1PhasePeriods.Result.class,"Adapted actual pair and integral Spin endpoint characters",x->x!=null&&x.valid());
+   o.unary("a1-phase-periods-s131",krasnov,a1PhasePeriods,true,Session131A1PhasePeriods::construct);
    o.unary("full-vector-scalar-yukawa",m.tannakianReconstruction.exteriorFamilies(),scalars,true,ExteriorModuleFamily::scalarYukawa);
    o.unary("common-family-evaluation",familyInputs,families,true,ExteriorModuleFamily::commonFamily);
    o.unary("associated-weyl-skeleton",skeletonInputs,skeletons,true,LocalModuleLaws::fieldSkeleton);

@@ -30,6 +30,11 @@ public final class CCDRSession107Operations {
   public final Algebra<Session107FluctuationMap.AlignedRequest> alignedInputs;public final Algebra<Session107FluctuationMap.Aligned> alignedTheorems;
   public final Algebra<Session107FluctuationMap.FrameRequest> locusFrameInputs;public final Algebra<Session107FluctuationMap.Frame> locusFrames;
   public final Algebra<Session107Operator.LiftRequest> independentLiftInputs;public final Algebra<Session107Operator.Frozen> independentLifts;public final Algebra<Session107Characters.LiftCharacters> liftCharacters;public final Algebra<Session107GlobalAnomaly.RepresentationResult> liftAnomalies;
+  public final Algebra<Session131CompactWeightLattice.Result> compactWeightLattices;
+  public final Algebra<Session131A1RepresentedPeriods.Request> a1RepresentedPeriodInputs;
+  public final Algebra<Session131A1RepresentedPeriods.Result> a1RepresentedPeriods;
+  public final Algebra<Session131ScalarStabilizerLattice.Request> scalarStabilizerLatticeInputs;
+  public final Algebra<Session131ScalarStabilizerLattice.Result> scalarStabilizerLattices;
   public final Algebra<Session107Completion.CouplingRequest> invariantInputs;public final Algebra<Session107Completion.Couplings> invariantCouplings;public final Algebra<Session107Completion.MinimalRequest> minimalInputs;public final Algebra<Session107Completion.Minimal> minimalTheorems;public final Algebra<Session107Completion.NeutralRequest> neutralInputs;public final Algebra<Session107Completion.Neutral> neutralExtensions;
   public final Algebra<Session107FluctuationMap.ColourTheorem> colourTheorems;public final Algebra<Session108FamilyFluctuations.Request> familyFactorInputs;public final Algebra<Session108FamilyFluctuations.Basis> familyFactors;public final Algebra<Session108FamilyFluctuations.PointRequest> familyPointInputs;public final Algebra<Session108FamilyFluctuations.Point> familyPoints;public final Algebra<Session108FamilyFluctuations.AlignedRequest> familyAlignedInputs;public final Algebra<Session108FamilyFluctuations.Aligned> familyAligned;
   public final Algebra<Session108LocusDescent.Request> newDescentInputs;public final Algebra<Session108LocusDescent.Result> newDescents;public final Algebra<Session108LocusDescent.StructuralRequest> globalMinimalInputs;public final Algebra<Session108LocusDescent.Structural> globalMinimal;
@@ -101,6 +106,14 @@ public final class CCDRSession107Operations {
    globalMinimalInputs=o.carrier("OptionalGlobalV6InputPOST_C3",Session108LocusDescent.StructuralRequest.class,"Actual minimal v6 plus separately authenticated new-locus descent",x->x!=null&&x.valid());globalMinimal=o.carrier("OptionalGlobalV6POST_C3",Session108LocusDescent.Structural.class,"Actual common scalar comparison; complex-chiral versus twisted-real presentation separate from numerical global section",x->x!=null&&x.valid());
    o.unary("independent-frozen-lift-post-c3",independentLiftInputs,independentLifts,true,Session107Operator::constructLift);
    o.unary("lift-central-characters-post-c3",independentLifts,liftCharacters,true,Session107Characters::fromLift);
+   compactWeightLattices=o.carrier("CompactWeightLatticeS131",Session131CompactWeightLattice.Result.class,"Exact represented quotient torus character and period lattices",x->x!=null&&x.valid());
+   o.unary("represented-compact-weight-lattice-s131",liftCharacters,compactWeightLattices,true,Session131CompactWeightLattice::construct);
+   a1RepresentedPeriodInputs=o.carrier("A1RepresentedPeriodInputS131",Session131A1RepresentedPeriods.Request.class,"Identical actual A1 comparison of the adapted Spin pair and represented generated lift",x->x!=null&&x.valid());
+   a1RepresentedPeriods=o.carrier("A1RepresentedPeriodS131",Session131A1RepresentedPeriods.Result.class,"Unimodular period comparison and actual full spinor weight multiset equality",x->x!=null&&x.valid());
+   o.unary("a1-represented-period-compare-s131",a1RepresentedPeriodInputs,a1RepresentedPeriods,true,Session131A1RepresentedPeriods::construct);
+   scalarStabilizerLatticeInputs=o.carrier("ScalarStabilizerLatticeInputS131",Session131ScalarStabilizerLattice.Request.class,"Actual same-parent supplied nonzero scalar orbit and quotient lattice",x->x!=null&&x.valid());
+   scalarStabilizerLattices=o.carrier("ScalarStabilizerLatticeS131",Session131ScalarStabilizerLattice.Result.class,"Integral stabilizer periods and scalar-orbit spectral comparison",x->x!=null&&x.valid());
+   o.unary("represented-scalar-stabilizer-lattice-s131",scalarStabilizerLatticeInputs,scalarStabilizerLattices,true,Session131ScalarStabilizerLattice::construct);
    o.unary("lift-spin-quotient-anomaly-post-c3",liftCharacters,liftAnomalies,true,Session107GlobalAnomaly::fromLift);
    o.unary("invariant-yukawa-spaces-post-c3",invariantInputs,invariantCouplings,true,Session107Completion::invariantCouplings);
    o.unary("compose-minimal-structural-v6-post-c3",minimalInputs,minimalTheorems,true,Session107Completion::composeMinimal);

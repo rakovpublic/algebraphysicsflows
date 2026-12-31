@@ -12,12 +12,37 @@ public class Session113StructuralTest {
  static <I,T>T run(Algebra<I> a,I x,String key,Class<T> c){return Session105TypedGraph.transfer(m,a,x,Session107TypedGraph.NODES.get(key).algebra,c);}
  static Session112SourceAlgebra.Result alg(Session112SourceFlag.Flag f){return run(m.localCarrierDescent.session112.algebraInputs,new Session112SourceAlgebra.Request(f,Session112SourceAlgebra.Contract.ALL_GRADED_COMPLEX_ENDOMORPHISMS),"source-endomorphisms-s112",Session112SourceAlgebra.Result.class);}
  @Test public void aOrthogonalReversalSignedMaps(){Session89Local.LocalAction e=equipped.audit.target.parent.lift().generated().parents.comparison.parents.edge;flag=run(m.localCarrierDescent.session112.flagInputs,new Session112SourceFlag.Request(e,Session112SourceFlag.Marking.PROJECTIVE_RAYS),"source-a1-flag-s112",Session112SourceFlag.Flag.class);reversal=run(m.localCarrierDescent.session112.flags,flag,"source-orthogonal-reversal-s113",Session112SourceFlag.Reversal.class);assertSame(flag,reversal.parent);assertArrayEquals(flag.orthogonalSecond(),reversal.first());assertTrue(Qi.isZero(Qi.add(Qi.mul(reversal.complexStructure(),flag.realBasis()),Qi.mul(flag.complexStructure(),flag.realBasis()))));comparison=run(m.localCarrierDescent.session112.comparisonInputs,new Session112SourceFlag.ComparisonRequest(flag,equipped),"source-a1-comparison-s112",Session112SourceFlag.Comparison.class);assertTrue(comparison.equalPlanes);algebra=alg(flag);}
- @Test public void bActualPrecedingAlgebraArrowsAndDeterminantLine(){Session111SourceInteraction.Result active=Session111SourceInteractionTest.point(equipped.audit.admittedBasis().column(0),Qi.identity(3));rotor1=run(m.localCarrierDescent.session111.reductionInputs,new Session111SourceReduction.Request(active,Arrays.asList(new Session111SourceReduction.Step(0,6,Rational.of(1,2)))),"source-reduction-s111",Session111SourceReduction.Result.class);rotor2=run(m.localCarrierDescent.session111.reductionInputs,new Session111SourceReduction.Request(rotor1,Arrays.asList(new Session111SourceReduction.Step(1,6,Rational.of(1,3)))),"source-reduction-s111",Session111SourceReduction.Result.class);
+ @Test public void bActualPrecedingAlgebraArrowsAndDeterminantLine() throws Exception {Session111SourceInteraction.Result active=Session111SourceInteractionTest.point(equipped.audit.admittedBasis().column(0),Qi.identity(3));rotor1=run(m.localCarrierDescent.session111.reductionInputs,new Session111SourceReduction.Request(active,Arrays.asList(new Session111SourceReduction.Step(0,6,Rational.of(1,2)))),"source-reduction-s111",Session111SourceReduction.Result.class);rotor2=run(m.localCarrierDescent.session111.reductionInputs,new Session111SourceReduction.Request(rotor1,Arrays.asList(new Session111SourceReduction.Step(1,6,Rational.of(1,3)))),"source-reduction-s111",Session111SourceReduction.Result.class);
   moved=run(m.localCarrierDescent.session112.arrowInputs,new Session112SourceFlag.ArrowRequest(flag,rotor1),"source-a1-arrow-s112",Session112SourceFlag.Flag.class);moved2=run(m.localCarrierDescent.session112.arrowInputs,new Session112SourceFlag.ArrowRequest(moved,rotor2),"source-a1-arrow-s112",Session112SourceFlag.Flag.class);a1=alg(moved);a2=alg(moved2);
   ar1=run(m.localCarrierDescent.session113.algebraArrowInputs,new Session112SourceAlgebra.ArrowRequest(algebra,a1),"source-algebra-arrow-s113",Session112SourceAlgebra.Arrow.class);ar2=run(m.localCarrierDescent.session113.algebraArrowInputs,new Session112SourceAlgebra.ArrowRequest(a1,a2),"source-algebra-arrow-s113",Session112SourceAlgebra.Arrow.class);
   assertFalse(rotor2.incomingVector().multiply(rotor1.incomingVector()).equals(rotor1.incomingVector().multiply(rotor2.incomingVector())));RationalComplex[][] g=Session112SourceAlgebra.compose(ar1,ar2),gi=Session107Effective.inverse(g),x=algebra.basis().get(2),y=algebra.basis().get(4);
   assertTrue(Qi.equal(ar2.apply(ar1.apply(x)),Qi.mul(g,Qi.mul(x,gi))));assertTrue(Qi.equal(ar1.apply(Qi.mul(x,y)),Qi.mul(ar1.apply(x),ar1.apply(y))));assertTrue(Qi.equal(Qi.mul(ar1.inverse(),Qi.mul(ar1.apply(x),ar1.map())),x));
+  var s1=rotor1.incomingSpin();var s2=rotor2.incomingSpin();var spin=Qi.mul(s2,s1);
+  assertSame(flag,moved.previous);assertSame(moved,moved2.previous);
+  List<Object> marking=new ArrayList<>();
+  RationalComplex[][] marks={flag.first(),flag.originalSecond(),flag.orthogonalSecond()};
+  RationalComplex[][] mid={moved.first(),moved.originalSecond(),moved.orthogonalSecond()};
+  RationalComplex[][] end={moved2.first(),moved2.originalSecond(),moved2.orthogonalSecond()};
+  for(int k=0;k<marks.length;k++){
+   var p0=Session88Clifford.even(marks[k]);var p1=Session88Clifford.even(mid[k]);var p2=Session88Clifford.even(end[k]);
+   assertArrayEquals(p1,Qi.apply(s1,p0));assertArrayEquals(p2,Qi.apply(s2,p1));assertArrayEquals(p2,Qi.apply(spin,p0));
+   marking.add(complex(new RationalComplex[][]{p0,p1,p2}));
+  }
+  String markPath=System.getProperty("s129.markingExport");
+  if(markPath!=null)Files.writeString(Paths.get(markPath),Session111TargetGradesTest.json(Map.of("S1",complex(s1),"S2",complex(s2),"marks",marking)),StandardCharsets.UTF_8);
   RationalComplex[][] u={{ar1.map()[0][0],ar1.map()[0][1]},{ar1.map()[1][0],ar1.map()[1][1]}};RationalComplex[] v={Qi.ONE,Qi.I},w={Qi.of(2,0),Qi.ONE};assertEquals(ar1.sourceLine.wedge(v,w).multiply(ar1.determinantCharacter),ar1.targetLine.wedge(Qi.apply(u,v),Qi.apply(u,w)));
+  List<Object> orientation=new ArrayList<>();RationalComplex section=Qi.of(2,1),s=section;
+  for(var a:Arrays.asList(ar1,ar2)){
+   var next=a.intertwiningWeakSection(s);var U=a.pieceMap(Session112SourceAlgebra.Piece.E);
+   assertEquals(next.negate(),a.intertwiningWeakSection(s.negate()));
+   var before=a.parents.from.localPseudoreality(s);var after=a.parents.to.localPseudoreality(next);
+   assertTrue(Qi.equal(Qi.mul(after,Qi.conj(U)),Qi.mul(U,before)));
+   assertFalse(Qi.equal(Qi.mul(a.parents.to.localPseudoreality(next.negate()),Qi.conj(U)),Qi.mul(U,before)));
+   Map<String,Object> receipt=new LinkedHashMap<>();receipt.put("U",complex(U));receipt.put("before",complex(before));receipt.put("after",complex(after));
+   receipt.put("sections",complex(new RationalComplex[][]{{s,next}}));orientation.add(receipt);s=next;
+  }
+  assertEquals(section.divide(ar2.determinantCharacter.multiply(ar1.determinantCharacter).conjugate()),s);
+  String file=System.getProperty("s129.weakSectionExport");if(file!=null)Files.writeString(Paths.get(file),Session111TargetGradesTest.json(orientation),StandardCharsets.UTF_8);
   rejects(()->Session112SourceAlgebra.compose(ar2,ar1),"actual shared");rejects(()->new Session112SourceAlgebra.ArrowRequest(algebra,a2),"preceding-parent");
  }
  @Test public void cArbitraryDiagnosticResidualsBeforeAdmission(){Session112Channels.Tensor t=run(m.localCarrierDescent.session110.jordanBridges,equipped.parents.source,"complete-chiral-tensors-s112",Session112Channels.Tensor.class);admission=run(m.localCarrierDescent.session112.admissionInputs,new Session112Channels.AdmissionRequest(equipped,t,Session112Channels.Domain.DIAGNOSTIC_COMPLEX_ENVELOPE),"complete-channel-admission-s112",Session112Channels.Admission.class);
