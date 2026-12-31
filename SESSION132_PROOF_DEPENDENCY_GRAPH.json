@@ -1,0 +1,914 @@
+{
+  "governing_endpoint": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+  "paths": {
+    "P1": "CDT–DA/O comparison retained",
+    "P2": "CST–DA/O retained; earlier convex-natural duration cut remains scoped",
+    "P3": "CFS–DA/O retained",
+    "P4": "CDT–Two-Tier retained",
+    "P5": "CST–Two-Tier retained; earlier convex-natural duration cut remains scoped",
+    "P6": "CFS–Two-Tier frozen",
+    "P7": "CDT–EJP leading; same-parent supplied S111/S112/S115 and actual S122 retained-graph comparisons",
+    "P8": "CST–EJP serious comparison retained; earlier convex-natural duration cut remains scoped",
+    "P9": "CFS–EJP serious comparison retained"
+  },
+  "governance": [
+    "No cross-path transfer of physical premises",
+    "No global clock or simultaneous fold",
+    "Local saturation not rank-one purity",
+    "Stream T remains N_PRESCRIBED_ONLY",
+    "X9 unadopted",
+    "SPLIT_ALL conditional and separate"
+  ],
+  "gates": [
+    {
+      "task": "T15777",
+      "original": [
+        "T13586"
+      ],
+      "parents": [
+        "actual shared S114 root pair",
+        "S115 ordered paths",
+        "S131 marking comparisons"
+      ],
+      "operation": "source-pair-relative-s131",
+      "status": "DERIVED_ON_SUPPLIED_P7_PARENTS",
+      "open": "physical fold, native gauge and boundary squares"
+    },
+    {
+      "task": "T15778",
+      "original": [
+        "T13588"
+      ],
+      "parents": [
+        "S113 Weyl",
+        "S119 signed jets"
+      ],
+      "operation": "lorentz-signed-jet-action-s131",
+      "status": "CONDITIONAL",
+      "open": "ordinary physical fields and boundary selection"
+    },
+    {
+      "task": "T15779",
+      "original": [
+        "T13584"
+      ],
+      "shared_dependency": "T15747",
+      "parents": [
+        "declared local parameter",
+        "integrable normal Lipschitz bound at invariant saturation"
+      ],
+      "status": "NO_GO_SCOPED",
+      "open": "authenticated local producer, first hit and actual pre/post marking"
+    },
+    {
+      "task": "T15780",
+      "original": [
+        "T13592",
+        "T13593",
+        "T13594"
+      ],
+      "parents": [
+        "S122 certified finite overlap"
+      ],
+      "operation": "overlap-coefficient-chirality-s131",
+      "status": "DERIVED_ON_SUPPLIED_FINITE_OVERLAP",
+      "open": "ordinary spacetime Weyl and mirror reduction"
+    },
+    {
+      "task": "T15781",
+      "original": [
+        "T13590"
+      ],
+      "parents": [
+        "S119 signed local jets",
+        "supplied constant coefficients"
+      ],
+      "operation": "normal-jet-coefficient-audit-s131",
+      "status": "CONDITIONAL",
+      "open": "native physical operator coefficients and boundary realization"
+    },
+    {
+      "task": "T15782",
+      "original": [
+        "T13596",
+        "T13600"
+      ],
+      "parents": [
+        "matching S113 Weyl",
+        "supplied opposite S119 trace blocks"
+      ],
+      "operation": "lorentz-opposite-trace-s131",
+      "status": "CONDITIONAL_AND_NO_GO_SCOPED",
+      "open": "native sign selection and actual mirror sector"
+    },
+    {
+      "task": "T15783",
+      "original": [
+        "T13579",
+        "T13587"
+      ],
+      "parents": [
+        "common-root S111 actual Clifford lifts",
+        "finite supplied vector relators"
+      ],
+      "operation": "source-spin-relator-signs-s131",
+      "status": "DERIVED_ON_SUPPLIED_RELATORS",
+      "open": "native event/Spin holonomy and OP20"
+    },
+    {
+      "task": "T15784",
+      "original": [
+        "T13304",
+        "T13306"
+      ],
+      "parents": [
+        "existing certified graph cochain action",
+        "supplied orthogonal local coefficient links and lift"
+      ],
+      "operation": "equivariant-index-local-coefficients-s131",
+      "status": "DERIVED_ON_SUPPLIED_GRAPH_LOCAL_COEFFICIENTS",
+      "open": "native family and physical lift"
+    },
+    {
+      "task": "T15785",
+      "original": [
+        "T13307"
+      ],
+      "parents": [
+        "actual S122 retained graph and links",
+        "T15784",
+        "supplied group/lift and real Euclidean slice"
+      ],
+      "operation": "source-edge-local-index-s131",
+      "status": "DERIVED_ON_ACTUAL_S122_WITH_SUPPLIED_LINKS_AND_LIFT",
+      "open": "physical Wilson/Dirac index or common family"
+    },
+    {
+      "task": "T15786",
+      "original": [
+        "T13306"
+      ],
+      "parents": [
+        "actual S122 equipment",
+        "actual antiunitary J with square +1",
+        "supplied compatible group lift"
+      ],
+      "operation": "source-edge-local-index-s131",
+      "status": "DERIVED_ON_ACTUAL_S122_WITH_SUPPLIED_J_COMPATIBLE_LIFT",
+      "open": "native certified real form, action and common family"
+    },
+    {
+      "task": "T15787",
+      "original": [
+        "T13582",
+        "T13306"
+      ],
+      "parents": [
+        "two actual S122 connections on identical source",
+        "explicit linear or conjugate-linear variance"
+      ],
+      "operation": "source-edge-parallel-hom-s131",
+      "status": "DERIVED_ON_ACTUAL_S122_WITH_SUPPLIED_CONNECTIONS",
+      "open": "native gauge or boundary arrow; identification of actual kinetic/Wilson operators"
+    },
+    {
+      "task": "T15788",
+      "original": [],
+      "shared_dependency": "T15747",
+      "parents": [
+        "actual conditional first-hit parent",
+        "declared upper rate on identical local trajectory"
+      ],
+      "operation": "conditional-first-hit-regularity-s131",
+      "status": "NO_GO_SCOPED",
+      "open": "no native law, clock or first-hit producer"
+    },
+    {
+      "task": "T15789",
+      "original": [
+        "T13582"
+      ],
+      "parents": [
+        "T15787 actual equipped Hom",
+        "S122 odd kinetic and weighted even pieces"
+      ],
+      "operation": "source-edge-wilson-hom-s131",
+      "status": "DERIVED_ON_ACTUAL_S122_WITH_SUPPLIED_CONNECTIONS",
+      "open": "native physical operator/domain"
+    },
+    {
+      "task": "T15790",
+      "original": [
+        "T13594"
+      ],
+      "parents": [
+        "actual T15789 endpoints",
+        "S122 certified overlaps",
+        "same supplied mass and spacing"
+      ],
+      "operation": "source-edge-overlap-hom-s131",
+      "status": "DERIVED_ON_ACTUAL_EQUIPPED_OVERLAP",
+      "open": "ordinary spacetime Weyl and physical domains"
+    },
+    {
+      "task": "T15791",
+      "original": [
+        "T12838",
+        "T14158"
+      ],
+      "parents": [
+        "actual overlap Hom map",
+        "full actual odd fermion actions",
+        "actual profile inclusions and retractions"
+      ],
+      "operation": "source-edge-overlap-action-compare-s131",
+      "status": "DERIVED_ON_ACTUAL_FINITE_EQUIPPED_PROFILES",
+      "open": "native admitted profile/action and boundary closure"
+    },
+    {
+      "task": "T15792",
+      "original": [
+        "T14159"
+      ],
+      "parents": [
+        "S122 actual Wilson operator and equipped antiunitary"
+      ],
+      "operation": "source-edge-wilson-action-visibility-s131",
+      "status": "NO_GO_SCOPED",
+      "open": "input Hessian does not identify an actual native kinetic operator"
+    },
+    {
+      "task": "T15793",
+      "original": [
+        "T13595",
+        "T14159"
+      ],
+      "parents": [
+        "actual even positive S122 stratum",
+        "same finite comparison mass/spacing"
+      ],
+      "operation": "source-edge-positive-overlap-s131",
+      "status": "NO_GO_SCOPED",
+      "open": "input Hessian does not identify certified overlap zero modes; no native physical modes"
+    },
+    {
+      "task": "T15794",
+      "original": [],
+      "dependencies": [
+        "T15780",
+        "T15792",
+        "T15793"
+      ],
+      "status": "INDEPENDENT_EXACT_HISTORICAL_EXPORT_REPLAY",
+      "evidence": "RESUMPTION_OPERATOR_VERIFICATION.json"
+    },
+    {
+      "task": "T15795",
+      "original": [
+        "T13486",
+        "T13494"
+      ],
+      "parents": [
+        "actual S107 lift characters",
+        "actual exterior block degrees"
+      ],
+      "operation": "represented-compact-weight-lattice-s131",
+      "status": "DERIVED_ON_ACTUAL_REPRESENTED_LIFT",
+      "open": "native source gauge action and physical normalization"
+    },
+    {
+      "task": "T15796",
+      "original": [
+        "T13490"
+      ],
+      "dependencies": [
+        "T15795"
+      ],
+      "operation": "represented-compact-weight-lattice-s131",
+      "status": "DERIVED_ON_ACTUAL_REPRESENTED_LIFT",
+      "open": "no native group realization"
+    },
+    {
+      "task": "T15797",
+      "original": [],
+      "dependencies": [
+        "T15795",
+        "T15796",
+        "S107 actual nonzero scalar orbit"
+      ],
+      "operation": "represented-scalar-stabilizer-lattice-s131",
+      "status": "DERIVED_ON_ACTUAL_SUPPLIED_SCALAR_ORBIT",
+      "open": "no selected vacuum or native source stabilizer"
+    },
+    {
+      "task": "T15798",
+      "original": [],
+      "dependencies": [
+        "T15797",
+        "actual S107 scalar infinitesimal action and pairing"
+      ],
+      "operation": "represented-scalar-stabilizer-lattice-s131",
+      "status": "NO_GO_SCOPED",
+      "open": "ray fixation does not select vector fixation or native phase"
+    },
+    {
+      "task": "T15799",
+      "original": [
+        "T13566"
+      ],
+      "parents": [
+        "actual S89 A1 LocalAction"
+      ],
+      "operation": "a1-endpoint-phases-s131",
+      "status": "DERIVED_ON_ACTUAL_ORDERED_REPRESENTATIVES",
+      "open": "no native orientation selection"
+    },
+    {
+      "task": "T15800",
+      "original": [
+        "T13567"
+      ],
+      "parents": [
+        "actual adapted Krasnov pair"
+      ],
+      "operation": "a1-phase-periods-s131",
+      "status": "DERIVED_ON_ACTUAL_ADAPTED_PAIR",
+      "open": "no native endpoint phases"
+    },
+    {
+      "task": "T15801",
+      "original": [
+        "T13570"
+      ],
+      "parents": [
+        "actual S89 reversal and common annihilator"
+      ],
+      "operation": "a1-exchange-squares-s131",
+      "status": "NO_GO_SCOPED",
+      "open": "same rays do not select the orthogonal map or Spin square"
+    },
+    {
+      "task": "T15802",
+      "original": [],
+      "dependencies": [
+        "T15801"
+      ],
+      "status": "INDEPENDENT_EXACT_EXPORT_REPLAY",
+      "evidence": "RESUMPTION_A1_EXCHANGE_VERIFICATION.json"
+    },
+    {
+      "task": "T15803",
+      "original": [
+        "T13566"
+      ],
+      "dependencies": [
+        "T15799",
+        "actual S89 ray centre"
+      ],
+      "operation": "a1-endpoint-phases-s131",
+      "status": "NO_GO_SCOPED",
+      "open": "represented vector/common-phase nonconjugacy does not select a native physical phase"
+    },
+    {
+      "task": "T15804",
+      "original": [
+        "T13567"
+      ],
+      "dependencies": [
+        "T15800"
+      ],
+      "operation": "a1-phase-periods-s131",
+      "status": "NO_GO_SCOPED",
+      "open": "compact center component mismatch, no native phase selection"
+    },
+    {
+      "task": "T15805",
+      "original": [],
+      "dependencies": [
+        "T15799"
+      ],
+      "operation": "a1-phase-trace-audit-s131",
+      "status": "NO_GO_SCOPED",
+      "open": "perturbative traces do not choose the cut; no global anomaly claim"
+    },
+    {
+      "task": "T15806",
+      "original": [],
+      "dependencies": [
+        "T15799",
+        "T15800"
+      ],
+      "operation": "a1-endpoint-tensors-s131",
+      "status": "NO_GO_SCOPED",
+      "open": "declared squared endpoint covector does not fix endpoint sign or adopt a physical interaction"
+    },
+    {
+      "task": "T15807",
+      "original": [],
+      "dependencies": [
+        "T15806"
+      ],
+      "operation": "a1-endpoint-tensors-s131",
+      "status": "NO_GO_SCOPED",
+      "open": "simultaneous central minus survives the joint declared quadratic tensor tests"
+    },
+    {
+      "task": "T15808",
+      "original": [
+        "T13490"
+      ],
+      "dependencies": [
+        "T15796",
+        "T15800",
+        "identical actual A1 ModuleComparison"
+      ],
+      "operation": "a1-represented-period-compare-s131",
+      "status": "DERIVED_ON_ACTUAL_SAME_PARENT_COMPARISON",
+      "open": "native source gauge action"
+    },
+    {
+      "task": "T15809",
+      "original": [
+        "T13498"
+      ],
+      "dependencies": [
+        "T15808"
+      ],
+      "operation": "a1-represented-period-compare-s131",
+      "status": "DERIVED_ON_ACTUAL_SIX_EXTERIOR_SECTORS",
+      "open": "physically gauged source fields"
+    },
+    {
+      "task": "T15810",
+      "original": [
+        "T13571"
+      ],
+      "dependencies": [
+        "T15801",
+        "actual opposite ordered S89 action"
+      ],
+      "operation": "a1-sector-exchange-s131",
+      "status": "NO_GO_SCOPED",
+      "open": "same projectors and charges do not recover actual marked field maps"
+    },
+    {
+      "task": "T15811",
+      "original": [],
+      "dependencies": [
+        "T15807",
+        "T15810"
+      ],
+      "operation": "a1-exchange-tensor-compare-s131",
+      "status": "DERIVED_ON_ACTUAL_SAME_PARENT_DECLARED_TENSORS",
+      "open": "no adopted deciding tensor or authenticated native exchange"
+    },
+    {
+      "task": "T15812",
+      "original": [
+        "T13571"
+      ],
+      "dependencies": [
+        "T15811",
+        "existing same-family S105 singlet forms"
+      ],
+      "operation": "a1-singlet-exchange-s131",
+      "status": "DERIVED_ON_ACTUAL_EXISTING_CHANNEL",
+      "open": "actual singlet line is fixed but nonzero forms flip; no selected fixed coefficient or native marked map"
+    },
+    {
+      "tasks": [
+        "T15813",
+        "T15814",
+        "T15815",
+        "T15816"
+      ],
+      "original": [
+        "T13762"
+      ],
+      "parents": [
+        "actual S89 Clifford tensor and both exchanges",
+        "same-parent S105 scalar and Fock frame",
+        "S105 Hom channels"
+      ],
+      "status": "DERIVED_ON_ACTUAL_REPRESENTED_TENSORS",
+      "open": "additional full Spin covariance not a native law"
+    },
+    {
+      "tasks": [
+        "T15817",
+        "T15818",
+        "T15819",
+        "T15820"
+      ],
+      "original": [
+        "T13763"
+      ],
+      "parents": [
+        "same-parent T15816 relations and weak restriction",
+        "S106 generated common family and evaluators",
+        "supplied weak scalar and common coefficient for mass ranks"
+      ],
+      "status": "DERIVED_CONDITIONALLY",
+      "open": "no native scalar, family, coefficient, or mass selection"
+    },
+    {
+      "tasks": [
+        "T15821",
+        "T15822"
+      ],
+      "original": [],
+      "parents": [
+        "T15817 actual weak Clifford restriction",
+        "actual compact-real orthogonal projector"
+      ],
+      "status": "AMBIENT_CLIFFORD_COVARIANCE_ONLY",
+      "open": "no physical gauge-group adoption"
+    },
+    {
+      "tasks": [
+        "T15823",
+        "T15824"
+      ],
+      "original": [],
+      "parents": [
+        "T15822 actual projected covariance",
+        "supplied nonzero sigma-fixed weak vector",
+        "two distinct actual A1 fixture addresses"
+      ],
+      "status": "AMBIENT_FIXED_VECTOR_COMPARISON",
+      "open": "no native or physical vacuum or gauge adoption"
+    },
+    {
+      "task": "T15825",
+      "operation": "event-bridge-audit-s124-c6",
+      "original_pointers": [
+        "/initial_obligations/2044"
+      ],
+      "status": "NO_GO_SCOPED",
+      "open": "Comparator point object identity cannot remove any native gate; no native event-to-marking producer."
+    },
+    {
+      "task": "T15826",
+      "operation": "variable-normal-jet-coefficient-audit-s132",
+      "original_pointers": [
+        "/initial_obligations/2049",
+        "/initial_obligations/2050"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "open": "Exact finite Leibniz leakage and formal all-order reflection cut on supplied coefficients."
+    },
+    {
+      "task": "T15827",
+      "operation": "CCDRFinitePath.sst101-current-strict",
+      "original_pointers": [
+        "/initial_obligations/2046"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "open": "Actual represented transition point consumption; equal replacement rejected in lineage, not in independent comparators."
+    },
+    {
+      "task": "T15828",
+      "operation": "variable-normal-jet-coefficient-audit-s132",
+      "original_pointers": [
+        "/initial_obligations/2046",
+        "/initial_obligations/2050"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "open": "Output degree one forces vanishing of the standard Hermitian Green trace pairing; degree zero does not."
+    },
+    {
+      "task": "T15829",
+      "operation": "normal-jet-spin-frame-transport-s132",
+      "original_pointers": [
+        "/initial_obligations/2046",
+        "/initial_obligations/2048"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Actual supplied nonunitary ordinary Spin transport of normal coefficients, parity leakage, metric and Green form.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15830",
+      "operation": "normal-jet-formal-adjoint-s132",
+      "original_pointers": [
+        "/initial_obligations/2046",
+        "/initial_obligations/2050"
+      ],
+      "status": "NO_GO_SCOPED",
+      "result": "Exact weighted formal adjoint; primal parity plus zero Green form do not imply formal-adjoint parity.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15831",
+      "operation": "normal-jet-formal-adjoint-s132",
+      "original_pointers": [
+        "/initial_obligations/2050",
+        "/initial_obligations/2051"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Sharp finite adjoint leakage frontier; independent rational row-span checks.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15832",
+      "operation": "lorentz-charge-fixed-trace-s132",
+      "original_pointers": [
+        "/initial_obligations/2068",
+        "/initial_obligations/2069"
+      ],
+      "status": "NO_GO_SCOPED",
+      "result": "Ordinary charge-fixed trace: finite real commutant detects absence of a proper full Spin-equivariant real projector.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15833",
+      "operation": "lorentz-factored-jet-reality-s132",
+      "original_pointers": [
+        "/initial_obligations/2068",
+        "/initial_obligations/2070"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Actual internal lift J and ordinary charge yield different ordinary and product parity behavior and fixed ranks.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15834",
+      "operation": "lorentz-factored-jet-gauge-reality-s132",
+      "original_pointers": [
+        "/initial_obligations/2070",
+        "/initial_obligations/2071"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Actual represented real gauge span preserves product reality; its nonzero imaginary multiples reverse it.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15835",
+      "operation": "lorentz-moving-spin-frame-jet-s132",
+      "original_pointers": [
+        "/initial_obligations/2046",
+        "/initial_obligations/2051"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Supplied determinant-one moving frame has the exact odd-derivative parity cut.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15836",
+      "operation": "normal-jet-moving-frame-transport-s132",
+      "original_pointers": [
+        "/initial_obligations/2046",
+        "/initial_obligations/2050"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Exact operator square under an admitted moving frame requires its induced value correction.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15837",
+      "operation": "fold-uniform-occupancy-refinement-s132",
+      "original_pointers": [
+        "/initial_obligations/2000",
+        "/initial_obligations/2001"
+      ],
+      "status": "NO_GO_SCOPED",
+      "result": "Same declared homogeneous box, different partition: strict occupancy axis reversal at an exact count threshold.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15838",
+      "operation": "fold-uniform-occupancy-refinement-s132",
+      "original_pointers": [
+        "/initial_obligations/2002"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Same supplied fixed window: normalization after pooling within/between-cell raw moments recovers coarse result.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15839",
+      "operation": "spectral-gap-derivative-s132",
+      "original_pointers": [
+        "/initial_obligations/2001",
+        "/initial_obligations/2002"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Exact NativeLocalDynamics gap-projector tangent on supplied rational data including moving metric; a split tie or unsupported algebraic field cannot be used as a rational tangent.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15840",
+      "operation": "orbit-first-hit-tangent-s132",
+      "original_pointers": [
+        "/initial_obligations/2001"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Simple rational first-hit tangent on the actual declared comparator; domain poles, later roots and native field absence excluded.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15841",
+      "operation": "declared-window-moment-balance-s132",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Actual I3 trigger audit and separately supplied polynomial balance; exact local defect can be invisible to the first three moving-window budgets.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15842",
+      "operation": "declared-window-moment-balance-s132",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Declared normalized centered moment derivative with positive-total and local-balance gates.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15843",
+      "operation": "declared-window-clock-comparison-s132",
+      "original_pointers": [
+        "/initial_obligations/2001"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Positive supplied pointwise clock conversion preserves the actual snapshot, local admission and scales each rate consistently.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15844",
+      "operation": "CascadeHistory.source-event-admission",
+      "original_pointers": [
+        "/initial_obligations/2001",
+        "/initial_obligations/2044"
+      ],
+      "status": "SOURCE_GATE_BLOCK_CONFIRMED",
+      "result": "Registered I3 source admission remains blocked at exact saturation with valid same-state box and local moment comparisons.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15845",
+      "operation": "trace-marking-boundary-s132",
+      "original_pointers": [
+        "/initial_obligations/2044"
+      ],
+      "status": "SOURCE_GATE_BLOCK_CONFIRMED",
+      "result": "Actual CascadeHistory trace distinguishes source block, disabled comparator and executed comparator without marking.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15846",
+      "operation": "source-a1-arrow-s112",
+      "original_pointers": [
+        "/initial_obligations/2046"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Regression formerly admitted representative-only descendants as source transport roots; exact predecessor admission corrected.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15847",
+      "operation": "source-pencil-reading-s132",
+      "original_pointers": [
+        "/initial_obligations/2045"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Exact triangular stabilizers for four supplied pencil readings with actual anchor identity.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15848",
+      "operation": "source-pencil-compose-s132",
+      "original_pointers": [
+        "/initial_obligations/2046"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Ordered composition with same actual midpoint, nonpreserving shears can cancel.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15849",
+      "operation": "endpoint-trace-compatibility-s132",
+      "original_pointers": [
+        "/initial_obligations/2057"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Necessary and sufficient supplied degree-zero endpoint trace kernel for linear/anti-linear transfer.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15850",
+      "operation": "endpoint-trace-path-s132",
+      "original_pointers": [
+        "/initial_obligations/2058"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Intermediate trace condition remains even when mixed or anti-linear composition cancels endpoint leakage.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15851",
+      "operation": "endpoint-trace-path-s132",
+      "original_pointers": [
+        "/initial_obligations/2059"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Exact intersection dimension and witness of direct endpoint admission without a path.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15852",
+      "operation": "endpoint-trace-compatibility-s132",
+      "original_pointers": [
+        "/initial_obligations/2057",
+        "/initial_obligations/2059"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Singular transfer killed/image dimensions and 144 exact independent intermediate-variable controls.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15853",
+      "operation": "declared-window-step-s132",
+      "original_pointers": [
+        "/initial_obligations/2001"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Actual declared endpoint update comparison requires explicitly constant rate for finite step; order alone gives no update.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15854",
+      "operation": "declared-affine-clock-step-s132",
+      "original_pointers": [
+        "/initial_obligations/2001"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Same pointwise clock admits distinct positive affine rate histories with exact different intervals.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15855",
+      "operation": "declared-weighted-window-moments-s132",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Supplied positive measure and tangent satisfy checked product rule; freezing the tangent can violate the local balance.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15856",
+      "operation": "declared-weighted-clock-square-s132",
+      "original_pointers": [
+        "/initial_obligations/2001"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Both supplied weighted and clock construction orders agree iff applied correctly; leaving the measure tangent unscaled fails on the tested snapshot.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15857",
+      "operation": "verify_session132_weighted_clock.py",
+      "original_pointers": [
+        "/initial_obligations/2000",
+        "/initial_obligations/2001"
+      ],
+      "status": "INDEPENDENT_EXACT_VERIFICATION",
+      "result": "Independent exact dual-number verification of 96 weighted-clock snapshots.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15858",
+      "operation": "declared-window-spatial-affine-s132",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "status": "DERIVED_ON_SUPPLIED_PARENTS",
+      "result": "Exact supplied oriented spatial chart covariance of weights, flux and centered moments.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "task": "T15859",
+      "operation": "CascadeHistory.source-event-admission",
+      "original_pointers": [
+        "/initial_obligations/2000",
+        "/initial_obligations/2001",
+        "/initial_obligations/2044"
+      ],
+      "status": "SOURCE_GATE_BLOCK_CONFIRMED",
+      "result": "Actual clock/spatial comparator routes commute on identical I3 audit parent; source event and marking remain unavailable.",
+      "evidence": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    }
+  ],
+  "remaining_native_cuts": [
+    "T15747 same native address evolution, balance, clock/measure, boundary and first hit",
+    "T13584-I actual event-to-marking endpoints",
+    "OP19/OP20 fold/drift and sign provenance",
+    "native source orientation, represented primal and physical gauge",
+    "actual field/domain/family/SEL_B/Lorentz"
+  ],
+  "next_continuation": "T15860",
+  "path_order_changed": false
+}

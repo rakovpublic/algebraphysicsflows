@@ -124,6 +124,8 @@ public final class TriggerCascadeAdmission extends CertifiedResult {
         private static final long serialVersionUID=1L;private final TraceInput input;
         private Trace(TraceInput in,Map<String,Object>d){super(TRACE,DerivationProvenance.CONDITIONAL,in.queue==null?in.admission.status():in.history==null?"DECLARED_QUEUE_BLOCKED":"DECLARED_EVENT_HISTORY_VERIFIED_NOT_NATIVE",Collections.singletonList("Actual registered comparator queue/history parents only;no physical closure or native entropy/reset/policy inferred"),Arrays.asList("AD-224","AD-225","AD-226"),immutableCertificate(d),h().put("actual source/admission/queue/history ancestry",true).nc("native physical event").map());input=in;}
         public static Trace compute(TraceInput in){if(in==null||!in.isValid())throw new IllegalArgumentException("valid actual trace parents required");Trace p=new Trace(in,traceData(in));return new Trace(in,executionCertificate(p,in.canonical(),in.admission.s("region")));}
+        /** Exact graph parents, not reconstructions from the serialized receipt. */
+        public TraceInput parents(){return input;}
         public Trace withCertificate(Map<String,Object>d){return new Trace(input,d);}
         protected boolean check(){try{return input.isValid()&&executionValid()&&input.canonical().equals(((Map<?,?>)certificate().get("execution")).get("input_canonical"))&&jsonWithoutCertificateField("execution").equals(new Trace(input,traceData(input)).json());}catch(RuntimeException e){return false;}}
     }

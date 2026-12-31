@@ -81,6 +81,41 @@ public class Session102AdmissionTest {
         assertTrue(new TriggerCascadeAdmission.Request(original,trigger,reset,null,null).isValid());
     }
     @Test public void equivalentQueueInputsCannotReplaceTheActualAdaptedRequest(){ConstrainedEvolutionSystem s=state(100);TriggerCascadeAdmission a=admit(request(s,selection(s),candidate(s)),false);CascadeStepRequest r=a.requireDeclaredStep();CascadeStepRequest replacement=new CascadeStepRequest(r.region,r.eventId,r.ordinal,r.axis,r.geometry,r.policy,r.transition,r.reset,r.transfer,r.chiBefore,r.extents(),r.tieSet());CascadeState q=run(M.compactificationCascades.stepInputs(),replacement,"CascadeHistory.queue-step");rejects(()->new TriggerCascadeAdmission.TraceInput(a,q,history(q)));CascadeState real=queue(a),second=queue(a);rejects(()->new TriggerCascadeAdmission.TraceInput(a,real,history(second)));rejects(()->new TriggerCascadeAdmission.TraceInput(admit(request(s,null,null),true),q,history(q)));}
+    @Test public void traceMarkingBoundaryChecksTheActualEventAndDoesNotCreateAnEdge(){
+        var alg=M.compactificationCascades;
+        var key=Session107TypedGraph.NODES.get("trace-marking-boundary-s132").algebra;
+        var s=state(100);
+        var req=request(s,selection(s),candidate(s));
+        var blocked=trace(admit(req,true),null,null);
+        var a=admit(req,false);
+        var q=queue(a);
+        var h=history(q);
+        var declared=trace(a,q,h);
+        Session124EventBridgeAudit.TraceBoundary source=run(alg.admissionTraces(),blocked,key);
+        Session124EventBridgeAudit.TraceBoundary comparator=run(alg.admissionTraces(),declared,key);
+        assertSame(blocked,source.trace);
+        assertEquals(Session124EventBridgeAudit.TraceBoundary.Status.SOURCE_ADMISSION_BLOCKED,source.status);
+        assertNull(source.eventAudit);
+        assertSame(declared,comparator.trace);
+        assertSame(q,comparator.eventAudit.parents.event);
+        assertSame(h,comparator.eventAudit.parents.word);
+        assertEquals(Session124EventBridgeAudit.TraceBoundary.Status.DECLARED_EVENT_HAS_NO_MARKING_PROJECTION,comparator.status);
+        assertTrue(comparator.eventAudit.representedComparatorStep);
+        assertFalse(comparator.eventAudit.nativeEventLiftDerived());
+        assertTrue(comparator.eventAudit.gaps.contains(Session124EventBridgeAudit.Gap.EVENT_TO_LABEL_ENDPOINT_MARKING_ABSENT));
+        assertTrue(comparator.s112Input.contains("LocalAction"));
+        assertTrue(comparator.s111Input.contains("SourceInteraction.Result"));
+        var twin=queue(a);
+        assertNotSame(q,twin);
+        assertEquals(q.certificatePayload(),twin.certificatePayload());
+        rejects(()->new TriggerCascadeAdmission.TraceInput(a,q,history(twin)));
+        rejects(()->new Session124EventBridgeAudit.Request(twin,h,0,null));
+        var equal=state(52);
+        var disabled=admit(request(equal,selection(equal),candidate(equal)),false);
+        Session124EventBridgeAudit.TraceBoundary boundary=run(alg.admissionTraces(),trace(disabled,queue(disabled),null),key);
+        assertEquals(Session124EventBridgeAudit.TraceBoundary.Status.NO_EXECUTED_DECLARED_EVENT,boundary.status);
+        assertNull(boundary.eventAudit);
+    }
     private static TriggerCascadeAdmission forge(TriggerCascadeAdmission a,Map<String,Object> d){Map<?,?> e=(Map<?,?>)a.certificate().get("execution");d.remove("execution");return a.withCertificate(CertifiedResult.executionCertificate(a.withCertificate(d),(String)e.get("input_canonical"),(String)e.get("region")));}
     private static TriggerCascadeAdmission.Trace forge(TriggerCascadeAdmission.Trace a,Map<String,Object> d){Map<?,?> e=(Map<?,?>)a.certificate().get("execution");d.remove("execution");return a.withCertificate(CertifiedResult.executionCertificate(a.withCertificate(d),(String)e.get("input_canonical"),(String)e.get("region")));}
     @Test public void rehashedAdmissionAndTraceForgeriesReject(){ConstrainedEvolutionSystem s=state(100);TriggerCascadeAdmission a=admit(request(s,selection(s),candidate(s)),false);Map<String,Object> d=new LinkedHashMap<>(a.certificate());d.put("selected_axis",0);assertFalse(forge(a,d).valid());d=new LinkedHashMap<>(a.certificate());d.put("native_physical_admission",true);assertFalse(forge(a,d).valid());CascadeState q=queue(a);TriggerCascadeAdmission.Trace t=trace(a,q,history(q));d=new LinkedHashMap<>(t.certificate());d.put("q_event_native",1);assertFalse(forge(t,d).valid());d=new LinkedHashMap<>(t.certificate());d.put("admission_parent_hash",CertifiedResult.sha256("replacement"));assertFalse(forge(t,d).valid());}

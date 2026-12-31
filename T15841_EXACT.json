@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "moment": 0,
+      "value": "3/2",
+      "derivative": "11/2",
+      "residual_moment": "0"
+    },
+    {
+      "moment": 1,
+      "value": "5/6",
+      "derivative": "16/3",
+      "residual_moment": "0"
+    },
+    {
+      "moment": 2,
+      "value": "7/12",
+      "derivative": "59/12",
+      "residual_moment": "0"
+    }
+  ],
+  "residual_coefficients": [
+    -1,
+    12,
+    -30,
+    20
+  ],
+  "first_nonzero_residual_moment": {
+    "degree": 3,
+    "value": "1/140"
+  }
+}

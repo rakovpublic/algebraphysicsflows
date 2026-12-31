@@ -22,6 +22,7 @@ public final class CompactificationCascadeAlgebra extends ConcreteAlgebra<Cascad
     private final Algebra<TriggerCascadeAdmission> admissions;
     private final Algebra<TriggerCascadeAdmission.TraceInput> admissionTraceInputs;
     private final Algebra<TriggerCascadeAdmission.Trace> admissionTraces;
+    public final Algebra<mathematics.jordan.Session124EventBridgeAudit.TraceBoundary> traceMarkingBoundaries;
     public Algebra<TriggerCascadeAdmission.Request> admissionInputs(){return admissionInputs;}
     public Algebra<TriggerCascadeAdmission> admissions(){return admissions;}
     public Algebra<TriggerCascadeAdmission.TraceInput> admissionTraceInputs(){return admissionTraceInputs;}
@@ -57,6 +58,9 @@ public final class CompactificationCascadeAlgebra extends ConcreteAlgebra<Cascad
         unary("declared-event-admission",admissionInputs,admissions,true,TriggerCascadeAdmission::declared);
         unary("admission-step",admissions,stepInputs,true,TriggerCascadeAdmission::requireDeclaredStep);
         unary("trace-admitted-event",admissionTraceInputs,admissionTraces,true,TriggerCascadeAdmission.Trace::compute);
+        traceMarkingBoundaries=carrier("TraceMarkingBoundaryS132",mathematics.jordan.Session124EventBridgeAudit.TraceBoundary.class,
+                "Exact trace membership and unresolved S89/S111/S112 marking projection",x->x!=null&&x.valid());
+        unary("trace-marking-boundary-s132",admissionTraces,traceMarkingBoundaries,true,mathematics.jordan.Session124EventBridgeAudit::inspectTrace);
         unary("queue-step",stepInputs,states,true,x->CascadeState.compute("CascadeHistory.queue-step",x));
         unary("queue-boundary",stepInputs,states,true,x->CascadeState.compute("CascadeHistory.queue-boundary",x));
         unary("event-history",states,algebra(),true,CascadeHistory::fromState);

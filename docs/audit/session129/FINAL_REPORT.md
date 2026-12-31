@@ -1,0 +1,13 @@
+# Session 129 — partial execution report
+
+**Incomplete:** the observed execution interval was `1482` seconds to the verification cutoff. The same research turn could not be kept active for the mandated sixteen hours using the exposed tools. No host-enforced turn termination was observed, and test timeouts were not treated as session completion. Continue from T13560-I, `/initial_obligations/2020`; native T15747 is open.
+
+First host clock `2026-12-31T11:12:05+00:00`; verification cutoff `2026-12-31T11:36:47Z`; nominal deadline `2027-01-01T03:12:05Z`. Transient workspace mount loss near 11:29–11:30 UTC recovered by 11:30:39 UTC. No context compaction recovery recorded; no independently timed active-research total. The exact chat-prompt byte capture/hash and launch monotonic baseline were not available.
+
+The local start `656d2bf132c1c5e7125d5cc25c4109af314f7af7` was 47 commits ahead and one behind fetched `b77f3967de7f53ad33e4148906fca3c7e38f1e7e`. They were integrated without changing the tracked tree at `3a16acfa7677bd349b718ce25e52e5515960e5ae`. The last scientific commit is `e7a5b782fffd995a176a58ac72d48da48abf3fb6` (tree `23d26edc0f43c35fe55490a9d0fd47b4cbd72ae7`); the package records the subsequent handoff commit in Git evidence. All prior commits are ancestors. Two pre-existing JVM attach markers were left untouched. Nothing was pushed.
+
+Replayed all 4,096 original pointers and kept 2,207 inherited references separate. Ten original rows individually triaged in this run, 4,076 remain untriaged, zero original closures. T15752–T15759 are scoped continuations. See `DERIVATION.md`, `SOURCE_AUDIT.md`, `ACTION_DESCENT.md`, `FIELD_COMPARISON.md`, and the task and dependency JSON. No path was promoted to a physical Standard Model derivation. The supplied P7 comparison is stronger; P6 remains frozen and no cross-route identification is asserted. The native source-to-event, coupled fold, parity and represented action identification remain prerequisites for physical charge/chirality, gauge, anomalies, family, Higgs and Lorentz/continuum conclusions.
+
+Java 17.0.21.1+2 / Maven 3.9.11; both modules produce classfile 61. Focused Maven: 95 passed across two exit-0 cohorts; `testjson` compiled with no tests. Full clean `groupimp`: wrapper exit **124**, **TIMEOUT; NO TERMINAL MAVEN SUITE RESULT**. Python verified 2 endpoint bridges, 48 equipped-action squares, 24 transported action-label pairs and 2 archived signed-field comparisons, plus declared adverse controls. `LEAN_NOT_RUN`; `CI_NOT_RUN`.
+
+ZIP: `co-scientist-outputs/Session 129 CCDR derivation campaign prompt/Session129_partial.zip`. Its externally recorded SHA-256 is in `SHA256SUMS.txt`; putting a ZIP's own digest inside it would change its bytes.

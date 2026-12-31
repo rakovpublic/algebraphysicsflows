@@ -1,0 +1,18 @@
+{
+  "exact_cases": 144,
+  "input_grading": "coordinate signed two-planes",
+  "arithmetic": "exact Gaussian integer matrices and rational real elimination",
+  "methods": [
+    "explicit intermediate variables with graph constraints",
+    "comparison to composite-leakage rank"
+  ],
+  "counts": {
+    "direct_2_path_2": 72,
+    "direct_2_path_1": 8,
+    "direct_2_path_0": 16,
+    "direct_1_path_0": 16,
+    "direct_1_path_1": 16,
+    "direct_0_path_0": 16
+  },
+  "scope": "independent declared-transfer controls, not source trajectories"
+}

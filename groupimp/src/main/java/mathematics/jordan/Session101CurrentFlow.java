@@ -132,6 +132,11 @@ public final class Session101CurrentFlow {
     public static String operation(Mode mode){return "CCDRFinitePath.sst101-current-"+mode.name().toLowerCase(Locale.ROOT).replace('_','-');}
     private static List<Step> plan(Request r){List<Step> p=new ArrayList<>();if(r.branch!=Branch.P7){Collections.addAll(p,Step.LAW,Step.TRANSITION);if(r.compactification.frame!=null)p.add(Step.FRAME);if(r.compactification.spectral!=null)p.add(Step.FLAG);if(r.compactification.restriction!=null)p.add(Step.RESTRICTION);Collections.addAll(p,Step.DIFFERENTIAL,Step.RESET,Step.RANKS,Step.FIELDS,Step.CONTENT,Step.CASCADE);}if(r.branch!=Branch.COMPACTIFICATION)Collections.addAll(p,Step.ATLAS,Step.MATRICES,Step.PATHS,Step.TRANSPORTERS,Step.ORIENTATION,Step.INTRINSIC,Step.Q,Step.A3,Step.REFERENCE,Step.FERMION);return p;}
     private static Object parent(Map<Step,Entry> m,Step s){Entry e=m.get(s);return e==null?null:e.output;}
+    /** Internal trace lineage, not a native transition or a coordinate comparison.
+     * A missing post-state must pass through as a missing reset point. */
+    static boolean ownsResetPoint(TransitionState transition, ResetStateRequest reset){
+        return transition!=null&&reset!=null&&reset.preState==transition.postState;
+    }
     private static boolean consumes(Step s,Object input,Object output,Map<Step,Entry> m){
         if(s==Step.LAW)return ((TransitionState)output).request.law==input;
         if(s==Step.TRANSITION)return ((TransitionState)output).request==input;
@@ -140,7 +145,7 @@ public final class Session101CurrentFlow {
         if(s==Step.DIFFERENTIAL)return ((ResetDifferentialCertificate)output).input==input;
         if(s==Step.CONTENT)return ((ContentTransferCertificate)output).input==input;
         if(s==Step.FRAME)return inputText(input).equals(((Map<?,?>)((CertifiedResult)output).certificate().get("execution")).get("input_canonical"));
-        if(s==Step.RESET){ResetStateRequest x=(ResetStateRequest)input;return x.reset==parent(m,Step.DIFFERENTIAL)&&Objects.equals(x.preState,((TransitionState)parent(m,Step.TRANSITION)).postState)&&((ResetStateCertificate)output).input==x;}
+        if(s==Step.RESET){ResetStateRequest x=(ResetStateRequest)input;return x.reset==parent(m,Step.DIFFERENTIAL)&&ownsResetPoint((TransitionState)parent(m,Step.TRANSITION),x)&&((ResetStateCertificate)output).input==x;}
         if(s==Step.RANKS)return input==parent(m,Step.DIFFERENTIAL)&&((ResetRankRecord)output).differentialParent()==input;
         if(s==Step.FIELDS)return input==parent(m,Step.RESET)&&((ResetFieldTransferCertificate)output).stateParent()==input;
         if(s==Step.CASCADE){CascadeStepRequest x=(CascadeStepRequest)input;return x.transition==parent(m,Step.TRANSITION)&&x.reset==parent(m,Step.RESET)&&x.transfer==parent(m,Step.CONTENT)&&((CascadeState)output).input==x;}

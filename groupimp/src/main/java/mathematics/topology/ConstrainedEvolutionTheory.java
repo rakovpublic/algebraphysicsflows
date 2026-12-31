@@ -179,6 +179,75 @@ public final class ConstrainedEvolutionTheory {
     /** Trigger data along the exact flow: first event in each orientation. */
     public static final class Trigger { public final Rational[] P; public final Root backward, forward; public final boolean atBase, identically; public final Rational chi0; public final MonomialFlow flow;
         Trigger(Rational[] P, Root b, Root f, boolean atBase, boolean id, Rational chi0, MonomialFlow m) { this.P = P; backward = b; forward = f; this.atBase = atBase; identically = id; this.chi0 = chi0; flow = m; } }
+    public static final class HitTangentRequest implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
+        public final ConstrainedEvolutionSystem system;
+        public final Rational candidate;
+        public final boolean forward;
+        private final Rational[] polynomialDerivative;
+        /** The derivative is of the orbit polynomial in its existing cleared normalization. */
+        public HitTangentRequest(ConstrainedEvolutionSystem system,boolean forward,Rational candidate,Rational[] polynomialDerivative){
+            this.system=system;this.forward=forward;this.candidate=candidate;
+            this.polynomialDerivative=polynomialDerivative==null?null:polynomialDerivative.clone();
+            if(!valid())throw MathFailure.invalid("actual system and a supplied orbit polynomial tangent");
+        }
+        public boolean valid(){return system!=null&&system.isValid()&&polynomialDerivative!=null&&polynomialDerivative.length>0
+                && Arrays.stream(polynomialDerivative).allMatch(Objects::nonNull)&&(candidate==null||candidate.signum()>0);}
+    }
+
+    public static final class HitTangent implements java.io.Serializable {
+        private static final long serialVersionUID=1L;
+        public enum Status { ORBIT_ABSENT, INITIAL_ALREADY_ON_TRIGGER, NO_HIT_IN_DIRECTION, NONTRANSVERSE,
+            EXACT_RATIONAL_ROOT_REQUIRED, WRONG_ROOT, SATURATION_DENOMINATOR_ZERO_ON_SEGMENT, DERIVED_ON_SUPPLIED_POLYNOMIAL_TANGENT }
+        public final HitTangentRequest parents;
+        public final Status status;
+        public final Rational root,polynomialSlope,parameterDerivative;
+        public final String scope="DECLARED_MONOMIAL_ORBIT_POLYNOMIAL_TANGENT_ONLY; no native clock, perturbed physical source or event";
+        private HitTangent(HitTangentRequest p){
+            parents=p;
+            var system=p.system;
+            if(system.chiNum!=null&&system.basePoint!=null&&system.chiDen.evaluate(vec(system.basePoint)).signum()==0){
+                status=Status.SATURATION_DENOMINATOR_ZERO_ON_SEGMENT;
+                root=null;polynomialSlope=null;parameterDerivative=null;return;
+            }
+            Trigger t=trigger(system);
+            Status s; Rational x=null,slope=null,d=null;
+            if(t==null)s=Status.ORBIT_ABSENT;
+            else if(t.atBase)s=Status.INITIAL_ALREADY_ON_TRIGGER;
+            else{
+                Root hit=p.forward?t.forward:t.backward;
+                if(hit==null)s=Status.NO_HIT_IN_DIRECTION;
+                else{
+                    Rational[] deriv=uder(t.P);
+                    if(signAt(deriv,hit)==0)s=Status.NONTRANSVERSE;
+                    else{
+                        Rational witness=p.candidate!=null?p.candidate:(hit.exact?hit.lo:null);
+                        if(witness==null)s=Status.EXACT_RATIONAL_ROOT_REQUIRED;
+                        else if(signAt(new Rational[]{witness.negate(),ONE},hit)!=0)s=Status.WRONG_ROOT;
+                        else if(!denominatorRegular(p.system,t.flow,witness,p.forward))s=Status.SATURATION_DENOMINATOR_ZERO_ON_SEGMENT;
+                        else{
+                            x=witness;slope=ueval(deriv,x);d=ueval(p.polynomialDerivative,x).negate().divide(slope);
+                            s=Status.DERIVED_ON_SUPPLIED_POLYNOMIAL_TANGENT;
+                        }
+                    }
+                }
+            }
+            status=s;root=x;polynomialSlope=slope;parameterDerivative=d;
+        }
+        public boolean valid(){return parents.valid();}
+    }
+
+    private static boolean denominatorRegular(ConstrainedEvolutionSystem s,MonomialFlow flow,Rational root,boolean forward){
+        Rational[] d=poly(along(s,flow,s.chiDen));
+        Rational lo=forward?ONE:root, hi=forward?root:ONE;
+        return ueval(d,lo).signum()!=0 && roots(d,lo,hi).isEmpty();
+    }
+
+    public static HitTangent differentiateHit(HitTangentRequest p){
+        if(p==null||!p.valid())throw MathFailure.invalid("actual declared orbit and supplied polynomial tangent required");
+        return new HitTangent(p);
+    }
+
     public static Trigger trigger(ConstrainedEvolutionSystem s) { MonomialFlow m = monomial(s); if (m == null || s.chiNum == null) return null; MultivariatePolynomial g = s.chiDen.subtract(s.chiNum); Rational[] P = poly(along(s, m, g)); Rational chi0 = s.chiNum.evaluate(vec(s.basePoint)).divide(s.chiDen.evaluate(vec(s.basePoint)));
         if (P.length == 0) return new Trigger(P, null, null, true, true, chi0, m); boolean at = ueval(P, ONE).signum() == 0; List<Root> lo = roots(P, ZERO, ONE), hi = roots(P, ONE, cauchy(P)); Root b = null, f = null;
         for (Root r : lo) if (!(r.exact && r.lo.equals(ONE))) b = r; for (Root r : hi) { f = r; break; } return new Trigger(P, b, f, at, false, chi0, m); }

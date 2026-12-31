@@ -60,8 +60,17 @@ public class LocalQueueEventTest {
     @Test public void session124BridgeInspectsActualQueueParentsWithoutPromotingThem(){
         CascadeStepRequest request=request("a",0,lengths(2,3,4),Rational.ONE,policy());
         CascadeState s=step(request);CascadeHistory h=history(s);
-        Session124EventBridgeAudit.Result r=Session124EventBridgeAudit.construct(new Session124EventBridgeAudit.Request(s,h,0,null));
+        var o=M.localCarrierDescent.session115.session116.session117.session118.session119.session120;
+        String op=Session107TypedGraph.NODES.get("event-bridge-audit-s124-c6").algebra;
+        var r=Session105TypedGraph.transfer(M,o.eventBridgeAuditInputs,new Session124EventBridgeAudit.Request(s,h,0,null),op,Session124EventBridgeAudit.Result.class);
         assertTrue(r.valid());assertTrue(r.representedComparatorStep);assertTrue(r.actualQueueTransitionToResetPoint);
+        assertEquals(Session124EventBridgeAudit.ResetContact.EQUAL_COORDINATES_ONLY,r.resetContact());
+        ResetStateCertificate reset=run(M.nativeResetDifferentials.stateInputs(),new ResetStateRequest(request.reset.input.reset,request.transition.postState,request.reset.input.constraints),"NativeResetDifferential.constraint-transport");
+        var shared=step(copy(request,request.policy,request.transition,reset,request.transfer));
+        var joined=Session105TypedGraph.transfer(M,o.eventBridgeAuditInputs,new Session124EventBridgeAudit.Request(shared,null),op,Session124EventBridgeAudit.Result.class);
+        assertEquals(Session124EventBridgeAudit.ResetContact.SHARED_REPRESENTED_POINT,joined.resetContact());
+        assertEquals(r.gaps,joined.gaps);
+        assertFalse(joined.nativeEventLiftDerived());
         assertFalse(r.nativeEventLiftDerived());assertFalse(r.chartSourceChanges);
         assertFalse(r.gaps.contains(Session124EventBridgeAudit.Gap.ACTUAL_ONE_DIMENSION_DROP_NOT_VERIFIED));
         assertTrue(r.gaps.contains(Session124EventBridgeAudit.Gap.NATIVE_SPATIAL_RANK_NOT_VERIFIED));
@@ -71,6 +80,7 @@ public class LocalQueueEventTest {
         reject(()->new Session124EventBridgeAudit.Request(s,h,1,null));
         Session124EventBridgeAudit.Result absent=Session124EventBridgeAudit.construct(new Session124EventBridgeAudit.Request(step(copy(request,null,null,null,null)),null));
         assertFalse(absent.representedComparatorStep);assertFalse(absent.actualQueueTransitionToResetPoint);
+        assertEquals(Session124EventBridgeAudit.ResetContact.ABSENT,absent.resetContact());
         assertTrue(absent.gaps.contains(Session124EventBridgeAudit.Gap.TRANSITION_POST_STATE_ABSENT));
         assertTrue(absent.gaps.contains(Session124EventBridgeAudit.Gap.RESET_POST_STATE_ABSENT));
     }

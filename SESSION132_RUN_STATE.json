@@ -1,0 +1,550 @@
+{
+  "session": "SESSION132",
+  "status": "PARTIAL_VERIFIED_NOT_FINAL",
+  "start_utc": "2026-12-31T15:29:43Z",
+  "checkpoint_utc": "2026-12-31T17:41:59Z",
+  "target_end_utc": "2027-01-01T07:29:43Z",
+  "elapsed_seconds": 7936,
+  "required_wall_clock_seconds": 57600,
+  "deadline_reached": false,
+  "host_interruption_observed": false,
+  "initial_commit": "48b5a3a9bc4204b9ba15b21751cb54d408dab5d2",
+  "reconciliation_commit": "760ffcc2ebf65036ed1eed329b73244504d77410",
+  "last_verified_commit": "f78dcbe125e96bd0dfd5fecb231b0144beff6bc2",
+  "last_completed": "T15859",
+  "current_task": "T15860 next at package freeze",
+  "next_continuation": "T15860",
+  "next_executable_operation": "T15860: compare the supplied weighted budget with the exact occupancy-refinement parents; test which dependencies survive actual parent binding without inferring a source occupancy kernel.",
+  "tracked_source_status": [
+    "changed tracked paths match HEAD; pre-existing .attach_pid files not touched"
+  ],
+  "changed_production_files": 17,
+  "changed_test_files": 12,
+  "original_queue": {
+    "initial_obligations": 4096,
+    "inherited_references_separate": 2207,
+    "replay_identical_to_S131_resumption_file": true,
+    "pre_session_counts": {
+      "BLOCKED_DEPENDENCY": 1,
+      "BLOCKED_MISSING_AUTHENTICATED_PRIMAL_MAP": 1,
+      "BLOCKED_MISSING_NATIVE_EVENT_TO_MARKING_MAP": 2,
+      "BLOCKED_MISSING_SOURCE_EQUATION": 4,
+      "BLOCKED_MISSING_SOURCE_PARITY_MAP": 1,
+      "NOT_YET_TRIAGED": 4029,
+      "SCOPED_CONDITIONAL_RESULT_NATIVE_TARGET_OPEN": 58
+    },
+    "effective_counts": {
+      "BLOCKED_DEPENDENCY": 1,
+      "BLOCKED_MISSING_AUTHENTICATED_PRIMAL_MAP": 1,
+      "BLOCKED_MISSING_NATIVE_EVENT_TO_MARKING_MAP": 2,
+      "BLOCKED_MISSING_SOURCE_EQUATION": 4,
+      "BLOCKED_MISSING_SOURCE_PARITY_MAP": 1,
+      "NOT_YET_TRIAGED": 4021,
+      "SCOPED_CONDITIONAL_RESULT_NATIVE_TARGET_OPEN": 66
+    },
+    "newly_triaged": [
+      "T13589-II",
+      "T13591-IV",
+      "T13608-I",
+      "T13610-III",
+      "T13611-IV",
+      "T13597-II",
+      "T13598-III",
+      "T13599-IV"
+    ],
+    "originals_with_scoped_advances": [
+      "T13586-III",
+      "T13588-I",
+      "T13589-II",
+      "T13590-III",
+      "T13591-IV",
+      "T13608-I",
+      "T13609-II",
+      "T13610-III",
+      "T13611-IV",
+      "T13597-II",
+      "T13598-III",
+      "T13599-IV"
+    ],
+    "blocked_reaudited": [
+      "T13584-I",
+      "T13540-I",
+      "T13541-II",
+      "T13542-III"
+    ],
+    "original_closed": 0,
+    "resume_pre_overlay_counts": {
+      "BLOCKED_DEPENDENCY": 1,
+      "BLOCKED_MISSING_AUTHENTICATED_PRIMAL_MAP": 1,
+      "BLOCKED_MISSING_NATIVE_EVENT_TO_MARKING_MAP": 2,
+      "BLOCKED_MISSING_SOURCE_EQUATION": 4,
+      "BLOCKED_MISSING_SOURCE_PARITY_MAP": 1,
+      "NOT_YET_TRIAGED": 4028,
+      "SCOPED_CONDITIONAL_RESULT_NATIVE_TARGET_OPEN": 59
+    },
+    "newly_triaged_after_resumption": [
+      "T13591-IV",
+      "T13608-I",
+      "T13610-III",
+      "T13611-IV",
+      "T13597-II",
+      "T13598-III",
+      "T13599-IV"
+    ]
+  },
+  "continuations": [
+    {
+      "id": "T15825",
+      "source_commit": "5cc3d61d19210183fdc26b31a34d66edf61c50b4",
+      "operation": "event-bridge-audit-s124-c6",
+      "original_pointers": [
+        "/initial_obligations/2044"
+      ],
+      "result": "Comparator point object identity cannot remove any native gate; no native event-to-marking producer.",
+      "proof": "source/docs/audit/session132/DERIVATION.md"
+    },
+    {
+      "id": "T15826",
+      "source_commit": "5cc3d61d19210183fdc26b31a34d66edf61c50b4",
+      "operation": "variable-normal-jet-coefficient-audit-s132",
+      "original_pointers": [
+        "/initial_obligations/2049",
+        "/initial_obligations/2050"
+      ],
+      "result": "Exact finite Leibniz leakage and formal all-order reflection cut on supplied coefficients.",
+      "proof": "source/docs/audit/session132/DERIVATION.md"
+    },
+    {
+      "id": "T15827",
+      "source_commit": "c0c44d816e51ff9af877b81d0db739ef7a8b8c50",
+      "operation": "CCDRFinitePath.sst101-current-strict",
+      "original_pointers": [
+        "/initial_obligations/2046"
+      ],
+      "result": "Actual represented transition point consumption; equal replacement rejected in lineage, not in independent comparators.",
+      "proof": "source/docs/audit/session132/DERIVATION.md"
+    },
+    {
+      "id": "T15828",
+      "source_commit": "d38afbf8a4986140692fe447f630fd3429fd3a47",
+      "operation": "variable-normal-jet-coefficient-audit-s132",
+      "original_pointers": [
+        "/initial_obligations/2046",
+        "/initial_obligations/2050"
+      ],
+      "result": "Output degree one forces vanishing of the standard Hermitian Green trace pairing; degree zero does not.",
+      "proof": "source/docs/audit/session132/DERIVATION.md"
+    },
+    {
+      "id": "T15829",
+      "source_commit": "9b014e0b2bff36abeb7d9435f3b2e9aacd184954",
+      "operation": "normal-jet-spin-frame-transport-s132",
+      "original_pointers": [
+        "/initial_obligations/2046",
+        "/initial_obligations/2048"
+      ],
+      "result": "Actual supplied nonunitary ordinary Spin transport of normal coefficients, parity leakage, metric and Green form.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15830",
+      "source_commit": "4ef967fe22957e9a2b47a3dfa6ca00d316bd54f6",
+      "operation": "normal-jet-formal-adjoint-s132",
+      "original_pointers": [
+        "/initial_obligations/2046",
+        "/initial_obligations/2050"
+      ],
+      "result": "Exact weighted formal adjoint; primal parity plus zero Green form do not imply formal-adjoint parity.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15831",
+      "source_commit": "d9dcffdd11be3672a403b45bd4c6ff082a731705",
+      "operation": "normal-jet-formal-adjoint-s132",
+      "original_pointers": [
+        "/initial_obligations/2050",
+        "/initial_obligations/2051"
+      ],
+      "result": "Sharp finite adjoint leakage frontier; independent rational row-span checks.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15832",
+      "source_commit": "2d0b91bd1c7cbd4b43050345bf861ea0bc89bc6d",
+      "operation": "lorentz-charge-fixed-trace-s132",
+      "original_pointers": [
+        "/initial_obligations/2068",
+        "/initial_obligations/2069"
+      ],
+      "result": "Ordinary charge-fixed trace: finite real commutant detects absence of a proper full Spin-equivariant real projector.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15833",
+      "source_commit": "043be447db802d7e8e9b805b51dfe25fbc0aa36c",
+      "operation": "lorentz-factored-jet-reality-s132",
+      "original_pointers": [
+        "/initial_obligations/2068",
+        "/initial_obligations/2070"
+      ],
+      "result": "Actual internal lift J and ordinary charge yield different ordinary and product parity behavior and fixed ranks.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15834",
+      "source_commit": "f8f6b2f210240c6a54bd49a6233a2a60a3966769",
+      "operation": "lorentz-factored-jet-gauge-reality-s132",
+      "original_pointers": [
+        "/initial_obligations/2070",
+        "/initial_obligations/2071"
+      ],
+      "result": "Actual represented real gauge span preserves product reality; its nonzero imaginary multiples reverse it.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15835",
+      "source_commit": "dddfc4bf2b81592ebc7e44d860794114d4b79f90",
+      "operation": "lorentz-moving-spin-frame-jet-s132",
+      "original_pointers": [
+        "/initial_obligations/2046",
+        "/initial_obligations/2051"
+      ],
+      "result": "Supplied determinant-one moving frame has the exact odd-derivative parity cut.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15836",
+      "source_commit": "99837152e2084c5e2f87158a31789675526a43a3",
+      "operation": "normal-jet-moving-frame-transport-s132",
+      "original_pointers": [
+        "/initial_obligations/2046",
+        "/initial_obligations/2050"
+      ],
+      "result": "Exact operator square under an admitted moving frame requires its induced value correction.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15837",
+      "source_commit": "f94d5d21c02661ee0d8bffa8cee3750e904d2596",
+      "operation": "fold-uniform-occupancy-refinement-s132",
+      "original_pointers": [
+        "/initial_obligations/2000",
+        "/initial_obligations/2001"
+      ],
+      "result": "Same declared homogeneous box, different partition: strict occupancy axis reversal at an exact count threshold.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15838",
+      "source_commit": "a28cb770397f69ff00cf03736bad8cd9a29796ce",
+      "operation": "fold-uniform-occupancy-refinement-s132",
+      "original_pointers": [
+        "/initial_obligations/2002"
+      ],
+      "result": "Same supplied fixed window: normalization after pooling within/between-cell raw moments recovers coarse result.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15839",
+      "source_commit": "c34b21be0490ada967527957d6cf65305ce76c3d",
+      "operation": "spectral-gap-derivative-s132",
+      "original_pointers": [
+        "/initial_obligations/2001",
+        "/initial_obligations/2002"
+      ],
+      "result": "Exact NativeLocalDynamics gap-projector tangent on supplied rational data including moving metric; a split tie or unsupported algebraic field cannot be used as a rational tangent.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15840",
+      "source_commit": "054e3f1776a8abb3fc4b29ad3c3cd886faafc18a",
+      "operation": "orbit-first-hit-tangent-s132",
+      "original_pointers": [
+        "/initial_obligations/2001"
+      ],
+      "result": "Simple rational first-hit tangent on the actual declared comparator; domain poles, later roots and native field absence excluded.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15841",
+      "source_commit": "7ce28ab9fb6bddd87738bd0529ff75fe93a3029a",
+      "operation": "declared-window-moment-balance-s132",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "result": "Actual I3 trigger audit and separately supplied polynomial balance; exact local defect can be invisible to the first three moving-window budgets.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15842",
+      "source_commit": "458a1b407550a033f4be7112dc6c85f944b18e80",
+      "operation": "declared-window-moment-balance-s132",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "result": "Declared normalized centered moment derivative with positive-total and local-balance gates.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15843",
+      "source_commit": "c2dcc7e3426d9dc08b5c96e2e1587c2a12658a63",
+      "operation": "declared-window-clock-comparison-s132",
+      "original_pointers": [
+        "/initial_obligations/2001"
+      ],
+      "result": "Positive supplied pointwise clock conversion preserves the actual snapshot, local admission and scales each rate consistently.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15844",
+      "source_commit": "842eedc33a4b420fec36d9c07b60ad4342543982",
+      "operation": "CascadeHistory.source-event-admission",
+      "original_pointers": [
+        "/initial_obligations/2001",
+        "/initial_obligations/2044"
+      ],
+      "result": "Registered I3 source admission remains blocked at exact saturation with valid same-state box and local moment comparisons.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15845",
+      "source_commit": "b596f958e91abcecceeed9a0f8d9a0f4304c2938",
+      "operation": "trace-marking-boundary-s132",
+      "original_pointers": [
+        "/initial_obligations/2044"
+      ],
+      "result": "Actual CascadeHistory trace distinguishes source block, disabled comparator and executed comparator without marking.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15846",
+      "source_commit": "3d5d293dd5b39d2762121c2092eaeb5fd5669223",
+      "operation": "source-a1-arrow-s112",
+      "original_pointers": [
+        "/initial_obligations/2046"
+      ],
+      "result": "Regression formerly admitted representative-only descendants as source transport roots; exact predecessor admission corrected.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15847",
+      "source_commit": "a452a1e7ac75cc29cf00219a042e83abfc326c16",
+      "operation": "source-pencil-reading-s132",
+      "original_pointers": [
+        "/initial_obligations/2045"
+      ],
+      "result": "Exact triangular stabilizers for four supplied pencil readings with actual anchor identity.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15848",
+      "source_commit": "3ac7159443cd330ab14d3e814363801a01bc2d02",
+      "operation": "source-pencil-compose-s132",
+      "original_pointers": [
+        "/initial_obligations/2046"
+      ],
+      "result": "Ordered composition with same actual midpoint, nonpreserving shears can cancel.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15849",
+      "source_commit": "5b6b5b008b04bb0392398d4e230e5c043beb4b2f",
+      "operation": "endpoint-trace-compatibility-s132",
+      "original_pointers": [
+        "/initial_obligations/2057"
+      ],
+      "result": "Necessary and sufficient supplied degree-zero endpoint trace kernel for linear/anti-linear transfer.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15850",
+      "source_commit": "def3ce03dbba3b3ddce06c463eb84081a5cbc289",
+      "operation": "endpoint-trace-path-s132",
+      "original_pointers": [
+        "/initial_obligations/2058"
+      ],
+      "result": "Intermediate trace condition remains even when mixed or anti-linear composition cancels endpoint leakage.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15851",
+      "source_commit": "bd227a9c237803c80a5c649a138f139defa06242",
+      "operation": "endpoint-trace-path-s132",
+      "original_pointers": [
+        "/initial_obligations/2059"
+      ],
+      "result": "Exact intersection dimension and witness of direct endpoint admission without a path.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15852",
+      "source_commit": "bedfff8c15f85e5d92e8ef487bb6b4deb6d29191",
+      "operation": "endpoint-trace-compatibility-s132",
+      "original_pointers": [
+        "/initial_obligations/2057",
+        "/initial_obligations/2059"
+      ],
+      "result": "Singular transfer killed/image dimensions and 144 exact independent intermediate-variable controls.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15853",
+      "source_commit": "8eb5a20e2c4b72b5853818357e128002c8b9f434",
+      "operation": "declared-window-step-s132",
+      "original_pointers": [
+        "/initial_obligations/2001"
+      ],
+      "result": "Actual declared endpoint update comparison requires explicitly constant rate for finite step; order alone gives no update.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15854",
+      "source_commit": "6527cf95b6e5d352854702203f35c7dcc3ad738a",
+      "operation": "declared-affine-clock-step-s132",
+      "original_pointers": [
+        "/initial_obligations/2001"
+      ],
+      "result": "Same pointwise clock admits distinct positive affine rate histories with exact different intervals.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15855",
+      "source_commit": "1796f79bb879809d6f3360f7d7dd12becdb78c9e",
+      "operation": "declared-weighted-window-moments-s132",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "result": "Supplied positive measure and tangent satisfy checked product rule; freezing the tangent can violate the local balance.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15856",
+      "source_commit": "eebda15e31195b71137026e2d78db5c9b5cbbb73",
+      "operation": "declared-weighted-clock-square-s132",
+      "original_pointers": [
+        "/initial_obligations/2001"
+      ],
+      "result": "Both supplied weighted and clock construction orders agree iff applied correctly; leaving the measure tangent unscaled fails on the tested snapshot.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15857",
+      "source_commit": "e006e7ba2636b3d9a74768882f507516c11590da",
+      "operation": "verify_session132_weighted_clock.py",
+      "original_pointers": [
+        "/initial_obligations/2000",
+        "/initial_obligations/2001"
+      ],
+      "result": "Independent exact dual-number verification of 96 weighted-clock snapshots.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15858",
+      "source_commit": "d5de4617fb2944fa0d6f401376876fb5c090e58a",
+      "operation": "declared-window-spatial-affine-s132",
+      "original_pointers": [
+        "/initial_obligations/2000"
+      ],
+      "result": "Exact supplied oriented spatial chart covariance of weights, flux and centered moments.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    },
+    {
+      "id": "T15859",
+      "source_commit": "f78dcbe125e96bd0dfd5fecb231b0144beff6bc2",
+      "operation": "CascadeHistory.source-event-admission",
+      "original_pointers": [
+        "/initial_obligations/2000",
+        "/initial_obligations/2001",
+        "/initial_obligations/2044"
+      ],
+      "result": "Actual clock/spatial comparator routes commute on identical I3 audit parent; source event and marking remain unavailable.",
+      "proof": "source/docs/audit/session132/RESUMPTION_DERIVATION.md"
+    }
+  ],
+  "remaining_native_blockers": [
+    "T15747 same native address evolution, balance, clock/measure, boundary and first hit",
+    "T13584-I actual event-to-marking endpoints",
+    "OP19/OP20 fold/drift and sign provenance",
+    "native source orientation, represented primal and physical gauge",
+    "actual field/domain/family/SEL_B/Lorentz"
+  ],
+  "maven_validate": {
+    "status": "PASS",
+    "modules": [
+      "testjson",
+      "groupimp"
+    ],
+    "java_release": 17,
+    "log": "MAVEN_TOOLCHAIN_VALIDATE.log"
+  },
+  "affected_javac_release_17": "PASS",
+  "focused_junit": {
+    "distinct_methods_passed": 31,
+    "successful_single_method_invocations": 41,
+    "resumption_successful_single_method_invocations": 37,
+    "resumption_distinct_methods_passed": 28,
+    "verification": "Retained receipts through T15859; excludes negative before-fix receipt and other troubleshooting. Affected Java 17 compilation used cached predecessor reactor classes."
+  },
+  "full_maven": {
+    "status": "NOT_RUN",
+    "runs_started": 0,
+    "reason": "16-hour final test gate was not reached"
+  },
+  "CI": "NOT_RUN",
+  "LEAN": "NOT_RUN",
+  "structural_endpoint": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+  "launch_manifest_sha256": "a319ff027414d0daba2da0b31f708db75afe581104884a9254f35c06c4811f4e",
+  "source_file_sha256": {
+    "docs/audit/session132/DERIVATION.md": "9c6eb3cf5ae3494dc0f4a664fee41f8e016a1820d4da8c125c2c054ffb4e3a3d",
+    "docs/audit/session132/RESUMPTION_DERIVATION.md": "e7cbcc2362035c2b27161899a0f06855e0d6cd164c0c33a795737e4f00cbed4a",
+    "groupimp/src/main/java/algebra/concrete/CCDRFinitePathSession100Operations.java": "5fcb8cc04912123be14845e3de034c7b2785a5a9ddc493b1cebf7068fe3c67e2",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession112Operations.java": "fdd45489373086a4b1717304cc6203a664319e2ab06fad1247ed2e81a78658c1",
+    "groupimp/src/main/java/algebra/concrete/CCDRSession119Operations.java": "75e55914806a3a74549d3a76f66c75bf79ca315527366eb9c06c36bacf0552f6",
+    "groupimp/src/main/java/algebra/concrete/CompactificationCascadeAlgebra.java": "4f5ac1cdad93db030c2022b715ac59b94bc06f583275610e7e6fdd8abf6d801b",
+    "groupimp/src/main/java/algebra/concrete/ConstrainedEvolutionEventAlgebra.java": "06b94901c50fb691e00cab8f92bc98fc52db969cb26f0a61deaa8050a7430a10",
+    "groupimp/src/main/java/algebra/concrete/NativeLocalDynamicsAlgebra.java": "bb25bc17e626496fd841ae081efe42964e46137ab54c004fb3d17d62878ef9aa",
+    "groupimp/src/main/java/mathematics/jordan/Session101CurrentFlow.java": "7c1357be4cdbb52d1eb7a60e284399f6055808dc0af68c99600bf32040d3fb86",
+    "groupimp/src/main/java/mathematics/jordan/Session107TypedGraph.java": "b6c7a5a8a8c1f0276be1b2b4c9be527f2623203130ae39f9b5f4fb26d8dff9fc",
+    "groupimp/src/main/java/mathematics/jordan/Session112SourceFlag.java": "05fd58806284039af4a559c56c1df37b1655bcacbc040013dc9805873a01e612",
+    "groupimp/src/main/java/mathematics/jordan/Session124EventBridgeAudit.java": "83eeeb1b4f7e41e544c2f2d0ef3c9a902f3980a8a5255910234b3882a266d933",
+    "groupimp/src/main/java/mathematics/jordan/Session131LorentzJetAction.java": "37fb51f54c6257d347dbc66e632baa8ae384fc7258ffc87c548b0bda2f6e4085",
+    "groupimp/src/main/java/mathematics/jordan/Session131NormalJetOperator.java": "ff48db57c4827c5c6340cabb19d19827b8c1fbb5c1b5c4a43d2f5691952ba22f",
+    "groupimp/src/main/java/mathematics/topology/ConstrainedEvolutionTheory.java": "1ef7c2c62c6c2735bebb91689ac38289de0ffb1bebe04a41c1cada85c9330ca4",
+    "groupimp/src/main/java/mathematics/topology/DeclaredWindowMomentBalance.java": "424af8527021f844f2cf00bb7f3d4945bab09f5cb6e6aa9f554f0a19fb6142d7",
+    "groupimp/src/main/java/mathematics/topology/OccupancySelectionTheory.java": "303aeadc48f32b208ac4443a4a057c2cbe75725a1352b764c7ff875529c04149",
+    "groupimp/src/main/java/mathematics/topology/SpectralFlag.java": "f0d8cfb2e4337068f115a7040daf74243f9e324c410e2cb223c2792152daac48",
+    "groupimp/src/main/java/mathematics/topology/TriggerCascadeAdmission.java": "079aef4f1690435188d5367d082e833592b46562141e40ed4e71a36f567ea9a6",
+    "groupimp/src/test/java/mathematics/jordan/LocalQueueEventTest.java": "53626ed0f0c20eacb8968d6171886b384e2ef80d41a66042987c3fc8c8690f3e",
+    "groupimp/src/test/java/mathematics/jordan/Session101CurrentFlowTest.java": "d0fe38df3c4fcf0abe2d9f01ea8e68f391b0bf213d0361d12e178134121368c7",
+    "groupimp/src/test/java/mathematics/jordan/Session102AdmissionTest.java": "766ca83993509ffd8d01ab6c6426f23c6acafa2645139292880cfe8b2ccff3ba",
+    "groupimp/src/test/java/mathematics/jordan/Session131LorentzJetActionTest.java": "4446cb911c0db9378892315e1aead3504a8bb436b22927fa72cca2b177169047",
+    "groupimp/src/test/java/mathematics/jordan/Session131MarkingComparisonTest.java": "1c8a3fad5ca4907dda529c7efdc06e60c62395ade3bf25e672daa8c8e188ab7e",
+    "groupimp/src/test/java/mathematics/jordan/Session131NormalJetOperatorTest.java": "d03ab2d27f2d0fba7c5927719ed88892cd2122152b0b229b04a3a49f84c2bba7",
+    "groupimp/src/test/java/mathematics/jordan/Session131OppositeLorentzTraceTest.java": "4ed3d70595248ad8e22934f283abbfc7fcf0586a16f979c12521cd748c42bc74",
+    "groupimp/src/test/java/mathematics/jordan/Session132GapDerivativeTest.java": "f4397390e3bb2a4c0d46f9d9385a2c98c3044e3e6bd1075d7f970ba880b3c2d5",
+    "groupimp/src/test/java/mathematics/jordan/Session132HitTangentTest.java": "a82978b3da7e5fc5df8fcebcf7fdf325a70a1c517db3a28df0f573882f52924a",
+    "groupimp/src/test/java/mathematics/jordan/Session132OccupancyRefinementTest.java": "50463709fec6d32b29e162573343b98d31746b6236c30b3a9e58225e307758b1",
+    "groupimp/src/test/java/mathematics/jordan/Session132PencilReadingTest.java": "573b3008e1f6144fb394c066e33241afb18340b4410c07c5d89035bfade25172",
+    "groupimp/src/test/java/mathematics/jordan/Session132WindowMomentTest.java": "b504009c90635a1bb42a59fae084c4d8481c64f9cb3ac5b8dfcdc29f465fd6ef",
+    "tools/verify_session132_weighted_clock.py": "c036270085b036b82fe93b6817f4e12f15bcaa6ad7080a925798b66fa5dbd165"
+  },
+  "no_push": true,
+  "resumed_utc": "2026-12-31T16:06:24Z",
+  "resumed_elapsed_seconds": 2107,
+  "recorded_prior_gap_seconds": 942,
+  "observed_execution_intervals_seconds": 4701,
+  "resumption_changed_production_files": 16,
+  "resumption_changed_test_files": 10,
+  "new_independent_exact": [
+    "T15831_EXACT.json",
+    "T15838_EXACT.json",
+    "T15841_EXACT.json",
+    "T15852_EXACT.json",
+    "T15857_EXACT.json"
+  ],
+  "merge_state": "Fetched public commit remains an ancestor; production changes are local.",
+  "baseline_replay_sha256": "d258ec92fa4d4ed408066bc1aec738670a7b3262de602d5c2187d9f446115a73",
+  "second_restart_utc": "2026-12-31T17:19:44Z",
+  "second_restart_elapsed_seconds": 1335,
+  "uncredited_seconds_from_previous_snapshot_to_second_restart": 2293
+}

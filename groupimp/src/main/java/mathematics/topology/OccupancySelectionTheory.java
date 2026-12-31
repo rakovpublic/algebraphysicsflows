@@ -54,6 +54,75 @@ public final class OccupancySelectionTheory {
         for (Piece p : m.pieces) { if (p.zeroMeasure()) continue; u = SymmetricTensorSelection.add(u, mhat(m.kernel, p.extents()), p.rho.multiply(p.volume())); } return u; }
     public static Rational sTotal(Model m) { Rational s = Z; for (Piece p : m.pieces) s = s.add(p.rho.multiply(p.volume())); return s; }
 
+    /** Same homogeneous measure and box, different equal-cell presentations of the declared kernel. */
+    public static final class UniformRefinement implements java.io.Serializable {
+        private static final long serialVersionUID = 1L;
+        public final Rational content, boundaryArea;
+        public final List<Integer> coarseMinAxes, refinedMinAxes;
+        public final List<BigInteger> minimumSingleAxisCutsForStrictSelection;
+        public final String scope = "DECLARED_UNIFORM_PIECE_MOMENT_ONLY; no source window, native OP19 selector or event";
+        private final Rational[][] coarse, refined, withinCellMoment, betweenCellMoment, globalNormalized;
+        private UniformRefinement(Rational[] lengths, Rational rho, int[] counts) {
+            int n = lengths.length;
+            if (n < 2 || counts.length != n || rho == null || rho.signum() <= 0) throw MathFailure.invalid("positive homogeneous box with at least two axes and matching refinement counts");
+            Rational[] refinedLengths = new Rational[n];
+            for (int i = 0; i < n; i++) {
+                if (lengths[i] == null || lengths[i].signum() <= 0 || counts[i] <= 0) throw MathFailure.invalid("positive extents and refinement counts");
+                refinedLengths[i] = lengths[i].divide(Rational.of(counts[i]));
+            }
+            content = rho.multiply(volume(lengths));
+            boundaryArea = boxArea(lengths);
+            // Each cell has the same normalized tensor. Its mass is not reused once per cell.
+            coarse = SymmetricTensorSelection.add(SymmetricTensorSelection.zero(n,n),mhat(0,lengths),content);
+            refined = SymmetricTensorSelection.add(SymmetricTensorSelection.zero(n,n),mhat(0,refinedLengths),content);
+            withinCellMoment = SymmetricTensorSelection.zero(n,n);
+            betweenCellMoment = SymmetricTensorSelection.zero(n,n);
+            var global = SymmetricTensorSelection.zero(n,n);
+            for (int i = 0; i < n; i++) {
+                var scale = content.multiply(sq(refinedLengths[i])).divide(Rational.of(12));
+                withinCellMoment[i][i] = scale;
+                // Center variance on m equally spaced points is (m^2-1)/12 in units of a cell width.
+                betweenCellMoment[i][i] = scale.multiply(sq(Rational.of(counts[i])).subtract(O));
+                global[i][i] = withinCellMoment[i][i].add(betweenCellMoment[i][i]);
+            }
+            var factor = content.divide(SymmetricTensorSelection.trace(global));
+            globalNormalized = SymmetricTensorSelection.add(SymmetricTensorSelection.zero(n,n),global,factor);
+            coarseMinAxes = minDiagonal(coarse);
+            refinedMinAxes = minDiagonal(refined);
+            List<BigInteger> cuts = new ArrayList<>();
+            for (int i = 0; i < n; i++) {
+                Rational minOther = lengths[(i+1)%n];
+                for (int j = 0; j < n; j++) if (i != j && lengths[j].compareTo(minOther) < 0) minOther = lengths[j];
+                var ratio = lengths[i].divide(minOther);
+                cuts.add(ratio.numerator().divide(ratio.denominator()).add(BigInteger.ONE));
+            }
+            minimumSingleAxisCutsForStrictSelection = List.copyOf(cuts);
+            if (!valid()) throw new IllegalStateException("same homogeneous mass must remain the trace of both presentations");
+        }
+        private static List<Integer> minDiagonal(Rational[][] m) {
+            Rational min = m[0][0];
+            for (int i = 1; i < m.length; i++) if (m[i][i].compareTo(min) < 0) min = m[i][i];
+            List<Integer> axes = new ArrayList<>();
+            for (int i = 0; i < m.length; i++) if (min.equals(m[i][i])) axes.add(i);
+            return List.copyOf(axes);
+        }
+        public Rational[][] coarseTensor() { return SymmetricTensorSelection.copy(coarse); }
+        public Rational[][] refinedTensor() { return SymmetricTensorSelection.copy(refined); }
+        public Rational[][] withinCellMoment() { return SymmetricTensorSelection.copy(withinCellMoment); }
+        public Rational[][] betweenCellMoment() { return SymmetricTensorSelection.copy(betweenCellMoment); }
+        /** Separate comparison: keep the original window, pool raw moments, then normalize once. */
+        public Rational[][] globallyNormalizedTensor() { return SymmetricTensorSelection.copy(globalNormalized); }
+        public boolean valid() {
+            return content.signum() > 0 && boundaryArea.signum() > 0
+                    && SymmetricTensorSelection.trace(coarse).equals(content) && SymmetricTensorSelection.trace(refined).equals(content)
+                    && Arrays.deepEquals(globalNormalized,coarse);
+        }
+    }
+
+    public static UniformRefinement uniformRefinement(Rational[] lengths, Rational rho, int[] counts) {
+        return new UniformRefinement(lengths, rho, counts);
+    }
+
     static Map<String, Object> kernelClaims() { Map<String, Object> k = new LinkedHashMap<>();
         k.put("symmetric", "KERNEL_INDEPENDENT (second moments are symmetric)"); k.put("frame_identity_U_aa", "KERNEL_INDEPENDENT (definition of U_a as the a-a component)");
         k.put("trace_identity_trU_eq_S_total", "KERNEL_INDEPENDENT given tr Mhat = 1 on the support (normalisation of Q99-3.7.2w)"); k.put("chi_eq_trU_over_capacity", "KERNEL_INDEPENDENT given the trace identity (C40)");

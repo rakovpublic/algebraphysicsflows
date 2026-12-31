@@ -1,0 +1,118 @@
+{
+  "run_id": "SESSION129-20261231T111205Z",
+  "run_started_at_utc": "2026-12-31T11:12:05Z",
+  "run_started_at_local": "2026-12-31T11:12:05+00:00",
+  "run_deadline_at_utc": "2027-01-01T03:12:05Z",
+  "recorded_verification_cutoff_at_utc": "2026-12-31T11:36:47Z",
+  "required_wall_clock_seconds": 57600,
+  "wall_clock_elapsed_seconds_at_cutoff": 1482,
+  "status": "INCOMPLETE_PLATFORM_CAPABILITY_LIMIT",
+  "sixteen_hour_requirement_satisfied": false,
+  "one_continuous_sixteen_hour_assignment": false,
+  "host_terminated_research_turn": false,
+  "research_active_seconds_independently_verified": null,
+  "mount_outage_seconds": null,
+  "context_recovery_seconds": 0,
+  "unverified_elapsed_seconds": 1482,
+  "monotonic_launch_sample": null,
+  "exact_master_prompt_sha256": null,
+  "source_manifest_sha256": "b879a34cba4d496b2dc280325592b0d4b330dd622574abec5e01f88b1d7d18a7",
+  "mount_observation": "Shell mount failed temporarily circa 11:29\u201311:30 UTC; available by 11:30:39 UTC. Exact duration unknown. Repo/tree/index and patched Java bytes revalidated.",
+  "repository": "rakovpublic/algebraphysicsflows",
+  "branch": "ccdr-derivation-audit",
+  "starting_local_head": "656d2bf132c1c5e7125d5cc25c4109af314f7af7",
+  "starting_remote_head": "b77f3967de7f53ad33e4148906fca3c7e38f1e7e",
+  "integration_head": "3a16acfa7677bd349b718ce25e52e5515960e5ae",
+  "verified_scientific_head": "e7a5b782fffd995a176a58ac72d48da48abf3fb6",
+  "verified_scientific_tree": "23d26edc0f43c35fe55490a9d0fd47b4cbd72ae7",
+  "push_status": "NOT_PUSHED",
+  "original_queue": {
+    "BLOCKED_DEPENDENCY": 2,
+    "BLOCKED_MISSING_NATIVE_EVENT_TO_MARKING_MAP": 1,
+    "BLOCKED_MISSING_SOURCE_EQUATION": 5,
+    "BLOCKED_MISSING_SOURCE_PARITY_MAP": 1,
+    "NOT_YET_TRIAGED": 4076,
+    "SCOPED_CONDITIONAL_RESULT_NATIVE_TARGET_OPEN": 11
+  },
+  "last_production_implementation": "T15752",
+  "last_scoped_verified_continuation": "T15759",
+  "next_original_task": {
+    "id": "T13560",
+    "pointer": "/initial_obligations/2020",
+    "rationale": "Compare constructed left and right SU2 actions on authenticated equipment without assuming independent physical gauging."
+  },
+  "full_suite": {
+    "wrapper_exit": 124,
+    "interpretation": "TIMEOUT; NO TERMINAL MAVEN SUITE RESULT",
+    "reported_class_count": 14,
+    "reported_summary_lines": [
+      "[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 299.1 s -- in algebra.concrete.Session97AdapterHashTest",
+      "[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.079 s -- in algebra.concrete.Session98AdapterHashTest",
+      "[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in mathematics.geometry.Task1333ExactJetAdversarialTest",
+      "[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.898 s -- in mathematics.Campaign33OperatorKTheoryExactTest",
+      "[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.201 s -- in mathematics.crystallography.CrystallographyNativeTest",
+      "[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.086 s -- in mathematics.crystallography.Session27CrystallographyAuditTest",
+      "[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.173 s -- in mathematics.crystallography.Session29CrystallographyAuditTest",
+      "[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.018 s -- in mathematics.crystallography.CrystallographyExactTest",
+      "[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.076 s -- in mathematics.crystallography.Session28CrystallographyAuditTest",
+      "[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 12.53 s -- in mathematics.Campaign34NativeFlowExactTest",
+      "[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.776 s -- in mathematics.Campaign34GeometryInvariantExactTest",
+      "[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in mathematics.LinearCalculusTest",
+      "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.602 s -- in mathematics.Campaign33KontsevichVertexExactTest",
+      "[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.388 s -- in mathematics.ContinuationGenericQuantumExactTest"
+    ]
+  },
+  "ci": "CI_NOT_RUN",
+  "lean": "LEAN_NOT_RUN",
+  "evidence": {
+    "toolchain.log": {
+      "sha256": "6bc685c7b4f4df244cc0ee5603d0eddda109b48c7223f0c4f2454aff20c9f89c"
+    },
+    "groupimp.log": {
+      "sha256": "31e635891a47980832d1110811da98f7c2e7132cfa829391027c7a01ab9b5154",
+      "wrapper_exit": 124
+    },
+    "focused-fast.log": {
+      "sha256": "b9c6a252cef9ca311c6ec7e972651e46d7d11eacebb2894f19a2aca4db5c45a8",
+      "wrapper_exit": 124
+    },
+    "core.log": {
+      "sha256": "02eb621d40517dc77875a7ff6999248d6e35ec9f49a9970652b870c1988ec095",
+      "wrapper_exit": 124
+    },
+    "remaining.log": {
+      "sha256": "5eeb0dbb0328ed3db74e8cdee22f41f3fa30235148c1f9143b79a095a5cf2bd2",
+      "wrapper_exit": 0
+    },
+    "implemented.log": {
+      "sha256": "91a6a99dd1272cf5db0eac8680434aec5bb06a3c40e30c15ed1ef5f78faa6527",
+      "wrapper_exit": 0
+    },
+    "testjson.log": {
+      "sha256": "2dbe22a30430d4658e7cf1a2acb8b358529b00a6ac1b9b426ec57069ec7453a7",
+      "wrapper_exit": 0
+    },
+    "full.log": {
+      "sha256": "69d5fb62ea6aeef3f0ac5578f8273ff716bc8437a399a9c71f86109421b3af45",
+      "wrapper_exit": 124
+    },
+    "classfiles.json": {
+      "sha256": "44bccd7abeb73bbdaa5ec06ab7ab0cf67a734648df17116a024c18a38b59252a"
+    },
+    "actual-confirmed.json": {
+      "sha256": "7b46b2c3599244c0b4b588eccaa7447b192c189df55d046baec8a501835a6132"
+    },
+    "exact.json": {
+      "sha256": "96135f7d589b05caaf9626718f7673a25edff31329d29ff519c34ebd95f1a42b"
+    },
+    "inherited-right.json": {
+      "sha256": "ada18fb8e7a8ca517c5185774938b46fee3cb368427af22c35b4346c00567651"
+    },
+    "inherited-covectors.json": {
+      "sha256": "ef8c20fba4a47e44437408d07e79556d074383450870a327578572537782a4ad"
+    },
+    "full-hotspot.txt": {
+      "sha256": "962daef8bc151a0d46384ce876a2ea0f509537d804635a1140ac94fc0c8f91a7"
+    }
+  }
+}

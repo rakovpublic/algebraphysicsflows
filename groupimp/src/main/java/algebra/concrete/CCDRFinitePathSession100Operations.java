@@ -51,10 +51,12 @@ public final class CCDRFinitePathSession100Operations {
         final Algebra<SpinIndexResult> spin; final Algebra<CascadeHistory> history; final Algebra<LocalCarrierAtlas> atlas; final Algebra<SST100Inputs> sstInputs; final Algebra<SST100Result> sst;final Algebra<SST101Result> sst101;
         final Algebra<Session101CurrentFlow.Request> currentInputs;
         final Algebra<Session101CurrentFlow.Result> currentResults;
+        final Algebra<OccupancySelectionTheory.UniformRefinement> occupancyRefinements;
         Carriers() {
             currentInputs=ConcreteAlgebra.carrier("SST101CurrentRequest",Session101CurrentFlow.Request.class,"Explicit current branch inputs;no hidden update/reset/queue or physical premises",x->x!=null&&x.isValid());
             currentResults=ConcreteAlgebra.carrier("SST101CurrentFlow",Session101CurrentFlow.Result.class,"Actual current MathTool routes with consumed typed parents;not full current graph or physical gate",x->x!=null&&x.isValid());
             occupancy = c("S100OccupancyTensorResult", OccupancyTensorResult.class, "Session 100 (class S100Results.OccupancyTensorResult; carrier name distinct from the S97 topology OccupancyTensorResult) occupancy tensor U with kernel class, measure branch and trace identity");
+            occupancyRefinements = ConcreteAlgebra.carrier("UniformOccupancyRefinementS132",OccupancySelectionTheory.UniformRefinement.class,"Same homogeneous box across declared normalized-piece partitions; not native OP19",x->x!=null&&x.valid());
             selection = c("SelectionSubspaceResult", SelectionSubspaceResult.class, "Lowest eigenspace E_min of U# = g^-1 U with exact multiplicity q_sel");
             frame = c("SourceFrameSelectionResult", SourceFrameSelectionResult.class, "Source-frame selection (fixed frame / all unit directions / eigenframe) with q_frame");
             codim = c("SelectionCodimensionResult", SelectionCodimensionResult.class, "Codimension of the multiplicity strata of symmetric tensors (general and diagonal)");
@@ -101,6 +103,11 @@ public final class CCDRFinitePathSession100Operations {
     static Carriers register(CCDRFinitePathAlgebra a, ConcreteMathematics math) { Carriers c = new Carriers(); Algebra<RationalVector> vec = math.finiteVectors.algebra();Session100Pipeline.Executor executor=Session100Pipeline.executor(math);
         // 1 occupancy tensor and selection (Block B)
         a.unary("fold-occupancy-tensor-v2", vec, c.occupancy, true, v -> OccupancySelectionTheory.occupancy("fold-occupancy-tensor-v2", modelOnly(v)));
+        a.unary("fold-uniform-occupancy-refinement-s132", vec, c.occupancyRefinements, true, v -> {
+            var lengths=box(v,0); int n=lengths.length;
+            need(v.dimension()==2*n+2,"[n, L_1..L_n, positive density, m_1..m_n]");
+            return OccupancySelectionTheory.uniformRefinement(lengths,at(v,n+1),wholes(v,n+2,n));
+        });
         a.unary("fold-selection-subspace", vec, c.selection, true, v -> { OccupancySelectionTheory.Model m = modelOnly(v); return OccupancySelectionTheory.selection("fold-selection-subspace", I(m.n), OccupancySelectionTheory.tensor(m), "content model declared (hypothesis)", m.signed()); });
         a.unary("fold-source-frame-selection", vec, c.frame, true, v -> { Object[] o = model(v, 0); OccupancySelectionTheory.Model m = (OccupancySelectionTheory.Model) o[0]; int p = (Integer) o[1]; int flag = range(whole(at(v, p)), 0, 1);
             need(v.dimension() == p + 1 + flag * m.n * m.n, "[model, 0] or [model, 1, frame (n x n)]"); return OccupancySelectionTheory.sourceFrame("fold-source-frame-selection", I(m.n), OccupancySelectionTheory.tensor(m), flag == 0 ? null : matrix(v, p + 1, m.n, m.n), flag == 0 ? "ABSENT" : "declared frame (hypothesis)"); });

@@ -1,7 +1,7 @@
 package algebra.concrete;
 import algebra.imp.Algebra;
 import mathematics.jordan.*;
-/** Six supported operations on the SAME initialized structural owner. */
+/** Structural operations on the same initialized owner. */
 public final class CCDRSession112Operations {
  private CCDRSession112Operations(){}
  public static final class Structural implements java.io.Serializable {
@@ -10,6 +10,10 @@ public final class CCDRSession112Operations {
   public final Algebra<Session112SourceFlag.Request> flagInputs;public final Algebra<Session112SourceFlag.Flag> flags;
   public final Algebra<Session112SourceFlag.ComparisonRequest> comparisonInputs;public final Algebra<Session112SourceFlag.Comparison> comparisons;
   public final Algebra<Session112SourceFlag.ArrowRequest> arrowInputs;
+  public final Algebra<Session112SourceFlag.ReadingRequest> readingInputs;
+  public final Algebra<Session112SourceFlag.ReadingComparison> readings;
+  public final Algebra<Session112SourceFlag.ReadingCompositionRequest> readingCompositionInputs;
+  public final Algebra<Session112SourceFlag.ReadingComposition> readingCompositions;
   public final Algebra<Session112SourceAlgebra.Request> algebraInputs;public final Algebra<Session112SourceAlgebra.Result> algebras;
   public final Algebra<Session112Channels.Tensor> tensors;
   public final Algebra<Session112Channels.AdmissionRequest> admissionInputs;public final Algebra<Session112Channels.Admission> admissions;
@@ -27,6 +31,12 @@ public final class CCDRSession112Operations {
    owner.unary("source-a1-flag-s112",flagInputs,flags,true,Session112SourceFlag::construct);
    owner.unary("source-a1-comparison-s112",comparisonInputs,comparisons,true,Session112SourceFlag::compare);
    owner.unary("source-a1-arrow-s112",arrowInputs,flags,true,Session112SourceFlag::transport);
+   readingInputs=owner.carrier("SourcePencilReadingInputS132",Session112SourceFlag.ReadingRequest.class,"Representatives of the identical supplied A1 pencil anchor",x->x!=null&&x.valid());
+   readings=owner.carrier("SourcePencilReadingS132",Session112SourceFlag.ReadingComparison.class,"Exact triangular representative action and invariant declared readings",x->x!=null&&x.valid());
+   owner.unary("source-pencil-reading-s132",readingInputs,readings,true,Session112SourceFlag::compareReading);
+   readingCompositionInputs=owner.carrier("SourcePencilReadingCompositionInputS132",Session112SourceFlag.ReadingCompositionRequest.class,"Two actual reading comparisons with shared intermediate representative",x->x!=null&&x.valid());
+   readingCompositions=owner.carrier("SourcePencilReadingCompositionS132",Session112SourceFlag.ReadingComposition.class,"Ordered composition equals direct comparison of actual endpoints",x->x!=null&&x.valid());
+   owner.unary("source-pencil-compose-s132",readingCompositionInputs,readingCompositions,true,Session112SourceFlag::composeReading);
    owner.unary("source-endomorphisms-s112",algebraInputs,algebras,true,Session112SourceAlgebra::construct);
    owner.unary("complete-chiral-tensors-s112",owner.session110.jordanBridges,tensors,true,Session112Channels::tensor);
    owner.unary("complete-channel-admission-s112",admissionInputs,admissions,true,Session112Channels::admit);

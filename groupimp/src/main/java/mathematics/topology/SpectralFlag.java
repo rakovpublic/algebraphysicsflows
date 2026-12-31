@@ -98,6 +98,73 @@ public final class SpectralFlag implements Serializable {
         if(basis.isEmpty())return zero(metric.rows());RationalMatrix b=columns(basis,metric.rows());
         return b.multiply(b.transpose().multiply(metric).multiply(b).inverse()).multiply(b.transpose()).multiply(metric);
     }
+    public static final class GapDerivativeRequest implements Serializable {
+        private static final long serialVersionUID=1L;
+        public final SpectralFlag flag;
+        public final RationalMatrix metricDerivative,tensorDerivative;
+        public GapDerivativeRequest(SpectralFlag flag,RationalMatrix metricDerivative,RationalMatrix tensorDerivative) {
+            this.flag=flag;this.metricDerivative=metricDerivative;this.tensorDerivative=tensorDerivative;
+            if(!valid())throw new IllegalArgumentException("actual spectral flag and symmetric supplied metric and tensor derivatives required");
+        }
+        public boolean valid(){try{
+            if(flag==null||!flag.isValid()||metricDerivative==null||tensorDerivative==null)return false;
+            SpectralFlagRequest.symmetric(metricDerivative,flag.input.dimension);
+            SpectralFlagRequest.symmetric(tensorDerivative,flag.input.dimension);
+            return true;
+        }catch(RuntimeException malformed){return false;}}
+    }
+
+    /** Formal derivative of a gap projector, not the derivative of a selected native trajectory. */
+    public static final class GapDerivative implements Serializable {
+        private static final long serialVersionUID=1L;
+        public enum Status { DERIVED_ON_DECLARED_TANGENT, NO_CANONICAL_GAP, RATIONAL_SPLITTING_REQUIRED }
+        public final GapDerivativeRequest parents;
+        public final Status status;
+        public final RationalMatrix endomorphismDerivative,projectorDerivative;
+        public final String scope="SUPPLIED_SPATIAL_TENSOR_AND_METRIC_TANGENT; not native source evolution, occupancy choice, or event";
+        private GapDerivative(GapDerivativeRequest p){
+            parents=p;
+            var flag=p.flag;
+            var g=flag.input.metric;
+            int n=flag.input.dimension;
+            if(flag.status!=SpectralFlag.Status.CANONICAL_GAP_FLAG){
+                status=Status.NO_CANONICAL_GAP;endomorphismDerivative=null;projectorDerivative=null;return;
+            }
+            endomorphismDerivative=g.inverse().multiply(p.tensorDerivative.add(p.metricDerivative.multiply(flag.endomorphism).scale(Rational.of(-1))));
+            int cut=flag.input.cut;
+            if(cut==0||cut==n)projectorDerivative=zero(n);
+            else if(flag.projector==null||flag.algebraicResolution!=null){
+                status=Status.RATIONAL_SPLITTING_REQUIRED;projectorDerivative=null;return;
+            }else{
+                List<RationalVector> basis=new ArrayList<>();List<Rational> values=new ArrayList<>();
+                for(int b=0;b<flag.eigenvalues.size();b++)for(var v:flag.eigenspaces.get(b)){
+                    basis.add(v);values.add(flag.eigenvalues.get(b));
+                }
+                var e=columns(basis,n);var inv=e.inverse();
+                var a=inv.multiply(endomorphismDerivative).multiply(e);
+                var dp=new Rational[n][n];
+                for(int i=0;i<n;i++)for(int j=0;j<n;j++){
+                    if((i<cut)==(j<cut)) dp[i][j]=Rational.ZERO;
+                    else dp[i][j]=a.get(i,j).multiply(Rational.of(j<cut?1:-1)).divide(values.get(j).subtract(values.get(i)));
+                }
+                projectorDerivative=e.multiply(new RationalMatrix(dp)).multiply(inv);
+            }
+            var q=flag.projector;var dq=projectorDerivative;var a=flag.endomorphism;var da=endomorphismDerivative;
+            if(!q.multiply(dq).add(dq.multiply(q)).equals(dq)
+                    || !da.multiply(q).add(a.multiply(dq)).equals(dq.multiply(a).add(q.multiply(da)))
+                    || !dq.transpose().multiply(g).add(q.transpose().multiply(p.metricDerivative)).equals(g.multiply(dq).add(p.metricDerivative.multiply(q)))) {
+                throw new IllegalStateException("projector idempotence, commutation or metric tangent square failed");
+            }
+            status=Status.DERIVED_ON_DECLARED_TANGENT;
+        }
+        public boolean valid(){return parents.valid();}
+    }
+
+    public static GapDerivative differentiateGap(GapDerivativeRequest p){
+        if(p==null||!p.valid())throw new IllegalArgumentException("actual supplied spectral gap tangent required");
+        return new GapDerivative(p);
+    }
+
     public List<Rational> eigenvalues(){return eigenvalues;}
     public List<Integer> multiplicities(){return multiplicities;}
     public List<List<RationalVector>> eigenspaces(){return eigenspaces;}

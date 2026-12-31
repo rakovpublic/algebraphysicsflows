@@ -1,0 +1,84 @@
+{
+  "session": "SESSION132",
+  "start_utc": "2026-12-31T15:29:43Z",
+  "target_end_utc": "2027-01-01T07:29:43Z",
+  "local_launch": "2026-12-31T15:29:43+0000 UTC",
+  "required_wall_clock_seconds": 57600,
+  "repo": "https://github.com/rakovpublic/algebraphysicsflows",
+  "branch": "ccdr-derivation-audit",
+  "initial_head": "48b5a3a9bc4204b9ba15b21751cb54d408dab5d2",
+  "public_head_fetched": "c0e49e57fbe67aeed52bfdeef0cb474d537154a4",
+  "initial_tracked_status": "clean",
+  "initial_untracked": [
+    "groupimp/.attach_pid13668",
+    "groupimp/.attach_pid13705"
+  ],
+  "launch_divergence": {
+    "local_only": 106,
+    "remote_only": 2
+  },
+  "common_ancestor": "b77f3967de7f53ad33e4148906fca3c7e38f1e7e",
+  "merge_commit": "760ffcc2ebf65036ed1eed329b73244504d77410",
+  "merge_tree": "76d94a7c1791f6496ccf10bea764be3a843811c0",
+  "preserved_integration": {
+    "commit": "656d2bf132c1c5e7125d5cc25c4109af314f7af7",
+    "tree": "d8b330787522fabf63b7699ef67d03d3a1af17b5"
+  },
+  "next_original_at_launch": {
+    "id": "T13584",
+    "clause": "I",
+    "pointer": "/initial_obligations/2044"
+  },
+  "next_continuation_at_launch": "T15825",
+  "previous_completed": "T15824",
+  "master_prompt_sha256": null,
+  "master_prompt_status": "Original message remains in chat; standalone verbatim snapshot and digest were not captured.",
+  "immutable_ledger": "docs/audit/session120/SESSION120_TASK_LEDGER.json",
+  "immutable_ledger_sha256": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1",
+  "decision_hashes": {
+    "docs/audit/AUTHOR_DECISIONS_S100.json": "4886560ff11e323e6af2e90b83285e775466e0a2db3eb3c784020d43f9bc98ac",
+    "docs/audit/session120/AUTHOR_DECISIONS_S120_EXECUTION.json": "327625d895e68fb4e86de3b2bf6d4a77ab3fc812482bbc73b9865e1983391f11"
+  },
+  "session131_input_hashes": {
+    "RUN_STATE.json": "33c72ffa46e09b542b0bd2643c07f516127bbb4152cbd21accb562d88aa3cd3b",
+    "ORIGINAL_OBLIGATIONS_RESUMED.json": "d258ec92fa4d4ed408066bc1aec738670a7b3262de602d5c2187d9f446115a73",
+    "RESUMPTION_DEPENDENCIES.json": "213e95522204a82e5c5c40b9b32aa112462d0a834a5c79ee35bcf0ec8ec35cc2",
+    "RESUMPTION_DERIVATION.md": "d5f8640a5fc64dc7f143e0a266dc93a5405b13362a494976a738a8159d23ed60",
+    "RESUMPTION_HANDOFF.md": "3d46171f7324584d4c3b87499dd94b4be5c54ba77bc525bcb49babf37b320de2",
+    "EXECUTION_LOG.jsonl": "6b9dd36374542b47f136c067afa50c309a90fa012ce1fc7bc5d76046d5b612a0",
+    "FULL_MAVEN.log": "d6f942bd67272086f8438fdf107947ea17cee6acf800cc218855d3d1a1286aa9",
+    "SESSION131_source_and_results_T15824.zip": "26089684508d09e57cb1b94aeffc0ea71838bb0c2440c1dff4be035a9e73b4cf"
+  },
+  "queue_input_hashes": {
+    "docs/audit/session120/SESSION120_TASK_LEDGER.json": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1",
+    "docs/audit/session120/continuation1/SESSION120_C1_EXECUTION_OVERLAY.json": "0210f5e53f6039315abb96e3aa31d863bb867dfb74cbfc62cd8c00c2922eca6c",
+    "docs/audit/session122/TASK_LEDGER.json": "2ce72e3a9d77ad0589ff1725b1360a890cfbf315c9d04502d1160c3379fbce7c",
+    "docs/audit/session122/continuation1/TASK_LEDGER.json": "b7b108bc9b8ea5ab7873d9c0b75788aa37670f449a9eaa05e4774bc9f4ef6ca0",
+    "docs/audit/session122/continuation2/TASK_LEDGER.json": "5b0e88d2bbe28cc000288c0ed11470ec7b2a05760992ad91a6b5a96258340d0b",
+    "docs/audit/session123/TASK_LEDGER.json": "a2d8edd76fc4d89e43da5feb0f03b42cc1e24e0f308b018357661c529459a4f7",
+    "docs/audit/session123/continuation1/TASK_LEDGER.json": "e75147b6c1f992dcaa6226c4ea0eb824b42306d0a86798a9ceb5f46e4486fc40",
+    "docs/audit/session123/continuation2/TASK_LEDGER.json": "5de4cf3eecc38da5b875b6b723722af20ac4e63af5c6f108ef8fb3f1dfa31a37",
+    "docs/audit/session123/continuation3/TASK_LEDGER.json": "a4024e5c3406db6d610ec31b3eef6ed2b8062ae7103be80bb4d85882f7c1b4fd",
+    "docs/audit/session124/TASK_LEDGER.json": "ab7f0abdab1393ff138d8d6958216eb940dd51ab07346591fb8f11a9126e680c",
+    "docs/audit/session124/continuation1/TASK_LEDGER.json": "ba13ec1ecd8255c132a8dd3de4e545db07acbfbe53886e53b1bb225de060035f",
+    "docs/audit/session124/continuation2/TASK_LEDGER.json": "729b7ffefa4c0ab63388f70ac47b380cee5f1ca07f30cd198d1cae4d45bb00f1",
+    "docs/audit/session124/continuation3/TASK_LEDGER.json": "c56fc2c8b1990a1c3d3dfbcad19f0dd5d7c20a3e72f507014ab6c79665fb5e68",
+    "docs/audit/session124/continuation4/TASK_LEDGER.json": "a48bb0315e958a58ed07b79fe8c123406c98874c67668dbffdb3361e7edf46e0",
+    "docs/audit/session124/continuation5/TASK_LEDGER.json": "e4dc4076103cb3581173f77794800dd734730f2e10c7a42bb886e38e8d5f1e8d",
+    "docs/audit/session124/continuation6/TASK_LEDGER.json": "d73e14eab68e9af650595b89f39a9d4cfced04094a581bba70740f7db96a1c13",
+    "docs/audit/session124/continuation7/TASK_LEDGER.json": "6db6f75217e8851438a9be91233c129538635996ed421dabcd358aff6cd42cef",
+    "docs/audit/session125/TASK_QUEUE_RUN.json": "8f5ef94622c366516da8fd53ffd51c86292010aa23f8843961eeb60dcc39a468",
+    "docs/audit/session126/TASK_LEDGER.json": "d7a276b6d1011f0ba35b8fb72ad4e519fa96964c7e4b3afbf403ce4f47751eda",
+    "docs/audit/session126/TASK_QUEUE_RUN.json": "496c8e6a3deb68b640fe7697519bf8b245f57d14a2c537435a59ad178f88e226",
+    "docs/audit/session127/RECOVERY_QUEUE_OVERLAY.json": "ee5e9d66185b70a269096aa14cf744b1e6d467c0b3de303537e48278b59fa6a4",
+    "docs/audit/session127/TASK_LEDGER.json": "2896f884c35075b690562556d63e21b79735600df62c149582881dbe67940aa2",
+    "docs/audit/session127/TASK_QUEUE_RUN.json": "b48d73dab2fd58df84ab9d450272154934a48408f77e9510693792225127301d",
+    "docs/audit/session128/TASK_LEDGER.json": "f60145c93d0bbe45cd85fa3e40696a53779c35e8ee62996cc9ee2cbdbc422c7d",
+    "docs/audit/session128/TASK_QUEUE_RUN.json": "faa789e9d8086aa5990ae38c94e26d21afafdc071f2585ef0164a6e7f675acea",
+    "docs/audit/session128/covector-continuation/QUEUE_DELTA.json": "744959ee9f4d4eace119b42e5045ace73ad02fe64e265fa2c87f46e628065697",
+    "docs/audit/session128/java17-continuation/QUEUE_DELTA.json": "bb873841915040093989e55379dbc5518c4a77e602841a385d1e03bf338fee8d",
+    "docs/audit/session129/CONTINUATION2_QUEUE_DELTA.json": "4c841c5985e49e7f1a30655e820f80c9a950f2537e6860ea59c7add2e376cd6b",
+    "docs/audit/session129/TASK_LEDGER.json": "4d0c565cdebc8089d799ad3d9b534f6a19bb84e6f6f4b56b7fef5c7b25a9dfa5",
+    "docs/audit/session129/TASK_QUEUE_RUN.json": "f90ec76f423f0c185083ddf244ee17089e584c1eaae8c1937993f3541540c1c9"
+  }
+}

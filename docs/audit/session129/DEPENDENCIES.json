@@ -1,0 +1,13 @@
+{
+  "native_status_changed": false,
+  "edges": [
+    {"from":"Local measure, entropy/window balance and lapse on an actual CCDR parent", "to":"Native first-hit event", "status":"OPEN_NATIVE_PRODUCER", "tasks":["T15747"], "missing":"Common native producer; S115 identities are downstream"},
+    {"from":"Native first-hit event and one-axis selection", "to":"Marked A1/fold and physical reset/leaf history", "status":"OPEN", "tasks":["T13542"], "missing":"Event/axis-to-marking and parent-authenticated reset maps"},
+    {"from":"S115 supplied pair and preceding Spin/Frame arrow", "to":"Forward algebraic dual on its even pair", "status":"DERIVED_ON_SUPPLIED_PARENT", "tasks":["T15751"], "evidence":"Session115PairTransport.covectorSectors"},
+    {"from":"Forward algebraic dual on supplied S115 even pair", "to":"J partner and right action in the same equipped Frame", "status":"DERIVED_ON_SUPPLIED_PARENT", "tasks":["T15752","T13547"], "evidence":"DERIVATION.md; typed-flow Session115CoupledTransportTest"},
+    {"from":"Native marked A1/fold and S112 defining action", "to":"Same physical equipped opposite action", "status":"OPEN", "tasks":["T13544","T13545","T13546","T13547"], "missing":"Authenticated source algebra embedding or map, primal endpoint identification, and marking-to-Frame history; S94 alone does not supply these"},
+    {"from":"Native source parity", "to":"Equipped internal grading/generators", "status":"OPEN", "tasks":["T13548","T13549"], "evidence":"SOURCE_AUDIT.md", "missing":"Same-parent represented parity map"},
+    {"from":"Same-physical-source action and grading", "to":"Physical gauge/fermion, charge and anomaly sectors", "status":"NOT_UNLOCKED", "missing":"Physical carrier and action, charge lattice and chirality"},
+    {"from":"Physical charge/chirality and source history", "to":"Family, interactions, Lorentz/continuum and full-S", "status":"NOT_UNLOCKED", "missing":"Equivariant history carrier and index, physical interactions, Lorentz and continuum identifications"}
+  ]
+}

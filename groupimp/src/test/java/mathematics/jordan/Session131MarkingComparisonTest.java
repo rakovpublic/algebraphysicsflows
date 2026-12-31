@@ -76,6 +76,34 @@ public class Session131MarkingComparisonTest {
         }
     }
 
+    @Test public void representativeChangeDoesNotRestartOrExtendSourceTransport() throws Exception {
+        Session113StructuralTest.parents();
+        var m=Session113StructuralTest.m;
+        var equipped=Session113StructuralTest.equipped;
+        var s112=m.localCarrierDescent.session112;
+        var s111=m.localCarrierDescent.session111;
+        var edge=equipped.audit.target.parent.lift().generated().parents.comparison.parents.edge;
+        var root=run(s112.flagInputs,new Session112SourceFlag.Request(edge,Session112SourceFlag.Marking.PROJECTIVE_RAYS),
+                "source-a1-flag-s112",Session112SourceFlag.Flag.class);
+        var source=Session111SourceInteractionTest.point(equipped.audit.admittedBasis().column(0),Qi.identity(3));
+        var step=new Session111SourceReduction.Step(0,6,Rational.ONE);
+        var a=run(s111.reductionInputs,new Session111SourceReduction.Request(source,List.of(step)),
+                "source-reduction-s111",Session111SourceReduction.Result.class);
+        var b=run(s111.reductionInputs,new Session111SourceReduction.Request(a,List.of(step)),
+                "source-reduction-s111",Session111SourceReduction.Result.class);
+        var moved=run(s112.arrowInputs,new Session112SourceFlag.ArrowRequest(root,a),"source-a1-arrow-s112",Session112SourceFlag.Flag.class);
+        var exactCopy=Session112SourceFlag.representative(moved,Qi.ONE,Qi.ONE,Qi.ZERO);
+        assertSame(moved,exactCopy.previous);
+        assertTrue(Qi.equal(marks(moved),marks(exactCopy)));
+        rejects(()->new Session112SourceFlag.ArrowRequest(exactCopy,a),"representative comparison");
+        rejects(()->new Session112SourceFlag.ArrowRequest(exactCopy,b),"representative comparison");
+        var rootCopy=Session112SourceFlag.representative(root,Qi.ONE,Qi.ONE,Qi.ZERO);
+        rejects(()->new Session112SourceFlag.ArrowRequest(rootCopy,a),"representative comparison");
+        var accepted=run(s112.arrowInputs,new Session112SourceFlag.ArrowRequest(moved,b),"source-a1-arrow-s112",Session112SourceFlag.Flag.class);
+        assertSame(moved,accepted.previous);
+        assertSame(b,accepted.sourceArrow);
+    }
+
     static mathematics.numbers.RationalComplex[][] marks(Session112SourceFlag.Flag f) {
         return new mathematics.numbers.RationalComplex[][] {Session88Clifford.even(f.first()),
                 Session88Clifford.even(f.originalSecond()), Session88Clifford.even(f.orthogonalSecond())};

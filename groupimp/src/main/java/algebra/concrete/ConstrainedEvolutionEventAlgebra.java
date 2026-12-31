@@ -1,5 +1,6 @@
 package algebra.concrete;
 
+import algebra.imp.Algebra;
 import mathematics.core.MathFailure;
 import mathematics.linear.RationalVector;
 import mathematics.topology.ConstrainedEvolutionSystem;
@@ -14,6 +15,9 @@ import mathematics.topology.ConstrainedEvolutionTheory;
  * in {@link CCDRFinitePathSession99Operations}).
  */
 public final class ConstrainedEvolutionEventAlgebra extends ConcreteAlgebra<ConstrainedEvolutionSystem> {
+    public final Algebra<ConstrainedEvolutionTheory.HitTangentRequest> hitTangentInputs;
+    public final Algebra<ConstrainedEvolutionTheory.HitTangent> hitTangents;
+
     public ConstrainedEvolutionEventAlgebra(ConcreteMathematics m) {
         super(m.ccdrFinitePaths.session99.system, m.unit);
         CCDRFinitePathSession99Operations.Carriers c = m.ccdrFinitePaths.session99;
@@ -48,6 +52,11 @@ public final class ConstrainedEvolutionEventAlgebra extends ConcreteAlgebra<Cons
         unary("selection-rule-compare", algebra(), c100.rules, true, s -> mathematics.topology.S100SystemBridge.compare("selection-rule-compare", s));
         unary("event-transversality", algebra(), c100.firstHit, true, s -> mathematics.topology.OccupancySelectionTheory.firstHit("event-transversality", s));
         unary("first-hit", algebra(), c100.firstHit, true, s -> mathematics.topology.OccupancySelectionTheory.firstHit("first-hit", s));
+        hitTangentInputs=carrier("OrbitFirstHitTangentInputS132",ConstrainedEvolutionTheory.HitTangentRequest.class,
+                "Actual declared orbit with perturbation of the cleared trigger polynomial",x->x!=null&&x.valid());
+        hitTangents=carrier("OrbitFirstHitTangentS132",ConstrainedEvolutionTheory.HitTangent.class,
+                "Conditional derivative of the first isolated simple rational orbit root",x->x!=null&&x.valid());
+        unary("orbit-first-hit-tangent-s132",hitTangentInputs,hitTangents,true,ConstrainedEvolutionTheory::differentiateHit);
         unary("trigger-reached", algebra(), c100.firstHit, true, s -> mathematics.topology.OccupancySelectionTheory.firstHit("trigger-reached", s));
         unary("fold-reset-map", algebra(), c.reset, true, s -> ConstrainedEvolutionTheory.resetMap("fold-reset-map", s));
         unary("metric-projection-reset", algebra(), c100.reset, true, s -> mathematics.topology.S100SystemBridge.metricReset("metric-projection-reset", s));

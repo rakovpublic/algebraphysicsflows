@@ -84,6 +84,72 @@ public final class Session112SourceFlag {
  public static Flag construct(Request r){need(r!=null&&r.valid(),"actual source flag request");Session89Local.LocalAction a=r.edge;Session85Complex.Cx cx=Session88Clifford.cx(a.complex);RationalComplex[] p=cx.V.get(a.x).p,q=cx.V.get(a.y).p;if(a.orientation==1){RationalComplex[] old=p;p=Session88Clifford.orth(old,q);q=old;}need(Qi.equal(Session89Local.s105Full(a.sourceSpinor()),p)&&Qi.equal(Session89Local.s105Full(a.targetSpinor()),Session88Clifford.orth(p,q)),"actual oriented LocalAction representative parents, not equal dimensions");return new Flag(r,null,null,p,q);}
  /** Same actual pencil, exact nonzero rescalings. Never overwrite endpoint history. */
  public static Flag representative(Flag f,RationalComplex a,RationalComplex b,RationalComplex c){need(f!=null&&f.valid()&&a!=null&&b!=null&&c!=null&&!Qi.isZero(a)&&!Qi.isZero(b),"nonzero permitted pencil representative scalars");return new Flag(f.parents,f,null,Qi.scale(f.p,a),Qi.add(Qi.scale(f.q,b),Qi.scale(f.p,c)));}
+ /** Strips representative choices but never traverses a source transport arrow. */
+ private static Flag pencilAnchor(Flag f){while(f.previous!=null&&f.sourceArrow==null)f=f.previous;return f;}
+ public record ReadingRequest(Flag from,Flag to) implements java.io.Serializable {
+  public ReadingRequest { need(samePencil(from,to),"same actual pencil anchor for representative comparison"); }
+  private static boolean samePencil(Flag f,Flag t){return f!=null&&t!=null&&f.valid()&&t.valid()&&pencilAnchor(f)==pencilAnchor(t);}
+  public boolean valid(){return samePencil(from,to);}
+ }
+ public static final class ReadingComparison implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
+  public final ReadingRequest parents;
+  public final Flag anchor;
+  /** Relative marks obey p'=a p and q'=b q+c p. */
+  public final RationalComplex a,b,c;
+  public final String scope="REPRESENTATIVE COMPARISON ON THE IDENTICAL SUPPLIED PENCIL; no physical marking or event";
+  private ReadingComparison(ReadingRequest r){
+   parents=r;anchor=pencilAnchor(r.from());
+   var x=r.from();var y=r.to();
+   var p=x.first();var q=x.originalSecond();var up=y.first();var uq=y.originalSecond();
+   int i=0;while(i<p.length&&Qi.isZero(p[i]))i++;
+   need(i<p.length,"nonzero first mark");
+   int j=0;while(j<p.length&&Qi.isZero(p[i].multiply(q[j]).subtract(p[j].multiply(q[i]))))j++;
+   need(j<p.length,"independent ordered endpoint marks");
+   var det=p[i].multiply(q[j]).subtract(p[j].multiply(q[i]));
+   a=up[i].divide(p[i]);
+   b=p[i].multiply(uq[j]).subtract(p[j].multiply(uq[i])).divide(det);
+   c=uq[i].multiply(q[j]).subtract(uq[j].multiply(q[i])).divide(det);
+   need(!Qi.isZero(a)&&!Qi.isZero(b)&&Qi.equal(up,Qi.scale(p,a))&&Qi.equal(uq,Qi.add(Qi.scale(q,b),Qi.scale(p,c))),
+    "invertible triangular representative relation on the identical pencil");
+   need(Qi.equal(projector(x.firstAnnihilator()),projector(y.firstAnnihilator()))
+     &&Qi.equal(projector(x.intersection()),projector(y.intersection())),"actual first and common annihilator flag unchanged");
+   need(Qi.equal(y.orthogonalSecond(),Qi.scale(x.orthogonalSecond(),b)),"orthogonalized second mark removes first-direction addition");
+  }
+  public boolean preserves(Marking reading){return switch(reading){
+   case PROJECTIVE_RAYS -> Qi.isZero(c);
+   case FIRST_VECTOR_SECOND_RAY -> a.equals(Qi.ONE)&&Qi.isZero(c);
+   case BOTH_VECTORS -> a.equals(Qi.ONE)&&b.equals(Qi.ONE)&&Qi.isZero(c);
+   case ANNIHILATOR_FLAG -> true;
+  };}
+  public boolean preservesDeclaredReading(){return preserves(parents.from().parents.marking);}
+  public boolean valid(){return parents.valid()&&anchor==pencilAnchor(parents.from());}
+ }
+ public static ReadingComparison compareReading(ReadingRequest p){need(p!=null&&p.valid(),"valid actual pencil reading comparison");return new ReadingComparison(p);}
+ public record ReadingCompositionRequest(ReadingComparison first,ReadingComparison second) implements java.io.Serializable {
+  public ReadingCompositionRequest { need(composable(first,second),"same actual intermediate representative for reading composition"); }
+  private static boolean composable(ReadingComparison f,ReadingComparison s){
+   return f!=null&&s!=null&&f.valid()&&s.valid()&&f.parents.to()==s.parents.from();
+  }
+  public boolean valid(){return composable(first,second);}
+ }
+ public static final class ReadingComposition implements java.io.Serializable {
+  private static final long serialVersionUID=1L;
+  public final ReadingCompositionRequest parents;
+  public final ReadingComparison direct;
+  private ReadingComposition(ReadingCompositionRequest r){
+   parents=r;
+   var f=r.first();var s=r.second();
+   direct=compareReading(new ReadingRequest(f.parents.from(),s.parents.to()));
+   need(direct.a.equals(s.a.multiply(f.a))&&direct.b.equals(s.b.multiply(f.b))
+     &&direct.c.equals(s.b.multiply(f.c).add(s.c.multiply(f.a))),"ordered triangular composition equals direct coordinates");
+  }
+  public boolean valid(){return parents.valid()&&direct.valid()&&direct.parents.from()==parents.first().parents.from()
+    &&direct.parents.to()==parents.second().parents.to();}
+ }
+ public static ReadingComposition composeReading(ReadingCompositionRequest p){
+  need(p!=null&&p.valid(),"valid actual intermediate representative for reading composition");return new ReadingComposition(p);
+ }
  public static final class ComparisonRequest implements java.io.Serializable {
   public final Flag flag;public final Session111SourceInteraction.Result equipped;
   public ComparisonRequest(Flag f,Session111SourceInteraction.Result d){need(f!=null&&f.valid()&&d!=null&&d.valid(),"independently built flag and equipped D parent");need(f.parents.edge==d.audit.target.parent.lift().generated().parents.comparison.parents.edge,"same actual native A1 comparison parent, not dimensions or hashes");flag=f;equipped=d;}
@@ -102,8 +168,14 @@ public final class Session112SourceFlag {
  public static Comparison compare(ComparisonRequest r){need(r!=null&&r.valid(),"actual source/equipped comparison");return new Comparison(r);}
  public static final class ArrowRequest implements java.io.Serializable {
   public final Flag previous;public final Session111SourceReduction.Result arrow;
-  public ArrowRequest(Flag f,Session111SourceReduction.Result a){need(f!=null&&f.valid()&&a!=null&&a.valid(),"actual source flag and accepted Frame/Spin arrow");need(f.parents.edge==a.parents.source.audit.target.parent.lift().generated().parents.comparison.parents.edge,"same native edge/Frame owner");need(f.sourceArrow==a.parents.previous,"actual previous transported flag parent, no identity-filled arrows");previous=f;arrow=a;}
-  public boolean valid(){return previous.valid()&&arrow.valid();}
+  public ArrowRequest(Flag f,Session111SourceReduction.Result a){check(f,a);previous=f;arrow=a;}
+  private static void check(Flag f,Session111SourceReduction.Result a){
+   need(f!=null&&f.valid()&&a!=null&&a.valid(),"actual source flag and accepted Frame/Spin arrow");
+   need(f.previous==null||f.sourceArrow!=null,"representative comparison is not an actual source transport predecessor");
+   need(f.parents.edge==a.parents.source.audit.target.parent.lift().generated().parents.comparison.parents.edge,"same native edge/Frame owner");
+   need(f.sourceArrow==a.parents.previous,"actual previous transported flag parent, no identity-filled arrows");
+  }
+  public boolean valid(){try{check(previous,arrow);return true;}catch(RuntimeException badParent){return false;}}
  }
  public static Flag transport(ArrowRequest r){
   need(r!=null&&r.valid(),"actual source flag arrow request");

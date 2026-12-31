@@ -1,0 +1,23 @@
+# T15752 — the algebraic dual inside the S115 equipped partner
+
+**Scope:** the actual supplied S115 pair/Frame history over the Gaussian rationals, not the native CCDR event, not a physical chirality, and not an identification with the separately constructed S94 representation. Original T13547-IV remains open.
+
+## The endpoint and transport theorem
+
+At each admitted equipped-tail endpoint let `I:V→E` be its actual even-pair inclusion, `G` the equipped Hermitian metric (conjugate-linear in the first argument), and `J=J₀K` the Frame real structure (`K` conjugates coordinates). Let `h=I†GI`. The admitted positive metric and full-column-rank inclusion make `h` nonsingular. Columns of `V*` are algebraic covectors, evaluated by `cᵀv`; they are not conjugate-primal columns. The precise linear map from these covectors to `J(I(V))` is
+
+`F = J₀ overline(I) (hᵀ)⁻¹`.
+
+Indeed every vector in that partner has a unique expression `J₀ overline(I) z`, and evaluation on it by `Iᵀ overline(G) J₀⁻¹` gives `overline(h) z=hᵀz`. Thus the inverse of evaluation on the partner determines `F` uniquely. Nonsingularity of the restricted form is necessary and sufficient for this evaluation-normalized embedding; if it is singular, the basis of the partner is still defined but the restricted evaluation cannot be inverted. An unweighted partner inclusion is not generally this map. No determinant-line trivialization is assumed: T15751's blockwise signed wedge formula produces the same forward algebraic dual `M⁻ᵀ` on a supplied arrow.
+
+On a supplied arrow with actual endpoints `s,t`, write `P` for the equipped Frame map and `M` for the adapted pair map. S111/S115 transport supplies `P I_s=I_t M`, `P J_s=J_t P` (as real-linear maps), and `P†G_tP=G_s`. Hence `h_s=M† h_t M` and `P J₀,s overline(I_s)=J₀,t overline(I_t) overline(M)`. Substitution gives `P F_s=F_t M⁻ᵀ`, with the same-order composition `(M₂M₁)⁻ᵀ=M₂⁻ᵀ M₁⁻ᵀ` at the actual middle tail. For two supplied endpoint metrics linked by a field embedding commuting with involution, entrywise extension sends the equations to the target field; the arrow `Mσ` yields `(M⁻ᵀ)σ` on covectors. This statement does not infer that an arbitrary embedding commutes with conjugation, or add a semilinear production pathway. No Lorentz factor enters.
+
+## Equipped action and correct adverse case
+
+Let `L` be one of the actual Frame left actions, `L♯=G⁻¹L†G`, and `R=J L♯J⁻¹`. The pair inclusion spans one internal grading summand. Since `L` is even and the grading summands are metric-orthogonal, the summand reduces `L` and `L♯`; writing `L I=I A`, one gets `L♯ I=I h⁻¹A†h`. Therefore `R F=F Aᵀ`. The anti-action reverses product order, and arises on the **partner of the sector on which `A` acts**. Since `F` is injective, a putative partner action restricting through this very `F` has the required restriction iff that restriction equals `Aᵀ`. More generally, the right action preserves the partner iff `L♯` preserves the primal subspace. If the primal subspace is only invariant under `L`, rather than reducing it, this can fail: take `V=span(e₁)` in the ordinary two-dimensional metric, `L=e₁e₂ᵀ`; its adjoint sends `e₁` to `e₂`. This is a failure of that restricted candidate, not of the equipped action on its full carrier.
+
+This closes an *internal comparison on the supplied S115 object*: the T15751 algebraic dual and equipped conjugation-by-adjoint comparison agree via `F` on those endpoints. It does **not** identify the S112 rank-five defining action or the independent S94 paired blocks with these actions. The same-physical-object implication remains conditional on a source event/marking, an authenticated represented algebra map and pointed endpoint isomorphism that intertwine the actions/equipment, and compatibility along the same physical history. For a given candidate algebra map the kernel mismatch test in T15750 still applies. Neither this candidate's failure nor the failure of an unweighted comparison decides if some other physical map exists. Nothing here supplies the six physical packets, an equivariant family index, or full-S.
+
+## Implementation and trace
+
+`Session115EquippedPairTail.Result.equippedCovectorInclusion()` is derived from the actual inclusion and metric on the existing `equipped-pair-tail-s115` output. In `Session115CoupledTransportTest`, the existing MathTool/typed-flow construction supplies the two arrow endpoints; the new test checks all exposed Frame action labels, the actual middle pair, the weighted evaluation, and transport. `tools/verify_session129_equipped_dual.py` solves the evaluation system independently over exact Gaussian rationals and tests adverse controls. See the verification receipt for actual execution results.

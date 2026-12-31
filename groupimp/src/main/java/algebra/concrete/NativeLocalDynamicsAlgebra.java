@@ -5,6 +5,20 @@ import mathematics.topology.*;
 
 /** Typed local-law/transition operations. No native source law is supplied by this algebra's existence. */
 public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<TransitionState> {
+    public final Algebra<DeclaredWindowMomentBalance.Request> windowMomentInputs;
+    public final Algebra<DeclaredWindowMomentBalance> windowMomentBalances;
+    public final Algebra<DeclaredWindowMomentBalance.ClockRequest> windowClockInputs;
+    public final Algebra<DeclaredWindowMomentBalance.ClockComparison> windowClockComparisons;
+    public final Algebra<DeclaredWindowMomentBalance.WindowStepRequest> windowStepInputs;
+    public final Algebra<DeclaredWindowMomentBalance.WindowStep> windowSteps;
+    public final Algebra<DeclaredWindowMomentBalance.AffineClockStepRequest> affineClockStepInputs;
+    public final Algebra<DeclaredWindowMomentBalance.AffineClockStep> affineClockSteps;
+    public final Algebra<DeclaredWindowMomentBalance.WeightedRequest> weightedWindowInputs;
+    public final Algebra<DeclaredWindowMomentBalance.Weighted> weightedWindows;
+    public final Algebra<DeclaredWindowMomentBalance.WeightedClockRequest> weightedClockInputs;
+    public final Algebra<DeclaredWindowMomentBalance.WeightedClockSquare> weightedClockSquares;
+    public final Algebra<DeclaredWindowMomentBalance.SpatialAffineRequest> spatialAffineInputs;
+    public final Algebra<DeclaredWindowMomentBalance.SpatialAffineSquare> spatialAffineSquares;
     private final Algebra<ObservableIdentifiabilityCertificate.BalanceInput> balanceInputs;
     private final Algebra<ObservableIdentifiabilityCertificate.Balance> balances;
     private final Algebra<ObservableIdentifiabilityCertificate.Request> observableInputs;
@@ -29,6 +43,8 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
     private final Algebra<SourceFrameSelectionRequest> sourceFrameInputs;
     private final Algebra<SpectralRestrictionRequest> restrictionInputs;
     private final Algebra<SpectralFlag> spectralFlags;
+    public final Algebra<SpectralFlag.GapDerivativeRequest> spectralGapDerivativeInputs;
+    public final Algebra<SpectralFlag.GapDerivative> spectralGapDerivatives;
     private final Algebra<SpectralRestrictionCertificate> restrictions;
     public NativeLocalDynamicsAlgebra(ConcreteMathematics math) {
         super(carrier("NativeLocalDynamics",TransitionState.class,"Local transition or explicit missing-law certificate",x->x!=null&&x.isValid()),math.unit);
@@ -47,6 +63,41 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
         regularityComparisons=carrier("FirstHitRegularityComparisonS131",SourceMechanismCertificate.RegularityComparison.class,"Exact contradiction interval or missing lower-bound premises; no native event",x->x!=null&&x.valid());
         unary("conditional-first-hit-regularity-s131",regularityInputs,regularityComparisons,true,SourceMechanismCertificate.RegularityComparison::compute);
         unary("source-trigger-selection-audit",mechanismInputs,mechanismResults,true,SourceMechanismCertificate::trigger);
+        windowMomentInputs=carrier("DeclaredWindowMomentInputS132",DeclaredWindowMomentBalance.Request.class,
+                "Same-state trigger audit and separately declared moving-window polynomial snapshot",x->x!=null&&x.valid());
+        windowMomentBalances=carrier("DeclaredWindowMomentBalanceS132",DeclaredWindowMomentBalance.class,
+                "Exact moving-window moment identities and local residual witness, not source evolution",x->x!=null&&x.valid());
+        unary("declared-window-moment-balance-s132",windowMomentInputs,windowMomentBalances,true,DeclaredWindowMomentBalance::compute);
+        windowClockInputs=carrier("DeclaredWindowClockInputS132",DeclaredWindowMomentBalance.ClockRequest.class,
+                "Actual declared moment snapshot and separately supplied positive clock rate",x->x!=null&&x.valid());
+        windowClockComparisons=carrier("DeclaredWindowClockComparisonS132",DeclaredWindowMomentBalance.ClockComparison.class,
+                "Pointwise reparametrization of every supplied rate, preserving local admission",x->x!=null&&x.valid());
+        unary("declared-window-clock-comparison-s132",windowClockInputs,windowClockComparisons,true,DeclaredWindowMomentBalance::compareClock);
+        windowStepInputs=carrier("DeclaredWindowStepInputS132",DeclaredWindowMomentBalance.WindowStepRequest.class,
+                "Actual declared clock snapshot and independently evaluated two-coordinate endpoint translations",x->x!=null&&x.valid());
+        windowSteps=carrier("DeclaredWindowStepS132",DeclaredWindowMomentBalance.WindowStep.class,
+                "Exact affine endpoint step comparison with explicit finite-step clock premise",x->x!=null&&x.valid());
+        unary("declared-window-step-s132",windowStepInputs,windowSteps,true,DeclaredWindowMomentBalance::compareWindowStep);
+        affineClockStepInputs=carrier("DeclaredAffineClockStepInputS132",DeclaredWindowMomentBalance.AffineClockStepRequest.class,
+                "Actual declared pointwise clock result and supplied affine rate profile over an interval",x->x!=null&&x.valid());
+        affineClockSteps=carrier("DeclaredAffineClockStepS132",DeclaredWindowMomentBalance.AffineClockStep.class,
+                "Exact integrated clock comparison and frozen-rate endpoint defect",x->x!=null&&x.valid());
+        unary("declared-affine-clock-step-s132",affineClockStepInputs,affineClockSteps,true,DeclaredWindowMomentBalance::affineClockStep);
+        weightedWindowInputs=carrier("DeclaredWeightedWindowInputS132",DeclaredWindowMomentBalance.WeightedRequest.class,
+                "Declared scalar snapshot and separate measure weight/tangent",x->x!=null&&x.valid());
+        weightedWindows=carrier("DeclaredWeightedWindowS132",DeclaredWindowMomentBalance.Weighted.class,
+                "Positive supplied weight and exact measure-tangent effect on local balance",x->x!=null&&x.valid());
+        unary("declared-weighted-window-moments-s132",weightedWindowInputs,weightedWindows,true,DeclaredWindowMomentBalance::computeWeighted);
+        weightedClockInputs=carrier("DeclaredWeightedClockInputS132",DeclaredWindowMomentBalance.WeightedClockRequest.class,
+                "Actual positive weighted snapshot and independently supplied positive clock rate",x->x!=null&&x.valid());
+        weightedClockSquares=carrier("DeclaredWeightedClockSquareS132",DeclaredWindowMomentBalance.WeightedClockSquare.class,
+                "Exact weighted-moment clock square and unscaled-measure-tangent control",x->x!=null&&x.valid());
+        unary("declared-weighted-clock-square-s132",weightedClockInputs,weightedClockSquares,true,DeclaredWindowMomentBalance::compareWeightedClock);
+        spatialAffineInputs=carrier("DeclaredWindowSpatialAffineInputS132",DeclaredWindowMomentBalance.SpatialAffineRequest.class,
+                "Actual declared weighted snapshot and explicit orientation-preserving affine chart",x->x!=null&&x.valid());
+        spatialAffineSquares=carrier("DeclaredWindowSpatialAffineS132",DeclaredWindowMomentBalance.SpatialAffineSquare.class,
+                "Exact measure, flux, moving endpoints and moment covariance under the supplied chart",x->x!=null&&x.valid());
+        unary("declared-window-spatial-affine-s132",spatialAffineInputs,spatialAffineSquares,true,DeclaredWindowMomentBalance::compareSpatialAffine);
         laws=carrier("LocalUpdateLawInput",UpdateLaw.class,"Source-law evidence or declared comparator translation",x->x!=null&&x.isValid());
         requests=carrier("LocalTransitionInput",LocalTransitionRequest.class,"Local pre-state, law, parameter and linear constraints",x->x!=null&&x.isValid());
         spectralInputs=carrier("SpatialSpectralInput",SpectralFlagRequest.class,"Explicit spatial metric, covariant tensor and cut",x->x!=null&&x.isValid());
@@ -56,6 +107,9 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
         sourceFrameInputs=carrier("SourceFrameSelectionInput",SourceFrameSelectionRequest.class,"Explicit positive spatial metric,optional tensor and optional source axes;no saturation coercion",x->x!=null&&x.isValid());
         unary("source-frame-selection",sourceFrameInputs,math.ccdrFinitePaths.session100.frame,true,x->x.evaluate("NativeLocalDynamics.source-frame-selection"));
         unary("spectral-flag",spectralInputs,spectralFlags,true,x->SpectralFlag.compute("NativeLocalDynamics.spectral-flag",x));
+        spectralGapDerivativeInputs=carrier("SpectralGapDerivativeInputS132",SpectralFlag.GapDerivativeRequest.class,"Actual comparator gap flag and supplied metric/tensor tangent",x->x!=null&&x.valid());
+        spectralGapDerivatives=carrier("SpectralGapDerivativeS132",SpectralFlag.GapDerivative.class,"Exact derivative of declared gap projector, with explicit tie or field obstruction",x->x!=null&&x.valid());
+        unary("spectral-gap-derivative-s132",spectralGapDerivativeInputs,spectralGapDerivatives,true,SpectralFlag::differentiateGap);
         unary("spectral-restriction",restrictionInputs,restrictions,true,x->SpectralRestrictionCertificate.compute("NativeLocalDynamics.spectral-restriction",x));
         unary("update-law-inspect",laws,algebra(),true,x->TransitionState.inspect("NativeLocalDynamics.update-law-inspect",x));
         unary("transition-apply",requests,algebra(),true,x->TransitionState.apply("NativeLocalDynamics.transition-apply",x));
