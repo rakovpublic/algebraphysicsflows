@@ -24,14 +24,30 @@
 - **Category**: DERIVED_ON_SUPPLIED_PARENTS
 - **Key Findings**: Zero modes satisfy $\hat{\gamma} v = \gamma v$ identically, preserving chiral projectors and the topological index; non-zero modes pair up into doublets under the intertwiner $D \hat{\gamma} + \gamma D = 0$, guaranteeing $\text{Tr}_{(\ker D)^\perp}(\gamma + \hat{\gamma}) = 0$.
 
-## Continuation T15868
-- **Task ID**: T15868
-- **Original Obligation Pointers**: `/initial_obligations/484..487` (T12024-T12027)
-- **Title**: Exact Locality Bounds and Invariant Component Preservation for Ginsparg-Wilson Dirac Operators
+## Continuation T15869
+- **Task ID**: T15869
+- **Original Obligation Pointers**: `/initial_obligations/488..491` (T12028-T12031)
+- **Title**: Exact Boundary Overlap Modifications and Ginsparg-Wilson Defect Localization
 - **Status**: IMPLEMENTED_AND_VERIFIED
 - **Category**: DERIVED_ON_SUPPLIED_PARENTS
-- **Key Findings**: Proved range boundedness $\text{dist}(v, w) > \deg(P) \implies D(v, w) = 0$; exact component preservation with zero cross-component leakage; established exact evasion of Nielsen-Ninomiya theorem through the relaxed Ginsparg-Wilson relation.
+- **Key Findings**: Proved exact defect identity $\Delta_{\partial} = a D_{\Omega, \Omega^c} \gamma_{\Omega^c} D_{\Omega^c, \Omega}$ and vanishing on interior vertices.
 
-## Next High-Leverage Continuation: T15869
-- **Target**: Boundary modifications and bulk-to-boundary overlap projections on folded spacetimes.
-- **Original Obligation Pointers**: `/initial_obligations/488..491` (T12028-T12031).
+## Continuation T15870
+- **Task ID**: T15870
+- **Original Obligation Pointers**: `/initial_obligations/492..495` (T12032-T12035)
+- **Title**: Exact Unitary Equivalence and Invariant Laws between Bulk and Folded Overlap Operators
+- **Status**: IMPLEMENTED_AND_VERIFIED
+- **Category**: DERIVED_ON_SUPPLIED_PARENTS
+- **Key Findings**: Proved unitary folding equivalence $D = U D_{\text{folded}} U^\dagger$, Ginsparg-Wilson law equivalence, and trace invariance.
+
+## Continuation T15871
+- **Task ID**: T15871
+- **Original Obligation Pointers**: `/initial_obligations/496..499` (T12036-T12039)
+- **Title**: Parameter-Chamber Topological Index Invariance and Spectral Gap Stability
+- **Status**: IMPLEMENTED_AND_VERIFIED
+- **Category**: DERIVED_ON_SUPPLIED_PARENTS
+- **Key Findings**: Proved local constancy $\frac{\partial}{\partial \lambda} \text{index}(D) = 0$ in open spectral gap chambers; verified $G$-self-adjoint involution and trace integer matching.
+
+## Next High-Leverage Continuation: T15872
+- **Target**: Gauge-covariant curvature and Bianchi identity on equipped connection bundles.
+- **Original Obligation Pointers**: `/initial_obligations/500..503` (T12040-T12043).

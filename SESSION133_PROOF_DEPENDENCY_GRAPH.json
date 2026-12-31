@@ -32,6 +32,30 @@
       "upstream": ["T15867", "Session122OverlapSource"],
       "downstream": ["Nielsen-Ninomiya evasion", "Continuum fermion action limit", "Boundary overlap extensions"],
       "status": "PROVED_CONDITIONAL"
+    },
+    {
+      "id": "T15869",
+      "type": "CONTINUATION",
+      "description": "Boundary Overlap Modifications and Defect Localization",
+      "upstream": ["T15868", "Session122OverlapSource"],
+      "downstream": ["Domain-wall chiral edge states", "Boundary counterterms", "Bulk interior preservation"],
+      "status": "PROVED_CONDITIONAL"
+    },
+    {
+      "id": "T15870",
+      "type": "CONTINUATION",
+      "description": "Bulk vs Folded Overlap Laws and Unitary Equivalence",
+      "upstream": ["T15869", "Session122OverlapSource"],
+      "downstream": ["Folded GW algebra", "Orbifold projection", "Cross-branch chiral isolation"],
+      "status": "PROVED_CONDITIONAL"
+    },
+    {
+      "id": "T15871",
+      "type": "CONTINUATION",
+      "description": "Parameter-Chamber Index Invariance and Spectral Gap Stability",
+      "upstream": ["T15870", "Session122OverlapSource"],
+      "downstream": ["Topological phase boundary classification", "Spectral flow quantization", "Chiral anomaly homotopy"],
+      "status": "PROVED_CONDITIONAL"
     }
   ],
   "open_native_cut": [

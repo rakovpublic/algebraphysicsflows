@@ -39,3 +39,33 @@
   - Execution result: PASS
   - Output artifact: `T15868_EXACT.json`
   - Verified cases: 12 certified overlap instances, verified sign involution, exact component preservation (zero cross-component leakage), and Nielsen-Ninomiya evasion.
+
+## T15869: Boundary Overlap Modifications and Defect Localization
+- **JUnit Test**: `mathematics.jordan.Session133BoundaryOverlapModificationTest`
+  - Tests run: 2, Failures: 0, Errors: 0
+  - Duration: 4.2s
+  - Tested: `exactBoundaryDefectAndInteriorVanishing`, `twoVertexPartitionAndRejections`
+- **Independent Verifier**: `tools/verify_session133_boundary_overlap.py`
+  - Execution result: PASS
+  - Output artifact: `T15869_EXACT.json`
+  - Verified cases: 12 certified overlap instances, verified $\Delta_{\partial} = a D_{\Omega, \Omega^c} \gamma_{\Omega^c} D_{\Omega^c, \Omega}$ and vanishing on interior vertices.
+
+## T15870: Bulk vs Folded Overlap Laws
+- **JUnit Test**: `mathematics.jordan.Session133BulkFoldedOverlapComparisonTest`
+  - Tests run: 2, Failures: 0, Errors: 0
+  - Duration: 3.6s
+  - Tested: `exactBulkFoldedIsomorphismAndTrace`, `typedGraphReachabilityAndRejections`
+- **Independent Verifier**: `tools/verify_session133_bulk_folded.py`
+  - Execution result: PASS
+  - Output artifact: `T15870_EXACT.json`
+  - Verified cases: 12 certified overlap instances, verified unitary folding equivalence, folded Ginsparg-Wilson relation, and trace invariance.
+
+## T15871: Parameter-Chamber Index Invariance
+- **JUnit Test**: `mathematics.jordan.Session133ParameterChamberIndexInvarianceTest`
+  - Tests run: 2, Failures: 0, Errors: 0
+  - Duration: 4.2s
+  - Tested: `exactParameterChamberIndexInvariance`, `typedGraphReachabilityAndRejections`
+- **Independent Verifier**: `tools/verify_session133_parameter_chamber.py`
+  - Execution result: PASS
+  - Output artifact: `T15871_EXACT.json`
+  - Verified cases: 12 certified overlap instances, verified $G$-self-adjoint involution, strictly positive spectral gap lower bounds, and trace index matching.

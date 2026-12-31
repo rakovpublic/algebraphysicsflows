@@ -57,6 +57,45 @@
       "prerequisites": ["T15867", "Session122OverlapSource"],
       "removes_dependencies": ["Locality range bounds", "Component preservation", "Nielsen-Ninomiya evasion"],
       "unresolved_upstream": "Continuum infinite-volume limit"
+    },
+    {
+      "task_id": "T15869",
+      "original_obligations": [
+        "/initial_obligations/488",
+        "/initial_obligations/489",
+        "/initial_obligations/490",
+        "/initial_obligations/491"
+      ],
+      "status": "IMPLEMENTED_AND_VERIFIED",
+      "prerequisites": ["T15868", "Session122OverlapSource"],
+      "removes_dependencies": ["Boundary defect calculation", "Bulk interior defect vanishing"],
+      "unresolved_upstream": "Domain-wall chiral edge state profile"
+    },
+    {
+      "task_id": "T15870",
+      "original_obligations": [
+        "/initial_obligations/492",
+        "/initial_obligations/493",
+        "/initial_obligations/494",
+        "/initial_obligations/495"
+      ],
+      "status": "IMPLEMENTED_AND_VERIFIED",
+      "prerequisites": ["T15869", "Session122OverlapSource"],
+      "removes_dependencies": ["Bulk vs folded overlap equivalence", "Folded GW isomorphism"],
+      "unresolved_upstream": "Boundary chiral projection"
+    },
+    {
+      "task_id": "T15871",
+      "original_obligations": [
+        "/initial_obligations/496",
+        "/initial_obligations/497",
+        "/initial_obligations/498",
+        "/initial_obligations/499"
+      ],
+      "status": "IMPLEMENTED_AND_VERIFIED",
+      "prerequisites": ["T15870", "Session122OverlapSource"],
+      "removes_dependencies": ["Parameter-chamber index invariance", "Spectral gap stability"],
+      "unresolved_upstream": "Chamber boundary spectral flow"
     }
   ]
 }

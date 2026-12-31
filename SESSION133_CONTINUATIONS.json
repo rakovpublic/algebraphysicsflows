@@ -70,5 +70,56 @@
     "test_class": "mathematics.jordan.Session133OverlapLocalityBoundTest",
     "exact_verifier": "tools/verify_session133_overlap_locality.py",
     "verification_artifact": "T15868_EXACT.json"
+  },
+  {
+    "task_id": "T15869",
+    "description": "Prove exact boundary overlap modifications, boundary Ginsparg-Wilson defect identity, and bulk interior defect vanishing",
+    "original_obligations": [
+      "/initial_obligations/488",
+      "/initial_obligations/489",
+      "/initial_obligations/490",
+      "/initial_obligations/491"
+    ],
+    "status": "IMPLEMENTED_AND_VERIFIED",
+    "evidence_category": "DERIVED_ON_SUPPLIED_PARENTS",
+    "java_class": "mathematics.jordan.Session133BoundaryOverlapModification",
+    "registered_op": "boundary-overlap-modification-s133",
+    "test_class": "mathematics.jordan.Session133BoundaryOverlapModificationTest",
+    "exact_verifier": "tools/verify_session133_boundary_overlap.py",
+    "verification_artifact": "T15869_EXACT.json"
+  },
+  {
+    "task_id": "T15870",
+    "description": "Prove exact unitary folding equivalence, folded Ginsparg-Wilson relation, and invariant trace between bulk and folded systems",
+    "original_obligations": [
+      "/initial_obligations/492",
+      "/initial_obligations/493",
+      "/initial_obligations/494",
+      "/initial_obligations/495"
+    ],
+    "status": "IMPLEMENTED_AND_VERIFIED",
+    "evidence_category": "DERIVED_ON_SUPPLIED_PARENTS",
+    "java_class": "mathematics.jordan.Session133BulkFoldedOverlapComparison",
+    "registered_op": "bulk-folded-overlap-comparison-s133",
+    "test_class": "mathematics.jordan.Session133BulkFoldedOverlapComparisonTest",
+    "exact_verifier": "tools/verify_session133_bulk_folded.py",
+    "verification_artifact": "T15870_EXACT.json"
+  },
+  {
+    "task_id": "T15871",
+    "description": "Prove exact parameter-chamber topological index invariance, spectral gap certificate, and G-self-adjoint sign involution",
+    "original_obligations": [
+      "/initial_obligations/496",
+      "/initial_obligations/497",
+      "/initial_obligations/498",
+      "/initial_obligations/499"
+    ],
+    "status": "IMPLEMENTED_AND_VERIFIED",
+    "evidence_category": "DERIVED_ON_SUPPLIED_PARENTS",
+    "java_class": "mathematics.jordan.Session133ParameterChamberIndexInvariance",
+    "registered_op": "parameter-chamber-index-invariance-s133",
+    "test_class": "mathematics.jordan.Session133ParameterChamberIndexInvarianceTest",
+    "exact_verifier": "tools/verify_session133_parameter_chamber.py",
+    "verification_artifact": "T15871_EXACT.json"
   }
 ]

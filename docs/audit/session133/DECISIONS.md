@@ -21,4 +21,16 @@
 - Advanced original obligations `/initial_obligations/484..487` (T12024-T12027).
 - Proved that the overlap operator with polynomial sign certificate has strictly finite interaction range bounded by $\deg(P)$, identically preserves disconnected components (zero cross-component leakage), and evades the Nielsen-Ninomiya no-go obstruction.
 
+## Decision S133-D06: T15869 Boundary Overlap Modifications
+- Advanced original obligations `/initial_obligations/488..491` (T12028-T12031).
+- Proved that the boundary Ginsparg-Wilson defect is given exactly by $\Delta_{\partial} = a D_{\Omega, \Omega^c} \gamma_{\Omega^c} D_{\Omega^c, \Omega}$ and vanishes identically in the bulk interior.
+
+## Decision S133-D07: T15870 Bulk vs Folded Overlap Laws
+- Advanced original obligations `/initial_obligations/492..495` (T12032-T12035).
+- Proved canonical unitary folding equivalence $D = U D_{\text{folded}} U^\dagger$, exact folded Ginsparg-Wilson relation, and trace invariance.
+
+## Decision S133-D08: T15871 Parameter-Chamber Index Invariance
+- Advanced original obligations `/initial_obligations/496..499` (T12036-T12039).
+- Proved that within any connected chamber of positive spectral gap, the topological index is strictly locally constant ($\partial \text{index}/\partial \lambda = 0$). Verified exact $G$-self-adjoint sign involution across all certified instances.
+
 

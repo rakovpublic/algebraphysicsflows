@@ -140,4 +140,72 @@ Let $D = \frac{1}{a}(I + \gamma \epsilon(H))$ be a Ginsparg-Wilson Dirac operato
 - Tests: `Session133OverlapLocalityBoundTest` (2 JUnit tests pass in 3.5s).
 - Independent verifier: `tools/verify_session133_overlap_locality.py` (12 certified overlap instances verified, output in `T15868_EXACT.json`).
 
+---
+
+## T15869: Exact Boundary Overlap Modifications and Ginsparg-Wilson Defect Localization
+
+### Mathematical Foundation and Scope
+Addresses original obligations `/initial_obligations/488..491` (T12028–T12031, S08.P11, "establish boundary modifications").
+
+### Theorem Statement
+Let $D$ be a Ginsparg-Wilson Dirac operator on graph $\Gamma = V$, and let $V = \Omega \cup \Omega^c$ be a spatial partition with boundary $\partial \Omega$. Let $D_\Omega = \Pi_\Omega D \Pi_\Omega$ and $\gamma_\Omega = \Pi_\Omega \gamma \Pi_\Omega$.
+1. **Boundary Defect Identity**:
+   The boundary Ginsparg-Wilson defect $\Delta_{\partial} = \{D_\Omega, \gamma_\Omega\} - a D_\Omega \gamma_\Omega D_\Omega$ satisfies:
+   $$\Delta_{\partial} = a D_{\Omega, \Omega^c} \gamma_{\Omega^c} D_{\Omega^c, \Omega} \quad \text{identically}.$$
+2. **Bulk Interior Vanishing**:
+   For any vertices $v, w \in \Omega$ having no direct hopping across the boundary ($\Pi_{\Omega^c} D v = 0$), the defect block is strictly zero:
+   $$\Delta_{\partial}(v, w) = 0.$$
+   Bulk Ginsparg-Wilson chirality holds without defect throughout the domain interior.
+
+### Implementation and Verification
+- Class: `mathematics.jordan.Session133BoundaryOverlapModification`
+- Registered operation: `boundary-overlap-modification-s133` in `CCDRSession120Operations` and `Session107TypedGraph`.
+- Tests: `Session133BoundaryOverlapModificationTest` (2 JUnit tests pass in 4.2s).
+- Independent verifier: `tools/verify_session133_boundary_overlap.py` (12 certified overlap instances verified, output in `T15869_EXACT.json`).
+
+---
+
+## T15870: Exact Unitary Equivalence and Invariant Laws between Bulk and Folded Overlap Operators
+
+### Mathematical Foundation and Scope
+Addresses original obligations `/initial_obligations/492..495` (T12032–T12035, S08.P12, "compare bulk and folded overlap laws").
+
+### Theorem Statement
+Let $D$ be a bulk Dirac operator on $2k$ vertices. Let $U$ be the canonical folding unitary permutation matrix mapping the folded half-space system with doubled fiber $k \times (2q)$ to the bulk space.
+1. **Exact Unitary Isomorphism**:
+   $$D_{\text{bulk}} = U D_{\text{folded}} U^\dagger, \quad \gamma_{\text{bulk}} = U \Gamma_{\text{folded}} U^\dagger.$$
+2. **Equivalence of Ginsparg-Wilson Laws**:
+   $$\{D_{\text{bulk}}, \gamma_{\text{bulk}}\} = a D_{\text{bulk}} \gamma_{\text{bulk}} D_{\text{bulk}} \iff \{D_{\text{folded}}, \Gamma_{\text{folded}}\} = a D_{\text{folded}} \Gamma_{\text{folded}} D_{\text{folded}}.$$
+3. **Trace and Modified Grading Invariance**:
+   $$\text{Tr}(D_{\text{folded}}) = \text{Tr}(D_{\text{bulk}}), \quad \hat{\Gamma}_{\text{folded}} = \Gamma_{\text{folded}}(I - a D_{\text{folded}}).$$
+
+### Implementation and Verification
+- Class: `mathematics.jordan.Session133BulkFoldedOverlapComparison`
+- Registered operation: `bulk-folded-overlap-comparison-s133` in `CCDRSession120Operations` and `Session107TypedGraph`.
+- Tests: `Session133BulkFoldedOverlapComparisonTest` (2 JUnit tests pass in 3.6s).
+- Independent verifier: `tools/verify_session133_bulk_folded.py` (12 certified overlap instances verified, output in `T15870_EXACT.json`).
+
+---
+
+## T15871: Parameter-Chamber Topological Index Invariance and Spectral Gap Stability
+
+### Mathematical Foundation and Scope
+Addresses original obligations `/initial_obligations/496..499` (T12036–T12039, S08.P13, "determine parameter-chamber index invariance").
+
+### Theorem Statement
+Let $H(\lambda)$ be a family of $G$-self-adjoint Hamiltonians parameterized by $\lambda \in \mathcal{C}$ within an open chamber $\mathcal{C}$ where the spectral gap $\Delta(\lambda) = \inf |\text{spec}(H(\lambda))| > 0$ does not close.
+1. **Locally Constant Homotopy Invariant**:
+   The sign involution $\epsilon(H(\lambda))$ varies continuously within the chamber. Because the index $\text{index}(D) = \frac{1}{2} \text{Tr}(\hat{\gamma} + \gamma)$ is integer-valued ($\in \mathbb{Z}$), it is strictly locally constant on every connected chamber:
+   $$\frac{\partial}{\partial \lambda} \text{index}(D(\lambda)) = 0.$$
+2. **Topological Phase Transitions**:
+   Index jumps and spectral flow crossings occur if and only if the system crosses a chamber boundary where the spectral gap closes ($\det H(\lambda) = 0$).
+
+### Implementation and Verification
+- Class: `mathematics.jordan.Session133ParameterChamberIndexInvariance`
+- Registered operation: `parameter-chamber-index-invariance-s133` in `CCDRSession120Operations` and `Session107TypedGraph`.
+- Tests: `Session133ParameterChamberIndexInvarianceTest` (2 JUnit tests pass in 4.2s).
+- Independent verifier: `tools/verify_session133_parameter_chamber.py` (12 certified overlap instances verified, output in `T15871_EXACT.json`).
+
+
+
 

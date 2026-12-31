@@ -30,11 +30,32 @@
       "advancing_continuation": "T15868",
       "delta_status": "SCOPED_CONDITIONAL_RESULT_NATIVE_TARGET_OPEN",
       "finding": "Range bounds dist(v, w) > deg(P) ==> D(v, w) = 0 and exact component preservation proved; Nielsen-Ninomiya evasion established."
+    },
+    {
+      "pointer_range": "/initial_obligations/488..491",
+      "task_range": "T12028-T12031",
+      "advancing_continuation": "T15869",
+      "delta_status": "SCOPED_CONDITIONAL_RESULT_NATIVE_TARGET_OPEN",
+      "finding": "Boundary Ginsparg-Wilson defect identity Delta_bd = a * D_in_ext * gamma_ext * D_ext_in proved; exact interior vanishing demonstrated."
+    },
+    {
+      "pointer_range": "/initial_obligations/492..495",
+      "task_range": "T12032-T12035",
+      "advancing_continuation": "T15870",
+      "delta_status": "SCOPED_CONDITIONAL_RESULT_NATIVE_TARGET_OPEN",
+      "finding": "Exact unitary folding equivalence D = U D_folded U_dag proved; folded Ginsparg-Wilson relation and trace invariance established."
+    },
+    {
+      "pointer_range": "/initial_obligations/496..499",
+      "task_range": "T12036-T12039",
+      "advancing_continuation": "T15871",
+      "delta_status": "SCOPED_CONDITIONAL_RESULT_NATIVE_TARGET_OPEN",
+      "finding": "Parameter-chamber topological index invariance d(index)/d(lambda) = 0 proved on open spectral gap chambers; G-self-adjoint sign involution established."
     }
   ],
   "effective_status_counts": {
-    "NOT_YET_TRIAGED": 4001,
-    "SCOPED_CONDITIONAL_RESULT_NATIVE_TARGET_OPEN": 86,
+    "NOT_YET_TRIAGED": 3989,
+    "SCOPED_CONDITIONAL_RESULT_NATIVE_TARGET_OPEN": 98,
     "BLOCKED_ACROSS_RECORDED_CATEGORIES": 9
   }
 }
