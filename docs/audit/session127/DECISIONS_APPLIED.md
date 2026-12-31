@@ -1,0 +1,7 @@
+# Decision crosswalk: no new premise adopted
+
+- **AD-92:** local fold orientation retained; neither a text label nor a metric projector is an orientation law. OP20 terminal sign remains open in the inspected source.
+- **AD-224:** least occupancy remains governing; no shortest-axis replacement or matter-to-entropy substitution. **AD-225/226:** conditional KK scope, sequential cascade and the source's one-direction statement remain distinct from a proved native reset rank.
+- **AD-227/228/229:** original fixed-atlas `UNREPAIRED 15:0 / DNT` and sibling statuses retained; no imported E8 induction. The fixed-`(A,J)`, `n>0` AD-150 bound `12n ≤ rank_C(L+R−LR) ≤ 24n < 32n` was not revised. Completed-S-only equipment elimination remains unproved.
+- **AD-230–237:** no new update law, spectral flag, transporter, metric or tensor provenance adopted. No revision, new subgroup inclusion, or family selection attempted. STRICT and SPLIT_ALL not merged. No conditional bridge was promoted to the governing theory.
+- **P1 CDT–DA/O, P2 CST–DA/O, P3 CFS–DA/O, P4 CDT–Two-Tier, P5 CST–Two-Tier:** individually incomplete; S124's route-specific missing maps remain unchanged. **P6 CFS–Two-Tier:** frozen. **P7 CDT–EJP:** scoped baseline only, physical identification not derived. **P8 CST–EJP:** missing labelled Spin source map. **P9 CFS–EJP:** known fibre embedding does not give the labelled metric/graded action map. No cross-path transport proved in S127. See `../session124/PATH_COMPARISON.md` for prior evidence, not new S127 verification.

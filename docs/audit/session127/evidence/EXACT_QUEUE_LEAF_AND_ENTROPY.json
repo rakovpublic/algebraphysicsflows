@@ -1,0 +1,121 @@
+{
+  "checker_sha256": "2c5294d03fbd984ec115862618c5ca35bf06002437aed6a1addb1e9b9951ffa4",
+  "code_tree": "ee3c08caae57672e04b5a1ef969723a2b3257955",
+  "command": [
+    "python3",
+    "tools/verify_session127.py",
+    "docs/audit/session127/TASK_QUEUE_RUN.json",
+    "ee3c08caae57672e04b5a1ef969723a2b3257955"
+  ],
+  "declared_leaf": {
+    "corruption_mismatches": {
+      "wrong_multiplier": 6,
+      "wrong_post_constant": 9
+    },
+    "identity_grid_points": 9,
+    "line_cases": {
+      "contained": {
+        "post": [
+          "0",
+          "0",
+          "0"
+        ],
+        "pre": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "translated": {
+        "post": [
+          "6",
+          "6",
+          "6"
+        ],
+        "pre": [
+          "3",
+          "3",
+          "3"
+        ]
+      },
+      "transverse": {
+        "post": [
+          "0",
+          "2/3",
+          "-4/5"
+        ],
+        "pre": [
+          "0",
+          "1/3",
+          "-2/5"
+        ]
+      }
+    },
+    "samples": [
+      "0",
+      "1/3",
+      "-2/5"
+    ],
+    "scope": "declared polynomial control, no native event or physical leaf"
+  },
+  "entropy_window": {
+    "cases": [
+      {
+        "left_first_hit": "4/3",
+        "left_rate": "3/8",
+        "right_rate": "1/8",
+        "total_rate": "1/2"
+      },
+      {
+        "left_first_hit": "4",
+        "left_rate": "1/8",
+        "right_rate": "3/8",
+        "total_rate": "1/2"
+      }
+    ],
+    "scope": "declared fixed measure, zero flux, constant capacity; not a CCDR countermodel"
+  },
+  "exit_code": 0,
+  "orbifold": {
+    "fixed_points": {
+      "0": [
+        "0",
+        "1/2"
+      ],
+      "1/8": [
+        "1/8",
+        "5/8"
+      ],
+      "5/24": [
+        "17/24",
+        "5/24"
+      ]
+    },
+    "noncommuting_translation_control": "1/8",
+    "rational_grid_size": 24,
+    "scope": "conditional circle reflection, no physical origin assumed"
+  },
+  "queue": {
+    "historical_matched": 99,
+    "inherited_matched": 2207,
+    "inherited_sha256": {
+      "docs/audit/session119/SESSION119_TASK_LEDGER.json": "767a4981c7ff3fe0390370e4d1a57bcffca6e8d0c85d06094077c4d6add97079",
+      "docs/audit/session119/continuation1/SESSION119_C1_RECORDS.json": "2b10fbf90cb5f8dbe2eac14ec424e99f0fb9cb786e0ff75832cc4bf5d7a807b8",
+      "docs/audit/session119/continuation2/SESSION119_C2_RECORDS.json": "39020a30f94fdc244ce51cedd6e781f0973d259426ef790a18bb444493d29658"
+    },
+    "ledger_sha256": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1",
+    "original_count": 4096,
+    "original_physical_closures": 0,
+    "queue_sha256": "b48d73dab2fd58df84ab9d450272154934a48408f77e9510693792225127301d",
+    "source_status_counts": {
+      "NOT_EXECUTED_NO_COMPLETION_CLAIM": 3901,
+      "PARTIAL_SCOPED_CONTRIBUTION_NOT_FULL_OBLIGATION": 192,
+      "SCIENTIFIC_DECISION_RECORDED_ORIGINAL_TARGET_UNPROVED": 3
+    },
+    "triage_status_counts": {
+      "BLOCKED_DEPENDENCY": 1,
+      "BLOCKED_MISSING_SOURCE_EQUATION": 3,
+      "NOT_YET_TRIAGED": 4092
+    }
+  }
+}

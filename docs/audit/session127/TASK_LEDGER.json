@@ -1,0 +1,34 @@
+{
+  "physical_standard_model": "NOT_DERIVED",
+  "continuations": [
+    {
+      "continuation_id": "T15746",
+      "status": "SCOPED_SOURCE_AUDIT_NATIVE_PRODUCER_NOT_LOCATED",
+      "related_original_items": [
+        "T11780",
+        "T13552",
+        "T13580",
+        "T13584"
+      ],
+      "closure_claim": false,
+      "code_commit": "5f0628a3c2232b62faebc7c938eeec26e02b4463",
+      "verification": "VERIFICATION.md",
+      "receipt": "evidence/EXACT_QUEUE_AND_LEAF.json",
+      "derivation": "DERIVATION.md",
+      "native_status": "BLOCKED_MISSING_SOURCE_EQUATION"
+    },
+    {
+      "continuation_id": "T15747",
+      "status": "SCOPED_SOURCE_AUDIT_NATIVE_BALANCE_NOT_LOCATED",
+      "target": "Trace the author-reserved local balance/content equations before implementing a physical transport or event.",
+      "evidence": "CONTINUATION_T15747.md",
+      "verification": "VERIFICATION_RESUMED.md",
+      "receipt": "evidence/EXACT_QUEUE_LEAF_AND_ENTROPY.json",
+      "related_original_items": ["T13552"],
+      "crosswalk_scope": "Dependency only",
+      "native_status": "SOURCE_AUDIT_OPEN",
+      "closure_claim": false
+    }
+  ],
+  "original_obligations_closed": 0
+}

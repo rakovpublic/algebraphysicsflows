@@ -1,0 +1,6 @@
+# Session 127 priority decisions
+
+1. Continue from the existing T15746 changes, not a new checkout. The fetched public commit and local S126 commit have identical committed trees; the local worktree contained an uncommitted T15746 result view and tests. Preserve both ancestry and the staged work.
+2. Prioritize the actual-parent boundary over further projector calculations. The source path terminates before the declared comparator produces a candidate leaf. The declared whole-leaf containment check corrects an inference boundary but opens no native gate.
+3. Next target T15747 is source discovery for local balance and same-parent content: identify an actual local clock/measure and an addressed content/entropy evolution law compatible with the geometry. Compare CCDR §2.1 and §3.6 to the S102 pack and actual `CCDR_I3` carrier. Do not identify conserved energy with content without an explicit equation. There is no evidenced shorter P1/P8/P9 bypass here. If no producer is found, select an independently doable original clause after checking its contract rather than iterating the same obstruction.
+4. The queue has four individually classified related blockers (three missing source equations and one missing dependency) and 4,092 not yet individually triaged. Do not infer readiness, closure, or dependency edges from historical range references.

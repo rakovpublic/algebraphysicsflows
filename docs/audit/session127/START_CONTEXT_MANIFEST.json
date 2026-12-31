@@ -1,0 +1,89 @@
+{
+  "launch_state": "RUN_STATE.json",
+  "branch": "ccdr-derivation-audit",
+  "public_head": "dfa5083f10774e488159b1aa919a9a583e6865e8",
+  "local_start": "9627699b50f7408df0acfcf952c1eacb90b18701",
+  "identical_start_tree": "147548dd5286b33846bd0312b677d064cc99c937",
+  "prompt_sha256": "827d1310b784879778ecb165d75ee365bd1e36dcd85203ce2f1535a9bbb2d697",
+  "mandate_sha256": "89b822981c3aa960b124b44a9411c25ff85633ad85a5fd93605847801160181e",
+  "sources": {
+    "docs/audit/session120/SESSION120_TASK_LEDGER.json": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1",
+    "docs/audit/evidence/session99/preregistration/SOURCE_QUOTES_S99.json": "54d106577c7285adb7044310fc14c39c39d7bcc7c4410f0c4f61c19f717aab74",
+    "docs/audit/session102/SOURCE_PACK.json": "5551ff9227db2f058710742fac55a30f1698a580b3822ff6b8831071a988ad10",
+    "docs/audit/AUTHOR_DECISIONS_S96.json": "e3bae35c4138e80f3272ff549c7a1604b3cd49bcfacfc06fad9e742009859c83",
+    "docs/audit/session120/AUTHOR_DECISIONS_S120_EXECUTION.json": "327625d895e68fb4e86de3b2bf6d4a77ab3fc812482bbc73b9865e1983391f11"
+  },
+  "s126_manifest_checks": {
+    "docs/audit/AUTHOR_DECISIONS_S96.json": {
+      "expected": "e3bae35c4138e80f3272ff549c7a1604b3cd49bcfacfc06fad9e742009859c83",
+      "actual": "e3bae35c4138e80f3272ff549c7a1604b3cd49bcfacfc06fad9e742009859c83",
+      "match": true
+    },
+    "docs/audit/session120/AUTHOR_DECISIONS_S120_EXECUTION.json": {
+      "expected": "327625d895e68fb4e86de3b2bf6d4a77ab3fc812482bbc73b9865e1983391f11",
+      "actual": "327625d895e68fb4e86de3b2bf6d4a77ab3fc812482bbc73b9865e1983391f11",
+      "match": true
+    },
+    "docs/audit/TASK4491_PLUS_EXTENSION_REGISTER.json": {
+      "expected": "f1f59d38cbfeb6f78091bb7e13ae814b0cb0246edfe70806332a463f0e62518c",
+      "actual": "f1f59d38cbfeb6f78091bb7e13ae814b0cb0246edfe70806332a463f0e62518c",
+      "match": true
+    },
+    "docs/audit/TASK7211_PLUS_EXTENSION_REGISTER.json": {
+      "expected": "1e312c8fb4085bd70674767b16251eff3d2e2508247097f04c93c0cb96ad74fe",
+      "actual": "1e312c8fb4085bd70674767b16251eff3d2e2508247097f04c93c0cb96ad74fe",
+      "match": true
+    },
+    "docs/audit/X23A_A1_RECONCILIATION_S88.md": {
+      "expected": "0daaf0ccba976dbc5daa1ba1ef8b5c06fd6bbe962c32420d8342fbb0936a647b",
+      "actual": "0daaf0ccba976dbc5daa1ba1ef8b5c06fd6bbe962c32420d8342fbb0936a647b",
+      "match": true
+    },
+    "docs/audit/session124/PATH_COMPARISON.md": {
+      "expected": "0f1672702f31f4c7bd915b94bf08ce35d2ad6f1eb504f5a11487e93b6a9e5239",
+      "actual": "0f1672702f31f4c7bd915b94bf08ce35d2ad6f1eb504f5a11487e93b6a9e5239",
+      "match": true
+    },
+    "docs/audit/session120/SESSION120_TASK_LEDGER.json": {
+      "expected": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1",
+      "actual": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1",
+      "match": true
+    },
+    "docs/audit/evidence/session99/preregistration/SOURCE_QUOTES_S99.json": {
+      "expected": "54d106577c7285adb7044310fc14c39c39d7bcc7c4410f0c4f61c19f717aab74",
+      "actual": "54d106577c7285adb7044310fc14c39c39d7bcc7c4410f0c4f61c19f717aab74",
+      "match": true
+    }
+  },
+  "s126_files": {
+    "docs/audit/session126/CONTINUATION_T15742.md": "c380ea242b57cb10810097997b8982344cf21c89758cf91f87cecde249a425d3",
+    "docs/audit/session126/CONTINUATION_T15744.md": "b6199a3e49fc58ca67bf4825cbe47c460ba36799dca62845628be56cffb2c9e5",
+    "docs/audit/session126/CONTINUATION_T15745.md": "7570f5f6acff97b1d5c0c17174c85494fafaf35c8880a1e0d70854c024d51dab",
+    "docs/audit/session126/DECISIONS_APPLIED.md": "562fc532a8c07730ea2abf4837237f6511135c6a9af6199ed8edf2313a67e075",
+    "docs/audit/session126/DEPENDENCIES.json": "a57b090793b7ea5a22a15606e4549e1982ec47dab7a40a9813611531042eeae6",
+    "docs/audit/session126/DERIVATION.md": "55e035e92f56f257491e08533cb5b4f2c27a3774c7be6856ea4b74fc97418bfe",
+    "docs/audit/session126/HANDOFF.md": "a208dff3e6b69cabe411f5f893544bda05e11b508faf547d618d07cfad879b46",
+    "docs/audit/session126/MASTER_PROMPT_ORIGINAL.md": "17ec0e7f96dbb79ea002276b6ec7cfe2d9aff8d9f4b55bad6df614e47457a3be",
+    "docs/audit/session126/PRIORITY_DECISIONS.md": "703719ebe31456cc654244ff581206f690904e84a79dbe93325c0fc695e176f4",
+    "docs/audit/session126/RUN_CHECKPOINT.md": "5b971e3b639170f1cc9bffe2347be8e49dd8ce33c520541d24f6236d75af3edc",
+    "docs/audit/session126/RUN_STATE.json": "23d5d227c45d077d0fb43b22ce7f39363beb25de903a9f1bd900be2ae842007e",
+    "docs/audit/session126/START_CONTEXT_MANIFEST.json": "f1a6d3a727afc97e3afe6df1252aa171e313c1145192c949a1693628a49330ce",
+    "docs/audit/session126/TASK_LEDGER.json": "d7a276b6d1011f0ba35b8fb72ad4e519fa96964c7e4b3afbf403ce4f47751eda",
+    "docs/audit/session126/TASK_QUEUE_RUN.json": "496c8e6a3deb68b640fe7697519bf8b245f57d14a2c537435a59ad178f88e226",
+    "docs/audit/session126/USER_MANDATE.md": "55dfa2797646cbb5ae7f969b48d1a68358110c10501c752154c4234ec22e8a42",
+    "docs/audit/session126/VERIFICATION.md": "bc5ee81e3cb1024b5e6e42d60003348888454b02c5461b000360e628fb2202fc",
+    "docs/audit/session126/evidence/DECLARED_FIELD_CONSTRAINT_WITNESS.json": "b51811ac370da24965533cdaca648742f035b60791f0dd6938f85a17f11ed294",
+    "docs/audit/session126/evidence/FIRST_HIT_AND_OCCUPANCY_RESUMED.json": "c5fcaed69f71ef05cc69e4e1c7b5e8b3c8755622c8b22f5c1dcd2927826eb504",
+    "docs/audit/session126/evidence/FIRST_HIT_RATIONAL_CONTROLS.json": "469808a0e56b1e697a99c43f58019b4b9b2b1827fd549414ffb42fd1bd112f31",
+    "docs/audit/session126/evidence/LEAF_QUOTIENT_ORIENTATION.json": "1a94c9d3464cd01ca6ae3ed4615fcef734fe5c932c7d8f620280b449e9ce73bc",
+    "docs/audit/session126/evidence/QUEUE_RECONCILIATION.log": "10b04642b0a6cdc8a21e32ce65e0b5207868a1f8140b8a85516532a1399a2d22",
+    "docs/audit/session126/evidence/TANGENT_MINORS_RESUMED.json": "c8f36a9a2a1f3fddf660bbe69e9257086708eb1075c5b4412940f092b690c506",
+    "docs/audit/session126/evidence/WINDOW_PERMUTATIONS.json": "a6f6b622fedd40ed3277f73af43f2f41580a2478f643812d661a47583762cdc1"
+  },
+  "toolchain": {
+    "java": "Temurin 17.0.21.1+2",
+    "maven": "3.9.11",
+    "groupimp_bytecode_target": "1.8",
+    "activation": "source tools/java-env.sh"
+  }
+}

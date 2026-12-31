@@ -52,6 +52,37 @@ public class PolynomialResetContractTest {
         assertTrue(Arrays.deepEquals(affine.input.reset.input.jacobian(),curved.input.reset.input.jacobian()));
         assertThrows(mathematics.core.MathFailure.class,()->Session125ConstrainedJetSquare.tangent(curved));
     }
+    @Test public void exactLeafTransportDistinguishesAnchorAndDirections()throws Exception{
+        ResetMapDefinition m=cancellation();
+        ResetStateRequest.ConstraintModule c=cancellationModule();
+        ResetDifferentialCertificate inside=diff(m,a(2,0),mat(new long[]{1},new long[]{0}));
+        ResetStateCertificate good=state(inside,c);
+        assertEquals(ResetStateCertificate.DeclaredLeafStatus.VERIFIED_DECLARED_TRANSPORT,good.declaredLeafTransport());
+        ResetStateCertificate roundTrip=copy(good);
+        assertSame(roundTrip.input.reset.identity,roundTrip.resetProducer);
+        assertEquals(good.declaredLeafTransport(),roundTrip.declaredLeafTransport());
+        assertFalse(roundTrip.nativeReset());
+        assertFalse(roundTrip.input.reset.nativeMap());
+        ResetFieldTransferCertificate fields = (ResetFieldTransferCertificate) M.flow(
+                M.nativeResetDifferentials.states(),Collections.singletonList(good))
+                .performAlgebraTransfer(ResetFieldTransferCertificate.OP).collectAlgebraItems().get(0).getResult();
+        assertSame(good,fields.stateParent());
+        assertFalse(fields.fullDeclaredIdentity());
+        assertFalse(fields.z("native_full_reset_derived"));
+        assertEquals(ResetStateCertificate.DeclaredLeafStatus.NO_ADDRESSED_LEAF_OR_CONSTRAINT_MODULE,state(inside,null).declaredLeafTransport());
+        ResetStateCertificate transverse=state(diff(m,a(2,0),mat(new long[]{1,0},new long[]{0,1})),c);
+        assertEquals(good.input.preState,transverse.input.preState);
+        assertEquals(good.postState,transverse.postState);
+        assertNotSame(good.resetProducer,transverse.resetProducer);
+        assertTrue(transverse.eventConstraintTransportVerified());
+        assertEquals(ResetStateCertificate.DeclaredLeafStatus.DIRECTION_LEAVES_PRE_LOCUS,transverse.declaredLeafTransport());
+        assertEquals(ResetStateCertificate.DeclaredLeafStatus.ANCHOR_OFF_PRE_LOCUS,
+                state(diff(m,a(2,3),mat(new long[]{1},new long[]{0})),c).declaredLeafTransport());
+        ResetStateRequest.ConstraintModule wrong=module(new long[][]{{0,1}},new long[]{0},new long[][]{{1,-1}},new long[]{0},new long[][]{{1}});
+        assertEquals(ResetStateCertificate.DeclaredLeafStatus.TRANSPORT_IDENTITY_UNVERIFIED,state(inside,wrong).declaredLeafTransport());
+        set(roundTrip,"moduleMapVerified",false);
+        assertThrows(IllegalStateException.class,roundTrip::declaredLeafTransport);
+    }
     @Test public void explicitSpatialLeafRejectsAmbiguousBlocksAndWrongAddress(){ResetMapDefinition m=curved();reject(()->input(m,a(0,0),mat(new long[]{0},new long[]{0})));reject(()->input(m,a(0),mat(new long[]{1})));SpatialTangentEmbedding leaf=new SpatialTangentEmbedding("wrong","leaf",m,a(0,0),mat(new long[]{1},new long[]{0}));reject(()->ResetDifferentialInput.polynomial("r",m,leaf));ResetMapDefinition other=new ResetMapDefinition(fields(2),fields(1),m.outputs(),"fibre/B",m.locality,m.orientation,m.constraintDeclarations());SpatialTangentEmbedding a=new SpatialTangentEmbedding("r","leaf",m,a(0,0),mat(new long[]{1},new long[]{0}));reject(()->ResetDifferentialInput.polynomial("r",other,a));}
     @Test public void canonicalInputsDistinguishFieldRolesAddressesAndAffineLeaves(){
         ResetMapDefinition m=curved();ResetMapDefinition other=new ResetMapDefinition(fields(2),Collections.singletonList(new ResetMapDefinition.Component("different/output",ResetMapDefinition.Field.WEYL)),m.outputs(),m.fibreAddress,m.locality,m.orientation,m.constraintDeclarations());assertNotEquals(m.canonical(),other.canonical());

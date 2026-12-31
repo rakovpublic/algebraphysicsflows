@@ -39,12 +39,18 @@ public final class SourceMechanismCertificate extends CertifiedResult {
         facts.put("scalar_saturation_part", s.chiPart.label());
         facts.put("state_evolution_part", s.fieldPart.label());
         facts.put("state_time_form", s.timeForm.name());
+        facts.put("state_vector_field_present", s.field != null);
+        // CCDR §3.1's integration dt and Synthesis §9.3's order do not identify a clock map.
+        facts.put("balance_clock_conversion_admitted", false);
         facts.put("directional_data_part", s.directionalPart.label());
         facts.put("constraint_count", s.constraints.size());
         facts.put("native_reset_slot", s.nativeReset == null ? null : s.nativeReset.part.label());
         facts.put("native_reset_spatial_jacobian_present", s.nativeReset != null && s.nativeReset.present());
         facts.put("reset_candidate_count", s.resets.size());
         facts.put("content_transport_slot", s.contentTransportPart == null ? null : s.contentTransportPart.label());
+        facts.put("stage_content_transport_pair_count", s.contentTransport == null ? 0 : s.contentTransport.length / 2);
+        // Stage (f_i, gamma_i) parameters are not a spatially resolved entropy balance.
+        facts.put("local_entropy_balance_admitted", false);
         facts.put("state_to_balance_projection_admitted", false);
         facts.put("physical_leaf_admitted", false);
         facts.put("occupancy_source_quote", "Q99-3.7.2a");

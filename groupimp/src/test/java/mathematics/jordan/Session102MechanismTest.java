@@ -3,6 +3,7 @@ package mathematics.jordan;
 import algebra.concrete.ConcreteMathematics;
 import algebra.imp.Algebra;
 import mathematics.numbers.Rational;
+import mathematics.calculus.MultivariatePolynomial;
 import mathematics.linear.RationalVector;
 import mathematics.topology.*;
 import mathematics.topology.ObservableIdentifiabilityCertificate.*;
@@ -60,9 +61,13 @@ public class Session102MechanismTest {
             assertTrue(facts.get("scalar_saturation_part").toString().startsWith("FIXTURE:"));
             assertTrue(facts.get("state_evolution_part").toString().startsWith("ABSENT["));
             assertEquals("NONE", facts.get("state_time_form"));
+            assertEquals(false, facts.get("state_vector_field_present"));
+            assertEquals(false, facts.get("balance_clock_conversion_admitted"));
             assertEquals(s.d - 1, facts.get("reset_candidate_count"));
             assertEquals(false, facts.get("native_reset_spatial_jacobian_present"));
             assertNull(facts.get("content_transport_slot"));
+            assertEquals(0, facts.get("stage_content_transport_pair_count"));
+            assertEquals(false, facts.get("local_entropy_balance_admitted"));
             assertEquals(false, facts.get("state_to_balance_projection_admitted"));
             assertEquals(false, facts.get("physical_leaf_admitted"));
             assertEquals("Q99-3.7.2a", facts.get("occupancy_source_quote"));
@@ -70,6 +75,39 @@ public class Session102MechanismTest {
             assertEquals("rho_entropy", facts.get("legacy_occupancy_rendering_density"));
             assertEquals(false, facts.get("matter_to_entropy_identification_admitted"));
         }
+    }
+    @Test public void declaredClockAndStageTransportDoNotSupplyLocalBalance() {
+        ConstrainedEvolutionSystem s = state();
+        ConstrainedEvolutionSystem.Part declared = new ConstrainedEvolutionSystem.Part(DerivationProvenance.DECLARED, "comparator");
+        MultivariatePolynomial zero = MultivariatePolynomial.constant(s.nvars() + 1, Rational.ZERO);
+        MultivariatePolynomial[] field = new MultivariatePolynomial[s.nvars()];
+        Arrays.fill(field, zero);
+        ConstrainedEvolutionSystem comparison = ConstrainedEvolutionSystem.builder(s.name, s.d, s.m, s.variables)
+            .family(s.family).spatial(s.extents, null, s.scalarRates, s.spatial)
+            .field(field, MultivariatePolynomial.constant(s.nvars() + 1, Rational.ONE),
+                ConstrainedEvolutionSystem.TimeForm.PROPER_TIME_NONAUTONOMOUS, declared)
+            .metric(null, s.metricPart, null).chi(s.chiNum, s.chiDen, s.chiPart)
+            .directional(null, s.directionalPart).qSource(s.qSource, s.qSourcePart)
+            .relaxation(s.relaxationPart).base(s.basePoint).contentTransport(v(0, 1), declared).build();
+        SourceMechanismCertificate cut = run(M.nativeLocalDynamics.mechanismInputs(),
+            new SourceMechanismCertificate.Request(comparison, null, null), SourceMechanismCertificate.OP);
+        Map<String, Object> facts = cut.sourceCarrierInventory();
+        assertTrue(cut.valid());
+        assertTrue(cut.forState(comparison));
+        assertFalse(cut.forState(s));
+        assertEquals(true, facts.get("state_vector_field_present"));
+        assertEquals("PROPER_TIME_NONAUTONOMOUS", facts.get("state_time_form"));
+        assertEquals(1, facts.get("stage_content_transport_pair_count"));
+        assertEquals(false, facts.get("balance_clock_conversion_admitted"));
+        assertEquals(false, facts.get("local_entropy_balance_admitted"));
+        assertFalse(cut.nativeEvent());
+    }
+    @Test public void totalEntropyRateDoesNotIdentifySubwindowRate() {
+        // Declared two-window rates, scaled by 8: (1,3) and (3,1) share total 4.
+        Balance b = balance(a(new long[]{1,1}), v(4), Domain.AFFINE);
+        assertEquals(q(4), observable(b,v(1,1)).q("derivative"));
+        assertEquals("POINTWISE_NON_IDENTIFIABLE", observable(b,v(1,0)).status());
+        assertEquals("POINTWISE_NON_IDENTIFIABLE", observable(b,v(0,1)).status());
     }
     @Test public void sourceParentRegionRebindingRejects(){ObservableIdentifiabilityCertificate alien=observable(balance(a(new long[]{1}),v(0),Domain.AFFINE),v(1));rejects(()->new SourceMechanismCertificate.Request(state(),alien,null));rejects(()->new SourceMechanismCertificate.Request(state(),chi(),reset(ResetDifferentialInput.absent("alien"))));}
     @Test public void leastOccupancyTiesAndIsoperimetricDisagreementRemainSeparate()throws Exception{SelectionRuleComparison r=OccupancySelectionTheory.compare("S102.declared-ordinary-moment",OccupancySelectionTheory.uniformBox(v(1,1,1,3)));assertTrue(r.valid());assertEquals(Arrays.asList(0,1,2),r.certificate().get("selected_axes"));assertFalse(r.z("all_rules_agree"));assertFalse(r.z("geometric_override_adopted"));emit("ordinary-moment-comparator",r);}

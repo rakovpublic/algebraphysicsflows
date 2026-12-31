@@ -80,6 +80,29 @@ public final class ResetStateCertificate implements Serializable,ConstraintTrans
     @Override public boolean constraintEventPreserved(){return eventConstraintTransportVerified();}
     @Override public boolean nativeTransportDerived(){return nativeReset();}
     public boolean nativeReset(){return false;}
+
+    public enum DeclaredLeafStatus {
+        NO_ADDRESSED_LEAF_OR_CONSTRAINT_MODULE, ANCHOR_OFF_PRE_LOCUS,
+        DIRECTION_LEAVES_PRE_LOCUS, TRANSPORT_IDENTITY_UNVERIFIED, VERIFIED_DECLARED_TRANSPORT
+    }
+
+    /** Audit the affine leaf already owned by this result's addressed reset. No external
+     * point, inclusion or constraint module can be substituted. A verified module identity
+     * transports the entire leaf only when A x=b and A I=0. This is not native admission.
+     * The view is derived on demand; it changes neither the serialized payload nor event semantics.
+     */
+    public DeclaredLeafStatus declaredLeafTransport() {
+        if (!isValid()) throw new IllegalStateException("invalid reset-state certificate");
+        SpatialTangentEmbedding leaf = input.reset.input.spatialLeaf;
+        if (leaf == null || input.constraints == null || input.preState == null)
+            return DeclaredLeafStatus.NO_ADDRESSED_LEAF_OR_CONSTRAINT_MODULE;
+        if (!preSatisfiesConstraints()) return DeclaredLeafStatus.ANCHOR_OFF_PRE_LOCUS;
+        if (!input.constraints.preGenerators.multiply(new RationalMatrix(leaf.inclusion())).isZero())
+            return DeclaredLeafStatus.DIRECTION_LEAVES_PRE_LOCUS;
+        return moduleMapVerified && postSatisfiesConstraints()
+                ? DeclaredLeafStatus.VERIFIED_DECLARED_TRANSPORT : DeclaredLeafStatus.TRANSPORT_IDENTITY_UNVERIFIED;
+    }
+
     public String certificatePayload(){return payload();}
     public List<ResetMapDefinition.Polynomial> polynomialConstraintResiduals(){return polynomialResiduals;}
     public List<ResetMapDefinition.Polynomial> polynomialDifferentialResiduals(){return polynomialDifferentialResiduals;}
