@@ -21,6 +21,8 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
     public final Algebra<DeclaredWindowMomentBalance.SpatialAffineSquare> spatialAffineSquares;
     public final Algebra<DeclaredWindowMomentBalance.UniformMarginalRequest> uniformMarginalInputs;
     public final Algebra<DeclaredWindowMomentBalance.UniformMarginalComparison> uniformMarginals;
+    public final Algebra<DeclaredOccupancyTransverseSplitting.Request> transverseSplittingInputs;
+    public final Algebra<DeclaredOccupancyTransverseSplitting.Result> transverseSplittings;
     private final Algebra<ObservableIdentifiabilityCertificate.BalanceInput> balanceInputs;
     private final Algebra<ObservableIdentifiabilityCertificate.Balance> balances;
     private final Algebra<ObservableIdentifiabilityCertificate.Request> observableInputs;
@@ -105,6 +107,11 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
         uniformMarginals=carrier("DeclaredUniformMarginalS132",DeclaredWindowMomentBalance.UniformMarginalComparison.class,
                 "Static extent, raw moment and polynomial density comparisons; no provenance transfer",x->x!=null&&x.valid());
         unary("declared-uniform-marginal-s132",uniformMarginalInputs,uniformMarginals,true,DeclaredWindowMomentBalance::compareUniformMarginal);
+        transverseSplittingInputs=carrier("OccupancyTransverseSplittingInputS133",DeclaredOccupancyTransverseSplitting.Request.class,
+                "Base degenerate box extents, axis pair and positive directional perturbation",x->x!=null&&x.valid());
+        transverseSplittings=carrier("OccupancyTransverseSplittingS133",DeclaredOccupancyTransverseSplitting.Result.class,
+                "Exact rational transverse crossing, anti-symmetric splitting and admission tie obstruction",x->x!=null&&x.valid());
+        unary("declared-occupancy-transverse-splitting-s133",transverseSplittingInputs,transverseSplittings,true,DeclaredOccupancyTransverseSplitting::compute);
         laws=carrier("LocalUpdateLawInput",UpdateLaw.class,"Source-law evidence or declared comparator translation",x->x!=null&&x.isValid());
         requests=carrier("LocalTransitionInput",LocalTransitionRequest.class,"Local pre-state, law, parameter and linear constraints",x->x!=null&&x.isValid());
         spectralInputs=carrier("SpatialSpectralInput",SpectralFlagRequest.class,"Explicit spatial metric, covariant tensor and cut",x->x!=null&&x.isValid());

@@ -1,0 +1,27 @@
+{
+  "session": "SESSION133",
+  "nodes": [
+    {
+      "id": "T15865",
+      "type": "CONTINUATION",
+      "description": "Ordinary vs Lattice Chirality under Ginsparg-Wilson Relations",
+      "upstream": ["AD-92", "Session131OverlapChirality"],
+      "downstream": ["Physical chiral fermion representation", "Anomaly cancellation on Ginsparg-Wilson lattice"],
+      "status": "PROVED_CONDITIONAL"
+    },
+    {
+      "id": "T15866",
+      "type": "CONTINUATION",
+      "description": "Transversal Splitting of Degenerate Occupancy Minimizers",
+      "upstream": ["OccupancySelectionTheory", "TriggerCascadeAdmission", "AD-224", "AD-226"],
+      "downstream": ["OP19 axis selection", "Cascade admission at degenerate stratum", "Hard Core Tension (AD-228)"],
+      "status": "PROVED_CONDITIONAL_OBSTRUCTION"
+    }
+  ],
+  "open_native_cut": [
+    "Native addressed state chart",
+    "Native measure and clock producer",
+    "Native state-to-balance projection",
+    "Native occupancy tie-breaking rule"
+  ]
+}

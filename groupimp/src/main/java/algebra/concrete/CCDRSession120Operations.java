@@ -9,6 +9,7 @@ import mathematics.jordan.Session121ActionSymmetry;
 import mathematics.jordan.Session121GradedAnomalies;
 import mathematics.jordan.Session122OverlapSource;
 import mathematics.jordan.Session131OverlapChirality;
+import mathematics.jordan.Session133OrdinaryLatticeChirality;
 import mathematics.jordan.Session131WilsonLocalIndex;
 import mathematics.jordan.Session131ParallelConnectionHom;
 import mathematics.jordan.Session131WilsonOperatorHom;
@@ -63,6 +64,7 @@ public final class CCDRSession120Operations {
   public final Algebra<Session122OverlapSource.Request> overlapInputs;
   public final Algebra<Session122OverlapSource.Result> overlaps;
   public final Algebra<Session131OverlapChirality.Result> overlapChirality;
+  public final Algebra<Session133OrdinaryLatticeChirality.Result> ordinaryLatticeChirality;
   public final Algebra<Session122OverlapSource.TransportRequest> overlapTransports;
   public final Algebra<Session122OverlapSource.AnomalyRequest> overlapAnomalyInputs;
   public final Algebra<Session122ConnectionWilson.Request> connectionInputs;
@@ -175,6 +177,8 @@ public final class CCDRSession120Operations {
    owner.unary("certified-source-overlap-s122",overlapInputs,overlaps,true,Session122OverlapSource::construct);
    overlapChirality=owner.carrier("FiniteOverlapChiralityS131",Session131OverlapChirality.Result.class,"Actual canonical modified-coefficient grading comparison and complete cutoff defect",x->x!=null&&x.valid());
    owner.unary("overlap-coefficient-chirality-s131",overlaps,overlapChirality,true,Session131OverlapChirality::construct);
+   ordinaryLatticeChirality=owner.carrier("OrdinaryLatticeChiralityS133",Session133OrdinaryLatticeChirality.Result.class,"Exact comparison between ordinary and modified Ginsparg-Wilson chirality, zero-mode agreement, off-diagonal action and leakage",x->x!=null&&x.valid());
+   owner.unary("ordinary-lattice-chirality-s133",overlaps,ordinaryLatticeChirality,true,Session133OrdinaryLatticeChirality::construct);
    owner.unary("certified-overlap-fermion-action-s122",overlaps,actions,true,x->x.action);
    overlapTransports=owner.carrier("CertifiedOverlapFrameInputS122",Session122OverlapSource.TransportRequest.class,"Actual previous overlap and invertible block-local coordinates; not a universal physical transporter",x->x!=null&&x.valid());
    owner.unary("certified-overlap-frame-s122",overlapTransports,overlaps,true,Session122OverlapSource::transport);

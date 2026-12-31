@@ -1,0 +1,32 @@
+{
+  "session": "SESSION133",
+  "governing_endpoint": "SM_STRUCT_CONDITIONAL_GRAPH_ONLY[P*]",
+  "active_continuations": [
+    {
+      "task_id": "T15865",
+      "original_obligations": [
+        "/initial_obligations/472",
+        "/initial_obligations/473",
+        "/initial_obligations/474",
+        "/initial_obligations/475"
+      ],
+      "status": "IMPLEMENTED_AND_VERIFIED",
+      "prerequisites": ["T15864", "AD-92"],
+      "removes_dependencies": ["Ginsparg-Wilson continuum chiral leakage comparison"],
+      "unresolved_upstream": "Native spacetime lattice discretization"
+    },
+    {
+      "task_id": "T15866",
+      "original_obligations": [
+        "/initial_obligations/2000",
+        "/initial_obligations/2001",
+        "/initial_obligations/2002",
+        "/initial_obligations/2003"
+      ],
+      "status": "IMPLEMENTED_AND_VERIFIED",
+      "prerequisites": ["T13540-T13543", "AD-224", "AD-226"],
+      "removes_dependencies": ["Transversal splitting of degenerate occupancy minimizers"],
+      "unresolved_upstream": "Native occupancy tie-breaking and continuous symmetry breaking"
+    }
+  ]
+}

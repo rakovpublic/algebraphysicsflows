@@ -1,0 +1,36 @@
+[
+  {
+    "task_id": "T15865",
+    "description": "Prove zero-mode coincidence, exact off-diagonality, and non-vanishing ordinary chiral leakage under Ginsparg-Wilson relations",
+    "original_obligations": [
+      "/initial_obligations/472",
+      "/initial_obligations/473",
+      "/initial_obligations/474",
+      "/initial_obligations/475"
+    ],
+    "status": "IMPLEMENTED_AND_VERIFIED",
+    "evidence_category": "DERIVED_ON_SUPPLIED_PARENTS",
+    "java_class": "mathematics.jordan.Session133OrdinaryLatticeChirality",
+    "registered_op": "ordinary-lattice-chirality-s133",
+    "test_class": "mathematics.jordan.Session133OrdinaryLatticeChiralityTest",
+    "exact_verifier": "tools/verify_session133_ordinary_lattice_chirality.py",
+    "verification_artifact": "T15865_EXACT.json"
+  },
+  {
+    "task_id": "T15866",
+    "description": "Prove exact transversal splitting and symmetry-breaking obstruction of degenerate occupancy minimizers under directional extent perturbations",
+    "original_obligations": [
+      "/initial_obligations/2000",
+      "/initial_obligations/2001",
+      "/initial_obligations/2002",
+      "/initial_obligations/2003"
+    ],
+    "status": "IMPLEMENTED_AND_VERIFIED",
+    "evidence_category": "DERIVED_ON_SUPPLIED_PARENTS",
+    "java_class": "mathematics.topology.DeclaredOccupancyTransverseSplitting",
+    "registered_op": "declared-occupancy-transverse-splitting-s133",
+    "test_class": "mathematics.topology.Session133OccupancyTransverseSplittingTest",
+    "exact_verifier": "tools/verify_session133_transverse_splitting.py",
+    "verification_artifact": "T15866_EXACT.json"
+  }
+]
