@@ -57,6 +57,10 @@
 - `python3 tools/verify_session134_entropy_dimensions.py`: **PASS**, all spacetime dimensions \(k=4\) through \(11\). The §1.1 literal \(k\)-spatial-region reading gives \([A/G_k]=L\) and a residual \([\chi_k]=L^{-1}\); the conditional spacetime-\(k\) reading makes boundary/G dimensionless but needs \([c_W]=L^3\) when the Weyl term is \(C^2\) and matter entropy density has \(L^{-(k-1)}\). This tests dimensional requirements, not adoption of a physical measure or c_W normalization.
 - `mvn -B -f groupimp/pom.xml -Dtest=Session97CriticalDerivationTest test`: **BUILD SUCCESS**, 9 focused tests, no failures/errors/skips (2027-01-01 01:39:09 UTC).
 
+## Original-clock continuation after user interruption
+
+- The user interrupted the active wait around 2027-01-01 10:15 UTC to check whether work was running, then requested continuation at 10:16 UTC. The chat response interval is **not** credited as unattended execution. The original start/end timestamps are unchanged; 16 exact verifiers and immutable source ledger replay passed after continuation. At 11:00 UTC the complete Maven suite remained unrun and workspace capacity was 33,124/50,000 files. Final ZIP/report go in `co-scientist-outputs/Session 134 CCDR derivation audit prompt/`; Git code project remains in its pre-existing folder.
+
 ## Mounted-worktree status limitation (later checkpoint)
 
 - After a timed-out worktree scan left an **empty stale `.git/index.lock`** with no Git process running, the lock was preserved under `.git/recovery-unreadable-objects/` and only named verified paths were committed. `git fsck --full` subsequently exited **0** (09:12 UTC), all **16** current exact verifier scripts passed, staged diff remained empty and the 2,895,096-byte index was fully readable. Entire working-tree cleanliness remains unverified.
