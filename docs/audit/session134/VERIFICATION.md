@@ -1,5 +1,11 @@
 # SESSION 134 verification record
 
+## Final delivery: unrestricted suite attempted once, **failed and incomplete**
+
+The user requested immediate full delivery at 12:48 UTC, waiving the earlier 13:28:38 start gate. Exactly one unrestricted `mvn -B -f groupimp/pom.xml test` started 2027-01-01 12:48:34 UTC; after repeated failures and heap errors, its fork was stopped at 14:57:02 UTC to deliver rather than wait longer. Maven exit **1** at 14:57:06 UTC. Before interruption it reported **312 class summaries / 2,128 tests / 2 assertion failures / 14 errors / 0 skips**; remaining classes did not complete. The intentionally terminated fork also reported exit **143**. Failure classes and limitations are itemized in `FINAL_REPORT.md`. This is not a passing or completed full suite and was not started after the original deadline; no second unrestricted suite was run.
+
+Post-run selected `-Dtest=Session134CertifiedOverlapGapPathTest,Session134EquippedConnectionCurvatureTest,Session134IndexKernelSeparationTest` Maven command: **BUILD SUCCESS, 6 tests, zero failures/errors/skips** (2027-01-01 14:59:43 UTC). All **16** current `tools/verify_session134_*.py` scripts, independent original queue replay and proof-graph check: **PASS** (15:00 UTC). Historical entries below retain their contemporaneous timestamps; statements that the full suite was unrun refer only to their earlier checkpoints.
+
 ## T15867
 
 - `mvn -B -f groupimp/pom.xml -Dtest=Session133GinspargWilsonSpectralPairingTest test`: **BUILD SUCCESS**, 4 tests, 0 failures/errors/skips (finished 2026-12-31 21:43:53 UTC).
