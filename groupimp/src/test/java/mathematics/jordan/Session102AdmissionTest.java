@@ -54,11 +54,125 @@ public class Session102AdmissionTest {
     private static CascadeHistory history(CascadeState s){return run(M.compactificationCascades.states(),s,"CascadeHistory.event-history");}
     private static TriggerCascadeAdmission.Trace trace(TriggerCascadeAdmission a,CascadeState s,CascadeHistory h){return run(M.compactificationCascades.admissionTraceInputs(),new TriggerCascadeAdmission.TraceInput(a,s,h),TriggerCascadeAdmission.TRACE);}
 
+    @Test public void uniqueDeclaredOccupancyAxisStillHasNoEquivariantSignedOrientation() {
+        ConstrainedEvolutionSystem state=run(M.finiteVectors.algebra(),
+                new RationalVector(v(2,4,1,1,2,5)),"CCDRFinitePath.fold-event-system");
+        SourceMechanismCertificate trigger=cut(state,false);
+        SourceMechanismCertificate.BoxDensityOccupancyIndependence density=run(M.nativeLocalDynamics.boxDensityInputs,
+                new SourceMechanismCertificate.BoxDensityRequest(trigger,0,1,Rational.of(1,4)),
+                "NativeLocalDynamics.source-box-density-independence-s134");
+        SourceMechanismCertificate.BoxDensityOrientationObstruction orientation=run(M.nativeLocalDynamics.boxDensityIndependences,density,
+                "NativeLocalDynamics.source-box-density-orientation-obstruction-s134");
+        assertSame(density,orientation.parent);
+        assertEquals(density.minusMinimizingAxis,orientation.minimizingAxis);
+        assertEquals(-1,orientation.signUnderSymmetry);
+        assertEquals(1,orientation.spatialDeterminant);
+        assertArrayEquals(new int[]{-1,-1,1},orientation.spatialLinearDiagonal());
+        assertArrayEquals(new Rational[]{Rational.ONE,Rational.ONE,Rational.ZERO},orientation.affineTranslation());
+        assertTrue(orientation.densityInvariant);
+        assertTrue(orientation.boxInvariant);
+        assertFalse(orientation.hasEquivariantSignedAxis);
+        assertFalse(orientation.nativeOrientation);
+        int[] altered=orientation.spatialLinearDiagonal();altered[0]=1;
+        assertEquals(-1,orientation.spatialLinearDiagonal()[0]);
+        assertNotNull(Session107TypedGraph.NODES.get("source-box-density-orientation-obstruction-s134"));
+    }
+    @Test public void sameActualParentSupportsFourIndependentDeclaredCompletions() {
+        ConstrainedEvolutionSystem state=run(M.finiteVectors.algebra(),
+                new RationalVector(v(2,4,1,1,2,5)),"CCDRFinitePath.fold-event-system");
+        SourceMechanismCertificate trigger=cut(state,false);
+        SourceMechanismCertificate.BoxHitIndependence hit=run(M.nativeLocalDynamics.boxHitInputs,
+                new SourceMechanismCertificate.BoxHitRequest(trigger,0),
+                "NativeLocalDynamics.source-box-hit-independence-s134");
+        SourceMechanismCertificate.BoxDensityOccupancyIndependence density=run(M.nativeLocalDynamics.boxDensityInputs,
+                new SourceMechanismCertificate.BoxDensityRequest(trigger,0,1,Rational.of(1,4)),
+                "NativeLocalDynamics.source-box-density-independence-s134");
+        var input=new SourceMechanismCertificate.JointBoxIndependenceRequest(hit,density);
+        SourceMechanismCertificate.JointBoxIndependence result=run(M.nativeLocalDynamics.jointBoxInputs,input,
+                "NativeLocalDynamics.source-joint-box-independence-s134");
+        assertSame(hit,result.parents.hit());
+        assertSame(density,result.parents.occupancy());
+        assertEquals(4,result.declaredCompletionCount);
+        assertFalse(result.firstHitDeterminesInitialAxis);
+        assertFalse(result.initialAxisDeterminesFirstHit);
+        assertFalse(result.nativeEventOrSelection);
+        assertNotNull(Session107TypedGraph.NODES.get("source-joint-box-independence-s134"));
+        SourceMechanismCertificate other=cut(state,false);
+        SourceMechanismCertificate.BoxDensityOccupancyIndependence wrongDensity=run(M.nativeLocalDynamics.boxDensityInputs,
+                new SourceMechanismCertificate.BoxDensityRequest(other,0,1,Rational.of(1,4)),
+                "NativeLocalDynamics.source-box-density-independence-s134");
+        rejects(()->new SourceMechanismCertificate.JointBoxIndependenceRequest(hit,wrongDensity));
+    }
+    @Test public void sameActualScalarTriggerAllowsOppositeDeclaredOccupancyMinima() {
+        ConstrainedEvolutionSystem state=run(M.finiteVectors.algebra(),
+                new RationalVector(v(2,4,1,1,2,5)),"CCDRFinitePath.fold-event-system");
+        SourceMechanismCertificate trigger=cut(state,false);
+        var input=new SourceMechanismCertificate.BoxDensityRequest(trigger,0,1,Rational.of(1,4));
+        SourceMechanismCertificate.BoxDensityOccupancyIndependence result=run(
+                M.nativeLocalDynamics.boxDensityInputs,input,
+                "NativeLocalDynamics.source-box-density-independence-s134");
+        assertSame(trigger,result.parents.trigger);
+        assertEquals(q(5),result.commonContent);
+        assertEquals(q(10),result.initialArea);
+        assertEquals(Rational.of(1,12),result.commonVarianceB);
+        assertEquals(Rational.of(1,10),result.plusVarianceA);
+        assertEquals(Rational.of(1,15),result.minusVarianceA);
+        assertEquals(1,result.plusMinimizingAxis);
+        assertEquals(0,result.minusMinimizingAxis);
+        assertTrue(result.totalContentSame && result.scalarTriggerSame);
+        assertFalse(result.nativeDensityProduced);
+        assertNotNull(Session107TypedGraph.NODES.get("source-box-density-independence-s134"));
+        rejects(()->new SourceMechanismCertificate.BoxDensityRequest(trigger,0,2,Rational.of(1,4)));
+        rejects(()->new SourceMechanismCertificate.BoxDensityRequest(trigger,0,1,Rational.of(1,2)));
+    }
+    @Test public void sameActualBoxFixtureHasStationaryAndShrinkingDeclaredHitOutcomes() {
+        ConstrainedEvolutionSystem state = run(M.finiteVectors.algebra(),
+                new RationalVector(v(2,4,1,1,2,5)),"CCDRFinitePath.fold-event-system");
+        SourceMechanismCertificate trigger = cut(state,false);
+        var input = new SourceMechanismCertificate.BoxHitRequest(trigger,0);
+        SourceMechanismCertificate.BoxHitIndependence result = run(M.nativeLocalDynamics.boxHitInputs,input,
+                "NativeLocalDynamics.source-box-hit-independence-s134");
+        assertSame(trigger,result.parents.trigger);
+        assertEquals(q(10),result.initialArea);
+        assertEquals(q(4),result.areaAtPositiveBoundary);
+        assertEquals(q(5),result.content);
+        assertEquals(Rational.of(5,6),result.declaredShrinkHitParameter);
+        assertTrue(result.stationaryHasNoHit);
+        assertTrue(result.shrinkHasFirstHit);
+        assertFalse(result.nativeLawDerived);
+        assertNotNull(Session107TypedGraph.NODES.get("source-box-hit-independence-s134"));
+        ConstrainedEvolutionSystem noInteriorHit = run(M.finiteVectors.algebra(),
+                new RationalVector(v(2,4,1,1,2,3)),"CCDRFinitePath.fold-event-system");
+        rejects(()->run(M.nativeLocalDynamics.boxHitInputs,
+                new SourceMechanismCertificate.BoxHitRequest(cut(noInteriorHit,false),0),
+                "NativeLocalDynamics.source-box-hit-independence-s134"));
+    }
     @Test public void nativeAdmissionStopsEvenWithEveryComparatorParent()throws Exception{ConstrainedEvolutionSystem s=state(100);TriggerCascadeAdmission a=admit(request(s,selection(s),candidate(s)),true);assertFalse(a.ready());assertNull(a.certificate().get("selected_axis"));assertFalse(a.z("native_event"));rejects(a::requireDeclaredStep);TriggerCascadeAdmission.Trace t=trace(a,null,null);assertEquals(0,t.i("executed_comparator_event_count"));assertNull(t.certificate().get("q_event_native"));emit("admission-source",a);emit("admission-source-trace",t);}
     @Test public void nativeMissingParentsPropagateAsACompleteNegativeResult()throws Exception{ConstrainedEvolutionSystem s=state(100);TriggerCascadeAdmission a=admit(request(s,null,null),true);assertEquals("SOURCE_EVENT_BLOCKED_MISSING_NATIVE_PRODUCERS",a.status());assertEquals(4,a.list("source_blockers").size());assertTrue(trace(a,null,null).valid());emit("admission-source-minimal",a);}
     @Test public void uniqueOccupancyParentProducesExistingPublicQueueAndHistory()throws Exception{ConstrainedEvolutionSystem s=state(100);TriggerCascadeAdmission a=admit(request(s,selection(s),candidate(s)),false);assertTrue(a.ready());assertEquals(1,a.i("selected_axis"));assertEquals(Collections.singletonList(1),a.list("minimizing_axes"));assertNotEquals(0,a.i("selected_axis"));CascadeState q=queue(a);assertTrue(q.currentEventEnabled);CascadeHistory h=history(q);assertEquals(1,h.nEvents());TriggerCascadeAdmission.Trace t=trace(a,q,h);assertEquals(1,t.i("q_eff"));assertEquals(1,t.i("q_net"));assertEquals(1,t.i("executed_comparator_event_count"));assertFalse(t.z("native_event"));emit("admission-declared",a);emit("admission-declared-trace",t);}
     @Test public void missingOccupancyCannotBeFilledByCandidateAxisOrGeometry()throws Exception{ConstrainedEvolutionSystem s=state(100);TriggerCascadeAdmission a=admit(request(s,null,candidate(s)),false);assertEquals("DECLARED_OCCUPANCY_PARENT_ABSENT",a.status());assertFalse(a.ready());rejects(()->queue(a));emit("admission-missing-occupancy",a);}
     @Test public void registeredMissingTensorRemainsBlocked(){ConstrainedEvolutionSystem s=state(100);TriggerCascadeAdmission a=admit(request(s,selection(s,null,RationalMatrix.identity(3)),candidate(s)),false);assertFalse(a.ready());assertNull(a.certificate().get("selected_axis"));}
+    @Test public void uniformMomentSplittingConsumesActualSameStateDeclaredTieReceipt() {
+        Rational[] L = v(1,1,2);
+        ConstrainedEvolutionSystem s = run(M.finiteVectors.algebra(),
+                new RationalVector(v(2,4,1,1,2,100)), "CCDRFinitePath.fold-event-system");
+        Rational[][] u = OccupancySelectionTheory.tensor(OccupancySelectionTheory.uniformBox(L));
+        SourceFrameSelectionResult selection = selection(s, new RationalMatrix(u), RationalMatrix.identity(3));
+        TriggerCascadeAdmission admission = admit(request(s, selection, null), false);
+        assertEquals("DECLARED_OCCUPANCY_TIE_UNRESOLVED", admission.status());
+        DeclaredOccupancyTransverseSplitting.Request input =
+                new DeclaredOccupancyTransverseSplitting.Request(admission,0,1,Rational.of(1,10));
+        DeclaredOccupancyTransverseSplitting.Result result = run(
+                M.nativeLocalDynamics.transverseSplittingInputs,input,
+                "NativeLocalDynamics.declared-occupancy-transverse-splitting-s133");
+        assertSame(admission,input.admission);
+        assertTrue(result.admissionReceiptVerified);
+        assertTrue(result.tieTriggersAdmissionBlock);
+        assertEquals(Arrays.asList(0,1),result.unperturbedMinimizers);
+        assertFalse(admission.ready());
+        TriggerCascadeAdmission wrongTensor = admit(request(s,selection(s,diag(1,1,3),RationalMatrix.identity(3)),null),false);
+        rejects(()->new DeclaredOccupancyTransverseSplitting.Request(wrongTensor,0,1,Rational.of(1,10)));
+    }
     @Test public void everyTiedMinimizerIsRetainedWithoutChoosingAnAxis()throws Exception{ConstrainedEvolutionSystem s=state(100);TriggerCascadeAdmission a=admit(request(s,selection(s,diag(1,1,3),RationalMatrix.identity(3)),candidate(s)),false);assertEquals("DECLARED_OCCUPANCY_TIE_UNRESOLVED",a.status());assertEquals(Arrays.asList(0,1),a.list("minimizing_axes"));assertNull(a.certificate().get("selected_axis"));rejects(a::requireDeclaredStep);emit("admission-tie",a);}
     @Test public void aRotatedFrameRequiresAnActualGeometryIntertwiner()throws Exception{ConstrainedEvolutionSystem s=state(100);Rational[][] swap={{q(0),q(1),q(0)},{q(1),q(0),q(0)},{q(0),q(0),q(1)}};TriggerCascadeAdmission a=admit(request(s,selection(s,diag(5,1,3),new RationalMatrix(swap)),candidate(s)),false);assertEquals("DECLARED_SELECTION_GEOMETRY_INTERTWINER_ABSENT",a.status());assertFalse(a.ready());emit("admission-frame",a);}
     @Test public void missingEventDataDoesNotCreateAQueuePolicy(){ConstrainedEvolutionSystem s=state(100);TriggerCascadeAdmission a=admit(request(s,selection(s),null),false);assertEquals("DECLARED_EVENT_DATA_ABSENT",a.status());assertFalse(a.ready());}

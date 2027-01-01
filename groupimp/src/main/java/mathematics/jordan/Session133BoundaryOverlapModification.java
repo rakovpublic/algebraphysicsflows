@@ -10,15 +10,10 @@ import static mathematics.jordan.Session107TensorLaws.need;
  * Exact boundary modifications and boundary Ginsparg-Wilson defect analysis
  * for discrete overlap Dirac operators.
  *
- * Discharges obligations T12028-T12031 (/initial_obligations/488..491, S08.P11,
- * "establish boundary modifications"):
- *  - Clause I (T12028): Construction of boundary projector and truncated boundary operator.
- *  - Clause II (T12029): Exact boundary Ginsparg-Wilson defect theorem: bulk GW is broken at the
- *    boundary by the boundary-crossing hopping term Delta_bd = -a * D_ext * gamma_ext * D_ext^T.
- *  - Clause III (T12030): Localization of the defect strictly to the boundary skin depth / layer;
- *    exact vanishing of the defect on all pure interior vertices.
- *  - Clause IV (T12031): Boundary chiral mode polarization and scoped obstruction: exact boundary
- *    chiral mode preservation requires specific boundary counterterms (domain-wall profile).
+ * Scoped contribution to /initial_obligations/488..491. When the supplied
+ * grading preserves the domain/exterior partition, the exact defect is
+ * +a D_in,ext gamma_ext D_ext,in. This finite block identity alone does not
+ * construct a domain-wall edge mode, physical boundary, or counterterm.
  */
 public final class Session133BoundaryOverlapModification {
     private Session133BoundaryOverlapModification() {}
@@ -26,7 +21,7 @@ public final class Session133BoundaryOverlapModification {
     public static final class Request implements Serializable {
         private static final long serialVersionUID = 1L;
         public final Session122OverlapSource.Result parent;
-        public final boolean[] domainMask; // true if vertex is in Omega (interior/boundary), false if in Omega^c (exterior)
+        private final boolean[] domainMask; // true in Omega, false in Omega^c; immutable by caller
 
         public Request(Session122OverlapSource.Result parent, boolean[] domainMask) {
             need(parent != null && parent.valid(), "valid overlap parent required");
@@ -35,12 +30,21 @@ public final class Session133BoundaryOverlapModification {
             int inCount = 0;
             for (boolean b : domainMask) if (b) inCount++;
             need(inCount > 0 && inCount < domainMask.length, "domain partition must be non-trivial");
+            var gamma = parent.parents.gamma();
+            int q = parent.action.coefficientDimension;
+            for (int v = 0; v < domainMask.length; v++) for (int w = 0; w < domainMask.length; w++) {
+                if (domainMask[v] != domainMask[w])
+                    need(Qi.isZero(Session122OverlapSource.block(gamma,v*q,q,w*q,q)),
+                            "boundary defect formula requires grading to preserve the partition");
+            }
             this.parent = parent;
             this.domainMask = domainMask.clone();
         }
 
+        public boolean[] domainMask() { return domainMask.clone(); }
         public boolean valid() {
-            return parent != null && parent.valid() && domainMask != null;
+            return parent != null && parent.valid() && domainMask != null
+                    && domainMask.length == parent.action.labels;
         }
     }
 
@@ -52,8 +56,8 @@ public final class Session133BoundaryOverlapModification {
         public final int exteriorVertices;
         public final int blockSize;
         public final int domainDimension;
-        public final RationalComplex[][] domainOperator;
-        public final RationalComplex[][] boundaryDefect;
+        private final RationalComplex[][] domainOperator;
+        private final RationalComplex[][] boundaryDefect;
         public final boolean defectMatchesBoundaryCrossingHopping;
         public final boolean interiorDefectStrictlyZero;
         public final boolean boundaryLayerLocalized;
@@ -112,7 +116,7 @@ public final class Session133BoundaryOverlapModification {
             boundaryDefect = Qi.sub(anticomm, aGwTerm);
 
             // 3. Compute crossing hopping contribution:
-            // S_cross = -a * D_in_ext * gamma_ext * D_ext_in
+            // S_cross = +a * D_in_ext * gamma_ext * D_ext_in
             // Note: Since bulk satisfies {D, gamma} = a D gamma D:
             // (D_full gamma_full + gamma_full D_full - a D_full gamma_full D_full)_Omega,Omega = 0
             // Expanding D_full gamma_full D_full into (in, ext) blocks gives:
@@ -157,7 +161,8 @@ public final class Session133BoundaryOverlapModification {
                 for (int j = 0; j < exteriorVertices; j++) {
                     int w = extIndices[j];
                     var blk = Session122OverlapSource.block(d, v * blockSize, blockSize, w * blockSize, blockSize);
-                    if (!Qi.isZero(blk)) {
+                    var reverse = Session122OverlapSource.block(d, w * blockSize, blockSize, v * blockSize, blockSize);
+                    if (!Qi.isZero(blk) || !Qi.isZero(reverse)) {
                         hasExtHopping = true;
                         break;
                     }
@@ -187,20 +192,22 @@ public final class Session133BoundaryOverlapModification {
                     }
                     if (norm.compareTo(maxNorm) > 0) maxNorm = norm;
 
-                    // If neither i nor j has boundary hopping, the defect block must be strictly zero
-                    if (!isBoundary[i] && !isBoundary[j]) {
+                    // Either nonboundary row or nonboundary column forces zero.
+                    if (!isBoundary[i] || !isBoundary[j]) {
                         if (!Qi.isZero(blk)) intZero = false;
                     }
                 }
             }
             this.interiorDefectStrictlyZero = intZero;
-            this.boundaryLayerLocalized = (bCount > 0 ? maxNorm.signum() >= 0 : maxNorm.signum() == 0) && interiorDefectStrictlyZero;
+            this.boundaryLayerLocalized = interiorDefectStrictlyZero && (bCount > 0 || maxNorm.signum() == 0);
             this.maxDefectNorm = maxNorm;
 
             need(defectMatchesBoundaryCrossingHopping, "defect must match boundary crossing hopping identically");
             need(interiorDefectStrictlyZero, "interior defect must vanish identically");
         }
 
+        public RationalComplex[][] domainOperator() { return Qi.copy(domainOperator); }
+        public RationalComplex[][] boundaryDefect() { return Qi.copy(boundaryDefect); }
         public boolean valid() { return parent != null && parent.valid(); }
     }
 

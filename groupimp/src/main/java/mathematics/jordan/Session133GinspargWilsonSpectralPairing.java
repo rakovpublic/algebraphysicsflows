@@ -6,10 +6,10 @@ import mathematics.numbers.RationalComplex;
 import static mathematics.jordan.Session107TensorLaws.need;
 
 /**
- * Exact mathematical proof of zero-mode preservation and non-zero mode chiral pairing
- * under Ginsparg-Wilson spectral decomposition.
+ * Exact zero-mode trace decomposition and nonzero-range Ginsparg-Wilson intertwiner
+ * on a certified finite, supplied-parent overlap operator.
  *
- * Discharges the mathematical obligations of:
+ * Scoped contributions (not full native discharges) to:
  *  - T12016-T12019 (/initial_obligations/476..479): "preserve zero modes under comparison"
  *    (Clause I: Construction, Clause II: Theorem, Clause III: Comparisons, Clause IV: Scoped Obstruction).
  *  - T12020-T12023 (/initial_obligations/480..483): "retain nonzero paired modes"
@@ -76,16 +76,25 @@ public final class Session133GinspargWilsonSpectralPairing {
             traceNonZeroHatGamma = traceHatGamma.subtract(traceZeroGamma);
             traceNonZeroSum = traceNonZeroGamma.add(traceNonZeroHatGamma);
 
-            // In Ginsparg-Wilson spectral theory, non-zero modes pair up into doublets
-            // satisfying Tr_nonZero(gamma + ghat) = 0 identically for all gradings:
+            // The weighted-normal overlap has an invariant kernel and invariant
+            // complementary range. Their trace identity is Tr_range(gamma + ghat)=0.
+            // The separate traces need NOT vanish when the index is nonzero.
             nonZeroTraceSumIsZero = traceNonZeroSum.real.signum() == 0 && traceNonZeroSum.imaginary.signum() == 0;
 
-            // For traceless physical chiral gradings, each trace vanishes separately:
+            // For Tr(gamma)=0 and zero-mode index I, the two traces equal -I and +I.
+            // Preserve the legacy zero flags as measurements, not asserted theorems.
             nonZeroTraceGammaIsZero = traceNonZeroGamma.real.signum() == 0 && traceNonZeroGamma.imaginary.signum() == 0;
             nonZeroTraceHatGammaIsZero = traceNonZeroHatGamma.real.signum() == 0 && traceNonZeroHatGamma.imaginary.signum() == 0;
+            if (traceGamma.equals(Qi.ZERO)) {
+                need(traceNonZeroGamma.equals(Qi.of(index.negate())), "traceless gamma has complementary trace -index");
+                need(traceNonZeroHatGamma.equals(Qi.of(index)), "modified grading has complementary trace +index");
+            }
+            need(nonZeroTraceSumIsZero, "the complementary trace sum must vanish");
 
             // 3. Exact non-zero pairing via intertwiner: D ghat + gamma D = 0
-            // Since D ghat = - gamma D, D maps every non-zero ghat-eigenvector to an opposite-gamma vector.
+            // Since D ghat = -gamma D and the parent certifies weighted normality,
+            // D restricts to an invertible intertwiner on the orthogonal range.
+            // This is not a physical pair-count or chiral-gauge-measure theorem.
             var intertwiner = Qi.add(Qi.mul(d, ghat), Qi.mul(g, d));
             nonZeroChiralPairingHolds = Qi.isZero(intertwiner);
 

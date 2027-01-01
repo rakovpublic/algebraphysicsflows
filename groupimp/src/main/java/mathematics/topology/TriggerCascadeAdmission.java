@@ -71,6 +71,8 @@ public final class TriggerCascadeAdmission extends CertifiedResult {
     public static TriggerCascadeAdmission source(Request r){return compute(SOURCE,r);}
     public static TriggerCascadeAdmission declared(Request r){return compute(DECLARED,r);}
     private static TriggerCascadeAdmission compute(String op,Request r){if(r==null||!r.isValid())throw new IllegalArgumentException("valid admission parents required");CascadeStepRequest s=adapt(op,r);TriggerCascadeAdmission p=new TriggerCascadeAdmission(op,r,s,data(op,r,s));return new TriggerCascadeAdmission(op,r,s,executionCertificate(p,op+"\n"+r.canonical(),r.state.name));}
+    /** Actual parent identities for same-state comparator audits; not a native producer. */
+    public Request parents(){return request;}
     public boolean ready(){return step!=null;}
     public CascadeStepRequest requireDeclaredStep(){if(!valid()||!DECLARED.equals(operation())||step==null)throw new IllegalArgumentException("no uniquely selected declared step;native absence and ties cannot execute");return step;}
     public TriggerCascadeAdmission withCertificate(Map<String,Object> d){return new TriggerCascadeAdmission(operation(),request,step,d);}

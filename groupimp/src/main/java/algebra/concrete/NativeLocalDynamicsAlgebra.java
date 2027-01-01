@@ -39,6 +39,13 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
     public Algebra<SourceMechanismCertificate> mechanismResults(){return mechanismResults;}
     public Algebra<SourceMechanismCertificate.HitRequest> hitInputs(){return hitInputs;}
     public Algebra<SourceMechanismCertificate.FirstHit> hitResults(){return hitResults;}
+    public final Algebra<SourceMechanismCertificate.JointBoxIndependenceRequest> jointBoxInputs;
+    public final Algebra<SourceMechanismCertificate.JointBoxIndependence> jointBoxIndependences;
+    public final Algebra<SourceMechanismCertificate.BoxDensityRequest> boxDensityInputs;
+    public final Algebra<SourceMechanismCertificate.BoxDensityOrientationObstruction> boxDensityOrientations;
+    public final Algebra<SourceMechanismCertificate.BoxDensityOccupancyIndependence> boxDensityIndependences;
+    public final Algebra<SourceMechanismCertificate.BoxHitRequest> boxHitInputs;
+    public final Algebra<SourceMechanismCertificate.BoxHitIndependence> boxHitIndependences;
     public final Algebra<SourceMechanismCertificate.RegularityComparison.Request> regularityInputs;
     public final Algebra<SourceMechanismCertificate.RegularityComparison> regularityComparisons;
     private final Algebra<UpdateLaw> laws;
@@ -67,6 +74,24 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
         regularityComparisons=carrier("FirstHitRegularityComparisonS131",SourceMechanismCertificate.RegularityComparison.class,"Exact contradiction interval or missing lower-bound premises; no native event",x->x!=null&&x.valid());
         unary("conditional-first-hit-regularity-s131",regularityInputs,regularityComparisons,true,SourceMechanismCertificate.RegularityComparison::compute);
         unary("source-trigger-selection-audit",mechanismInputs,mechanismResults,true,SourceMechanismCertificate::trigger);
+        boxDensityInputs=carrier("SourceBoxDensityIndependenceInputS134",SourceMechanismCertificate.BoxDensityRequest.class,
+                "Actual constant-content I3 source trigger and pair of minimal equal extents; declared density amplitude",x->x!=null&&x.valid());
+        boxDensityIndependences=carrier("SourceBoxDensityIndependenceS134",SourceMechanismCertificate.BoxDensityOccupancyIndependence.class,
+                "Two positive supplied densities with identical scalar saturation and opposite coordinate occupancy minima; not native measure",x->x!=null&&x.valid());
+        unary("source-box-density-independence-s134",boxDensityInputs,boxDensityIndependences,true,SourceMechanismCertificate.BoxDensityOccupancyIndependence::compute);
+        boxDensityOrientations=carrier("SourceBoxDensityOrientationObstructionS134",SourceMechanismCertificate.BoxDensityOrientationObstruction.class,
+                "Unique supplied occupancy axis remains sign-ambiguous under oriented-box/density preserving spatial double-reflection",x->x!=null&&x.valid());
+        unary("source-box-density-orientation-obstruction-s134",boxDensityIndependences,boxDensityOrientations,true,SourceMechanismCertificate.BoxDensityOrientationObstruction::compute);
+        boxHitInputs=carrier("SourceBoxHitIndependenceInputS134",SourceMechanismCertificate.BoxHitRequest.class,
+                "Actual source trigger on constant-content I3 box and a declared single shrinking axis",x->x!=null&&x.valid());
+        boxHitIndependences=carrier("SourceBoxHitIndependenceS134",SourceMechanismCertificate.BoxHitIndependence.class,
+                "Stationary versus one-axis shrinking declared continuations with different first-hit status; no native law",x->x!=null&&x.valid());
+        unary("source-box-hit-independence-s134",boxHitInputs,boxHitIndependences,true,SourceMechanismCertificate.BoxHitIndependence::compute);
+        jointBoxInputs=carrier("SourceJointBoxIndependenceInputS134",SourceMechanismCertificate.JointBoxIndependenceRequest.class,
+                "Actual same source-trigger identity on registered hit and density comparison parents",x->x!=null&&x.valid());
+        jointBoxIndependences=carrier("SourceJointBoxIndependenceS134",SourceMechanismCertificate.JointBoxIndependence.class,
+                "Four declared independent first-hit/initial-axis completions on same source parent; no native selection",x->x!=null&&x.valid());
+        unary("source-joint-box-independence-s134",jointBoxInputs,jointBoxIndependences,true,SourceMechanismCertificate.JointBoxIndependence::compute);
         windowMomentInputs=carrier("DeclaredWindowMomentInputS132",DeclaredWindowMomentBalance.Request.class,
                 "Same-state trigger audit and separately declared moving-window polynomial snapshot",x->x!=null&&x.valid());
         windowMomentBalances=carrier("DeclaredWindowMomentBalanceS132",DeclaredWindowMomentBalance.class,

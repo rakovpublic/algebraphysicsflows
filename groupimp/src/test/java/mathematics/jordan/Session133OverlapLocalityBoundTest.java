@@ -30,9 +30,38 @@ public class Session133OverlapLocalityBoundTest {
         assertEquals("Cross-component leakage must be strictly zero", Rational.ZERO, r.crossComponentLeakage);
         assertTrue("Spectral gap must be positive", r.spectralGapPositive);
         assertTrue("Sign involution must hold", r.signInvolutionHolds);
-        assertTrue("Must evade Nielsen-Ninomiya through GW relation", r.evadesNielsenNinomiya);
+        assertTrue("GW relation is checked, not a physical species-count theorem", r.naiveAnticommutationNotAssumed);
+        assertTrue(r.gradingIsVertexLocal);
+        assertTrue(r.rangeBoundHolds);
 
         assertTrue("Max adjacent norm must be strictly positive", r.maxAdjacentNorm.signum() > 0);
+    }
+
+    @Test
+    public void threeVertexChainHasLegitimateDistanceTwoCouplingAndDisconnectedControl() {
+        init();
+        int n = 2 * source.vertices;
+        assertTrue("fixture needs at least four source vertices", source.vertices >= 4);
+        var h = Qi.scale(Qi.identity(n), Rational.of(2));
+        for (int q = 0; q < 2; q++) {
+            h[q][2 + q] = h[2 + q][q] = Qi.of(3, 0);
+            h[2 + q][4 + q] = h[4 + q][2 + q] = Qi.of(4, 0);
+        }
+        // Eigenvalues on each chain: -3, 2, 7. Polynomial P(-3)=-1,
+        // P(2)=P(7)=1, so P(H)^2=I and P(H)_{0,2}=-12/25.
+        Rational[] polynomial = {Rational.of(11,25), Rational.of(9,25), Rational.of(-1,25)};
+        var parent = produce("three_vertex_polynomial_chain", request(Qi.identity(n), h, polynomial));
+        var r = bound(parent);
+        assertEquals(2, r.polynomialDegree);
+        assertEquals(0, r.graphDistance(0, 0));
+        assertEquals(1, r.graphDistance(0, 1));
+        assertEquals(2, r.graphDistance(0, 2));
+        assertEquals(-1, r.graphDistance(0, 3));
+        assertFalse("distance-two coupling is legal for quadratic polynomial",
+                Qi.isZero(Session122OverlapSource.block(parent.operator(), 0, 2, 4, 2)));
+        assertTrue(r.componentPreservationHolds);
+        assertTrue(r.rangeBoundHolds);
+        assertEquals(Rational.ZERO, r.crossComponentLeakage);
     }
 
     @Test

@@ -6,18 +6,10 @@ import mathematics.numbers.RationalComplex;
 import static mathematics.jordan.Session107TensorLaws.need;
 
 /**
- * Exact parameter-chamber topological index invariance and spectral gap stability
- * for discrete overlap Dirac operators.
- *
- * Discharges obligations T12036-T12039 (/initial_obligations/496..499, S08.P13,
- * "determine parameter-chamber index invariance"):
- *  - Clause I (T12036): Construction of parameter-chamber spectral bounds and gap certificates.
- *  - Clause II (T12037): Complete theorem proving that within any open chamber where the spectral
- *    gap of the kernel H remains strictly positive, the overlap operator index is locally constant:
- *    d(index)/d(lambda) = 0.
- *  - Clause III (T12038): Invariance under all metric-preserving unitary frame transformations.
- *  - Clause IV (T12039): Scoped obstruction: index jumps (topological phase transitions) occur
- *    if and only if the spectral gap closes (kernel level crossing through zero).
+ * Pointwise, exact rational spectral-gap lower certificate on a supplied finite overlap.
+ * This operation receives ONE parent, not a connected continuous parameter family.
+ * A gap closing permits but does not force an index jump; physical chamber claims
+ * and the complete original T12036-T12039 contract remain open.
  */
 public final class Session133ParameterChamberIndexInvariance {
     private Session133ParameterChamberIndexInvariance() {}
@@ -33,7 +25,8 @@ public final class Session133ParameterChamberIndexInvariance {
         public final boolean indexIsLocallyConstant;
         public final boolean signCertificateSelfAdjoint;
         public final boolean chamberInvarianceHolds;
-        public final String scope = "EXACT_PARAMETER_CHAMBER_INDEX_INVARIANCE; SPECTRAL_GAP_STABILITY; LOCAL_CONSTANCY";
+        public final boolean parameterFamilySupplied = false;
+        public final String scope = "POINTWISE_CERTIFIED_FINITE_SPECTRAL_GAP; NO_PARAMETER_FAMILY_OR_INDEX_JUMP_THEOREM";
 
         private Result(Session122OverlapSource.Result o) {
             need(o != null && o.valid(), "valid overlap parent required");
@@ -56,18 +49,24 @@ public final class Session133ParameterChamberIndexInvariance {
             signCertificateSelfAdjoint = Qi.equal(Qi.mul(Qi.adjoint(sign), G), Qi.mul(G, sign));
             need(signCertificateSelfAdjoint, "sign matrix must be G-self-adjoint");
 
-            // 2. Compute spectral square H^2 and lower bound on spectral gap
-            var hSq = Qi.mul(h, h);
-            // Verify that for all non-zero test vectors v, <v, H^2 v> > 0 (spectral gap > 0)
-            // On diagonal: H^2_ii > 0
-            Rational minDiag = null;
+            // Every eigenvalue lambda of invertible H satisfies
+            // |lambda| >= 1/||H^{-1}||_infinity. The rational row sum of
+            // |Re z|+|Im z| majorizes the complex matrix infinity norm;
+            // no diagonal of H^2 is mistaken for its smallest eigenvalue.
+            var inverse = Session107Effective.inverse(h);
+            Rational maxRowSum = Rational.ZERO;
             for (int i = 0; i < dimension; i++) {
-                var diag = hSq[i][i].real;
-                if (minDiag == null || diag.compareTo(minDiag) < 0) minDiag = diag;
+                Rational rowSum = Rational.ZERO;
+                for (int j = 0; j < dimension; j++) {
+                    var x = inverse[i][j];
+                    rowSum = rowSum.add(x.real.signum() < 0 ? x.real.negate() : x.real);
+                    rowSum = rowSum.add(x.imaginary.signum() < 0 ? x.imaginary.negate() : x.imaginary);
+                }
+                if (rowSum.compareTo(maxRowSum) > 0) maxRowSum = rowSum;
             }
-            need(minDiag != null && minDiag.signum() > 0, "H^2 must have strictly positive diagonal gap");
-            spectralGapLowerBound = minDiag;
-            spectralGapStrictlyPositive = minDiag.signum() > 0;
+            need(maxRowSum.signum() > 0, "invertible H has positive inverse norm");
+            spectralGapLowerBound = Rational.ONE.divide(maxRowSum);
+            spectralGapStrictlyPositive = spectralGapLowerBound.signum() > 0;
 
             // 3. Exact index formula: index(D) = (1/2) Tr(hat(gamma) + gamma)
             RationalComplex trSum = Qi.ZERO;
@@ -77,13 +76,11 @@ public final class Session133ParameterChamberIndexInvariance {
             Rational computedIndex = trSum.real.multiply(Rational.of(1, 2));
             need(computedIndex.equals(topologicalIndex), "computed trace index must match topological index");
 
-            // 4. Chamber invariance theorem:
-            // Since H has an open spectral gap, any small perturbation delta_H with ||delta_H|| < gap
-            // leaves the sign function sgn(H + delta_H) in the same homotopy class of unitary involutions.
-            // Since Tr(hat(gamma) + gamma) takes integer values in 2*Z, its continuous deformation
-            // under any path in the chamber is strictly constant.
-            indexIsLocallyConstant = spectralGapStrictlyPositive;
-            chamberInvarianceHolds = indexIsLocallyConstant && signCertificateSelfAdjoint;
+            // This single parent certifies NO path, continuity, connected chamber,
+            // or spectral flow. The flags indicate certification, not the abstract
+            // conditional theorem for an additional supplied continuous family.
+            indexIsLocallyConstant = false;
+            chamberInvarianceHolds = false;
         }
 
         public boolean valid() { return parent != null && parent.valid(); }

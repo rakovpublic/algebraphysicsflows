@@ -7,10 +7,9 @@ import mathematics.topology.OccupancySelectionTheory.Model;
 import mathematics.topology.OccupancySelectionTheory.Piece;
 
 /**
- * Exact mathematical proof of the transversal splitting and symmetry-breaking obstruction
- * of degenerate occupancy minimizers under directional extent perturbations.
- *
- * Discharges the mathematical obligations of T13540-T13543 (/initial_obligations/2000..2003):
+ * Exact declared uniform-moment transversal splitting. A separate, actual
+ * registered admission receipt is necessary before claiming an admission block.
+ * Scoped contribution only to T13540-T13543 (/initial_obligations/2000..2003):
  *  - Clause I (T13540): Actual construction of the degenerate occupancy stratum and directional extent
  *    perturbation family L(eps) = (L_0, L_0 + eps, L_3).
  *  - Clause II (T13541): Complete theorem proving that at eps = 0, U_11 = U_22 has multiplicity q_sel = 2
@@ -30,8 +29,30 @@ public final class DeclaredOccupancyTransverseSplitting {
         public final Rational[] extents;
         public final int axisA, axisB;
         public final Rational epsilon;
+        /** Optional actual registered declared-admission receipt; never native. */
+        public final TriggerCascadeAdmission admission;
 
         public Request(Rational[] extents, int axisA, int axisB, Rational epsilon) {
+            this(extents, axisA, axisB, epsilon, null);
+        }
+
+        private static Rational[] admissionExtents(TriggerCascadeAdmission a) {
+            if (a == null || !a.valid() || !a.executionValid()
+                    || !TriggerCascadeAdmission.DECLARED.equals(a.operation()))
+                throw new IllegalArgumentException("actual registered declared admission required");
+            var state = a.parents().state;
+            Rational[] result = new Rational[state.extents.length];
+            for (int i = 0; i < result.length; i++) result[i] = state.basePoint[state.extents[i]];
+            return result;
+        }
+
+        /** Extents are read directly from the very same actual admission state. */
+        public Request(TriggerCascadeAdmission admission, int axisA, int axisB, Rational epsilon) {
+            this(admissionExtents(admission), axisA, axisB, epsilon, admission);
+        }
+
+        private Request(Rational[] extents, int axisA, int axisB, Rational epsilon,
+                        TriggerCascadeAdmission admission) {
             if (extents == null || extents.length < 2)
                 throw new IllegalArgumentException("at least 2 spatial dimensions required");
             if (axisA < 0 || axisA >= extents.length || axisB < 0 || axisB >= extents.length || axisA == axisB)
@@ -48,6 +69,17 @@ public final class DeclaredOccupancyTransverseSplitting {
             this.axisA = axisA;
             this.axisB = axisB;
             this.epsilon = epsilon;
+            if (admission != null) {
+                var selected = admission.parents().selection;
+                if (selected == null || !selected.has("U")
+                        || !Arrays.deepEquals((Rational[][])selected.certificate().get("U"),
+                                OccupancySelectionTheory.tensor(OccupancySelectionTheory.uniformBox(extents)))
+                        || !admission.list("minimizing_axes").equals(
+                                OccupancySelectionTheory.argmin(Result.diag(OccupancySelectionTheory.tensor(
+                                        OccupancySelectionTheory.uniformBox(extents))))))
+                    throw new IllegalArgumentException("actual same-state declared selection must use the identical uniform-piece-moment tensor and minimizing axes");
+            }
+            this.admission = admission;
         }
 
         public boolean valid() {
@@ -70,6 +102,10 @@ public final class DeclaredOccupancyTransverseSplitting {
         public final boolean transverseCrossingHolds;
         public final boolean symmetryReversalHolds;
         public final boolean tieTriggersAdmissionBlock;
+        public final boolean admissionReceiptVerified;
+        /** No deterministic permutation-equivariant selector can pick one member
+         * of the tied minimizer orbit using only this symmetric uniform tensor. */
+        public final boolean occupancyOnlyEquivariantUniqueSelectorImpossible;
         public final String scope = "DECLARED_OCCUPANCY_TRANSVERSE_SPLITTING; exact rational codimension-1 stratum and symmetry-breaking obstruction; no native tie-break";
 
         private final Rational[][] uUnperturbed;
@@ -88,6 +124,10 @@ public final class DeclaredOccupancyTransverseSplitting {
             unperturbedMultiplicity = sel0.certificate().get("q_sel") instanceof Integer
                     ? (Integer) sel0.certificate().get("q_sel") : 1;
             unperturbedMinimizers = OccupancySelectionTheory.argmin(diag(uUnperturbed));
+            // In the declared uniform box, every tied minimum has the same
+            // extent. Its full permutation orbit fixes the extents and U,
+            // but acts transitively on candidate axes: no fixed point exists.
+            occupancyOnlyEquivariantUniqueSelectorImpossible = unperturbedMinimizers.size() > 1;
 
             // Verify degeneracy at axisA and axisB
             if (!uUnperturbed[r.axisA][r.axisA].equals(uUnperturbed[r.axisB][r.axisB]))
@@ -126,8 +166,13 @@ public final class DeclaredOccupancyTransverseSplitting {
             symmetryReversalHolds = plusMinimizers.size() == 1 && plusMinimizers.get(0) == r.axisA
                     && minusMinimizers.size() == 1 && minusMinimizers.get(0) == r.axisB;
 
-            // 6. Admission tie check: TriggerCascadeAdmission blocks when minimizers length > 1
-            tieTriggersAdmissionBlock = unperturbedMinimizers.size() > 1;
+            // 6. Do not substitute a minimizer boolean for the registered admission.
+            admissionReceiptVerified = r.admission != null && r.admission.valid()
+                    && r.admission.executionValid();
+            tieTriggersAdmissionBlock = admissionReceiptVerified
+                    && "DECLARED_OCCUPANCY_TIE_UNRESOLVED".equals(r.admission.status())
+                    && !r.admission.ready()
+                    && unperturbedMinimizers.size() > 1;
         }
 
         private static Rational[] diag(Rational[][] m) {

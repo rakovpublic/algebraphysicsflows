@@ -83,6 +83,196 @@ public final class SourceMechanismCertificate extends CertifiedResult {
         private static Map<String,Object> hitData(HitRequest r){List<String> missing=new ArrayList<>(),supplied=new ArrayList<>();for(HitHypothesis x:HitHypothesis.values())(r.assumptions.contains(x)?supplied:missing).add(x.name());return c().put("chi0",r.chi0).put("c0",r.c0).put("supplied_hypotheses",supplied).put("missing_hypotheses",missing).put("time_bound",missing.isEmpty()?Rational.ONE.subtract(r.chi0).divide(r.c0):null).put("parent_hash",r.parent.resultHash()).put("parent_payload",r.parent.json()).put("uniform_bound_from_pointwise_parent",false).put("native_first_hit",false).map();}
     }
 
+    /** Same actual CCDR_I3 fixture, two distinct DECLARED local time-parametrized
+     * continuations. This independence witness does not produce a native clock/law. */
+    public static final class BoxHitRequest implements Serializable {
+        private static final long serialVersionUID=1L;
+        public final SourceMechanismCertificate trigger;
+        public final int axis;
+        public BoxHitRequest(SourceMechanismCertificate trigger,int axis){
+            this.trigger=trigger;this.axis=axis;
+            if(!valid())throw new IllegalArgumentException("actual source trigger, constant-content box and valid single axis required");
+        }
+        public boolean valid(){
+            if(trigger==null||!trigger.valid()||!trigger.executionValid()||!OP.equals(trigger.operation()))return false;
+            var s=trigger.request.state;
+            if(!"CCDR_I3".equals(s.family)||s.field!=null||!s.constraints.isEmpty()
+                    ||s.basePoint==null||s.chiNum==null||s.chiDen==null
+                    ||axis<0||axis>=s.extents.length||s.extents.length<2)return false;
+            int n=s.variables.size();
+            Rational c=s.chiNum.evaluate(new mathematics.linear.RationalVector(s.basePoint));
+            return c.signum()>0
+                && s.chiNum.coefficients().equals(mathematics.calculus.MultivariatePolynomial.constant(n,c).coefficients())
+                && s.chiDen.coefficients().equals(BianchiCosmology.boxArea(n,s.extents).coefficients());
+        }
+    }
+    public static final class BoxHitIndependence implements Serializable {
+        private static final long serialVersionUID=1L;
+        public final BoxHitRequest parents;
+        public final Rational initialArea, content, areaAtPositiveBoundary, declaredShrinkHitParameter;
+        public final boolean stationaryHasNoHit=true, shrinkHasFirstHit=true, nativeLawDerived=false;
+        public final String scope="SAME_ACTUAL_SOURCE_FIXTURE; TWO_DECLARED_LOCAL_CONTINUATIONS; NO_NATIVE_CLOCK_OR_UPDATE_LAW";
+        private BoxHitIndependence(BoxHitRequest r){
+            if(r==null||!r.valid())throw new IllegalArgumentException("actual valid box-hit independence request required");
+            parents=r;
+            var s=r.trigger.request.state;
+            Rational[] lengths=new Rational[s.extents.length];
+            for(int i=0;i<lengths.length;i++)lengths[i]=s.basePoint[s.extents[i]];
+            for(Rational l:lengths)if(l==null||l.signum()<=0)throw new IllegalArgumentException("positive local extents required");
+            content=s.chiNum.evaluate(new mathematics.linear.RationalVector(s.basePoint));
+            initialArea=BianchiCosmology.boxArea(lengths);
+            Rational[] boundary=lengths.clone();boundary[r.axis]=Rational.ZERO;
+            areaAtPositiveBoundary=BianchiCosmology.boxArea(boundary);
+            if(content.compareTo(initialArea)>=0||content.compareTo(areaAtPositiveBoundary)<=0)
+                throw new IllegalArgumentException("choose a below-threshold state whose one-axis shrink hits before geometric boundary");
+            Rational slope=initialArea.subtract(areaAtPositiveBoundary).divide(lengths[r.axis]);
+            declaredShrinkHitParameter=initialArea.subtract(content).divide(slope);
+            if(declaredShrinkHitParameter.signum()<=0||declaredShrinkHitParameter.compareTo(lengths[r.axis])>=0)
+                throw new IllegalStateException("strict interior first hit required");
+            // A(L(t))=A0-slope*t: multi-affinity in one changing extent.
+            Rational[] atHit=lengths.clone();atHit[r.axis]=atHit[r.axis].subtract(declaredShrinkHitParameter);
+            if(!BianchiCosmology.boxArea(atHit).equals(content))
+                throw new IllegalStateException("exact affine area first-hit identity must hold");
+        }
+        public boolean valid(){return parents!=null&&parents.valid()&&stationaryHasNoHit&&shrinkHasFirstHit&&!nativeLawDerived;}
+        public static BoxHitIndependence compute(BoxHitRequest r){return new BoxHitIndependence(r);}
+    }
+
+    /** Two positive, equal-content declared density profiles on the SAME actual
+     * I3 box: the scalar trigger cannot determine the occupancy argmin. */
+    public static final class BoxDensityRequest implements Serializable {
+        private static final long serialVersionUID=1L;
+        public final SourceMechanismCertificate trigger;
+        public final int axisA,axisB;
+        public final Rational amplitude;
+        public BoxDensityRequest(SourceMechanismCertificate trigger,int axisA,int axisB,Rational amplitude){
+            this.trigger=trigger;this.axisA=axisA;this.axisB=axisB;this.amplitude=amplitude;
+            if(!valid())throw new IllegalArgumentException("actual source trigger, symmetric minimal pair and positive amplitude below 1/2 required");
+        }
+        public boolean valid(){
+            if(trigger==null||!trigger.valid()||!trigger.executionValid()||!OP.equals(trigger.operation())
+                    ||amplitude==null||amplitude.signum()<=0||amplitude.compareTo(Rational.of(1,2))>=0)return false;
+            var s=trigger.request.state;
+            if(!"CCDR_I3".equals(s.family)||s.field!=null||!s.constraints.isEmpty()
+                    ||s.basePoint==null||s.chiNum==null||s.chiDen==null||s.extents.length<2
+                    ||axisA<0||axisA>=s.extents.length||axisB<0||axisB>=s.extents.length||axisA==axisB)return false;
+            int n=s.variables.size();
+            Rational c=s.chiNum.evaluate(new mathematics.linear.RationalVector(s.basePoint));
+            if(c.signum()<=0
+                    ||!s.chiNum.coefficients().equals(mathematics.calculus.MultivariatePolynomial.constant(n,c).coefficients())
+                    ||!s.chiDen.coefficients().equals(BianchiCosmology.boxArea(n,s.extents).coefficients()))return false;
+            Rational[] lengths=new Rational[s.extents.length];
+            for(int i=0;i<lengths.length;i++){
+                lengths[i]=s.basePoint[s.extents[i]];
+                if(lengths[i]==null||lengths[i].signum()<=0)return false;
+            }
+            if(!lengths[axisA].equals(lengths[axisB]))return false;
+            for(int i=0;i<lengths.length;i++)if(i!=axisA&&i!=axisB
+                    &&lengths[i].compareTo(lengths[axisA])<=0)return false;
+            return true;
+        }
+    }
+    public static final class BoxDensityOccupancyIndependence implements Serializable {
+        private static final long serialVersionUID=1L;
+        public final BoxDensityRequest parents;
+        public final Rational commonContent,initialArea,commonVarianceB,plusVarianceA,minusVarianceA;
+        public final int plusMinimizingAxis,minusMinimizingAxis;
+        public final boolean totalContentSame=true,scalarTriggerSame=true,nativeDensityProduced=false;
+        public final String scope="SAME_ACTUAL_I3_BOX_TWO_DECLARED_POSITIVE_DENSITIES; NO_NATIVE_MEASURE_OR_OCCUPANCY_SELECTION";
+        private BoxDensityOccupancyIndependence(BoxDensityRequest p){
+            if(p==null||!p.valid())throw new IllegalArgumentException("valid same-source density comparison required");
+            parents=p;
+            var s=p.trigger.request.state;
+            commonContent=s.chiNum.evaluate(new mathematics.linear.RationalVector(s.basePoint));
+            Rational[] lengths=new Rational[s.extents.length];
+            for(int i=0;i<lengths.length;i++)lengths[i]=s.basePoint[s.extents[i]];
+            initialArea=BianchiCosmology.boxArea(lengths);
+            Rational square=lengths[p.axisA].multiply(lengths[p.axisA]);
+            commonVarianceB=square.divide(Rational.of(12));
+            Rational perturb=square.multiply(p.amplitude).divide(Rational.of(15));
+            plusVarianceA=commonVarianceB.add(perturb);
+            minusVarianceA=commonVarianceB.subtract(perturb);
+            plusMinimizingAxis=p.axisB;
+            minusMinimizingAxis=p.axisA;
+            if(minusVarianceA.signum()<=0||plusVarianceA.compareTo(commonVarianceB)<=0
+                    ||minusVarianceA.compareTo(commonVarianceB)>=0)
+                throw new IllegalStateException("strict opposite declared occupancy minima required");
+        }
+        public boolean valid(){return parents!=null&&parents.valid()&&totalContentSame&&scalarTriggerSame&&!nativeDensityProduced;}
+        public static BoxDensityOccupancyIndependence compute(BoxDensityRequest p){return new BoxDensityOccupancyIndependence(p);}
+    }
+
+    /** Even a UNIQUE declared occupancy-minimizing AXIS does not select its
+     * orientation. The box/density admits a two-coordinate, determinant +1
+     * reflection reversing the selected signed vector and preserving time. */
+    public static final class BoxDensityOrientationObstruction implements Serializable {
+        private static final long serialVersionUID=1L;
+        public final BoxDensityOccupancyIndependence parent;
+        public final int minimizingAxis,signUnderSymmetry=-1,spatialDeterminant=1;
+        public final boolean densityInvariant=true,boxInvariant=true,hasEquivariantSignedAxis=false,nativeOrientation=false;
+        public final String scope="UNIQUE_INITIAL_AXIS_BUT_NO_EQUIVARIANT_SIGN_FROM_DECLARED_EVEN_DENSITY_AND_ORIENTED_BOX; NATIVE_ORIENTATION_OPEN";
+        private final int[] diagonal;
+        private final Rational[] affineShift;
+        private BoxDensityOrientationObstruction(BoxDensityOccupancyIndependence p){
+            if(p==null||!p.valid()||p.minusMinimizingAxis!=p.parents.axisA)
+                throw new IllegalArgumentException("actual unique minimizing-axis density comparison required");
+            parent=p;minimizingAxis=p.minusMinimizingAxis;
+            var s=p.parents.trigger.request.state;int n=s.extents.length;
+            diagonal=new int[n];affineShift=new Rational[n];
+            for(int j=0;j<n;j++){
+                boolean reflected=j==p.parents.axisA||j==p.parents.axisB;
+                diagonal[j]=reflected?-1:1;
+                affineShift[j]=reflected?s.basePoint[s.extents[j]]:Rational.ZERO;
+            }
+            int det=1;for(int sign:diagonal)det*=sign;
+            if(det!=1||diagonal[minimizingAxis]!=-1||n<2)
+                throw new IllegalStateException("oriented spatial double-reflection must reverse selected axis");
+            // f(y)=12(y-1/2)^2-1 is quadratic. Three exact distinct
+            // points suffice to verify f(1-y)=f(y) as a polynomial identity.
+            for(Rational y:new Rational[]{Rational.ZERO,Rational.of(1,2),Rational.ONE}){
+                Rational u=y.subtract(Rational.of(1,2)),v=Rational.ONE.subtract(y).subtract(Rational.of(1,2));
+                if(!u.multiply(u).equals(v.multiply(v)))
+                    throw new IllegalStateException("declared density is not reflection-even");
+            }
+        }
+        public int[] spatialLinearDiagonal(){return diagonal.clone();}
+        public Rational[] affineTranslation(){return affineShift.clone();}
+        public boolean valid(){return parent!=null&&parent.valid()&&spatialDeterminant==1
+                &&signUnderSymmetry==-1&&!hasEquivariantSignedAxis&&!nativeOrientation;}
+        public static BoxDensityOrientationObstruction compute(BoxDensityOccupancyIndependence p){return new BoxDensityOrientationObstruction(p);}
+    }
+
+    /** Product obstruction: first-hit status and INITIAL occupancy minimizer
+     * are independent declared choices on one actual source-trigger parent. */
+    public record JointBoxIndependenceRequest(BoxHitIndependence hit,
+            BoxDensityOccupancyIndependence occupancy) implements Serializable {
+        public JointBoxIndependenceRequest {
+            if(hit==null||occupancy==null||!hit.valid()||!occupancy.valid()
+                    ||hit.parents.trigger!=occupancy.parents.trigger)
+                throw new IllegalArgumentException("same actual source-trigger object required; equal values or region not enough");
+        }
+        public boolean valid(){return hit!=null&&occupancy!=null&&hit.valid()&&occupancy.valid()
+                &&hit.parents.trigger==occupancy.parents.trigger;}
+    }
+    public static final class JointBoxIndependence implements Serializable {
+        private static final long serialVersionUID=1L;
+        public final JointBoxIndependenceRequest parents;
+        public final int declaredCompletionCount=4;
+        public final boolean firstHitDeterminesInitialAxis=false,initialAxisDeterminesFirstHit=false,nativeEventOrSelection=false;
+        public final String scope="TWO_BY_TWO_DECLARED_COMPLETIONS_SAME_SOURCE_PARENT; NO_NATIVE_LAW_OR_DENSITY";
+        private JointBoxIndependence(JointBoxIndependenceRequest p){
+            if(p==null||!p.valid())throw new IllegalArgumentException("actual same-parent joint independence request required");
+            parents=p;
+            var hit=p.hit();var occupancy=p.occupancy();
+            if(!hit.stationaryHasNoHit||!hit.shrinkHasFirstHit
+                    ||occupancy.plusMinimizingAxis==occupancy.minusMinimizingAxis
+                    ||hit.parents.trigger!=occupancy.parents.trigger)
+                throw new IllegalStateException("actual two-by-two witness required");
+        }
+        public boolean valid(){return parents!=null&&parents.valid()&&declaredCompletionCount==4&&!nativeEventOrSelection;}
+        public static JointBoxIndependence compute(JointBoxIndependenceRequest p){return new JointBoxIndependence(p);}
+    }
+
     /** Compare a conditional first-hit envelope with a DECLARED regular invariant-boundary envelope. */
     public static final class RegularityComparison implements Serializable {
         private static final long serialVersionUID=1L;

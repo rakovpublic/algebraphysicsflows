@@ -38,7 +38,23 @@ public class Session133OccupancyTransverseSplittingTest {
 
         assertTrue("Transverse crossing must hold", res.transverseCrossingHolds);
         assertTrue("Symmetry reversal must hold", res.symmetryReversalHolds);
-        assertTrue("Tie must trigger admission block", res.tieTriggersAdmissionBlock);
+        assertFalse("No admission receipt was executed in this comparator", res.admissionReceiptVerified);
+        assertFalse("A minimizer boolean is not an admission result", res.tieTriggersAdmissionBlock);
+        assertTrue("S2 symmetry has no fixed choice among tied minimizers",
+                res.occupancyOnlyEquivariantUniqueSelectorImpossible);
+    }
+
+    @Test
+    public void threefoldTieStillCannotSelectEquivariantlyFromUniformTensorAlone() {
+        Rational[] L = {Rational.ONE, Rational.ONE, Rational.ONE};
+        var res = DeclaredOccupancyTransverseSplitting.compute(
+                new DeclaredOccupancyTransverseSplitting.Request(L,0,1,Rational.of(1,10)));
+        assertEquals(3,res.unperturbedMultiplicity);
+        assertEquals(Arrays.asList(0,1,2),res.unperturbedMinimizers);
+        assertTrue("The S3 orbit of minima has no invariant chosen axis",
+                res.occupancyOnlyEquivariantUniqueSelectorImpossible);
+        assertFalse("No registered admission parent supplied",res.tieTriggersAdmissionBlock);
+        assertFalse("Third tied axis prevents unique +/- selection",res.symmetryReversalHolds);
     }
 
     @Test

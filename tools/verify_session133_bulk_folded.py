@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Independent exact rational verification of bulk vs folded overlap laws,
-unitary folding isomorphism, and trace preservation.
-Discharges obligations T12032-T12035 (/initial_obligations/492..495).
+"""Exact rational check of a supplied-parent reflection-coordinate equivalence.
+Scoped evidence only for /initial_obligations/492..495; no native CCDR fold,
+physical branch isolation, or complete original obligation is established.
 """
 from fractions import Fraction as Q
 import json

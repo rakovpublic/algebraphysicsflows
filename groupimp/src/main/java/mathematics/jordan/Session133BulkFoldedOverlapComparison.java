@@ -6,16 +6,10 @@ import mathematics.numbers.RationalComplex;
 import static mathematics.jordan.Session107TensorLaws.need;
 
 /**
- * Exact mathematical comparison between bulk and folded Ginsparg-Wilson overlap laws.
- *
- * Discharges obligations T12032-T12035 (/initial_obligations/492..495, S08.P12,
- * "compare bulk and folded overlap laws"):
- *  - Clause I (T12032): Canonical folding unitary and folded half-space representation.
- *  - Clause II (T12033): Exact isomorphism theorem: bulk Ginsparg-Wilson relation holds if and
- *    only if folded operator satisfies the intertwined folded Ginsparg-Wilson relation.
- *  - Clause III (T12034): Invariant spectral trace and index preservation under folding.
- *  - Clause IV (T12035): Scoped boundary obstruction: folded representation mixes chiral branches
- *    at the folding wall, requiring specific boundary projection for single-chirality recovery.
+ * Exact finite coordinate reindexing of an existing supplied overlap operator.
+ * Scoped contribution to /initial_obligations/492..495 only: its U is a
+ * declared reflection permutation on evenly many labels, NOT derived from a
+ * CCDR fold event, orbifold projection, or physical branch-isolation law.
  */
 public final class Session133BulkFoldedOverlapComparison {
     private Session133BulkFoldedOverlapComparison() {}
@@ -34,7 +28,10 @@ public final class Session133BulkFoldedOverlapComparison {
         public final boolean foldedGinspargWilsonHolds;
         public final boolean tracePreserved;
         public final boolean modifiedGradingIntertwined;
-        public final String scope = "EXACT_BULK_FOLDED_OVERLAP_ISOMORPHISM; FOLDED_GINSPARG_WILSON_EQUIVALENCE; INVARIANT_TRACE";
+        public final boolean coordinateEquivalenceOnly = true;
+        public final boolean physicalFoldDerived = false;
+        public final boolean boundaryBranchIsolated = false;
+        public final String scope = "SUPPLIED_PARENT_COORDINATE_REINDEXING; NO_NATIVE_FOLD_OR_BRANCH_ISOLATION";
 
         private Result(Session122OverlapSource.Result o) {
             need(o != null && o.valid(), "valid overlap parent required");
@@ -52,7 +49,8 @@ public final class Session133BulkFoldedOverlapComparison {
             var a = o.parents.spacing;
             var id = Qi.identity(bulkDimension);
 
-            // 1. Construct canonical folding unitary permutation matrix U:
+            // 1. Declare one reflection permutation U on the supplied labels.
+            // No geometric CCDR event independently produces this permutation.
             // For v in 0..foldedVertices-1:
             //   U maps block 2*v to bulk block v (left branch)
             //   U maps block 2*v+1 to bulk block (bulkVertices - 1 - v) (right branch)

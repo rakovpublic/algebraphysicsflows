@@ -29,6 +29,9 @@ public class Session133BulkFoldedOverlapComparisonTest {
         assertTrue("Folded Ginsparg-Wilson must hold identically", r.foldedGinspargWilsonHolds);
         assertTrue("Trace must be invariant under folding", r.tracePreserved);
         assertTrue("Modified grading must intertwine", r.modifiedGradingIntertwined);
+        assertTrue(r.coordinateEquivalenceOnly);
+        assertFalse("No native CCDR fold producer was supplied", r.physicalFoldDerived);
+        assertFalse("Permutation cannot isolate a physical chiral boundary branch", r.boundaryBranchIsolated);
     }
 
     @Test

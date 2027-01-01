@@ -1,0 +1,20 @@
+{
+  "session": "SESSION134",
+  "start_utc": "2026-12-31T21:28:38Z",
+  "target_end_utc": "2027-01-01T13:28:38Z",
+  "required_duration_seconds": 57600,
+  "local_timezone": "UTC",
+  "local_start_time": "2026-12-31T21:28:38+00:00",
+  "model": "GPT-6 Sol",
+  "repository": "https://github.com/rakovpublic/algebraphysicsflows",
+  "branch": "ccdr-derivation-audit",
+  "initial_git_head": "c531eaef0c68f56362b617770a6a671e7d6cae72",
+  "latest_remote_head_at_launch": "6cb36c6d5585b57f4f1cb3454fcb007d34ce3c3f",
+  "original_ledger_sha256": "e050603e7554f19aab4035a94126b3f26f2f0ff0ef30509e7c87ad3d4ef2e4e1",
+  "master_prompt_sha256": null,
+  "master_prompt_status": "COMPLETE_CONVERSATION_TEXT_NOT_EXPORTED_TO_FILESYSTEM; NOT_REPLACED_WITH_FABRICATED_HASH",
+  "session133_handoff": "User stated Session 133 finished at 2026-12-31 21:22 UTC; persisted RUNNING has target 2027-01-01T10:14:55Z, so this is an explicit reconciliation discrepancy. No local writer was visible. Local and remote histories diverge but their trees are byte-identical.",
+  "first_selected_task": "T15867 proof correction, then T15868 locality repair",
+  "inherited_last_implemented_task": "T15871",
+  "unresolved_state_inconsistencies": ["Session 133 persisted RUNNING despite user finished confirmation", "Session 133 head_commit metadata f09d637 differs from actual local HEAD c531eae", "Remote HEAD 6cb36c and local HEAD c531eae have identical trees but distinct ancestry", "Verbatim Session 134 prompt supplied in conversation is not available as a file for hashing"]
+}

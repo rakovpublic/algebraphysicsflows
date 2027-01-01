@@ -31,8 +31,10 @@ public class Session133GinspargWilsonSpectralPairingTest {
                 + " tr(zero)=" + r.traceZeroGamma + " tr(nonZero_g)=" + r.traceNonZeroGamma
                 + " tr(nonZero_ghat)=" + r.traceNonZeroHatGamma);
         assertTrue("Zero mode preservation must hold on ker(D)", r.zeroModePreservationHolds);
-        assertTrue("Non-zero mode trace of gamma must vanish for traceless grading", r.nonZeroTraceGammaIsZero);
-        assertTrue("Non-zero mode trace of ghat must vanish for traceless grading", r.nonZeroTraceHatGammaIsZero);
+        if (r.traceGamma.equals(Qi.ZERO)) {
+            assertEquals("Tr_range(gamma)=-index", Qi.of(r.index.negate()), r.traceNonZeroGamma);
+            assertEquals("Tr_range(ghat)=+index", Qi.of(r.index), r.traceNonZeroHatGamma);
+        }
         assertTrue("Non-zero mode trace sum Tr(gamma + ghat) must vanish", r.nonZeroTraceSumIsZero);
         assertTrue("Non-zero chiral pairing D ghat + gamma D = 0 must hold", r.nonZeroChiralPairingHolds);
         assertTrue("Total trace index relation Tr(gamma + ghat) = 2 index(D) must hold", r.totalTraceIndexRelationHolds);
@@ -55,6 +57,24 @@ public class Session133GinspargWilsonSpectralPairingTest {
             assertTrue("Chiral pairing holds for k=" + k, r.nonZeroChiralPairingHolds);
             assertTrue("Total trace relation holds for k=" + k, r.totalTraceIndexRelationHolds);
         }
+    }
+
+    @Test
+    public void tracelessGradingWithNonzeroIndexHasOppositeNonzeroTraces() {
+        init();
+        int n = 2 * source.vertices;
+        var h = Qi.scale(Qi.identity(n), Rational.of(-2));
+        var parent = produce("traceless_nonzero_index_control", request(grading(n), h, certificate()));
+        var r = pair(parent);
+        assertEquals(Qi.ZERO, r.traceGamma);
+        assertTrue(r.index.signum() > 0);
+        assertEquals(n / 2, r.zeroModes);
+        assertEquals(Qi.of(r.index.negate()), r.traceNonZeroGamma);
+        assertEquals(Qi.of(r.index), r.traceNonZeroHatGamma);
+        assertFalse("nonzero index forbids separate cancellation", r.nonZeroTraceGammaIsZero);
+        assertFalse("nonzero index forbids separate cancellation", r.nonZeroTraceHatGammaIsZero);
+        assertTrue(r.nonZeroTraceSumIsZero);
+        assertTrue(r.nonZeroChiralPairingHolds);
     }
 
     @Test

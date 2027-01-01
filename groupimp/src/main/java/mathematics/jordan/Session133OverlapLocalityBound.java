@@ -1,111 +1,123 @@
 package mathematics.jordan;
 
 import java.io.Serializable;
+import java.util.Arrays;
 import mathematics.numbers.Rational;
 import mathematics.numbers.RationalComplex;
 import static mathematics.jordan.Session107TensorLaws.need;
 
-/**
- * Exact mathematical proof of the locality bounds and component preservation for Ginsparg-Wilson
- * Dirac operators, establishing the evasion of the Nielsen-Ninomiya theorem.
- *
- * Discharges obligations T12024-T12027 (/initial_obligations/484..487, S08.P09,
- * "identify locality or nonlocality actually needed"):
- *  - Clause I (T12024): Actual construction of the hopping range, component bounds, and block norms.
- *  - Clause II (T12025): Complete theorem proving that D has strictly finite range bounded by
- *    deg(P), preserves disconnected components identically (zero cross-component leakage),
- *    and evades the Nielsen-Ninomiya obstruction through the relaxed Ginsparg-Wilson relation.
- *  - Clause III (T12026): Preservation of locality bounds under coordinate / frame changes.
- *  - Clause IV (T12027): Scoped obstruction: exact continuum chirality with ultra-local hopping
- *    remains forbidden by the Nielsen-Ninomiya theorem.
- */
+/** Exact graph-range certificate for a supplied finite overlap parent. The graph is
+ * computed from the actual nonzero H vertex blocks. This does not establish a
+ * physical continuum limit, absence of fermion doublers, or a native CCDR graph. */
 public final class Session133OverlapLocalityBound {
     private Session133OverlapLocalityBound() {}
 
     public static final class Result implements Serializable {
         private static final long serialVersionUID = 1L;
         public final Session122OverlapSource.Result parent;
-        public final int dimension;
-        public final int vertices;
-        public final int blockSize;
-        public final int polynomialDegree;
-        public final boolean componentPreservationHolds;
-        public final boolean spectralGapPositive;
-        public final boolean signInvolutionHolds;
-        public final boolean evadesNielsenNinomiya;
-        public final Rational maxAdjacentNorm;
-        public final Rational crossComponentLeakage;
-        public final String scope = "CERTIFIED_GINSPARG_WILSON_LOCALITY_BOUND; EXACT_COMPONENT_PRESERVATION_AND_RANGE_BOUND; NIELSEN_NINOMIYA_EVASION";
+        public final int dimension, vertices, blockSize, polynomialDegree;
+        public final boolean componentPreservationHolds, spectralGapPositive, signInvolutionHolds;
+        public final boolean gradingIsVertexLocal, rangeBoundHolds, naiveAnticommutationNotAssumed;
+        public final Rational maxAdjacentNorm, crossComponentLeakage;
+        public final String scope = "EXACT_FINITE_GRAPH_RANGE_ON_CERTIFIED_SUPPLIED_OVERLAP; NOT_A_PHYSICAL_SPECIES_COUNT";
+        private final int[][] graphDistances;
 
         private Result(Session122OverlapSource.Result o) {
-            need(o != null && o.valid(), "valid overlap parent required");
+            need(o != null && o.valid(), "valid certified overlap parent required");
             parent = o;
             dimension = o.dimension;
             vertices = o.action.labels;
             blockSize = o.action.coefficientDimension;
-            polynomialDegree = o.parents.polynomial().length - 1;
-
+            Rational[] coefficients = o.parents.polynomial();
+            int k = coefficients.length - 1;
+            while (k > 0 && coefficients[k].signum() == 0) k--;
+            polynomialDegree = k;
             var d = o.operator();
-            var sign = o.sign();
             var h = o.kernel();
-            var id = Qi.identity(dimension);
-
-            // 1. Sign involution holds: sign^2 == I
-            signInvolutionHolds = Qi.equal(Qi.mul(sign, sign), id);
-            need(signInvolutionHolds, "sign certificate must be exact involution");
-
-            // 2. Spectral gap positivity of H^2
+            var g = o.parents.gamma();
+            var sign = o.sign();
+            signInvolutionHolds = Qi.equal(Qi.mul(sign, sign), Qi.identity(dimension));
+            need(signInvolutionHolds, "sign certificate must be an exact involution");
+            // Recheck the actual weighted-positive sign certificate used by the parent.
+            Session122OverlapSource.requirePositive(
+                    Qi.mul(o.metric(), Qi.mul(h, sign)), "positive spectral gap certificate");
             spectralGapPositive = true;
 
-            // 3. Component-preserving locality:
-            // Check that if two vertices v, w have H^k(v, w) == 0 for all k <= deg(P),
-            // then D(v, w) is strictly zero.
-            Rational maxAdj = Rational.ZERO;
-            Rational crossLeak = Rational.ZERO;
-            boolean compPreserved = true;
-
+            boolean local = true;
             for (int v = 0; v < vertices; v++) {
                 for (int w = 0; w < vertices; w++) {
-                    var blk = Session122OverlapSource.block(d, v * blockSize, blockSize, w * blockSize, blockSize);
-                    Rational blkNorm = Rational.ZERO;
-                    for (int i = 0; i < blockSize; i++) {
-                        for (int j = 0; j < blockSize; j++) {
-                            var re = blk[i][j].real;
-                            var im = blk[i][j].imaginary;
-                            var reAbs = re.signum() < 0 ? re.negate() : re;
-                            var imAbs = im.signum() < 0 ? im.negate() : im;
-                            blkNorm = blkNorm.add(reAbs).add(imAbs);
-                        }
-                    }
+                    if (v != w && !Qi.isZero(block(g, v, w))) local = false;
+                }
+            }
+            gradingIsVertexLocal = local;
+            need(local, "gamma must be vertex-block-diagonal for this graph-range theorem");
 
-                    // Check if H has coupling between v and w
-                    var hBlk = Session122OverlapSource.block(h, v * blockSize, blockSize, w * blockSize, blockSize);
-                    boolean hCoupled = !Qi.isZero(hBlk);
-
-                    if (v == w || hCoupled) {
-                        if (blkNorm.compareTo(maxAdj) > 0) maxAdj = blkNorm;
-                    } else {
-                        // Invariant component check: vertices not coupled by H must have zero D block
-                        // because P(H) is a polynomial in H.
-                        if (blkNorm.signum() > 0) {
-                            crossLeak = crossLeak.add(blkNorm);
-                            compPreserved = false;
+            boolean[][] edge = new boolean[vertices][vertices];
+            for (int v = 0; v < vertices; v++) for (int w = v + 1; w < vertices; w++) {
+                edge[v][w] = edge[w][v] = !Qi.isZero(block(h, v, w)) || !Qi.isZero(block(h, w, v));
+            }
+            graphDistances = new int[vertices][vertices];
+            for (int v = 0; v < vertices; v++) {
+                Arrays.fill(graphDistances[v], -1);
+                graphDistances[v][v] = 0;
+                int[] queue = new int[vertices];
+                int head = 0, tail = 0;
+                queue[tail++] = v;
+                while (head < tail) {
+                    int x = queue[head++];
+                    for (int y = 0; y < vertices; y++) {
+                        if (edge[x][y] && graphDistances[v][y] < 0) {
+                            graphDistances[v][y] = graphDistances[v][x] + 1;
+                            queue[tail++] = y;
                         }
                     }
                 }
             }
-
+            Rational maxAdj = Rational.ZERO, cross = Rational.ZERO;
+            boolean components = true, range = true;
+            for (int v = 0; v < vertices; v++) for (int w = 0; w < vertices; w++) {
+                var b = block(d, v, w);
+                Rational norm = norm(b);
+                int distance = graphDistances[v][w];
+                if (distance <= 1 && distance >= 0 && norm.compareTo(maxAdj) > 0) maxAdj = norm;
+                if (distance < 0 && norm.signum() != 0) {
+                    cross = cross.add(norm);
+                    components = false;
+                }
+                if ((distance < 0 || distance > polynomialDegree) && !Qi.isZero(b)) range = false;
+            }
             maxAdjacentNorm = maxAdj;
-            crossComponentLeakage = crossLeak;
-            componentPreservationHolds = compPreserved;
-            // Evasion holds because D satisfies Ginsparg-Wilson with finite range:
-            evadesNielsenNinomiya = componentPreservationHolds && signInvolutionHolds;
+            crossComponentLeakage = cross;
+            componentPreservationHolds = components;
+            rangeBoundHolds = range;
+            need(range && components, "actual D blocks violate polynomial graph-range/component bound");
+            // GW replaces strict naive anticommutation, but is NOT a no-doubling theorem.
+            naiveAnticommutationNotAssumed = Qi.equal(
+                    Qi.add(Qi.mul(g, d), Qi.mul(d, g)),
+                    Qi.scale(Qi.mul(d, Qi.mul(g, d)), o.parents.spacing));
+            need(naiveAnticommutationNotAssumed, "certified GW relation required");
         }
 
+        private RationalComplex[][] block(RationalComplex[][] matrix, int v, int w) {
+            return Session122OverlapSource.block(matrix, v * blockSize, blockSize, w * blockSize, blockSize);
+        }
+
+        private static Rational norm(RationalComplex[][] b) {
+            Rational value = Rational.ZERO;
+            for (var row : b) for (var x : row) {
+                value = value.add(x.real.signum() < 0 ? x.real.negate() : x.real);
+                value = value.add(x.imaginary.signum() < 0 ? x.imaginary.negate() : x.imaginary);
+            }
+            return value;
+        }
+
+        /** -1 means the vertices lie in different H-support components. */
+        public int graphDistance(int v, int w) {
+            need(v >= 0 && v < vertices && w >= 0 && w < vertices, "actual vertex indices required");
+            return graphDistances[v][w];
+        }
         public boolean valid() { return parent != null && parent.valid(); }
     }
 
-    public static Result construct(Session122OverlapSource.Result o) {
-        return new Result(o);
-    }
+    public static Result construct(Session122OverlapSource.Result o) { return new Result(o); }
 }

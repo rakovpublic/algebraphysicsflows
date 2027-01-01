@@ -1,0 +1,7 @@
+# SESSION134 master prompt source status
+
+The authoritative master prompt is the user's complete message dated 2026-12-31 20:44 UTC in this chat, beginning `# SESSION 134 — AUTONOMOUS CCDR STANDARD MODEL DERIVATION COMPLETION` and ending with the continuous 57,600-second execution directive. The user renewed the execution instruction at 21:22 UTC and explicitly stated that Session 133 finished.
+
+**This is not a verbatim copy of that prompt.** The conversation-message text was not made available as a local file or export; consequently a SHA-256 of the complete prompt cannot honestly be recorded. Re-read that complete message at any continuation boundary; do not treat this file as an immutable verbatim source or use its hash as the prompt hash. Persisted start time: `2026-12-31T21:28:38Z`; immutable target time: `2027-01-01T13:28:38Z`.
+
+Key constraints: one local dimension at a time; local asynchronous saturation is not rank-one purity; no prescribed Stream T prediction; native-versus-supplied provenance; preserve all 4,096 original obligations and immutable ledger; repair Session 133 proof defects first; use registered Algebra → builder → MathTool → typed flow; focused Maven and independent exact verification during development; exactly one complete Maven suite at the very end; never claim full derivation or elapsed duration prematurely. No GitHub push before separate consent to transmit workspace files to `https://github.com/rakovpublic/algebraphysicsflows.git`.
