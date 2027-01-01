@@ -51,14 +51,21 @@ public final class Session122ConnectionWilson {
  }
  public static final class Result implements java.io.Serializable {
   public final Request parents;
+  /** Null for a direct assembly; nonnull only for an actual registered frame transport. */
+  public final TransportRequest transportParent;
+  /** Serializable operation-lineage token, not a physical source or invariant. */
+  public final UUID connectionIdentity;
   public final Session120SourceFermionAction.Request wilson;
   public final int vertices,edgeCount,coefficientDimension,dimension,components,parallelDimension,endomorphismDimension;
   public final String scope="SOURCE_GRAPH_PLUS_SUPPLIED_LINK_AND_ODD_EDGE_EQUIPMENT; NOT_NATIVE_CONNECTION_PHYSICAL_FAMILIES_GAUGE_GROUP_OR_SM";
   private final RationalComplex[][] metric,grading,incidence,edgeMetric,laplacian,kinetic,operator,forestEmbedding,cycleEquations,parallelBasis,endomorphismEquations,endomorphismBasis;
   private final RationalComplex[][][] forest,holonomies,realDefects;
   private final int[] component,roots;
-  private Result(Request p){
-   parents=p;vertices=p.equipment.source.vertices;coefficientDimension=p.equipment.coefficientDimension;edgeCount=edges(p.equipment.source).size();int n=vertices,q=coefficientDimension;dimension=n*q;
+  private Result(Request p){this(p,null);}
+  private Result(Request p,TransportRequest transport){
+   parents=p;transportParent=transport;
+   connectionIdentity=transport==null?UUID.randomUUID():transport.source.connectionIdentity;
+   vertices=p.equipment.source.vertices;coefficientDimension=p.equipment.coefficientDimension;edgeCount=edges(p.equipment.source).size();int n=vertices,q=coefficientDimension;dimension=n*q;
    metric=Qi.zero(dimension,dimension);grading=Qi.zero(dimension,dimension);incidence=Qi.zero(edgeCount*q,dimension);edgeMetric=Qi.zero(edgeCount*q,edgeCount*q);kinetic=Qi.zero(dimension,dimension);realDefects=new RationalComplex[edgeCount][][];
    for(int v=0;v<n;v++){put(metric,v*q,v*q,p.equipment.metric(v));put(grading,v*q,v*q,p.grading[v]);}
    for(int e=0;e<edgeCount;e++){
@@ -95,7 +102,7 @@ public final class Session122ConnectionWilson {
    for(int v=0;v<n;v++){mm[v]=p.equipment.real(v);gg[v]=p.equipment.metric(v);xx[v]=p.equipment.frame(v);for(int t=0;t<n;t++)dd[v][t]=Session122OverlapSource.block(operator,v*q,q,t*q,q);}
    wilson=new Session120SourceFermionAction.Request(p.equipment.source,q,p.equipment.realSquare,p.equipment.normalization,mm,gg,xx,dd);
   }
-  public boolean valid(){return parents!=null&&parents.valid()&&wilson!=null&&wilson.valid();}
+  public boolean valid(){return parents!=null&&parents.valid()&&wilson!=null&&wilson.valid()&&connectionIdentity!=null;}
   public RationalComplex[][] metric(){return Qi.copy(metric);}public RationalComplex[][] grading(){return Qi.copy(grading);}public RationalComplex[][] incidence(){return Qi.copy(incidence);}public RationalComplex[][] edgeMetric(){return Qi.copy(edgeMetric);}public RationalComplex[][] laplacian(){return Qi.copy(laplacian);}public RationalComplex[][] kinetic(){return Qi.copy(kinetic);}public RationalComplex[][] operator(){return Qi.copy(operator);}public RationalComplex[][] forestEmbedding(){return Qi.copy(forestEmbedding);}public RationalComplex[][] cycleEquations(){return Qi.copy(cycleEquations);}public RationalComplex[][] parallelBasis(){return Qi.copy(parallelBasis);}public RationalComplex[][] endomorphismEquations(){return Qi.copy(endomorphismEquations);}public RationalComplex[][] endomorphismBasis(){return Qi.copy(endomorphismBasis);}public RationalComplex[][] holonomy(int e){return Qi.copy(holonomies[e]);}public RationalComplex[][] realDefect(int e){return Qi.copy(realDefects[e]);}public int[] componentOf(){return component.clone();}public int[] roots(){return roots.clone();}
   private RationalComplex[][] sharp(RationalComplex[][] x){return Qi.mul(Session107Effective.inverse(metric),Qi.mul(Qi.adjoint(x),metric));}
   public RationalComplex[][] parallelEndomorphism(RationalComplex[] a){
@@ -117,8 +124,9 @@ public final class Session122ConnectionWilson {
   public final Result source;private final RationalComplex[][][] frames;
   public TransportRequest(Result s,RationalComplex[][][] t){need(s!=null&&s.valid(),"actual connection parent");s.parents.equipment.inFrame(t);source=s;frames=copy(t);}
   public boolean valid(){return source!=null&&source.valid();}
+  public RationalComplex[][] frame(int v){return Qi.copy(frames[v]);}
  }
- public static Result transport(TransportRequest p){need(p!=null&&p.valid(),"actual all-equipment connection transport");Result b=construct(p.source.parents.inFrame(p.frames));RationalComplex[][] t=Session122OverlapSource.local(p.frames,b.vertices,b.coefficientDimension),ti=Session107Effective.inverse(t);
+ public static Result transport(TransportRequest p){need(p!=null&&p.valid(),"actual all-equipment connection transport");Result b=new Result(p.source.parents.inFrame(p.frames),p);RationalComplex[][] t=Session122OverlapSource.local(p.frames,b.vertices,b.coefficientDimension),ti=Session107Effective.inverse(t);
   need(Qi.equal(b.laplacian,Qi.mul(ti,Qi.mul(p.source.laplacian,t)))&&Qi.equal(b.kinetic,Qi.mul(ti,Qi.mul(p.source.kinetic,t)))&&Qi.equal(b.operator,Qi.mul(ti,Qi.mul(p.source.operator,t))),"source-edge assembly naturality");need(b.parallelDimension==p.source.parallelDimension&&b.endomorphismDimension==p.source.endomorphismDimension,"holonomy fixed and commutant dimensions are frame independent");return b;
  }
  private static void put(RationalComplex[][] a,int r,int c,RationalComplex[][] b){Session120SingularFermionDescent.put(a,r,c,b);}

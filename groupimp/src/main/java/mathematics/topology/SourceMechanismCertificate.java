@@ -138,6 +138,39 @@ public final class SourceMechanismCertificate extends CertifiedResult {
         public static BoxHitIndependence compute(BoxHitRequest r){return new BoxHitIndependence(r);}
     }
 
+    /** Same declared shrinking geometric orbit, two positive strictly monotone
+     * clock rates. Unlike the stationary comparator, the event now occurs in
+     * BOTH completions; only its numerical time changes. */
+    public record BoxClockReparamRequest(BoxHitIndependence hit,Rational firstRate,Rational secondRate) implements Serializable {
+        public BoxClockReparamRequest {
+            if(hit==null||!hit.valid()||firstRate==null||secondRate==null
+                    ||firstRate.signum()<=0||secondRate.signum()<=0||firstRate.equals(secondRate))
+                throw new IllegalArgumentException("same actual hit orbit and two distinct positive declared clock rates required");
+        }
+        public boolean valid(){return hit!=null&&hit.valid()&&firstRate!=null&&secondRate!=null
+                &&firstRate.signum()>0&&secondRate.signum()>0&&!firstRate.equals(secondRate);}
+    }
+    public static final class BoxClockReparamComparison implements Serializable {
+        private static final long serialVersionUID=1L;
+        public final BoxClockReparamRequest parents;
+        public final Rational firstDeclaredTime,secondDeclaredTime,commonGeometricHit;
+        public final boolean sameFirstHitPoint=true,sameStrictlyMonotoneOrbit=true,nativeClockDerived=false;
+        public final String scope="SAME_ACTUAL_SCALAR_PARENT_AND_GEOMETRIC_FIRST_HIT; DISTINCT_SUPPLIED_POSITIVE_CLOCK_RATES; NO_NATIVE_TIME_NORMALIZATION";
+        private BoxClockReparamComparison(BoxClockReparamRequest p){
+            if(p==null||!p.valid())throw new IllegalArgumentException("actual hit result and two declared rates required");
+            parents=p;commonGeometricHit=p.hit.declaredShrinkHitParameter;
+            firstDeclaredTime=commonGeometricHit.divide(p.firstRate);
+            secondDeclaredTime=commonGeometricHit.divide(p.secondRate);
+            if(firstDeclaredTime.signum()<=0||secondDeclaredTime.signum()<=0
+                    ||firstDeclaredTime.equals(secondDeclaredTime)
+                    ||!firstDeclaredTime.multiply(p.firstRate).equals(commonGeometricHit)
+                    ||!secondDeclaredTime.multiply(p.secondRate).equals(commonGeometricHit))
+                throw new IllegalStateException("exact same-orbit first-hit time reparametrization");
+        }
+        public boolean valid(){return parents!=null&&parents.valid()&&sameFirstHitPoint&&sameStrictlyMonotoneOrbit&&!nativeClockDerived;}
+        public static BoxClockReparamComparison compute(BoxClockReparamRequest p){return new BoxClockReparamComparison(p);}
+    }
+
     /** Two positive, equal-content declared density profiles on the SAME actual
      * I3 box: the scalar trigger cannot determine the occupancy argmin. */
     public static final class BoxDensityRequest implements Serializable {

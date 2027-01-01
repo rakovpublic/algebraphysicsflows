@@ -45,7 +45,9 @@ public class Session134EquippedConnectionCurvatureTest {
   Session122ConnectionWilson.Result moved=Session122ConnectionWilsonTest.run(Session122ConnectionWilsonTest.owner.connectionTransports,
    new Session122ConnectionWilson.TransportRequest(c,frames),"source-edge-wilson-frame-s122-c1",
    Session122ConnectionWilson.Result.class);
+  assertNotNull("registered S122 transport must retain its parent",moved.transportParent);
   var a=curvature(c);var b=curvature(moved);
+  assertSame("curvature must retain the actual transported result",moved,b.parents.connection);
   assertEquals(a.triangleCount,b.triangleCount);
   assertEquals(a.tetrahedronCount,b.tetrahedronCount);
   boolean changed=false;
@@ -56,6 +58,26 @@ public class Session134EquippedConnectionCurvatureTest {
    if(!Qi.equal(a.plaquette(i),b.plaquette(i)))changed=true;
   }
   assertTrue("noncentral plaquette must test genuine covariance",changed);
+  var request=new Session134EquippedConnectionCurvature.FrameRequest(a,b,frames);
+  var stored=request.frame(0);stored[0][0]=Qi.ZERO;
+  assertFalse("frame accessor must be defensive",Qi.equal(stored,request.frame(0)));
+  frames[0][0][0]=Qi.ZERO;
+  var compared=Session122ConnectionWilsonTest.run(Session122ConnectionWilsonTest.owner.connectionCurvatureFrameInputs,
+    request,"source-curvature-frame-compare-s134",Session134EquippedConnectionCurvature.FrameComparison.class);
+  assertSame(a,compared.parents.from);assertSame(b,compared.parents.to);
+  assertTrue(compared.valid());assertTrue(compared.hasNonunitaryFrame);
+  assertFalse(compared.nativeGaugeSelection);
+  assertNotNull(Session107TypedGraph.NODES.get("source-curvature-frame-compare-s134"));
+  var otherSource=Session122ConnectionWilsonTest.source(0); // same fixture data, different literal parent
+  try{new Session134EquippedConnectionCurvature.FrameRequest(a,curvature(connection(otherSource,1)),
+     new RationalComplex[][][]{request.frame(0),request.frame(1),request.frame(2),request.frame(3)});
+      fail("same-looking but different source parent must reject");}
+   catch(mathematics.core.MathFailure|IllegalArgumentException expected){}
+  try{Session134EquippedConnectionCurvature.FrameComparison.construct(
+     new Session134EquippedConnectionCurvature.FrameRequest(a,a,
+      new RationalComplex[][][]{request.frame(0),request.frame(1),request.frame(2),request.frame(3)}));
+      fail("untransported target must not pass provenance check");}
+   catch(mathematics.core.MathFailure|IllegalArgumentException expected){}
  }
  @Test public void noncommutingActualGradedLinksSatisfyOrderedBianchi(){
   Session119SourceDomain.Result s=Session122ConnectionWilsonTest.source(0);
@@ -84,10 +106,21 @@ public class Session134EquippedConnectionCurvatureTest {
   var a=Session134EquippedConnectionCurvature.triangle(connection,0,1,2);
   var b=Session134EquippedConnectionCurvature.triangle(connection,0,1,3);
   assertFalse("plaquettes on one original graph must really fail to commute",Qi.isZero(Qi.commutator(a,b)));
+  Session134EquippedConnectionCurvature.NonflatBianchiDistinction distinction=Session122ConnectionWilsonTest.run(
+    Session122ConnectionWilsonTest.owner.connectionCurvatures,result,
+    "source-nonflat-bianchi-distinction-s134",Session134EquippedConnectionCurvature.NonflatBianchiDistinction.class);
+  assertSame(result,distinction.parent);
+  assertTrue(distinction.orderedBianchiHolds);
+  assertFalse(distinction.flatLinkCocycle);
+  assertFalse(distinction.nativeGaugeConnection);
+  assertNotNull(Session107TypedGraph.NODES.get("source-nonflat-bianchi-distinction-s134"));
  }
  @Test public void flatAndDisconnectedActualSourceHaveNoFabricatedTetrahedron(){
   Session119SourceDomain.Result s=Session122ConnectionWilsonTest.source(0);
-  assertEquals(0,curvature(connection(s,0)).nontrivialPlaquetteCount);
+  var flat=curvature(connection(s,0));
+  assertEquals(0,flat.nontrivialPlaquetteCount);
+  try{Session134EquippedConnectionCurvature.NonflatBianchiDistinction.construct(flat);fail("flat connection is not nonflat witness");}
+  catch(RuntimeException expected){}
   Session119SourceDomain.Result disconnected=Session122ConnectionWilsonTest.source(10);
   var out=curvature(connection(disconnected,0));
   assertEquals(0,out.tetrahedronCount);

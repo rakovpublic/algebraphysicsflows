@@ -173,5 +173,25 @@ public final class Session113GraphAssertions {
   "velocity-s110",
   "weak-frame-s109",
   "weak-line-s109")));
- public static void assertRequiredGraph(){assertEquals(REQUIRED,new TreeSet<>(Session107TypedGraph.NODES.keySet()));Set<String> names=new HashSet<>();for(Session100TypedGraph.Node n:Session107TypedGraph.NODES.values()){assertTrue(names.add(n.algebra));assertFalse(n.input.isEmpty());assertFalse(n.output.isEmpty());assertFalse(n.prerequisites.isEmpty());}assertTrue(Session107TypedGraph.NODES.get("source-algebra-arrow-s113").prerequisites.contains("source-a1-arrow-s112"));assertTrue(Session107TypedGraph.NODES.get("local-action-form-s113").prerequisites.contains("minimal-v6-post-c3"));}
+ public static void assertRequiredGraph(){
+  // The original required nodes remain mandatory, but later registered
+  // operations are additions, not an exact-equality regression failure.
+  Set<String> missing=new TreeSet<>(REQUIRED);
+  missing.removeAll(Session107TypedGraph.NODES.keySet());
+  assertTrue("missing required typed nodes: "+missing,missing.isEmpty());
+  Set<String> current=Set.of(
+    "certified-overlap-small-gap-path-s134","overlap-index-kernel-separation-s134",
+    "source-box-clock-reparam-s134","source-box-density-independence-s134",
+    "source-box-density-orientation-obstruction-s134","source-box-hit-independence-s134",
+    "source-edge-curvature-bianchi-s134","source-curvature-frame-compare-s134",
+    "source-joint-box-independence-s134",
+    "source-nonflat-bianchi-distinction-s134");
+  missing=new TreeSet<>(current);missing.removeAll(Session107TypedGraph.NODES.keySet());
+  assertTrue("missing Session 134 typed nodes: "+missing,missing.isEmpty());
+  Set<String> names=new HashSet<>();for(Session100TypedGraph.Node n:Session107TypedGraph.NODES.values()){
+   assertTrue(names.add(n.algebra));assertFalse(n.input.isEmpty());assertFalse(n.output.isEmpty());assertFalse(n.prerequisites.isEmpty());
+  }
+  assertTrue(Session107TypedGraph.NODES.get("source-algebra-arrow-s113").prerequisites.contains("source-a1-arrow-s112"));
+  assertTrue(Session107TypedGraph.NODES.get("local-action-form-s113").prerequisites.contains("minimal-v6-post-c3"));
+ }
 }

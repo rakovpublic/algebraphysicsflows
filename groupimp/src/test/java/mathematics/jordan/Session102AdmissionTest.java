@@ -54,6 +54,27 @@ public class Session102AdmissionTest {
     private static CascadeHistory history(CascadeState s){return run(M.compactificationCascades.states(),s,"CascadeHistory.event-history");}
     private static TriggerCascadeAdmission.Trace trace(TriggerCascadeAdmission a,CascadeState s,CascadeHistory h){return run(M.compactificationCascades.admissionTraceInputs(),new TriggerCascadeAdmission.TraceInput(a,s,h),TriggerCascadeAdmission.TRACE);}
 
+    @Test public void identicalFirstHitOrbitHasDifferentDeclaredClockTimes() {
+        ConstrainedEvolutionSystem state=run(M.finiteVectors.algebra(),
+                new RationalVector(v(2,4,1,1,2,5)),"CCDRFinitePath.fold-event-system");
+        SourceMechanismCertificate trigger=cut(state,false);
+        SourceMechanismCertificate.BoxHitIndependence hit=run(M.nativeLocalDynamics.boxHitInputs,
+                new SourceMechanismCertificate.BoxHitRequest(trigger,0),
+                "NativeLocalDynamics.source-box-hit-independence-s134");
+        var req=new SourceMechanismCertificate.BoxClockReparamRequest(hit,Rational.ONE,Rational.of(1,2));
+        SourceMechanismCertificate.BoxClockReparamComparison result=run(M.nativeLocalDynamics.boxClockInputs,req,
+                "NativeLocalDynamics.source-box-clock-reparam-s134");
+        assertSame(hit,result.parents.hit());
+        assertEquals(Rational.of(5,6),result.commonGeometricHit);
+        assertEquals(Rational.of(5,6),result.firstDeclaredTime);
+        assertEquals(Rational.of(5,3),result.secondDeclaredTime);
+        assertTrue(result.sameFirstHitPoint);
+        assertTrue(result.sameStrictlyMonotoneOrbit);
+        assertFalse(result.nativeClockDerived);
+        rejects(()->new SourceMechanismCertificate.BoxClockReparamRequest(hit,Rational.ONE,Rational.ONE));
+        rejects(()->new SourceMechanismCertificate.BoxClockReparamRequest(hit,Rational.ZERO,Rational.ONE));
+        assertNotNull(Session107TypedGraph.NODES.get("source-box-clock-reparam-s134"));
+    }
     @Test public void uniqueDeclaredOccupancyAxisStillHasNoEquivariantSignedOrientation() {
         ConstrainedEvolutionSystem state=run(M.finiteVectors.algebra(),
                 new RationalVector(v(2,4,1,1,2,5)),"CCDRFinitePath.fold-event-system");

@@ -39,6 +39,8 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
     public Algebra<SourceMechanismCertificate> mechanismResults(){return mechanismResults;}
     public Algebra<SourceMechanismCertificate.HitRequest> hitInputs(){return hitInputs;}
     public Algebra<SourceMechanismCertificate.FirstHit> hitResults(){return hitResults;}
+    public final Algebra<SourceMechanismCertificate.BoxClockReparamRequest> boxClockInputs;
+    public final Algebra<SourceMechanismCertificate.BoxClockReparamComparison> boxClockComparisons;
     public final Algebra<SourceMechanismCertificate.JointBoxIndependenceRequest> jointBoxInputs;
     public final Algebra<SourceMechanismCertificate.JointBoxIndependence> jointBoxIndependences;
     public final Algebra<SourceMechanismCertificate.BoxDensityRequest> boxDensityInputs;
@@ -87,6 +89,11 @@ public final class NativeLocalDynamicsAlgebra extends ConcreteAlgebra<Transition
         boxHitIndependences=carrier("SourceBoxHitIndependenceS134",SourceMechanismCertificate.BoxHitIndependence.class,
                 "Stationary versus one-axis shrinking declared continuations with different first-hit status; no native law",x->x!=null&&x.valid());
         unary("source-box-hit-independence-s134",boxHitInputs,boxHitIndependences,true,SourceMechanismCertificate.BoxHitIndependence::compute);
+        boxClockInputs=carrier("SourceBoxClockReparamInputS134",SourceMechanismCertificate.BoxClockReparamRequest.class,
+                "Actual same source first-hit geometric orbit with two distinct positive supplied clock rates",x->x!=null&&x.valid());
+        boxClockComparisons=carrier("SourceBoxClockReparamComparisonS134",SourceMechanismCertificate.BoxClockReparamComparison.class,
+                "Identical declared first-hit point and different numerical times under positive clock reparametrization; no native clock",x->x!=null&&x.valid());
+        unary("source-box-clock-reparam-s134",boxClockInputs,boxClockComparisons,true,SourceMechanismCertificate.BoxClockReparamComparison::compute);
         jointBoxInputs=carrier("SourceJointBoxIndependenceInputS134",SourceMechanismCertificate.JointBoxIndependenceRequest.class,
                 "Actual same source-trigger identity on registered hit and density comparison parents",x->x!=null&&x.valid());
         jointBoxIndependences=carrier("SourceJointBoxIndependenceS134",SourceMechanismCertificate.JointBoxIndependence.class,

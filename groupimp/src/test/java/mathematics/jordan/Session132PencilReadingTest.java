@@ -45,6 +45,23 @@ public class Session132PencilReadingTest {
         assertThrows(mathematics.core.MathFailure.class,()->new Session112SourceFlag.ReadingRequest(root,twin));
     }
 
+    @Test public void signedFirstRepresentativeIsInvisibleToProjectiveReading(){
+        var root=flag(PROJECTIVE_RAYS);
+        var opposite=Session112SourceFlag.representative(root,Qi.ONE.negate(),Qi.ONE,Qi.ZERO);
+        var receipt=compare(root,opposite); // actual registered MathTool reading comparison
+        assertSame(root,receipt.anchor);
+        assertEquals(Qi.ONE.negate(),receipt.a);
+        assertEquals(Qi.ONE,receipt.b);
+        assertEquals(Qi.ZERO,receipt.c);
+        assertTrue(receipt.preservesDeclaredReading());
+        assertFalse(receipt.preserves(FIRST_VECTOR_SECOND_RAY));
+        assertFalse(receipt.preserves(BOTH_VECTORS));
+        assertFalse(Qi.equal(root.first(),opposite.first()));
+        assertTrue(Qi.equal(root.grading(),opposite.grading()));
+        assertTrue(Qi.equal(root.complexStructure(),opposite.complexStructure()));
+        assertSame(root,opposite.previous);
+    }
+
     private Session112SourceFlag.ReadingComposition compose(Session112SourceFlag.ReadingComparison a,Session112SourceFlag.ReadingComparison b){
         var op=Session107TypedGraph.NODES.get("source-pencil-compose-s132").algebra;
         return Session105TypedGraph.transfer(m,m.localCarrierDescent.session112.readingCompositionInputs,
